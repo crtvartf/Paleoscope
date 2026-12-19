@@ -23,15 +23,29 @@ with sync_playwright() as pw:
           getComputedStyle(section.querySelector('svg')).color)''')
         assert len(set(colors))==len(colors)==7
         assert p.locator('section:has([data-glyph=tool]) [data-glyph=carbon]').count()==1
-        p.click('#guide [data-glyph="submerged"]')
-        assert p.inner_text('#counts')=='2 sites'
+        assert not p.locator('[data-glyph=wedge], #findType option[value=wedge]').count()
+        assert 'Circular cuts' in p.inner_text('[data-glyph=arcsaw]')
+        assert p.locator('section:has([data-glyph=tpillar]) [data-glyph=column]').count()==1
+        p.fill('#glyphQuery','columns')
+        assert p.locator('[data-glyph=column] svg[fill=none] path').count()==1
+        assert p.locator('[data-glyph=hole] svg[fill-rule=evenodd] path').count()==1
+        assert not p.locator('[data-glyph=waste], #findType option[value=waste]').count()
+        p.click('[data-glyph=column]')
         p.click('#showEvidence')
-        assert p.locator('#featureSources a').count()==2
+        sources=p.inner_text('#featureSources')
+        assert 'Giza · Khafre’s Valley Temple' in sources and 'Dholavira' in sources
+        assert 'Göbekli Tepe' not in sources
+        p.keyboard.press('Escape')
+        p.click('#clearFeatures')
+        p.click('#guide [data-glyph="submerged"]')
+        assert p.inner_text('#counts')=='3 sites'
+        p.click('#showEvidence')
+        assert p.locator('#featureSources a').count()==3
         assert 'Atlit Yam' in p.inner_text('#featureSources')
         p.keyboard.press('Escape')
         p.click('#doneFeatures')
         p.click('[data-tab="index"]')
-        assert p.locator('.row').count()==2
+        assert p.locator('.row').count()==3
         p.locator('.row',has_text='Atlit Yam').click()
         symbol=p.locator('#detail [aria-label="Submerged site"]')
         assert symbol.is_visible()
@@ -66,10 +80,10 @@ with sync_playwright() as pw:
         assert p.inner_text('#counts')=='0 sites'
         p.click('#chosenFeatures [data-remove="menhir"]')
         p.click('#anyFeature')
-        assert p.inner_text('#counts')=='6 sites'
+        assert p.inner_text('#counts')=='7 sites'
         p.click('#doneFeatures')
         p.click('#clearGlyph')
-        assert p.inner_text('#counts')=='46 sites'
+        assert p.inner_text('#counts')=='66 sites'
         p.fill('#query','Turkey')
         if not p.is_visible('#featurePicker'):p.click('#fold')
         p.click('#featurePicker')
@@ -78,9 +92,9 @@ with sync_playwright() as pw:
         p.click('[data-glyph="under"]')
         assert p.locator('.row').count()==3
         p.click('#clearFeatures')
-        assert p.locator('.row').count()==8
+        assert p.locator('.row').count()==28
         p.click('#viewAll')
-        assert p.inner_text('#counts')=='46 sites'
+        assert p.inner_text('#counts')=='66 sites'
         assert p.input_value('#query')==''
         assert not p.locator('#scope,#key').count()
         assert p.evaluate('document.body.scrollWidth<=innerWidth')

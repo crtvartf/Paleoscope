@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Paleoscope · Megaliths and prehistory</title>
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="panels.css"><link rel="icon" href="mark.svg?v=4"></head>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="panels.css"><link rel="stylesheet" href="ai.css"><link rel="icon" href="mark.svg?v=4"></head>
 <body>
 <header>
 <button id="brand"><img src="mark.svg?v=4" width="32" alt="">Paleoscope</button>
-<nav><button data-tab="atlas" class="active"><i data-icon="globe"></i>Atlas</button><button data-tab="index"><i data-icon="list"></i>Site index</button><button data-tab="saved"><i data-icon="bookmark"></i>Saved</button></nav>
+<nav><button data-tab="atlas" class="active"><i data-icon="globe"></i>Atlas</button><button data-tab="index"><i data-icon="list"></i>Site index</button><button data-tab="saved"><i data-icon="bookmark"></i>Saved</button><button id="openAI" aria-haspopup="dialog"><i data-icon="ai"></i>AI</button><button id="addSite" aria-pressed="false"><i data-icon="plus"></i>Add site</button></nav>
 <label id="searchBox"><i data-icon="search"></i><input id="query" type="search" placeholder="Search sites, finds, evidence…" aria-label="Search sites, countries, finds" autocomplete="off"><kbd>/</kbd></label>
 <button id="about" aria-label="About and sources" title="About and sources"><i data-icon="info"></i></button>
 </header>
@@ -44,6 +44,9 @@
 </details>
 <button id="allSites" hidden>Reset filters</button>
 </div></section>
+<div class="glass" id="placement" hidden>
+<span role="status">Pick a point on the map</span>
+<button id="enterCoords">Enter coordinates</button><button id="cancelPlacement" aria-label="Cancel placement">×</button></div>
 <div id="mapBar">
 <div id="tools" class="glass" role="group" aria-label="Map controls">
 <button id="clearMap" hidden title="Clear country selection (right-click the map)" aria-label="Clear country selection"><i data-icon="globe"></i> ×</button>
@@ -75,6 +78,28 @@
 <aside id="detail" class="glass" hidden></aside>
 <div id="loading">Loading countries…</div>
 </main>
+<dialog id="siteEditor" aria-labelledby="siteEditorTitle">
+<button class="close" aria-label="Close site editor">×</button>
+<small>Personal atlas · This browser</small>
+<h2 id="siteEditorTitle">Add a site</h2>
+<form id="siteForm">
+<label>Site name<input id="siteName" name="name" required maxlength="90" placeholder="Site or monument" autofocus></label>
+<div class="sitePair">
+<label>Latitude<input id="siteLat" name="lat" type="number" step="any" min="-90" max="90" required placeholder="−90 to 90"></label>
+<label>Longitude<input id="siteLon" name="lon" type="number" step="any" min="-180" max="180" required placeholder="−180 to 180"></label>
+</div>
+<button id="pickPoint" type="button">Pick another point on map</button>
+<div class="sitePair">
+<label>Country or area<input id="siteCountry" name="country" required maxlength="90"></label>
+<label>Age (years ago)<input type="number" name="age" id="siteAge" min="1" max="10000000" placeholder="Unknown"></label>
+</div>
+<label>Feature<select id="siteFeature" name="feature"><option value="">Unclassified</option></select></label>
+<label>Observation<textarea required name="summary" id="siteSummary" maxlength="1200" rows="2" placeholder="What can you identify here?"></textarea></label>
+<label>Source<input required type="url" name="source" id="siteUrl" maxlength="1600" placeholder="https://…"></label>
+<output role="alert"></output>
+<div class="top"><button type="button" id="removeSite">Remove site</button><button type="submit">Save site</button></div>
+</form>
+</dialog>
 <dialog id="dating" aria-labelledby="dateTitle">
 <button class="close" aria-label="Close dating evidence">×</button>
 <h2 id="dateTitle"></h2><div id="chronology"></div>
@@ -125,7 +150,7 @@
 <button id="allFeatures" aria-pressed="false">Match all</button>
 </div></div>
 <div class="facets"><select id="form" aria-label="Architecture"><option value="">All architecture</option><option value="*">Megaliths only</option></select>
-<select id="siteStatus" aria-label="Site status"><option value="both">All site records</option><option value="known">Documented only</option><option value="debated">Debated only</option></select>
+<select id="siteStatus" aria-label="Site status"><option value="both">All site records</option><option value="known">Documented only</option><option value="local">Personal sites</option><option value="debated">Debated only</option></select>
 </div>
 <div id="chosenFeatures"></div>
 <div id="glyphList"><p id="noGlyphs" hidden></p></div>
@@ -142,4 +167,44 @@
 <h3>Radiocarbon</h3><p>Open the ¹⁴C glyph for samples from <a href="https://www.p3k14c.org/download/">Bird et al., p3k14c 2022.06</a>. Measurements are uncalibrated years before 1950. They date organic material and do not determine timeline visibility.</p>
 <h3>Glaciers</h3><p>Pale blue shows estimated land ice. The timeline interpolates between <a href="https://doi.org/10.1594/PANGAEA.905800" target="_blank" rel="noopener">PaleoMIST 1.0</a> reconstructions by Gowan et al. at 2,500-year intervals. The outlines show major ice sheets and omit many mountain glaciers. They do not show seasonal snow or sea ice. Turn Glaciers off to see the terrain underneath. Adapted under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h3>Past coastlines</h3><p>Scrub the timeline to preview the coastline. The curve interpolates annual ages between rounded thousand-year estimates and treats the last 5,000 years as near modern. Teal shows seabed above the selected global sea level. Land areas retain modern borders. Dashes trace the estimated shoreline. The model uses <a href="https://www.ngdc.noaa.gov/mgg/global/relief/">NOAA ETOPO1</a> at 1 arc minute (about 1.85 km north to south) with a 4 arc-minute overview and the <a href="https://doi.org/10.5194/cp-12-1079-2016">Spratt and Lisiecki sea-level stack</a>. It omits ice cover, local uplift, subsidence, sediments and changes in drainage. Use it for regional exploration. Site depths and occupation dates require local evidence.</p>
 <h3>Map credits</h3><p>Close zoom loads visible <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen elevation tiles</a> from AWS. <a href="assets/terrain-credits.txt">Terrain data providers and licenses</a>.</p><p>Natural Earth country boundaries. Satellite tiles load from EOX only in country view with Terrain on. Saved records stay in this browser.</p></dialog>
+<div id="aiPicking" class="glass" hidden>Choose an area centre on the map <button id="stopPicking">Cancel</button></div>
+<dialog id="aiDesk" aria-labelledby="aiHeading">
+  <div class="top"><small>AI · Research</small><button class="close" aria-label="Close research"><i data-icon="x"></i></button></div>
+  <h2 id="aiHeading">Field research</h2>
+  <section id="aiSetup">
+    <div class="aiModes">
+      <button id="aiSingle" aria-pressed="true"><i data-icon="tag"></i>One site</button>
+      <button id="aiArea" aria-pressed="false"><i data-icon="globe"></i>Map area</button>
+    </div>
+    <label id="aiOne">Catalogue site<select id="aiSite"></select></label>
+    <div id="aiMany" hidden>
+      <div class="aiLocation"><button id="aiPick" title="Pick a point on the map"><i data-icon="fit"></i><span></span></button>
+        <select id="aiRadius" aria-label="Radius"><option value="25">25 km</option><option value="75">75 km</option><option value="150" selected>150 km</option><option value="300">300 km</option><option value="500">500 km</option></select>
+      </div>
+      <div class="aiHint">Select up to five places. <span id="aiCount"></span></div>
+      <div id="aiTargets"></div>
+    </div>
+    <label>Research focus<select id="aiFocus">
+      <option value="overview">Site overview</option><option value="dating">Dating &amp; stratigraphy</option>
+      <option value="architecture">Architecture &amp; masonry</option><option value="finds">Finds &amp; materials</option><option value="landscape">Past landscapes</option>
+    </select></label>
+    <fieldset><legend>Sources per place</legend><div class="aiModes" id="aiDepth">
+      <label><input type="radio" name="aiDepth" value="1">Quick <b>1</b></label>
+      <label><input type="radio" name="aiDepth" value="2" checked>Balanced <b>2</b></label>
+      <label><input type="radio" name="aiDepth" value="3">Deep <b>3</b></label>
+    </div></fieldset>
+    <p class="aiHint">Preview searches public literature by name. Model calls start only when you run research.</p>
+    <button id="aiPreview" class="aiPrimary">Preview sources <i data-icon="arrow"></i></button>
+    <button id="aiPrevious" hidden>View last research</button>
+  </section>
+  <section id="aiReview" hidden>
+    <div id="aiProgress" role="status"></div>
+    <div id="aiCards"></div>
+    <p id="aiLimit" class="aiHint"></p>
+    <button id="aiRun" class="aiPrimary">Run research</button>
+    <button id="aiCancel">Stop after current request</button>
+    <button id="aiReset">New research</button>
+  </section>
+  <p id="aiError" role="alert"></p>
+</dialog>
 <script type="module" src="app.js?v=2"></script></body></html>

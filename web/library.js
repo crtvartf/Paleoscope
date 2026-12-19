@@ -17,7 +17,7 @@ const dialog=document.querySelector('#library')
 const $=selector=>dialog.querySelector(selector)
 const rows=$('#sourceRows'),query=$('#sourceQuery'),status=$('#sourceStatus')
 const categories=$('#categories'),controls=$('#pageControls')
-let site,kind,page,request,timer,counts
+let site,kind,page,request,timer,counts,reference
 const personal='My sources'
 $('#libraryAdd').onclick=()=>editSource(site)
 document.addEventListener('sourceschange',event=>{
@@ -109,7 +109,12 @@ async function load(){
   try{
     const mine=links(site)
     let items,total,size=12
-    if(kind!==personal||!counts){
+    if(reference){
+      counts={References:1}
+      const item={url:reference,label:site,credit:'Personal site'}
+      items=[item].filter(i=>(i.label+' '+i.url).toLowerCase().includes(query.value.toLowerCase().trim()))
+      total=items.length
+    }else if(kind!==personal||!counts){
       const params=new URLSearchParams({site,kind,page,q:kind===personal?'':query.value})
       const response=await fetch('/api/library?'+params,{signal:controller.signal})
       if(!response.ok)throw Error(response.status)
@@ -149,7 +154,8 @@ async function load(){
   }
 }
 
-export function openLibrary(name,category='References',term=''){
+export function openLibrary(name,category='References',term='',source=null){
+  reference=source
   site=name;kind=category;page=1;counts=null
   $('#libraryTitle').textContent=name
   categories.replaceChildren()

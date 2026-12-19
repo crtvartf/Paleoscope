@@ -143,7 +143,7 @@ export async function card(s,showPlace){
     if(index===2&&!loaded){
       loaded=true
       const host=$('#artifacts')
-      scans(s,host,signal,showPlace).catch(()=>{
+      if(!s.local)scans(s,host,signal,showPlace).catch(()=>{
         if(!signal.aborted){host.textContent='Could not load scans.';loaded=false}
       })
     }
@@ -171,7 +171,7 @@ export async function card(s,showPlace){
   for(const item of s.evidence){
     if(!records.some(e=>e.place&&e.url===item.url&&item.keys.every(k=>e.keys.includes(k))))records.push(item)
   }
-  const finds=new Set(['tool','bead','point','ceramic','jewel','pigment','statue','remains','midden','waste','track','layers','painting','petro','relief'])
+  const finds=new Set(['tool','bead','point','ceramic','jewel','pigment','statue','remains','midden','track','layers','painting','petro','relief'])
   if(!s.places){
     const structures=records.filter(e=>e.keys.some(k=>!['carbon','submerged','sky','outcrop'].includes(k)&&!finds.has(k)))
     if(!structures.length)monuments.textContent='No individual monuments catalogued here yet.'
@@ -183,6 +183,7 @@ export async function card(s,showPlace){
     host.innerHTML='<small>Recorded observations</small>'
     observations(host,found,s.name)
   }else host.textContent='No individual finds listed yet.'
+  if(s.local)return
   try{
     const response=await fetch('/api/library?'+new URLSearchParams({site:s.name,kind:'Images'}),{signal})
     if(!response.ok)return

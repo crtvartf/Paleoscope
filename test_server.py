@@ -30,6 +30,7 @@ class Preview(unittest.TestCase):
         self.assertEqual(page.getheader('Referrer-Policy'),'no-referrer')
         self.assertIn("frame-ancestors 'none'",page.getheader('Content-Security-Policy',''))
         self.assertEqual(self.request('/assets/').status,404)
+        self.assertEqual(self.request('/.env').status,404)
         self.assertEqual(self.request('/assets/relief.jpg','HEAD').status,200)
 
     def test_host(self):

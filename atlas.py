@@ -4,6 +4,8 @@ from urllib.parse import urlsplit, parse_qs, quote
 import csv
 import json
 import sqlite3
+import re
+import unicodedata
 from pathlib import Path
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 
@@ -38,8 +40,53 @@ LEGACY = {'Göbekli Tepe': {'finds': 'T-shaped pillars, Animal reliefs, Flint to
                              'form': 'Chambered tomb'}}
 
 
-def database(path=DB):
-    db = sqlite3.connect(path)
+def folded(text):
+    text=unicodedata.normalize('NFKD',text.casefold().replace('ı','i'))
+    return ' '.join(re.findall(r'[^\W_]+',''.join(c for c in text if not unicodedata.combining(c))))
+
+
+OTHER_SITES={'Boncuklu Höyük':'tarla','Hacılar Höyük':'buyuk'}
+
+
+def site_pattern(site):
+    name=re.sub(r' (hoyuk|tepesi|cave)$','',folded(site))
+    # These are neighbouring or similarly named settlements, not spelling variants.
+    exclude=r'(?! '+OTHER_SITES[site]+r'\b)' if site in OTHER_SITES else ''
+    return re.compile(r'\b'+r'\s*'.join(map(re.escape,name.split()))+r'\b'+exclude)
+
+
+def ambiguous_site(site,body,excerpt):
+    if site not in OTHER_SITES:
+        return False
+    # In a comparison passage, only a quotation naming the right settlement can resolve it.
+    other=folded(site).split()[0]+' '+OTHER_SITES[site]
+    return other in folded(body) and not site_pattern(site).search(folded(excerpt or ''))
+
+
+def open_queue(path):
+    db=sqlite3.connect(path,timeout=12)
+    db.create_function("ambiguous_site",3,ambiguous_site,deterministic=True)
+    # One policy for CLI review and publication, recomputed from the stored evidence.
+    db.execute("""create temp view screened_claims as
+        select c.*, case
+            when s.site_judge is null or c.judge is null or s.site_score is null or
+                 c.support is null or c.conflict is null or c.attribution is null or c.grounding is null
+                 then 'unchecked'
+            when s.site_score < 0.85 or c.attribution < 0.85 or ambiguous_site(s.site,s.body,c.quote)
+                 then 'wrong_or_uncertain_site'
+            when c.conflict > 0.10 then 'conflict'
+            when c.support < 0.85 then 'unsupported'
+            when c.grounding < 0.80 then 'weak_evidence'
+            when c.origin='worker' and (length(trim(coalesce(c.quote,'')))=0 or instr(s.body,c.quote)=0)
+                 then 'missing_quote'
+            when c.category='hypothesis' and length(trim(c.test))=0 then 'untestable'
+            else 'eligible'
+        end screen from claims c join research_sources s on s.id=c.source_id""")
+    return db
+
+
+def database(path=DB,*,seed=True):
+    db=open_queue(path)
     db.executescript('''
         CREATE TABLE IF NOT EXISTS sites (
             name TEXT PRIMARY KEY, country TEXT, lat REAL, lon REAL, age INTEGER,
@@ -72,10 +119,25 @@ def database(path=DB):
     ''')
     with db:
         # Upgrade existing catalogues without replacing local descriptions or bookmarks.
+        # Old two-score decisions lack the site and evidence checks. Keep their history
+        # but require a new check before exposing the claim in the library.
+        upgrades={
+            'research_sources':dict(kind="text not null default 'excerpt'",credit="text not null default ''",
+                                    locator="text not null default ''",weight="text not null default 'unrated'",
+                                    site_score='real',site_judge='text'),
+            'claims':dict(category="text not null default 'observation'",test="text not null default ''",
+                          attribution='real',grounding='real')
+        }
+        for table,fields in upgrades.items():
+            existing={row[1] for row in db.execute(f'pragma table_info({table})')}
+            for field,definition in fields.items():
+                if field not in existing:
+                    db.execute(f'alter table {table} add column {field} {definition}')
         columns = {row[1] for row in db.execute('pragma table_info(sites)')}
         for field in ('scope', 'form'):
             if field not in columns:
                 db.execute(f'alter table sites add column {field} text')
+        if not seed:return db
         with (BASE / 'data/sites.psv').open(encoding='utf-8') as src:
             for row in csv.DictReader(src, delimiter='|'):
                 row['age'] = int(row['age']) if row['age'] else None
@@ -138,11 +200,18 @@ def index_library(db):
         for row in csv.DictReader(src,delimiter='|'):
             add(row['site'],row['kind'],row['label'],row['url'],row['credit'],row['preview'])
     # Only human-approved summaries enter the public index. Keep full texts and scores local.
-    for site,url,title,claims in db.execute('''
-            select site,url,min(title),group_concat(claim,' · ') from research_sources s
-            join claims c on c.source_id=s.id where c.status='approved' and c.origin='worker'
-            group by site,url'''):
-        add(site,'Research',claims,url,title)
+    approved={}
+    for site,url,title,kind,credit,locator,claim,category in db.execute("""
+            select site,url,title,kind,credit,locator,claim,category from research_sources s
+            join screened_claims c on c.source_id=s.id where c.status='approved' and c.origin='worker'
+            and c.screen='eligible' order by s.id,c.id"""):
+        credits,claims=approved.setdefault((site,url),({},[]))
+        credits[' · '.join(filter(None,(title,kind,credit)))]=None
+        if category=='hypothesis':
+            claim='Hypothesis — '+claim
+        claims.append(f'{claim} ({locator})' if locator else claim)
+    for (site,url),(credits,claims) in approved.items():
+        add(site,'Research',' · '.join(claims),url,' / '.join(credits))
     for file in ('references.psv','private.psv'):
         path=BASE/'data'/file
         if path.exists():
@@ -301,12 +370,45 @@ class Handler(SimpleHTTPRequestHandler):
                        and instr(lower(label||' '||credit||' '||url||' '||notes),lower(?))''',(query,))]
             else:
                 payload=dict(sites=catalogue(db))
+        self.send_json(payload)
+
+    def send_json(self,payload,status=200):
         data=json.dumps(payload,separators=(',',':')).encode()
-        self.send_response(200)
+        self.send_response(status)
         self.send_header('Content-Type','application/json')
         self.send_header('Content-Length',str(len(data)))
         self.end_headers()
         self.wfile.write(data)
+
+    def do_POST(self):
+        if self.path!='/api/research':
+            return self.send_error(404)
+        if (self.headers.get('Origin')!='http://'+self.headers['Host'] or
+                self.headers.get('X-Paleoscope')!='research' or
+                self.headers.get_content_type()!='application/json' or
+                self.headers.get('Transfer-Encoding')):
+            return self.send_error(403)
+        from workspace import workspace
+        try:
+            size=int(self.headers.get('Content-Length',0))
+            if not 0<size<=4096:return self.send_error(413)
+            data=json.loads(self.rfile.read(size))
+            if not isinstance(data,dict):raise ValueError('Expected an object')
+            action=data.get('action')
+            if action=='status':payload=workspace.state()
+            elif action=='area':payload=workspace.area(data.get('lat'),data.get('lon'),data.get('radius'))
+            elif action=='preview':payload=workspace.preview(data.get('targets'),data.get('topic'),data.get('depth'))
+            elif action=='run':payload=workspace.start(data.get('id'))
+            elif action=='cancel':payload=workspace.cancel(data.get('id'))
+            else:raise ValueError('Unknown research action')
+        except (json.JSONDecodeError,UnicodeError):
+            return self.send_json(dict(error='Invalid JSON'),400)
+        except ValueError as exc:
+            return self.send_json(dict(error=str(exc)),400)
+        except (sqlite3.Error,OSError):
+            return self.send_json(dict(error='Local research storage is unavailable'),503)
+        self.send_json(payload)
+
 
 if __name__ == '__main__':
     database().close()

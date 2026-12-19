@@ -20,10 +20,10 @@ def check(browser, gpu):
     print("Canvas widths", width, moving, page.locator("#earth").evaluate("el => el.width"))
     assert moving == width == page.locator("#earth").evaluate("el => el.width")
     assert not page.locator('#carbon,#scope,#key').count()
-    assert page.inner_text("#counts") == "46 sites"
+    assert page.inner_text("#counts") == "66 sites"
     page.click('#featurePicker')
     page.select_option('#form','*')
-    assert page.locator('.pin:not(.cluster)').count()==17
+    assert page.locator('.pin:not(.cluster)').count()==18
     page.select_option('#form','Dolmen')
     page.click('#doneFeatures')
     assert page.locator('.pin:not(.cluster)').count()==2
@@ -31,7 +31,7 @@ def check(browser, gpu):
     assert 'Menga' in page.inner_text('#results')
     assert 'Poulnabrone' in page.inner_text('#results')
     page.click('#brand')
-    assert page.locator('.pin:not(.cluster)').count()==46
+    assert page.locator('.pin:not(.cluster)').count()==66
     def wait_for_home():
         wait_until(page,"""() => document.querySelector('#position').textContent.includes('36.00°N  23.00°E  ·  1.0×')""")
     wait_for_home()

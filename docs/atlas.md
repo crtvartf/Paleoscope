@@ -21,6 +21,14 @@ Select a site to open four tabs. The date opens dating evidence and **Sources & 
 
 Run `python3 check_panels.py` against the preview for desktop and mobile checks.
 
+## Personal sites
+
+Choose **+ Add site** in the header. Zoom and pan, then select a point, or choose **Enter coordinates** for a latitude and longitude in decimal degrees. Check the suggested country, especially near borders and underwater. Escape cancels placement.
+
+Give the site a distinct name, an area, an observation and an HTTPS citation. Add an approximate age in years ago if available. An empty age produces an undated lead, hidden when **Hide younger sites** is on. A selected feature receives the citation. Add more features from the site card. Saving shows the record and clears filters that could hide it.
+
+Use **Features → Personal sites** to isolate local entries. **Overview → Edit site** lets you reposition or remove a site. Its name stays fixed because notes, links and proposals use it as their identifier. Removing a site keeps those separate records. Clearing browser storage removes personal sites. They do not enter the SQLite catalogue, the CLI research queue or a shared map.
+
 ## Geography and terrain
 
 At close zoom the globe redraws a local section of the Natural Earth outlines and reuses it while panning. This improves edge resolution without changing the underlying geography.

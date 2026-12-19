@@ -1,6 +1,6 @@
 # Paleoscope
 
-Explore megalithic and prehistoric sites on a globe that follows the last 24,000 years of changing coastlines and ice cover. The first catalogue contains **46 sites** and **323 radiocarbon measurements**. Each site connects observations with their sources, competing dates and places you can explore in detail.
+Explore megalithic and prehistoric sites on a globe that follows the last 24,000 years of changing coastlines and ice cover. The catalogue contains **66 sites** and **977 radiocarbon measurements**. Each site connects observations with their sources, competing dates and places you can explore in detail.
 
 ![Paleoscope at 21,000 years before present, showing northern European ice cover, exposed continental shelves and Mediterranean sites](docs/screenshots/ice-age.png)
 
@@ -18,7 +18,7 @@ Open [127.0.0.1:8765](http://127.0.0.1:8765) and stop the server with Ctrl+C. Th
 
 Satellite imagery, close-up elevation tiles and some photo previews use external services. Install Pillow if you add local images. Keep the server on loopback and read [Security and privacy](SECURITY.md) before importing private material.
 
-## Three ways to explore
+## Explore the atlas
 
 **Follow a vanished coastline.** Move the timeline to 21,000 years ago and look between Britain and continental Europe. Scrub toward today to see the North Sea return. The map uses modern depths and a global sea-level curve. Local shorelines can differ substantially.
 
@@ -30,6 +30,12 @@ Satellite imagery, close-up elevation tiles and some photo previews use external
 
 ![The feature picker with colored glyphs for objects, human activity and water, and two features selected](docs/screenshots/glyphs.png)
 
+**Add a personal site.** Choose **+ Add site**, pick a point or enter coordinates, and record an observation and HTTPS citation. Dates and features are optional. [Personal sites](docs/atlas.md#personal-sites) stay in the current browser.
+
+**Explore Türkiye.** Search for `Turkey` or `Türkiye` to see 28 sites, including the [20 researched additions](docs/turkiye-research.md#site-by-site-review). Select a glyph to read the cited observation.
+
+**Delegate research.** Open **AI** for a selected site or a map area. Preview sources before starting paid research. Set `VENICE_API_KEY` and `OPENROUTER_API_KEY` in a private `.env` in this directory. DeepSeek on Venice proposes observations and testable hypotheses. Gemini Decision 2 on OpenRouter checks the site and evidence before human review. The [research guide](docs/research.md) covers free previews, passage-level review, credits and short video analysis.
+
 ## Guides
 
 | Guide | What it covers |
@@ -37,6 +43,7 @@ Satellite imagery, close-up elevation tiles and some photo previews use external
 | [Using the atlas](docs/atlas.md) | Map controls, countries, date ranges, disputed proposals and landscape uncertainty |
 | [Catalogue and map assets](docs/data.md) | Seed records, data provenance, credits and optional rebuilds |
 | [Research and sources](docs/research.md) | Paper discovery, Venice and OpenRouter, claim review, source libraries and video references |
+| [Türkiye research comparison](docs/turkiye-research.md) | 20 new sites, source-by-source comparisons, costs and failures of the live research agent |
 | [Roadmap](ROADMAP.md) · [Hosting proposal](HOSTING.md) | Planned layers and options for sharing collections |
 
 ## Verification

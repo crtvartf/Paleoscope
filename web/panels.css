@@ -125,3 +125,25 @@
  #guide{gap:7px;padding:12px}
  #detail,#results{top:auto;bottom:12px;left:12px;right:12px;width:auto;max-height:65dvh}
 }
+
+#addSite{border:1px solid #8ddfde55;color:var(--hot);gap:4px;white-space:nowrap;margin-left:6px}
+#addSite i{display:flex}
+#addSite:is(:hover,[aria-pressed=true]){background:#80ddd316}
+#placement{display:flex;align-items:center;gap:14px;position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:6;padding:10px 14px;font-size:13px;width:max-content;max-width:96vw}
+#placement button,#pickPoint,#editSite{color:var(--hot)}
+#cancelPlacement{font-size:21px;width:26px}
+.placing #earth{cursor:crosshair}
+.placing #pins *{pointer-events:none}
+main.placing :is(#layers,#results,#detail,#time,#mapBar,#sample){display:none}
+#siteForm .sitePair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#siteForm .sitePair label{margin:0}
+#siteForm textarea{color:inherit;font:inherit;resize:vertical}
+#siteForm output{display:block;color:#ffbb98;margin:10px 0}
+#siteForm [type=submit]{margin-left:auto;background:var(--hot);color:#16302f;padding:10px 20px;font-weight:600;border-radius:7px}
+#siteForm input[readonly]{color:var(--dim)}
+#removeSite{color:#ffb49b}
+#pickPoint{margin:8px 0 15px;font-size:12px}
+@media(max-width:1000px){nav button{padding-inline:6px;white-space:nowrap}#addSite{margin-left:0}}
+@media(max-width:820px) and (min-width:741px){header{gap:9px;padding-inline:10px}#brand{letter-spacing:.18em}#searchBox{min-width:88px}}
+@media(max-width:740px){#placement{gap:9px;font-size:12px}#siteEditor{padding:18px}}
+@media(max-width:370px){nav button{font-size:12px;padding-inline:4px}#addSite i{display:none}}

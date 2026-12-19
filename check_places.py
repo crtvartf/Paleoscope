@@ -64,18 +64,19 @@ with sync_playwright() as pw:
         p.get_by_role('button',name='Restore',exact=True).first.click()
         assert p.is_visible('#detail [aria-label=Ceramics]')
         p.evaluate('''localStorage.setItem("paleoscope.finds.v1",JSON.stringify({
-          "Göbekli Tepe":[{key:"midden",note:"Legacy draft",url:""}]}))''')
+          "Göbekli Tepe":[{key:"waste",note:"Legacy draft",url:""}]}))''')
         p.reload()
         p.wait_for_selector('.pin:visible')
         p.fill('#query','Göbekli Tepe')
         p.click('.row')
-        assert not p.is_visible('#detail [aria-label="Midden (refuse heap)"]')
+        assert not p.is_visible('#detail [data-find=midden]')
         p.click('#addFind')
         p.click('#myFinds button')
+        assert p.input_value('#findType')=='midden'
         assert p.input_value('#findNote')=='Legacy draft'
         p.fill('#findSource','https://example.org/repaired')
         p.click('#findForm button[type=submit]')
-        assert p.is_visible('#detail [aria-label="Midden (refuse heap)"]')
+        assert p.is_visible('#detail [data-find=midden]')
         p.fill('#query','Osiris Shaft')
         p.click('.row')
         assert p.inner_text('#detail h2')=='Giza'

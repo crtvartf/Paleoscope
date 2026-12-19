@@ -2,9 +2,28 @@
 
 [Back to Paleoscope](../README.md)
 
+## Local credentials
+
+Run commands from the Paleoscope checkout. Open the private `.env` beside `research.py` in a text editor. If setting up a new clone, create that file with owner-only permissions (`umask 077` before creating it, or `chmod 600 .env` on Unix). Fill in the two lines below. Never paste keys into a site, source, prompt or issue.
+
+```dotenv
+VENICE_API_KEY=
+OPENROUTER_API_KEY=
+```
+
+The default pipeline needs both keys. [Venice](https://docs.venice.ai/guides/getting-started/generating-api-key) handles research and [OpenRouter](https://openrouter.ai/docs/api/reference/authentication) handles verification. The separate video workflow uses only OpenRouter. Shell variables override the file, including an explicitly empty variable. Use one literal value per line, optionally quoted. No shell evaluation, expansion or inline comments. The CLI reads credentials on demand. No restart is required.
+
+## Research on the map
+
+Open **AI** with a catalogue site selected, or choose **Area** and pick a centre and radius. Catalogue records and approximate leads appear separately. Choose up to five places. Area lookup is local. For a fresh installation, build the optional lead index from a local p3k14c CSV or regional subset with `python3 lead_index.py path/to/samples.csv`. The index groups named locations with samples at least 4,000 uncalibrated radiocarbon years old. Verify aliases, coordinates and sample context before creating a site.
+
+**Preview sources** searches OpenAlex by name and ranks abstracts for the chosen topic. **Run research** uses at most three previewed sources per place and two model requests per source. Up to three places run concurrently. Completed checks are reused. The worker can stop early when findings cover the chosen topic. Cancellation allows in-flight requests to finish.
+
+Only screened claims appear for review. Review catalogue claims with the CLI. Lead queues and the last completed report stay under `local/ai/`. An observation from a lead can prefill a personal site for review. Research never publishes a site automatically.
+
 ## Research queue
 
-Run `python3 research.py` from this checkout. The queue lives in the local SQLite database. Each source belongs to one existing site. Stage a public abstract or supply a plain-text passage with its public citation. A search sends the query to [Europe PMC](https://www.ebi.ac.uk/europepmc/webservices/rest/). It returns up to ten results per request, three by default. Some records lack an abstract and some matches are incidental. Inspect the returned IDs before extraction.
+Start with a catalogue site. Personal sites and notebook entries stay in the browser and are outside the CLI queue. By default, search sends the query and search parameters to [Europe PMC](https://www.ebi.ac.uk/europepmc/webservices/rest/). It requests three records by default, up to ten. Records without abstracts are skipped. Inspect the results for incidental mentions.
 
 ```sh
 python3 research.py search "Göbekli Tepe" --query '"Gobekli Tepe" AND skull' --limit 2
@@ -12,20 +31,71 @@ python3 research.py list
 python3 research.py show 2
 ```
 
-For articles or timestamped transcripts use `python3 research.py add SITE HTTPS_URL TITLE FILE`. Supply up to 32,000 characters per passage. Identical site, URL and text reuse an ID. Only use material you can share with the selected providers. Notebook data stays in the browser.
-
-Use the actual source IDs from your queue in place of 2. Set API keys in the shell. Commands can incur provider charges. Running search, add, list, show, approve or reject makes no model calls.
+For archaeological material, try [OpenAlex](https://openalex.org/) with a geographic or period qualifier for ambiguous names.
 
 ```sh
-python3 research.py extract 2 --provider venice
+python3 research.py search Troy --index openalex --query "Troy Anatolia Bronze Age" --limit 2
+```
+
+This sends a search to OpenAlex and ranks up to 20 abstracts locally. It checks spelling variants, archaeological terms and repeated sources. It can miss aliases, non-English terms and records with incomplete metadata. The quoted text comes from reconstructed abstract positions. Verify it against the original publication before approval. See [the Türkiye comparison](turkiye-research.md) for what worked and where the models failed.
+
+Replace the example IDs with the IDs printed by your search or import. The local queue stores passages and claims in SQLite. To preview paid work, select the exact passages to process.
+
+```sh
+python3 research.py run 1 2
+```
+
+The preview shows models, input characters and the maximum number of model requests. It sends nothing. To extract and check those passages, repeat with `--send`. The defaults are [DeepSeek V4.1 Flash Uncensored on Venice](https://venice.ai/models/deepseek-v4-1-flash-uncensored) for research and [Gemini Decision 2 on OpenRouter](https://openrouter.ai/google/gemini-decision-2) for verification. The optional `--provider openrouter` switches extraction to Gemini 3.5 Flash Lite. The batch command also accepts explicit model overrides with `--model` and `--judge`.
+
+```sh
+python3 research.py run 1 2 --send
+python3 research.py show 1 2
+```
+
+Each new passage can trigger one extraction and one check. Both models receive the passage, source type, site name, country, coordinates and known monument names. The researcher also receives the locator. The verifier sees the proposed claims, quotes and tests. Successful extractions are committed before checking, so a failed check can resume without repeating the extraction. Character counts exclude prompts and generated claims. Providers may bill for both input and output. Numeric usage and cost fields, when returned, go to stderr. Check provider billing for actual spend. Missing figures do not mean zero cost.
+
+## Source handling
+
+Use a public HTTPS citation and a local UTF-8 text file. This command stages the text without fetching the URL or sending it to a model.
+
+```sh
+python3 research.py add Giza https://example.org/report "Field report" local/report.txt \
+  --kind report --credit "Survey team, 2025" --locator "Section 4, pp. 36–40" --weight direct --split
+```
+
+- **Type** can be `report`, `catalogue`, `article`, `abstract`, `transcript`, `field-notes` or the default `excerpt`. Attribute narration to the speaker and distinguish it from what the footage shows.
+- **Length** is limited to 32,000 characters per passage. `--split` accepts up to 320,000 characters and prefers paragraph, line and word boundaries. Review the character ranges before sending. If an argument spans a boundary, stage a self-contained passage that includes its qualifications.
+- **Credit and locator** identify authors, institutions, publication dates, pages or timestamps. These fields become visible alongside approved claims. Include only public attribution. Europe PMC records carry available authors, journal and year.
+- **Weight** sorts the review list. Use `direct` for a first-hand record of the specific observation, `context` for interpretation, `lead` for material needing corroboration and `unrated` when undecided. Abstracts start as leads. Weight never changes model scores or approves a claim.
+- **Independence** needs human review. Two excerpts from one report, or videos quoting that report, still share one underlying source. Identical site, URL and text reuse the original record and its metadata. Approved passages with the same site and URL share a library entry.
+
+## Separate extraction, checking and approval
+
+The individual `extract` and `check` commands below can incur charges immediately. Use them for a single step or a catalogue audit. Search, add, list, show, approve and reject make no model calls.
+
+```sh
+python3 research.py extract 2
 python3 research.py check 2 --audit
 python3 research.py show 2
 ```
 
-- **Extract** sends the selected passage and site name to [Venice](https://docs.venice.ai/models/gemini-3-5-flash-lite) with `VENICE_API_KEY` or [OpenRouter](https://openrouter.ai/google/gemini-3.5-flash-lite) with `OPENROUTER_API_KEY` (default). Both default to Gemini 3.5 Flash Lite. Override with a provider-specific `--model` supporting structured output. Each source gets one extraction with up to eight claims. All quotes must occur verbatim in the input. A successful empty extraction is recorded too.
-- **Check** sends the passage and pending claims to [OpenRouter Decisions](https://openrouter.ai/docs/guides/features/decisions) using `OPENROUTER_API_KEY` and [Gemini Decision 2](https://openrouter.ai/google/gemini-decision-2/) by default. Use `--model typesafe/jev-1.14` for Jev. `--audit` adds existing site feature observations, monument summaries and dating evidence, and works without extraction. Both commands accept multiple source IDs. Completed work is skipped on reruns.
-- **Review** compares the passage, claim, quote and two independent scores from 0 to 1. Support asks whether the passage backs the whole claim. Conflict asks whether it directly contradicts it. Both can be low when evidence is missing. Scores measure what this passage says. They cannot establish its accuracy, source independence or archaeological consensus.
-- Use `python3 research.py approve CLAIM_ID` after inspecting the evidence, or `python3 research.py reject CLAIM_ID` to discard or retract a claim. Only a scored, explicitly approved extraction appears under **Sources & media → Research**. Reopen the library to see changes. Multiple claims from one URL share an entry. Raw passages, scores and audit results stay local. The workflow leaves dates, glyphs and site descriptions unchanged.
+**Research.** DeepSeek starts with observations and can propose a hypothesis when the passage warrants one. It must give a specific test that could distinguish the explanation from an alternative. It must separate sample dates from construction, and consider reuse, repair and other explanations. The prompt asks for up to three claims with verbatim excerpts. A failed quotation is discarded individually. If none survive, extraction stops for review or retry. The researcher can return zero claims.
+
+**Verification.** [OpenRouter Decisions](https://openrouter.ai/docs/guides/features/decisions) checks whether the passage discusses the target, even with no claims. Run `python3 research.py check 2` before extraction for a source-only check. Adding `--audit` also compares existing catalogue features, monuments and dating evidence against the passage. Audit results cannot be published. Both commands accept multiple IDs and skip completed work.
+
+**Review.** Inspect `site_score` and each claim’s `screen` in `show`. A paper on Giza and Saqqara can pass the passage check while a Saqqara find attributed to Giza fails the claim check. These thresholds are provisional screening rules. A high score cannot establish the truth of a source or independence from other reports.
+
+| Check | Question | Required score |
+| --- | --- | --- |
+| Site | Does the passage substantively discuss the site or one of its monuments? | ≥ 0.85 |
+| Attribution | Does this particular claim belong to that site? | ≥ 0.85 |
+| Support | Does the passage support the full claim, including its qualifications? | ≥ 0.85 |
+| Conflict | Does the passage contradict the claim? | ≤ 0.10 |
+| Grounding | Is there concrete evidence and, for a hypothesis, a meaningful way to test it? | ≥ 0.80 |
+
+A missing, invalid or refused answer leaves the check incomplete. Retry the same batch to resume. Older two-score approvals need a new check and fresh human review.
+
+Use `python3 research.py approve CLAIM_ID` after inspecting an `eligible` claim, or `python3 research.py reject CLAIM_ID` to discard or retract one. Only eligible, explicitly approved summaries and their citations appear under **Sources & media → Research**. Hypotheses carry a visible label. The atlas omits raw passages, quotes, proposed tests, scores and audit results. Reopen the library to see changes. Dates, glyphs and site descriptions stay unchanged.
 
 See the [roadmap](../ROADMAP.md) for planned layers.
 
@@ -43,6 +113,21 @@ Giza|Plans|North elevation|https://example.org/my-plan
 ```
 
 Use the exact site name and one of **References**, **Chronology**, **Images**, **Videos**, **3D scans**, **Features**, **Monuments** or **Plans**. Restart the preview after editing. External links open at their origin. Adding a link to `private.psv` does not download the file. The local API exposes these links to everyone who can reach the instance. Keep credentials and signed URLs out of this file. The read-only `/api/library` endpoint serves 12 records per page. See [hosting options and costs](../HOSTING.md) for the public and managed service proposal.
+
+## Short video analysis
+
+For footage you can share, select a short interval from a local MP4, MOV, WebM or MKV file. The public URL supplies attribution. It is not a download instruction. Use the existing YouTube workflow below for public-video frames and captions.
+
+```sh
+../.tools/venv/bin/python research.py video Giza https://example.org/footage "Temple walkthrough" \
+  local/visit.mp4 --credit "Camera operator, 2025" --start 120 --seconds 20
+```
+
+The default preview prepares a temporary, silent MP4 at one frame per second, up to 640 pixels per side. It reports the actual duration and bytes without uploading. Choose 1–60 seconds. Use system FFmpeg or Python with `imageio-ffmpeg` as in the Home virtual environment.
+
+Repeat with `--send` to submit that one clip and the site name to [Gemma 4 26B A4B](https://openrouter.ai/google/gemma-4-26b-a4b-it) through [OpenRouter video input](https://openrouter.ai/docs/guides/overview/multimodal/videos). An override via `--model` must support video. Providers and prices can change. Each send is a new request. Redirect stdout to a private file, for example `> local/clip-notes.json`, to retain the result.
+
+The JSON contains unverified visual leads with approximate seconds from the original file. Check these against the footage. The model can mistake reconstructions for site footage or miss brief details between samples. No audio, source URL or author credits are included in the model prompt. The CLI publishes nothing from this step. Keep transcript claims and their verbatim quotations separate.
 
 ## Video references
 

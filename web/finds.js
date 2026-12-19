@@ -15,11 +15,13 @@ for(const key of Object.keys(names).sort((a,b)=>names[a].localeCompare(names[b])
 dialog.querySelector('.close').onclick=()=>dialog.close()
 
 const id=s=>s.site?s.site+'/'+s.name:s.name
-const active=f=>!f.retracted&&names[f.key]&&citation(f.url)
+// Group old waste observations with middens without rewriting saved records.
+const featureKey=f=>f.key==='waste'?'midden':f.key
+const active=f=>!f.retracted&&names[featureKey(f)]&&citation(f.url)
 
 export function applyFinds(s){
   const personal=(saved[id(s)]||[]).filter(active)
-  s.ownTags=[...new Set([...tags(s),...personal.map(f=>f.key)])]
+  s.ownTags=[...new Set([...tags(s),...personal.map(featureKey)])]
   s.findText=[...s.ownTags.map(k=>names[k]),...personal.map(f=>f.note)].join(' ')
   s.filterTags=new Set(s.ownTags)
   for(const place of s.places||[]){
@@ -32,7 +34,7 @@ export function applyFinds(s){
 
 export function symbols(s){
   const personal=[s,...s.places||[]].flatMap(place=>saved[id(place)]||[]).filter(active)
-  return s.tags.map(k=>`<button data-find="${k}" aria-haspopup="dialog" aria-label="${names[k]}" class="${personal.some(f=>f.key===k)?'personal':''}">${glyph(k)}<span role="tooltip">${names[k]}</span></button>`).join('')
+  return s.tags.map(k=>`<button data-find="${k}" aria-haspopup="dialog" aria-label="${names[k]}" class="${personal.some(f=>featureKey(f)===k)?'personal':''}">${glyph(k)}<span role="tooltip">${names[k]}</span></button>`).join('')
 }
 
 function card(host,label,text,url){
@@ -67,7 +69,7 @@ export function compareSources(sites,keys){
       if(features.length)card(host,features.join(' · '),e.note,citation(e.url))
     }
     for(const f of saved[id(s)]||[]){
-      if(active(f)&&keys.has(f.key))card(host,names[f.key]+' · My proposal',f.note,citation(f.url))
+      if(active(f)&&keys.has(featureKey(f)))card(host,names[featureKey(f)]+' · My proposal',f.note,citation(f.url))
     }
   }
   comparison.showModal()
@@ -115,20 +117,24 @@ export function editFinds(s,changed,key=''){
         }
       }
       if(place!==s)for(const f of saved[id(place)]||[]){
-        if(active(f)&&f.key===k)card(mine,place.name+' · My proposal · unreviewed',f.note,citation(f.url))
+        if(active(f)&&featureKey(f)===k)card(mine,place.name+' · My proposal · unreviewed',f.note,citation(f.url))
       }
     }
     entries.forEach((f,i)=>{
-      if(k&&f.key!==k)return
+      if(k&&featureKey(f)!==k)return
       const url=citation(f.url)
+      if(f.key==='wedge'){
+        card(mine,'Wedge slots · Retired feature',f.note,url)
+        return
+      }
       const state=f.retracted?'Retracted':url?'My proposal · unreviewed':'Draft · needs a source'
-      const row=card(mine,(k?'':names[f.key]+' · ')+state,f.note,url)
+      const row=card(mine,(k?'':names[featureKey(f)]+' · ')+state,f.note,url)
       const action=document.createElement('button')
       action.type='button'
       if(!url){
         action.textContent='Attach source'
         action.onclick=()=>{
-          type.value=f.key;refresh();draft=i
+          type.value=featureKey(f);refresh();draft=i
           note.value=f.note;source.value='';source.focus()
           submit.textContent='Save with source'
         }
@@ -161,7 +167,7 @@ export function editFinds(s,changed,key=''){
     const duplicate=other=>citation(other)?.href===url?.href
     if(!url)source.setCustomValidity('Use an HTTPS link without embedded credentials.')
     else if(s.evidence.some(e=>e.keys.includes(k)&&duplicate(e.url))||
-            entries.some(f=>f.key===k&&duplicate(f.url)))
+            entries.some(f=>featureKey(f)===k&&duplicate(f.url)))
       source.setCustomValidity('Already cited for this feature. Restore it if retracted.')
     if(!source.reportValidity())return
     const list=[...entries]

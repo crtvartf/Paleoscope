@@ -20,6 +20,38 @@ function point(a,b){
   const u=(b-lon)*rad,v=a*rad,z=Math.cos(v)*Math.cos(u),y=Math.sin(v)
   return [cx+r*Math.cos(v)*Math.sin(u),cy-r*(y*cos-z*sin),z*cos+y*sin]
 }
+export function mapCenter(){
+  const [a,b]=location(w/2,h/2)||[focus,lon]
+  return [a,norm(b)]
+}
+let survey
+export function surveyArea(area){
+  survey=area
+  refresh()
+}
+function drawSurvey(){
+  const {lat,lon,radius}=survey
+  const d=radius/6371,a=lat*rad
+  ink.save()
+  ink.lineWidth=1.6
+  ink.strokeStyle='#98edeb'
+  ink.fillStyle='#85dfde22'
+  ink.beginPath()
+  let previous,complete=true
+  for(let i=0;i<=96;i++){
+    const bearing=i*Math.PI/48
+    const y=Math.asin(Math.sin(a)*Math.cos(d)+Math.cos(a)*Math.sin(d)*Math.cos(bearing))
+    const dx=Math.atan2(Math.sin(bearing)*Math.sin(d)*Math.cos(a),Math.cos(d)-Math.sin(a)*Math.sin(y))
+    const [x,t,z]=point(y/rad,lon+dx/rad)
+    if(z<=0){previous=undefined;complete=false;continue}
+    if(previous===undefined||Math.abs(x-previous)>w/2){ink.moveTo(x,t);if(i)complete=false}
+    else ink.lineTo(x,t)
+    previous=x
+  }
+  if(complete)ink.fill()
+  ink.setLineDash([6,4]);ink.stroke()
+  ink.restore()
+}
 function location(x,y){
   if(region.inRegion())return region.unproject(x,y)
   const u=(x-cx)/r,v=(cy-y)/r,z=Math.sqrt(1-u*u-v*v)
@@ -118,6 +150,7 @@ function draw(){
       if(z>.3&&x>name.length*9&&x<w-name.length*9)ink.fillText(name.split('').join('  '),x,y)
     }
   }
+  if(survey)drawSurvey()
   // Reserve space for map controls before choosing a side for each label.
   const top=earth.getBoundingClientRect().top
   const taken=['#layers','#tools','#time'].map(id=>{
@@ -362,7 +395,11 @@ earth.onpointerup=e=>{
   if(tap&&tap.pointerId===e.pointerId){
     const loc=location(e.offsetX,e.offsetY)
     const country=loc&&region.countryAt(loc)
-    if(country&&(e.shiftKey||!region.inRegion()||!region.selectedCountries.has(country.name))){
+    if(document.body.classList.contains('researchPicking')){
+      if(loc&&Math.abs(loc[0])<=90)earth.dispatchEvent(new CustomEvent('researchpoint',{detail:[loc[0],norm(loc[1])]}))
+    }else if(earth.closest('.placing')){
+      if(loc&&Math.abs(loc[0])<=90)earth.dispatchEvent(new CustomEvent('sitepoint',{detail:[loc[0],norm(loc[1])]}))
+    }else if(country&&(e.shiftKey||!region.inRegion()||!region.selectedCountries.has(country.name))){
       region.select(country.name,country,e.shiftKey)
     }
   }

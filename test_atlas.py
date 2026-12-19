@@ -95,3 +95,28 @@ class Atlas(unittest.TestCase):
             self.assertEqual((item['material'],item['age'],item['error']),('charcoal',4235,90))
             self.assertEqual(item['place'],khafre['name'])
             self.assertGreater(library_page(db,'Göbekli Tepe','Radiocarbon')['total'],12)
+
+    def test_turkiye_research_set(self):
+        with database(':memory:') as db:
+            sites={s['name']:s for s in catalogue(db) if s['country']=='Türkiye'}
+            for name in ('Aşıklı Höyük','Çayönü Tepesi','Nevalı Çori','Boncuklu Höyük','Boncuklu Tarla',
+                         'Körtik Tepe','Hallan Çemi','Karain Cave','Üçağızlı Cave','Hacılar Höyük',
+                         'Çukuriçi Höyük','Ulucak Höyük','Barcın Höyük','Aktopraklık Höyük','Arslantepe',
+                         'Kültepe','Alaca Höyük','Troy','Beycesultan','Yumuktepe'):
+                s=sites[name]
+                self.assertTrue(s['phases'] and s['evidence'],name)
+                self.assertTrue(35<s['lat']<43 and 25<s['lon']<45,name)
+                self.assertEqual(bool(s['form']),name=='Nevalı Çori')
+
+    def test_turkiye_evidence_and_dating(self):
+        with database(':memory:') as db:
+            sites={s['name']:s for s in catalogue(db)}
+            for name,expected in [('Aşıklı Höyük','house midden tool remains carbon'),
+                                  ('Nevalı Çori','tpillar painting submerged'),
+                                  ('Boncuklu Tarla','house jewel remains'),
+                                  ('Barcın Höyük','bead ceramic pigment'),
+                                  ('Alaca Höyük','relief remains'),
+                                  ('Karain Cave','layers remains cave')]:
+                keys={k for row in sites[name]['evidence'] for k in row['keys']}
+                self.assertTrue(set(expected.split())<=keys,(name,keys))
+            self.assertEqual(len([s for s in sites.values() if s['name']=='Troy']),1)

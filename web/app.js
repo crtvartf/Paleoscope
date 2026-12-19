@@ -1,3 +1,5 @@
+import {setupAI} from './ai.js'
+import {setupSites,editSite,cancelPlacement} from './sites.js'
 import {applyFinds,symbols,editFinds,compareSources} from "./finds.js"
 import {names,buildKey,glyph} from './glyphs.js'
 import {openLibrary} from './library.js'
@@ -7,6 +9,7 @@ import {focusSite,explorePlaces,selectedCountries,countryName,select} from './re
 import {init,update,move,setLabels} from './globe.js?v=2'
 const $=s=>document.querySelector(s)
 const icons={
+ ai:'M10 3c1 6 2 7 8 8-6 1-7 2-8 8-1-6-2-7-8-8 6-1 7-2 8-8ZM19 2v5m-2.5-2.5h5M19 16v5m-2.5-2.5h5',
  globe:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18',
  list:'M8 5h13M8 12h13M8 19h13M3 5h.2M3 12h.2M3 19h.2',
  bookmark:'M6 3h12v18l-6-4-6 4Z',search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0M15 15l6 6',
@@ -25,6 +28,7 @@ const form=$('#form'),status=$('#siteStatus')
 const saved=new Set(JSON.parse(localStorage.getItem('paleoscope.saved')||'[]'))
 const num=n=>n.toLocaleString('en-US')
 const fold=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('ı','i').replaceAll('turkiye','turkey').replace(/\s+tepe\b/g,'tepe')
+const escapeText=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 const close='<button class="close" aria-label="Close">'+icon('x')+'</button>'
 let nearby,matchAny=true
 const chosen=new Set()
@@ -92,8 +96,8 @@ function explore(s){
 function site(s,focus=true){
   if(innerWidth<=740)collapse(false)
   selected=s;results.hidden=true;detail.hidden=false
-  detail.innerHTML=`<div class="top siteHeading"><h2>${s.name}</h2><button class="save"></button>${close}</div>
-    <div class="siteMeta"><span>${s.country}${s.form?' · '+s.form:''}</span>
+  detail.innerHTML=`<div class="top siteHeading"><h2>${escapeText(s.name)}</h2><button class="save"></button>${close}</div>
+    <div class="siteMeta"><span>${escapeText(s.country)}${s.form?' · '+s.form:''}</span>
       <button id="match" class="meta" aria-haspopup="dialog" title="Dating evidence"></button></div>
     ${s.debated?'<small class="debated">Debated claim</small>':''}
     <div role="tablist" aria-label="Site details">
@@ -102,8 +106,9 @@ function site(s,focus=true){
     <div class="siteBody">
       <section id="sitePane0" role="tabpanel" aria-labelledby="siteTab0">
         <div class="siteGlyphs"></div><div id="photoStrip"></div>
-        <p>${s.summary}</p>
-        <div class="editorial"><small>Field perspective · Editorial</small><p class="note">${s.note}</p></div>
+        <p>${escapeText(s.summary)}</p>
+        ${s.local?'<div class="top"><small>Personal site</small><button id="editSite">Edit site</button></div>':
+          `<div class="editorial"><small>Field perspective · Editorial</small><p class="note">${s.note}</p></div>`}
       </section>
       <section id="sitePane1" role="tabpanel" aria-labelledby="siteTab1" hidden>
         <div id="monuments"></div>
@@ -121,7 +126,8 @@ function site(s,focus=true){
     </div>
     <button id="openLibrary" aria-haspopup="dialog">${icon('layers')} Sources & media ${icon('chevron')}</button>`
   if(s.places)$('#explorePlaces').onclick=()=>explore(s)
-  $('#openLibrary').onclick=()=>openLibrary(s.name)
+  if(s.local)$('#editSite').onclick=()=>editSite(s)
+  $('#openLibrary').onclick=()=>openLibrary(s.name,'References','',s.local?s.source:null)
   card(s,p=>placeCard(s,p))
   mountFinds(s)
   $('#match').textContent=matchLabel(s)
@@ -177,7 +183,7 @@ function render(){
   const eligible=sites.filter(s=>{
     s.match=match(s,age,!limit.checked)
     return s.match&&(!selectedCountries.size||selectedCountries.has(countryName(s.country)))&&
-      (status.value==='both'||status.value===(s.debated?'debated':'known'))&&
+      (status.value==='both'||status.value===(s.local?'local':s.debated?'debated':'known'))&&
       (!form.value||(form.value==='*'?!!s.form:s.form===form.value))&&
       (tab!=='saved'||saved.has(s.name))&&
       (term&&videoMatches.has(s.name)||fold([s.name,s.country,s.finds,s.findText,s.summary,s.form,s.form?"megaliths megalithic":"",evidenceText(s)].join(' ')).includes(term))
@@ -194,7 +200,7 @@ function render(){
   const outside=rows.filter(s=>s.match.outside).length
   results.innerHTML=`<div class="top"><h2>${nearby?'Nearby sites':tab==='saved'?'Saved':'Site index'} · ${rows.length}</h2>${close}</div>
   ${outside?'<small>'+outside+' outside the age filter or undated</small>':''}
-  ${rows.map(s=>`<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="${s.debated?'diamond':'dot'}"></b><span>${s.name}<em>${s.country} · ${s.form||s.finds.split(', ')[0]}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`).join('')||
+  ${rows.map(s=>`<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="${s.debated?'diamond':'dot'}"></b><span>${escapeText(s.name)}<em>${escapeText(s.country)} · ${s.form||s.finds.split(', ')[0]}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`).join('')||
   '<p>'+(tab==='saved'&&!saved.size?'Open a site and choose Save to keep it here.':'No matches. Check search, age and map layers.')+'</p>'}`
   $('#results .close').onclick=()=>switchTab(nearby?tab:'atlas')
   results.querySelectorAll('.row').forEach((el,i)=>{
@@ -329,12 +335,21 @@ query.oninput=()=>{
 query.onkeydown=e=>{if(e.key==='Enter'&&filtered.length){query.blur();site(filtered[0])}}
 window.onkeydown=e=>{
   if($('dialog[open]')||e.target.closest('.editor,.personalNote'))return
-  if(e.key==='Escape'){if(selected)switchTab(tab);else switchTab('atlas');query.blur()}
+  if(e.key==='Escape'){if(cancelPlacement())return;if(selected)switchTab(tab);else switchTab('atlas');query.blur()}
   if(e.key==='/'&&document.activeElement!==query){e.preventDefault();query.focus()}
 }
 try{
   const [data]=await Promise.all([fetch('/api/atlas').then(r=>r.json()),init()])
   sites=data.sites
+  setupAI(sites,()=>selected)
+  setupSites(sites,fold,s=>{
+    if(s)applyFinds(s)
+    $('#markers').checked=true
+    if(s&&selectedCountries.size&&!selectedCountries.has(countryName(s.country)))select('')
+    chosen.clear();matchAny=true;form.value='';status.value='both';limit.checked=false
+    switchTab('atlas')
+    if(s)site(s)
+  })
   for(const s of sites)applyFinds(s)
   buildKey()
   for(const name of [...new Set(sites.map(s=>s.form).filter(Boolean))].sort()){
