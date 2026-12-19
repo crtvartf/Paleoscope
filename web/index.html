@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Paleoscope · Megaliths and prehistory</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="panels.css"><link rel="icon" href="mark.svg?v=4"></head>
+<body>
+<header>
+<button id="brand"><img src="mark.svg?v=4" width="32" alt="">Paleoscope</button>
+<nav><button data-tab="atlas" class="active"><i data-icon="globe"></i>Atlas</button><button data-tab="index"><i data-icon="list"></i>Site index</button><button data-tab="saved"><i data-icon="bookmark"></i>Saved</button></nav>
+<label id="searchBox"><i data-icon="search"></i><input id="query" type="search" placeholder="Search sites, finds, evidence…" aria-label="Search sites, countries, finds" autocomplete="off"><kbd>/</kbd></label>
+<button id="about" aria-label="About and sources" title="About and sources"><i data-icon="info"></i></button>
+</header>
+<main>
+<div id="sky"></div>
+<canvas id="earth" aria-label="Interactive Earth. Drag to rotate and scroll to zoom, or use arrow and plus and minus keys." tabindex="0"></canvas>
+<canvas id="region" hidden></canvas>
+<canvas id="traces"></canvas>
+<div id="pins"></div><div id="sample" hidden></div>
+<section class="glass" id="layers">
+<div class="layerHead"><button id="fold" aria-expanded="true"><i data-icon="globe"></i>Explore <span id="total"><span id="counts" role="status"></span></span><i data-icon="chevron"></i></button>
+<button id="clearGlyph" title="Clear features" aria-label="Clear features" hidden></button></div>
+<div id="options">
+<details name="panel" id="countries">
+<summary><i data-icon="globe"></i>Countries <span id="regionName">World</span><i data-icon="chevron"></i></summary>
+<div id="selectedCountries"></div>
+<input id="countrySearch" type="search" placeholder="Find a country…" aria-label="Find a country">
+<div id="country" role="group" aria-label="Countries"></div>
+<div class="commands"><button id="fitSelection">Fit selection</button><button id="back">Clear countries</button></div>
+</details>
+<button id="featurePicker" aria-haspopup="dialog"><i data-icon="tag"></i>Features<span id="featureTotal"></span><i data-icon="chevron"></i></button>
+<details name="panel" id="display">
+<summary><i data-icon="layers"></i>Layers <span id="layerState"></span><i data-icon="chevron"></i></summary>
+<div class="bases">
+<label><input name="base" id="relief" type="radio"><svg viewBox="0 0 100 48" aria-hidden="true"><path fill="#626f68" d="M0 0H100V48H0Z"/><path fill="#959986" d="M0 26 19 5 35 25 61 2 100 37V48H0Z"/><path fill="#424e50" d="m19 5 4 22 12-2M61 2 55 27 100 37"/><path fill="#c6c3a9" d="M0 43 23 23 41 36 70 17 100 41V48H0Z"/><path fill="#6c756e" d="m23 23 4 25h23M70 17 64 48H100V41Z"/></svg>Relief</label>
+<label><input name="base" id="satellite" type="radio" checked><svg viewBox="0 0 100 48" aria-hidden="true"><rect width="100" height="48" fill="#947958"/><path fill="#697449" d="M0 0h46l-9 22-21 26H0ZM64 0H100V28L88 34 62 29Z"/><path fill="#b69a5e" d="m12 6 19 6-7 14L3 19ZM66 28 88 34 78 48H57Z"/><path stroke="#b3a885" stroke-width="14" fill="none" d="M66 -5C23 6 81 31 16 54"/><path stroke="#405e68" stroke-width="8" fill="none" d="M66 -5C23 6 81 31 16 54"/></svg>Satellite</label>
+</div>
+<div id="blendRow"><div><span id="reliefShare">Relief 25%</span><output for="blend" id="opacity">Satellite 75%</output></div>
+<input id="blend" aria-label="Satellite opacity over relief" type="range" min="0" max="100" value="75"><p id="satHint">Choose countries to see satellite imagery.</p></div>
+<h4>Landscape</h4>
+<label class="switch"><b class="shelfKey"></b>Coastlines <span id="seaHint"></span><input id="coasts" type="checkbox" checked></label>
+<label class="switch"><b class="iceKey"></b>Glaciers <input id="glaciers" type="checkbox" checked></label>
+<h4>Annotations</h4>
+<label class="switch">Archaeological sites <input id="markers" type="checkbox" checked></label>
+<label class="switch">Site names <input id="labels" type="checkbox" checked></label>
+<button id="resetLayers">Reset layers</button>
+</details>
+<button id="allSites" hidden>Reset filters</button>
+</div></section>
+<div id="mapBar">
+<div id="tools" class="glass" role="group" aria-label="Map controls">
+<button id="clearMap" hidden title="Clear country selection (right-click the map)" aria-label="Clear country selection"><i data-icon="globe"></i> ×</button>
+<button id="north" title="Return to initial view" aria-label="Return to initial view"><svg width="26" height="30" viewBox="0 0 26 30"><path fill="#ff8068" d="M13 1L4 23L13 18Z"/><path fill="#efd4bf" d="M13 1L22 23L13 18Z"/></svg></button>
+<button id="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button><button id="minus" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button>
+<button id="fit" title="Show whole globe" aria-label="Show whole globe"><i data-icon="fit"></i></button>
+</div>
+</div>
+<div id="distance" hidden></div>
+<div id="credits" hidden><span id="tiles" role="status"></span> <a href="https://cloudless.eox.at/" target="_blank" rel="noopener">EOxCloudless by EOX IT Services GmbH</a> · Modified Copernicus Sentinel data 2016 · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></div>
+<section id="time" class="glass">
+<div class="seaValue"><div><strong id="years"></strong><span id="level"></span></div><button title="Return to present" aria-label="Return to present" id="reset"><i data-icon="reset"></i></button></div>
+<div id="ruler">
+<svg id="curve" viewBox="0 0 480 48" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div id="eventMarks"></div>
+<input type="range" min="0" max="24000" step="50" value="0" id="sea" aria-label="Coastline in years before present" dir="rtl">
+<div id="ticks"><span>24k</span><span>18k</span><span>12k</span><span>6k</span><span>Now</span></div>
+</div>
+<div id="timelineTools">
+<select id="events" aria-label="Climate events and disasters"><option value="">Earth events</option></select>
+<label><input id="limitAge" type="checkbox"> Hide younger sites</label>
+</div>
+<div id="eventCard" class="glass" hidden><button id="eventClose" class="close" aria-label="Close event">×</button><h2></h2><p></p><a target="_blank" rel="noopener">Read source ↗</a></div>
+<div id="shelf" hidden role="status"></div>
+</section>
+
+<div id="position"></div>
+<section id="results" class="glass" hidden></section>
+<aside id="detail" class="glass" hidden></aside>
+<div id="loading">Loading countries…</div>
+</main>
+<dialog id="dating" aria-labelledby="dateTitle">
+<button class="close" aria-label="Close dating evidence">×</button>
+<h2 id="dateTitle"></h2><div id="chronology"></div>
+</dialog>
+<dialog id="featureSources" aria-labelledby="evidenceTitle">
+<button class="close" aria-label="Close citations">×</button>
+<h2 id="evidenceTitle">Feature sources</h2><div class="citations"></div>
+</dialog>
+<dialog id="finds" aria-labelledby="findTitle">
+<button class="close" aria-label="Close features">×</button>
+<small>Feature evidence</small><h2 id="findTitle"></h2>
+<p id="recorded"></p>
+<form id="findForm">
+<label>Feature<select id="findType" required></select></label>
+<div id="myFinds" class="citations"></div>
+<label>Observation<input id="findNote" required maxlength="350" placeholder="What was found and where?"></label>
+<label>Source link<input id="findSource" required type="url" pattern="https://.+" placeholder="https://…"></label>
+<p>Proposals are unreviewed and saved in this browser.</p>
+<button type="submit">Propose feature</button><output></output>
+</form>
+</dialog>
+<dialog id="linkEditor" aria-labelledby="linkHeading">
+<button class="close" aria-label="Close source editor">×</button>
+<small></small><h2 id="linkHeading">Add source</h2>
+<form id="linkForm">
+<label>Title<input name="label" id="linkTitle" required maxlength="180" placeholder="Publication, photograph or object name"></label>
+<label>Source link<input name="url" type="url" id="linkUrl" required maxlength="2048" placeholder="https://…"></label>
+<label>Type<select name="type"><option>Article</option><option>Book</option><option>Photo</option><option>Video</option><option>Plan</option><option>3D scan</option><option>Dataset</option><option>Other</option></select></label>
+<label>Context <textarea name="note" rows="3" maxlength="1000" placeholder="Findspot, page, timestamp or why this matters…"></textarea></label>
+<output role="status"></output><div class="top"><button type="button" id="removeLink">Remove</button><button type="submit">Save source</button></div>
+</form>
+</dialog>
+<dialog id="library" aria-labelledby="libraryTitle">
+<button class="close" aria-label="Close sources">×</button>
+<small>Sources & media</small><div class="top"><h2 id="libraryTitle"></h2><button id="libraryAdd">+ Add source</button></div>
+<div id="categories" role="group" aria-label="Source categories"></div>
+<input type="search" id="sourceQuery" aria-label="Search current category" placeholder="Search this category…" autocomplete="off">
+<div id="sourceStatus" role="status"></div>
+<div id="sourceRows"></div>
+<div id="pageControls"><button id="prevPage">← Previous</button><button id="nextPage">Next →</button></div>
+</dialog>
+<dialog id="guide" aria-labelledby="guideTitle">
+<div class="top"><h2 id="guideTitle">Site features</h2><button id="showEvidence" hidden>Sources ↗</button><button class="close" aria-label="Close features">×</button></div>
+<div class="featureTools">
+<input type="search" id="glyphQuery" autocomplete="off" placeholder="Find a glyph…" aria-label="Find a glyph">
+<div role="group" aria-label="Combine features">
+<button id="anyFeature" aria-pressed="true">Match any</button>
+<button id="allFeatures" aria-pressed="false">Match all</button>
+</div></div>
+<div class="facets"><select id="form" aria-label="Architecture"><option value="">All architecture</option><option value="*">Megaliths only</option></select>
+<select id="siteStatus" aria-label="Site status"><option value="both">All site records</option><option value="known">Documented only</option><option value="debated">Debated only</option></select>
+</div>
+<div id="chosenFeatures"></div>
+<div id="glyphList"><p id="noGlyphs" hidden></p></div>
+<div class="featureFooter">
+<button id="clearFeatures">Clear features</button>
+<button id="viewAll">View all sites</button>
+<button id="doneFeatures"><span role="status" id="matchCount"></span> · Done</button>
+</div></dialog>
+<dialog id="info"><button aria-label="Close" class="close"><i data-icon="x"></i></button>
+<small>PALEOSCOPE / FIELD GUIDE</small><h2>Reading the atlas</h2>
+<p>Click a country to focus it. Shift-click or use Countries to combine regions. Right-click the map or tap the globe × button to clear country selection. Fit selection brings the chosen areas back into view. Satellite imagery appears inside selected borders in country view.</p>
+<h3>Explore</h3><p>Open Features to search the glyph legend, combine filters and compare citations. Open Layers for satellite opacity, coastlines, glaciers and site labels. Glyph counts cover the full atlas. Numbered circles group sites. Small badges indicate matching features. Scroll or pinch to zoom.</p>
+<h3>Dating</h3><p>Hide younger sites uses the oldest end of an eligible phase and excludes undated leads. Disputed proposals and personal hypotheses can keep a site visible. The site date labels these matches. Reuse never extends construction dates. Select a date to inspect its evidence.</p>
+<h3>Radiocarbon</h3><p>Open the ¹⁴C glyph for samples from <a href="https://www.p3k14c.org/download/">Bird et al., p3k14c 2022.06</a>. Measurements are uncalibrated years before 1950. They date organic material and do not determine timeline visibility.</p>
+<h3>Glaciers</h3><p>Pale blue shows estimated land ice. The timeline interpolates between <a href="https://doi.org/10.1594/PANGAEA.905800" target="_blank" rel="noopener">PaleoMIST 1.0</a> reconstructions by Gowan et al. at 2,500-year intervals. The outlines show major ice sheets and omit many mountain glaciers. They do not show seasonal snow or sea ice. Turn Glaciers off to see the terrain underneath. Adapted under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h3>Past coastlines</h3><p>Scrub the timeline to preview the coastline. The curve interpolates annual ages between rounded thousand-year estimates and treats the last 5,000 years as near modern. Teal shows seabed above the selected global sea level. Land areas retain modern borders. Dashes trace the estimated shoreline. The model uses <a href="https://www.ngdc.noaa.gov/mgg/global/relief/">NOAA ETOPO1</a> at 1 arc minute (about 1.85 km north to south) with a 4 arc-minute overview and the <a href="https://doi.org/10.5194/cp-12-1079-2016">Spratt and Lisiecki sea-level stack</a>. It omits ice cover, local uplift, subsidence, sediments and changes in drainage. Use it for regional exploration. Site depths and occupation dates require local evidence.</p>
+<h3>Map credits</h3><p>Close zoom loads visible <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen elevation tiles</a> from AWS. <a href="assets/terrain-credits.txt">Terrain data providers and licenses</a>.</p><p>Natural Earth country boundaries. Satellite tiles load from EOX only in country view with Terrain on. Saved records stay in this browser.</p></dialog>
+<script type="module" src="app.js?v=2"></script></body></html>

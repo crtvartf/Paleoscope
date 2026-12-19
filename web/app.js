@@ -1,0 +1,345 @@
+import {applyFinds,symbols,editFinds,compareSources} from "./finds.js"
+import {names,buildKey,glyph} from './glyphs.js'
+import {openLibrary} from './library.js'
+import {match,chronology,evidenceText} from './dates.js'
+import {card,syncLayers,resetLayers} from './panels.js'
+import {focusSite,explorePlaces,selectedCountries,countryName,select} from './region.js?v=2'
+import {init,update,move,setLabels} from './globe.js?v=2'
+const $=s=>document.querySelector(s)
+const icons={
+ globe:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18',
+ list:'M8 5h13M8 12h13M8 19h13M3 5h.2M3 12h.2M3 19h.2',
+ bookmark:'M6 3h12v18l-6-4-6 4Z',search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0M15 15l6 6',
+ info:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 11v5M12 8v.1',
+ layers:'M2 8l10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5',
+ chevron:'M6 9l6 6 6-6',tag:'M3 3h9l9 9-9 9-9-9ZM8 8h.1',
+ plus:'M4 12h16M12 4v16',minus:'M4 12h16',fit:'M9 3H3v6M15 3h6v6M3 15v6h6M21 15v6h-6',
+ clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 6v6l4 2',
+ reset:'M4 10a8 8 0 1 1 1 7M4 4v6h6',x:'M5 5l14 14M19 5L5 19',arrow:'M6 18L18 6M6 6h12v12'
+}
+const icon=k=>'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[k]+'"/></svg>'
+document.querySelectorAll('i').forEach(el=>el.innerHTML=icon(el.dataset.icon))
+const results=$('#results'),detail=$('#detail'),query=$('#query'),limit=$('#limitAge')
+let sites=[],filtered=[],tab='atlas',selected,age=0
+const form=$('#form'),status=$('#siteStatus')
+const saved=new Set(JSON.parse(localStorage.getItem('paleoscope.saved')||'[]'))
+const num=n=>n.toLocaleString('en-US')
+const fold=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('ı','i').replaceAll('turkiye','turkey').replace(/\s+tepe\b/g,'tepe')
+const close='<button class="close" aria-label="Close">'+icon('x')+'</button>'
+let nearby,matchAny=true
+const chosen=new Set()
+function switchTab(next,group){
+  if(innerWidth<=740&&next!=='atlas')collapse(false)
+  nearby=group
+  tab=next;selected=null;detail.hidden=true
+  if(tab==='atlas'&&!group){query.value=''}
+  document.querySelectorAll('nav [data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab))
+  render()
+}
+function matchLabel(s){
+  const m=s.match
+  return (m.proposed&&m.phase.subject!==s.name?m.phase.subject+' · ':'')+m.display+(m.phase.old==null?'':' yr ago')+(m.label?' · '+m.label:'')
+}
+$('#dating .close').onclick=()=>$('#dating').close()
+function mountFinds(s,p){
+  const target=p||s
+  const host=$('.siteGlyphs')
+  host.innerHTML=symbols(target)+`<button id="addFind" aria-label="Add or manage features" aria-haspopup="dialog">${icon('plus')}</button>`
+  // A dialog restores focus to its opener. Wait for a new interaction before showing its tip.
+  markMatches()
+  host.onpointermove=event=>{
+    if(event.movementX||event.movementY)event.target.closest('button')?.classList.remove('dismissed')
+  }
+  host.onfocusout=event=>{
+    if(!$('#finds').open)event.target.classList.remove('dismissed')
+  }
+  host.onclick=event=>{
+    const button=event.target.closest('button')
+    if(!button)return
+    editFinds(target,updateFinds,button.dataset.find)
+    button.classList.add('dismissed')
+  }
+  function updateFinds(){
+    if(p)applyFinds(s)
+    for(const key of chosen)if(!sites.some(site=>site.filterTags.has(key)))chosen.delete(key)
+    render()
+    if(selected===s)mountFinds(s,p)
+  }
+}
+function markMatches(){
+  for(const button of detail.querySelectorAll('[data-find]'))button.classList.toggle('matching',chosen.has(button.dataset.find))
+}
+function placeCard(s,p){
+  if(innerWidth<=740)collapse(false)
+  selected=s;results.hidden=true;detail.hidden=false
+  detail.innerHTML=`<div class="top"><button id="parentSite">← ${s.name}</button>${close}</div>
+    <h2>${p.name}</h2><div class="siteGlyphs"></div>
+    <p>${p.summary}</p><a href="${p.source}" target="_blank" rel="noopener">Monument source ↗</a>
+    <button id="explorePlaces">All places in ${s.name} ${icon('layers')}</button>
+    <button id="openLibrary">${icon('layers')} Sources & media ${icon('chevron')}</button>`
+  $('#openLibrary').onclick=()=>openLibrary(s.name)
+  mountFinds(s,p)
+  $('#parentSite').onclick=()=>site(s,false)
+  $('#detail .close').onclick=()=>{detail.hidden=true;selected=null;showMap()}
+  $('#explorePlaces').onclick=()=>explore(s)
+  detail.scrollTop=0
+}
+function explore(s){
+  collapse(false)
+  explorePlaces(s)
+  switchTab('atlas')
+}
+function site(s,focus=true){
+  if(innerWidth<=740)collapse(false)
+  selected=s;results.hidden=true;detail.hidden=false
+  detail.innerHTML=`<div class="top siteHeading"><h2>${s.name}</h2><button class="save"></button>${close}</div>
+    <div class="siteMeta"><span>${s.country}${s.form?' · '+s.form:''}</span>
+      <button id="match" class="meta" aria-haspopup="dialog" title="Dating evidence"></button></div>
+    ${s.debated?'<small class="debated">Debated claim</small>':''}
+    <div role="tablist" aria-label="Site details">
+      ${['Overview','Monuments','Finds','Notebook'].map((name,i)=>`<button role="tab" id="siteTab${i}" aria-controls="sitePane${i}">${name}</button>`).join('')}
+    </div>
+    <div class="siteBody">
+      <section id="sitePane0" role="tabpanel" aria-labelledby="siteTab0">
+        <div class="siteGlyphs"></div><div id="photoStrip"></div>
+        <p>${s.summary}</p>
+        <div class="editorial"><small>Field perspective · Editorial</small><p class="note">${s.note}</p></div>
+      </section>
+      <section id="sitePane1" role="tabpanel" aria-labelledby="siteTab1" hidden>
+        <div id="monuments"></div>
+        ${s.places?`<button id="explorePlaces">${icon('globe')} Show all ${s.places.length} on map ${icon('chevron')}</button>`:''}
+      </section>
+      <section id="sitePane2" role="tabpanel" aria-labelledby="siteTab2" hidden>
+        <div id="artifacts"></div><div id="findRecords"></div>
+      </section>
+      <section id="sitePane3" role="tabpanel" aria-labelledby="siteTab3" class="personalNote" hidden>
+        <label>Research notes <small>This browser only</small>
+        <textarea aria-label="Your notes" placeholder="Observations, questions or comparisons…" maxlength="12000"></textarea><span aria-live="polite"></span></label>
+        <div class="top"><b>My sources</b><button id="addSource">+ Add source</button></div>
+        <div id="recentLinks"></div>
+      </section>
+    </div>
+    <button id="openLibrary" aria-haspopup="dialog">${icon('layers')} Sources & media ${icon('chevron')}</button>`
+  if(s.places)$('#explorePlaces').onclick=()=>explore(s)
+  $('#openLibrary').onclick=()=>openLibrary(s.name)
+  card(s,p=>placeCard(s,p))
+  mountFinds(s)
+  $('#match').textContent=matchLabel(s)
+  $('#match').onclick=()=>{
+    $('#dateTitle').textContent=s.name
+    showEvidence()
+    $('#dating').showModal()
+  }
+  const note=$('.personalNote textarea')
+  const noteKey='paleoscope.note.'+s.name
+  note.value=localStorage.getItem(noteKey)||''
+  note.oninput=()=>{
+    try{
+      if(note.value)localStorage.setItem(noteKey,note.value)
+      else localStorage.removeItem(noteKey)
+      note.nextElementSibling.textContent=note.value?'Saved on this device':'Note removed'
+    }catch{note.nextElementSibling.textContent='Could not save this note. Copy it before closing.'}
+  }
+  function showEvidence(){
+    chronology(s,$('#chronology'),()=>{
+      render()
+      if(selected===s)showEvidence()
+      else $('#dating').close()
+    })
+  }
+  detail.scrollTop=0
+  const save=$('.save')
+  function caption(){
+    save.innerHTML=icon('bookmark')
+    save.setAttribute('aria-pressed',String(saved.has(s.name)))
+    save.ariaLabel=save.title=saved.has(s.name)?'Remove from saved':'Save site'
+  }
+  caption()
+  save.onclick=()=>{
+    if(saved.has(s.name))saved.delete(s.name);else saved.add(s.name)
+    localStorage.setItem('paleoscope.saved',JSON.stringify([...saved]));caption()
+  }
+  $('#detail .close').onclick=()=>switchTab(tab)
+  showMap()
+  if(focus&&!focusSite(s))move(s.lat,s.lon,2.4)
+}
+function showMap(){
+  $('#counts').textContent=filtered.length+(filtered.length===1?' site':' sites')
+  update($('#markers').checked?filtered:[],chosen,$('#labels').checked,selected,site,group=>switchTab(tab,group),placeCard)
+}
+function render(){
+  syncLayers()
+  markMatches()
+  const restricted=chosen.size||form.value||status.value!=='both'
+  $('#allSites').hidden=!(restricted||selectedCountries.size||limit.checked||query.value||tab==='saved')
+  const term=fold(query.value.trim())
+  age=limit.checked?Number($('#sea').value):0
+  const eligible=sites.filter(s=>{
+    s.match=match(s,age,!limit.checked)
+    return s.match&&(!selectedCountries.size||selectedCountries.has(countryName(s.country)))&&
+      (status.value==='both'||status.value===(s.debated?'debated':'known'))&&
+      (!form.value||(form.value==='*'?!!s.form:s.form===form.value))&&
+      (tab!=='saved'||saved.has(s.name))&&
+      (term&&videoMatches.has(s.name)||fold([s.name,s.country,s.finds,s.findText,s.summary,s.form,s.form?"megaliths megalithic":"",evidenceText(s)].join(' ')).includes(term))
+  })
+  const keys=[...chosen]
+  filtered=keys.length?eligible.filter(s=>matchAny?keys.some(k=>s.filterTags.has(k)):keys.every(k=>s.filterTags.has(k))):eligible
+  updateFeatures(keys)
+  if(selected?.match&&$('#match'))$('#match').textContent=matchLabel(selected)
+  if(selected&&!filtered.includes(selected)){selected=null;detail.hidden=true}
+  showMap()
+  results.hidden=tab==='atlas'&&!nearby||!!selected
+  if(results.hidden)return
+  const rows=nearby?filtered.filter(s=>nearby.includes(s)):filtered
+  const outside=rows.filter(s=>s.match.outside).length
+  results.innerHTML=`<div class="top"><h2>${nearby?'Nearby sites':tab==='saved'?'Saved':'Site index'} · ${rows.length}</h2>${close}</div>
+  ${outside?'<small>'+outside+' outside the age filter or undated</small>':''}
+  ${rows.map(s=>`<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="${s.debated?'diamond':'dot'}"></b><span>${s.name}<em>${s.country} · ${s.form||s.finds.split(', ')[0]}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`).join('')||
+  '<p>'+(tab==='saved'&&!saved.size?'Open a site and choose Save to keep it here.':'No matches. Check search, age and map layers.')+'</p>'}`
+  $('#results .close').onclick=()=>switchTab(nearby?tab:'atlas')
+  results.querySelectorAll('.row').forEach((el,i)=>{
+    const s=rows[i]
+    if(s.match.proposed&&s.match.phase.subject!==s.name){
+      el.querySelector('span em').textContent=s.country+' · '+s.match.phase.subject
+    }
+    el.onclick=()=>site(s)
+  })
+}
+function collapse(open){
+  $('#options').hidden=!open;$('#fold').setAttribute('aria-expanded',open)
+}
+$('#fold').onclick=()=>collapse($('#options').hidden)
+if(innerWidth<=740)collapse(false)
+matchMedia('(max-width:740px)').onchange=e=>collapse(!e.matches)
+document.querySelectorAll('nav [data-tab]').forEach(b=>b.onclick=()=>{query.value='';switchTab(b.dataset.tab)})
+const guide=$('#guide')
+const glyphQuery=$('#glyphQuery')
+function updateFeatures(keys){
+  $('#featureTotal').textContent=keys.length===1?names[keys[0]]:keys.length+' selected'
+  $('#featurePicker').title=keys.length?(matchAny?'Any of ':'All of ')+keys.map(k=>names[k]).join(', '):'Filter by feature'
+  $('#clearGlyph').hidden=!keys.length&&!form.value&&status.value==='both'
+  $('#clearGlyph').textContent='Clear ×'
+  if(!keys.length)$('#featureTotal').textContent=form.value||status.value!=='both'?'Filtered':'All'
+  if(!guide.open)return
+  const count=filtered.length
+  $('#showEvidence').hidden=!keys.length||!count
+  $('#showEvidence').onclick=()=>compareSources(filtered,chosen)
+  $('#matchCount').textContent=count+(count===1?' site':' sites')
+  $('#clearFeatures').disabled=!keys.length&&!form.value&&status.value==='both'
+  $('#allFeatures').setAttribute('aria-pressed',String(!matchAny))
+  $('#anyFeature').setAttribute('aria-pressed',String(matchAny))
+  $('#chosenFeatures').innerHTML=keys.map(k=>`<button data-remove="${k}" aria-label="Remove ${names[k]}">${glyph(k)}${names[k]} ×</button>`).join('')
+  const counts=new Map()
+  for(const s of sites)for(const k of s.filterTags)counts.set(k,(counts.get(k)||0)+1)
+  for(const button of guide.querySelectorAll('[data-glyph]')){
+    const k=button.dataset.glyph
+    button.disabled=!counts.has(k)&&!chosen.has(k)
+    button.setAttribute('aria-pressed',String(chosen.has(k)))
+    button.querySelector('small').textContent=counts.get(k)||0
+  }
+  searchGlyphs()
+}
+function searchGlyphs(){
+  const q=fold(glyphQuery.value.trim())
+  for(const button of guide.querySelectorAll('[data-glyph]')){
+    const key=button.dataset.glyph
+    button.hidden=!fold(names[key]+(key==='pigment'?' pigments residues mercury':key==='carbon'?' 14c c14 ¹⁴c dating':'')).includes(q)
+  }
+  for(const section of guide.querySelectorAll('section'))
+    section.hidden=!section.querySelector('button:not([hidden])')
+  const noGlyphs=$('#noGlyphs')
+  noGlyphs.hidden=!!guide.querySelector('section:not([hidden])')
+  noGlyphs.textContent='No matching glyphs. Try a different name.'
+}
+glyphQuery.oninput=searchGlyphs
+form.onchange=status.onchange=render
+$('#featurePicker').onclick=()=>{
+  glyphQuery.value=''
+  guide.showModal()
+  updateFeatures([...chosen])
+  $('#glyphList').scrollTop=0
+}
+$('#guide .close').onclick=$('#doneFeatures').onclick=()=>guide.close()
+guide.onclose=()=>{if(innerWidth<=740)collapse(false)}
+$('#glyphList').onclick=e=>{
+  const k=e.target.closest('[data-glyph]')?.dataset.glyph
+  if(!k)return
+  if(chosen.has(k))chosen.delete(k)
+  else chosen.add(k)
+  render()
+}
+$('#chosenFeatures').onclick=e=>{
+  const k=e.target.closest('[data-remove]')?.dataset.remove
+  if(k){chosen.delete(k);render()}
+}
+$('#allFeatures').onclick=()=>{matchAny=false;render()}
+$('#anyFeature').onclick=()=>{matchAny=true;render()}
+$('#clearGlyph').onclick=$('#clearFeatures').onclick=()=>{
+  chosen.clear();matchAny=true;glyphQuery.value='';form.value='';status.value='both';render()
+}
+$('#viewAll').onclick=$('#allSites').onclick=()=>{
+  chosen.clear();matchAny=true
+  form.value='';status.value='both'
+  limit.checked=false
+  guide.close()
+  if(selectedCountries.size)select('')
+  switchTab('atlas')
+}
+$('#brand').onclick=()=>{
+  if(innerWidth<=740)collapse(false)
+  $('#countrySearch').value=''
+  $('#countrySearch').dispatchEvent(new Event('input'))
+  $('#allSites').click()
+  $('#reset').click()
+  resetLayers()
+  move()
+}
+$('#country').addEventListener('selection',()=>{
+  nearby=null
+  render()
+})
+$('#countrySearch').addEventListener('keydown',e=>e.stopPropagation())
+$('#display').ontoggle=syncLayers
+$('#display').onchange=e=>{
+  syncLayers()
+  if(e.target.id==='labels')setLabels(e.target.checked)
+  if(e.target.id==='markers')showMap()
+}
+limit.onchange=()=>{$('#eventClose').click();render()}
+$('#sea').addEventListener('input',()=>{if(limit.checked)render()})
+
+$('#about').onclick=()=>$('#info').showModal()
+$('#info .close').onclick=()=>$('#info').close()
+let videoMatches=new Set(),videoTimer
+query.oninput=()=>{
+  videoMatches.clear()
+  clearTimeout(videoTimer)
+  switchTab(query.value?'index':'atlas')
+  const q=query.value.trim()
+  if(q)videoTimer=setTimeout(async()=>{
+    try{
+      const response=await fetch('/api/video-search?'+new URLSearchParams({q}))
+      const matches=await response.json()
+      if(q!==query.value.trim()||!matches.length)return
+      videoMatches=new Set(matches)
+      render()
+    }catch(error){console.warn('Video search unavailable',error)}
+  },180)
+}
+query.onkeydown=e=>{if(e.key==='Enter'&&filtered.length){query.blur();site(filtered[0])}}
+window.onkeydown=e=>{
+  if($('dialog[open]')||e.target.closest('.editor,.personalNote'))return
+  if(e.key==='Escape'){if(selected)switchTab(tab);else switchTab('atlas');query.blur()}
+  if(e.key==='/'&&document.activeElement!==query){e.preventDefault();query.focus()}
+}
+try{
+  const [data]=await Promise.all([fetch('/api/atlas').then(r=>r.json()),init()])
+  sites=data.sites
+  for(const s of sites)applyFinds(s)
+  buildKey()
+  for(const name of [...new Set(sites.map(s=>s.form).filter(Boolean))].sort()){
+    form.add(new Option(name,name))
+  }
+  $('#back').disabled=$('#fitSelection').disabled=true
+  render();$('#loading').hidden=true
+}catch(error){$('#loading').textContent='Unable to load the atlas. Reload to try again.';console.error(error)}

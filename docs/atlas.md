@@ -1,0 +1,74 @@
+# Using the atlas
+
+[Back to Paleoscope](../README.md)
+
+## Explore
+
+**Countries** selects the geographic area. Click a country on the map to focus it, Shift-click to toggle additional countries, or use the searchable checkbox list. Selected countries restrict the map, Site index and Saved list. An empty selection includes the world. Zooming out preserves that selection. **Fit selection** frames the main landmasses, returning to the globe for widely separated choices. Right-click the map or use the globe × button beside zoom to clear all countries. Shift-click a selected country to remove just that one. Other filters stay in place.
+
+**Features** combines the map legend and site filters. Select one or more glyphs. **Match any** is the default. Choose **Match all** to require every selected feature. The full legend and its counts cover the entire atlas, regardless of site, cluster or active filters. The footer counts matching sites on the filtered map. Each category has its own colour. Radiocarbon appears under **Objects & materials**. The architecture menu includes **Megaliths only** and individual forms. Free-text finds remain searchable from the header. Try searching for **Taş Tepeler** or **Underground city**. **Reset filters** restores all sites and keeps the timeline position. Click the wordmark to reset the entire view.
+
+**Layers** switches between shaded relief and satellite imagery. Country view starts with 25% relief and 75% satellite imagery. Drag left for more relief and right for more satellite imagery. Setting satellite to 0% or choosing Relief avoids satellite requests. Separate switches control past coastlines, ice cover, site markers and names. The timeline controls the date, Earth events and chronological filters.
+
+Use dragging or arrow keys to pan and scrolling or pinching to zoom. The compass resets the view. Numbered circles group sites that overlap. The main glyph identifies a site. Smaller badges mark selected features, with a count for multiple matches. Country names disappear after 2.5 seconds and stay hidden until you hover over a different country.
+
+Select a site to open four tabs. The date opens dating evidence and **Sources & media** stays available as you scroll.
+
+- **Overview** shows glyphs, up to three available photos, a summary and a separate editorial interpretation. Click the preview for the credited gallery.
+- **Monuments** lists individual places where available, or sourced observations about structures.
+- **Finds** shows recorded observations and up to three links to external 3D scans. At Giza, select Khafre’s Valley Temple under the statue to inspect the findspot.
+- **Notebook** saves research notes and HTTPS sources in this browser profile. Add a title, type and optional context. The three most recent links appear here. Search, edit or remove links in **Sources & media → My sources**. Personal links and their search terms stay in the browser. Saving a link alone does not activate a feature. Clearing site data removes personal notes, links, feature proposals and bookmarks.
+
+Run `python3 check_panels.py` against the preview for desktop and mobile checks.
+
+## Geography and terrain
+
+At close zoom the globe redraws a local section of the Natural Earth outlines and reuses it while panning. This improves edge resolution without changing the underlying geography.
+
+Country view uses a local equirectangular projection with a broader standard parallel for wide high-latitude views. Date-line crossings are joined for framing. The 1:50m Natural Earth outlines are generalized, particularly around coasts and borders. Satellite imagery comes from [EOxCloudless by EOX IT Services GmbH](https://cloudless.eox.at/) with modified Copernicus Sentinel data from 2016, clipped for display under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The viewer uses the WGS84 tile service through level 13. At that level a source pixel spans roughly 10 metres north to south. Individual stones may be too small to resolve. A tile request can cover areas across a border, but only selected countries receive imagery. Blank or unavailable tiles leave lower-resolution imagery or relief visible. Switch to Relief and back to Satellite to retry.
+
+## Feature evidence
+
+Use **Notable chemicals** for a sourced identification of a substance or residue, including pigments or mercury. The glyph retains the existing `pigment` key to preserve older contributions. Specify the substance and context in the observation. Searching for mercury in the glyph picker finds this category. Searching the atlas for mercury looks for actual mentions in the records.
+
+Use **+** on a site or monument to propose a feature. Enter an observation and a public HTTPS citation. Use a page, figure or timestamp where possible. The app checks URL format and rejects repeated links for the same feature. It cannot determine whether a source supports the observation. Dashed glyphs indicate personal contributions in this browser. The app sends no proposals to a shared server.
+
+Open a glyph to inspect its citations. **Retract** withdraws one personal citation. If it was the last source for a personal feature, the glyph disappears from the card and filters. Use **+** to restore a withdrawn citation or supply a source for an older draft. Catalogue citations are read-only. Use **Features → Sources** after selecting glyphs to compare evidence across the matching sites. The comparison includes individual monuments.
+
+Each row in `data/features.psv` links one observation and URL to one or more glyph keys for a site. Multiple rows can support a feature. For a monument, `data/places.psv` supplies the source, summary and glyph keys. New text in the finds field alone cannot create a glyph. Include specific supporting evidence when adding a site. The catalogue includes broad site references whose coverage still needs individual review. See [the review proposal](../HOSTING.md#community-review-proposal) for the future shared workflow.
+
+## Places within sites
+
+Choose **Giza → Monuments → Show all 7 on map** to frame the complex in country view. The country map automatically switches between a site and its places as you zoom. A place has its own source, description, glyphs and personal observations. The parent shows each glyph once. Open it for site and monument citations with their location names. Edit personal citations at their original location. A search or glyph filter matches the parent once. The date filter selects sites. A disputed Sphinx date does not date the pyramids or shafts.
+
+The prototype uses approximate positions from `data/places.psv`. See the [plateau plan](https://commons.wikimedia.org/wiki/File:Giza_pyramid_complex_(multilingual_map).svg), [Valley Temple map](https://mapcarta.com/32903444) (© OpenStreetMap contributors) and [shaft excavation report](https://lah.ru/wp-content/uploads/2018/04/Zahi-Hawass-Shaft-of-Osiris.pdf). The Osiris Shaft pin marks a general area beneath the causeway. The terrain layer has limited detail at monument scale. Run `python3 check_places.py` against the preview for desktop and phone checks.
+
+## Glaciers and past coastlines
+
+**Glaciers** overlays estimated ice in pale blue at the timeline date. Try 21,000 years ago over Scandinavia or Canada, then scrub toward today. Terrain and site markers remain available underneath and above the overlay respectively. The toggle works offline and does not filter sites.
+
+The ice margins use [Gowan et al., PaleoMIST 1.0](https://doi.org/10.1594/PANGAEA.905800) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [reconstruction paper](https://doi.org/10.1038/s41467-021-21469-w). The atlas uses 11 quarter-degree grids from 0 to 25,000 years BP at 2,500-year intervals. It treats modeled thickness of at least 10 m as ice to suppress edge noise and interpolates signed grid distances between successive margins. The intermediate outlines are illustrative. This is a continental reconstruction with limited coverage of mountain glaciers. It excludes seasonal snow and sea ice. The shoreline layer uses a separate global sea-level estimate.
+
+To rebuild the local ice asset with NumPy, SciPy, Pillow and netCDF4 installed, extract the dataset and run `python3 glaciers.py ice_reconstruction/global_grid/reconstruction_0.25_degree.nc`.
+
+
+Drag the sea-level timeline from 24,000 years ago to today. The curve interpolates rounded thousand-year estimates in 50-year steps, treating the past 5,000 years as near modern. This is a viewing interval, not dating precision. The diamonds and **Earth events** menu link to sources on meltwater pulse 1A, the Younger Dryas onset, the Storegga tsunami and the Mount Mazama eruption. Dates are approximate and the shelf model shows global sea level, not local disaster inundation. Enable **Hide younger sites** to filter as the timeline moves. Try the United Kingdom at 21k (−120 m) to explore the North Sea shelf. Search **Submerged site** to locate Bouldnor Cliff and Atlit Yam. Teal shows areas of today’s seabed shallower than the selected fall in sea level. A dashed line traces the estimated shoreline. Its hint disappears after 2.75 seconds. Country outlines, terrain imagery and click targets remain modern.
+
+The estimate uses the rounded short stack of [Spratt and Lisiecki (2016)](https://doi.org/10.5194/cp-12-1079-2016), [NOAA archive](https://www.ncei.noaa.gov/access/paleo-search/study/19982), [data DOI](https://doi.org/10.25921/rd66-5820), accessed 17 December 2026. Values are global estimates with uncertainties of several metres or more. The later part of the stack is near or above present so only the below-present part back to 24k is offered.
+
+The local depth tiles use [NOAA ETOPO1 Ice Surface](https://www.ngdc.noaa.gov/mgg/global/relief/) (Amante and Eakins, 2009, [DOI](https://doi.org/10.7289/V5C8276M)) at 1 arc minute (about 1.85 km north to south), with a 4 arc-minute overview. The atlas interpolates and smooths contours between samples. It excludes isolated depressions. Narrow straits and coasts may disappear at this resolution. The shelf calculation does not account for ice loading, crustal rebound, erosion, sedimentation, local sea levels or inland water. A highlighted location may have been ice-covered or wet. Avoid inferring occupation or exact local inundation dates from this layer.
+
+At around 5500 BCE (7,450 calendar years BP), parts of the former Doggerland may still have been exposed. [Walker et al. (2020), figure 2](https://www.cambridge.org/core/journals/antiquity/article/great-wave-the-storegga-tsunami-and-the-end-of-doggerland/CB2E132445086D868BF508041CC1B827) reconstruct a transition from archipelago to coastal remnants. The global curve and modern depths cannot establish which individual islands survived.
+
+For a rebuild, unpack the [grid-registered NetCDF](https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO1/data/ice_surface/grid_registered/netcdf/ETOPO1_Ice_g_gmt4.grd.gz) and run `python3 shelf.py ETOPO1_Ice_g_gmt4.grd` with NumPy, SciPy and Pillow. Check the preview with `python3 check_coast.py`. Run `python3 check_labels.py` to check the four Taş Tepeler labels.
+
+## Comparing ages
+
+The age filter asks whether any qualifying phase could meet the minimum. The oldest end of a range determines inclusion. A dashed amber ring and an index label flag partial overlaps and hypotheses. A range may represent a period of activity, a reign or an estimated date. Read the attached evidence before interpreting it. BCE dates use a rounded 2000 CE reference and single estimates retain their approximate status.
+
+- A separately attributed proposal can keep an individual structure’s site visible beyond its reference age. The date on the card identifies disputed proposals and personal hypotheses. Open the date to compare them with the reference evidence.
+- **Hide younger sites** excludes undated records and uses the timeline value as the minimum. The slider, event markers, event menu and return to present button all update the cutoff.
+- Click the date on the site card to open **Dating evidence**. It separates occupation, construction and later reuse. Reuse never extends the original construction date. The initial 16 phase entries cover eleven sites. Other records retain approximate catalogue dates until evidence is added.
+- **Add an age hypothesis** saves a structure, observation, basis and proposed age range in this browser. You can edit or remove one proposal per site. This does not modify the SQLite catalogue. A proposal is a scenario, not an archaeological validation.
+
+The sourced phase records are in `data/phases.psv`. Startup adds missing records keyed by site and subject. Run `python3 check_dates.py` with the same prerequisites as the map check to exercise age and hypothesis behavior.

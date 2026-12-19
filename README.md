@@ -1,0 +1,57 @@
+# Paleoscope
+
+Explore megalithic and prehistoric sites on a globe that follows the last 24,000 years of changing coastlines and ice cover. The first catalogue contains **46 sites** and **323 radiocarbon measurements**. Each site connects observations with their sources, competing dates and places you can explore in detail.
+
+![Paleoscope at 21,000 years before present, showing northern European ice cover, exposed continental shelves and Mediterranean sites](docs/screenshots/ice-age.png)
+
+*At 21,000 years before present, the timeline puts global sea level about 120 metres below today. Teal shows the exposed shelf and pale blue shows modeled ice. Site markers stay visible across time unless you select Hide younger sites.*
+
+## Run locally
+
+Use Python 3.10 or later and a modern browser. From the repository root, run
+
+```sh
+python3 atlas.py
+```
+
+Open [127.0.0.1:8765](http://127.0.0.1:8765) and stop the server with Ctrl+C. The first launch builds a local SQLite database. The globe, catalogue, ice and shoreline layers work offline with the Python standard library. No API key or frontend build is required.
+
+Satellite imagery, close-up elevation tiles and some photo previews use external services. Install Pillow if you add local images. Keep the server on loopback and read [Security and privacy](SECURITY.md) before importing private material.
+
+## Three ways to explore
+
+**Follow a vanished coastline.** Move the timeline to 21,000 years ago and look between Britain and continental Europe. Scrub toward today to see the North Sea return. The map uses modern depths and a global sea-level curve. Local shorelines can differ substantially.
+
+**Open a site.** Choose Egypt, then Giza. Click the date to compare evidence, open a glyph to inspect its citations or use **Monuments → Show all 7 on map** to find individual pyramids, temples and the Osiris Shaft. **Finds** links to 3D scans. **Notebook** keeps personal notes and sources in your browser.
+
+![Egypt in satellite view with Giza selected and its photographs, evidence glyphs, date and site tabs open](docs/screenshots/giza.png)
+
+**Search by observation.** Open **Features** and select several glyphs. Try **Notable chemicals** and **Human remains**. Switch from **Match any** to **Match all** to narrow the results, then open **Sources** to compare citations.
+
+![The feature picker with colored glyphs for objects, human activity and water, and two features selected](docs/screenshots/glyphs.png)
+
+## Guides
+
+| Guide | What it covers |
+| --- | --- |
+| [Using the atlas](docs/atlas.md) | Map controls, countries, date ranges, disputed proposals and landscape uncertainty |
+| [Catalogue and map assets](docs/data.md) | Seed records, data provenance, credits and optional rebuilds |
+| [Research and sources](docs/research.md) | Paper discovery, Venice and OpenRouter, claim review, source libraries and video references |
+| [Roadmap](ROADMAP.md) · [Hosting proposal](HOSTING.md) | Planned layers and options for sharing collections |
+
+## Verification
+
+Run the offline suite with `python3 -m unittest`. The optional browser checks use a running preview, Pillow, Playwright for Python and a Chromium-based browser. Set `PALEOSCOPE_BROWSER` to the browser executable if it differs from `/usr/bin/brave-browser`. The checks default to the local preview above. Set `PALEOSCOPE_URL` to test another local instance. Some tests require network access for tiles and photographs.
+
+```sh
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install Pillow playwright
+for check in check_*.py; do python "$check" || break; done
+```
+
+## Credits
+
+The maps use Natural Earth, NOAA ETOPO1, PaleoMIST and the Spratt–Lisiecki sea-level stack. See the [landscape sources](docs/atlas.md#glaciers-and-past-coastlines) and [terrain credits](web/assets/terrain-credits.txt).
+
+The Giza screenshot shows clipped [EOxCloudless imagery](https://cloudless.eox.at/) by EOX IT Services GmbH with modified Copernicus Sentinel data from 2016 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The cropped gallery previews show [the pyramids by KennyOMG](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and public-domain photographs by [Auguste Léon](https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg) and [Maison Bonfils](https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg). Font licenses are included in [web/assets](web/assets/).

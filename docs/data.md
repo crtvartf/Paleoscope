@@ -1,0 +1,22 @@
+# Catalogue and map assets
+
+[Back to Paleoscope](../README.md)
+
+## Data
+
+The first launch initializes `paleoscope.sqlite` with site, phase, video, density, library and research tables. Back it up outside the repository before rebuilding. A rebuild from seed files alone cannot restore the local research queue. The API at `/api/atlas` is read-only. Startup adds missing seed sites and fills missing classifications without overwriting existing descriptions. To rebuild from changed seed files, stop the server and move the database to a backup name before restarting.
+
+- `data/sites.psv` contains 46 editorial records. Numeric source IDs refer to the [UNESCO World Heritage List](https://whc.unesco.org/en/list/). Other entries use direct source URLs. Where available, a record gives an approximate age for one phase or claim, a representative location, a summary, finds or features, and a distinct editorial note. Two disputed early occupations are marked separately. Coordinates and ages are for exploration. Some entries describe broad regions. The linked overviews do not independently substantiate every field.
+- `data/samples.psv` links 323 laboratory records from [PEOPLE 3000, June 2022](https://www.p3k14c.org/download/) to 14 sites. See [Bird et al., Scientific Data 9, 27 (2022)](https://doi.org/10.1038/s41597-022-01118-7). Run `python3 samples.py /path/to/p3k14c_2022.06.csv` to rebuild from the original CSV and restart the server. The importer requires a reviewed name, country match and coordinates within 0.05 degrees per axis of the catalogue location. It excludes generic Giza rows with missing or distant coordinates. Three rows explicitly name Khafre’s pyramid. These are dataset associations, with no independent excavation-context verification.
+- Each association supplies the Radiocarbon glyph and a source link. Open **Inspect samples** to see uncalibrated ages, errors, lab IDs, material and references where present. These dates do not determine construction dates or activate other glyphs. Additional evidence for another feature belongs in the cited observation records. The derived library serves samples in pages via `/api/library?site=Giza&kind=Radiocarbon`. The legacy density data stays local and is omitted from `/api/atlas`.
+- Satellite and relief caches hold at most 160 and 128 decoded 256×256 RGBA tiles respectively (40 and 32 MiB before browser overhead). The globe and country views draw dashed shoreline contours at the same resolution as modern country outlines. The overview keeps vector paths for the current sea level in up to 72 tiles sharing one scratch grid. Close views use the 1 arc-minute depth tiles. The ice overlay retains up to two adjacent time slices and reuses an interpolation buffer.
+
+## Asset provenance and optional rebuild
+
+Run `python3 countries.py /path/to/ne_50m_admin_0_countries.geojson` with [Natural Earth admin-0 countries](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson) to regenerate the local polygon file. To regenerate the archived density file, save [p3k14c 2022.06](https://www.p3k14c.org/data/p3k14c_2022.06.csv) as `paleo-dates.csv` and run `python3 prepare.py INPUT_DIRECTORY`. Both scripts use the Python standard library.
+
+The original design reference (kept outside this repository) provided the original glyph paths, wordmark design and embedded Cormorant Garamond and Inter fonts. Font licenses are included in `web/assets`. The glyph key in `web/glyphs.js` describes recorded forms and finds. They do not assign an original purpose. Run `python3 check_theme.py` against the preview to verify glyph filtering and personal notes.
+
+Where supported, WebGL uses up to 4× anisotropic filtering to preserve coast detail where longitudes converge. Close-up textures cover at most 360° of longitude. At close zoom the atlas shades [Mapzen terrain tiles on AWS](https://registry.opendata.aws/terrain-tiles/) from the northwest and uses a bounded memory cache. This applies to unselected countries and the globe too. See [terrain data credits](../web/assets/terrain-credits.txt). Run `python3 check_relief.py` against a running preview with internet access to check multiple levels.
+
+For offline shaded relief, `python3 relief.py ETOPO1_Ice_g_gmt4.grd` uses the same NOAA grid and dependencies as the shelf rebuild. The local layer exaggerates slopes for readability. It represents modern topography, even when comparing past coastlines. Satellite imagery remains optional.

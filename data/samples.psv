@@ -1,0 +1,324 @@
+site|place|label|lab|material|age|error|reference|source
+Liangzhu||Liangzhu|BA-081006|Charcoal|6315.0|35.0|Li YY et al.2010|Wangetal2014
+Liangzhu||Liangzhu|BA-081007|Charcoal|6695.0|40.0|Li YY et al.2010|Wangetal2014
+Skara Brae||Skara Brae|BIRM-636|animal bone|4350.0|180.0||EUROEVOL; RADON
+Skara Brae||Skara Brae|BIRM-637|animal bone|4430.0|140.0||EUROEVOL; RADON
+Skara Brae||Skara Brae|BIRM-638|animal bone|4430.0|170.0||EUROEVOL; RADON
+Skara Brae||Skara Brae|BIRM-639|animal bone|4400.0|140.0||EUROEVOL; RADON
+Skara Brae||Skara Brae|BIRM-786|animal bone|4280.0|120.0||EUROEVOL; RADON
+Skara Brae||Skara Brae|BIRM-787|bone|4150.0|100.0||Bevan2017
+Skara Brae||Skara Brae|BIRM-788|bone|4290.0|120.0||Bevan2017
+Skara Brae||Skara Brae|BIRM-789|bone|4310.0|120.0||Bevan2017
+Skara Brae||Skara Brae|BIRM-790|bone|4370.0|150.0||Bevan2017
+Skara Brae||Skara Brae|BIRM-791|bone|4290.0|100.0||Bevan2017
+Skara Brae||Skara Brae|BIRM-792|bone|3900.0|120.0||Bevan2017
+Skara Brae||Skara Brae|BIRM-793|bone|4060.0|130.0||Bevan2017
+Skara Brae||Skara Brae|BIRM-794|bone|4280.0|100.0||Bevan2017
+Skara Brae||Skara Brae|BIRM-795|bone|4470.0|120.0||Bevan2017
+West Kennet Long Barrow||West Kennet Long Barrow|BM-2597|antler|3810.0|50.0||EUROEVOL; RADON
+Stonehenge||Stonehenge|BM-46|antler|3670.0|150.0|Radiocarbon 1960 27|RADON-B
+Lascaux||Lascaux|C-406|charcoal|15516.0|900.0|Libby 1955: 127|Vermeersch2019
+Stonehenge||Stonehenge|C-602|charcoal|3798.0|275.0|Marshall 2012|CALPAL
+Giza||Giza plateau|CRCA-43|wood|4750.0|200.0||MedAfriCarbon
+Cueva de las Manos||Cueva de las Manos|CSIC-138|charcoal|9320.0|90.0|Gradin C. Aschero C. & Aguerre A. (1976) Investigaciones arqueológicas en la Cueva de las Manos Estancia Alto Río Pinturas (Santa Cruz). Relaciones de la Sociedad Argentina de Antropología X 201-250.|Goldberg_2016
+Cueva de las Manos||Cueva de las Manos|CSIC-385|charcoal|9300.0|90.0|Aguerre A.M. 1977. A propósito de un nuevo fechado para la Cueva de Las Manos. Relaciones de la Sociedad Argentina de Antropología 11: 129-142.|Goldberg_2016
+Giza|Pyramid of Khafre|Giza Khafre Pyramid|ETH-0315|charcoal|4235.0|90.0||MedAfriCarbon
+Giza|Pyramid of Khafre|Giza Khafre Pyramid|ETH-0453|charcoal|4330.0|90.0||MedAfriCarbon
+Nabta Playa||Nabta Playa|GD-6587||8600.0|100.0|Ziolkowski et al 1994|ManningTimpson2014
+Altamira||Altamira|GIFA-90057|bone|14480.0|250.0|PalÔøΩo 13 2001: 204. Collins C.M. 2012. PhD University of Sheffield.|Vermeersch2019
+Altamira||Altamira|GIFA-91178|bone|13570.0|190.0|Djindjian F. J. Kozlowski & M. Otte 1999. Le Paleolithique superieur en Europe. Armand Colin Paris.|Vermeersch2019
+Altamira||Altamira|GIFA-91179|bone|13940.0|170.0|Djindjian F. J. Kozlowski & M. Otte 1999. Le Paleolithique superieur en Europe. Armand Colin Paris.|Vermeersch2019
+Altamira||Altamira|GIFA-91181|painting|14330.0|190.0|Djindjian F. J. Kozlowski & M. Otte 1999. Le Paleolithique superieur en Europe. Armand Colin Paris.|Vermeersch2019
+Altamira||Altamira|GIFA-91185|triangular sign nr 57A|15440.0|200.0|Allard  1996|Vermeersch2019
+Altamira||Altamira|GIFA-91249|humic|14410.0|200.0|Djindjian F. J. Kozlowski & M. Otte 1999. Le Paleolithique superieur en Europe. Armand Colin Paris.|Vermeersch2019
+Altamira||Altamira|GIFA-91254|humic|14710.0|200.0|Amormino V. L'Anthropologie 104 (2000) 373-381.|Vermeersch2019
+Altamira||Altamira|GIFA-91330|humic|14250.0|180.0||Vermeersch2019
+Lascaux||Lascaux|GIFA-95582|bone|18600.0|190.0|Djindjian F. 2000. In SFP mÔøΩmoire 28: 95-112.|Vermeersch2019
+Altamira||Altamira|GIFA-96059|drawing|14650.0|140.0|Djindjian F. J. Kozlowski & M. Otte 1999. Le Paleolithique superieur en Europe. Armand Colin Paris.|Vermeersch2019
+Altamira||Altamira|GIFA-96060|painting|14800.0|150.0|Djindjian F. J. Kozlowski & M. Otte 1999. Le Paleolithique superieur en Europe. Armand Colin Paris.|Vermeersch2019
+Altamira||Altamira|GIFA-96061|black dot|16480.0|210.0|Armormino V. 2000. L'Antrhoopologie 104: 373-381.|Vermeersch2019
+Altamira||Altamira|GIFA-96067|bone|13130.0|120.0|Djindjian F. J. Kozlowski & M. Otte 1999. Le Paleolithique superieur en Europe. Armand Colin Paris.|Vermeersch2019
+Altamira||Altamira|GIFA-96071|Bison XXXIII looking to the right|14820.0|130.0|OnoratiniG and Renault-MiskovskyJPrÔøΩhistoire et environnement du paleolithique superieur du sud-est de la Francein: European late pleistocene isotope stages 2 and 3: humans their ecology & cultural adaptationsp131-174|Vermeersch2019
+Altamira||Altamira|GIFA-98156|.|14750.0|140.0|Valladas  2005. BSPF 102:109-113. Gonzalez J. .  2007. L'Anthropologie doi: 10.1016/j.anthro.2007.07.001. J. Combier  2012. QuartÔøΩr 59:  131-152. Faigenbaum-Golovin S.  2016. PNAS 113: 4670-4675.|Vermeersch2019
+Altamira||Altamira|GRA-27739||21930.0|100.0|https://sites.google.com/ehu.eus/c14peninsulaiberica/dataciones-14|Vermeersch2019
+Altamira||Altamira|GRA-44926|bone|15400.0|60.0|HERAS C.  Datation et contexte archÔøΩologique de la nouvelle omoplate gravÔøΩe dÔøΩcouverteÔøΩ AltamActes du CongrÔøΩs llrao Tarascon-sur-AriÔøΩge  septembre 2010 Anthony SÔøΩcher 2018 PhD Bordeaux|Vermeersch2019
+Altamira||Altamira|GRA-44927NIVINFERIEUR|bone|13370.0|60.0|HERAS C.  Datation et contexte archÔøΩologique de la nouvelle omoplate gravÔøΩe dÔøΩcouverteÔøΩ AltamActes du CongrÔøΩs llrao Tarascon-sur-AriÔøΩge  septembre 2010 Anthony SÔøΩcher 2018 PhD Bordeaux|Vermeersch2019
+Altamira||Altamira|GRA-44928|bone Coelodonta antiquitatis Linty|14830.0|60.0|Haesaerts P.  2002. Quaternaire 14: 163-188.. Haesaerts P.  2013. Radiocarbon 55: 641-647.|Vermeersch2019
+Newgrange||Newgrange|GRN-11800|charcoal|4070.0|40.0||EUROEVOL
+Newgrange||Newgrange|GRN-11801|charcoal|4070.0|60.0||EUROEVOL
+Newgrange||Newgrange|GRN-11802|charcoal|4030.0|35.0||EUROEVOL
+Newgrange||Newgrange|GRN-12828|charcoal|4000.0|30.0||EUROEVOL
+Newgrange||Newgrange|GRN-12829|charcoal|3930.0|35.0||EUROEVOL
+Lascaux||Lascaux|GRN-1514||8060.0|75.0||CALPAL; EUROEVOL; RADON
+Lascaux||Lascaux|GRN-3184|charcoal|9070.0|90.0|Djindjian. 2000. In SFP mémoire 28: 81-87.|CALPAL; EUROEVOL; RADON
+Newgrange||Newgrange|GRN-5462||4500.0|45.0||EUROEVOL
+Newgrange||Newgrange|GRN-5462C|charcoal|4425.0|45.0|Whittle et al. 2011; O'Kelly 1969; O'Kelly 1972|RADON
+Newgrange||Newgrange|GRN-5463|charcoal|4415.0|40.0|O'Kelly 1969; Whittle et al. 2011|RADON
+Newgrange||Newgrange|GRN-6342|charcoal|3885.0|35.0||EUROEVOL
+Newgrange||Newgrange|GRN-6343|charcoal|3990.0|40.0||EUROEVOL
+Newgrange||Newgrange|GRN-6344|charcoal|4050.0|40.0||EUROEVOL
+Newgrange||Newgrange|GRN-9057|peat|4480.0|60.0|Whittle et al. 2011|RADON
+Newgrange||Newgrange|GU-1617|charcoal|4050.0|65.0||EUROEVOL
+Newgrange||Newgrange|GU-1618|charcoal|3980.0|75.0||EUROEVOL
+Newgrange||Newgrange|GU-1619|charcoal|3885.0|70.0||EUROEVOL
+Newgrange||Newgrange|GU-1620|charcoal|4000.0|65.0||EUROEVOL
+Newgrange||Newgrange|GU-1621|charcoal|3890.0|75.0||EUROEVOL
+Newgrange||Newgrange|GU-1622|charcoal|3970.0|70.0||EUROEVOL
+Newgrange||Newgrange|GU-1671|charcoal|4050.0|65.0||EUROEVOL
+Newgrange||Newgrange|GU-1771|charcoal|3935.0|70.0||EUROEVOL
+Newgrange||Newgrange|GU-1772|charcoal|3900.0|60.0||EUROEVOL
+Newgrange||Newgrange|GU-1773|charcoal|3975.0|60.0||EUROEVOL
+Newgrange||Newgrange|GU-1774|charcoal|3965.0|65.0||EUROEVOL
+Avebury||Avebury|HAR-10061|charcoal|2430.0|70.0||Bevan2017
+Avebury||Avebury|HAR-10062|charcoal|4130.0|90.0||EUROEVOL
+Avebury||Avebury|HAR-10063|charcoal|4380.0|80.0||EUROEVOL
+Avebury||Avebury|HAR-10064|charcoal|3690.0|80.0||Bevan2017
+Avebury||Avebury|HAR-10325|animal bone|4640.0|70.0||EUROEVOL
+Avebury||Avebury|HAR-10326|antler|4160.0|90.0||EUROEVOL
+Avebury||Avebury|HAR-10327|bone|3870.0|90.0||Bevan2017
+Avebury||Avebury|HAR-10500|charcoal|4190.0|90.0||Bevan2017
+Avebury||Avebury|HAR-10501|antler|4280.0|100.0||EUROEVOL
+Avebury||Avebury|HAR-10502|antler|4300.0|90.0||EUROEVOL
+Stonehenge||Stonehenge|HAR-2013|antler|3720.0|70.0||EUROEVOL
+Avebury||Avebury|HAR-9694|charcoal|5780.0|80.0||EUROEVOL
+Avebury||Avebury|HAR-9695|charcoal|4260.0|80.0||Bevan2017
+Avebury||Avebury|HAR-9696|charcoal|2080.0|110.0||Bevan2017
+Göbekli Tepe||Göbekli Tepe|HD-20025|charcoal|9452.0|73.0|Kromer and Schmidt 1998 8|CALPAL; CONTEXT; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|HD-20036|charcoal|9559.0|53.0|Kromer and Schmidt 1998 8|CALPAL; CONTEXT; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-25373|pedogenic carbonate|8895.0|55.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-25467|pedogenic carbonate|9290.0|70.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-26021|pedogenic carbonate|9020.0|30.0|Marion 2013|CALPAL
+Göbekli Tepe||Göbekli Tepe|KIA-26168|pedogenic carbonate|8625.0|45.0|Marion 2013|CALPAL
+Göbekli Tepe||Göbekli Tepe|KIA-26169|pedogenic carbonate|8440.0|40.0|Marion 2013|CALPAL
+Göbekli Tepe||Göbekli Tepe|KIA-28033|pedogenic carbonate|7180.0|40.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-28406|pedogenic carbonate|7600.0|60.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-28407A|humic acids|6515.0|45.0|CalPal PPND|Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-28407B|charcoal|9250.0|55.0|Diers 2010|Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-28965|pedogenic carbonate|8485.0|40.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-29564|pedogenic carbonate|7525.0|45.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-38006|bone/apatit|6620.0|32.0|Marion 2013|CALPAL
+Göbekli Tepe||Göbekli Tepe|KIA-38007A|bone/collagen|9065.0|35.0|CalPal PPND|Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-38007B|bone/apatit|6475.0|37.0|Marion 2013|Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-38008|bone/apatit|8930.0|45.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42204|bone/apatit|8475.0|60.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42205|bone/apatit|9000.0|65.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42206|bone/apatit|6745.0|30.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42207|bone/apatit|7830.0|35.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42208|bone/apatit|8380.0|40.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42209|bone/apatit|5775.0|25.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42210|bone/apatit|8370.0|35.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42211|bone/apatit|7985.0|45.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42212|bone/apatit|8665.0|45.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42213|bone/apatit|8860.0|80.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42214|bone/apatit|8115.0|60.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42216|bone/apatit|7735.0|40.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42217|bone/apatit|8860.0|50.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42218|bone/apatit|8959.0|65.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42219|bone/apatit|9120.0|50.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-42221|bone/apatit|9230.0|130.0|Marion 2013|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-44149|charcoal|9984.0|42.0|Dietrich and Schmidt 2010|CALPAL; Flohretal2016
+Göbekli Tepe||Göbekli Tepe|KIA-44701|tooth|9800.0|120.0|Benz 2012|Vermeersch2019
+Lascaux||Lascaux|LY-1196|charcoal|7510.0|650.0||CALPAL
+Altamira||Altamira|M-828|coquilles|13900.0|700.0|De QuirosB.Le PalÔøΩolithique supÔøΩrieur dans la rÔøΩgion Cantabrique. Corchon Rodriguez S. 1995. Zephyrus 48: 3-19.|Vermeersch2019
+Avebury||Avebury|OXA-1092|charcoal|880.0|70.0|Chlachula J. 2010 .QI 220: 41-63.|Bevan2017
+Avebury||Avebury|OXA-1218|bone|740.0|80.0|Primault J. 2007. BSPF 104: 5-30. Petillon J.-M.  2012. JHE 62: 435-465.|Bevan2017
+Avebury||Avebury|OXA-1219|antler|900.0|70.0||Bevan2017
+Avebury||Avebury|OXA-1220|bone|1160.0|80.0||Bevan2017
+West Kennet Long Barrow||West Kennet Long Barrow|OXA-13202|animal bone|3934.0|36.0||EUROEVOL
+Mycenae||Mycenae|OXA-146|seed|2970.0|130.0||RADON
+Poulnabrone||Poulnabrone|OXA-1904|collagen bone|3290.0|80.0|Whittle et al. 2011b 606|RADON
+Poulnabrone||Poulnabrone|OXA-1906|collagen bone|5100.0|80.0|Whittle et al. 2011b 606|RADON
+Poulnabrone||Poulnabrone|OXA-1907|collagen bone|4520.0|80.0|Whittle et al. 2011b 606|RADON
+Poulnabrone||Poulnabrone|OXA-1908|collagen bone|4440.0|80.0|Whittle et al. 2011b 606|RADON
+Poulnabrone||Poulnabrone|OXA-1909|collagen bone|4550.0|80.0|Whittle et al. 2011b 606|RADON
+Poulnabrone||Poulnabrone|OXA-1910|collagen bone|4940.0|80.0|Whittle et al. 2011b 606|RADON
+Poulnabrone||Poulnabrone|OXA-1911|collagen bone|4720.0|70.0|Whittle et al. 2011b 606|RADON
+Poulnabrone||Poulnabrone|OXA-1912|collagen bone|4810.0|70.0|Whittle et al. 2011b 606|RADON
+Poulnabrone||Poulnabrone|OXA-1913|collagen bone|4390.0|90.0||RADON
+Newgrange||Newgrange|OXA-19886|tooth|1880.0|28.0||Bevan2017
+Newgrange||Newgrange|OXA-19887|tooth|1960.0|30.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-22650|bone|4927.0|30.0|Chappel Database|Bevan2017
+Poulnabrone||Poulnabrone|OXA-226501|bone|4937.0|22.0||Vermeersch2019
+Poulnabrone||Poulnabrone|OXA-22651|bone|4947.0|30.0|Djindjian F.  1999. Le Paleolithique superieur en Europe. Paris Collin. Bronk Ramsey C.  Archaeometry 57 1 (2015) 177-216.|Bevan2017
+Poulnabrone||Poulnabrone|OXA-25905|bone|5004.0|31.0|Kiel DB 2442|Bevan2017
+Poulnabrone||Poulnabrone|OXA-25940|bone|4914.0|30.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-25941|bone|4775.0|31.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-25942|bone|4799.0|30.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-25943|bone|4928.0|30.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-25944|bone|4794.0|30.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-25945|bone|4579.0|29.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-25946|bone|4543.0|40.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-25947|bone|4949.0|30.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-25948|bone|4937.0|31.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-25949|bone|4845.0|29.0|Bronk Ramsey C.  Archaeometry 57 1 (2015) 177-216.|Bevan2017
+Poulnabrone||Poulnabrone|OXA-26052|bone|4983.0|30.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-26692|bone|4713.0|30.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-26693|bone|4710.0|28.0|Oross et al. 2016|Bevan2017
+Poulnabrone||Poulnabrone|OXA-26716|grain (charred)|630.0|23.0||Bevan2017
+Poulnabrone||Poulnabrone|OXA-26717|plant matter|4806.0|30.0||Bevan2017
+Skara Brae||Skara Brae|OXA-4738|tooth|1380.0|75.0||Bevan2017
+Stonehenge||Stonehenge|OXA-4833|collagen bone|4550.0|60.0||RADON
+Stonehenge||Stonehenge|OXA-4834|collagen bone|4460.0|45.0||RADON
+Stonehenge||Stonehenge|OXA-4835|collagen bone|4455.0|40.0||RADON
+Stonehenge||Stonehenge|OXA-4836|collagen bone|3540.0|45.0||RADON
+Stonehenge||Stonehenge|OXA-4837|collagen bone|3995.0|60.0||RADON
+Stonehenge||Stonehenge|OXA-4838|collagen bone|3885.0|40.0||RADON
+Stonehenge||Stonehenge|OXA-4839|collagen bone|3860.0|40.0||RADON
+Stonehenge||Stonehenge|OXA-4840|collagen bone|3985.0|45.0||RADON
+Stonehenge||Stonehenge|OXA-4841|collagen bone|4295.0|60.0||RADON
+Stonehenge||Stonehenge|OXA-4842|collagen bone|4520.0|100.0||RADON
+Stonehenge||Stonehenge|OXA-4843|collagen bone|4315.0|60.0||RADON
+Stonehenge||Stonehenge|OXA-4844|collagen bone|4220.0|60.0||RADON
+Stonehenge||Stonehenge|OXA-4877|collagen bone|3695.0|55.0||RADON
+Stonehenge||Stonehenge|OXA-4878|collagen bone|3740.0|40.0||RADON
+Stonehenge||Stonehenge|OXA-4880|collagen bone|3875.0|55.0||RADON
+Stonehenge||Stonehenge|OXA-4881|collagen bone|4300.0|60.0||RADON
+Stonehenge||Stonehenge|OXA-4882|collagen bone|4270.0|65.0||RADON
+Stonehenge||Stonehenge|OXA-4883|collagen bone|4300.0|70.0||RADON
+Stonehenge||Stonehenge|OXA-4884|collagen bone|3935.0|50.0||RADON
+Stonehenge||Stonehenge|OXA-4885|collagen bone|2840.0|60.0||RADON
+Stonehenge||Stonehenge|OXA-4886|collagen bone|3960.0|60.0||RADON
+Stonehenge||Stonehenge|OXA-4900|collagen bone|3865.0|50.0||RADON
+Stonehenge||Stonehenge|OXA-4901|collagen bone|3800.0|45.0||RADON
+Stonehenge||Stonehenge|OXA-4902|collagen bone|5350.0|80.0||RADON
+Stonehenge||Stonehenge|OXA-4903|collagen bone|3980.0|45.0||RADON
+Stonehenge||Stonehenge|OXA-4904|collagen bone|4365.0|55.0||RADON
+Stonehenge||Stonehenge|OXA-4905|collagen bone|3865.0|40.0||RADON
+Stonehenge||Stonehenge|OXA-4919|charcoal|8520.0|80.0||RADON
+Stonehenge||Stonehenge|OXA-4920|charcoal|8400.0|100.0||RADON
+Stonehenge||Stonehenge|OXA-5044|collagen bone|3785.0|70.0||RADON
+Stonehenge||Stonehenge|OXA-5045|collagen bone|3825.0|60.0||RADON
+Stonehenge||Stonehenge|OXA-5046|collagen bone|3775.0|55.0||RADON
+Stonehenge||Stonehenge|OXA-5981|collagen bone|4220.0|35.0||RADON
+Stonehenge||Stonehenge|OXA-5982|collagen bone|4405.0|30.0||RADON
+Mycenae||Mycenae|P-1454|charcoal|2873.0|57.0|Kutschera/Stadler 2000 73|RADON-B
+Mycenae||Mycenae|P-1455|charcoal|2974.0|49.0|Kutschera/Stadler 2000 73|RADON-B
+Mycenae||Mycenae|P-1456|charcoal|3035.0|65.0|Kutschera/Stadler 2000 73|RADON-B
+Mycenae||Mycenae|P-1457|charcoal|2948.0|49.0|Kutschera/Stadler 2000 73|RADON-B
+Mycenae||Mycenae|P-1459|charcoal|2961.0|50.0|Lawn 1970 580|Vermeersch2019
+Lascaux||Lascaux|SA-102||16100.0|500.0|Nunez 1976|Vermeersch2019
+Giza|Pyramid of Khafre|Giza Khafre Pyramid|SMU-1302|charcoal|4165.0|81.0||MedAfriCarbon
+Skara Brae||Skara Brae|SUERC-12468|bone|3930.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12469|bone|4025.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12470|bone|4005.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12471|bone|4025.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12475|bone|3995.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12476|bone|3930.0|40.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12477|bone|3965.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12478|bone|4095.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12479|bone|4145.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12480|bone|4135.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12481|bone|4085.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12485|bone|4145.0|40.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12486|bone|4150.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12487|bone|4150.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12488|bone|4070.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12489|bone|4145.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12490|bone|4070.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12491|bone|4105.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12495|bone|4185.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12496|bone|4150.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12497|bone|4150.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12681|bone|4030.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12682|bone|3995.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12683|bone|4145.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12684|bone|4140.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12685|bone|4075.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12686|bone|4170.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12687|bone|4170.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12691|bone|4105.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12692|bone|4110.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12693|bone|4155.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12694|bone|4220.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12695|bone|4140.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12696|bone|4100.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12697|bone|4290.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12701|bone|4205.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12702|bone|4445.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12703|bone|4255.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12704|bone|4220.0|30.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12705|bone|4245.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12706|bone|4150.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12707|bone|4205.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12711|bone|4245.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12712|bone|4270.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12713|bone|4300.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12714|bone|4240.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12715|bone|4195.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12716|bone|4145.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12717|bone|4480.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12721|bone|4070.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12722|bone|4125.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12723|bone|4010.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12724|bone|4190.0|30.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12725|bone|4245.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12726|bone|4175.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12727|bone|4140.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12731|bone|4125.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12732|bone|4140.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12733|bone|4240.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12734|bone|4245.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12735|bone|4215.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12736|bone|4200.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12737|bone|4200.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12741|bone|4175.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12742|bone|4145.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12743|bone|4215.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12744|bone|4225.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12745|bone|4045.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12746|bone|4110.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12747|bone|4125.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12751|bone|3840.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12752|bone|3775.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12753|bone|4155.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-12754|bone|4140.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-24240|bone|1525.0|30.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-3126|grain (charred)|4270.0|40.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-3127|grain (charred)|4735.0|40.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-3128|grain (charred)|4555.0|40.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-3129|grain (charred)|4605.0|40.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-3576|bone|4140.0|40.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-3578|bone|4110.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-3582|bone|4145.0|45.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-40339|tooth|2060.0|30.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-4119|grain (charred)|4525.0|40.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-4121|grain (charred)|4530.0|35.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-4958|bone|4015.0|40.0||Bevan2017
+Skara Brae||Skara Brae|SUERC-61322|bone|4284.0|30.0||Bevan2017
+Göbekli Tepe||Göbekli Tepe|UA-19561|pedogenic carbonate|8430.0|80.0|Pustovoytov 2002 3|CALPAL
+Göbekli Tepe||Göbekli Tepe|UA-19562|pedogenic carbonate|8960.0|85.0|Pustovoytov 2002 3|CALPAL
+Göbekli Tepe||Göbekli Tepe|UA-21415|pedogenic carbonate|7459.0|85.0|Marion 2013|CALPAL
+Göbekli Tepe||Göbekli Tepe|UA-21416|pedogenic carbonate|6405.0|70.0|Marion 2013|CALPAL
+Newgrange||Newgrange|UB-2392|charcoal|3985.0|55.0||EUROEVOL
+Newgrange||Newgrange|UB-2393|charcoal|3985.0|45.0||EUROEVOL
+Newgrange||Newgrange|UB-2394|charcoal|3875.0|90.0||EUROEVOL
+Newgrange||Newgrange|UB-360|humic acid|2250.0|45.0||Vermeersch2019
+Newgrange||Newgrange|UB-361|collagen bone|4535.0|105.0|Whittle et al. 2011b|RADON
+Skara Brae||Skara Brae|UB-3665|bone|4092.0|36.0||Bevan2017
+Skara Brae||Skara Brae|UB-3666|bone|4185.0|39.0||Bevan2017
+Skara Brae||Skara Brae|UB-3667|bone|4190.0|29.0||Bevan2017
+Skara Brae||Skara Brae|UB-3668|bone|4129.0|29.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-15768|bone|4731.0|31.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-15769|bone|4728.0|28.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-15770|bone|4894.0|28.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-15771|bone|4508.0|32.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18809|bone|3799.0|28.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18810|bone|4645.0|29.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18811|bone|326.0|41.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18812|bone|4613.0|29.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18813|bone|4705.0|29.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18814|bone|4408.0|38.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18815|bone|4769.0|29.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18816|bone|4475.0|33.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18817|bone|3284.0|25.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18818|bone|3121.0|32.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18819|bone|1680.0|23.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-18820|bone|3787.0|35.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-22179|bone|3807.0|39.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-23505|bone|3822.0|37.0||Bevan2017
+Poulnabrone||Poulnabrone|UBA-23506|bone|4600.0|35.0||Bevan2017
+Nabta Playa||Nabta Playa|X-50||7944.0|40.0||ManningTimpson2014
+Nabta Playa||Nabta Playa|X-51||8580.0|80.0||ManningTimpson2014
+Liangzhu||Liangzhu|ZK-8346|Charcoal|4201.0|23.0|Institute of Archaeology Chinese Academy of Social Sciences&Institute of Earth EnvironmentChinese Academy of Sciences.2011|Wangetal2014
+Liangzhu||Liangzhu|ZK-8347|Charcoal|4372.0|26.0|Institute of Archaeology Chinese Academy of Social Sciences&Institute of Earth EnvironmentChinese Academy of Sciences.2011|Wangetal2014
+Liangzhu||Liangzhu|ZK-8348|Charcoal|4169.0|23.0|Larsson 2019|Wangetal2014

@@ -1,0 +1,314 @@
+"""Local Paleoscope server. Run with python3 atlas.py."""
+from video import read_sources, MEDIA
+from urllib.parse import urlsplit, parse_qs, quote
+import csv
+import json
+import sqlite3
+from pathlib import Path
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+
+BASE = Path(__file__).resolve().parent
+DB = BASE / 'paleoscope.sqlite'
+with (BASE/'data/places.psv').open(encoding='utf-8') as src:
+    PLACES=list(csv.DictReader(src,delimiter='|'))
+for place in PLACES:
+    place['lat']=float(place['lat'])
+    place['lon']=float(place['lon'])
+    place['evidence']=[dict(keys=place.pop('symbols').split(),note=place['summary'],url=place['source'])]
+with (BASE/'data/features.psv').open(encoding='utf-8') as src:
+    FEATURES=list(csv.DictReader(src,delimiter='|'))
+# Keep existing local edits. Only replace these exact retired seed values.
+LEGACY = {'Göbekli Tepe': {'finds': 'T-shaped pillars, Animal reliefs, Flint tools', 'summary': 'Early Neolithic builders set carved limestone pillars in monumental enclosures in southeast Anatolia. The site is part of the Taş Tepeler research project.'},
+          'Newgrange': {'summary': 'A passage tomb in the Boyne Valley admits the winter solstice '
+                          'sunrise through an opening above the entrance.',
+               'form': 'Passage tomb'},
+ 'Ħaġar Qim': {'form': 'Megalithic temple'},
+ 'Giza': {'finds': 'Pyramids, Boat pits, Sarcophagi',
+          'summary': 'Old Kingdom royal tombs dominate a plateau of smaller burials and '
+                     'mortuary buildings.',
+          'note': 'The smaller tombs and causeways show how much social organization lay '
+                  'behind the famous silhouettes.'},
+ 'Poulnabrone': {'summary': 'A sloping limestone capstone covers a Neolithic burial chamber '
+                            'in the Burren. The people buried here span several centuries.'},
+ 'Ġgantija': {'summary': 'Two prehistoric temples stand side by side within a massive stone '
+                         'boundary on Gozo.',
+              'form': 'Megalithic temple'},
+ 'West Kennet Long Barrow': {'summary': 'A long earthen mound covers a sequence of stone '
+                                        'burial chambers near Avebury.',
+                             'form': 'Chambered tomb'}}
+
+
+def database(path=DB):
+    db = sqlite3.connect(path)
+    db.executescript('''
+        CREATE TABLE IF NOT EXISTS sites (
+            name TEXT PRIMARY KEY, country TEXT, lat REAL, lon REAL, age INTEGER,
+            debated INTEGER, finds TEXT, summary TEXT, note TEXT, source TEXT
+        );
+        CREATE TABLE IF NOT EXISTS phases (
+            site TEXT REFERENCES sites(name), subject TEXT, status TEXT,
+            young INTEGER, old INTEGER CHECK(old>=young), basis TEXT,
+            evidence TEXT, source TEXT, counter TEXT, response TEXT,
+            PRIMARY KEY(site,subject)
+        );
+        CREATE TABLE IF NOT EXISTS videos (
+            id TEXT PRIMARY KEY, site TEXT REFERENCES sites(name), record TEXT
+        );
+        CREATE TABLE IF NOT EXISTS library (
+            site TEXT, kind TEXT, label TEXT, url TEXT, credit TEXT DEFAULT '',
+            frame TEXT DEFAULT '', notes TEXT DEFAULT '', UNIQUE(site,kind,url)
+        );
+        CREATE INDEX IF NOT EXISTS library_page ON library(site,kind);
+        CREATE TABLE IF NOT EXISTS research_sources (
+            id INTEGER PRIMARY KEY, site TEXT REFERENCES sites(name), url TEXT, title TEXT,
+            body TEXT, worker TEXT, UNIQUE(site,url,body)
+        );
+        CREATE TABLE IF NOT EXISTS claims (
+            id INTEGER PRIMARY KEY, source_id INTEGER REFERENCES research_sources(id),
+            claim TEXT, quote TEXT, origin TEXT, judge TEXT, support REAL, conflict REAL,
+            status TEXT DEFAULT 'pending', UNIQUE(source_id,origin,claim)
+        );
+        CREATE TABLE IF NOT EXISTS density (lat REAL, lon REAL, age INTEGER, n INTEGER);
+    ''')
+    with db:
+        # Upgrade existing catalogues without replacing local descriptions or bookmarks.
+        columns = {row[1] for row in db.execute('pragma table_info(sites)')}
+        for field in ('scope', 'form'):
+            if field not in columns:
+                db.execute(f'alter table sites add column {field} text')
+        with (BASE / 'data/sites.psv').open(encoding='utf-8') as src:
+            for row in csv.DictReader(src, delimiter='|'):
+                row['age'] = int(row['age']) if row['age'] else None
+                if row['source'].isdecimal():
+                    row['source'] = f"https://whc.unesco.org/en/list/{row['source']}/"
+                db.execute("""
+                    insert into sites(name,country,lat,lon,age,debated,finds,summary,note,source,scope,form)
+                    values(:name,:country,:lat,:lon,:age,:debated,:finds,:summary,:note,:source,:scope,:form)
+                    on conflict(name) do update set
+                        scope=coalesce(sites.scope, excluded.scope),
+                        form=coalesce(sites.form, excluded.form)
+                    where sites.scope is null or sites.form is null
+                """, row)
+                if row['name']=='Göbekli Tepe':
+                    db.execute('update sites set summary=? where name=? and summary=?',
+                               (row['summary'],row['name'],'Early Neolithic builders set carved limestone pillars in monumental enclosures in southeast Anatolia.'))
+                for field, previous in LEGACY.get(row['name'], {}).items():
+                    db.execute(f'update sites set {field}=? where name=? and {field}=?',
+                               (row[field],row['name'],previous))
+        with (BASE / 'data/phases.psv').open(encoding='utf-8') as src:
+            rows = csv.reader(src, delimiter='|')
+            next(rows)
+            db.executemany('insert or ignore into phases values(?,?,?,?,?,?,?,?,?,?)', rows)
+        for item in read_sources():
+            if not db.execute('select 1 from sites where name=?',(item['site'],)).fetchone():
+                raise ValueError(f"Unknown video site {item['site']}")
+            db.execute('insert or replace into videos values(?,?,?)',
+                       (item['id'],item['site'],json.dumps(item)))
+        if not db.execute('select 1 from density').fetchone():
+            db.executemany('insert into density values(?,?,?,?)',
+                           json.loads((BASE / 'data/density.json').read_text()))
+        index_library(db)
+    return db
+
+SAMPLE_SOURCE='https://www.p3k14c.org/download/'
+KINDS = ('References','Research','Chronology','Radiocarbon','Images','Videos','3D scans','Plans','Monuments','Features')
+PAGE_SIZE = 12
+
+def index_library(db):
+    """Rebuild the derived index from the catalogue and the owner's link files."""
+    db.execute('delete from library')
+    sites={row[0] for row in db.execute('select name from sites')}
+
+    def add(site,kind,label,url,credit='',frame='',moments=None):
+        if site not in sites or kind not in KINDS or not url.startswith('https://') or not urlsplit(url).hostname:
+            raise ValueError(f'Invalid reference for {site}: {kind}, {url}')
+        db.execute('''insert into library(site,kind,label,url,credit,frame,notes)
+                      values(?,?,?,?,?,?,?)
+                      on conflict(site,kind,url) do update set label=library.label||' · '||excluded.label
+                      where library.kind in ('Chronology','Monuments','Features') and library.label!=excluded.label''',
+                   (site,kind,label,url,credit,frame,json.dumps(moments,ensure_ascii=False) if moments else ''))
+
+    for site,url in db.execute('select name,source from sites'):
+        add(site,'References',site+' · Site overview',url)
+    for site,subject,status,url,response in db.execute('select site,subject,status,source,response from phases'):
+        add(site,'Chronology',subject,url,'Disputed proposal' if status=='hypothesis' else status.title())
+        if response:
+            add(site,'Chronology',subject+' · Further evidence',response)
+    with (BASE/'data/media.psv').open(encoding='utf-8') as src:
+        for row in csv.DictReader(src,delimiter='|'):
+            add(row['site'],row['kind'],row['label'],row['url'],row['credit'],row['preview'])
+    # Only human-approved summaries enter the public index. Keep full texts and scores local.
+    for site,url,title,claims in db.execute('''
+            select site,url,min(title),group_concat(claim,' · ') from research_sources s
+            join claims c on c.source_id=s.id where c.status='approved' and c.origin='worker'
+            group by site,url'''):
+        add(site,'Research',claims,url,title)
+    for file in ('references.psv','private.psv'):
+        path=BASE/'data'/file
+        if path.exists():
+            with path.open(encoding='utf-8') as src:
+                for row in csv.DictReader(src,delimiter='|'):
+                    try:
+                        add(row['site'],row['kind'],row['label'],row['url'])
+                    except (KeyError,ValueError,TypeError,AttributeError):
+                        if file!='private.psv':
+                            raise
+                        print('Skipping invalid private reference for',row.get('site'),flush=True)
+    for row in FEATURES:
+        add(row['site'],'Features',row['observation'],row['url'])
+    for place in PLACES:
+        add(place['site'],'Monuments',place['name'],place['source'])
+        add(place['site'],'Features',place['name']+' · '+place['summary'],place['source'])
+    with (BASE/'data/samples.psv').open(encoding='utf-8') as src:
+        for sample in csv.DictReader(src,delimiter='|'):
+            sample['age']=float(sample['age'])
+            sample['error']=float(sample['error'])
+            # Distinct measurements share the dataset URL. Index each lab ID separately.
+            add(sample['site'],'Radiocarbon',sample['lab'],SAMPLE_SOURCE+'#'+quote(sample['lab']),
+                'p3k14c 2022.06',moments=sample)
+    for site,record in db.execute('select site,record from videos order by id'):
+        v=json.loads(record)
+        url='https://www.youtube.com/watch?v='+v['id']
+        credit=v['channel']
+        add(site,'Videos',v['title'],url,credit+(' · Auto captions' if v.get('automatic') else ''),moments=v['moments'])
+        for t,caption in v['photos']:
+            add(site,'Images',caption,url+f'&t={t}s',credit,f"{v['id']}-{t}.jpg")
+        for label,href in v.get('sources',[]):
+            add(site,'Images' if 'commons.wikimedia.org/wiki/File:' in href else 'References',label,href)
+
+
+def library_page(db,site,kind,query='',page=1):
+    counts=dict(db.execute('select kind,count(*) from library where site=? group by kind',(site,)))
+    where='site=? and kind=?'
+    args=[site,kind]
+    if query:
+        where+=" and instr(lower(label||' '||credit||' '||url||' '||notes),lower(?))"
+        args.append(query)
+    total=db.execute('select count(*) from library where '+where,args).fetchone()[0]
+    rows=db.execute('select label,url,credit,frame,notes from library where '+where+
+                    ' order by rowid limit ? offset ?',(*args,PAGE_SIZE,(page-1)*PAGE_SIZE))
+    items=[]
+    for label,url,credit,frame,notes in rows:
+        item=dict(label=label,url=url,credit=credit)
+        if frame and url.startswith('https://commons.wikimedia.org/wiki/File:'):
+            filename=Path(frame).name
+            item['thumbnail']=('/api/thumbnail?frame='+quote(filename) if (MEDIA/filename).is_file()
+                               else 'https://upload.wikimedia.org/wikipedia/commons/thumb/'+frame+'/500px-'+filename)
+        elif frame:
+            item['frame']=frame if (MEDIA/frame).is_file() else None
+        if kind=='Radiocarbon' and notes:
+            item['url']=SAMPLE_SOURCE
+            item['sample']=json.loads(notes)
+        elif notes:
+            item['moments']=json.loads(notes)
+        items.append(item)
+    return dict(counts={k:counts[k] for k in KINDS if k in counts},total=total,items=items,size=PAGE_SIZE)
+
+
+def catalogue(db):
+    result = db.execute('''select name,country,lat,lon,age,debated,finds,summary,note,source,scope,form
+                           from sites order by name''')
+    keys = [field[0] for field in result.description]
+    sites = {row[0]: dict(zip(keys,row), phases=[],evidence=[]) for row in result}
+    for row in FEATURES:
+        sites[row['site']]['evidence'].append(dict(keys=row['symbols'].split(),note=row['observation'],url=row['url']))
+    phases = db.execute('select * from phases order by rowid')
+    fields = [field[0] for field in phases.description]
+    for row in phases:
+        sites[row[0]]['phases'].append(dict(zip(fields,row)))
+    for place in PLACES:
+        sites[place['site']].setdefault('places',[]).append(dict(place,evidence=list(place['evidence'])))
+    for site,place,count in db.execute('''select site,json_extract(notes,'$.place'),count(*) from library
+            where kind='Radiocarbon' and notes!='' group by 1,2'''):
+        record=sites[site]
+        if place:
+            record=next(p for p in record['places'] if p['name']==place)
+        record['evidence'].append(dict(keys=['carbon'],url=SAMPLE_SOURCE,
+            note=f'{count} radiocarbon sample'+('s' if count!=1 else '')+' in p3k14c 2022.06. Construction link unverified.'))
+    return list(sites.values())
+
+class Handler(SimpleHTTPRequestHandler):
+    def __init__(self,*args,**kwargs):
+        super().__init__(*args,directory=str(BASE/'web'),**kwargs)
+
+    def parse_request(self):
+        if not super().parse_request():
+            return False
+        host=self.headers.get('Host','').lower()
+        if host not in {h+suffix for h in ('127.0.0.1','localhost')
+                        for suffix in ('',f':{self.server.server_port}')}:
+            self.send_error(403)
+            return False
+        return True
+
+    def list_directory(self,path):
+        self.send_error(404)
+
+    def send_head(self):
+        path=Path(self.translate_path(self.path))
+        root=BASE/'web'
+        if not path.resolve().is_relative_to(root) or any(
+                part.startswith('.') for part in path.relative_to(root).parts):
+            return self.send_error(404)
+        return super().send_head()
+
+    def end_headers(self):
+        # Revalidate local modules together after the preview is updated.
+        self.send_header("Cache-Control", "no-cache")
+        self.send_header('Referrer-Policy','no-referrer')
+        self.send_header('X-Content-Type-Options','nosniff')
+        self.send_header('Content-Security-Policy',
+            "default-src 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'; "
+            "form-action 'none'; img-src 'self' data: https://upload.wikimedia.org; "
+            "connect-src 'self' https://tiles.maps.eox.at https://s3.amazonaws.com")
+        super().end_headers()
+
+    def do_GET(self):
+        url=urlsplit(self.path)
+        if url.path=='/api/thumbnail':
+            frame=parse_qs(url.query).get('frame',[''])[0]
+            if (Path(frame).name!=frame or frame.startswith('.') or not frame.lower().endswith('.jpg')
+                    or not (MEDIA/frame).resolve().is_relative_to(BASE/'web') or not (MEDIA/frame).is_file()):
+                return self.send_error(404)
+            try:
+                from PIL import Image
+                from io import BytesIO
+                with Image.open(MEDIA/frame) as image:
+                    image.thumbnail((460,320))
+                    out=BytesIO()
+                    image.convert('RGB').save(out,'JPEG',quality=78)
+            except (ImportError,OSError):
+                return self.send_error(404)
+            self.send_response(200)
+            self.send_header('Content-Type','image/jpeg')
+            self.send_header('Content-Length',str(out.tell()))
+            self.end_headers()
+            self.wfile.write(out.getvalue())
+            return
+        if url.path not in ('/api/atlas','/api/library','/api/video-search'):
+            return super().do_GET()
+        params=dict((k,v[0]) for k,v in parse_qs(url.query).items())
+        query=params.get('q','').strip()
+        with sqlite3.connect(DB) as db:
+            if url.path=='/api/library':
+                page=params.get('page','1')
+                if not page.isdecimal() or len(page)>9 or int(page)<1:
+                    return self.send_error(400,'Invalid page')
+                payload=library_page(db,params.get('site',''),params.get('kind','References'),query,int(page))
+            elif url.path=='/api/video-search':
+                payload=[r[0] for r in db.execute(
+                    '''select distinct site from library where (kind='Videos' or (frame!='' and url like 'https://www.youtube.com/%'))
+                       and instr(lower(label||' '||credit||' '||url||' '||notes),lower(?))''',(query,))]
+            else:
+                payload=dict(sites=catalogue(db))
+        data=json.dumps(payload,separators=(',',':')).encode()
+        self.send_response(200)
+        self.send_header('Content-Type','application/json')
+        self.send_header('Content-Length',str(len(data)))
+        self.end_headers()
+        self.wfile.write(data)
+
+if __name__ == '__main__':
+    database().close()
+    print('Paleoscope at http://127.0.0.1:8765', flush=True)
+    ThreadingHTTPServer(('127.0.0.1',8765),Handler).serve_forever()
