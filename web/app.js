@@ -1,3 +1,4 @@
+import {setupHistory} from './history.js'
 import {setupAI} from './ai.js'
 import {setupSites,editSite,cancelPlacement} from './sites.js'
 import {applyFinds,symbols,editFinds,compareSources} from "./finds.js"
@@ -23,7 +24,7 @@ const icons={
 const icon=k=>'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[k]+'"/></svg>'
 document.querySelectorAll('i').forEach(el=>el.innerHTML=icon(el.dataset.icon))
 const results=$('#results'),detail=$('#detail'),query=$('#query'),limit=$('#limitAge')
-let sites=[],filtered=[],tab='atlas',selected,age=0
+let historyPanel,sites=[],filtered=[],tab='atlas',selected,age=0
 const form=$('#form'),status=$('#siteStatus')
 const saved=new Set(JSON.parse(localStorage.getItem('paleoscope.saved')||'[]'))
 const num=n=>n.toLocaleString('en-US')
@@ -33,6 +34,7 @@ const close='<button class="close" aria-label="Close">'+icon('x')+'</button>'
 let nearby,matchAny=true
 const chosen=new Set()
 function switchTab(next,group){
+  if(innerWidth<=950&&(next!=='atlas'||group))historyPanel?.close()
   if(innerWidth<=740&&next!=='atlas')collapse(false)
   nearby=group
   tab=next;selected=null;detail.hidden=true
@@ -124,10 +126,21 @@ function site(s,focus=true){
         <div id="recentLinks"></div>
       </section>
     </div>
+    <div class="siteActions"><button id="openHistory">${icon('clock')} Chronology</button><button id="openBoard" aria-haspopup="dialog">${icon('layers')} Claims board</button></div>
     <button id="openLibrary" aria-haspopup="dialog">${icon('layers')} Sources & media ${icon('chevron')}</button>`
   if(s.places)$('#explorePlaces').onclick=()=>explore(s)
   if(s.local)$('#editSite').onclick=()=>editSite(s)
   $('#openLibrary').onclick=()=>openLibrary(s.name,'References','',s.local?s.source:null)
+  $('#openHistory').onclick=()=>historyPanel.open(s)
+  $('#openBoard').onclick=async e=>{
+    const button=e.currentTarget
+    button.disabled=true
+    try{
+      const {openBoard}=await import('./board.js')
+      if(selected===s&&button.isConnected)openBoard(s)
+    }catch(error){button.textContent='Retry claims board';console.error(error)}
+    finally{button.disabled=false}
+  }
   card(s,p=>placeCard(s,p))
   mountFinds(s)
   $('#match').textContent=matchLabel(s)
@@ -170,6 +183,7 @@ function site(s,focus=true){
   if(focus&&!focusSite(s))move(s.lat,s.lon,2.4)
 }
 function showMap(){
+  historyPanel?.refresh(selected)
   $('#counts').textContent=filtered.length+(filtered.length===1?' site':' sites')
   update($('#markers').checked?filtered:[],chosen,$('#labels').checked,selected,site,group=>switchTab(tab,group),placeCard)
 }
@@ -177,11 +191,11 @@ function render(){
   syncLayers()
   markMatches()
   const restricted=chosen.size||form.value||status.value!=='both'
-  $('#allSites').hidden=!(restricted||selectedCountries.size||limit.checked||query.value||tab==='saved')
+  $('#allSites').hidden=!(historyPanel.active()||restricted||selectedCountries.size||limit.checked||query.value||tab==='saved')
   const term=fold(query.value.trim())
   age=limit.checked?Number($('#sea').value):0
   const eligible=sites.filter(s=>{
-    s.match=match(s,age,!limit.checked)
+    s.match=match(s,age,!limit.checked,historyPanel.filters())
     return s.match&&(!selectedCountries.size||selectedCountries.has(countryName(s.country)))&&
       (status.value==='both'||status.value===(s.local?'local':s.debated?'debated':'known'))&&
       (!form.value||(form.value==='*'?!!s.form:s.form===form.value))&&
@@ -287,6 +301,7 @@ $('#viewAll').onclick=$('#allSites').onclick=()=>{
   chosen.clear();matchAny=true
   form.value='';status.value='both'
   limit.checked=false
+  historyPanel.reset()
   guide.close()
   if(selectedCountries.size)select('')
   switchTab('atlas')
@@ -311,7 +326,7 @@ $('#display').onchange=e=>{
   if(e.target.id==='labels')setLabels(e.target.checked)
   if(e.target.id==='markers')showMap()
 }
-limit.onchange=()=>{$('#eventClose').click();render()}
+limit.onchange=()=>{if(limit.checked)historyPanel.clear();$('#eventClose').click();render()}
 $('#sea').addEventListener('input',()=>{if(limit.checked)render()})
 
 $('#about').onclick=()=>$('#info').showModal()
@@ -335,14 +350,16 @@ query.oninput=()=>{
 query.onkeydown=e=>{if(e.key==='Enter'&&filtered.length){query.blur();site(filtered[0])}}
 window.onkeydown=e=>{
   if($('dialog[open]')||e.target.closest('.editor,.personalNote'))return
-  if(e.key==='Escape'){if(cancelPlacement())return;if(selected)switchTab(tab);else switchTab('atlas');query.blur()}
+  if(e.key==='Escape'){if(cancelPlacement()||historyPanel?.escape())return;if(selected)switchTab(tab);else switchTab('atlas');query.blur()}
   if(e.key==='/'&&document.activeElement!==query){e.preventDefault();query.focus()}
 }
 try{
   const [data]=await Promise.all([fetch('/api/atlas').then(r=>r.json()),init()])
   sites=data.sites
+  historyPanel=setupHistory(sites,render,collapse,()=>selected)
   setupAI(sites,()=>selected)
   setupSites(sites,fold,s=>{
+    historyPanel.reset()
     if(s)applyFinds(s)
     $('#markers').checked=true
     if(s&&selectedCountries.size&&!selectedCountries.has(countryName(s.country)))select('')

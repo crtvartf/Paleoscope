@@ -21,6 +21,17 @@ Select a site to open four tabs. The date opens dating evidence and **Sources & 
 
 Run `python3 check_panels.py` against the preview for desktop and mobile checks.
 
+## Claims board
+
+Open **Claims board** on a site. Search the list by text or source. It includes the overview, phase descriptions, counterpoints, monument and feature observations, active personal proposals, approved research summaries and timestamped video notes where available. Review source links before relying on an observation. A single research entry may summarize several claims from the same publication. The board keeps a snapshot of the wording when placed. Recheck the list and source for later changes.
+
+- **+ Board** places a card. **Locate** recentres it. **+ Claim** adds a private, unreviewed claim to the list and board. A citation is optional and must use HTTPS if supplied.
+- Double-click empty space, press **N** or choose **+ Note** to write. Drag a card to move it. Drag the background to pan, scroll to zoom, or use **Fit**.
+- **Connect** links two cards. Pick the first and then the second. Change the relationship to **Supports** or **Challenges** for a directional connection. **Group** lets you select cards and finish the group to move them together.
+- Remove a card with **×**. A personal claim stays in the list until deleted in its editor. Removing a note removes its text. Undo and redo retain up to 40 recent changes while the board stays open. Use Ctrl/Cmd+Z and Ctrl/Cmd+Shift+Z outside the editor.
+
+This browser stores a separate board for each site name. It has no cloud backup. Clearing site data removes personal work. If another tab changes a board, reopen it to load that change. A failed save leaves the previous board intact. The board never approves a claim, edits shared records or launches model calls.
+
 ## Personal sites
 
 Choose **+ Add site** in the header. Zoom and pan, then select a point, or choose **Enter coordinates** for a latitude and longitude in decimal degrees. Check the suggested country, especially near borders and underwater. Escape cancels placement.
@@ -72,11 +83,19 @@ For a rebuild, unpack the [grid-registered NetCDF](https://www.ngdc.noaa.gov/mgg
 
 ## Comparing ages
 
+Open **Chronology** from a site, **Explore → Chronology → Explore time ranges**, or the chevron above the Earth timeline. Choose additional sites to compare them on a common scale. Click the phase count beside a site to expand its individual rows. Each turquoise track represents a separate approximate interval. Diamonds mark estimates or periods too narrow for the current zoom. A gap means these records offer no intervening interval. It cannot establish abandonment or uninterrupted occupation.
+
+Drag the scale to pan and scroll over it to zoom. **Fit** frames the compared phases. Select a label or mark to inspect its evidence, zoom to the phase or preview Earth at its midpoint. The **Earth** slider controls the existing coastline and glacier models over the last 24,000 years. Older phases remain available in the comparison. **BP** switches the display to an approximate BCE/CE scale using the catalogue convention. Interval inputs remain in years before present. No raw laboratory measurements are converted by this control.
+
+Drag either interval handle or enter older and younger bounds and choose **Filter map**. A site qualifies when at least one visible phase overlaps the selected interval, including either boundary. Use **Clear** to remove the interval. Closing the dock keeps the filter. **Hide younger sites** and an explicit interval replace each other. Toggle later use, alternative dates and personal hypotheses separately under **Explore → Chronology**.
+
+The four Earth events appear below the planetary slider. Fine ticks preserve the dates when neighbouring icons need more room. Focus, hover or select an icon for its label. **Explore → Chronology → Event glyphs** or [the local picker](http://127.0.0.1:8765/#event-glyphs) offers three choices per event. Selections stay in this browser.
+
 The age filter asks whether any qualifying phase could meet the minimum. The oldest end of a range determines inclusion. A dashed amber ring and an index label flag partial overlaps and hypotheses. A range may represent a period of activity, a reign or an estimated date. Read the attached evidence before interpreting it. BCE dates use a rounded 2000 CE reference and single estimates retain their approximate status.
 
 - A separately attributed proposal can keep an individual structure’s site visible beyond its reference age. The date on the card identifies disputed proposals and personal hypotheses. Open the date to compare them with the reference evidence.
 - **Hide younger sites** excludes undated records and uses the timeline value as the minimum. The slider, event markers, event menu and return to present button all update the cutoff.
-- Click the date on the site card to open **Dating evidence**. It separates occupation, construction and later reuse. Reuse never extends the original construction date. The initial 16 phase entries cover eleven sites. Other records retain approximate catalogue dates until evidence is added.
+- Click the date on the site card to open **Dating evidence**. It separates occupation, construction and later reuse. Reuse never extends the original construction date. The 38 phase entries cover 31 sites. Other records retain approximate catalogue dates until evidence is added.
 - **Add an age hypothesis** saves a structure, observation, basis and proposed age range in this browser. You can edit or remove one proposal per site. This does not modify the SQLite catalogue. A proposal is a scenario, not an archaeological validation.
 
 The sourced phase records are in `data/phases.psv`. Startup adds missing records keyed by site and subject. Run `python3 check_dates.py` with the same prerequisites as the map check to exercise age and hypothesis behavior.

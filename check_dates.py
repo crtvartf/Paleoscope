@@ -37,7 +37,7 @@ def check(page):
     assert page.locator('.row').count()==4
     page.fill('#query','Turkey')
     assert not page.is_checked('#limitAge')
-    assert page.locator('.row').count()==8
+    assert page.locator('.row').count()==28
     page.click('#featurePicker')
     page.click('[data-glyph=under]')
     page.click('#doneFeatures')

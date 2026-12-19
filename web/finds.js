@@ -19,8 +19,12 @@ const id=s=>s.site?s.site+'/'+s.name:s.name
 const featureKey=f=>f.key==='waste'?'midden':f.key
 const active=f=>!f.retracted&&names[featureKey(f)]&&citation(f.url)
 
+export function proposals(s){
+  return (saved[id(s)]||[]).filter(active)
+}
+
 export function applyFinds(s){
-  const personal=(saved[id(s)]||[]).filter(active)
+  const personal=proposals(s)
   s.ownTags=[...new Set([...tags(s),...personal.map(featureKey)])]
   s.findText=[...s.ownTags.map(k=>names[k]),...personal.map(f=>f.note)].join(' ')
   s.filterTags=new Set(s.ownTags)

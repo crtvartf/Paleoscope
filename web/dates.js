@@ -14,18 +14,24 @@ export function phases(site){
 }
 
 // Test each phase separately. A gap between phases is never a continuous age range.
-export function match(site,cutoff,leads){
+export function visiblePhases(site,filters){
+  return phases(site).filter(p=>!filters?.exclude.has(p.status))
+}
+
+export function match(site,cutoff,leads,filters){
+  const period=filters?.period
   const lead=site.scope==='lead'
-  const records=phases(site)
-  const phase=records.find(p=>p.status!=='reuse'&&p.old!=null&&p.old>=cutoff)
+  const records=visiblePhases(site,filters)
+  const phase=records.find(p=>p.old!=null&&(period?
+    p.old>=period.young&&p.young<=period.old:p.status!=='reuse'&&p.old>=cutoff))
   if(!phase){
-    if(!lead||!leads)return null
+    if(period||!lead||!leads)return null
     const reference=records.find(p=>p.status==='reference'||p.status==='unknown')
     if(!reference)return null
     return {outside:true,phase:reference,display:range(reference),label:reference.old==null?'Research lead':'Outside age filter'}
   }
-  const proposed=phase.status!=='reference'
-  const reason=phase.young<cutoff?'Range overlaps':''
+  const proposed=['hypothesis','personal'].includes(phase.status)
+  const reason=phase.status==='reuse'?labels.reuse:phase.young<cutoff?'Range overlaps':''
   return {phase, proposed, reason, display:range(phase), label:[proposed?labels[phase.status]:'',reason].filter(Boolean).join(' · ')}
 }
 

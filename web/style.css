@@ -242,20 +242,28 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 #glaciers:checked{accent-color:#bce6fb}
 #events{background:var(--inset);color:#edf4f6;padding:6px;border-radius:6px;border:1px solid #695846;font-size:12px}
 #events{width:148px;color:#ffd69e}
-#time #eventCard{position:absolute;bottom:calc(100% + 9px);right:0;padding:14px;display:grid;font-size:12px}
-#time #eventCard{left:0;right:auto;width:min(330px,100%);z-index:2}
+#time #eventCard{position:absolute;bottom:0;right:calc(100% + 10px);width:clamp(232px,20vw,306px);max-height:55dvh;overflow:auto;padding:14px;display:grid;font-size:12px;line-height:1.55;z-index:2}
+@media(max-width:740px){#time #eventCard{left:0;right:auto;bottom:calc(100% + 9px);width:min(310px,100%)}}
+@media(min-width:741px) and (max-width:1150px){
+ main:has(#detail:not([hidden]),#results:not([hidden])) #time #eventCard{left:0;right:auto;bottom:calc(100% + 9px)}
+}
 #eventCard .close{position:absolute;right:9px;top:9px}
 #eventCard h2{color:#ffd295;font-size:22px;margin:0 20px 0 0}
 #eventCard p{margin:0}
 #level{display:block;font-size:12px;white-space:nowrap;margin-top:3px}
 #time #shelf{position:absolute;left:0;bottom:100%;margin-bottom:5px;font-size:11px;background:#2a231df5;border-radius:5px;padding:4px 7px;pointer-events:none}
 #ruler{position:relative;min-width:0;padding:0 6px}
-#curve{display:block;width:100%;height:34px}
-#eventMarks{position:absolute;inset:0 6px auto;height:34px}
-#eventMarks:before{content:'';position:absolute;left:var(--pos);height:44px;width:1px;background:#baf7f0;pointer-events:none}
-#eventMarks button{position:absolute;width:18px;height:18px;transform:translate(-50%,-50%)}
-#eventMarks button:after{content:'';width:8px;height:8px;background:#ffb571;transform:rotate(45deg);border:1px solid #392819;box-shadow:0 0 4px #0006}
-#eventMarks button:is(:hover,:focus-visible):after{background:white}
+#curve{display:block;width:100%;height:28px}
+#seaNeedle{position:absolute;inset:0 6px auto;height:35px;pointer-events:none}
+#seaNeedle:before{content:'';position:absolute;left:var(--pos);height:100%;width:1px;background:#baf7f0}
+#eventMarks{position:relative;height:24px}
+#eventMarks button{position:absolute;bottom:0;transform:translateX(-50%);height:25px;color:#c6b59d;outline-offset:-1px}
+#eventMarks button:before{content:'';position:absolute;top:-3px;left:calc(50% + var(--shift));width:1px;height:4px;background:currentColor;opacity:.65}
+#eventMarks svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.78;transition:opacity .15s,filter .15s}
+#eventMarks button:is(:hover,:focus-visible,[aria-pressed=true]){color:#ffcb88;z-index:2}
+#eventMarks button:is(:hover,:focus-visible,[aria-pressed=true]) svg{opacity:1;filter:drop-shadow(0 0 4px #ffae5699)}
+#eventMarks button span{display:none;pointer-events:none;position:absolute;bottom:100%;padding:5px 8px;white-space:nowrap;border-radius:4px;background:#201c19;color:#ffddb1;font:11px Space;box-shadow:0 2px 6px #0005}
+#eventMarks button:is(:hover,:focus-visible) span{display:block}
 #sea{display:block;width:calc(100% + 12px);height:14px;margin:0 -6px 3px;accent-color:#70ddd2;cursor:ew-resize}
 #ticks{margin:0 -4px}
 #time #ticks{font-size:10px}
@@ -264,8 +272,8 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
  #timelineTools{margin-left:auto}
  #time #timelineTools{gap:5px;font-size:11px;min-width:123px}
  #events{width:126px}
- #curve,#eventMarks{height:26px}
- #eventMarks:before{height:33px}
+ #curve{height:22px}
+ #seaNeedle{height:29px}
  #years{font-size:17px}
  .seaValue{gap:3px!important}
  #time .seaValue #reset{margin:0}
@@ -273,10 +281,6 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 @media(max-width:740px){
  #distance{bottom:216px}
 }
-#eventMarks button:last-child{transform:translate(-28%,25%)}
-#eventMarks button:nth-last-child(2){transform:translate(-75%,-94%)}
-#eventMarks button:first-child{transform:translate(-70%,-15%)}
-#eventMarks button:nth-child(2){transform:translate(-25%,-90%)}
 #time:has(#eventCard:not([hidden])) #shelf{display:none}
 
 @media(max-width:370px){

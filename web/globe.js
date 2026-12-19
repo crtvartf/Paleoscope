@@ -153,7 +153,7 @@ function draw(){
   if(survey)drawSurvey()
   // Reserve space for map controls before choosing a side for each label.
   const top=earth.getBoundingClientRect().top
-  const taken=['#layers','#tools','#time'].map(id=>{
+  const taken=['#layers','#tools','#time','#historyDock'].map(id=>{
     const box=document.querySelector(id).getBoundingClientRect()
     return [box.left,box.top-top,box.right,box.bottom-top]
   })
@@ -471,6 +471,7 @@ export async function init(){
     sky.fillRect(Math.random()*820,Math.random()*620,Math.random()*1.7,1)
   }
   document.querySelector('#sky').style.backgroundImage='url('+stars.toDataURL()+')'
-  new ResizeObserver(refresh).observe(document.querySelector('#layers'))
+  const layout=new ResizeObserver(refresh)
+  for(const id of ['#layers','#historyDock'])layout.observe(document.querySelector(id))
   window.addEventListener('resize',resize);resize()
 }
