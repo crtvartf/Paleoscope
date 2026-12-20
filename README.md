@@ -26,7 +26,7 @@ Satellite imagery, close-up elevation tiles and some photo previews use external
 
 ![Egypt in satellite view with Giza selected and its photographs, evidence glyphs, date and site tabs open](docs/screenshots/giza.png)
 
-**Compare site histories.** Open Yumuktepe and choose [Chronology](docs/atlas.md#comparing-ages). Compare its two recorded phases with another site and filter the map to a period. Open the [Claims board](docs/atlas.md#claims-board) to arrange sources, write notes and connect competing interpretations in this browser.
+**Compare site histories.** Open Yumuktepe and choose [Chronology](docs/atlas.md#comparing-ages). Search for another site to compare its dates with the two recorded phases at Yumuktepe. Bars show periods and diamonds show single estimates. Open the [Claims board](docs/atlas.md#claims-board) to arrange glyphs, attach sources, write notes and connect competing interpretations in this browser.
 
 **Search by observation.** Open **Features** and select several glyphs. Try **Notable chemicals** and **Human remains**. Switch from **Match any** to **Match all** to narrow the results, then open **Sources** to compare citations.
 

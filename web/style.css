@@ -32,7 +32,7 @@ canvas,#sky,#pins{position:absolute;inset:0;width:100%;height:100%}#traces,#pins
 #tools button:hover{color:var(--hot)}#plus,#fit{border-left:1px solid var(--line);border-radius:0}
 #north{position:relative;border-radius:50%;background:#37312bec;border:1px solid #ffffff52}
 #north svg{transform:translateY(2px)}
-#time{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);width:min(680px,54vw);padding:11px 16px;display:flex;align-items:center;gap:18px}
+#time{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);width:min(748px,58vw);padding:11px 16px;display:flex;align-items:center;gap:18px}
 #time>div{gap:9px;font-size:14px;font-weight:500}#years{color:var(--hot);font:500 21px Lithic,serif;white-space:nowrap}#reset{margin-left:auto;color:var(--dim)}
 #time #ticks{justify-content:space-between;color:#c5b9ab;font:11px Mono}
 #stats,#position{position:absolute;bottom:19px;color:#dfd2c1;font:11px Mono;text-shadow:0 1px 3px black;pointer-events:none}#stats{left:16px;gap:8px}#stats b{width:6px;height:6px;background:var(--hot);border-radius:50%}#position{right:16px}
@@ -235,21 +235,19 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 .pin.uncertain span,.row time em{color:#ffd490}
 #options summary{display:list-item;cursor:pointer;font-size:13px;font-weight:500;padding:6px 0}
 #time{gap:14px}
-#time #timelineTools{display:grid;min-width:145px;font-size:12px}
+#time #timelineTools{display:grid;min-width:122px;font-size:12px}
 #timelineTools label{display:flex;align-items:center;gap:5px}
 #timelineTools input{margin:0;accent-color:var(--hot)}
 #timelineTools .iceKey{color:#bce6fb}
 #glaciers:checked{accent-color:#bce6fb}
-#events{background:var(--inset);color:#edf4f6;padding:6px;border-radius:6px;border:1px solid #695846;font-size:12px}
-#events{width:148px;color:#ffd69e}
-#time #eventCard{position:absolute;bottom:0;right:calc(100% + 10px);width:clamp(232px,20vw,306px);max-height:55dvh;overflow:auto;padding:14px;display:grid;font-size:12px;line-height:1.55;z-index:2}
-@media(max-width:740px){#time #eventCard{left:0;right:auto;bottom:calc(100% + 9px);width:min(310px,100%)}}
-@media(min-width:741px) and (max-width:1150px){
- main:has(#detail:not([hidden]),#results:not([hidden])) #time #eventCard{left:0;right:auto;bottom:calc(100% + 9px)}
+#time #eventCard{position:absolute;bottom:calc(100% + 9px);right:0;width:min(310px,100%);max-height:55dvh;overflow:auto;padding:14px;display:grid;font-size:12px;line-height:1.55;z-index:2}
+@media(min-width:1240px){
+ main:not(:has(#detail:not([hidden]),#results:not([hidden]))) #time #eventCard{bottom:17px;left:calc(100% + 10px);right:auto;width:clamp(220px,19vw,306px)}
 }
 #eventCard .close{position:absolute;right:9px;top:9px}
 #eventCard h2{color:#ffd295;font-size:22px;margin:0 20px 0 0}
 #eventCard p{margin:0}
+#eventCard #chooseEvents{justify-self:end;font-size:11px;color:var(--dim);margin-top:-25px}
 #level{display:block;font-size:12px;white-space:nowrap;margin-top:3px}
 #time #shelf{position:absolute;left:0;bottom:100%;margin-bottom:5px;font-size:11px;background:#2a231df5;border-radius:5px;padding:4px 7px;pointer-events:none}
 #ruler{position:relative;min-width:0;padding:0 6px}
@@ -257,11 +255,15 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 #seaNeedle{position:absolute;inset:0 6px auto;height:35px;pointer-events:none}
 #seaNeedle:before{content:'';position:absolute;left:var(--pos);height:100%;width:1px;background:#baf7f0}
 #eventMarks{position:relative;height:24px}
-#eventMarks button{position:absolute;bottom:0;transform:translateX(-50%);height:25px;color:#c6b59d;outline-offset:-1px}
-#eventMarks button:before{content:'';position:absolute;top:-3px;left:calc(50% + var(--shift));width:1px;height:4px;background:currentColor;opacity:.65}
-#eventMarks svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.78;transition:opacity .15s,filter .15s}
+#eventMarks button{position:absolute;bottom:0;transform:translateX(-50%);height:25px;color:#c6b59d;outline-offset:-1px;container-type:inline-size}
+#eventMarks button:before{content:'';position:absolute;top:-3px;left:calc(50% + var(--shift));width:1px;height:3px;background:currentColor;opacity:.28}
+#eventMarks svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.46;transition:opacity .15s,filter .15s}
 #eventMarks button:is(:hover,:focus-visible,[aria-pressed=true]){color:#ffcb88;z-index:2}
-#eventMarks button:is(:hover,:focus-visible,[aria-pressed=true]) svg{opacity:1;filter:drop-shadow(0 0 4px #ffae5699)}
+@container (width < 20px){
+ #eventMarks button:not(:hover,:focus-visible,[aria-pressed=true]) svg{width:4px;height:4px;background:currentColor;stroke:none;border-radius:50%}
+}
+#eventMarks button:is(:hover,:focus-visible,[aria-pressed=true]):before{opacity:1}
+#eventMarks button:is(:hover,:focus-visible,[aria-pressed=true]) svg{width:16px;height:16px;opacity:1;filter:drop-shadow(0 0 4px #ffae5699)}
 #eventMarks button span{display:none;pointer-events:none;position:absolute;bottom:100%;padding:5px 8px;white-space:nowrap;border-radius:4px;background:#201c19;color:#ffddb1;font:11px Space;box-shadow:0 2px 6px #0005}
 #eventMarks button:is(:hover,:focus-visible) span{display:block}
 #sea{display:block;width:calc(100% + 12px);height:14px;margin:0 -6px 3px;accent-color:#70ddd2;cursor:ew-resize}
@@ -271,7 +273,6 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
  #time{padding:10px 12px;gap:5px 10px}
  #timelineTools{margin-left:auto}
  #time #timelineTools{gap:5px;font-size:11px;min-width:123px}
- #events{width:126px}
  #curve{height:22px}
  #seaNeedle{height:29px}
  #years{font-size:17px}

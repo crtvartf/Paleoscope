@@ -299,7 +299,7 @@ export function update(list,features,labels,active,open,group,placeCard){
     }else if(features.size&&s.site)el.classList.add('context')
     const tip=document.createElement('div')
     tip.className='pinInfo'
-    tip.textContent=s.site?s.site+" · "+symbols[s.tags[0]]:[s.country,symbols[s.tags[0]]||s.finds.split(', ')[0],s.match.display+(s.match.phase.old==null?'':' yr ago'),s.match.label].filter(Boolean).join(' · ')
+    tip.textContent=s.site?s.site+" · "+symbols[s.tags[0]]:[s.country,symbols[s.tags[0]]||s.finds.split(', ')[0],s.match.display+(s.match.phase.old==null?'':' BP'),s.match.label].filter(Boolean).join(' · ')
     if(matches.length)tip.textContent+=' · Matches '+matches.map(k=>symbols[k]).join(', ')
     label.append(tip)
     el.setAttribute('aria-label',s.name);el.onclick=s.site?()=>placeCard(parents.get(s),s):()=>open(s)

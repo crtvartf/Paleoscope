@@ -26,14 +26,6 @@
 <div class="commands"><button id="fitSelection">Fit selection</button><button id="back">Clear countries</button></div>
 </details>
 <button id="featurePicker" aria-haspopup="dialog"><i data-icon="tag"></i>Features<span id="featureTotal"></span><i data-icon="chevron"></i></button>
-<details name="panel" id="chrono">
-<summary><i data-icon="clock"></i>Chronology <span id="periodLabel"></span><i data-icon="chevron"></i></summary>
-<label><input id="includeReuse" type="checkbox" checked>Later use</label>
-<label><input id="includeProposals" type="checkbox" checked>Alternative dates</label>
-<label><input id="includePersonal" type="checkbox" checked>My hypotheses</label>
-<button id="chooseEvents">Event glyphs</button>
-<button id="showHistory">Explore time ranges <i data-icon="arrow"></i></button>
-</details>
 <details name="panel" id="display">
 <summary><i data-icon="layers"></i>Layers <span id="layerState"></span><i data-icon="chevron"></i></summary>
 <div class="bases">
@@ -66,24 +58,24 @@
 <div id="distance" hidden></div>
 <div id="credits" hidden><span id="tiles" role="status"></span> <a href="https://cloudless.eox.at/" target="_blank" rel="noopener">EOxCloudless by EOX IT Services GmbH</a> · Modified Copernicus Sentinel data 2016 · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></div>
 <section id="historyDock" class="glass" hidden aria-label="Site chronology">
-<div class="historyLine"><h2>Chronology</h2><select id="compareSite" aria-label="Add site to comparison"></select>
-<button id="era" title="Switch date format">BP</button>
-<button id="outHistory" aria-label="Zoom out in time">−</button><button id="zoomHistory" aria-label="Zoom into time">+</button>
-<button id="fitHistory" title="Fit compared phases">Fit</button>
-<button id="closeHistory" aria-label="Collapse chronology"><i data-icon="x"></i></button></div>
-<div id="tracks"></div>
+<button id="closeHistory" aria-label="Collapse chronology" title="Return to Earth timeline"><i data-icon="chevron"></i></button>
+<div class="chronoHead">
+<div class="chronoDate"><strong id="chronoAge"></strong><span id="earthText"></span></div>
+<div id="sharedRuler">
+<svg id="historyCurve" viewBox="0 0 480 48" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div id="earthRail"><input id="earthCursor" aria-label="Earth date on this scale" type="range" dir="rtl" step="50"></div>
 <div id="axis" title="Drag to pan · Scroll to zoom"></div>
-<div id="interval"><div id="spanFill"></div><button id="oldHandle" aria-label="Older edge" role="slider"></button><button id="youngHandle" aria-label="Younger edge" role="slider"></button></div>
-<form class="historyLine" id="periodForm">
-<label>From <input id="older" aria-label="Older age in years BP" required type="number" min="0" max="10000000"></label>
-<label>to <input id="younger" aria-label="Younger age in years BP" required type="number" min="0" max="10000000"> BP</label>
-<button id="applyPeriod">Filter map</button><button type="button" id="clearPeriod">Clear</button>
-</form>
-<div id="earthRow" class="historyLine"><label for="earthCursor">Earth</label><input id="earthCursor" type="range" min="0" max="24000" step="50" value="0" dir="rtl"><output id="earthText"></output></div>
+</div>
+<div id="historyTools">
+<label id="compareBox"><i data-icon="search"></i><input id="compareSite" type="search" autocomplete="off" placeholder="Compare sites" aria-label="Search sites to compare" aria-controls="compareResults"></label>
+<div id="compareResults" class="glass" hidden></div>
+<div class="timeKey"><span>Period</span><span>Point</span><button id="fitHistory" title="Fit compared phases">Fit</button></div>
+</div></div>
+<div id="tracks"></div>
 <div id="phaseInfo" class="glass" hidden><button aria-label="Close phase">×</button><strong></strong><small></small><p></p><a target="_blank" rel="noopener">Source ↗</a><p></p><a target="_blank" rel="noopener">Further evidence ↗</a><button id="zoomPhase">Zoom to phase</button><button id="phaseEarth">View Earth then</button></div>
 </section>
 <section id="time" class="glass">
-<button id="expandTime" title="Open chronology" aria-label="Open chronology"><span></span><i data-icon="chevron"></i></button><div class="seaValue"><div><strong id="years"></strong><span id="level"></span></div><button title="Return to present" aria-label="Return to present" id="reset"><i data-icon="reset"></i></button></div>
+<button id="expandTime" title="Open chronology" aria-label="Open chronology"><i data-icon="chevron"></i></button><div class="seaValue"><div><strong id="years"></strong><span id="level"></span></div><button title="Return to present" aria-label="Return to present" id="reset"><i data-icon="reset"></i></button></div>
 <div id="ruler">
 <svg id="curve" viewBox="0 0 480 48" preserveAspectRatio="none" aria-hidden="true"></svg>
 <div id="seaNeedle"></div>
@@ -92,10 +84,9 @@
 <div id="ticks"><span>24k</span><span>18k</span><span>12k</span><span>6k</span><span>Now</span></div>
 </div>
 <div id="timelineTools">
-<select id="events" aria-label="Climate events and disasters"><option value="">Earth events</option></select>
 <label><input id="limitAge" type="checkbox"> Hide younger sites</label>
 </div>
-<div id="eventCard" class="glass" hidden><button id="eventClose" class="close" aria-label="Close event">×</button><h2></h2><p></p><a target="_blank" rel="noopener">Read source ↗</a></div>
+<div id="eventCard" class="glass" hidden><button id="eventClose" class="close" aria-label="Close event">×</button><h2></h2><p></p><a target="_blank" rel="noopener">Read source ↗</a><button id="chooseEvents">Event glyphs</button></div>
 <div id="shelf" hidden role="status"></div>
 </section>
 
@@ -117,7 +108,7 @@
 <button id="pickPoint" type="button">Pick another point on map</button>
 <div class="sitePair">
 <label>Country or area<input id="siteCountry" name="country" required maxlength="90"></label>
-<label>Age (years ago)<input type="number" name="age" id="siteAge" min="1" max="10000000" placeholder="Unknown"></label>
+<label>Age (BP)<input type="number" name="age" id="siteAge" min="1" max="10000000" placeholder="Unknown"></label>
 </div>
 <label>Feature<select id="siteFeature" name="feature"><option value="">Unclassified</option></select></label>
 <label>Observation<textarea required name="summary" id="siteSummary" maxlength="1200" rows="2" placeholder="What can you identify here?"></textarea></label>
@@ -241,34 +232,46 @@
 </dialog>
 <dialog id="board" aria-labelledby="boardName">
 <div class="boardTop">
-<button id="toggleClaims" aria-controls="claimShelf" aria-expanded="true">Claims <span id="claimCount"></span></button>
-<h2 id="boardName"></h2><span id="boardSaved" role="status"></span>
-<button id="newClaim">+ Claim</button><button id="leaveBoard" class="close" aria-label="Close board"><i data-icon="x"></i></button>
+<button id="toggleClaims" aria-controls="claimShelf" aria-expanded="true" title="Toggle site claims"><i data-icon="list"></i>Claims <span id="claimCount"></span></button>
+<button id="leaveBoard" aria-label="Close board"><i data-icon="x"></i></button>
 </div>
-<div class="boardBody">
+<section id="canvasArea">
+<div class="boardIdentity"><h2 id="boardName"></h2><span id="boardSaved" role="status"></span></div>
+<div class="boardTools" role="group" aria-label="Board tools">
+<button id="newClaim" title="Add claim"><i data-icon="plus"></i>Claim</button>
+<button id="addNote" title="Write on canvas (N)"><i data-icon="type"></i>Note</button>
+<button id="groupCards" aria-pressed="false" title="Group cards"><i data-icon="group"></i><span>Group</span></button>
+<button id="linkCards" aria-label="Connect" title="Connect two items" aria-pressed="false"><i data-icon="link"></i></button>
+<button id="undoBoard" title="Undo" aria-label="Undo"><i data-icon="undo"></i></button><button id="redoBoard" title="Redo" aria-label="Redo"><i data-icon="undo"></i></button>
+</div>
+<div id="surface" tabindex="0" aria-label="Claims canvas. Drag to pan, scroll to zoom, double-click to write.">
+<div id="world"><div id="clusters"></div><svg id="edges" aria-hidden="true"></svg><div id="papers"></div>
+<textarea id="noteInput" hidden aria-label="Write a note" rows="1" placeholder="Type a note…" maxlength="2000"></textarea></div>
+<div id="boardEmpty"><i data-icon="layers"></i><h3>Start with a claim</h3><p>Drag a glyph here or double-click to write.</p></div>
+</div>
+<article id="claimPreview" class="glass" hidden></article>
+<span id="boardHint" role="status"></span>
+<div class="boardBottom"><button id="smallerBoard" aria-label="Zoom out on board"><i data-icon="minus"></i></button><button id="fitBoard" title="Fit cards" aria-label="Fit cards"><i data-icon="fit"></i></button><button id="largerBoard" aria-label="Zoom in on board"><i data-icon="plus"></i></button></div>
+<button id="removePicked" hidden aria-label="Remove selected items from board" title="Remove from board (Delete)"><i data-icon="trash"></i></button>
+</section>
 <section id="claimShelf">
 <h3>Site claims</h3>
 <input id="claimSearch" type="search" aria-label="Search site claims" placeholder="Search claims and sources…">
 <div id="claimList"></div>
 </section>
-<section id="canvasArea">
-<div class="boardTools">
-<button id="addNote" title="Double-click the canvas to write">+ Note</button>
-<button id="linkCards" aria-pressed="false">Connect</button>
-<button id="groupCards" aria-pressed="false">Group</button>
-<button id="undoBoard" title="Undo" aria-label="Undo">↶</button><button id="redoBoard" title="Redo" aria-label="Redo">↷</button>
-</div>
-<div id="surface" tabindex="0" aria-label="Claims canvas. Drag to pan, scroll to zoom, double-click to write.">
-<div id="world"><div id="clusters"></div><svg id="edges" aria-hidden="true"></svg><div id="papers"></div></div>
-<div id="boardEmpty"><i data-icon="layers"></i><h3>Start with an observation</h3><p>Add a claim from the list or double-click here to write a note.</p></div>
-</div>
-<div class="boardBottom"><span id="boardHint" role="status"></span>
-<button id="smallerBoard" aria-label="Zoom out on board">−</button><button id="fitBoard" title="Fit cards">Fit</button><button id="largerBoard" aria-label="Zoom in on board">+</button></div>
-</section>
-</div>
+</dialog>
+<dialog id="boardSources" aria-labelledby="boardSourceTitle">
+<div class="top"><h2 id="boardSourceTitle"></h2><button class="close" aria-label="Close sources"><i data-icon="x"></i></button></div>
+<p id="sourceObservation"></p>
+<div id="boardSourceList"></div>
+<form id="appendForm"><label for="boardSourceURL">Add a source · This browser only</label>
+<div><input id="boardSourceURL" type="url" required maxlength="1600" placeholder="https://…"><button id="appendSource">Add</button></div>
+<output></output></form>
 </dialog>
 <dialog id="claimEdit">
 <form id="claimForm"><div class="top"><h2 id="claimHeading"></h2><button type="button" class="close" aria-label="Close editor"><i data-icon="x"></i></button></div>
+<label>Name<input id="claimName" placeholder="Optional short title" maxlength="120"></label>
+<label>Glyph<select id="claimSymbol"></select></label>
 <label>Text<textarea id="claimText" autofocus rows="5" required maxlength="2000"></textarea></label>
 <label id="urlLabel">Source · optional<input id="claimURL" type="url" maxlength="1600" placeholder="https://…"></label>
 <p id="editHint"></p>

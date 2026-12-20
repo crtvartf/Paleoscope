@@ -6,11 +6,6 @@ def select(p,name):
     p.fill('#query',name)
     p.locator('.row',has_text=name).first.click()
 
-def period(p,old,young):
-    p.fill('#older',str(old))
-    p.fill('#younger',str(young))
-    p.click('#applyPeriod')
-
 def check(p,width):
     errors=[]
     p.on('pageerror',lambda e:errors.append(str(e)))
@@ -20,28 +15,37 @@ def check(p,width):
     select(p,'Yumuktepe')
     p.click('#openHistory')
     assert p.locator('.phaseBar').count()==2
-    p.select_option('#compareSite','Stonehenge')
+    assert not p.locator('#rangeMode,#periodForm,#era,#chrono').count()
+    assert p.is_visible('#historyCurve polyline')
+    dock=p.locator('#historyDock').bounding_box()
+    if width==1380:
+        assert abs(dock['x']+dock['width']/2-width/2)<65
+        assert dock['x']+dock['width']<p.locator('#detail').bounding_box()['x']
+    if width>2000:
+        assert abs(2*dock['x']+dock['width']-width)<3
+        assert dock['height']<210 and 820<dock['width']<950
+    assert p.locator('#axis').bounding_box()['width']==p.locator('#historyCurve').bounding_box()['width']
+    p.fill('#compareSite','stoneh')
+    assert p.locator('#compareResults button').count()==1
+    p.press('#compareSite','Enter')
     assert p.locator('.phaseBar').count()==4
     assert p.locator('.trackName .expandPhases').count()==2
     assert p.eval_on_selector('#tracks','e=>e.scrollHeight<=e.clientHeight+1')
     p.locator('.expandPhases').first.click()
     assert p.locator('.trackText').count()==2
     p.locator('.expandPhases').first.click()
-    p.click('#era')
-    assert 'BCE' in p.inner_text('#axis')
-    p.click('#era')
+    assert 'BP' in p.inner_text('#axis')
     p.locator('.phaseBar').first.click()
     assert p.is_visible('#phaseInfo a')
     p.click('#phaseInfo button')
-    p.click('#zoomHistory')
-    p.click('#fitHistory')
-    period(p,8000,7100)
-    assert p.locator('.pin[aria-label=Yumuktepe]').count()==0
-    period(p,7000,6900)
-    assert p.locator('.pin[aria-label=Yumuktepe]').count()==1
-    assert '6,200' in p.text_content('#results')
+    p.fill('#compareSite','karahan')
+    p.locator('#compareResults button').first.click()
+    assert p.locator('.phaseBar.instant').count()>=1
+    assert p.locator('.phaseBar:not(.instant)').count()>=1
+    p.fill('#compareSite','Gobekli')
+    p.press('#compareSite','Enter')
+    assert 'Göbekli Tepe' in p.inner_text('#tracks')
     assert p.eval_on_selector('#historyDock','e=>e.scrollWidth<=e.clientWidth+1')
-    p.click('#clearPeriod')
     p.click('#closeHistory')
     p.click('#brand')
     select(p,'Karain Cave')
@@ -52,21 +56,13 @@ def check(p,width):
     assert p.input_value('#sea')=='0'
     p.click('#closeHistory')
     p.click('#brand')
-    if width<740:p.click('#fold')
-    p.click('#chrono summary')
-    p.uncheck('#includeProposals')
-    p.click('#showHistory')
-    period(p,12100,11900)
-    assert not p.locator('.pin[aria-label=Giza]').count()
-    p.click('#brand')
-    assert p.locator('.pin[aria-label=Giza]').count()==1
     assert not errors,errors
     print(width,'history passed')
 
 if __name__=='__main__':
     with sync_playwright() as pw:
         browser=pw.chromium.launch(executable_path=BROWSER,args=['--disable-webgl'])
-        for width in (1380,390):
+        for width in (2400,1380,390):
             p=browser.new_page(viewport={'width':width,'height':845})
             check(p,width)
             p.close()

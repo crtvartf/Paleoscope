@@ -10,6 +10,11 @@ import {focusSite,explorePlaces,selectedCountries,countryName,select} from './re
 import {init,update,move,setLabels} from './globe.js?v=2'
 const $=s=>document.querySelector(s)
 const icons={
+ type:'M4 8V5h16v3M12 5v14m-4 0h8',
+ group:'M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M8 8h5v5H8zM13 11h3v5h-5v-3',
+ link:'M8 16l8-8M8 10l-3 3a4.2 4.2 0 0 0 6 6l3-3M10 8l3-3a4.2 4.2 0 0 1 6 6l-3 3',
+ undo:'M9 5 4 10l5 5M4 10h10q6 0 6 6v2',
+ trash:'M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7',
  ai:'M10 3c1 6 2 7 8 8-6 1-7 2-8 8-1-6-2-7-8-8 6-1 7-2 8-8ZM19 2v5m-2.5-2.5h5M19 16v5m-2.5-2.5h5',
  globe:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M3 12h18M12 3q-8 9 0 18 8-9 0-18',
  list:'M8 5h13M8 12h13M8 19h13M3 5h.2M3 12h.2M3 19h.2',
@@ -44,7 +49,7 @@ function switchTab(next,group){
 }
 function matchLabel(s){
   const m=s.match
-  return (m.proposed&&m.phase.subject!==s.name?m.phase.subject+' · ':'')+m.display+(m.phase.old==null?'':' yr ago')+(m.label?' · '+m.label:'')
+  return (m.proposed&&m.phase.subject!==s.name?m.phase.subject+' · ':'')+m.display+(m.phase.old==null?'':' BP')+(m.label?' · '+m.label:'')
 }
 $('#dating .close').onclick=()=>$('#dating').close()
 function mountFinds(s,p){
@@ -191,11 +196,11 @@ function render(){
   syncLayers()
   markMatches()
   const restricted=chosen.size||form.value||status.value!=='both'
-  $('#allSites').hidden=!(historyPanel.active()||restricted||selectedCountries.size||limit.checked||query.value||tab==='saved')
+  $('#allSites').hidden=!(restricted||selectedCountries.size||limit.checked||query.value||tab==='saved')
   const term=fold(query.value.trim())
   age=limit.checked?Number($('#sea').value):0
   const eligible=sites.filter(s=>{
-    s.match=match(s,age,!limit.checked,historyPanel.filters())
+    s.match=match(s,age,!limit.checked)
     return s.match&&(!selectedCountries.size||selectedCountries.has(countryName(s.country)))&&
       (status.value==='both'||status.value===(s.local?'local':s.debated?'debated':'known'))&&
       (!form.value||(form.value==='*'?!!s.form:s.form===form.value))&&
@@ -326,7 +331,7 @@ $('#display').onchange=e=>{
   if(e.target.id==='labels')setLabels(e.target.checked)
   if(e.target.id==='markers')showMap()
 }
-limit.onchange=()=>{if(limit.checked)historyPanel.clear();$('#eventClose').click();render()}
+limit.onchange=()=>{$('#eventClose').click();render()}
 $('#sea').addEventListener('input',()=>{if(limit.checked)render()})
 
 $('#about').onclick=()=>$('#info').showModal()
@@ -356,7 +361,7 @@ window.onkeydown=e=>{
 try{
   const [data]=await Promise.all([fetch('/api/atlas').then(r=>r.json()),init()])
   sites=data.sites
-  historyPanel=setupHistory(sites,render,collapse,()=>selected)
+  historyPanel=setupHistory(sites,fold,collapse,()=>selected)
   setupAI(sites,()=>selected)
   setupSites(sites,fold,s=>{
     historyPanel.reset()

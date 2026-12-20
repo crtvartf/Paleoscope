@@ -20,14 +20,14 @@ def check(page):
     page.wait_for_selector('.pin:visible')
     count=page.inner_text('#counts')
     page.set_default_timeout(10000)
-    page.select_option('#events','8150')
+    page.locator('#eventMarks button').nth(2).click()
     assert 'Storegga' in page.inner_text('#eventCard')
     assert page.input_value('#sea')=='8150'
     assert page.inner_text('#counts')==count
     page.check('#limitAge')
     assert not page.is_visible('#ageFilter')
     before=page.inner_text('#counts')
-    page.select_option('#events','14600')
+    page.locator('#eventMarks button').first.click()
     assert page.inner_text('#counts')!=before
     page.locator('#sea').fill('8150')
     assert page.inner_text('#counts')==before
@@ -138,7 +138,7 @@ def check(page):
     page.uncheck('#glaciers')
     wait_for_ice(False)
     page.check('#glaciers')
-    page.select_option('#events','14600')
+    page.locator('#eventMarks button').first.click()
     wait_for_ice(True)
     page.click('#reset')
     wait_for_ice(False)

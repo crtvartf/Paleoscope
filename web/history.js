@@ -1,32 +1,20 @@
-import {visiblePhases} from './dates.js'
+import {depth} from './coast.js'
+import {phases} from './dates.js'
 import {citation} from './notebook.js'
 
 const el=id=>document.getElementById(id)
 const max=10000000
 const clamp=(v,min,high)=>Math.min(high,Math.max(min,v))
 const num=n=>Math.round(n).toLocaleString('en-US')
-const toggles={includeProposals:'hypothesis',includePersonal:'personal',includeReuse:'reuse'}
 const types={personal:'Your hypothesis',hypothesis:'Alternative date',reference:'Estimate',reuse:'Later use',unknown:'Undated'}
 
-export function setupHistory(sites,render,collapse,selected){
+export function setupHistory(sites,fold,collapse,selected){
   const dock=el('historyDock'),tracks=el('tracks'),axis=el('axis'),info=el('phaseInfo')
-  const old=el('older'),young=el('younger'),sea=el('sea'),compare=el('compareSite')
-  let pinned=[],expanded,calendar=false,end=0,span=24000,period=null,exclude=new Set(),focus
-  let bounds={old:12000,young:4000}
-  const filters=()=>({period,exclude})
-  const active=()=>!!period||exclude.size>0
+  const sea=el('sea'),compare=el('compareSite'),results=el('compareResults')
+  let pinned=[],expanded,end=0,span=24000,focus
   const x=age=>100*(end+span-age)/span
-  function date(age){
-    // Editorial ages in this atlas were rounded from calendar dates relative to about 2000.
-    if(!age)return 'Now'
-    if(!calendar)return num(age)+' BP'
-    return age>=2000?num(Math.max(1,age-2000))+' BCE':num(2000-age)+' CE'
-  }
-  const range=p=>p.old==null?'Undated':'≈ '+date(p.old)+(p.old===p.young?'':' – '+date(p.young))
-  function label(){
-    el('periodLabel').textContent=period?num(period.old)+'–'+num(period.young):exclude.size?'Filtered':''
-    el('expandTime').firstElementChild.textContent=period?num(period.old)+'–'+num(period.young)+' BP':''
-  }
+  const date=age=>num(age)+' BP'
+  const range=p=>p.old==null?'Undated':'≈ '+(p.old===p.young?'':num(p.old)+'–')+date(p.young)
   function show(site,p){
     info.querySelector('strong').textContent=site.name+' · '+p.subject
     info.querySelector('small').textContent=[range(p),types[p.status],p.basis].join(' · ')
@@ -58,92 +46,95 @@ export function setupHistory(sites,render,collapse,selected){
     const scroll=tracks.scrollTop
     tracks.replaceChildren()
     for(const site of pinned){
-      const header=document.createElement('div')
-      header.className='trackName'
-      const name=document.createElement('strong')
+      const records=phases(site).sort((a,b)=>b.old-a.old)
+      const row=document.createElement('div')
+      row.className='trackName'
+      const name=document.createElement('button')
+      name.className='expandPhases'
+      name.setAttribute('aria-expanded',expanded===site)
       name.textContent=site.name
+      name.title=site.name+' · Show individual phases'
+      name.onclick=()=>{expanded=expanded===site?null:site;drawTracks()}
+      const rails=document.createElement('div')
+      const meta=document.createElement('div')
+      meta.className='trackMeta'
+      const dated=records.filter(p=>p.old!=null)
       const remove=document.createElement('button')
       remove.textContent='×';remove.ariaLabel='Remove '+site.name+' from comparison'
-      remove.onclick=()=>{pinned=pinned.filter(s=>s!==site);options();fit()}
-      header.append(name,remove)
-      tracks.append(header)
-      const records=visiblePhases(site,filters()).sort((a,b)=>b.old-a.old)
-      if(!records.length)header.append('Phases hidden by filters')
-      const compact=pinned.length>1&&expanded!==site
-      if(pinned.length>1&&records.length){
-        const toggle=document.createElement('button')
-        toggle.className='expandPhases'
-        toggle.setAttribute('aria-expanded',!compact)
-        toggle.textContent=compact?records.length+(records.length===1?' phase +':' phases +'):'Collapse −'
-        toggle.onclick=()=>{expanded=compact?site:null;drawTracks()}
-        header.insertBefore(toggle,remove)
-      }
-      // Stack nearby markers so each phase can still be selected at overview scale.
+      remove.onclick=()=>{pinned=pinned.filter(s=>s!==site);clearSearch();fit()}
+      const summary=document.createElement('button')
+      summary.textContent=!dated.length?'Undated':
+        records.length>1?records.length+' phases':range(records[0])
+      summary.onclick=()=>records.length===1?show(site,records[0]):name.click()
+      meta.append(summary,remove)
+      row.append(name,rails,meta)
+      tracks.append(row)
+      // Use extra lanes only when marks would overlap at this scale.
       const lanes=[]
       for(const p of records){
-        const visible=p.old!=null&&p.old>=end&&p.young<=end+span
-        if(compact&&!visible)continue
-        const start=clamp(x(p.old),0,100),stop=clamp(x(p.young),0,100)
-        let lane=compact&&lanes.find(l=>l.stop+100*20/axis.clientWidth<=start)
-        if(!lane){
-          const row=document.createElement('div')
-          row.className='phaseTrack'
-          tracks.append(row)
-          lane={row}
-          lanes.push(lane)
-        }
-        lane.stop=stop
-        const title=p.subject+' · '+range(p)
-        if(!compact){
+        const title=p.subject+' · '+(p.old==null?'':p.old===p.young?'Point · ':'Period · ')+range(p)
+        if(expanded===site){
           const caption=document.createElement('button')
           caption.className='trackText'
           caption.title=caption.textContent=title
           caption.onclick=()=>show(site,p)
-          lane.row.append(caption)
+          tracks.append(caption)
         }
-        if(visible){
-          const bar=document.createElement('button')
-          bar.className='phaseBar'
-          bar.classList.toggle('instant',(stop-start)*axis.clientWidth/100<7)
-          bar.style.left=start+'%'
-          bar.style.width=(stop-start)+'%'
-          bar.title=bar.ariaLabel=title
-          bar.onclick=()=>show(site,p)
-          lane.row.append(bar)
+        if(p.old==null||p.old<end||p.young>end+span)continue
+        const start=clamp(x(p.old),0,100),stop=clamp(x(p.young),0,100)
+        let lane=lanes.find(l=>l.stop+100*20/axis.clientWidth<=start)
+        if(!lane){
+          const track=document.createElement('div')
+          track.className='phaseTrack'
+          rails.append(track)
+          lane={track}
+          lanes.push(lane)
         }
+        lane.stop=stop
+        const bar=document.createElement('button')
+        bar.className='phaseBar'
+        bar.classList.toggle('instant',p.old===p.young)
+        bar.style.left=(start+stop)/2+'%'
+        bar.style.width=(stop-start)+'%'
+        bar.title=bar.ariaLabel=title
+        bar.onclick=()=>show(site,p)
+        lane.track.append(bar)
       }
-      if(compact&&records.length&&!lanes.length)header.append(records.some(p=>p.old!=null)?'Outside view':'Undated')
+      if(!lanes.length)rails.textContent=dated.length?'Outside view':'—'
     }
-    if(!pinned.length)tracks.textContent='Choose a site to compare phases, or drag the handles to filter the map.'
     tracks.scrollTop=scroll
   }
+  const cursor=el('earthCursor')
   function earth(){
-    el('earthCursor').value=sea.value
-    el('earthText').textContent=date(+sea.value)+' · '+el('level').textContent
-    dock.style.setProperty('--cursor',x(+sea.value)+'%')
+    const age=+sea.value
+    cursor.value=age
+    el('chronoAge').textContent=age?date(age):'Today'
+    el('earthText').textContent=el('level').textContent
+    const inside=age>=end&&age<=end+span
+    dock.style.setProperty('--cursor',inside?x(age)+'%':'-100%')
+    cursor.classList.toggle('outside',!inside)
+  }
+  function curve(){
+    const low=Math.ceil(end/50)*50,high=Math.min(24000,Math.floor((end+span)/50)*50)
+    const points=[]
+    if(high>=low){
+      const samples=[high]
+      for(let t=Math.floor((high-1)/1000)*1000;t>low;t-=1000)samples.push(t)
+      for(const age of [...samples,low])points.push(x(age)*4.8+','+(4+depth(age)*.30))
+    }
+    el('historyCurve').innerHTML=points.length?'<polygon points="'+x(high)*4.8+',48 '+points.join(' ')+' '+x(low)*4.8+',48" fill="#58cfc633"/><polyline points="'+points.join(' ')+'" fill="none" stroke="#6bdece" stroke-width="2" vector-effect="non-scaling-stroke"/>':''
+    cursor.disabled=high<=low
+    cursor.min=low;cursor.max=Math.max(low,high)
+    cursor.style.left='calc('+clamp(x(high),0,100)+'% - 7px)'
+    cursor.style.width='calc('+Math.max(0,x(low)-x(high))+'% + 14px)'
+    cursor.hidden=cursor.disabled
+    el('earthRail').classList.toggle('noEarth',cursor.disabled)
+    earth()
   }
   sea.addEventListener('input',earth)
-  el('earthCursor').oninput=e=>{
-    sea.value=e.target.value
+  cursor.oninput=()=>{
+    sea.value=cursor.value
     sea.dispatchEvent(new Event('input'))
-  }
-  function drawRange(){
-    old.setCustomValidity('')
-    old.value=bounds.old;young.value=bounds.young
-    for(const [id,k] of [['oldHandle','old'],['youngHandle','young']]){
-      const button=el(id)
-      button.style.left=clamp(x(bounds[k]),0,100)+'%'
-      button.setAttribute('aria-valuenow',bounds[k])
-      button.setAttribute('aria-valuetext',date(bounds[k]))
-      button.setAttribute('aria-valuemin',k==='old'?bounds.young:0)
-      button.setAttribute('aria-valuemax',k==='young'?bounds.old:max)
-      button.title=date(bounds[k])
-    }
-    el('spanFill').style.left=clamp(x(bounds.old),0,100)+'%'
-    el('spanFill').style.right=100-clamp(x(bounds.young),0,100)+'%'
-    el('interval').classList.toggle('applied',!!period)
-    el('clearPeriod').disabled=!period
-    label()
   }
   function draw(){
     if(dock.hidden)return
@@ -156,8 +147,7 @@ export function setupHistory(sites,render,collapse,selected){
       tick.style.left=100*i/n+'%'
       axis.append(tick)
     }
-    drawRange()
-    earth()
+    curve()
   }
   function view(low,size){
     span=clamp(Math.round(size),100,max)
@@ -166,27 +156,63 @@ export function setupHistory(sites,render,collapse,selected){
     draw()
   }
   function fit(){
-    const records=pinned.flatMap(s=>visiblePhases(s,filters())).filter(p=>p.old!=null)
+    const records=pinned.flatMap(s=>phases(s)).filter(p=>p.old!=null)
     let low=records.length?Math.min(...records.map(p=>p.young)):0
     let high=records.length?Math.max(...records.map(p=>p.old)):24000
-    if(period){low=Math.min(low,period.young);high=Math.max(high,period.old)}
-    else bounds={old:high,young:low}
     const pad=records.length?Math.max(100,Math.round((high-low)*.12)):0
     const unit=10**Math.max(0,Math.floor(Math.log10(high-low+2*pad))-1)
     const start=Math.max(0,Math.floor((low-pad)/unit)*unit)
     view(start,Math.ceil((high+pad-start)/(unit*4))*unit*4)
   }
-  function options(){
-    compare.replaceChildren(new Option(pinned.length?'+ Compare site':'+ Choose site',''))
-    for(const s of sites)if(!pinned.includes(s))compare.add(new Option(s.name,s.name))
+  function clearSearch(){
+    compare.value=''
+    results.hidden=true
+    results.replaceChildren()
   }
   function pin(s){
     expanded=null
     if(s&&!pinned.includes(s))pinned.unshift(s)
-    options();fit()
+    clearSearch();fit()
     tracks.scrollTop=0
   }
-  compare.onchange=()=>pin(sites.find(s=>s.name===compare.value))
+  compare.oninput=()=>{
+    const query=fold(compare.value.trim())
+    results.replaceChildren()
+    if(!query){clearSearch();return}
+    info.hidden=true
+    for(const s of sites){
+      if(pinned.includes(s)||!fold(s.name+' '+s.country).includes(query))continue
+      const option=document.createElement('button')
+      option.textContent=s.name
+      const country=document.createElement('span')
+      country.textContent=s.country
+      option.append(country)
+      option.onclick=()=>{pin(s);compare.focus({preventScroll:true})}
+      results.append(option)
+      if(results.childElementCount===8)break
+    }
+    if(!results.childElementCount)results.textContent='No other matching sites'
+    results.hidden=false
+  }
+  const tools=el('historyTools')
+  results.onmousedown=e=>e.preventDefault()
+  tools.onfocusout=e=>{if(!tools.contains(e.relatedTarget))clearSearch()}
+  tools.onkeydown=e=>{
+    e.stopPropagation()
+    if(e.key==='Escape'){
+      e.preventDefault()
+      if(results.hidden)close()
+      else{clearSearch();compare.focus()}
+    }
+    if(results.hidden)return
+    if(e.key==='Enter'&&e.target===compare)results.firstElementChild?.click()
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+      e.preventDefault()
+      const next=e.key==='ArrowDown'?(e.target===compare?results.firstElementChild:e.target.nextElementSibling):e.target.previousElementSibling
+      if(next?.tagName==='BUTTON')next.focus()
+      else compare.focus()
+    }
+  }
   function open(site){
     if(innerWidth<=740)collapse(false)
     el('eventClose').click()
@@ -199,83 +225,28 @@ export function setupHistory(sites,render,collapse,selected){
     info.hidden=true
     focus=null
   }
-  el('showHistory').onclick=el('expandTime').onclick=()=>open(selected())
+  el('expandTime').onclick=()=>open(selected())
   el('closeHistory').onclick=close
-  el('era').onclick=e=>{
-    calendar=!calendar
-    e.currentTarget.textContent=calendar?'BCE/CE':'BP'
-    info.hidden=true;draw()
-  }
   function zoom(factor,anchor=.5){
     const size=clamp(span*factor,100,max)
     view(end+(span-size)*(1-anchor),size)
   }
-  el('zoomHistory').onclick=()=>zoom(.5)
-  el('outHistory').onclick=()=>zoom(2)
   el('fitHistory').onclick=fit
-  axis.onwheel=e=>{
+  el('sharedRuler').onwheel=e=>{
     e.preventDefault()
     zoom(e.deltaY>0?1.25:.8,(e.clientX-axis.getBoundingClientRect().left)/axis.clientWidth)
   }
-  function clear(){
-    period=null
-    drawRange()
-  }
-  el('clearPeriod').onclick=()=>{clear();render()}
-  function apply(){
-    period={...bounds}
-    el('limitAge').checked=false
-    drawRange()
-    render()
-  }
-  old.oninput=young.oninput=()=>old.setCustomValidity('')
-  el('periodForm').onsubmit=e=>{
-    e.preventDefault()
-    if(+old.value<+young.value){
-      old.setCustomValidity('From must be the older age.');old.reportValidity();return
+  axis.onpointerdown=e=>{
+    if(e.button!==0)return
+    const initial=end
+    axis.setPointerCapture(e.pointerId)
+    axis.onpointermove=ev=>{
+      if(ev.pointerId===e.pointerId)view(initial+(ev.clientX-e.clientX)*span/axis.clientWidth,span)
     }
-    bounds={old:+old.value,young:+young.value}
-    apply()
-    if(bounds.old>end+span||bounds.young<end)fit()
-  }
-  for(const [id,key] of Object.entries(toggles))el(id).onchange=e=>{
-    if(e.target.checked)exclude.delete(key)
-    else exclude.add(key)
-    info.hidden=true;label();draw();render()
-  }
-  function edge(key,value){
-    bounds[key]=clamp(Math.round(value),key==='old'?bounds.young:0,key==='young'?bounds.old:max)
-    old.setCustomValidity('')
-    drawRange()
-  }
-  for(const [id,key] of [['axis',null],['oldHandle','old'],['youngHandle','young']]){
-    const target=el(id)
-    target.onpointerdown=e=>{
-      if(e.button!==0)return
-      const rect=axis.getBoundingClientRect(),initial=end,original={...bounds},start=e.clientX
-      target.setPointerCapture(e.pointerId)
-      target.onpointermove=ev=>{
-        if(ev.pointerId!==e.pointerId)return
-        if(key)edge(key,end+span*(1-(ev.clientX-rect.left)/rect.width))
-        else view(initial+(ev.clientX-start)*span/rect.width,span)
-      }
-      target.onpointerup=target.onpointercancel=target.onlostpointercapture=ev=>{
-        if(ev.pointerId!==e.pointerId)return
-        target.onpointermove=target.onpointerup=target.onpointercancel=target.onlostpointercapture=null
-        if(!key)return
-        if(ev.type==='pointerup')apply()
-        else{bounds=original;drawRange()}
-      }
-    }
-    if(key)target.onkeydown=e=>{
-      if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return
-      e.preventDefault()
-      edge(key,bounds[key]+(['ArrowLeft','ArrowUp'].includes(e.key)?1:-1)*Math.max(1,Math.round(span/200)))
-      apply()
-    }
+    axis.onlostpointercapture=()=>axis.onpointermove=null
   }
   new ResizeObserver(()=>{if(!dock.hidden)draw()}).observe(axis)
-  return {open,filters,active,clear,close,
+  return {open,close,
     refresh(site){
       if(dock.hidden)return
       if(site&&site!==focus)pin(site)
@@ -288,8 +259,6 @@ export function setupHistory(sites,render,collapse,selected){
       else close()
       return true
     },
-    reset(){
-      close();exclude.clear();pinned=[];clear()
-      for(const id of Object.keys(toggles))el(id).checked=true
-    }}
+    reset(){close();pinned=[];clearSearch()}
+  }
 }

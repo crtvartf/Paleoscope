@@ -215,7 +215,7 @@ const events=[
   [7700,'Mount Mazama eruption','A major eruption in present-day Oregon left the caldera that now holds Crater Lake. Ash spread across much of western North America.','https://www.usgs.gov/volcanoes/crater-lake/science/eruption-history-mount-mazama-and-crater-lake-caldera','eruption']
 ]
 const $=id=>document.getElementById(id)
-function depth(age){
+export function depth(age){
   const k=Math.max(0,age/1000-5),i=Math.floor(k)
   return Math.round(depths[i]+(k-i)*((depths[i+1]??depths[i])-depths[i]))
 }
@@ -230,18 +230,16 @@ export function coastlines(redraw){
   function close(){
     for(const button of markers)button.setAttribute('aria-pressed','false')
     card.hidden=true
-    $('events').value=''
   }
   function show(t){
     if(!t){close();return}
     const [,title,text,url]=events.find(e=>e[0]===t)
     control.value=t
     control.dispatchEvent(new Event('input'))
-    $('events').value=t
     markers[events.findIndex(e=>e[0]===t)].setAttribute('aria-pressed','true')
     card.hidden=false
     card.querySelector('h2').textContent=title
-    card.querySelector('p').textContent='About '+t.toLocaleString('en-US')+' years ago. '+text
+    card.querySelector('p').textContent='About '+t.toLocaleString('en-US')+' BP. '+text
     card.querySelector('a').href=url
   }
   for(const [t,title] of events){
@@ -254,7 +252,6 @@ export function coastlines(redraw){
     button.onclick=()=>show(t)
     strip.append(button)
     markers.push(button)
-    $('events').add(new Option(title,t))
   }
   eventPicker(events,markers)
   // Pool overlapping targets around their true ages, preserving chronological order.
@@ -289,7 +286,7 @@ export function coastlines(redraw){
   function update(){
     close()
     const age=Number(control.value),limit=depth(age)
-    $('years').textContent=age?age.toLocaleString('en-US')+' yr BP':'Today'
+    $('years').textContent=age?age.toLocaleString('en-US')+' BP':'Today'
     $('level').textContent='Sea level '+(limit?'≈ −'+limit:'0')+' m'
     control.setAttribute('aria-valuetext',$('years').textContent+', '+$('level').textContent)
     $('ruler').style.setProperty('--pos',(100-age/240)+'%')
@@ -334,7 +331,6 @@ export function coastlines(redraw){
     shorelineNotice(limit,error)
     redraw(shelfChanged)
   }
-  $('events').onchange=e=>show(Number(e.target.value))
   $('eventClose').onclick=close
   $('reset').onclick=()=>{control.value=0;control.dispatchEvent(new Event('input'))}
   $('coasts').onchange=glaciers.onchange=()=>{

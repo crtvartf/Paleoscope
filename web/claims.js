@@ -1,22 +1,33 @@
 import {phases} from './dates.js'
+import {names} from './glyphs.js'
 import {proposals} from './finds.js'
 
 // Build the site's claim list only when the board is open. Keep source wording intact.
 export function catalogueClaims(site){
   const entries=[]
-  function add(label,text,url){
-    if(text)entries.push({label,text,url:url||''})
+  // Put individual monuments first, then expose each documented feature in its own right.
+  for(const place of site.places||[]){
+    entries.push({name:place.name,label:place.name,text:place.summary,url:place.source,symbol:place.tags[0]})
   }
-  add(site.local?'Personal site':'Site overview',site.summary,site.source)
+  for(const s of [site,...site.places||[]]){
+    for(const e of s.evidence){
+      const monument=s!==site&&e.note===s.summary
+      for(const symbol of e.keys){
+        if(monument&&symbol===s.tags[0])continue
+        const name=names[symbol]+(s===site?'':' · '+s.name)
+        entries.push({name,label:s===site?'Observation':s.name,text:e.note,url:e.url,symbol})
+      }
+    }
+    for(const e of proposals(s)){
+      const symbol=e.key==='waste'?'midden':e.key
+      entries.push({name:names[symbol]+' · '+s.name,label:'Personal proposal · '+s.name,text:e.note,url:e.url,symbol})
+    }
+  }
   for(const p of phases(site)){
     if(p.basis==='Catalogue estimate'||p.basis==='Personal site')continue
     const category=({personal:'Personal hypothesis',hypothesis:'Hypothesis',reuse:'Later use'})[p.status]||'Chronology'
-    add(category+' · '+p.subject,p.evidence,p.source)
-    add('Counterpoint · '+p.subject,p.counter,p.response)
-  }
-  for(const s of [site,...site.places||[]]){
-    for(const e of s.evidence)add(s===site?'Observation':s.name,e.note,e.url)
-    for(const e of proposals(s))add('Personal proposal · '+s.name,e.note,e.url)
+    if(p.evidence)entries.push({name:p.subject,label:category+' · '+p.subject,text:p.evidence,url:p.source||'',symbol:'clock'})
+    if(p.counter)entries.push({name:p.subject,label:'Counterpoint · '+p.subject,text:p.counter,url:p.response||'',symbol:'clock'})
   }
   return entries
 }
@@ -34,9 +45,9 @@ export async function publishedClaims(site,signal,append){
       if(signal.aborted)return
       const entries=[]
       for(const row of data.items){
-        if(kind==='Research')entries.push({label:'Reviewed · '+row.credit,text:row.label,url:row.url})
+        if(kind==='Research')entries.push({symbol:'claim',label:'Reviewed · '+row.credit,text:row.label,url:row.url})
         else for(const [t,text] of row.moments||[]){
-          entries.push({label:'Video · '+row.label,text,url:row.url+'&t='+t+'s'})
+          entries.push({symbol:'video',label:'Video · '+row.label,text,url:row.url+'&t='+t+'s'})
         }
       }
       if(entries.length)append(entries)
@@ -49,6 +60,8 @@ export async function publishedClaims(site,signal,append){
 export const newBoard=()=>({claims:[],nodes:[],edges:[]})
 export function validBoard(data){
   if(!data||!['claims','nodes','edges'].every(k=>Array.isArray(data[k])))return false
+  if(data.sources!==undefined&&(!Array.isArray(data.sources)||
+     !data.sources.every(s=>s&&typeof s.key==='string'&&typeof s.url==='string')))return false
   const ids=new Set()
   const validText=v=>typeof v==='string'&&v.trim().length>0
   for(const node of [...data.claims,...data.nodes]){

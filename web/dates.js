@@ -13,25 +13,17 @@ export function phases(site){
   return list
 }
 
-// Test each phase separately. A gap between phases is never a continuous age range.
-export function visiblePhases(site,filters){
-  return phases(site).filter(p=>!filters?.exclude.has(p.status))
-}
-
-export function match(site,cutoff,leads,filters){
-  const period=filters?.period
-  const lead=site.scope==='lead'
-  const records=visiblePhases(site,filters)
-  const phase=records.find(p=>p.old!=null&&(period?
-    p.old>=period.young&&p.young<=period.old:p.status!=='reuse'&&p.old>=cutoff))
+export function match(site,cutoff,leads){
+  const records=phases(site)
+  const phase=records.find(p=>p.old!=null&&p.status!=='reuse'&&p.old>=cutoff)
   if(!phase){
-    if(period||!lead||!leads)return null
+    if(site.scope!=='lead'||!leads)return null
     const reference=records.find(p=>p.status==='reference'||p.status==='unknown')
     if(!reference)return null
     return {outside:true,phase:reference,display:range(reference),label:reference.old==null?'Research lead':'Outside age filter'}
   }
   const proposed=['hypothesis','personal'].includes(phase.status)
-  const reason=phase.status==='reuse'?labels.reuse:phase.young<cutoff?'Range overlaps':''
+  const reason=phase.young<cutoff?'Range overlaps':''
   return {phase, proposed, reason, display:range(phase), label:[proposed?labels[phase.status]:'',reason].filter(Boolean).join(' · ')}
 }
 
@@ -48,8 +40,8 @@ export function chronology(site,host,change){
       <label>Structure or phase<input name="subject" required maxlength="90" placeholder="e.g. Inner enclosure"></label>
       <label>Basis<select name="basis"><option>Erosion</option><option>Masonry</option><option>Reuse</option><option>Stratigraphy</option><option>Other</option></select></label>
       <label>Observation and interpretation<textarea name="evidence" required maxlength="900" placeholder="What did you observe? What else could explain it?"></textarea></label>
-      <div class="bounds"><label>Younger (years ago)<input name="young" type="number" min="0" max="10000000" required></label>
-      <label>Older (years ago)<input name="old" type="number" min="0" max="10000000" required></label></div>
+      <div class="bounds"><label>Younger (BP)<input name="young" type="number" min="0" max="10000000" required></label>
+      <label>Older (BP)<input name="old" type="number" min="0" max="10000000" required></label></div>
       <p>One personal range per site, saved in this browser. Published dates stay unchanged.</p>
       <button type="submit">Save hypothesis</button>
       ${notes[site.name]?'<button type="button" class="remove">Remove</button>':''}
@@ -58,7 +50,7 @@ export function chronology(site,host,change){
     const row=document.createElement('details')
     row.className='phase '+p.status
     row.open=p.status==='hypothesis'||p.status==='personal'
-    row.innerHTML=`<summary><small>${labels[p.status]} · ${range(p)}${p.old==null?'':' yr ago'}</small><strong></strong></summary><p></p>`
+    row.innerHTML=`<summary><small>${labels[p.status]} · ${range(p)}${p.old==null?'':' BP'}</small><strong></strong></summary><p></p>`
     row.querySelector('strong').textContent=p.subject
     row.querySelector('p').textContent=p.basis+' — '+p.evidence
     function source(href,title){

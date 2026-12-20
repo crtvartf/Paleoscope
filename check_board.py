@@ -15,6 +15,28 @@ def check(p,width):
     p.set_default_timeout(5000)
     board('Giza')
     assert p.locator('#claimList article').count()>5
+    assert p.locator('#claimList article .claimGlyph svg').count()>=p.locator('#claimList article').count()
+    listing=p.locator('#claimList').text_content()
+    assert 'Site overview' not in listing and 'Counterpoint' not in listing
+    for name in ['Great Pyramid of Khufu','Pyramid of Khafre','Pyramid of Menkaure','Human remains']:
+        assert name in listing,name
+    assert not p.locator('#claimList a').count()
+    if width>740:
+        assert p.locator('#claimShelf').bounding_box()['x']>p.locator('#surface').bounding_box()['x']
+    assert p.locator('#surface').bounding_box()['height']>p.locator('#board').bounding_box()['height']*.94
+    if width<=740:p.click('#toggleClaims')
+    p.fill('#claimSearch','Human remains')
+    row=p.locator('#claimList article').first
+    assert row.locator('.claimTitle').inner_text()=='Human remains · Osiris Shaft'
+    row.locator('.claimTitle').click()
+    assert row.locator('.claimTitle').get_attribute('aria-expanded')=='true'
+    row.locator('.sources').click()
+    assert 'Osiris Shaft' in p.inner_text('#boardSourceTitle')
+    for _ in range(2):
+        p.fill('#boardSourceURL','https://example.net/human-remains')
+        p.click('#appendSource')
+        assert p.locator('#boardSources a').count()==2
+    p.keyboard.press('Escape')
     p.fill('#claimSearch','sphinx')
     p.locator('#claimList .placeClaim').first.click()
     assert p.locator('.paper').count()==1
@@ -27,7 +49,20 @@ def check(p,width):
     p.click('#saveClaim')
     cards=p.locator('.paper')
     assert cards.count()==2
-    assert '<b>test</b>' in cards.last.text_content()
+    assert cards.last.bounding_box()['width']<75
+    assert not p.is_visible('#claimPreview')
+    cards.last.click()
+    assert '<b>test</b>' in p.inner_text('#claimPreview')
+    assert not p.locator('#claimPreview b').count()
+    p.click('#claimPreview .sources')
+    assert p.locator('#boardSources a').count()==1
+    p.fill('#boardSourceURL','javascript:alert(1)')
+    p.click('#appendSource')
+    assert p.locator('#boardSources a').count()==1
+    p.fill('#boardSourceURL','https://example.net/another')
+    p.click('#appendSource')
+    assert p.locator('#boardSources a').count()==2
+    p.keyboard.press('Escape')
     p.click('#fitBoard')
     p.click('#linkCards')
     cards.first.click()
@@ -39,8 +74,9 @@ def check(p,width):
     p.click('#groupCards')
     assert p.locator('.clusterBox').count()==1
     p.click('#addNote')
-    p.fill('#claimText','Remember the quarry')
-    p.click('#saveClaim')
+    p.fill('#noteInput','Remember the quarry')
+    p.keyboard.press('Enter')
+    assert p.locator('.writing button:not(.port)').count()==0
     assert cards.count()==3
     p.click('#undoBoard')
     assert cards.count()==2
@@ -51,6 +87,14 @@ def check(p,width):
     assert cards.count()==0
     board('Giza')
     assert cards.count()==3
+    cards.nth(1).click()
+    p.click('#claimPreview .sources')
+    assert p.locator('#boardSources a').count()==2
+    p.keyboard.press('Escape')
+    if width<=740:p.click('#toggleClaims')
+    p.fill('#claimSearch','example.net/human-remains')
+    assert p.locator('#claimList article').count()==1
+    assert 'Human remains · Osiris Shaft' in p.inner_text('#claimList'),p.inner_text('#claimList')
     assert p.locator('#edges path').count()==1
     assert p.locator('.clusterBox').count()==1
     assert p.eval_on_selector('#board','e=>e.scrollWidth<=e.clientWidth+1')

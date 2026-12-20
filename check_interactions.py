@@ -23,8 +23,8 @@ def draw(p):
 
 def add(p,s):
     p.click('#addNote')
-    p.fill('#claimText',s)
-    p.click('#saveClaim')
+    p.fill('#noteInput',s)
+    p.keyboard.press('Enter')
 
 def check(p):
     errors=[]
@@ -34,8 +34,8 @@ def check(p):
     select(p,'Giza')
     draw(p)
     p.dblclick('#surface')
-    p.fill('#claimText','A')
-    p.click('#saveClaim')
+    p.fill('#noteInput','A')
+    p.keyboard.press('Enter')
     add(p,'B')
     nodes=p.locator('.paper')
     assert nodes.count()==2
@@ -46,7 +46,11 @@ def check(p):
     p.click('#linkCards')
     nodes.first.click()
     nodes.last.click()
-    p.select_option('.edgeLabel select','Challenges')
+    shades=set()
+    for kind in ('Related','Supports','Challenges'):
+        p.select_option('.edgeLabel select',kind)
+        shades.add(p.eval_on_selector('#edges path','el=>getComputedStyle(el).stroke'))
+    assert len(shades)==3
     assert state(p)['edges'][0]['type']=='Challenges'
     p.click('#groupCards')
     nodes.first.click()
@@ -57,13 +61,14 @@ def check(p):
     assert all(n['x']>m['x'] and n['y']<m['y'] for m,n in zip(a['nodes'],b['nodes']))
     p.click('.clusterBox button')
     assert not p.locator('.clusterBox').count()
-    p.click('[aria-label="Remove from board"]')
+    nodes.first.click()
+    p.click('#removePicked')
     assert nodes.count()==1 and not state(p)['edges']
     p.keyboard.press('Control+z')
     assert nodes.count()==2 and state(p)['edges']
-    p.click('[aria-label="Edit text"]')
-    p.fill('#claimText','Changed')
-    p.click('#saveClaim')
+    nodes.first.dblclick()
+    p.fill('#noteInput','Changed')
+    p.keyboard.press('Enter')
     assert 'Changed' in nodes.first.text_content()
     p.click('.edgeLabel button')
     assert not state(p)['edges']
@@ -80,7 +85,8 @@ def check(p):
     p.locator('#claimList button',has_text='Edit').first.click()
     p.fill('#claimText','Revised claim')
     p.click('#saveClaim')
-    assert 'Revised claim' in nodes.last.text_content()
+    nodes.last.click()
+    assert 'Revised claim' in p.inner_text('#claimPreview')
     assert state(p)['claims'][0]['text']=='Revised claim'
     p.once('dialog',lambda d:d.accept())
     p.locator('#claimList button',has_text='Edit').first.click()
@@ -92,10 +98,10 @@ def check(p):
       Storage.prototype.setItem=()=>{throw new DOMException('full','QuotaExceededError')}
     }""")
     add(p,'Do not lose this')
-    assert p.is_visible('#claimEdit') and 'Storage full' in p.inner_text('#editHint')
+    assert p.is_visible('#noteInput') and 'Storage full' in p.inner_text('#boardSaved')
     assert state(p)==prior
     p.evaluate('() => {Storage.prototype.setItem=window.orig}')
-    p.click('#saveClaim')
+    p.press('#noteInput','Enter')
     assert nodes.count()==3
     p.evaluate('k=>localStorage.removeItem(k)',KEY)
     p.click('#undoBoard')
@@ -111,17 +117,10 @@ def check(p):
     drag(p,'#axis',80,0)
     assert before!=p.inner_text('#axis')
     p.click('#fitHistory')
-    drag(p,'#oldHandle',125,0)
-    assert int(p.input_value('#older'))<12000
-    assert not p.is_disabled('#clearPeriod')
-    p.click('#clearPeriod')
+    assert p.locator('.phaseBar.instant').count()==1
+    assert p.locator('.phaseBar:not(.instant)').count()==3
     p.locator('#earthCursor').fill('12000')
     assert p.input_value('#sea')=='12000'
-    p.fill('#older','10')
-    p.fill('#younger','15')
-    p.click('#applyPeriod')
-    assert p.eval_on_selector('#older','n=>!n.validity.valid')
-    p.click('#fitHistory')
     p.locator('.phaseBar').last.click()
     p.click('#zoomPhase')
     assert before!=p.inner_text('#axis')
