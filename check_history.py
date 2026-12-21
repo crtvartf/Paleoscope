@@ -18,9 +18,22 @@ def check(p,width):
     assert not p.locator('#rangeMode,#periodForm,#era,#chrono').count()
     assert p.is_visible('#historyCurve polyline')
     fitted=p.inner_text('#axis')
-    p.click('#zoomHistoryOut')
-    assert p.inner_text('#axis')!=fitted
-    p.click('#zoomHistoryIn')
+    slider=p.locator('#earthCursor')
+    rail=p.locator('#earthRail').bounding_box()
+    for edge,limit,direction in [(0,'max',1),(1,'min',-1)]:
+        before=int(slider.get_attribute(limit))
+        y=rail['y']+rail['height']/2
+        p.mouse.move(rail['x']+rail['width']/2,y)
+        p.mouse.down()
+        p.mouse.move(rail['x']+rail['width']*edge-direction*25,y,steps=4)
+        p.wait_for_timeout(450)
+        p.mouse.up()
+        age=int(p.input_value('#sea'))
+        assert (age-before)*direction>0,(age,before)
+        p.wait_for_timeout(150)
+        assert int(p.input_value('#sea'))==age
+        p.click('#fitHistory')
+    assert not p.locator('#zoomHistoryIn,#zoomHistoryOut').count()
     p.click('#fitHistory')
     assert p.inner_text('#axis')==fitted
     dock=p.locator('#historyDock').bounding_box()

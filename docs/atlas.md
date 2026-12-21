@@ -96,7 +96,7 @@ Open **Chronology** from a site or use the chevron above the Earth timeline. Sea
 
 Each site has one row. Overlapping or closely spaced phases share a brighter mark at the current zoom. Select it to choose among the original phases and their sources. Zoom in to separate nearby dates. Bars mark estimated periods, even at low zoom. Diamonds mark single date estimates. The display uses BP (years before present). Select a mark to see its date, evidence and sources. Historical references retain their original wording. A gap means the catalogue has no intervening interval. It cannot establish abandonment or uninterrupted occupation.
 
-Drag the scale to pan. Use **−** and **+** or scroll over it to zoom. **Fit** frames the compared phases. Select a phase to zoom to it or preview Earth at its midpoint. The sea-level curve shares its scale with the site rows. Drag the slider below the curve to preview coastlines and glaciers within the last 24,000 years. Older phases remain available in the comparison.
+Hold the date slider past either edge to move beyond the fitted dates. Drag farther to move faster. Drag the scale to pan or scroll over it to zoom. **Fit** frames the compared phases. Select a phase to zoom to it or preview Earth at its midpoint. The sea-level curve shares its scale with the site rows. Drag the slider below the curve to preview coastlines and glaciers within the last 24,000 years. Older phases remain available in the comparison.
 
 Earth events appear below the planetary slider. Fine ticks preserve the dates when neighbouring icons need more room. Focus, hover or select an icon for its label.
 

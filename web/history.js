@@ -147,6 +147,45 @@ export function setupHistory(sites,fold,closePanels,selected){
     sea.value=cursor.value
     sea.dispatchEvent(new Event('input'))
   }
+  // The range covers only the visible dates. Carry the window along at either edge.
+  const rail=el('earthRail')
+  cursor.onpointerdown=e=>{
+    if(e.button!==0||!e.isPrimary||rail.onpointermove)return
+    e.preventDefault()
+    cursor.focus({preventScroll:true})
+    rail.setPointerCapture(e.pointerId)
+    let frame,last=performance.now(),carry=0,clientX=e.clientX
+    function scrub(now){
+      if(dock.hidden||!rail.hasPointerCapture(e.pointerId))return
+      const rect=rail.getBoundingClientRect()
+      const fraction=(clientX-rect.left)/rect.width
+      const direction=fraction<=0?1:fraction>=1?-1:0
+      const speed=Math.max(500,Math.min(span,24000))*(.25+Math.min(1,Math.abs(fraction-clamp(fraction,0,1))*5))
+      carry=direction?carry+direction*speed*Math.min(80,now-last)/1000:0
+      last=now
+      const shift=Math.trunc(carry/50)*50
+      if(shift){
+        carry-=shift
+        const next=clamp(end+shift,0,Math.max(end,24000-span))
+        if(next!==end)view(next,span)
+      }
+      const age=clamp(Math.round((end+span*(1-fraction))/50)*50,+cursor.min,+cursor.max)
+      if(age!==+sea.value){cursor.value=age;cursor.oninput()}
+      if(direction)frame=requestAnimationFrame(scrub)
+    }
+    rail.onpointermove=ev=>{
+      if(ev.pointerId!==e.pointerId)return
+      clientX=ev.clientX
+      cancelAnimationFrame(frame)
+      scrub(performance.now())
+    }
+    rail.onlostpointercapture=ev=>{
+      if(ev.pointerId!==e.pointerId)return
+      cancelAnimationFrame(frame)
+      rail.onpointermove=rail.onlostpointercapture=null
+    }
+    scrub(last)
+  }
   function draw(){
     if(dock.hidden)return
     drawTracks()
@@ -242,8 +281,6 @@ export function setupHistory(sites,fold,closePanels,selected){
     const size=clamp(span*factor,100,max)
     view(end+(span-size)*(1-anchor),size)
   }
-  el('zoomHistoryOut').onclick=()=>zoom(1.5)
-  el('zoomHistoryIn').onclick=()=>zoom(1/1.5)
   el('fitHistory').onclick=fit
   el('sharedRuler').onwheel=e=>{
     e.preventDefault()
