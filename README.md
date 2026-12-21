@@ -1,6 +1,6 @@
 # Paleoscope
 
-Explore megalithic and prehistoric sites on a globe that follows the last 24,000 years of changing coastlines and ice cover. The public catalogue contains **200 sites** and **977 radiocarbon measurements**. Each site connects observations with their sources, competing dates and places you can explore in detail.
+Explore megalithic and prehistoric sites on a globe that follows the last 24,000 years of changing coastlines and ice cover. The public catalogue contains **200+ sites** and **977 radiocarbon measurements**. Each site connects observations with their sources, competing dates and places you can explore in detail.
 
 ![Paleoscope at 21,000 years before present, showing northern European ice cover, exposed continental shelves and Mediterranean sites](docs/screenshots/ice-age.png)
 
@@ -34,13 +34,11 @@ Satellite imagery, close-up elevation tiles and some photo previews use external
 
 **Search by observation.** Open **Features** and select several glyphs. Try **Notable chemicals** and **Human remains**. Switch from **Match any** to **Match all** to narrow the results, then open **Sources** to compare citations.
 
-![The feature picker with colored glyphs for objects, human activity and water, and two features selected](docs/screenshots/glyphs.png)
+![Filter through features to see only ones you are interested](docs/screenshots/glyphs.png)
 
 **Add a personal site.** Choose **+ Add site**, pick a point or enter coordinates, and record an observation and HTTPS citation. Dates and features are optional. [Personal sites](docs/atlas.md#personal-sites) stay in the current browser.
 
-**Explore Türkiye.** Search for `Turkey` or `Türkiye` to see 48 sites, including the [20 researched additions](docs/turkiye-research.md#site-by-site-review). Select a glyph to read the cited observation.
-
-**Review site research.** Select a site and open **Claims board**. The local edition includes drafts with sources and a **Needs review** filter. To start research, open **Countries & areas → Areas → Research near map centre** and choose a site or area. Preview sources before starting paid research. Set `VENICE_API_KEY` and `OPENROUTER_API_KEY` in a private `.env` in this directory. DeepSeek on Venice proposes observations and testable hypotheses. Gemini Decision 2 on OpenRouter checks the site and evidence before human review. The [research guide](docs/research.md) covers free previews, passage-level review, credits and short video analysis.
+**Explore countries and areas.** Search for `Turkey` or `Türkiye` to see 48 sites, including the [20 researched additions](docs/turkiye-research.md#site-by-site-review). Select a glyph to read the cited observation.
 
 **Correct a video moment.** In Video study, open Moments and choose **Replace screenshot** to supply a new image while keeping the note and time. A matching local video gives the most precise capture. Online frames can be approximate.
 
