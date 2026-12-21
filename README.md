@@ -2,9 +2,9 @@
 
 Explore megalithic and prehistoric sites on a globe that follows the last 24,000 years of changing coastlines and ice cover. The public catalogue contains **200+ sites** and **977 radiocarbon measurements**. Each site connects observations with their sources, competing dates and places you can explore in detail.
 
-![Paleoscope at 21,000 years before present, showing northern European ice cover, exposed continental shelves and Mediterranean sites](docs/screenshots/ice-age.png)
+![Paleoscope at 12,900 years before present, showing northern European ice cover, exposed continental shelves and Mediterranean sites](docs/screenshots/ice-age.png)
 
-*At 21,000 years before present, the timeline puts global sea level about 120 metres below today. Teal shows the exposed shelf and pale blue shows modeled ice. Site markers stay visible across time unless you select Hide younger sites.*
+*At 12,900 years before present, the timeline puts global sea level about ~65 metres below today. Teal shows the exposed shelf and pale blue shows modeled ice. Site markers stay visible across time unless you select Hide younger sites. A Younger Dryas catastrophe is selected on the planetary timeline*
 
 ## Run locally
 
