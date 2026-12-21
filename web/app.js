@@ -1,13 +1,14 @@
+import {setupImpacts} from './impacts.js'
 import {setupHistory} from './history.js'
 import {setupAI} from './ai.js'
 import {setupSites,editSite,cancelPlacement} from './sites.js'
 import {applyFinds,symbols,editFinds,compareSources} from "./finds.js"
 import {names,buildKey,glyph} from './glyphs.js'
-import {openLibrary} from './library.js'
+import {openLibrary,librarySites} from './library.js'
 import {match,chronology,evidenceText} from './dates.js'
 import {card,syncLayers,resetLayers} from './panels.js'
 import {focusSite,explorePlaces,selectedCountries,countryName,select} from './region.js?v=2'
-import {init,update,move,setLabels} from './globe.js?v=2'
+import {init,update,move,setLabels,refresh} from './globe.js?v=2'
 const $=s=>document.querySelector(s)
 const icons={
  type:'M4 8V5h16v3M12 5v14m-4 0h8',
@@ -115,7 +116,7 @@ function site(s,focus=true){
         <div class="siteGlyphs"></div><div id="photoStrip"></div>
         <p>${escapeText(s.summary)}</p>
         ${s.local?'<div class="top"><small>Personal site</small><button id="editSite">Edit site</button></div>':
-          `<div class="editorial"><small>Field perspective · Editorial</small><p class="note">${s.note}</p></div>`}
+          `<div class="editorial"><small>Field perspective · Editorial</small><p class="note">${escapeText(s.note)}</p></div>`}
       </section>
       <section id="sitePane1" role="tabpanel" aria-labelledby="siteTab1" hidden>
         <div id="monuments"></div>
@@ -219,7 +220,7 @@ function render(){
   const outside=rows.filter(s=>s.match.outside).length
   results.innerHTML=`<div class="top"><h2>${nearby?'Nearby sites':tab==='saved'?'Saved':'Site index'} · ${rows.length}</h2>${close}</div>
   ${outside?'<small>'+outside+' outside the age filter or undated</small>':''}
-  ${rows.map(s=>`<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="${s.debated?'diamond':'dot'}"></b><span>${escapeText(s.name)}<em>${escapeText(s.country)} · ${s.form||s.finds.split(', ')[0]}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`).join('')||
+  ${rows.map(s=>`<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="${s.debated?'diamond':'dot'}"></b><span>${escapeText(s.name)}<em>${escapeText(s.country)} · ${escapeText(s.form||s.finds.split(', ')[0])}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`).join('')||
   '<p>'+(tab==='saved'&&!saved.size?'Open a site and choose Save to keep it here.':'No matches. Check search, age and map layers.')+'</p>'}`
   $('#results .close').onclick=()=>switchTab(nearby?tab:'atlas')
   results.querySelectorAll('.row').forEach((el,i)=>{
@@ -320,6 +321,9 @@ $('#brand').onclick=()=>{
   resetLayers()
   move()
 }
+$('#areaSelect').addEventListener('change',()=>{
+  if($('#areaSelect').value)switchTab('atlas')
+})
 $('#country').addEventListener('selection',()=>{
   nearby=null
   render()
@@ -361,6 +365,8 @@ window.onkeydown=e=>{
 try{
   const [data]=await Promise.all([fetch('/api/atlas').then(r=>r.json()),init()])
   sites=data.sites
+  librarySites(sites)
+  setupImpacts(()=>sites,move,refresh)
   historyPanel=setupHistory(sites,fold,collapse,()=>selected)
   setupAI(sites,()=>selected)
   setupSites(sites,fold,s=>{

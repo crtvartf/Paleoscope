@@ -11,11 +11,11 @@ VENICE_API_KEY=
 OPENROUTER_API_KEY=
 ```
 
-The default pipeline needs both keys. [Venice](https://docs.venice.ai/guides/getting-started/generating-api-key) handles research and [OpenRouter](https://openrouter.ai/docs/api/reference/authentication) handles verification. The separate video workflow uses only OpenRouter. Shell variables override the file, including an explicitly empty variable. Use one literal value per line, optionally quoted. No shell evaluation, expansion or inline comments. The CLI reads credentials on demand. No restart is required.
+The default pipeline needs both keys. [Venice](https://docs.venice.ai/guides/getting-started/generating-api-key) handles research and [OpenRouter](https://openrouter.ai/docs/api/reference/authentication) handles verification. Short clip analysis uses OpenRouter. Optional transcript drafts in the atlas use Venice. Shell variables override the file, including an explicitly empty variable. Use one literal value per line, optionally quoted. No shell evaluation, expansion or inline comments. The CLI reads credentials on demand. No restart is required.
 
 ## Research on the map
 
-Open **AI** with a catalogue site selected, or choose **Area** and pick a centre and radius. Catalogue records and approximate leads appear separately. Choose up to five places. Area lookup is local. For a fresh installation, build the optional lead index from a local p3k14c CSV or regional subset with `python3 lead_index.py path/to/samples.csv`. The index groups named locations with samples at least 4,000 uncalibrated radiocarbon years old. Verify aliases, coordinates and sample context before creating a site.
+Open **AI** with a catalogue site selected, or choose **Map area** and pick a centre and radius. Catalogue records and approximate leads appear separately. Choose up to five places. Area lookup is local. For a fresh installation, build the optional lead index from a local p3k14c CSV or regional subset with `python3 lead_index.py path/to/samples.csv`. The index groups named locations with samples at least 4,000 uncalibrated radiocarbon years old. Verify aliases, coordinates and sample context before creating a site.
 
 **Preview sources** searches OpenAlex by name and ranks abstracts for the chosen topic. **Run research** uses at most three previewed sources per place and two model requests per source. Up to three places run concurrently. Completed checks are reused. The worker can stop early when findings cover the chosen topic. Cancellation allows in-flight requests to finish.
 
@@ -114,6 +114,23 @@ Giza|Plans|North elevation|https://example.org/my-plan
 
 Use the exact site name and one of **References**, **Chronology**, **Images**, **Videos**, **3D scans**, **Features**, **Monuments** or **Plans**. Restart the preview after editing. External links open at their origin. Adding a link to `private.psv` does not download the file. The local API exposes these links to everyone who can reach the instance. Keep credentials and signed URLs out of this file. The read-only `/api/library` endpoint serves 12 records per page. See [hosting options and costs](../HOSTING.md) for the public and managed service proposal.
 
+## Video study
+
+Open **Sources & media → + Add source** on a site and paste a YouTube link into the source link field. Paleoscope selects **Video** automatically. Choose **Save & study**. A timestamp in a shared link sets the starting position. The link stays in **My sources**. For a worked example, open **Hawara → Sources & media → Videos → Study video**.
+
+Playback, online caption and frame requests, and command-line collection and attachment require a public video with embedding explicitly enabled. The local Home installation checks YouTube metadata before each online action. Private, unlisted, blocked and unverifiable videos cannot be processed automatically. Opening a reference alone makes no YouTube request. A link can still be saved for manual study.
+
+For **manual study**, select a matching **Local video** or save a moment and choose **Add screenshot**. Use only material you have permission to use. PNG, JPEG and WebP files up to 16 MB are resized to fit 1280 × 720 and stored as JPEG in this browser. You can also import your own transcript. Neither local video nor screenshot is uploaded.
+
+1. Choose **Play YouTube**. The control changes to **Pause** during playback. Selecting a still pauses playback in the same viewer. Choose **Play** to resume from that still. Where reviewed stills are available, their labels give the actual frame times. For a continuous filmstrip choose **Local video** and select a matching copy of the same cut. The browser samples ten previews across the visible interval as you zoom. When a creator disables embedding, **Watch ↗** opens YouTube at the selected second. To return to the same point in Paleoscope, copy a timestamped share link from YouTube and paste it into Video Study outside a text field. The two tabs do not sync automatically.
+2. Drag the timeline or scroll over it. Use **←** and **→** for one-second adjustments, **Ctrl/⌘ + scroll** to zoom and **Fit** for the full duration. Keyboard shortcuts work with focus on the atlas controls outside the player and text fields.
+3. In **Transcript**, search for a phrase and select a line to jump to it. **Find YouTube captions** uses the optional Home reader and caches available tracks locally. When no track is loaded, **Import SRT or VTT** accepts a local transcript up to 5 MB. Imported tracks last for this session. You can also work entirely by hand.
+4. Press **M** for one moment or **I** then **O** for an interval. Choose the site, monument and feature for this shot. Keep what you see separate from the speaker's narration and your interpretation. One video can cover several sites.
+5. Expand the transcript excerpt to review nearby lines for a point or overlapping lines for a range. Excerpts are capped at 2,000 characters. **Draft narration with AI** sends only that excerpt to Venice after confirmation. The model cannot see the footage. Check the draft against the speaker before saving.
+6. **Save moment** captures the marked second or the first second of the interval. The strip shows personal stills in teal and catalogue stills in gold, sorted by time. Select a mark to view its frame. Select a thumbnail to see its description. Capture uses the selected local file first, then an exact local still if available, then the Home YouTube reader. A nearby preview is never substituted for a missing screenshot. Seeks are approximate, so check the frame before citing it.
+7. If a capture fails, the note remains saved. Choose **Add screenshot**, or use **Retry frame** with an eligible source or matching **Local video**. You can also use this to add stills to older notes. Deleting a moment removes its personal still.
+8. Replay a saved interval from **Moments**. Expand **Transcript** under a note to read the saved excerpt. Search and reopen shots from the assigned site's **My moments**. They also appear in its claims board list with timestamped links. Saved moments are private to this browser. Removing a source link leaves the moments intact. Cards already placed on a board retain their own copy.
+
 ## Short video analysis
 
 For footage you can share, select a short interval from a local MP4, MOV, WebM or MKV file. The public URL supplies attribution. It is not a download instruction. Use the existing YouTube workflow below for public-video frames and captions.
@@ -131,7 +148,7 @@ The JSON contains unverified visual leads with approximate seconds from the orig
 
 ## Video references
 
-The optional video importer uses the parent Home workspace and its YouTube tooling. A standalone clone can display reviewed video notes and timestamp links. Local stills are optional. Paleoscope stores the reviewed notes, timestamps and credits in SQLite and publishes full-resolution stills locally. No background model or public write endpoint runs in the atlas.
+The optional video importer uses the parent Home workspace and its YouTube tooling. A standalone clone can display reviewed video notes and timestamp links. Local stills are optional. Paleoscope stores the reviewed notes, timestamps and credits in SQLite and publishes full-resolution stills locally. Attaching a reference with captions also caches the track in the Git-ignored `local/captions/` directory. Model requests require an explicit action.
 
 1. From Paleoscope run `../.tools/venv/bin/python video.py URL`. Inspect the sheet and reference JSON. For closer inspection repeat with `--at 125 320 514` in seconds. Use the resulting folder for attachment.
 2. Match an existing site or add a verified row in `data/sites.psv`. Keep proposed dates separate. Prepare a local notes JSON following `data/videos/xwK3XIxTvzU.json`. Each photos or moments entry pairs seconds with a short observation or attributed interpretation. Use only frames seen in the selected folder. Include independent sources as label and HTTPS link pairs.

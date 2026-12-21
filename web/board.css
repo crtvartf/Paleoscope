@@ -55,6 +55,11 @@
 .edgeLabel select{font-size:11px;width:85px;background:var(--fill,#233636);border:0;color:inherit;padding:5px 0}
 .edgeLabel button{width:18px}
 .clusterBox{display:flex;justify-content:space-between;align-items:flex-start;padding:7px 13px;border:1px dashed #d4ae76b3;background:#cda16a0c;border-radius:13px;color:var(--gold);font-size:12px;white-space:nowrap}
+.clusterBox{gap:10px;min-width:164px}
+.clusterBox .groupName{cursor:text;overflow:hidden;text-overflow:ellipsis;line-height:18px}
+.clusterBox input{min-width:0;flex:1;background:var(--inset);color:var(--gold);font:inherit;padding:2px 5px}
+.clusterBox button{flex:none}
+.nodeName{position:absolute;bottom:calc(100% + 7px);left:50%;transform:translateX(-50%);width:168px;text-align:center;color:#f5dfb9;font:500 13px/1.3 Space;text-shadow:0 1px 3px #181613;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
 .paper{width:52px;height:52px;border-radius:50%}
 .paper .claimGlyph{width:100%;height:100%;box-shadow:inset 0 1px 5px #ffe4bb19,0 4px 12px #0005}
 .paper .claimGlyph svg{width:28px;height:28px}

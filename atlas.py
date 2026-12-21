@@ -1,6 +1,7 @@
 """Local Paleoscope server. Run with python3 atlas.py."""
 from video import read_sources, MEDIA
 from urllib.parse import urlsplit, parse_qs, quote
+import core
 import csv
 import json
 import sqlite3
@@ -87,6 +88,9 @@ def open_queue(path):
 
 def database(path=DB,*,seed=True):
     db=open_queue(path)
+    if seed:
+        core.attach(db,path)
+        core.schema(db)
     db.executescript('''
         CREATE TABLE IF NOT EXISTS sites (
             name TEXT PRIMARY KEY, country TEXT, lat REAL, lon REAL, age INTEGER,
@@ -138,6 +142,7 @@ def database(path=DB,*,seed=True):
             if field not in columns:
                 db.execute(f'alter table sites add column {field} text')
         if not seed:return db
+        core.seed(db)
         with (BASE / 'data/sites.psv').open(encoding='utf-8') as src:
             for row in csv.DictReader(src, delimiter='|'):
                 row['age'] = int(row['age']) if row['age'] else None
@@ -172,7 +177,7 @@ def database(path=DB,*,seed=True):
         index_library(db)
     return db
 
-SAMPLE_SOURCE='https://www.p3k14c.org/download/'
+SAMPLE_SOURCE=core.SAMPLE_SOURCE
 KINDS = ('References','Research','Chronology','Radiocarbon','Images','Videos','3D scans','Plans','Monuments','Features')
 PAGE_SIZE = 12
 
@@ -192,13 +197,24 @@ def index_library(db):
 
     for site,url in db.execute('select name,source from sites'):
         add(site,'References',site+' · Site overview',url)
+    for site,qid,revision,author,license in db.execute("""
+            select g.site,g.qid,g.revision,s.author,s.license
+            from core.gazetteer g join core.sources s on g.source_id=s.id"""):
+        add(site,'References',f'Wikidata · {qid} · Approximate location',
+            f'https://www.wikidata.org/wiki/{qid}?oldid={revision}',f'{author} · {license}')
     for site,subject,status,url,response in db.execute('select site,subject,status,source,response from phases'):
         add(site,'Chronology',subject,url,'Disputed proposal' if status=='hypothesis' else status.title())
         if response:
             add(site,'Chronology',subject+' · Further evidence',response)
     with (BASE/'data/media.psv').open(encoding='utf-8') as src:
         for row in csv.DictReader(src,delimiter='|'):
-            add(row['site'],row['kind'],row['label'],row['url'],row['credit'],row['preview'])
+            if row['kind']=='3D scans':
+                if row['preview'] or not row['author'].strip() or not row['license'].strip():
+                    raise ValueError('Scan references require author, license and no preview')
+                add(row['site'],row['kind'],row['label'],row['url'],row['credit'],
+                    moments=dict(author=row['author'],license=row['license']))
+            else:
+                add(row['site'],row['kind'],row['label'],row['url'],row['credit'],row['preview'])
     # Only human-approved summaries enter the public index. Keep full texts and scores local.
     approved={}
     for site,url,title,kind,credit,locator,claim,category in db.execute("""
@@ -228,13 +244,6 @@ def index_library(db):
     for place in PLACES:
         add(place['site'],'Monuments',place['name'],place['source'])
         add(place['site'],'Features',place['name']+' · '+place['summary'],place['source'])
-    with (BASE/'data/samples.psv').open(encoding='utf-8') as src:
-        for sample in csv.DictReader(src,delimiter='|'):
-            sample['age']=float(sample['age'])
-            sample['error']=float(sample['error'])
-            # Distinct measurements share the dataset URL. Index each lab ID separately.
-            add(sample['site'],'Radiocarbon',sample['lab'],SAMPLE_SOURCE+'#'+quote(sample['lab']),
-                'p3k14c 2022.06',moments=sample)
     for site,record in db.execute('select site,record from videos order by id'):
         v=json.loads(record)
         url='https://www.youtube.com/watch?v='+v['id']
@@ -248,6 +257,11 @@ def index_library(db):
 
 def library_page(db,site,kind,query='',page=1):
     counts=dict(db.execute('select kind,count(*) from library where site=? group by kind',(site,)))
+    n=db.execute('select count(*) from core.samples where site=?',(site,)).fetchone()[0]
+    if n:counts['Radiocarbon']=n
+    if kind=='Radiocarbon':
+        total,items=core.sample_page(db,site,query,PAGE_SIZE,(page-1)*PAGE_SIZE)
+        return dict(counts={k:counts[k] for k in KINDS if k in counts},total=total,items=items,size=PAGE_SIZE)
     where='site=? and kind=?'
     args=[site,kind]
     if query:
@@ -259,16 +273,23 @@ def library_page(db,site,kind,query='',page=1):
     items=[]
     for label,url,credit,frame,notes in rows:
         item=dict(label=label,url=url,credit=credit)
+        if kind=='3D scans':
+            item['link_only']=True
+            if notes:
+                rights=json.loads(notes)
+                item.update(author=rights['author'],license=rights['license'])
+                if item['author'] not in credit:
+                    credit=' · '.join(filter(None,[credit,item['author']]))
+            item['credit']=' · '.join(filter(None,[credit,item.get('license'),'External link']))
+            items.append(item)
+            continue
         if frame and url.startswith('https://commons.wikimedia.org/wiki/File:'):
             filename=Path(frame).name
             item['thumbnail']=('/api/thumbnail?frame='+quote(filename) if (MEDIA/filename).is_file()
                                else 'https://upload.wikimedia.org/wikipedia/commons/thumb/'+frame+'/500px-'+filename)
         elif frame:
             item['frame']=frame if (MEDIA/frame).is_file() else None
-        if kind=='Radiocarbon' and notes:
-            item['url']=SAMPLE_SOURCE
-            item['sample']=json.loads(notes)
-        elif notes:
+        if notes:
             item['moments']=json.loads(notes)
         items.append(item)
     return dict(counts={k:counts[k] for k in KINDS if k in counts},total=total,items=items,size=PAGE_SIZE)
@@ -287,8 +308,7 @@ def catalogue(db):
         sites[row[0]]['phases'].append(dict(zip(fields,row)))
     for place in PLACES:
         sites[place['site']].setdefault('places',[]).append(dict(place,evidence=list(place['evidence'])))
-    for site,place,count in db.execute('''select site,json_extract(notes,'$.place'),count(*) from library
-            where kind='Radiocarbon' and notes!='' group by 1,2'''):
+    for site,place,count in db.execute('''select site,place,count(*) from core.samples group by 1,2'''):
         record=sites[site]
         if place:
             record=next(p for p in record['places'] if p['name']==place)
@@ -326,9 +346,11 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header("Cache-Control", "no-cache")
         self.send_header('Referrer-Policy','no-referrer')
         self.send_header('X-Content-Type-Options','nosniff')
+        player=getattr(self.server,'player',None) or "'none'"
         self.send_header('Content-Security-Policy',
             "default-src 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'; "
-            "form-action 'none'; img-src 'self' data: https://upload.wikimedia.org; "
+            f"form-action 'none'; frame-src {player}; media-src 'self' blob:; "
+            "img-src 'self' data: https://upload.wikimedia.org; "
             "connect-src 'self' https://tiles.maps.eox.at https://s3.amazonaws.com")
         super().end_headers()
 
@@ -354,12 +376,15 @@ class Handler(SimpleHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(out.getvalue())
             return
-        if url.path not in ('/api/atlas','/api/library','/api/video-search'):
+        if url.path not in ('/api/atlas','/api/library','/api/video-search','/api/doggerland'):
             return super().do_GET()
         params=dict((k,v[0]) for k,v in parse_qs(url.query).items())
         query=params.get('q','').strip()
         with sqlite3.connect(DB) as db:
-            if url.path=='/api/library':
+            core.attach(db,DB)
+            if url.path=='/api/doggerland':
+                payload=core.doggerland(db)
+            elif url.path=='/api/library':
                 page=params.get('page','1')
                 if not page.isdecimal() or len(page)>9 or int(page)<1:
                     return self.send_error(400,'Invalid page')
@@ -375,25 +400,36 @@ class Handler(SimpleHTTPRequestHandler):
     def send_json(self,payload,status=200):
         data=json.dumps(payload,separators=(',',':')).encode()
         self.send_response(status)
+        if self.path=='/api/doggerland' and 'gzip' in self.headers.get('Accept-Encoding','').split(', '):
+            import gzip
+            data=gzip.compress(data,compresslevel=5)
+            self.send_header('Content-Encoding','gzip')
+            self.send_header('Vary','Accept-Encoding')
         self.send_header('Content-Type','application/json')
         self.send_header('Content-Length',str(len(data)))
         self.end_headers()
         self.wfile.write(data)
 
     def do_POST(self):
-        if self.path!='/api/research':
+        video=self.path=='/api/video'
+        if not video and self.path!='/api/research':
             return self.send_error(404)
         if (self.headers.get('Origin')!='http://'+self.headers['Host'] or
-                self.headers.get('X-Paleoscope')!='research' or
+                self.headers.get('X-Paleoscope')!=('video' if video else 'research') or
                 self.headers.get_content_type()!='application/json' or
                 self.headers.get('Transfer-Encoding')):
             return self.send_error(403)
-        from workspace import workspace
         try:
             size=int(self.headers.get('Content-Length',0))
-            if not 0<size<=4096:return self.send_error(413)
+            if not 0<size<=(12288 if video else 4096):return self.send_error(413)
             data=json.loads(self.rfile.read(size))
             if not isinstance(data,dict):raise ValueError('Expected an object')
+            if video:
+                from video_study import handle
+                payload=handle(data)
+                if data.get('action')=='open':payload['player']=getattr(self.server,'player','')
+                return self.send_json(payload)
+            from workspace import workspace
             action=data.get('action')
             if action=='status':payload=workspace.state()
             elif action=='area':payload=workspace.area(data.get('lat'),data.get('lon'),data.get('radius'))
@@ -413,4 +449,7 @@ class Handler(SimpleHTTPRequestHandler):
 if __name__ == '__main__':
     database().close()
     print('Paleoscope at http://127.0.0.1:8765', flush=True)
-    ThreadingHTTPServer(('127.0.0.1',8765),Handler).serve_forever()
+    from video_study import player_server
+    with ThreadingHTTPServer(('127.0.0.1',8765),Handler) as server, player_server(server.server_port) as player:
+        server.player=player
+        server.serve_forever()

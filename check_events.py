@@ -11,7 +11,7 @@ with sync_playwright() as pw:
     p.wait_for_selector('.pin:visible')
     p.set_default_timeout(5000)
     buttons=p.locator('#eventMarks button')
-    assert not p.locator('#events,#chrono').count()
+    assert not p.locator('#events,#chrono,#chooseEvents,#impactView').count()
     assert buttons.count()==4
     paths=buttons.locator('svg path').evaluate_all("list=>list.map(x=>x.getAttribute('d'))")
     assert len(set(paths))==4
@@ -23,6 +23,14 @@ with sync_playwright() as pw:
           return rects.every((r,i)=>r.top>=document.querySelector('#sea').getBoundingClientRect().bottom
             &&r.left>=strip.left-1&&r.right<=strip.right+1&&(!i||r.left>=rects[i-1].right-.1))
         }""",timeout=2500)
+        if width>=1280:
+            strip=p.locator('#eventMarks').bounding_box()
+            icons=[buttons.nth(i).locator('svg').bounding_box() for i in range(4)]
+            assert max(b['y']+b['height']/2 for b in icons)-min(b['y']+b['height']/2 for b in icons)<1
+            assert 0<icons[3]['x']-icons[2]['x']-icons[2]['width']<6
+            for i,age in enumerate([14600,12900,8150,7700]):
+                icon=buttons.nth(i).locator('svg').bounding_box()
+                assert abs(icon['x']+icon['width']/2-strip['x']-strip['width']*(1-age/24000))<(6 if i>=2 else 1)
         if width in (1280,390):
             for i,age in enumerate(['14600','12900','8150','7700']):
                 b=buttons.nth(i)
@@ -38,13 +46,11 @@ with sync_playwright() as pw:
                 assert card['x']+card['width']<=width
                 if width>=1280:
                     assert card['x']>timeline['x']+timeline['width']
+                    assert abs(card['y']+card['height']-timeline['y']-timeline['height'])<=1
                     assert card['y']+card['height']<p.locator('#position').bounding_box()['y']
                 else:
                     assert card['y']+card['height']<=timeline['y']
                     assert abs(card['x']+card['width']-timeline['x']-timeline['width'])<=2
-            p.click('#chooseEvents')
-            p.wait_for_selector('#eventPicker[open]')
-            p.keyboard.press('Escape')
             p.click('#eventClose')
             assert not p.locator('#eventMarks [aria-pressed=true]').count()
             buttons.nth(2).click()
@@ -62,23 +68,41 @@ with sync_playwright() as pw:
     assert float(idle.evaluate('el=>getComputedStyle(el).opacity'))<=.5
     buttons.last.click()
     wait_until(p,"getComputedStyle(document.querySelector('#eventMarks [aria-pressed=true] svg')).opacity==='1'")
+    assert p.is_visible('#eventSummary') and p.is_visible('#eventData')
+    assert 'ash' in p.inner_text('#eventBody')
+    p.click('#affectedView')
+    assert 'Head-Smashed-In' in p.inner_text('#eventBody')
+    assert 'later' in p.inner_text('#eventBody')
+    p.click('#evidenceView')
+    assert p.locator('#eventBody a').count()>0
+    p.click('#evidenceView')
+    assert p.is_visible('#eventSummary') and 'ash' in p.inner_text('#eventData')
+    buttons.nth(1).click()
+    assert not p.is_visible('#affectedView')
+    p.click('#evidenceView')
+    assert 'Greenland' in p.inner_text('#eventBody')
+    buttons.last.click()
     p.fill('#query','Giza')
     p.locator('.row',has_text='Giza').first.click()
     card=p.locator('#eventCard').bounding_box()
     t=p.locator('#time').bounding_box()
-    assert card['x']+card['width']<p.locator('#detail').bounding_box()['x']
-    assert abs(card['x']+card['width']-t['x']-t['width'])<=2
+    detail=p.locator('#detail').bounding_box()
+    assert card['x']>t['x']+t['width'] and card['x']+card['width']<=1280
+    assert card['y']>detail['y']+detail['height'] or card['x']+card['width']<detail['x']
     p.click('#brand')
     p.goto(URL+'/#event-glyphs')
     p.wait_for_selector('#eventPicker[open]')
     choices=p.locator('#eventOptions fieldset')
-    assert choices.count()==4
+    assert choices.count()==6
+    assert p.locator('[data-type=shipwreck] button,[data-type=comet] button').count()==6
     for i in range(4):
         assert choices.nth(i).locator('button').count()==3
         choices.nth(i).locator('button').nth(i%2+1).click()
-    alternatives=choices.locator('[aria-pressed=true] .largeIcon path').evaluate_all("list=>list.map(x=>x.getAttribute('d'))")
+    alternatives=choices.locator('[aria-pressed=true] .largeIcon path').evaluate_all("list=>list.slice(0,4).map(x=>x.getAttribute('d'))")
     assert len(set(paths+alternatives))==8
+    choices.nth(4).locator('button').nth(1).click()
     p.click('#useGlyphs')
+    assert p.locator('[data-glyph=shipwreck] svg.water path').get_attribute('d').startswith('M2 8l8')
     p.goto(URL)
     p.reload()
     p.wait_for_selector('.pin:visible')

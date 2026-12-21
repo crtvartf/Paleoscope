@@ -1,3 +1,4 @@
+import {selectImpact} from './impacts.js'
 import {eventPicker} from './event-glyphs.js'
 // Spratt & Lisiecki (2016), short stack, rounded metres below modern sea level.
 const depths=[0,4,6,9,16,25,36,51,66,77,87,98,107,113,117,118,120,126,129,130]
@@ -230,6 +231,7 @@ export function coastlines(redraw){
   function close(){
     for(const button of markers)button.setAttribute('aria-pressed','false')
     card.hidden=true
+    selectImpact(null)
   }
   function show(t){
     if(!t){close();return}
@@ -239,8 +241,9 @@ export function coastlines(redraw){
     markers[events.findIndex(e=>e[0]===t)].setAttribute('aria-pressed','true')
     card.hidden=false
     card.querySelector('h2').textContent=title
-    card.querySelector('p').textContent='About '+t.toLocaleString('en-US')+' BP. '+text
-    card.querySelector('a').href=url
+    $('eventSummary').textContent='About '+t.toLocaleString('en-US')+' BP. '+text
+    $('eventSource').href=url
+    selectImpact(t,markers[events.findIndex(e=>e[0]===t)])
   }
   for(const [t,title] of events){
     const button=document.createElement('button')
@@ -256,7 +259,7 @@ export function coastlines(redraw){
   eventPicker(events,markers)
   // Pool overlapping targets around their true ages, preserving chronological order.
   new ResizeObserver(()=>{
-    const width=strip.clientWidth
+    const width=strip.getBoundingClientRect().width
     if(!width)return
     const size=Math.min(26,width/events.length)
     const blocks=[]
@@ -277,7 +280,11 @@ export function coastlines(redraw){
         const button=markers[i]
         button.style.width=size+'px'
         button.style.left=left+'px'
-        button.style.setProperty('--shift',width*(1-events[i][0]/24000)-left+'px')
+        const shift=width*(1-events[i][0]/24000)-left
+        button.style.setProperty('--shift',shift+'px')
+        // A 17px visual gap keeps adjacent symbols distinct inside 26px hit targets.
+        const inset=Math.max(0,(size-17)/2)
+        button.style.setProperty('--icon-x',count===2?Math.max(-inset,Math.min(inset,shift))+'px':'0px')
       }
     }
   }).observe(strip)

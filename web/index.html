@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Paleoscope · Megaliths and prehistory</title>
-<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="panels.css"><link rel="stylesheet" href="ai.css"><link rel="stylesheet" href="history.css"><link rel="stylesheet" href="board.css"><link rel="icon" href="mark.svg?v=4"></head>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="panels.css"><link rel="stylesheet" href="ai.css"><link rel="stylesheet" href="history.css"><link rel="stylesheet" href="board.css"><link rel="stylesheet" href="study.css"><link rel="icon" href="mark.svg?v=4"></head>
 <body>
 <header>
 <button id="brand"><img src="mark.svg?v=4" width="32" alt="">Paleoscope</button>
@@ -19,11 +19,36 @@
 <button id="clearGlyph" title="Clear features" aria-label="Clear features" hidden></button></div>
 <div id="options">
 <details name="panel" id="countries">
-<summary><i data-icon="globe"></i>Countries <span id="regionName">World</span><i data-icon="chevron"></i></summary>
+<summary><i data-icon="globe"></i>Countries &amp; areas <span id="regionName">World</span><i data-icon="chevron"></i></summary>
+<div class="aiModes"><button id="countriesTab" aria-pressed="true">Countries</button><button id="areasTab" aria-pressed="false">Areas</button></div>
+<div id="countryChoices">
 <div id="selectedCountries"></div>
 <input id="countrySearch" type="search" placeholder="Find a country…" aria-label="Find a country">
 <div id="country" role="group" aria-label="Countries"></div>
 <div class="commands"><button id="fitSelection">Fit selection</button><button id="back">Clear countries</button></div>
+</div>
+<div id="areaChoices" hidden>
+<select id="areaSelect" aria-label="Explore an area"><option value="">Choose an area…</option>
+<option value="doggerland">Doggerland</option><option value="sundaland">Sundaland</option>
+<option value="azores">Azores</option><option value="rapanui">Rapa Nui · East Pacific</option></select>
+<p id="areaIntro">Explore across borders. Choosing an area clears country filters.</p>
+<div id="dogKey" hidden>
+<strong>Where did the rivers run?</strong>
+<p>Buried rivers and wetland peat help trace the land that once linked Britain to mainland Europe.</p>
+<div id="dogStatus" role="status"></div>
+<div id="dogLegend" hidden>
+<label><input type="checkbox" checked value="channel">Buried channels <span>222</span></label>
+<label><input type="checkbox" checked value="peat">Cores with peat <span>18</span></label>
+<label><input type="checkbox" checked value="borehole">Other cores <span>84</span></label>
+<p>Select a trace or dot. The timeline moves the coast. Survey marks span many periods.</p>
+<details><summary>Survey source</summary>
+<a id="dogSource" target="_blank" rel="noopener"></a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Simplified
+</details>
+</div>
+</div>
+<div class="commands" id="areaActions" hidden><button id="areaLocate">Locate ↗</button><button id="areaClear">Clear area</button></div>
+<button id="areaNearby">Research near map centre</button>
+</div>
 </details>
 <button id="featurePicker" aria-haspopup="dialog"><i data-icon="tag"></i>Features<span id="featureTotal"></span><i data-icon="chevron"></i></button>
 <details name="panel" id="display">
@@ -86,11 +111,22 @@
 <div id="timelineTools">
 <label><input id="limitAge" type="checkbox"> Hide younger sites</label>
 </div>
-<div id="eventCard" class="glass" hidden><button id="eventClose" class="close" aria-label="Close event">×</button><h2></h2><p></p><a target="_blank" rel="noopener">Read source ↗</a><button id="chooseEvents">Event glyphs</button></div>
+<div id="eventCard" class="glass" hidden><button id="eventClose" class="close" aria-label="Close event">×</button><h2></h2>
+<div id="eventViews"><button id="affectedView">Affected sites</button><button id="evidenceView">Evidence</button></div>
+<div id="eventBody"><p id="eventSummary"></p><div id="eventData" hidden></div></div>
+<div class="top"><a id="eventSource" target="_blank" rel="noopener">Read source ↗</a></div></div>
 <div id="shelf" hidden role="status"></div>
 </section>
 
 <div id="position"></div>
+<section class="glass" id="dogInfo" hidden aria-live="polite">
+<button id="dogClose" class="close" aria-label="Close survey record">×</button>
+<strong></strong>
+<p id="dogFinding"></p><p id="dogContext"></p><p id="dogComparison"></p>
+<details><summary>Survey record</summary><div id="dogRecord"></div>
+<a target="_blank" rel="noopener">University of Bradford · ADS · CC BY 4.0 ↗</a></details>
+<button id="dogNearby">Research nearby sites ↗</button>
+</section>
 <section id="results" class="glass" hidden></section>
 <aside id="detail" class="glass" hidden></aside>
 <div id="loading">Loading countries…</div>
@@ -133,7 +169,7 @@
 <label>Feature<select id="findType" required></select></label>
 <div id="myFinds" class="citations"></div>
 <label>Observation<input id="findNote" required maxlength="350" placeholder="What was found and where?"></label>
-<label>Source link<input id="findSource" required type="url" pattern="https://.+" placeholder="https://…"></label>
+<label><span id="linkKind">Source link</span><input id="findSource" required type="url" pattern="https://.+" placeholder="https://…"></label>
 <p>Proposals are unreviewed and saved in this browser.</p>
 <button type="submit">Propose feature</button><output></output>
 </form>
@@ -143,7 +179,7 @@
 <small></small><h2 id="linkHeading">Add source</h2>
 <form id="linkForm">
 <label>Title<input name="label" id="linkTitle" required maxlength="180" placeholder="Publication, photograph or object name"></label>
-<label>Source link<input name="url" type="url" id="linkUrl" required maxlength="2048" placeholder="https://…"></label>
+<label><span id="linkKind">Source link</span><input name="url" type="url" id="linkUrl" required maxlength="2048" placeholder="https://…"></label>
 <label>Type<select name="type"><option>Article</option><option>Book</option><option>Photo</option><option>Video</option><option>Plan</option><option>3D scan</option><option>Dataset</option><option>Other</option></select></label>
 <label>Context <textarea name="note" rows="3" maxlength="1000" placeholder="Findspot, page, timestamp or why this matters…"></textarea></label>
 <output role="status"></output><div class="top"><button type="button" id="removeLink">Remove</button><button type="submit">Save source</button></div>
@@ -157,6 +193,59 @@
 <div id="sourceStatus" role="status"></div>
 <div id="sourceRows"></div>
 <div id="pageControls"><button id="prevPage">← Previous</button><button id="nextPage">Next →</button></div>
+</dialog>
+<dialog id="study" aria-labelledby="videoTitle">
+<div class="studyHead"><div><small id="vtSite"></small><h2 id="videoTitle"></h2></div>
+<a id="watchAt" target="_blank" rel="noopener">YouTube ↗</a><button class="close" id="exitStudy" aria-label="Close video"><i data-icon="x"></i></button></div>
+<div class="studyGrid">
+<section id="vtMain">
+<div id="screen"></div>
+<div id="vtFrames" aria-label="Video stills"></div>
+<div id="vtBar">
+<div class="vtTools">
+<button id="vtPlay" title="Play or pause (Space)">▶ Play YouTube</button><time id="vtNow"></time><span id="vtTotal"></span>
+<button id="vtFit">Fit</button>
+</div>
+<div id="vtRail" title="Scroll to scrub · Ctrl or ⌘ + scroll to zoom">
+<div id="vtMarks"></div>
+<input type="range" min="0" max="1" step="1" value="0" aria-label="Video position" id="vtSeek">
+<div id="vtTicks"></div>
+</div>
+<div class="vtTools"><button id="markIn" title="Start a range (I)">[ In</button><button id="markOut" title="End a range (O)">Out ]</button>
+<button id="cancelIn" hidden aria-label="Clear In point">×</button>
+<button id="markPoint" title="Mark a moment (M)">+ Moment</button></div>
+</div>
+<div class="vtFiles"><button id="loadYT" hidden>Use YouTube</button><button id="vtRestart" hidden>Restart at 0:00</button>
+<button id="vtFile">Local video</button><input hidden id="localVideo" type="file" accept="video/*">
+<span id="vtMessage" role="status"></span></div>
+</section>
+<section id="vtSide">
+<div id="vtBrowse">
+<div id="vtTabs"><button id="showCues">Moments</button><button id="showTranscript">Transcript</button></div>
+<div id="cueList"></div>
+<div id="vtTranscript" hidden>
+<button id="fetchCaptions">Find YouTube captions</button>
+<input id="transcriptSearch" type="search" placeholder="Search transcript…" aria-label="Search transcript" hidden>
+<div class="trackStatus"><span id="vtLang"></span><button hidden id="followVideo">Follow playback</button></div>
+<button id="vtSubs" hidden>Import SRT or VTT</button><input hidden id="subFile" type="file" accept=".vtt,.srt">
+<div id="transcriptRows"></div>
+</div>
+</div>
+<form id="shotEdit" hidden>
+<div class="vtTools"><h3 id="shotTime"></h3><button type="button" id="cancelShot" aria-label="Cancel edit">×</button></div>
+<label>Site<select id="shotSite"></select></label>
+<label id="placeLabel">Monument<select id="shotPlace"></select></label>
+<label>Feature<select id="shotGlyph"></select></label>
+<label>What’s visible<textarea id="shotVisible" maxlength="1200" rows="2" placeholder="Only what you can see"></textarea></label>
+<details id="quoteDetails"><summary>Transcript excerpt</summary><p id="shotQuote"></p>
+<button type="button" id="draftShot">Draft narration with AI</button><span id="draftStatus"></span></details>
+<label>Narration<textarea id="shotNarration" maxlength="1200" rows="2" placeholder="What the speaker says"></textarea></label>
+<label>My interpretation<textarea id="shotIdea" maxlength="1200" rows="2" placeholder="Question or hypothesis"></textarea></label>
+<output id="shotError"></output>
+<div class="vtTools"><button type="button" id="deleteShot">Delete</button><small id="captureHint"></small><button id="saveShot">Save moment</button></div>
+</form>
+</section>
+</div>
 </dialog>
 <dialog id="guide" aria-labelledby="guideTitle">
 <div class="top"><h2 id="guideTitle">Site features</h2><button id="showEvidence" hidden>Sources ↗</button><button class="close" aria-label="Close features">×</button></div>
@@ -178,7 +267,7 @@
 </div></dialog>
 <dialog id="info"><button aria-label="Close" class="close"><i data-icon="x"></i></button>
 <small>PALEOSCOPE / FIELD GUIDE</small><h2>Reading the atlas</h2>
-<p>Click a country to focus it. Shift-click or use Countries to combine regions. Right-click the map or tap the globe × button to clear country selection. Fit selection brings the chosen areas back into view. Satellite imagery appears inside selected borders in country view.</p>
+<p>Choose Countries &amp; areas → Areas to explore across borders and research nearby sites. Doggerland includes a seabed survey. Click a country to focus it. Shift-click or use Countries to combine regions. Right-click the map or tap the globe × button to clear country selection. Fit selection brings the chosen areas back into view. Satellite imagery appears inside selected borders in country view.</p>
 <h3>Explore</h3><p>Open Features to search the glyph legend, combine filters and compare citations. Open Layers for satellite opacity, coastlines, glaciers and site labels. Glyph counts cover the full atlas. Numbered circles group sites. Small badges indicate matching features. Scroll or pinch to zoom.</p>
 <h3>Dating</h3><p>Hide younger sites uses the oldest end of an eligible phase and excludes undated leads. Disputed proposals and personal hypotheses can keep a site visible. The site date labels these matches. Reuse never extends construction dates. Select a date to inspect its evidence.</p>
 <h3>Radiocarbon</h3><p>Open the ¹⁴C glyph for samples from <a href="https://www.p3k14c.org/download/">Bird et al., p3k14c 2022.06</a>. Measurements are uncalibrated years before 1950. They date organic material and do not determine timeline visibility.</p>
@@ -195,12 +284,15 @@
     </div>
     <label id="aiOne">Catalogue site<select id="aiSite"></select></label>
     <div id="aiMany" hidden>
+      <strong id="aiOrigin"></strong>
       <div class="aiLocation"><button id="aiPick" title="Pick a point on the map"><i data-icon="fit"></i><span></span></button>
         <select id="aiRadius" aria-label="Radius"><option value="25">25 km</option><option value="75">75 km</option><option value="150" selected>150 km</option><option value="300">300 km</option><option value="500">500 km</option></select>
       </div>
       <div class="aiHint">Select up to five places. <span id="aiCount"></span></div>
+      <input id="aiFilter" type="search" aria-label="Filter nearby results" placeholder="Find a place or lab ID…" hidden>
       <div id="aiTargets"></div>
     </div>
+    <div id="aiSettings">
     <label>Research focus<select id="aiFocus">
       <option value="overview">Site overview</option><option value="dating">Dating &amp; stratigraphy</option>
       <option value="architecture">Architecture &amp; masonry</option><option value="finds">Finds &amp; materials</option><option value="landscape">Past landscapes</option>
@@ -212,6 +304,7 @@
     </div></fieldset>
     <p class="aiHint">Preview searches public literature by name. Model calls start only when you run research.</p>
     <button id="aiPreview" class="aiPrimary">Preview sources <i data-icon="arrow"></i></button>
+    </div>
     <button id="aiPrevious" hidden>View last research</button>
   </section>
   <section id="aiReview" hidden>
@@ -225,8 +318,8 @@
   <p id="aiError" role="alert"></p>
 </dialog>
 <dialog id="eventPicker" aria-labelledby="glyphHeading">
-<div class="top"><h2 id="glyphHeading">Earth event glyphs</h2><button class="close" aria-label="Cancel glyph choices"><i data-icon="x"></i></button></div>
-<p>Choose one per event. The small symbols show their size on the timeline.</p>
+<div class="top"><h2 id="glyphHeading">Atlas glyphs</h2><button class="close" aria-label="Cancel glyph choices"><i data-icon="x"></i></button></div>
+<p>Choose a design for each symbol. Small previews show how they read on the map.</p>
 <div id="eventOptions"></div>
 <div class="top"><output id="eventChoices"></output><button id="useGlyphs">Use on this device</button></div>
 </dialog>

@@ -86,7 +86,7 @@ def check(page):
     page.evaluate("async name=>(await import('./region.js?v=2')).select(name)",'Egypt')
     page.mouse.click(640,420,button='right')
     assert page.inner_text('#regionName')=='World'
-    assert page.inner_text('#counts')=='66 sites'
+    assert page.inner_text('#counts')=='200 sites'
     assert not page.is_visible('#region')
     page.set_viewport_size(dict(width=390,height=820))
     page.reload()

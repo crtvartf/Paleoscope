@@ -235,19 +235,33 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 .pin.uncertain span,.row time em{color:#ffd490}
 #options summary{display:list-item;cursor:pointer;font-size:13px;font-weight:500;padding:6px 0}
 #time{gap:14px}
+@media(min-width:951px){
+ main:has(#credits[hidden]) #time:has(#eventCard:not([hidden])) ~ #position{bottom:4px}
+ main:has(#credits:not([hidden])) #time{bottom:37px}
+ #time::before,#time::after{
+  content:"";position:absolute;inset:0 auto 0 0;width:125px;pointer-events:none;
+  border-radius:inherit;
+  background:repeating-radial-gradient(ellipse 75px 36px at -8px -12px,transparent 0 12px,#e6c18d40 13px,transparent 14px 18px);
+  mask-image:linear-gradient(to bottom,#000,transparent 35%,transparent 65%,#000)
+ }
+ #time::after{left:auto;right:0;transform:scaleX(-1)}
+}
 #time #timelineTools{display:grid;min-width:122px;font-size:12px}
 #timelineTools label{display:flex;align-items:center;gap:5px}
 #timelineTools input{margin:0;accent-color:var(--hot)}
 #timelineTools .iceKey{color:#bce6fb}
 #glaciers:checked{accent-color:#bce6fb}
 #time #eventCard{position:absolute;bottom:calc(100% + 9px);right:0;width:min(310px,100%);max-height:55dvh;overflow:auto;padding:14px;display:grid;font-size:12px;line-height:1.55;z-index:2}
-@media(min-width:1240px){
- main:not(:has(#detail:not([hidden]),#results:not([hidden]))) #time #eventCard{bottom:17px;left:calc(100% + 10px);right:auto;width:clamp(220px,19vw,306px)}
+@media(min-width:1151px){
+ #time #eventCard{bottom:-1px;left:calc(100% + 10px);right:auto;width:clamp(220px,calc(21vw - 27px),310px)}
+}
+@media(min-width:946px) and (max-width:2160px){
+ main:has(#detail:not([hidden]),#results:not([hidden])) #time #eventCard{bottom:-1px;left:calc(100% + 12px);right:auto;width:310px;max-height:230px}
+ main:has(#time:not([hidden]) #eventCard:not([hidden])):not(:has(#historyDock:not([hidden]))) :is(#detail,#results){max-height:calc(100% - 298px)}
 }
 #eventCard .close{position:absolute;right:9px;top:9px}
 #eventCard h2{color:#ffd295;font-size:22px;margin:0 20px 0 0}
 #eventCard p{margin:0}
-#eventCard #chooseEvents{justify-self:end;font-size:11px;color:var(--dim);margin-top:-25px}
 #level{display:block;font-size:12px;white-space:nowrap;margin-top:3px}
 #time #shelf{position:absolute;left:0;bottom:100%;margin-bottom:5px;font-size:11px;background:#2a231df5;border-radius:5px;padding:4px 7px;pointer-events:none}
 #ruler{position:relative;min-width:0;padding:0 6px}
@@ -257,7 +271,7 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 #eventMarks{position:relative;height:24px}
 #eventMarks button{position:absolute;bottom:0;transform:translateX(-50%);height:25px;color:#c6b59d;outline-offset:-1px;container-type:inline-size}
 #eventMarks button:before{content:'';position:absolute;top:-3px;left:calc(50% + var(--shift));width:1px;height:3px;background:currentColor;opacity:.28}
-#eventMarks svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.46;transition:opacity .15s,filter .15s}
+#eventMarks svg{transform:translateX(var(--icon-x,0px));width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.46;transition:opacity .15s,filter .15s}
 #eventMarks button:is(:hover,:focus-visible,[aria-pressed=true]){color:#ffcb88;z-index:2}
 @container (width < 20px){
  #eventMarks button:not(:hover,:focus-visible,[aria-pressed=true]) svg{width:4px;height:4px;background:currentColor;stroke:none;border-radius:50%}
@@ -352,3 +366,15 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 #showEvidence{color:var(--hot);font-size:13px;margin-left:10px}
 #finds #myFinds button{padding:3px 6px;background:none;color:var(--gold)}
 #featureSources h3{font:600 22px Lithic,serif;color:#ffe0ac}
+
+#time #eventCard{gap:8px;grid-template-rows:auto auto minmax(0,1fr) auto;overflow:hidden}
+#eventCard .top{gap:10px}
+#eventCard #eventViews{display:flex;gap:4px}
+#eventViews button{flex:auto;font-size:11px;padding:5px 2px;color:var(--dim);border-radius:5px;background:#1f1b18}
+#eventViews [aria-pressed=true]{color:var(--hot);background:#335051}
+#eventSummary:not([hidden]) + #eventData{margin-top:6px;color:var(--dim)}
+#eventBody{min-height:0;overflow:auto;scrollbar-width:thin}
+#eventData{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+#eventData button{color:var(--gold);text-align:left;justify-content:start;flex:1 0 75%;line-height:1.55}
+#eventData a{font-size:11px}
+#eventData p{width:100%}

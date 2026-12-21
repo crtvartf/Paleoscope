@@ -1,4 +1,15 @@
+import {setWreck} from './glyphs.js'
 const designs={
+  shipwreck:[
+    ['Listing hull','M3 9l18 6-5 3M3 9l1 5 3 2M11 11l3-9m-5 2 9 3M2 19q2-2 5 0t5 0 5 0 5 0'],
+    ['Split keel','M2 8l8 3-2 2 3 4H7Q3 15 2 8ZM22 8l-8 3 2 2-3 4h4q4-2 5-9ZM2 21q2-2 5 0t5 0 5 0 5 0'],
+    ['Sunken mast','M2 5q2-2 5 0t5 0 5 0 5 0M3 15l18 2-4 4H8zM11 15l3-7M9 10l8 2']
+  ],
+  comet:[
+    ['Fireball','M8 9a5 5 0 1 0 6 6M8 9l10-7m-4 13 8-11m-10 7 6-5M2 21h20'],
+    ['Crater','M18 2l-5 6m9-4-5 6M15 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0ZM2 17l5 1q5 6 10 0l5-1M6 14l-3-3m15 3 3-3'],
+    ['Strike','M11 5l-3 6 5-2-2 6 9-12-5 2 1-3ZM2 20h20M7 17l-4-4m13 4 5-6']
+  ],
   melt:[
     ['Droplet','M12 2C10 6 6 9 6 13a6 6 0 0 0 12 0C18 9 14 6 12 2ZM9 13q0 3 3 3M5 22h14'],
     ['Ice shelf','M3 15V6l6-3 5 4 4-2 3 3v7M9 3v8l-2 3M14 7l2 5M2 16q3-2 5 0t5 0 5 0 5 0M2 20q3-2 5 0t5 0 5 0 5 0'],
@@ -32,6 +43,7 @@ export function eventPicker(events,markers){
   let saved={},draft
   try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
   function apply(){
+    setWreck(designs.shipwreck[saved.shipwreck]?.[1]||designs.shipwreck[0][1])
     for(const [i,[,,,,type]] of events.entries()){
       const index=[0,1,2].includes(saved[type])?saved[type]:0
       markers[i].querySelector('svg')?.remove()
@@ -51,12 +63,12 @@ export function eventPicker(events,markers){
     if(dialog.open)return
     draft={}
     host.replaceChildren()
-    for(const [age,title,,,type] of events){
+    for(const [age,title,,,type] of [...events,[null,'Shipwreck · Water',,,'shipwreck'],[null,'Comet impact',,,'comet']]){
       draft[type]=[0,1,2].includes(saved[type])?saved[type]:0
       const row=document.createElement('fieldset')
       row.dataset.type=type
       const legend=document.createElement('legend')
-      legend.textContent=title+'  ·  '+age.toLocaleString('en-US')+' BP'
+      legend.textContent=age?title+'  ·  '+age.toLocaleString('en-US')+' BP':title
       row.append(legend)
       designs[type].forEach(([name,path],i)=>{
         const b=document.createElement('button')
@@ -80,8 +92,9 @@ export function eventPicker(events,markers){
   dialog.onclose=()=>{
     if(location.hash==='#event-glyphs')history.replaceState(null,'',location.pathname+location.search)
   }
-  el('chooseEvents').onclick=open
+  apply()
+  if(!['localhost','127.0.0.1','[::1]'].includes(location.hostname))return
   const route=()=>{if(location.hash==='#event-glyphs')open()}
   window.addEventListener('hashchange',route)
-  apply();route()
+  route()
 }

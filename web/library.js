@@ -1,3 +1,4 @@
+import {youtube,siteMoments} from './moments.js'
 import {links,editSource} from './notebook.js'
 function stamp(seconds){
   return [Math.floor(seconds/3600),Math.floor(seconds/60)%60,seconds%60]
@@ -18,7 +19,23 @@ const $=selector=>dialog.querySelector(selector)
 const rows=$('#sourceRows'),query=$('#sourceQuery'),status=$('#sourceStatus')
 const categories=$('#categories'),controls=$('#pageControls')
 let site,kind,page,request,timer,counts,reference
-const personal='My sources'
+const personal='My sources',savedShots='My moments'
+let catalogue=[]
+export function librarySites(sites){catalogue=sites}
+
+async function study(item,sourceSite=site){
+  try{
+    const {openStudy}=await import('./study.js')
+    await openStudy(sourceSite,item,catalogue,()=>{
+      if(!dialog.open)return
+      categories.replaceChildren()
+      load()
+    })
+  }catch{
+    status.textContent='Video workspace unavailable. Reopen the library to retry.'
+  }
+}
+document.addEventListener('studyvideo',e=>study(e.detail.item,e.detail.site))
 $('#libraryAdd').onclick=()=>editSource(site)
 document.addEventListener('sourceschange',event=>{
   if(!dialog.open||event.detail!==site)return
@@ -36,8 +53,14 @@ function entry(item){
   if(item.sample){
     const s=item.sample
     const age=document.createElement('strong')
-    age.textContent=s.age.toLocaleString('en-US')+' ± '+s.error+' ¹⁴C BP · uncalibrated'
+    age.textContent=s.raw_date.toLocaleString('en-US')+' ± '+s.error+' ¹⁴C BP · uncalibrated'
+    credit.textContent=[s.author,item.credit,s.license].join(' · ')
     card.append(age)
+    if(s.calibrated_range){
+      const calendar=document.createElement('div')
+      calendar.textContent=s.calibrated_range.map(([young,old])=>old+'–'+young).join(' / ')+' cal BP · '+s.calibration_curve
+      card.append(calendar)
+    }
     for(const text of [s.label+' · '+s.lab, 'Material · '+(s.material||'Unspecified'),
       'Source · '+(s.source||'p3k14c'), 'Reference · '+(s.reference||'Not listed'),
       'Sample context unknown. A connection to construction has not been established.']){
@@ -84,6 +107,17 @@ function entry(item){
     edit.onclick=()=>editSource(site,item)
     card.append(note,edit)
   }
+  if(item.moment){
+    const note=document.createElement('p')
+    note.textContent=item.note;card.append(note)
+  }
+  if(youtube(item.url)&&!('frame' in item)){
+    const open=document.createElement('button')
+    open.className='studyVideo'
+    open.textContent=item.moment?'Revisit moment':'Study video'
+    open.onclick=()=>study(item)
+    card.append(open)
+  }
   if(item.moments){
     card.className='video'
     const notes=document.createElement('details')
@@ -107,15 +141,15 @@ async function load(){
   controls.hidden=true
   status.textContent='Loading…'
   try{
-    const mine=links(site)
+    const mine=links(site),shots=siteMoments(site)
     let items,total,size=12
     if(reference){
       counts={References:1}
       const item={url:reference,label:site,credit:'Personal site'}
       items=[item].filter(i=>(i.label+' '+i.url).toLowerCase().includes(query.value.toLowerCase().trim()))
       total=items.length
-    }else if(kind!==personal||!counts){
-      const params=new URLSearchParams({site,kind,page,q:kind===personal?'':query.value})
+    }else if((kind!==personal&&kind!==savedShots)||!counts){
+      const params=new URLSearchParams({site,kind,page,q:kind===personal||kind===savedShots?'':query.value})
       const response=await fetch('/api/library?'+params,{signal:controller.signal})
       if(!response.ok)throw Error(response.status)
       const data=await response.json()
@@ -123,14 +157,14 @@ async function load(){
       counts=data.counts
       items=data.items;total=data.total;size=data.size
     }
-    if(kind===personal){
+    if(kind===personal||kind===savedShots){
       const q=query.value.toLowerCase().trim()
-      const matches=mine.filter(item=>[item.label,item.url,item.type,item.note].join(' ').toLowerCase().includes(q))
+      const matches=(kind===personal?mine:shots).filter(item=>[item.label,item.url,item.type,item.note].join(' ').toLowerCase().includes(q))
       total=matches.length
       items=matches.slice((page-1)*size,page*size)
     }
     if(!categories.children.length){
-      for(const [name,count] of Object.entries({...counts,[personal]:mine.length})){
+      for(const [name,count] of Object.entries({...counts,[personal]:mine.length,...(shots.length||kind===savedShots?{[savedShots]:shots.length}:{})})){
         const button=document.createElement('button')
         button.dataset.kind=name
         button.textContent=name+' · '+count.toLocaleString()

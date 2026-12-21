@@ -51,7 +51,7 @@ with sync_playwright() as pw:
         p.click('#editSite')
         p.on('dialog',lambda msg:msg.accept())
         p.click('#removeSite')
-        assert p.inner_text('#counts')=='66 sites'
+        assert p.inner_text('#counts')=='200 sites'
         p.click('#addSite')
         p.click('#enterCoords')
         assert p.is_visible('#siteForm') and not p.input_value('#siteLat')

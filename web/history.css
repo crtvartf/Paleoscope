@@ -77,6 +77,8 @@ main:has(#historyDock:not([hidden])) #time,main.placing #historyDock,.researchPi
 .phaseBar:hover:after,.phaseBar:focus-visible:after{background:var(--hot)}
 #phaseInfo{position:absolute;right:0;bottom:calc(100% + 30px);width:min(360px,100%);max-height:34dvh;overflow:auto;padding:14px;line-height:1.55;overflow-wrap:anywhere}
 #phaseInfo button:first-child{float:right;width:25px;height:25px;font-size:19px}
+#phaseChoice{display:block;width:calc(100% - 32px);font-size:12px;padding:5px;margin-bottom:8px;color:var(--hot);background:var(--inset)}
+.phaseBar.combined:after{background:var(--hot);box-shadow:0 0 0 2px #82d8d233}
 #phaseInfo small{display:block;color:var(--hot);font-size:11px}
 #phaseInfo p{margin:6px 0}
 #phaseInfo a{display:block}

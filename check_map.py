@@ -20,22 +20,22 @@ def check(browser, gpu):
     print("Canvas widths", width, moving, page.locator("#earth").evaluate("el => el.width"))
     assert moving == width == page.locator("#earth").evaluate("el => el.width")
     assert not page.locator('#carbon,#scope,#key').count()
-    assert page.inner_text("#counts") == "66 sites"
+    assert page.inner_text("#counts") == "200 sites"
     page.click('#featurePicker')
     page.select_option('#form','*')
-    assert page.locator('.pin:not(.cluster)').count()==18
+    assert page.locator('.pin:not(.cluster)').count()==39
     page.select_option('#form','Dolmen')
     page.click('#doneFeatures')
-    assert page.locator('.pin:not(.cluster)').count()==2
+    assert page.locator('.pin:not(.cluster)').count()==3
     page.click('[data-tab=index]')
     assert 'Menga' in page.inner_text('#results')
     assert 'Poulnabrone' in page.inner_text('#results')
     page.click('#brand')
-    assert page.locator('.pin:not(.cluster)').count()==66
+    assert page.locator('.pin:not(.cluster)').count()==200
     def wait_for_home():
         wait_until(page,"""() => document.querySelector('#position').textContent.includes('36.00°N  23.00°E  ·  1.0×')""")
     wait_for_home()
-    group=page.locator('.cluster:visible').filter(has_text='Giza')
+    group=page.locator('.cluster[title*="Giza"]:visible')
     assert group.count()==1
     group.click()
     assert 'Hawara' in page.inner_text('#results')
@@ -56,8 +56,9 @@ def check(browser, gpu):
         page.click('#plus')
     page.wait_for_timeout(350)
     assert page.locator('#earth').get_attribute('data-detail')=='local'
-    assert page.locator('.pin[aria-label=Hawara]').is_visible()
-    assert page.locator('.pin[aria-label=Giza]').is_visible()
+    # Several pyramids now neighbour both sites. Each must still be discoverable.
+    for site in ('Hawara','Giza'):
+        assert page.locator(f'.pin[aria-label="{site}"]:visible,.cluster[title*="{site}"]:visible').count()==1
     page.click('#brand')
     wait_for_home()
     names = page.locator(".pin:not(.cluster):visible").evaluate_all("els => els.map(el => el.ariaLabel)")

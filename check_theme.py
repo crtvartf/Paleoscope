@@ -69,32 +69,32 @@ with sync_playwright() as pw:
         p.fill('#glyphQuery','circle')
         assert p.locator('#guide [data-glyph]:visible').count()==1
         p.click('[data-glyph="circle"]')
-        assert p.inner_text('#counts')=='4 sites'
+        assert p.inner_text('#counts')=='16 sites'
         p.fill('#glyphQuery','standing')
         p.click('[data-glyph="menhir"]')
-        assert int(p.inner_text('#counts').split()[0])>4
+        assert int(p.inner_text('#counts').split()[0])>16
         p.click('#allFeatures')
-        assert p.inner_text('#counts')=='2 sites'
+        assert p.inner_text('#counts')=='9 sites'
         p.fill('#glyphQuery','submerged')
         p.click('[data-glyph="submerged"]')
         assert p.inner_text('#counts')=='0 sites'
         p.click('#chosenFeatures [data-remove="menhir"]')
         p.click('#anyFeature')
-        assert p.inner_text('#counts')=='7 sites'
+        assert p.inner_text('#counts')=='19 sites'
         p.click('#doneFeatures')
         p.click('#clearGlyph')
-        assert p.inner_text('#counts')=='66 sites'
+        assert p.inner_text('#counts')=='200 sites'
         p.fill('#query','Turkey')
         if not p.is_visible('#featurePicker'):p.click('#fold')
         p.click('#featurePicker')
         assert p.is_enabled('[data-glyph=pyramid]')
-        assert p.inner_text('[data-glyph=pyramid] small')=='2'
+        assert p.inner_text('[data-glyph=pyramid] small')=='13'
         p.click('[data-glyph="under"]')
         assert p.locator('.row').count()==3
         p.click('#clearFeatures')
-        assert p.locator('.row').count()==28
+        assert p.locator('.row').count()==48
         p.click('#viewAll')
-        assert p.inner_text('#counts')=='66 sites'
+        assert p.inner_text('#counts')=='200 sites'
         assert p.input_value('#query')==''
         assert not p.locator('#scope,#key').count()
         assert p.evaluate('document.body.scrollWidth<=innerWidth')

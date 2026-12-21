@@ -118,7 +118,7 @@ def check(p):
     assert before!=p.inner_text('#axis')
     p.click('#fitHistory')
     assert p.locator('.phaseBar.instant').count()==1
-    assert p.locator('.phaseBar:not(.instant)').count()==3
+    assert p.locator('.phaseBar:not(.instant)').count()==2
     p.locator('#earthCursor').fill('12000')
     assert p.input_value('#sea')=='12000'
     p.locator('.phaseBar').last.click()

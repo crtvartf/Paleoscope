@@ -48,6 +48,20 @@ def check(p,width):
     assert p.eval_on_selector('#historyDock','e=>e.scrollWidth<=e.clientWidth+1')
     p.click('#closeHistory')
     p.click('#brand')
+    select(p,'Giza')
+    p.click('#openHistory')
+    assert p.locator('.phaseTrack').count()==1
+    assert p.locator('.phaseBar').count()==3
+    p.click('.phaseBar.combined')
+    assert p.locator('#phaseChoice option').count()==2
+    assert 'Great Pyramid' in p.inner_text('#phaseInfo strong')
+    p.select_option('#phaseChoice','1')
+    assert 'Great Sphinx' in p.inner_text('#phaseInfo strong')
+    p.click('#zoomPhase')
+    assert p.locator('.phaseTrack').count()==1
+    assert not p.locator('.combined').count()
+    p.click('#closeHistory')
+    p.click('#brand')
     select(p,'Karain Cave')
     p.click('#openHistory')
     assert p.is_visible('.phaseBar')

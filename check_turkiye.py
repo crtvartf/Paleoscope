@@ -15,7 +15,7 @@ with sync_playwright() as pw:
         p.wait_for_selector('.pin:visible')
         catalogue={s['name']:s for s in p.request.get(URL+'/api/atlas').json()['sites']}
         p.fill('#query','Turkey')
-        assert p.locator('.row').count()==28
+        assert p.locator('.row').count()==48
         count=0
         for name in names:
             s=catalogue[name]

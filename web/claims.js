@@ -1,3 +1,4 @@
+import {siteMoments} from './moments.js'
 import {phases} from './dates.js'
 import {names} from './glyphs.js'
 import {proposals} from './finds.js'
@@ -5,6 +6,10 @@ import {proposals} from './finds.js'
 // Build the site's claim list only when the board is open. Keep source wording intact.
 export function catalogueClaims(site){
   const entries=[]
+  for(const item of siteMoments(site.name)){
+    entries.push({name:item.label,label:'Personal video · '+item.moment.id,text:item.note,
+      url:item.url,symbol:item.moment.symbol||'video'})
+  }
   // Put individual monuments first, then expose each documented feature in its own right.
   for(const place of site.places||[]){
     entries.push({name:place.name,label:place.name,text:place.summary,url:place.source,symbol:place.tags[0]})
@@ -64,6 +69,8 @@ export function validBoard(data){
      !data.sources.every(s=>s&&typeof s.key==='string'&&typeof s.url==='string')))return false
   const ids=new Set()
   const validText=v=>typeof v==='string'&&v.trim().length>0
+  if(data.groupNames!==undefined&&(!data.groupNames||typeof data.groupNames!=='object'||
+     Array.isArray(data.groupNames)||!Object.values(data.groupNames).every(v=>validText(v)&&v.length<=80)))return false
   for(const node of [...data.claims,...data.nodes]){
     if(!node||!validText(node.id)||ids.has(node.id)||!validText(node.text)||
        !validText(node.label)||typeof node.url!=='string')return false
@@ -107,6 +114,10 @@ export function journal(site){
     change(edit){
       const next=structuredClone(states[index])
       edit(next)
+      if(next.groupNames){
+        const groups=new Set(next.nodes.map(n=>n.group))
+        for(const id of Object.keys(next.groupNames))if(!groups.has(id))delete next.groupNames[id]
+      }
       save(next)
       states=states.slice(Math.max(0,index-39),index+1)
       states.push(next)

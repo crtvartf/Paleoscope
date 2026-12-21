@@ -147,3 +147,29 @@ main.placing :is(#layers,#results,#detail,#time,#mapBar,#sample){display:none}
 @media(max-width:820px) and (min-width:741px){header{gap:9px;padding-inline:10px}#brand{letter-spacing:.18em}#searchBox{min-width:88px}}
 @media(max-width:740px){#placement{gap:9px;font-size:12px}#siteEditor{padding:18px}}
 @media(max-width:370px){nav button{font-size:12px;padding-inline:4px}#addSite i{display:none}}
+
+#options #countries>summary{font-size:12px;gap:4px;white-space:nowrap}
+#countries .aiModes{margin-bottom:8px}
+#areaChoices,#dogInfo{font-size:12px;line-height:1.55;color:var(--dim)}
+#areaChoices p,#dogInfo p{margin:7px 0}
+#dogKey{background:var(--inset);padding:10px;border-radius:7px;margin-top:5px}
+#dogKey strong,#dogInfo strong{font:500 19px Lithic;color:var(--gold)}
+#options #dogLegend label{height:31px;font-size:12px;border-bottom:1px solid var(--line)}
+#dogLegend span{margin-left:auto;font:11px Mono;color:var(--dim)}
+#options #dogLegend input{accent-color:#dfebe9}
+#options #dogLegend input[value=channel]{accent-color:#65d5e0}
+#options #dogLegend input[value=peat]{accent-color:#ffb85f}
+#options #dogLegend summary,#dogInfo summary,#dogStatus button{color:var(--hot);cursor:pointer;font-size:12px;padding:3px 0}
+#dogInfo{position:absolute;top:75px;left:50%;transform:translateX(-50%);width:min(310px,92vw);max-height:55dvh;overflow:auto;padding:15px;z-index:3}
+#dogInfo .close{position:absolute;top:8px;right:8px}
+#dogInfo #dogFinding{color:#f5e4ce;font-size:13px}
+#dogRecord,#dogInfo a,#dogLegend details{font-size:11px}
+#areaNearby,#dogNearby{background:#75d7d51a;border:1px solid #75d7d538;border-radius:6px;color:var(--hot);width:100%;margin-top:7px;padding:7px}
+#areaNearby{margin:0 0 12px}
+#areaNearby:hover,#dogNearby:hover{background:#75d7d52b}
+body:has(#aiDesk[open]) #dogInfo,body.researchPicking #dogInfo{visibility:hidden}
+#options #countries>summary span{font-size:11px}
+#options #countries .aiModes button[aria-pressed=false]{color:var(--dim)}
+#dogComparison{color:var(--gold);font-size:11px}
+#dogComparison:empty{display:none}
+@media(min-width:1000px){#dogInfo{top:16px;left:auto;right:16px;transform:none}}

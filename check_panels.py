@@ -27,7 +27,7 @@ with sync_playwright() as pw:
         p.click('#countries summary')
         for country in ['Egypt','Türkiye']:
             p.get_by_label(country,exact=True).check()
-        assert p.inner_text('#counts')=='31 sites'
+        assert p.inner_text('#counts')=='77 sites'
         assert p.locator('#selectedCountries button').count()==2
         p.wait_for_timeout(600)
         p.evaluate('''() => {
@@ -40,7 +40,7 @@ with sync_playwright() as pw:
         assert p.inner_text('[data-glyph=carbon] small')=='30'
         assert p.is_enabled('[data-glyph=submerged]')
         p.select_option('#siteStatus','debated')
-        assert p.inner_text('#counts')!='31 sites'
+        assert p.inner_text('#counts')!='77 sites'
         p.select_option('#siteStatus','both')
         p.fill('#glyphQuery','Radiocarbon')
         p.click('[data-glyph=carbon]')
@@ -99,7 +99,7 @@ with sync_playwright() as pw:
         p.keyboard.press('Escape')
         p.keyboard.press('Escape')
         p.click('#brand')
-        assert p.inner_text('#counts')=='66 sites'
+        assert p.inner_text('#counts')=='200 sites'
         p.fill('#query','Hawara')
         p.click('.row')
         images=p.request.get(URL+'/api/library?site=Hawara&kind=Images').json()['items']

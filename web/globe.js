@@ -1,3 +1,6 @@
+import {drawDoggerland,inspectSurvey} from './doggerland.js'
+import {setupAreas} from './areas.js'
+import {drawImpact} from './impacts.js'
 import {glyph,names as symbols} from './glyphs.js'
 import {coastlines} from './coast.js'
 import * as region from './region.js?v=2'
@@ -150,6 +153,8 @@ function draw(){
       if(z>.3&&x>name.length*9&&x<w-name.length*9)ink.fillText(name.split('').join('  '),x,y)
     }
   }
+  drawDoggerland(ink,point,w,h)
+  drawImpact(ink,point,w,h)
   if(survey)drawSurvey()
   // Reserve space for map controls before choosing a side for each label.
   const top=earth.getBoundingClientRect().top
@@ -262,7 +267,7 @@ function draw(){
   }
   document.querySelector('#position').textContent=region.inRegion()?coords(...region.center()):coords(focus,lon)+'  ·  '+zoom.toFixed(1)+'×'
 }
-function refresh(){
+export function refresh(){
   if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})
 }
 export function setLabels(value){
@@ -399,6 +404,8 @@ earth.onpointerup=e=>{
       if(loc&&Math.abs(loc[0])<=90)earth.dispatchEvent(new CustomEvent('researchpoint',{detail:[loc[0],norm(loc[1])]}))
     }else if(earth.closest('.placing')){
       if(loc&&Math.abs(loc[0])<=90)earth.dispatchEvent(new CustomEvent('sitepoint',{detail:[loc[0],norm(loc[1])]}))
+    }else if(!e.shiftKey&&inspectSurvey(ink,e.offsetX,e.offsetY,loc)){
+      hideSample()
     }else if(country&&(e.shiftKey||!region.inRegion()||!region.selectedCountries.has(country.name))){
       region.select(country.name,country,e.shiftKey)
     }
@@ -464,6 +471,7 @@ export async function init(){
   document.querySelector('#country').addEventListener('wide',e=>move(...e.detail,.48))
   upload()
   coastlines(invalidate)
+  setupAreas(move,refresh)
   const stars=document.createElement('canvas');stars.width=820;stars.height=620
   const sky=stars.getContext('2d')
   for(let i=0;i<620;i++){

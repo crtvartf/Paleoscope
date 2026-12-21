@@ -50,8 +50,9 @@ function source(host,url){
   a.href=link.href;a.target='_blank';a.rel='noopener';a.title=link.href
 }
 function box(nodes){
-  const x=Math.min(...nodes.map(n=>n.x)),y=Math.min(...nodes.map(n=>n.y))
-  return {x,y,w:Math.max(...nodes.map(n=>n.x+n.w))-x,h:Math.max(...nodes.map(n=>n.y+n.h))-y}
+  // Include captions in group frames and Fit, leaving ports anchored to the glyph.
+  const x=Math.min(...nodes.map(n=>n.x-n.overhang)),y=Math.min(...nodes.map(n=>n.y-n.above))
+  return {x,y,w:Math.max(...nodes.map(n=>n.x+n.w+n.overhang))-x,h:Math.max(...nodes.map(n=>n.y+n.h))-y}
 }
 function move(el,x,y){
   el.style.transform='translate('+x+'px,'+y+'px)'
@@ -231,7 +232,7 @@ export function openBoard(site){
       let i=0
       do{
         x=anchor.x+(i%columns)*(width+144)
-        y=anchor.y+Math.floor(i/columns)*(height+70)
+        y=anchor.y+Math.floor(i/columns)*(height+110)
         i++
       }while(layout.some(n=>n.x<x+width+12&&n.x+n.w>x-12&&n.y<y+height+12&&n.y+n.h>y-12))
     }
@@ -410,6 +411,44 @@ export function openBoard(site){
       for(const n of data.nodes)if(n.group&&!data.nodes.some(m=>m!==n&&n.group===m.group))delete n.group
     })
   }
+  function groupTitle(frame,id,count){
+    const saved=log.value.groupNames?.[id]
+    const title=add(frame,'span',saved||'Group · '+count,'groupName')
+    title.title=title.textContent+' · Double-click to rename'
+    title.tabIndex=0
+    title.onkeydown=e=>{
+      if(e.key==='Enter'||e.key==='F2'){e.preventDefault();rename()}
+    }
+    title.ondblclick=rename
+    function rename(){
+      const field=add(frame,'input')
+      field.ariaLabel='Group name'
+      field.maxLength=80
+      field.value=saved||''
+      field.placeholder='Group name'
+      title.hidden=true
+      title.after(field)
+      function finish(cancel){
+        field.onblur=null
+        const value=field.value.trim()
+        field.remove()
+        title.hidden=false
+        if(!cancel&&value&&value!==saved)update(data=>{
+          data.groupNames={...data.groupNames,[id]:value}
+        })
+      }
+      field.onblur=()=>finish(false)
+      field.onkeydown=e=>{
+        if(e.isComposing)return
+        if(e.key==='Enter'||e.key==='Escape'){
+          e.preventDefault();e.stopPropagation()
+          finish(e.key==='Escape')
+        }
+      }
+      field.focus({preventScroll:true})
+      field.select()
+    }
+  }
   function positionLink(path,label,a,b){
     const ax=a.x+a.w/2,ay=a.y+a.h/2,bx=b.x+b.w/2,by=b.y+b.h/2
     const dx=bx-ax,dy=by-ay
@@ -449,6 +488,7 @@ export function openBoard(site){
         card.ondblclick=()=>write(n)
       }else{
         const key=n.symbol||entries.find(e=>same(n,e))?.symbol||'claim'
+        add(card,'span',titleOf(n),'nodeName')
         const icon=badge(card,key)
         icon.removeAttribute('title')
         card.setAttribute('aria-label',titleOf(n))
@@ -480,6 +520,9 @@ export function openBoard(site){
       move(card,n.x,n.y)
     }
     for(const [i,n] of layout.entries()){
+      const caption=papers.children[i].querySelector('.nodeName')
+      n.overhang=caption?(caption.offsetWidth-width)/2:0
+      n.above=caption?caption.offsetHeight+7:0
       n.w=papers.children[i].offsetWidth
       n.h=papers.children[i].offsetHeight
     }
@@ -489,7 +532,7 @@ export function openBoard(site){
       frame.dataset.group=id
       frame.style.width=b.w+32+'px';frame.style.height=b.h+49+'px'
       move(frame,b.x-16,b.y-33)
-      add(frame,'span','Group · '+members.length)
+      groupTitle(frame,id,members.length)
       action(frame,'Ungroup','Ungroup cards',()=>update(d=>{for(const n of d.nodes)if(n.group===id)delete n.group}))
     }
     for(const [i,link] of links.entries()){
@@ -528,7 +571,7 @@ export function openBoard(site){
       node.setPointerCapture(e.pointerId)
       return
     }
-    if(e.target.closest('button,a,select,textarea'))return
+    if(e.target.closest('button,a,select,textarea,input,.groupName'))return
     if(mode&&node){pick(node.dataset.id);return}
     const card=layout.find(n=>n.id===node?.dataset.id)
     if(card){

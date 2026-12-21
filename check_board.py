@@ -50,6 +50,8 @@ def check(p,width):
     cards=p.locator('.paper')
     assert cards.count()==2
     assert cards.last.bounding_box()['width']<75
+    assert cards.first.locator('.nodeName').inner_text()==cards.first.get_attribute('aria-label')
+    assert cards.first.locator('.nodeName').bounding_box()['y']<cards.first.bounding_box()['y']
     assert not p.is_visible('#claimPreview')
     cards.last.click()
     assert '<b>test</b>' in p.inner_text('#claimPreview')
@@ -73,6 +75,18 @@ def check(p,width):
     cards.last.click()
     p.click('#groupCards')
     assert p.locator('.clusterBox').count()==1
+    title=p.locator('.groupName')
+    title.dblclick()
+    p.fill('.clusterBox input','Sphinx evidence')
+    p.keyboard.press('Enter')
+    assert title.inner_text()=='Sphinx evidence'
+    p.click('#undoBoard')
+    assert 'Group' in title.inner_text()
+    p.click('#redoBoard')
+    title.dblclick()
+    p.fill('.clusterBox input','Discard')
+    p.keyboard.press('Escape')
+    assert title.inner_text()=='Sphinx evidence'
     p.click('#addNote')
     p.fill('#noteInput','Remember the quarry')
     p.keyboard.press('Enter')
@@ -86,6 +100,7 @@ def check(p,width):
     board('Yumuktepe')
     assert cards.count()==0
     board('Giza')
+    assert title.inner_text()=='Sphinx evidence'
     assert cards.count()==3
     cards.nth(1).click()
     p.click('#claimPreview .sources')

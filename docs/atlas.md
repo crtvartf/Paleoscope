@@ -10,6 +10,10 @@
 
 **Layers** switches between shaded relief and satellite imagery. Country view starts with 25% relief and 75% satellite imagery. Drag left for more relief and right for more satellite imagery. Setting satellite to 0% or choosing Relief avoids satellite requests. Separate switches control past coastlines, ice cover, site markers and names. The timeline controls the date, Earth events and chronological filters.
 
+**Countries & areas** has two modes. Countries can be combined to filter sites. Choosing an area clears country filters and moves the camera without changing the date. Sundaland, the Azores and Rapa Nui are views for exploration. Their search radii do not define historic boundaries. Choose **Research nearby sites** to explore the local catalogue and sample leads around the area centre, or clear the area to research around the current map centre.
+
+**Countries & areas → Areas → Doggerland** loads a [North Sea survey](doggerland.md) on demand. Turquoise outlines show interpreted channels. Amber points indicate peat-bearing cores and pale points show other boreholes. Select any marker or outline to inspect its evidence. **Locate** returns to the survey. Changing the date moves the shoreline while the surveyed features stay in place.
+
 Use dragging or arrow keys to pan and scrolling or pinching to zoom. The compass resets the view. Numbered circles group sites that overlap. The main glyph identifies a site. Smaller badges mark selected features, with a count for multiple matches. Country names disappear after 2.5 seconds and stay hidden until you hover over a different country.
 
 Select a site to open four tabs. The date opens dating evidence and **Sources & media** stays available as you scroll.
@@ -25,12 +29,12 @@ Run `python3 check_panels.py` against the preview for desktop and mobile checks.
 
 Open **Claims board** on a site. Search the list on the right by glyph, text or source. **Claims** shows or hides the list. On phones it starts closed. The list starts with individual monuments and recorded features. A single observation can document multiple features. At Giza, for example, the Osiris Shaft record includes human remains and ceramics. The list also includes dates, differing interpretations, personal proposals, approved research and timestamped video notes where available. Select a name to read the full text. Review source links before relying on an observation. A single research entry may summarize several claims from the same publication. The board keeps a snapshot of the wording when placed. Recheck the list and source for later changes.
 
-- Drag a glyph from the list to place it. Dragging it again moves the same card. **+ Board** places a card automatically and **Locate** recentres it. Hover over a glyph for its name and full observation. Click or tap to keep the details open. Select the glyph again or click the background to close them.
+- Drag a glyph from the list to place it. Dragging it again moves the same card. **+ Board** places a card automatically and **Locate** recentres it. Each name sits above its glyph. Hover to read the full observation. Click or tap to keep the details open. Select the glyph again or click the background to close them.
 - **Sources** opens the references for one item. You can append HTTPS links before or after placing it. Your links stay in this browser and you can remove them without changing catalogue references.
 - **Claim** adds a private, unreviewed claim with a name and a glyph of your choice. A citation is optional and must use HTTPS if supplied.
 - Double-click empty space, press **N** or choose **Note** to write. Press Enter to save, Shift+Enter for a line break or Escape to cancel. Double-click text to edit it.
 - Drag a dot to another card or note to connect them. Hover over a note or select it to reveal its dot. You can also choose **Connect** and pick two items. Teal means **Related**. Choose **Supports** (dark green) or **Challenges** (brick red) to give a connection a direction. The arrow runs from the first item to the second.
-- Click to select, Shift-click to add or remove items, and drag to move the selection. **Group** keeps selected items together. Drag the background to pan, scroll to zoom, or use **Fit**.
+- Click to select, Shift-click to add or remove items, and drag to move the selection. **Group** keeps selected items together. Double-click the group name to rename it. Enter saves the name and Escape cancels the edit. Drag the background to pan, scroll to zoom, or use **Fit**.
 - Press Delete or click the trash icon to remove selected items. A personal claim stays in the list until deleted in its editor. Removing a note removes its text. Undo and redo retain up to 40 recent changes while the board stays open. Use Ctrl/Cmd+Z and Ctrl/Cmd+Shift+Z outside the editor.
 
 This browser stores a separate board for each site name. It has no cloud backup. Clearing site data removes personal work. If another tab changes a board, reopen it to load that change. A failed save leaves the previous board intact. The board never approves a claim, edits shared records or launches model calls.
@@ -88,11 +92,19 @@ For a rebuild, unpack the [grid-registered NetCDF](https://www.ngdc.noaa.gov/mgg
 
 Open **Chronology** from a site or use the chevron above the Earth timeline. Search by site or country in **Compare sites**. The first eight matches appear as you type. Choose one to add it to the shared scale. Click a site name to reveal individual phases and dates.
 
-Bars mark estimated periods, even at low zoom. Diamonds mark single date estimates. The display uses BP (years before present). Select a mark to see its date, evidence and sources. Historical references retain their original wording. A gap means the catalogue has no intervening interval. It cannot establish abandonment or uninterrupted occupation.
+Each site has one row. Overlapping or closely spaced phases share a brighter mark at the current zoom. Select it to choose among the original phases and their sources. Zoom in to separate nearby dates. Bars mark estimated periods, even at low zoom. Diamonds mark single date estimates. The display uses BP (years before present). Select a mark to see its date, evidence and sources. Historical references retain their original wording. A gap means the catalogue has no intervening interval. It cannot establish abandonment or uninterrupted occupation.
 
 Drag the scale to pan and scroll over it to zoom. **Fit** frames the compared phases. Select a phase to zoom to it or preview Earth at its midpoint. The sea-level curve shares its scale with the site rows. Drag the slider below the curve to preview coastlines and glaciers within the last 24,000 years. Older phases remain available in the comparison.
 
-Earth events appear below the planetary slider. Fine ticks preserve the dates when neighbouring icons need more room. Focus, hover or select an icon for its label. Open an event and select **Event glyphs** or use [the local picker](http://127.0.0.1:8765/#event-glyphs) for three choices per event. Selections stay in this browser.
+Earth events appear below the planetary slider. Fine ticks preserve the dates when neighbouring icons need more room. Focus, hover or select an icon for its label.
+
+### Exploring an event
+
+Selecting a regional event automatically centres the map on its source and shows the striped outline. The Mazama ash outline is a coarse tracing of [USGS figure 1](https://pubs.usgs.gov/of/1986/0342/report.pdf#page=4). The Storegga corridor illustrates part of the North Sea propagation shown in [NGI simulations](https://www.ngi.no/globalassets/dokumenter/prosjekter/initiator/stg_ngi_numerical_modelling_storegga.pdf#page=15). Both outlines are for regional exploration. They cannot establish local ash thickness, inundation or damage.
+
+**Affected sites** checks catalogue coordinates against the same outline. The date labels compare recorded phases with the event age. A later phase does not rule out earlier occupation. Select a row to locate a site.
+
+**Evidence** shows numbered research locations. Select a row to zoom or follow its study link. Locations represent the named areas approximately. For the Younger Dryas and meltwater pulse 1A, only the evidence view is available. A measurement location cannot define the geographic limits of a climate change. Select the active view again to return to the overview.
 
 The age filter asks whether any qualifying phase could meet the minimum. The oldest end of a range determines inclusion. A dashed amber ring and an index label flag partial overlaps and hypotheses. A range may represent a period of activity, a reign or an estimated date. Read the attached evidence before interpreting it. BCE dates use a rounded 2000 CE reference and single estimates retain their approximate status.
 

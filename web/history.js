@@ -15,7 +15,16 @@ export function setupHistory(sites,fold,collapse,selected){
   const x=age=>100*(end+span-age)/span
   const date=age=>num(age)+' BP'
   const range=p=>p.old==null?'Undated':'≈ '+(p.old===p.young?'':num(p.old)+'–')+date(p.young)
-  function show(site,p){
+  const choice=document.createElement('select')
+  choice.id='phaseChoice'
+  choice.ariaLabel='Choose a phase at this position'
+  info.querySelector('strong').before(choice)
+  function show(site,p,group=[p]){
+    choice.hidden=group.length<2
+    choice.replaceChildren(...group.map((entry,i)=>new Option(entry.subject+' · '+range(entry),i)))
+    choice.selectedIndex=group.indexOf(p)
+    choice.onchange=()=>show(site,group[choice.selectedIndex],group)
+    info.scrollTop=0
     info.querySelector('strong').textContent=site.name+' · '+p.subject
     info.querySelector('small').textContent=[range(p),types[p.status],p.basis].join(' · ')
     const texts=info.querySelectorAll('p'),links=info.querySelectorAll('a')
@@ -69,8 +78,9 @@ export function setupHistory(sites,fold,collapse,selected){
       meta.append(summary,remove)
       row.append(name,rails,meta)
       tracks.append(row)
-      // Use extra lanes only when marks would overlap at this scale.
-      const lanes=[]
+      // Collapse only overlapping marks at this scale. The source intervals stay intact.
+      const marks=[]
+      const pixel=100/Math.max(1,axis.clientWidth)
       for(const p of records){
         const title=p.subject+' · '+(p.old==null?'':p.old===p.young?'Point · ':'Period · ')+range(p)
         if(expanded===site){
@@ -82,25 +92,26 @@ export function setupHistory(sites,fold,collapse,selected){
         }
         if(p.old==null||p.old<end||p.young>end+span)continue
         const start=clamp(x(p.old),0,100),stop=clamp(x(p.young),0,100)
-        let lane=lanes.find(l=>l.stop+100*20/axis.clientWidth<=start)
-        if(!lane){
-          const track=document.createElement('div')
-          track.className='phaseTrack'
-          rails.append(track)
-          lane={track}
-          lanes.push(lane)
-        }
-        lane.stop=stop
+        const last=marks.at(-1)
+        if(last&&start<=last.stop+12*pixel){
+          last.stop=Math.max(last.stop,stop)
+          last.phases.push(p)
+          last.titles.push(title)
+        }else marks.push({start,stop,phases:[p],titles:[title]})
+      }
+      if(!marks.length){rails.textContent=dated.length?'Outside view':'—';continue}
+      rails.className='phaseTrack'
+      for(const {start,stop,phases:group,titles} of marks){
         const bar=document.createElement('button')
         bar.className='phaseBar'
-        bar.classList.toggle('instant',p.old===p.young)
+        bar.classList.toggle('instant',group.every(p=>p.old===p.young))
+        bar.classList.toggle('combined',group.length>1)
         bar.style.left=(start+stop)/2+'%'
         bar.style.width=(stop-start)+'%'
-        bar.title=bar.ariaLabel=title
-        bar.onclick=()=>show(site,p)
-        lane.track.append(bar)
+        bar.title=bar.ariaLabel=titles.join('\n')
+        bar.onclick=()=>show(site,group[0],group)
+        rails.append(bar)
       }
-      if(!lanes.length)rails.textContent=dated.length?'Outside view':'—'
     }
     tracks.scrollTop=scroll
   }

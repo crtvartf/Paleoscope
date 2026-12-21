@@ -6,7 +6,7 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiDesk::backdrop{background:#0b100f30}
 #aiDesk h2{margin:5px 0 17px;font-size:30px}
 #aiDesk :is(label,legend){font-size:13px;color:var(--gold)}
-#aiSetup>label{display:block;margin:16px 0}
+#aiSetup>label,#aiSettings>label{display:block;margin:16px 0}
 #aiDesk select,.aiLocation button{display:flex;width:100%;margin-top:7px;min-width:0;background:var(--inset);padding:10px;border:1px solid var(--line);border-radius:7px;color:#eee3d7}
 #aiDesk fieldset{margin:0;padding:0;border:0}
 #aiDesk legend{margin-bottom:7px;padding:0}
@@ -22,8 +22,8 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiDesk button:disabled{opacity:.5;cursor:default}
 :is(#aiPrevious,#aiReset,#aiCancel){margin:12px auto 0;width:100%;color:var(--hot);font-size:13px}
 #aiDesk .aiLocation{margin-top:8px;gap:9px}
-#aiDesk .aiLocation select{width:102px}
-#aiDesk .aiLocation button{font:12px Mono;color:var(--hot)}
+#aiDesk .aiLocation select{flex:0 0 102px}
+#aiDesk .aiLocation button{flex:1;font:12px Mono;color:var(--hot)}
 #aiTargets{max-height:min(28dvh,310px);overflow:auto;scrollbar-width:thin}
 #aiTargets label{display:flex;align-items:center;color:#eee3d7;padding:8px 0;gap:7px;cursor:pointer;border-bottom:1px solid var(--line)}
 #aiTargets input{accent-color:var(--hot)}
@@ -43,3 +43,9 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 .researchPicking :is(header,#pins,#time,#layers,#results,#detail){visibility:hidden}
 .researchPicking #earth{cursor:crosshair}
 @media(max-width:740px){#aiDesk{inset:10px 3vw auto;max-height:calc(100dvh - 20px);padding:16px}nav button{padding-inline:5px}#openAI i{display:none}}
+#aiOrigin:not(:empty){display:block;font:500 21px Lithic;color:var(--gold);margin-top:14px}
+#aiOrigin:not(:empty)+.aiLocation{margin-top:0}
+#aiFilter{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:7px;background:var(--inset);color:inherit;font:13px Space}
+#aiTargets label[hidden]{display:none}
+#aiTargets h3+p{margin:0 0 5px}
+#aiSetup:has(#aiSettings[hidden]) #aiTargets{max-height:min(48dvh,470px)}

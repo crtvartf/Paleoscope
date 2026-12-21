@@ -1,9 +1,9 @@
-site|kind|label|url|credit|preview
-Giza|Images|Pyramids on the Giza plateau|https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg|KennyOMG · CC BY-SA 4.0|9/96/Pyramids_of_the_Giza_Necropolis.jpg
-Giza|Images|The Great Sphinx in 1914|https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg|Auguste Léon · Public domain|6/61/Egypt%2C_Giza.jpg
-Giza|Images|The Sphinx before full excavation|https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg|Maison Bonfils · Public domain|b/b6/Sphinx_partially_excavated2.jpg
-Göbekli Tepe|Images|Building B and its central pillars|https://commons.wikimedia.org/wiki/File:Urfa_G%C3%B6beklitepe_Building_B_5326.jpg|Dosseman · CC BY-SA 4.0|b/b3/Urfa_G%C3%B6beklitepe_Building_B_5326.jpg
-Göbekli Tepe|Images|Animal relief on a T-shaped pillar|https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_Pillar.JPG|Zhengan · CC BY-SA 4.0|e/e2/G%C3%B6bekli_Tepe_Pillar.JPG
-Göbekli Tepe|Images|View across the excavations|https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg|Teomancimit · CC BY-SA 3.0|d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg
-Giza|3D scans|Seated statue of Khafre · Khafre’s Valley Temple|https://sketchfab.com/3d-models/seated-statue-of-khafre-135dc9f9c7d0426087f781cdd24019f6|Egyptian Museum, Cairo · JE 10062 · Peter Der Manuelian|
-Giza|3D scans|Colossal statue of Menkaure · Menkaure Pyramid Temple|https://sketchfab.com/3d-models/colossal-statue-of-king-menkaure-c186c6f3d8774534b41407e6d105fd53|Museum of Fine Arts, Boston · 09.204 · Peter Der Manuelian|
+site|kind|label|url|credit|preview|author|license
+Giza|Images|Pyramids on the Giza plateau|https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg|KennyOMG · CC BY-SA 4.0|9/96/Pyramids_of_the_Giza_Necropolis.jpg||
+Giza|Images|The Great Sphinx in 1914|https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg|Auguste Léon · Public domain|6/61/Egypt%2C_Giza.jpg||
+Giza|Images|The Sphinx before full excavation|https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg|Maison Bonfils · Public domain|b/b6/Sphinx_partially_excavated2.jpg||
+Göbekli Tepe|Images|Building B and its central pillars|https://commons.wikimedia.org/wiki/File:Urfa_G%C3%B6beklitepe_Building_B_5326.jpg|Dosseman · CC BY-SA 4.0|b/b3/Urfa_G%C3%B6beklitepe_Building_B_5326.jpg||
+Göbekli Tepe|Images|Animal relief on a T-shaped pillar|https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe_Pillar.JPG|Zhengan · CC BY-SA 4.0|e/e2/G%C3%B6bekli_Tepe_Pillar.JPG||
+Göbekli Tepe|Images|View across the excavations|https://commons.wikimedia.org/wiki/File:G%C3%B6bekli_Tepe%2C_Urfa.jpg|Teomancimit · CC BY-SA 3.0|d/d5/G%C3%B6bekli_Tepe%2C_Urfa.jpg||
+Giza|3D scans|Seated statue of Khafre · Khafre’s Valley Temple|https://sketchfab.com/3d-models/seated-statue-of-khafre-135dc9f9c7d0426087f781cdd24019f6|Egyptian Museum, Cairo · JE 10062 · Peter Der Manuelian||Peter Der Manuelian|CC-BY-4.0
+Giza|3D scans|Colossal statue of Menkaure · Menkaure Pyramid Temple|https://sketchfab.com/3d-models/colossal-statue-of-king-menkaure-c186c6f3d8774534b41407e6d105fd53|Museum of Fine Arts, Boston · 09.204 · Peter Der Manuelian||Peter Der Manuelian|CC-BY-NC-SA-4.0

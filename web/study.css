@@ -1,0 +1,117 @@
+#library .top{gap:12px;flex-wrap:wrap}
+#sourceRows .studyVideo,#study :where(button:not(.close)){font-size:12px;padding:7px 10px;border:1px solid var(--line);border-radius:7px;background:#1a171557;color:#efe5d6}
+#sourceRows .studyVideo{display:flex;margin-top:8px;color:var(--hot);background:#30505166}
+#study{width:min(1210px,97vw);max-width:100%;height:min(850px,96dvh);max-height:100dvh;padding:0;overflow:hidden;background:#2c2723}
+#study[open]{display:flex;flex-direction:column}
+.studyHead,.studyGrid,.vtTools,.vtFiles,#vtTabs,#vtFrames,#vtTicks,.myShot>div{display:flex;align-items:center;gap:8px}
+.studyHead{padding:14px 20px;gap:16px;background:#39322d;border-bottom:1px solid var(--line)}
+.studyHead>div{min-width:0;flex:1}
+.studyHead small,.studyHead h2{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+.studyHead h2{font:500 24px Lithic;color:#f9ddad;margin:3px 0 0}
+.studyHead a,.myShot a{font-size:12px;white-space:nowrap}
+.studyHead .close{flex:none}
+.studyGrid{flex:1;align-items:stretch;min-height:0;gap:0}
+#vtMain,#vtSide,#vtBrowse,#vtTranscript{display:flex;flex-direction:column;min-width:0;min-height:0}
+#vtMain{flex:1;background:#211e1b;gap:12px;padding:16px;overflow:auto}
+#screen{flex:1;min-height:215px;position:relative;background:#14120f;display:grid;place-items:center;overflow:hidden;border-radius:8px}
+#screen :is(img,iframe,video){position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border:0}
+.stillCaption{position:absolute;bottom:0;left:0;right:0;font:12px/1.5 Space;color:#ffefcf;padding:34px 14px 11px;background:linear-gradient(transparent,#100b07e6)}
+.vtPlaceholder{max-width:315px;text-align:center;padding:15px}
+.vtPlaceholder h3,#shotTime{font:500 23px Lithic;color:#ffdfa8;margin:0}
+.vtPlaceholder p{font-size:13px;margin:10px 0 20px;color:var(--dim)}
+#vtFrames{position:relative;flex:none;overflow-x:auto;gap:5px;scrollbar-width:thin;scrollbar-color:#786858 transparent;overscroll-behavior-x:contain}
+#vtFrames:empty{display:none}
+#study #vtFrames button{position:relative;padding:0;overflow:hidden;flex:1 0 92px;max-width:150px;aspect-ratio:16/9}
+#vtFrames :is(img,canvas){width:100%;height:100%;object-fit:cover}
+#vtFrames span{position:absolute;bottom:2px;right:3px;font:10px Mono;background:#13100dd9;padding:2px 4px;border-radius:3px}
+#study #vtFrames .current,#study :where(button:not(.close)):hover{border-color:var(--hot);color:var(--hot)}
+#vtBar{background:#39332d;border:1px solid #deb47638;border-radius:10px;padding:10px 13px}
+.vtTools{gap:6px;flex-wrap:wrap}
+#vtNow{font:500 22px Lithic;color:#ffdfa8;font-variant-numeric:tabular-nums}
+#vtTotal,.vtFiles,#vtLang,#draftStatus{font-size:11px;color:var(--dim)}
+#vtTotal,#shotTime{margin-right:auto}
+#study .vtTools button{min-width:30px;padding:6px 8px}
+#study button:disabled{opacity:.42;cursor:default}
+#vtRail{position:relative;margin:9px 7px 12px}
+#vtMarks{height:13px;position:relative}
+#study #vtMarks :is(span,button){border:0;padding:0;position:absolute;bottom:0;width:3px;min-width:3px;height:7px;border-radius:3px;background:#dfb077}
+#study #vtMarks button.saved{background:var(--hot);height:12px}
+#study #vtMarks span.selection{pointer-events:none;background:#fff2cf;opacity:.72;height:4px}
+#study #vtMarks button:after{content:'';position:absolute;inset:-5px -4px 0}
+#study #vtMarks button:hover{background:#fff;box-shadow:0 0 7px var(--hot)}
+#vtSeek{width:calc(100% + 14px);margin:0 -7px;display:block;cursor:ew-resize;accent-color:var(--hot)}
+#vtTicks{justify-content:space-between;font:10px Mono;color:var(--dim);margin-top:5px}
+#vtTicks span{width:0;display:flex;justify-content:center;white-space:nowrap}
+#vtTicks span:first-child{justify-content:start}
+#vtTicks span:last-child{justify-content:end}
+#study #vtPlay,#study #markPoint,#study #saveShot,#study .vtPlaceholder button{background:#386566;color:#e4fffc;border-color:#76dfd966}
+#markPoint,#saveShot{margin-left:auto}
+#study:has(#shotEdit:not([hidden])) #vtBar .vtTools:last-child{display:none}
+.vtFiles{flex-wrap:wrap;gap:6px}
+#vtMessage{overflow-wrap:anywhere}
+#vtSide{width:clamp(310px,31%,385px);padding:16px;border-left:1px solid var(--line)}
+#vtBrowse,#vtTranscript{flex:1}
+#vtTabs{border-bottom:1px solid var(--line);margin-bottom:10px;justify-content:space-between;gap:0}
+#study #vtTabs button{flex:1;border:0;background:none;border-radius:0;color:var(--dim);padding:10px 5px}
+#study #vtTabs button[aria-pressed=true]{color:var(--hot);box-shadow:0 2px var(--hot)}
+#cueList,#transcriptRows,#shotEdit{min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;flex:1;position:relative}
+#cueList small{display:block;color:#f3cd94;font-size:10px;margin:10px 0}
+#study .vtCue,#study #transcriptRows button,#study .myShot button{gap:10px;background:none;border:none;text-align:left;justify-content:start;padding:9px 6px;font-size:13px;line-height:1.55;align-items:baseline;color:#e9dfd0;width:100%;overflow-wrap:anywhere}
+#study .vtCue{border-radius:0;border-bottom:1px solid var(--line);padding:12px 4px}
+#study .myShot{padding:14px;margin:2px 3px 12px 0;border:1px solid var(--line);border-radius:9px;background:#ffffff04}
+#study .myShot>button{padding:0 0 4px}
+#cueList .myShot small{font-size:11px;color:var(--dim);margin:12px 0 3px}
+#study .myShot p{margin:4px 0;overflow-wrap:anywhere}
+#study .myShot .observation{font-size:14px;color:#f5ebdb}
+.myShot details{margin:10px 0 0;font-size:12px;color:var(--dim)}
+.myShot summary{cursor:pointer;width:fit-content}
+.myShot summary:hover,.myShot details[open] summary{color:var(--hot)}
+#study .myShot details p{margin:8px 0;padding-left:10px;border-left:2px solid var(--line)}
+#vtSide time{font:11px Mono;color:var(--hot);white-space:nowrap}
+#study #vtSide button:hover,#study #transcriptRows .current{background:#55838033;color:var(--hot)}
+#study .myShot button{align-items:center;padding:4px 0;color:var(--gold)}
+.myShot svg{width:20px;height:20px}
+.myShot p,#shotQuote{font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+#study .myShot>div button{font-size:12px;color:var(--hot);width:auto}
+.myShot>div{justify-content:space-between;margin-top:12px;padding-top:7px;border-top:1px solid var(--line)}
+#cueList .myShot>div small{margin:0}
+.trackStatus{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:32px}
+#study #followVideo{padding:4px 0;background:none;border:0;color:var(--hot);font-size:11px;white-space:nowrap}
+#study #transcriptRows button:hover:not(.current){background:#ffffff09;color:#fff4de}
+#vtLang{margin:8px 0}
+#shotEdit label{display:block;color:#f3d09d;font-size:12px;margin:10px 0}
+#study :is(input:not([type=range]),select,textarea){font:13px/1.45 Space;color:#fff4e6;background:var(--inset);padding:8px;border:1px solid var(--line);border-radius:6px;width:100%;display:block;margin-top:4px;resize:vertical}
+#quoteDetails{margin:12px 0;font-size:12px;color:var(--hot)}
+#quoteDetails summary{cursor:pointer}
+#shotQuote{margin:8px 0;border-left:2px solid var(--hot);padding-left:9px}
+#study #deleteShot,#study output{color:#ffb19a;font-size:12px}
+#shotEdit .vtTools:last-child{position:sticky;bottom:0;padding:10px 0;background:#2c2723}
+#study #vtPlay.playing{background:#614d35;border-color:#ffc37d66;color:#ffe4b9}
+#study #vtFrames .reviewed{border-bottom:3px solid #e6b170}
+#study #vtFrames .saved{border-bottom:3px solid var(--hot)}
+#study #vtFrames .saved span{color:var(--hot)}
+#study #vtFrames .reviewed span{color:#ffd799}
+#study #vtFrames .current{outline:2px solid #fff9;outline-offset:-3px}
+#study #vtFrames .sample{opacity:.76}
+#study #vtFrames .sample:hover{opacity:1}
+#captureHint{color:var(--dim);font-size:12px}
+.stillCaption{max-height:38%;overflow:auto;overflow-wrap:anywhere;white-space:pre-wrap}
+@media(max-width:760px){
+ #study{width:100%;height:100dvh;border-radius:0;overflow:auto}
+ .studyHead{position:sticky;top:0;z-index:2;padding:10px;gap:8px}
+ .studyHead h2{font-size:18px}
+ .studyGrid{display:block;flex:none}
+ #vtMain,#vtSide{padding:10px;width:100%;gap:7px;border:0}
+ #screen{flex:none;aspect-ratio:16/9;min-height:200px}
+ #vtSide{height:min(520px,70dvh)}
+ #vtBar{padding:7px}
+ #vtNow{font-size:17px}
+ #vtTotal{font-size:10px}
+ #study .vtTools button{min-width:24px;padding:6px;font-size:11px}
+ #vtTicks{font-size:9px}
+ #vtRail{margin:4px 7px 9px}
+ .vtTools{gap:4px}
+ #study #vtFrames button{flex-basis:80px}
+ #library .top{gap:8px}
+ #libraryTitle{width:100%}
+}

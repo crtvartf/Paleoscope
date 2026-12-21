@@ -30,6 +30,7 @@ function targets(){
 function update(){
   const n=targets().length
   el('aiCount').textContent=n+' selected'
+  el('aiSettings').hidden=!n
   el('aiPreview').disabled=!n
   for(const x of el('aiTargets').querySelectorAll('input'))x.disabled=!x.checked&&n>=5
 }
@@ -42,7 +43,9 @@ async function choose(many){
   el('aiMany').hidden=!area
   el('aiError').textContent=''
   surveyArea(null)
-  const host=el('aiTargets')
+  const host=el('aiTargets'),filter=el('aiFilter')
+  filter.hidden=true
+  filter.value=''
   host.replaceChildren()
   update()
   if(!area)return
@@ -52,10 +55,12 @@ async function choose(many){
   try{
     const data=await request('area',{lat,lon,radius})
     if(seq!==version)return
+    filter.hidden=data.sites.length+data.leads.length<=8
     for(const [title,rows] of [['Catalogue',data.sites],['New leads',data.leads]]){
       const section=append(host,'section')
-      append(section,'h3',title+' · '+rows.length)
-      if(!rows.length)append(section,'p',title==='New leads'&&!data.indexed?'Build a local index with python3 lead_index.py path/to/samples.csv.':'None within this radius.')
+      append(section,'h3',title+' · '+(title==='New leads'&&rows.length===40?'nearest 40':rows.length))
+      if(rows.length&&title==='New leads')append(section,'p','Approximate sample locations for review.')
+      if(!rows.length)append(section,'p',title==='New leads'&&!data.indexed?'Local sample index unavailable.':'None within this radius. Try a wider search or pick another centre.')
       for(const row of rows){
         const label=append(section,'label'),box=append(label,'input')
         box.type='checkbox'
@@ -66,6 +71,7 @@ async function choose(many){
         append(label,'b',Math.round(row.km)+' km')
       }
     }
+    if(!data.leads.length)return
     const note=append(host,'p','Approximate locations from ')
     const link=append(note,'a','p3k14c ↗')
     link.href='https://www.p3k14c.org/download/'
@@ -149,12 +155,16 @@ async function act(action,options={}){
 export function setupAI(sites,selected){
   const catalogue=sites.filter(s=>!s.local)
   for(const s of catalogue)el('aiSite').add(new Option(s.name+' · '+s.country,s.name))
-  el('openAI').onclick=async()=>{
+  el('openAI').onclick=()=>open()
+  document.addEventListener('researcharea',event=>open(event.detail))
+  async function open(origin){
     const s=selected()
-    centre=s&&!s.local?[s.lat,s.lon]:mapCenter()
-    if(s&&!s.local)el('aiSite').value=s.name
+    centre=origin?.centre||(s&&!s.local&&!origin?[s.lat,s.lon]:mapCenter())
+    el('aiOrigin').textContent=origin?.name||''
+    if(origin?.radius)el('aiRadius').value=origin.radius
+    if(!origin&&s&&!s.local)el('aiSite').value=s.name
     else el('aiSite').value=nearest(catalogue,centre).name
-    area=false
+    area=!!origin
     desk.showModal()
     el('openAI').classList.add('active')
     setup()
@@ -176,6 +186,13 @@ export function setupAI(sites,selected){
   el('aiSingle').onclick=()=>choose(false)
   el('aiArea').onclick=()=>choose(true)
   el('aiRadius').onchange=()=>choose(true)
+  el('aiFilter').oninput=e=>{
+    const term=e.target.value.trim().toLowerCase()
+    for(const row of el('aiTargets').querySelectorAll('label')){
+      row.hidden=!row.firstChild.checked&&!row.textContent.toLowerCase().includes(term)
+    }
+    el('aiTargets').scrollTop=0
+  }
   el('aiPick').onclick=()=>{
     desk.close()
     document.body.classList.add('researchPicking')
@@ -185,7 +202,10 @@ export function setupAI(sites,selected){
   function pick(point){
     document.body.classList.remove('researchPicking')
     el('aiPicking').hidden=true
-    if(point)centre=point
+    if(point){
+      centre=point
+      el('aiOrigin').textContent='Picked point'
+    }
     desk.showModal()
     choose(true)
   }

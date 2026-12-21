@@ -27,7 +27,19 @@ def validate(item):
         raise ValueError('Include at least one still and one timestamped note')
 
 
+def youtube_id(url):
+    import sys
+    path=str(ROOT.parent/'skills/youtube')
+    if path not in sys.path:sys.path.insert(0,path)
+    from read import video_id
+    return video_id(url)
+
+
 def collect(url, times):
+    from video_study import require_public_embed
+    key=youtube_id(url)
+    require_public_embed(key)
+    url='https://www.youtube.com/watch?v='+key
     args = ['--at',*map(str,times)] if times else ['--frames','9']
     result = subprocess.check_output([ROOT.parent/'home','youtube',url,'--json','--height','1080',*args])
     return Path(json.loads(result)['folder'])
@@ -40,6 +52,8 @@ def attach(folder, site, notes):
     key = ref['url'].split('v=')[-1]
     if not re.fullmatch(r'[\w-]{11}',key,re.ASCII):
         raise ValueError('Invalid YouTube ID')
+    from video_study import require_public_embed
+    require_public_embed(key)
     with database() as db:
         if not db.execute('select 1 from sites where name=?',(site,)).fetchone():
             raise ValueError('Add the reviewed site to data/sites.psv first')
@@ -57,6 +71,9 @@ def attach(folder, site, notes):
     temp = target.with_suffix('.tmp')
     temp.write_text(json.dumps(source,indent=2,ensure_ascii=False)+'\n')
     temp.replace(target)
+    if ref.get("segments"):
+        from video_study import cache_track
+        cache_track(key,ref)
     with database() as db:
         print(site, key, len(source['photos']), 'photos')
 
@@ -76,9 +93,6 @@ if __name__ == '__main__':
     folder = args.folder or collect(args.url,times)
     print(folder/'sheet.jpg',folder/'reference.json',sep='\n')
     if notes:
-        import sys
-        sys.path.insert(0,str(ROOT.parent/'skills/youtube'))
-        from read import video_id
-        if video_id(args.url) != video_id(json.loads((folder/'reference.json').read_text())['url']):
+        if youtube_id(args.url) != youtube_id(json.loads((folder/'reference.json').read_text())['url']):
             parser.error('Video and reference folder do not match')
         attach(folder,args.site,notes)

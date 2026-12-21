@@ -73,6 +73,7 @@ export const names = {
   cave: 'Cave',
   tell: 'Tell',
   tumulus: 'Burial mound',
+  shipwreck:'Shipwreck',
   submerged: 'Submerged site',
   quarry: 'Quarry',
   masonry: 'Polygonal masonry',
@@ -105,7 +106,7 @@ const groups = [
   ['Art & symbolism','art','relief petro painting statue sky outcrop'],
   ['Objects & materials','objects','tool bead point ceramic jewel pigment carbon'],
   ['Human activity','human','track layers remains midden'],
-  ['Water & landscape','water','submerged channel waterworks']
+  ['Water & landscape','water','submerged shipwreck channel waterworks']
 ].map(([title,tone,list])=>[title,tone,list.split(' ')])
 const tones=new Map(groups.flatMap(([,tone,keys])=>keys.map(key=>[key,tone])))
 const definitions={
@@ -124,7 +125,7 @@ const definitions={
   sky:'A proposed celestial orientation',outcrop:'Worked rock still in place',tool:'A shaped stone implement',bead:'A small perforated ornament',
   point:'A shaped tip for a projectile',ceramic:'Fired clay or pottery fragments',jewel:'Personal adornments',pigment:'Identified substances, pigments or residues',
   track:'Impressions of feet in a surface',layers:'Distinct deposits of sediment',remains:'Human bone, teeth or tissue',midden:'Refuse heaps or deposits of human waste',
-  submerged:'Remains now below water',channel:'A constructed passage for water',waterworks:'Structures for storing water',
+  shipwreck:'Remains of a wrecked vessel',submerged:'Remains now below water',channel:'A constructed passage for water',waterworks:'Structures for storing water',
   carbon:'Organic samples with laboratory dates'
 }
 names.tumulus='Mound'
@@ -135,12 +136,16 @@ export function tags(site){
   return [...new Set(site.evidence.flatMap(e=>e.keys))]
 }
 const heavierStrokes=new Set(['column','shaft','masonry','megablock','reuse','chisel','arcsaw'])
+export function setWreck(path){
+  paths.shipwreck=path
+  for(const node of document.querySelectorAll('.symbol.shipwreck path'))node.setAttribute('d',path)
+}
 export function glyph(key){
   const tone=tones.get(key)
   const paint=key==='sawcut'||key==='hole'
     ? 'fill="currentColor" fill-rule="evenodd" stroke="none"'
     : 'fill="none" stroke="currentColor" stroke-width="'+(heavierStrokes.has(key)?1.65:1.55)+'" stroke-linecap="round" stroke-linejoin="round"'
-  return '<svg class="symbol '+tone+'" viewBox="0 0 24 24" '+paint+' aria-hidden="true"><path d="'+paths[key]+'"/></svg>'
+  return '<svg class="symbol '+tone+(key==='shipwreck'?' shipwreck':'')+'" viewBox="0 0 24 24" '+paint+' aria-hidden="true"><path d="'+paths[key]+'"/></svg>'
 }
 export function buildKey(){
   const list=document.querySelector('#glyphList')
