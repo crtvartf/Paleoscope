@@ -54,7 +54,6 @@ Satellite imagery, close-up elevation tiles and some photo previews use external
 | [Dataset downloads](docs/downloads.md) | Transfer sizes, storage limits and integration priorities |
 | [Research and sources](docs/research.md) | Paper discovery, Venice and OpenRouter, claim review, source libraries and video references |
 | [Türkiye research comparison](docs/turkiye-research.md) | 20 new sites, source-by-source comparisons, costs and failures of the live research agent |
-| [Roadmap](ROADMAP.md) · [Hosting proposal](HOSTING.md) | Planned layers and options for sharing collections |
 
 ## Verification
 
@@ -72,8 +71,6 @@ for check in check_*.py; do python "$check" || break; done
 The maps use Natural Earth, NOAA ETOPO1, PaleoMIST and the Spratt–Lisiecki sea-level stack. See the [landscape sources](docs/atlas.md#glaciers-and-past-coastlines) and [terrain credits](web/assets/terrain-credits.txt).
 
 The Giza screenshot shows clipped [EOxCloudless imagery](https://cloudless.eox.at/) by EOX IT Services GmbH with modified Copernicus Sentinel data from 2016 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The cropped gallery previews show [the pyramids by KennyOMG](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and public-domain photographs by [Auguste Léon](https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg) and [Maison Bonfils](https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg). Font licenses are included in [web/assets](web/assets/).
-
-[Business strategy and creator outreach discussion](docs/business-strategy.md) · Planning notes and proposed experiments.
 
 ## Share and transfer research
 
