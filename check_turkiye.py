@@ -39,9 +39,10 @@ with sync_playwright() as pw:
                 assert set(p.evaluate('urls=>urls.map(u=>new URL(u).href)',expected_urls))<=set(links),(name,k,links)
                 p.keyboard.press('Escape')
             count+=len(keys)
-        p.click('#openAI')
-        assert p.input_value('#aiSite')==names[-1]
-        p.click('#aiArea')
+        assert not p.locator('#openAI').count()
+        p.click('#countries > summary')
+        p.click('#areasTab')
+        p.click('#areaNearby')
         p.wait_for_selector('#aiTargets label')
         assert p.locator('#aiTargets section').count()==2
         assert 'Yumuktepe' in p.inner_text('#aiTargets')

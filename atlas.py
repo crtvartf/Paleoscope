@@ -18,6 +18,11 @@ for place in PLACES:
     place['lat']=float(place['lat'])
     place['lon']=float(place['lon'])
     place['evidence']=[dict(keys=place.pop('symbols').split(),note=place['summary'],url=place['source'])]
+with (BASE/'data/parts.psv').open(encoding='utf-8') as src:
+    for part in csv.DictReader(src,delimiter='|'):
+        place=next(p for p in PLACES if p['site']==part['site'] and p['name']==part['place'])
+        place.setdefault('parts',[]).append(dict(name=part['name'],note=part['note'],url=part['url']))
+        place['evidence'].append(dict(keys=part['symbols'].split(),note=part['note'],url=part['url']))
 with (BASE/'data/features.psv').open(encoding='utf-8') as src:
     FEATURES=list(csv.DictReader(src,delimiter='|'))
 # Keep existing local edits. Only replace these exact retired seed values.
@@ -39,6 +44,16 @@ LEGACY = {'Göbekli Tepe': {'finds': 'T-shaped pillars, Animal reliefs, Flint to
  'West Kennet Long Barrow': {'summary': 'A long earthen mound covers a sequence of stone '
                                         'burial chambers near Avebury.',
                              'form': 'Chambered tomb'}}
+
+
+RETIRED_SUMMARIES = {
+    'Stonehenge': 'A circular earthwork preceded the famous stone settings on Salisbury Plain.',
+    'Giza': 'Three large pyramids, smaller pyramids, cut chambers, causeways and the Great Sphinx occupy the plateau. Their construction and use span multiple phases.',
+    'Caral': 'Large platforms and circular sunken courts form a monumental settlement in the Supe Valley.',
+    'Derinkuyu': 'Narrow passages connect chambers, shafts and a chapel beneath Derinkuyu in Cappadocia.',
+    'Hawara': 'At the edge of the Fayum, the pyramid of Amenemhat III overlooks the remains of the complex known as the Egyptian Labyrinth. The marker locates the pyramid. The Labyrinth lies to its south.',
+    'Sacsayhuamán': 'Inca citadel on a steep hill above Cusco with massive mortarless walls, terraces, towers and underground buildings, later pillaged by Spaniards.',
+}
 
 
 def folded(text):
@@ -73,13 +88,14 @@ def open_queue(path):
             when s.site_judge is null or c.judge is null or s.site_score is null or
                  c.support is null or c.conflict is null or c.attribution is null or c.grounding is null
                  then 'unchecked'
+            when c.origin='worker' and (length(trim(coalesce(c.quote,'')))=0 or instr(s.body,c.quote)=0)
+                 then 'missing_quote'
             when s.site_score < 0.85 or c.attribution < 0.85 or ambiguous_site(s.site,s.body,c.quote)
                  then 'wrong_or_uncertain_site'
             when c.conflict > 0.10 then 'conflict'
             when c.support < 0.85 then 'unsupported'
             when c.grounding < 0.80 then 'weak_evidence'
-            when c.origin='worker' and (length(trim(coalesce(c.quote,'')))=0 or instr(s.body,c.quote)=0)
-                 then 'missing_quote'
+            when c.association in ('surface','adjacent','sealed_below','uncertain') then 'check_sequence'
             when c.category='hypothesis' and length(trim(c.test))=0 then 'untestable'
             else 'eligible'
         end screen from claims c join research_sources s on s.id=c.source_id""")
@@ -119,6 +135,12 @@ def database(path=DB,*,seed=True):
             claim TEXT, quote TEXT, origin TEXT, judge TEXT, support REAL, conflict REAL,
             status TEXT DEFAULT 'pending', UNIQUE(source_id,origin,claim)
         );
+        CREATE TABLE IF NOT EXISTS feature_support (
+            claim_id INTEGER PRIMARY KEY REFERENCES claims(id) ON DELETE CASCADE,
+            place TEXT NOT NULL, feature TEXT NOT NULL, summary TEXT NOT NULL
+        );
+        CREATE TRIGGER IF NOT EXISTS clear_feature_support AFTER DELETE ON claims
+        BEGIN DELETE FROM feature_support WHERE claim_id=old.id; END;
         CREATE TABLE IF NOT EXISTS density (lat REAL, lon REAL, age INTEGER, n INTEGER);
     ''')
     with db:
@@ -130,7 +152,8 @@ def database(path=DB,*,seed=True):
                                     locator="text not null default ''",weight="text not null default 'unrated'",
                                     site_score='real',site_judge='text'),
             'claims':dict(category="text not null default 'observation'",test="text not null default ''",
-                          attribution='real',grounding='real')
+                          attribution='real',grounding='real',review_note="text not null default ''",
+                          dated_object="text not null default ''",association="text not null default 'none'")
         }
         for table,fields in upgrades.items():
             existing={row[1] for row in db.execute(f'pragma table_info({table})')}
@@ -156,12 +179,20 @@ def database(path=DB,*,seed=True):
                         form=coalesce(sites.form, excluded.form)
                     where sites.scope is null or sites.form is null
                 """, row)
+                if row['name'] in RETIRED_SUMMARIES:
+                    db.execute('update sites set summary=? where name=? and summary=?',
+                               (row['summary'],row['name'],RETIRED_SUMMARIES[row['name']]))
                 if row['name']=='Göbekli Tepe':
                     db.execute('update sites set summary=? where name=? and summary=?',
                                (row['summary'],row['name'],'Early Neolithic builders set carved limestone pillars in monumental enclosures in southeast Anatolia.'))
                 for field, previous in LEGACY.get(row['name'], {}).items():
                     db.execute(f'update sites set {field}=? where name=? and {field}=?',
                                (row[field],row['name'],previous))
+        # Replace only the previous editorial seed, preserving user edits.
+        db.execute("""delete from phases where site='Sacsayhuamán' and subject='Earlier occupation · Pottery'
+                      and evidence=? and status='reference' and young=1100 and old=1100
+                      and basis='Approximate chronology' and source='https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n'
+                      and counter='' and response=''""",('Surface pottery points to activity around 900 CE. The massive retaining walls belong to the later Inca complex.',))
         with (BASE / 'data/phases.psv').open(encoding='utf-8') as src:
             rows = csv.reader(src, delimiter='|')
             next(rows)
@@ -220,11 +251,17 @@ def index_library(db):
     for site,url,title,kind,credit,locator,claim,category in db.execute("""
             select site,url,title,kind,credit,locator,claim,category from research_sources s
             join screened_claims c on c.source_id=s.id where c.status='approved' and c.origin='worker'
-            and c.screen='eligible' order by s.id,c.id"""):
+            and (c.screen='eligible' or length(trim(c.review_note))>0)
+            and c.screen not in ('missing_quote','untestable')
+            and length(trim(c.quote))>0 and instr(s.body,c.quote)>0
+            and not ambiguous_site(s.site,s.body,c.quote)
+            and (c.category!='hypothesis' or length(trim(c.test))>0) order by s.id,c.id"""):
         credits,claims=approved.setdefault((site,url),({},[]))
         credits[' · '.join(filter(None,(title,kind,credit)))]=None
         if category=='hypothesis':
             claim='Hypothesis — '+claim
+        elif category=='interpretation':
+            claim='Source interpretation — '+claim
         claims.append(f'{claim} ({locator})' if locator else claim)
     for (site,url),(credits,claims) in approved.items():
         add(site,'Research',' · '.join(claims),url,' / '.join(credits))
@@ -244,6 +281,9 @@ def index_library(db):
     for place in PLACES:
         add(place['site'],'Monuments',place['name'],place['source'])
         add(place['site'],'Features',place['name']+' · '+place['summary'],place['source'])
+        for part in place.get('parts',[]):
+            kind='Videos' if part['url'].startswith('https://www.youtube.com/') else 'Features'
+            add(place['site'],kind,place['name']+' · '+part['name'],part['url'])
     for site,record in db.execute('select site,record from videos order by id'):
         v=json.loads(record)
         url='https://www.youtube.com/watch?v='+v['id']
@@ -283,7 +323,11 @@ def library_page(db,site,kind,query='',page=1):
             item['credit']=' · '.join(filter(None,[credit,item.get('license'),'External link']))
             items.append(item)
             continue
-        if frame and url.startswith('https://commons.wikimedia.org/wiki/File:'):
+        # Optional local report figures never enter the static build's media directory.
+        if kind=='Images' and urlsplit(url).path.lower().endswith('.pdf'):
+            if re.fullmatch(r'[a-zA-Z0-9_-]+\.jpg',frame) and (MEDIA/frame).is_file():
+                item['thumbnail']='/media/'+frame
+        elif frame and url.startswith('https://commons.wikimedia.org/wiki/File:'):
             filename=Path(frame).name
             item['thumbnail']=('/api/thumbnail?frame='+quote(filename) if (MEDIA/filename).is_file()
                                else 'https://upload.wikimedia.org/wikipedia/commons/thumb/'+frame+'/500px-'+filename)
@@ -314,7 +358,43 @@ def catalogue(db):
             record=next(p for p in record['places'] if p['name']==place)
         record['evidence'].append(dict(keys=['carbon'],url=SAMPLE_SOURCE,
             note=f'{count} radiocarbon sample'+('s' if count!=1 else '')+' in p3k14c 2022.06. Construction link unverified.'))
+    for site in sites.values():
+        if not site.get('places'):
+            continue
+        for place in site['places']:
+            place['media']=[]
+            name=place['name']
+            for kind in ('Images','3D scans','Radiocarbon'):
+                number=1
+                while True:
+                    page=library_page(db,site['name'],kind,name,number)
+                    for item in page['items']:
+                        if item.get('sample',{}).get('place')==name or name in item['label'].split(' · '):
+                            place['media'].append(dict(item,kind=kind))
+                    if number*PAGE_SIZE>=page['total']:
+                        break
+                    number+=1
     return list(sites.values())
+
+def attach_support(db,sites):
+    """Only the local atlas receives explicitly linked research summaries."""
+    targets={(s['name'],p['name'] if p is not s else ''):p
+             for s in sites for p in [s,*s.get('places',[])]}
+    for site,place,key,note,url,locator,status in db.execute("""
+        select s.site,f.place,f.feature,f.summary,s.url,s.locator,c.status
+        from feature_support f join screened_claims c on c.id=f.claim_id
+        join research_sources s on s.id=c.source_id
+        where c.origin='worker' and c.category='observation' and c.screen='eligible'
+          and c.status in ('pending','approved') order by f.claim_id"""):
+        target=targets.get((site,place))
+        if not target or not any(key in e['keys'] for p in [target,*target.get('places',[])]
+                                 for e in p['evidence']):
+            continue
+        pmc=re.match(r'https://pmc-oa-opendata\.s3\.amazonaws\.com/(PMC[0-9]+)\.',url)
+        if pmc:
+            url=f'https://pmc.ncbi.nlm.nih.gov/articles/{pmc[1]}/'
+        target.setdefault('support',[]).append(dict(key=key,note=note,url=url,locator=locator,status=status))
+
 
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self,*args,**kwargs):
@@ -380,7 +460,7 @@ class Handler(SimpleHTTPRequestHandler):
             return super().do_GET()
         params=dict((k,v[0]) for k,v in parse_qs(url.query).items())
         query=params.get('q','').strip()
-        with sqlite3.connect(DB) as db:
+        with open_queue(DB) as db:
             core.attach(db,DB)
             if url.path=='/api/doggerland':
                 payload=core.doggerland(db)
@@ -388,13 +468,18 @@ class Handler(SimpleHTTPRequestHandler):
                 page=params.get('page','1')
                 if not page.isdecimal() or len(page)>9 or int(page)<1:
                     return self.send_error(400,'Invalid page')
+                import flagship
                 payload=library_page(db,params.get('site',''),params.get('kind','References'),query,int(page))
+                flagship.extra_library(payload,params.get('site',''),params.get('kind','References'),query,int(page))
             elif url.path=='/api/video-search':
                 payload=[r[0] for r in db.execute(
                     '''select distinct site from library where (kind='Videos' or (frame!='' and url like 'https://www.youtube.com/%'))
                        and instr(lower(label||' '||credit||' '||url||' '||notes),lower(?))''',(query,))]
             else:
                 payload=dict(sites=catalogue(db))
+                attach_support(db,payload['sites'])
+                import flagship
+                flagship.attach(payload['sites'])
         self.send_json(payload)
 
     def send_json(self,payload,status=200):
@@ -432,6 +517,12 @@ class Handler(SimpleHTTPRequestHandler):
             from workspace import workspace
             action=data.get('action')
             if action=='status':payload=workspace.state()
+            elif action=='site-claims':
+                import flagship
+                name=data.get('site')
+                report=({'findings':[],'flagged':[]} if isinstance(name,str) and name in flagship.COUNTRIES else workspace.site_claims(name))
+                payload={'report':flagship.report(name,report)}
+            elif action=='coverage':payload={'report':workspace.coverage(data.get('site'))}
             elif action=='area':payload=workspace.area(data.get('lat'),data.get('lon'),data.get('radius'))
             elif action=='preview':payload=workspace.preview(data.get('targets'),data.get('topic'),data.get('depth'))
             elif action=='run':payload=workspace.start(data.get('id'))

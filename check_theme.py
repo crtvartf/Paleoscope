@@ -14,7 +14,6 @@ with sync_playwright() as pw:
           const data=await (await fetch('/api/atlas')).json()
           return data.sites.every(site=>tags(site).length>0)
         }""")
-        if not p.is_visible('#featurePicker'):p.click('#fold')
         p.click('#featurePicker')
         assert p.locator('#guide [data-glyph]').count()>=38
         assert p.get_attribute('#anyFeature','aria-pressed')=='true'
@@ -44,8 +43,8 @@ with sync_playwright() as pw:
         assert 'Atlit Yam' in p.inner_text('#featureSources')
         p.keyboard.press('Escape')
         p.click('#doneFeatures')
-        p.click('[data-tab="index"]')
-        assert p.locator('.row').count()==3
+        p.fill('#query','Atlit Yam')
+        assert p.locator('.row').count()==1
         p.locator('.row',has_text='Atlit Yam').click()
         symbol=p.locator('#detail [aria-label="Submerged site"]')
         assert symbol.is_visible()
@@ -64,7 +63,6 @@ with sync_playwright() as pw:
         p.click('.row')
         assert p.input_value('.personalNote textarea')=='Compare / 8k'
         p.click('#brand')
-        if width<740:p.click('#fold')
         p.click('#featurePicker')
         p.fill('#glyphQuery','circle')
         assert p.locator('#guide [data-glyph]:visible').count()==1
@@ -85,7 +83,6 @@ with sync_playwright() as pw:
         p.click('#clearGlyph')
         assert p.inner_text('#counts')=='200 sites'
         p.fill('#query','Turkey')
-        if not p.is_visible('#featurePicker'):p.click('#fold')
         p.click('#featurePicker')
         assert p.is_enabled('[data-glyph=pyramid]')
         assert p.inner_text('[data-glyph=pyramid] small')=='13'

@@ -1,13 +1,16 @@
 // Keep image data out of the synchronous notebook and read full-size shots on demand.
 let opening
-function store(key,value,thumb){
+function database(){
   opening??=new Promise((resolve,reject)=>{
     const req=indexedDB.open('paleoscope.stills',1)
     req.onupgradeneeded=()=>req.result.createObjectStore('images')
     req.onsuccess=()=>resolve(req.result)
     req.onerror=()=>reject(req.error)
   })
-  return opening.then(db=>new Promise((resolve,reject)=>{
+  return opening
+}
+function store(key,value,thumb){
+  return database().then(db=>new Promise((resolve,reject)=>{
     const tx=db.transaction('images',value===undefined?'readonly':'readwrite')
     const images=tx.objectStore('images')
     const request=value===undefined?images.get(key):value===null?images.delete(key):images.put(value,key)
@@ -58,3 +61,20 @@ export async function putStill(id,src){
   return thumb
 }
 export const removeStill=id=>store(id,null)
+
+export async function workspaceImages(entries){
+  const db=await database()
+  return new Promise((resolve,reject)=>{
+    const tx=db.transaction('images',entries?'readwrite':'readonly')
+    const images=tx.objectStore('images')
+    tx.onabort=()=>reject(tx.error)
+    if(entries){
+      images.clear()
+      for(const [key,value] of entries)images.put(value,key)
+      tx.oncomplete=()=>resolve()
+    }else{
+      const keys=images.getAllKeys(),values=images.getAll()
+      tx.oncomplete=()=>resolve(keys.result.map((key,i)=>[key,values.result[i]]))
+    }
+  })
+}

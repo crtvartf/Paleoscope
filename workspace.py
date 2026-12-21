@@ -128,6 +128,25 @@ class Workspace:
             if len(leads)>=40:break
         return dict(sites=sites,leads=leads,indexed=True)
 
+    def site_claims(self,site):
+        from campaign import report, classify, comparisons
+        record=self.resolve({'site':site})
+        with self.connection(record) as db:
+            data=report(db,site,site_board=True)
+            for item in data['findings']+data['flagged']:
+                classify(site,item)
+            if db.execute("select 1 from sqlite_master where type='table' and name='field_pairs'").fetchone():
+                data['comparisons']=list(comparisons(db,data['findings']))
+            return data
+
+    def coverage(self,site):
+        from campaign import coverage
+        record=self.resolve({'site':site})
+        with self.connection(record) as db:
+            if not db.execute("select 1 from sqlite_master where type='table' and name='field_hits'").fetchone():
+                return None
+            return coverage(db,site)
+
     def state(self):
         with self.lock:
             return deepcopy(self.job)
@@ -239,13 +258,17 @@ class Workspace:
                 with db:r.extract(db,sid)
                 if self.stop.is_set():return
                 with db:r.check(db,sid)
-                for cid,claim,category in db.execute("""select id,claim,category from screened_claims
-                        where source_id=? and screen='eligible' and status!='rejected' order by id""",(sid,)):
-                    if not any(atlas.folded(claim)==atlas.folded(f['claim']) for f in findings):
+                for cid,claim,category,screen,quote,obj,relation in db.execute("""select id,claim,category,screen,quote,dated_object,association from screened_claims
+                        where source_id=? and status!='rejected' order by id""",(sid,)):
+                    if screen!='eligible':
+                        with self.lock:
+                            item.setdefault('flagged',[]).append(dict(id=cid,claim=claim,category=category,
+                                source=i,screen=screen,quote=quote,datedObject=obj,context=r.context_note(relation)))
+                    elif not any(claim==f['claim'] and i==f['source'] for f in findings):
                         findings.append(dict(id=cid,claim=claim,category=category,source=i))
                 with self.lock:item['findings']=list(findings)
         with self.lock:
-            item['status']='Ready for review' if findings else 'No supported findings'
+            item['status']='Ready for review' if findings or item.get('flagged') else 'No findings'
 
 
 workspace=Workspace()

@@ -20,7 +20,7 @@ with sync_playwright() as pw:
         wait_until(p,"""() => {
           const strip=document.querySelector('#eventMarks').getBoundingClientRect()
           const rects=[...document.querySelectorAll('#eventMarks button')].map(e=>e.getBoundingClientRect())
-          return rects.every((r,i)=>r.top>=document.querySelector('#sea').getBoundingClientRect().bottom
+          return rects.every((r,i)=>r.bottom<=document.querySelector('#sea').getBoundingClientRect().top+1&&r.top>=document.querySelector('#curve').getBoundingClientRect().top
             &&r.left>=strip.left-1&&r.right<=strip.right+1&&(!i||r.left>=rects[i-1].right-.1))
         }""",timeout=2500)
         if width>=1280:
@@ -116,15 +116,15 @@ with sync_playwright() as pw:
     # Exercise overflow without adding fictional events to the catalogue.
     def crowded(route):
         response=route.fetch()
-        rows=''.join(f"[{year},'Test {year}','Test','https://example.org','cold']," for year in range(16000,15000,-50))
+        rows=''.join(f"[{year},'Test {year}','Test','https://example.org','cold']," for year in range(16000,15000,-25))
         route.fulfill(response=response,body=response.text().replace('const events=[','const events=['+rows))
     p.route('**/coast.js*',crowded)
     p.reload()
     p.wait_for_selector('#eventMarks button')
-    assert buttons.count()==24
+    assert buttons.count()==44
     assert buttons.last.locator('svg').bounding_box()['width']<=5
     buttons.last.click()
     assert buttons.last.locator('svg').bounding_box()['width']>=14
     assert p.input_value('#sea')=='7700'
     assert not errors,errors
-    print('Right-side card, six widths, 24-event overflow, keyboard, glyph picker and scrub passed')
+    print('Right-side card, six widths, 44-event overflow, keyboard, glyph picker and scrub passed')

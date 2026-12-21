@@ -1,3 +1,4 @@
+import {published} from './catalogue.js'
 // Survey observations span periods. Never assign the slider's date to them.
 const el=id=>document.getElementById(id)
 const disabled=new Set(),info=el('dogInfo')
@@ -28,7 +29,7 @@ export async function showSurvey(visible){
   loading=true
   status.textContent='Loading survey…'
   try{
-    const response=await fetch('/api/doggerland')
+    const response=await fetch(published?'doggerland.json':'/api/doggerland')
     if(!response.ok)throw Error()
     data=await response.json()
     el('dogSource').textContent=data.author+' · ADS ↗'

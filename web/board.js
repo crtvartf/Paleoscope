@@ -1,6 +1,6 @@
 import {glyph,names} from './glyphs.js'
 import {citation} from './notebook.js'
-import {catalogueClaims,publishedClaims,journal,removeCard} from './claims.js'
+import {advice,researchClaims,catalogueClaims,publishedClaims,journal,removeCard} from './claims.js'
 
 const el=id=>document.getElementById(id)
 const board=el('board'),surface=el('surface'),world=el('world'),editor=el('claimEdit')
@@ -70,12 +70,16 @@ function titleOf(item){
   return item.label.replace(/^(Counterpoint|Chronology|Hypothesis|Later use|Personal hypothesis|Reviewed|Video) · /,'')
 }
 
-export function openBoard(site){
+export function openBoard(site,linkFeature){
   const controller=new AbortController()
   const {signal}=controller
   let log,mode='',picked=new Set(),drag,visible=20
   let tx=0,ty=0,zoom=1,layout=[],writing,wire,transfer
   const entries=catalogueClaims(site)
+  const filter=el('claimFilter')
+  filter.hidden=true
+  filter.replaceChildren()
+  let drafts=[],pairs=[]
   const status=el('boardSaved')
   const hint=el('boardHint')
   const search=el('claimSearch')
@@ -88,8 +92,11 @@ export function openBoard(site){
   }
   function citations(item){
     const key=sourceKey(item)
-    const urls=[item.url,...(log.value.sources||[]).filter(s=>s.key===key).map(s=>s.url)]
+    const urls=[item.url,...(item.refs||[]).map(r=>r.url),...(log.value.sources||[]).filter(s=>s.key===key).map(s=>s.url)]
     return [...new Set(urls.map(url=>citation(url)?.href).filter(Boolean))]
+  }
+  function urlsForFeature(item){
+    return item.url||log.value.sources?.find(x=>x.key===sourceKey(item))?.url||''
   }
   function sourceButton(host,item){
     const count=citations(item).length
@@ -100,12 +107,25 @@ export function openBoard(site){
     const output=form.querySelector('output')
     el('boardSourceTitle').textContent=titleOf(item)
     el('sourceObservation').textContent=item.text
+    const evidence=el('claimEvidence')
+    evidence.replaceChildren()
+    if(item.refs){
+      add(evidence,'small',item.label)
+      if(item.test)add(evidence,'p',item.test)
+      for(const ref of item.refs){
+        add(evidence,'strong',ref.title)
+        add(evidence,'small',[ref.credit,ref.locator,'Claim '+ref.id].filter(Boolean).join(' · '))
+        if(ref.datedObject)add(evidence,'p','Material under review · '+ref.datedObject)
+        if(ref.context)add(evidence,'p',ref.context)
+        add(evidence,'blockquote',ref.quote)
+      }
+    }
     function refresh(){
       el('boardSourceList').replaceChildren()
       for(const url of citations(item)){
         const row=add(el('boardSourceList'),'div')
         source(row,url)
-        if(url!==citation(item.url)?.href)action(row,'×','Remove added source',()=>{
+        if(url!==citation(item.url)?.href&&!item.refs?.some(r=>citation(r.url)?.href===url))action(row,'×','Remove added source',()=>{
           if(update(d=>{d.sources=d.sources.filter(s=>s.key!==key||s.url!==url)}))refresh()
           else output.textContent=status.textContent
         })
@@ -133,6 +153,7 @@ export function openBoard(site){
     preview.classList.toggle('pinned',keep)
     add(preview,'h3',titleOf(n))
     if(n.claim||n.label.startsWith('Personal'))add(preview,'small','Personal · unreviewed')
+    if(n.screen)add(preview,'small',n.label.split(' · ')[0])
     add(preview,'p',n.text)
     if(keep){
       const footer=add(preview,'div')
@@ -252,11 +273,15 @@ export function openBoard(site){
   function showList(){
     if(transfer)return
     const q=search.value.trim().toLowerCase()
-    const all=[...log.value.claims,...entries]
+    const key=filter.value
+    const pair=key.startsWith('pair:')?pairs[Number(key.slice(5))]:null
+    const selected=pair?[drafts[pair.first],drafts[pair.second]]:drafts.filter(item=>
+      !key?item.grouping==='draft':item.grouping===key||item.screen===key||item.topics.includes(key))
+    const all=key?selected:[...log.value.claims,...entries,...selected]
     const direct=[],other=[]
     if(q)for(const item of all){
       if(titleOf(item).toLowerCase().includes(q))direct.push(item)
-      else if([item.text,names[item.symbol],...citations(item)].join(' ').toLowerCase().includes(q))other.push(item)
+      else if([item.text,item.label,names[item.symbol],...(item.topics||[]),...(item.refs||[]).map(r=>r.title+' '+r.credit+' Claim '+r.id),...citations(item)].join(' ').toLowerCase().includes(q))other.push(item)
     }
     const rows=q?direct.concat(other):all
     el('claimCount').textContent=rows.length
@@ -270,13 +295,20 @@ export function openBoard(site){
       },'claimTitle')
       title.ariaLabel=titleOf(item)
       title.setAttribute('aria-expanded','false')
+      if(item.screen)add(body,'small',item.label.split(' · ')[0])
       add(body,'p',item.text)
       const footer=add(body,'div')
       row.onpointerdown=e=>beginTransfer(e,item,icon)
       sourceButton(footer,item)
+      if(linkFeature)action(footer,'+ Feature','Link claim to feature',()=>linkFeature({...item,url:urlsForFeature(item)}))
       if(item.id)action(footer,'Edit','Edit claim',()=>edit(item))
       const placed=log.value.nodes.some(n=>same(n,item))
-      action(footer,placed?'Locate':'+ Board',placed?'Locate on board':'Place on board',()=>insert(item),'placeClaim')
+      row.tabIndex=0
+      row.title='Drag onto the board or press Enter'
+      row.onkeydown=e=>{
+        if(e.target===row&&e.key==='Enter'){e.preventDefault();insert(item)}
+      }
+      if(placed)action(footer,'Locate','Locate on board',()=>insert(item),'locateClaim')
     }
     if(!rows.length)add(list,'p','No matching claims.')
     if(rows.length>visible)action(list,'More claims','Show more claims',()=>{visible+=20;showList()})
@@ -687,7 +719,9 @@ export function openBoard(site){
     add(list,'p','Browser storage is unavailable or the board data is invalid.')
     return
   }
-  on(search,'input',()=>{visible=20;showList()})
+  function resetList(){visible=20;list.scrollTop=0;showList()}
+  on(search,'input',resetList)
+  on(filter,'change',resetList)
   click('toggleClaims',()=>{sidebar(el('claimShelf').hidden);fit()})
   click('newClaim',()=>edit())
   click('addNote',()=>write())
@@ -729,6 +763,22 @@ export function openBoard(site){
   })
   on(window,'resize',()=>{if(!drag&&!wire&&!writing)fit()})
   showList();draw();fit()
+  researchClaims(site,signal).then(data=>{
+    if(signal.aborted||!data?.items.length)return
+    drafts=data.items
+    pairs=data.pairs
+    filter.add(new Option('Site claims',''))
+    const counts=new Map()
+    for(const item of drafts){
+      for(const k of [item.grouping,item.screen,...item.topics])if(k)counts.set(k,(counts.get(k)||0)+1)
+    }
+    for(const k of ['draft','review',...Object.keys(advice),...new Set(drafts.flatMap(d=>d.topics))]){
+      if(counts.has(k))filter.add(new Option(({draft:'Research drafts',review:'Needs review'}[k]||advice[k]||k)+' · '+counts.get(k),k))
+    }
+    pairs.forEach((pair,i)=>filter.add(new Option(pair.reason+' · pair '+(i+1),'pair:'+i)))
+    filter.hidden=false
+    showList()
+  }).catch(()=>{if(!signal.aborted)hint.textContent='Could not load local research drafts.'})
   publishedClaims(site,signal,items=>{entries.push(...items);showList()})
     .catch(()=>{if(!signal.aborted)hint.textContent='Some library claims could not load.'})
 }

@@ -1,3 +1,4 @@
+import {library} from './catalogue.js'
 import {editSource,links} from './notebook.js'
 import {glyph} from './glyphs.js'
 import {openLibrary} from './library.js'
@@ -58,13 +59,13 @@ document.addEventListener('sourceschange',e=>{
   if($('#recentLinks')&&$('#detail h2').textContent===e.detail)notebook(e.detail)
 })
 
-function gallery(site,items,total){
+export function gallery(site,items,total,records=null){
   const strip=$('#photoStrip')
   const photos=items.filter(item=>item.frame||item.thumbnail).slice(0,3)
   if(!photos.length)return
   const button=document.createElement('button')
   button.setAttribute('aria-label','Browse sourced images of '+site)
-  button.onclick=()=>openLibrary(site,'Images')
+  button.onclick=()=>openLibrary(site,'Images','',null,records)
   for(const photo of photos){
     const image=new Image()
     image.alt=image.title=photo.label
@@ -96,7 +97,7 @@ function observations(host,entries,site){
 }
 
 async function scans(s,host,signal,showPlace){
-  const response=await fetch('/api/library?'+new URLSearchParams({site:s.name,kind:'3D scans'}),{signal})
+  const response=await library(new URLSearchParams({site:s.name,kind:'3D scans'}),{signal})
   if(!response.ok)throw Error(response.status)
   const {items,total}=await response.json()
   for(const item of items.slice(0,3)){
@@ -162,7 +163,7 @@ export async function card(s,showPlace){
   for(const place of s.places||[]){
     const button=document.createElement('button')
     button.className='placeLink'
-    button.innerHTML=glyph(place.tags[0])
+    if(place.tags.length)button.innerHTML=glyph(place.tags[0])
     button.append(place.name)
     button.onclick=()=>showPlace(place)
     monuments.append(button)
@@ -185,7 +186,7 @@ export async function card(s,showPlace){
   }else host.textContent='No individual finds listed yet.'
   if(s.local)return
   try{
-    const response=await fetch('/api/library?'+new URLSearchParams({site:s.name,kind:'Images'}),{signal})
+    const response=await library(new URLSearchParams({site:s.name,kind:'Images'}),{signal})
     if(!response.ok)return
     const {items,total}=await response.json()
     if(body.isConnected)gallery(s.name,items,total)

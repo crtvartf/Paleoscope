@@ -21,11 +21,8 @@
 .siteBody>section{padding-right:3px}
 #detail .siteGlyphs{gap:5px}
 #detail .siteGlyphs button{width:34px;height:34px}
-.siteBody .siteGlyphs [role=tooltip]{bottom:auto;top:calc(100% + 6px)}
 .siteBody p{margin:12px 0}
-.editorial{margin:16px 0 5px}
-.editorial small,#findRecords small{display:block;color:var(--gold);font:10px Mono;text-transform:uppercase;letter-spacing:1px}
-.editorial .note{border-left:2px solid #deb77675;color:#cfbfaa;margin-top:8px}
+#findRecords small{display:block;color:var(--gold);font:10px Mono;text-transform:uppercase;letter-spacing:1px}
 .siteBody :is(button,a),#libraryAdd,#sourceRows article button{color:var(--hot);font-size:13px}
 #libraryAdd{margin-left:auto;white-space:nowrap}
 #libraryTitle{overflow-wrap:anywhere}
@@ -54,8 +51,8 @@
 #openLibrary{margin-bottom:0}
 @media(max-height:520px){.siteBody{min-height:0}#detail:has(.siteBody){max-height:calc(100% - 24px)}}
 #layers{width:256px}
-#fold{font-size:15px;letter-spacing:.02em;padding:15px}
-#fold i:first-child{color:var(--hot)}
+#exploreHeading{font-size:15px;letter-spacing:.02em;padding:15px}
+#exploreHeading i:first-child{color:var(--hot)}
 #options{padding:3px 13px 6px}
 #options summary,#options #featurePicker{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;list-style:none;padding:14px 2px;color:#f6eadb;width:100%;border:0;background:transparent}
 #options summary::-webkit-details-marker{display:none}
@@ -70,7 +67,7 @@
 #country label{height:auto;min-height:32px;padding:4px}
 #country label:hover{background:#ffffff09}
 #country input{flex:none}
-.commands,#selectedCountries,.facets,.bases{display:flex;align-items:center;gap:7px}
+.commands,#selectedCountries,.bases{display:flex;align-items:center;gap:7px}
 .commands{justify-content:space-between;margin:9px 0 14px}
 #options button:not(#featurePicker){color:var(--hot);font-size:12px;padding:4px}
 #options button:disabled{opacity:.42;cursor:default}
@@ -98,8 +95,6 @@
 .switch b{width:11px;height:11px;border-radius:3px;background:#b7def0}
 .switch .shelfKey{background:#395a54;border:1px dashed #9acabb}
 #resetLayers{margin:8px 0}
-.facets{flex-wrap:wrap;font-size:12px}
-.facets select{min-width:0;flex:1;color:#f7e1c4;background:var(--inset);padding:7px;border-radius:6px;border:1px solid var(--line);font-size:12px}
 #guide .keyGrid button{border:1px solid var(--line);border-radius:8px;min-height:53px;gap:8px}
 .keyGrid em{display:block;color:#cebfaf;font:11px/1.35 Space;margin-top:3px}
 .keyGrid button:hover{border-color:var(--hot)!important}
@@ -114,13 +109,9 @@
 #sourceRows article>div{line-height:1.6}
 @media(max-width:740px){
  #layers{width:auto}
- #layers:has(#options:not([hidden])){top:auto;bottom:12px;width:calc(100% - 24px)}
  #options{width:100%;max-height:calc(100dvh - 220px)}
- #fold{padding:11px;font-size:13px}
- #fold #total{font-size:10px}
- #layers:has(#options[hidden]) #fold{padding:10px;gap:6px}
- #layers:has(#options[hidden]) #fold #total{display:none}
- main:has(#options:not([hidden])) :is(#results,#detail){visibility:hidden}
+ #exploreHeading{padding:11px;font-size:13px}
+ #exploreHeading #total{font-size:10px}
  #guide .keyGrid{grid-template-columns:1fr}
  #guide{gap:7px;padding:12px}
  #detail,#results{top:auto;bottom:12px;left:12px;right:12px;width:auto;max-height:65dvh}
@@ -173,3 +164,28 @@ body:has(#aiDesk[open]) #dogInfo,body.researchPicking #dogInfo{visibility:hidden
 #dogComparison{color:var(--gold);font-size:11px}
 #dogComparison:empty{display:none}
 @media(min-width:1000px){#dogInfo{top:16px;left:auto;right:16px;transform:none}}
+#chooseClaim{margin:10px 0;color:var(--hot);font-size:13px}
+#chooseClaim summary{cursor:pointer;padding:6px 0}
+#claimMatches{max-height:210px;overflow:auto;scrollbar-width:thin}
+#claimMatches button{display:block;width:100%;padding:9px 4px;text-align:left;border-bottom:1px solid var(--line);font-size:12px;line-height:1.55;white-space:normal;color:var(--ink)}
+#claimMatches button:hover{background:#83dfdd18}
+#placeParts details{font-size:13px;border-top:1px solid var(--line);padding:9px 0}
+#placeParts summary{cursor:pointer;color:var(--hot)}
+#placeParts p{margin:6px 0 0}
+#placeParts{margin-bottom:10px}
+#photoStrip img[alt$="North entrances"]{object-position:center 21%}
+
+@media(max-width:740px){
+ #layers{left:10px;right:10px;top:57px}
+ #exploreHeading{padding:7px 10px}
+ #options{padding:0 7px;max-height:calc(100dvh - 245px)}
+ #options summary,#options #featurePicker{padding:10px 3px;gap:4px;font-size:12px}
+ #options:not(:has(details[open])){display:flex;justify-content:space-between;align-items:center}
+ #options:not(:has(details[open])) #featurePicker{width:auto;border:0}
+ #options:not(:has(details[open])) :is(summary>span,#featureTotal,i:last-child){display:none}
+ #detail,#results{max-height:min(65dvh,100% - 152px)}
+}
+@media(max-width:370px){
+ #options:not(:has(details[open])) :is(summary,#featurePicker) i{display:none}
+}
+@media(max-width:740px){#dogInfo{top:144px;max-height:calc(100% - 166px);z-index:6}}

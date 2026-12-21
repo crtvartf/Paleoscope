@@ -36,6 +36,17 @@ class Research(unittest.TestCase):
         build_index(csv,home)
         self.site={'site':'Aşıklı Höyük'}
 
+    def test_board_includes_only_pending_worker_drafts_for_this_site(self):
+        with atlas.open_queue(self.w.db) as db:
+            for site in ('Giza','Caral'):
+                sid=r.add(db,site,'https://example.org/study','Study','A public observation.')
+                for status,origin in [('pending','worker'),('approved','worker'),('rejected','worker'),('pending','catalogue')]:
+                    db.execute('insert into claims(source_id,origin,status,claim,quote) values(?,?,?,?,?)',
+                               (sid,origin,status,site+' '+status,'A public observation.'))
+        report=self.w.site_claims('Caral')
+        self.assertEqual([x['claim'] for x in report['flagged']],['Caral pending'])
+        self.assertEqual(report['findings'],[])
+
     def test_radius(self):
         area=self.w.area(38.349,34.23,25)
         self.assertIn('Aşıklı Höyük',[s['site'] for s in area['sites']])

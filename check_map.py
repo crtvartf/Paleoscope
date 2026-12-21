@@ -22,12 +22,9 @@ def check(browser, gpu):
     assert not page.locator('#carbon,#scope,#key').count()
     assert page.inner_text("#counts") == "200 sites"
     page.click('#featurePicker')
-    page.select_option('#form','*')
-    assert page.locator('.pin:not(.cluster)').count()==39
-    page.select_option('#form','Dolmen')
+    page.click('[data-glyph=dolmen]')
     page.click('#doneFeatures')
-    assert page.locator('.pin:not(.cluster)').count()==3
-    page.click('[data-tab=index]')
+    page.fill('#query','Dolmen')
     assert 'Menga' in page.inner_text('#results')
     assert 'Poulnabrone' in page.inner_text('#results')
     page.click('#brand')

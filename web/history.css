@@ -27,6 +27,8 @@ main:has(#historyDock:not([hidden])) #time,main.placing #historyDock,.researchPi
  #eventOptions span{font-size:10px}
 }
 #historyDock{--side:146px;position:absolute;z-index:4;bottom:20px;left:50%;transform:translateX(-50%);width:min(888px,100% - 32px);padding:11px 16px;font-size:12px}
+#historyDock #closeHistory:hover{background:#494038;color:#b9fffa}
+#historyDock:has(#phaseInfo:not([hidden])) #closeHistory{left:clamp(26px,100% - 390px,50%)}
 #closeHistory{position:absolute;top:-23px;left:50%;transform:translateX(-50%);width:43px;height:23px;border:1px solid #ebc69b42;border-bottom:0;border-radius:9px 9px 0 0;background:#37302b;color:var(--hot)}
 .chronoHead,.trackName{display:grid;grid-template-columns:var(--side) minmax(0,1fr) var(--side);align-items:center;gap:14px}
 .chronoDate strong{display:block;font:500 21px Lithic;white-space:nowrap}
@@ -39,7 +41,10 @@ main:has(#historyDock:not([hidden])) #time,main.placing #historyDock,.researchPi
 .timeKey{font-size:10px;color:var(--dim)}
 .timeKey span:before{content:'';display:inline-block;width:12px;height:5px;margin-right:5px;background:#82d8d27a;border:1px solid var(--hot);border-radius:3px}
 .timeKey span+span:before{width:5px;transform:rotate(45deg);border-radius:0;background:var(--hot)}
-#fitHistory{font-size:11px;color:var(--hot);padding:3px}
+.timeKey button{color:var(--hot);min-width:21px;height:23px;padding:1px;font-size:14px}
+#fitHistory{font-size:11px}
+.timeKey span:before{margin-right:2px}
+@media(max-width:740px),(min-width:951px) and (max-width:1080px){.timeKey{font-size:9px}.timeKey span:before{width:7px}}
 #compareBox{display:flex;align-items:center;gap:6px;color:var(--dim);padding:7px;background:var(--inset);border-radius:7px;border:1px solid #695846}
 #compareBox svg{width:14px;height:14px}
 #compareSite{width:100%;min-width:0;background:none;color:#ffd69e;border:none;padding:0;outline:none}
@@ -75,7 +80,7 @@ main:has(#historyDock:not([hidden])) #time,main.placing #historyDock,.researchPi
 .phaseBar.instant{min-width:10px}
 .phaseBar.instant:after{position:absolute;height:7px;width:7px;transform:rotate(45deg);border-radius:1px;background:var(--hot);box-shadow:0 0 0 2px #302c27}
 .phaseBar:hover:after,.phaseBar:focus-visible:after{background:var(--hot)}
-#phaseInfo{position:absolute;right:0;bottom:calc(100% + 30px);width:min(360px,100%);max-height:34dvh;overflow:auto;padding:14px;line-height:1.55;overflow-wrap:anywhere}
+#phaseInfo{position:absolute;right:-1px;bottom:calc(100% + 1px);width:min(360px,100% - 54px);max-height:34dvh;overflow:auto;padding:14px;line-height:1.55;overflow-wrap:anywhere}
 #phaseInfo button:first-child{float:right;width:25px;height:25px;font-size:19px}
 #phaseChoice{display:block;width:calc(100% - 32px);font-size:12px;padding:5px;margin-bottom:8px;color:var(--hot);background:var(--inset)}
 .phaseBar.combined:after{background:var(--hot);box-shadow:0 0 0 2px #82d8d233}
@@ -87,7 +92,7 @@ main:has(#historyDock:not([hidden])) #time,main.placing #historyDock,.researchPi
  main:has(#detail:not([hidden]),#results:not([hidden])) #historyDock{left:auto;right:390px;transform:none;width:min(max(728px,100% - 780px),100% - 414px)}
 }
 @media(min-width:741px){
- main:has(#historyDock:not([hidden])) #layers{z-index:5;max-height:calc(100% - 320px);min-height:110px;overflow:auto;scrollbar-width:thin}
+ main:has(#historyDock:not([hidden])) #layers{z-index:5;max-height:calc(100% - 320px);overflow:auto;scrollbar-width:thin}
 }
 @media(max-width:950px){main:has(#historyDock:not([hidden])) :is(#results,#detail){visibility:hidden}}
 @media(max-width:740px), (min-width:951px) and (max-width:1080px){
@@ -100,3 +105,29 @@ main:has(#historyDock:not([hidden])) #time,main.placing #historyDock,.researchPi
  .trackName>div:first-of-type{grid-row:2;grid-column:1/-1}
  .trackMeta{gap:9px}
 }
+main #time,main #historyDock{width:min(888px,100% - 32px);left:50%;right:auto;transform:translateX(-50%)}
+@media(min-width:951px) and (max-width:1667px){
+ main:has(#detail:not([hidden]),#results:not([hidden])) :is(#time,#historyDock){left:auto;right:390px;transform:none;width:min(max(728px,100% - 780px),888px,100% - 414px)}
+}
+#time #timelineTools{gap:7px;min-width:139px}
+#timelineTools .seaValue{display:flex;align-items:center;justify-content:space-between}
+#time .seaValue #reset{display:flex}
+#time #curve{height:56px}
+#time #seaNeedle{height:63px}
+#time #eventMarks{position:absolute;inset:auto 6px 30px;height:22px}
+#eventMarks button:before{display:none}
+
+#time #eventMarks button:is(:hover,:focus-visible,[aria-pressed=true]) svg{opacity:1}
+#time #ruler{order:0;flex:1}
+@media(max-width:600px){
+ main #time,main #historyDock{width:calc(100% - 24px)}
+ #time #timelineTools{order:-1;display:flex;justify-content:space-between;width:100%}
+ #timelineTools .seaValue{gap:8px}
+ #time #ruler{flex-basis:100%}
+}
+
+@media(min-width:1151px) and (max-width:1550px){
+ main:not(:has(#detail:not([hidden]),#results:not([hidden]))) :is(#time,#historyDock){width:min(888px,58vw)}
+}
+
+#time #eventMarks button{height:22px;display:grid;place-items:center;padding:0}

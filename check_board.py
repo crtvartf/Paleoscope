@@ -16,6 +16,8 @@ def check(p,width):
     board('Giza')
     assert p.locator('#claimList article').count()>5
     assert p.locator('#claimList article .claimGlyph svg').count()>=p.locator('#claimList article').count()
+    if p.locator('#claimList [title="Show more claims"]').count():
+        p.locator('#claimList [title="Show more claims"]').evaluate('e=>e.click()')
     listing=p.locator('#claimList').text_content()
     assert 'Site overview' not in listing and 'Counterpoint' not in listing
     for name in ['Great Pyramid of Khufu','Pyramid of Khafre','Pyramid of Menkaure','Human remains']:
@@ -38,7 +40,8 @@ def check(p,width):
         assert p.locator('#boardSources a').count()==2
     p.keyboard.press('Escape')
     p.fill('#claimSearch','sphinx')
-    p.locator('#claimList .placeClaim').first.click()
+    assert not p.locator('#claimList .placeClaim').count()
+    p.locator('#claimList article').first.press('Enter')
     assert p.locator('.paper').count()==1
     p.click('#newClaim')
     p.fill('#claimText','A <b>test</b> claim')

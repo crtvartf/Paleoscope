@@ -4,9 +4,9 @@
 
 ## Explore
 
-**Countries** selects the geographic area. Click a country on the map to focus it, Shift-click to toggle additional countries, or use the searchable checkbox list. Selected countries restrict the map, Site index and Saved list. An empty selection includes the world. Zooming out preserves that selection. **Fit selection** frames the main landmasses, returning to the globe for widely separated choices. Right-click the map or use the globe × button beside zoom to clear all countries. Shift-click a selected country to remove just that one. Other filters stay in place.
+**Countries** selects the geographic area. Click a country on the map to focus it, Shift-click to toggle additional countries, or use the searchable checkbox list. Selected countries restrict the map, search results and Saved list. An empty selection includes the world. Zooming out preserves that selection. **Fit selection** frames the main landmasses, returning to the globe for widely separated choices. Right-click the map or use the globe × button beside zoom to clear all countries. Shift-click a selected country to remove just that one. Other filters stay in place.
 
-**Features** combines the map legend and site filters. Select one or more glyphs. **Match any** is the default. Choose **Match all** to require every selected feature. The full legend and its counts cover the entire atlas, regardless of site, cluster or active filters. The footer counts matching sites on the filtered map. Each category has its own colour. Radiocarbon appears under **Objects & materials**. The architecture menu includes **Megaliths only** and individual forms. Free-text finds remain searchable from the header. Try searching for **Taş Tepeler** or **Underground city**. **Reset filters** restores all sites and keeps the timeline position. Click the wordmark to reset the entire view.
+**Features** combines the map legend and site filters. Select one or more glyphs. **Match any** is the default. Choose **Match all** to require every selected feature. The full legend and its counts cover the entire atlas, regardless of site, cluster or active filters. The footer counts matching sites on the filtered map. Each category has its own colour. Radiocarbon appears under **Objects & materials**. Search the header for architectural forms, finds and site names. Try searching for **Taş Tepeler** or **Underground city**. **Reset filters** restores all sites and keeps the timeline position. Click the wordmark to reset the entire view.
 
 **Layers** switches between shaded relief and satellite imagery. Country view starts with 25% relief and 75% satellite imagery. Drag left for more relief and right for more satellite imagery. Setting satellite to 0% or choosing Relief avoids satellite requests. Separate switches control past coastlines, ice cover, site markers and names. The timeline controls the date, Earth events and chronological filters.
 
@@ -18,7 +18,7 @@ Use dragging or arrow keys to pan and scrolling or pinching to zoom. The compass
 
 Select a site to open four tabs. The date opens dating evidence and **Sources & media** stays available as you scroll.
 
-- **Overview** shows glyphs, up to three available photos, a summary and a separate editorial interpretation. Click the preview for the credited gallery.
+- **Overview** shows glyphs, up to three available photos, a site description. Click the preview for the credited gallery.
 - **Monuments** lists individual places where available, or sourced observations about structures.
 - **Finds** shows recorded observations and up to three links to external 3D scans. At Giza, select Khafre’s Valley Temple under the statue to inspect the findspot.
 - **Notebook** saves research notes and HTTPS sources in this browser profile. Add a title, type and optional context. The three most recent links appear here. Search, edit or remove links in **Sources & media → My sources**. Personal links and their search terms stay in the browser. Saving a link alone does not activate a feature. Clearing site data removes personal notes, links, feature proposals and bookmarks.
@@ -29,7 +29,9 @@ Run `python3 check_panels.py` against the preview for desktop and mobile checks.
 
 Open **Claims board** on a site. Search the list on the right by glyph, text or source. **Claims** shows or hides the list. On phones it starts closed. The list starts with individual monuments and recorded features. A single observation can document multiple features. At Giza, for example, the Osiris Shaft record includes human remains and ceramics. The list also includes dates, differing interpretations, personal proposals, approved research and timestamped video notes where available. Select a name to read the full text. Review source links before relying on an observation. A single research entry may summarize several claims from the same publication. The board keeps a snapshot of the wording when placed. Recheck the list and source for later changes.
 
-- Drag a glyph from the list to place it. Dragging it again moves the same card. **+ Board** places a card automatically and **Locate** recentres it. Each name sits above its glyph. Hover to read the full observation. Click or tap to keep the details open. Select the glyph again or click the background to close them.
+In the local edition, **Site claims** includes shortlisted research drafts alongside catalogue and personal entries. Choose **Research drafts** to isolate the shortlist or **Needs review** for flagged and unchecked drafts. Topic filters include both. Select **Sources** to inspect the quotation and attribution. Placing a draft on your board saves a private snapshot without approving it.
+
+- Drag a glyph from the list to place it. Dragging it again moves the same card. Pressing Enter on a focused claim places a card automatically and **Locate** recentres it. Each name sits above its glyph. Hover to read the full observation. Click or tap to keep the details open. Select the glyph again or click the background to close them.
 - **Sources** opens the references for one item. You can append HTTPS links before or after placing it. Your links stay in this browser and you can remove them without changing catalogue references.
 - **Claim** adds a private, unreviewed claim with a name and a glyph of your choice. A citation is optional and must use HTTPS if supplied.
 - Double-click empty space, press **N** or choose **Note** to write. Press Enter to save, Shift+Enter for a line break or Escape to cancel. Double-click text to edit it.
@@ -94,7 +96,7 @@ Open **Chronology** from a site or use the chevron above the Earth timeline. Sea
 
 Each site has one row. Overlapping or closely spaced phases share a brighter mark at the current zoom. Select it to choose among the original phases and their sources. Zoom in to separate nearby dates. Bars mark estimated periods, even at low zoom. Diamonds mark single date estimates. The display uses BP (years before present). Select a mark to see its date, evidence and sources. Historical references retain their original wording. A gap means the catalogue has no intervening interval. It cannot establish abandonment or uninterrupted occupation.
 
-Drag the scale to pan and scroll over it to zoom. **Fit** frames the compared phases. Select a phase to zoom to it or preview Earth at its midpoint. The sea-level curve shares its scale with the site rows. Drag the slider below the curve to preview coastlines and glaciers within the last 24,000 years. Older phases remain available in the comparison.
+Drag the scale to pan. Use **−** and **+** or scroll over it to zoom. **Fit** frames the compared phases. Select a phase to zoom to it or preview Earth at its midpoint. The sea-level curve shares its scale with the site rows. Drag the slider below the curve to preview coastlines and glaciers within the last 24,000 years. Older phases remain available in the comparison.
 
 Earth events appear below the planetary slider. Fine ticks preserve the dates when neighbouring icons need more room. Focus, hover or select an icon for its label.
 
@@ -114,3 +116,13 @@ The age filter asks whether any qualifying phase could meet the minimum. The old
 - **Add an age hypothesis** saves a structure, observation, basis and proposed age range in this browser. You can edit or remove one proposal per site. This does not modify the SQLite catalogue. A proposal is a scenario, not an archaeological validation.
 
 The sourced phase records are in `data/phases.psv`. Startup adds missing records keyed by site and subject. Run `python3 check_dates.py` with the same prerequisites as the map check to exercise age and hypothesis behavior.
+
+## Local report figures
+
+The Osiris Shaft gallery links to [Hawass’s excavation report](https://lah.ru/wp-content/uploads/2018/04/Zahi-Hawass-Shaft-of-Osiris.pdf). The local preview can display figures 5 and 7 from an existing copy. The static export keeps the page links and excludes the private images. To prepare the previews with Poppler from the same PDF saved as `report.pdf`, run
+
+```sh
+mkdir -p web/media
+pdftoppm -f 17 -l 17 -singlefile -scale-to 1775 -x 231 -y 199 -W 632 -H 418 -jpeg report.pdf web/media/osiris-fig5
+pdftoppm -f 22 -l 22 -singlefile -scale-to 1775 -x 114 -y 213 -W 692 -H 456 -jpeg report.pdf web/media/osiris-fig7
+```

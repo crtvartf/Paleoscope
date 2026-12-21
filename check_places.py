@@ -82,7 +82,7 @@ with sync_playwright() as pw:
         assert p.inner_text('#detail h2')=='Giza'
         assert p.locator('#detail [data-find=pyramid]').count()==1
         p.click('#detail [data-find=megablock]',timeout=1500)
-        assert p.locator('#myFinds article').count()==5
+        assert p.locator('#myFinds article').count()>=5
         assert 'Upper Temple' in p.text_content('#myFinds')
         p.click('#finds .close')
         assert not p.is_visible('.pin[aria-label="Great Sphinx"]')

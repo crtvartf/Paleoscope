@@ -8,7 +8,7 @@ const clamp=(v,min,high)=>Math.min(high,Math.max(min,v))
 const num=n=>Math.round(n).toLocaleString('en-US')
 const types={personal:'Your hypothesis',hypothesis:'Alternative date',reference:'Estimate',reuse:'Later use',unknown:'Undated'}
 
-export function setupHistory(sites,fold,collapse,selected){
+export function setupHistory(sites,fold,closePanels,selected){
   const dock=el('historyDock'),tracks=el('tracks'),axis=el('axis'),info=el('phaseInfo')
   const sea=el('sea'),compare=el('compareSite'),results=el('compareResults')
   let pinned=[],expanded,end=0,span=24000,focus
@@ -225,7 +225,7 @@ export function setupHistory(sites,fold,collapse,selected){
     }
   }
   function open(site){
-    if(innerWidth<=740)collapse(false)
+    if(innerWidth<=740)closePanels()
     el('eventClose').click()
     dock.hidden=false
     focus=site
@@ -242,6 +242,8 @@ export function setupHistory(sites,fold,collapse,selected){
     const size=clamp(span*factor,100,max)
     view(end+(span-size)*(1-anchor),size)
   }
+  el('zoomHistoryOut').onclick=()=>zoom(1.5)
+  el('zoomHistoryIn').onclick=()=>zoom(1/1.5)
   el('fitHistory').onclick=fit
   el('sharedRuler').onwheel=e=>{
     e.preventDefault()
@@ -258,6 +260,7 @@ export function setupHistory(sites,fold,collapse,selected){
   }
   new ResizeObserver(()=>{if(!dock.hidden)draw()}).observe(axis)
   return {open,close,
+    comparison:()=>dock.hidden?[]:pinned.filter(s=>!s.local).map(s=>s.name),
     refresh(site){
       if(dock.hidden)return
       if(site&&site!==focus)pin(site)

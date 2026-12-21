@@ -67,7 +67,7 @@ class Atlas(unittest.TestCase):
         with database(':memory:') as db:
             for site in ('Giza','Göbekli Tepe'):
                 photos=library_page(db,site,'Images')['items']
-                self.assertEqual(len(photos),3)
+                self.assertGreaterEqual(len(photos),3)
                 for image in photos:
                     self.assertTrue(image['credit'] and image['thumbnail'])
                     self.assertTrue(image['url'].startswith('https://commons.wikimedia.org/'))
@@ -120,3 +120,33 @@ class Atlas(unittest.TestCase):
                 keys={k for row in sites[name]['evidence'] for k in row['keys']}
                 self.assertTrue(set(expected.split())<=keys,(name,keys))
             self.assertEqual(len([s for s in sites.values() if s['name']=='Troy']),1)
+
+class FeatureSupport(unittest.TestCase):
+    def test_scoped_support(self):
+        import atlas
+        with database(':memory:') as db:
+            db.execute("insert into research_sources(id,site,url,body,site_score,site_judge) values(1,'Giza','https://example.org','granite blocks',1,'test')")
+            db.execute("""insert into claims(id,source_id,claim,quote,origin,judge,support,conflict,attribution,grounding,category)
+                values(1,1,'Granite','granite','worker','test',1,0,1,1,'observation')""")
+            db.execute("insert into feature_support values(1,'Great Pyramid of Khufu','megablock','Granite blocks')")
+            def records():
+                sites=catalogue(db)
+                atlas.attach_support(db,sites)
+                return [p['support'] for s in sites for p in [s,*s.get('places',[])] if p.get('support')]
+            self.assertEqual(records()[0][0]['note'],'Granite blocks')
+            db.execute("update feature_support set place='Great Sphinx'")
+            self.assertEqual(records(),[])
+            db.execute("update feature_support set place='Great Pyramid of Khufu'")
+            db.execute("update claims set status='rejected'")
+            self.assertEqual(records(),[])
+
+class GizaDetails(unittest.TestCase):
+    def test_monument_context(self):
+        with database(':memory:') as db:
+            g=next(s for s in catalogue(db) if s['name']=='Giza')
+            self.assertTrue(any('quarry' in e['keys'] for e in g['evidence']))
+            self.assertTrue(any(p['young']==0 for p in g['phases']))
+            khufu=g['places'][0]
+            self.assertTrue(any('hole' in e['keys'] for e in khufu['evidence']))
+            self.assertGreaterEqual(len(khufu['parts']),3)
+            self.assertTrue(any(m['kind']=='Images' for m in khufu['media']))

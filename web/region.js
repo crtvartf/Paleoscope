@@ -223,7 +223,7 @@ export function detailed(){
 }
 export function explorePlaces(s){
   setView(parts.find(p=>p.name===countryName(s.country)))
-  const lats=s.places.map(p=>p.lat),lons=s.places.map(p=>p.lon)
+  const lats=s.places.filter(p=>!p.unmapped).map(p=>p.lat),lons=s.places.filter(p=>!p.unmapped).map(p=>p.lon)
   const north=Math.max(...lats),south=Math.min(...lats)
   const east=Math.max(...lons),west=Math.min(...lons)
   latitude=(north+south)/2
@@ -459,4 +459,17 @@ export function localMap(invalidate){
     }
     return patch={image,lat,lon,width,height,sx,sy}
   }
+}
+
+export const camera=()=>[latitude,longitude,scale,aspect,active.name]
+export function restoreRegion(names,view){
+  selectedCountries.clear()
+  for(const name of names)if(parts.some(p=>p.name===name))selectedCountries.add(name)
+  changed()
+  const part=parts.find(p=>p.name===view[4])
+  if(!part)return false
+  setView(part)
+  latitude=view[0];longitude=view[1];scale=view[2];aspect=view[3]
+  invalidate();refresh()
+  return true
 }

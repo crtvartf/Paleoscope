@@ -2,6 +2,7 @@ import {setupDoggerland,showSurvey} from './doggerland.js'
 
 const el=id=>document.getElementById(id)
 const areas={
+  angkor:[13.41,103.87,14,50],
   doggerland:[54.5,3,9,300],
   sundaland:[2,109,1.8,500],
   azores:[38.5,-28,6,300],
@@ -21,7 +22,7 @@ export function setupAreas(move,refresh){
   el('areasTab').onclick=()=>tab(true)
   function locate(){
     const [lat,lon,zoom]=areas[picker.value]
-    if(innerWidth<=740&&!el('options').hidden)el('fold').click()
+    if(innerWidth<=740)el('countries').open=false
     move(lat,lon,innerWidth<=740?zoom*.56:zoom)
   }
   function display(key){
@@ -30,6 +31,7 @@ export function setupAreas(move,refresh){
     if(key)el('regionName').textContent=name
     else if(el('back').disabled)el('regionName').textContent='World'
     el('areaActions').hidden=!key
+    if(el('areaRecord'))el('areaRecord').hidden=!picker.selectedOptions[0].dataset.record
     el('areaNearby').textContent=key?'Research nearby sites ↗':'Research near map centre ↗'
     intro.hidden=key==='doggerland'
     intro.textContent=key?'Map view only · Explore the coastline over time or search around the centre of this area.':prompt

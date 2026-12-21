@@ -53,11 +53,11 @@ def check(page):
     assert page.locator('.pin[aria-label=Mycenae]').count()==1
     page.click('#brand')
     giza=page.locator('.pin[aria-label=Giza]')
-    page.click('[data-tab=index]')
     page.click('#featurePicker')
     page.click('[data-glyph=pyramid]')
     page.click('#doneFeatures')
-    assert page.locator('.row').count()==13
+    assert page.inner_text('#counts')=='13 sites'
+    page.fill('#query','Giza')
     assert 'Giza' in page.inner_text('#results')
     assert 'Burial' not in page.inner_text('#results')
     page.click('[data-tab=atlas]')
@@ -69,7 +69,7 @@ def check(page):
     page.click('.row')
     assert 'Disputed proposal' in page.text_content('#match')
     page.click('#match')
-    assert page.locator('.phase').count()==4
+    assert page.locator('.phase').count()==11
     page.wait_for_timeout(800)
     page.screenshot(path='/tmp/giza-phases.png')
     page.click('.editor summary')

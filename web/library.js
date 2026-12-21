@@ -1,3 +1,4 @@
+import {library} from './catalogue.js'
 import {youtube,siteMoments} from './moments.js'
 import {links,editSource} from './notebook.js'
 function stamp(seconds){
@@ -18,7 +19,7 @@ const dialog=document.querySelector('#library')
 const $=selector=>dialog.querySelector(selector)
 const rows=$('#sourceRows'),query=$('#sourceQuery'),status=$('#sourceStatus')
 const categories=$('#categories'),controls=$('#pageControls')
-let site,kind,page,request,timer,counts,reference
+let site,kind,page,request,timer,counts,reference,scope
 const personal='My sources',savedShots='My moments'
 let catalogue=[]
 export function librarySites(sites){catalogue=sites}
@@ -115,7 +116,7 @@ function entry(item){
     const open=document.createElement('button')
     open.className='studyVideo'
     open.textContent=item.moment?'Revisit moment':'Study video'
-    open.onclick=()=>study(item)
+    open.onclick=()=>study(item,item.parentSite||item.moment?.site||site)
     card.append(open)
   }
   if(item.moments){
@@ -141,16 +142,26 @@ async function load(){
   controls.hidden=true
   status.textContent='Loading…'
   try{
-    const mine=links(site),shots=siteMoments(site)
+    const parent=scope?.find(row=>row.parentSite)?.parentSite
+    const mine=scope?[]:links(site)
+    const shots=siteMoments(parent||site).filter(row=>!scope||row.moment.place===site)
     let items,total,size=12
-    if(reference){
+    if(scope){
+      counts={}
+      if(shots.length||kind===savedShots)counts[savedShots]=shots.length
+      for(const row of scope)counts[row.kind]=(counts[row.kind]||0)+1
+      const term=query.value.trim().toLowerCase()
+      const matches=scope.filter(row=>row.kind===kind&&[row.label,row.url,row.credit].join(' ').toLowerCase().includes(term))
+      total=matches.length
+      items=matches.slice((page-1)*size,page*size)
+    }else if(reference){
       counts={References:1}
       const item={url:reference,label:site,credit:'Personal site'}
       items=[item].filter(i=>(i.label+' '+i.url).toLowerCase().includes(query.value.toLowerCase().trim()))
       total=items.length
     }else if((kind!==personal&&kind!==savedShots)||!counts){
       const params=new URLSearchParams({site,kind,page,q:kind===personal||kind===savedShots?'':query.value})
-      const response=await fetch('/api/library?'+params,{signal:controller.signal})
+      const response=await library(params,{signal:controller.signal})
       if(!response.ok)throw Error(response.status)
       const data=await response.json()
       if(controller.signal.aborted)return
@@ -164,7 +175,7 @@ async function load(){
       items=matches.slice((page-1)*size,page*size)
     }
     if(!categories.children.length){
-      for(const [name,count] of Object.entries({...counts,[personal]:mine.length,...(shots.length||kind===savedShots?{[savedShots]:shots.length}:{})})){
+      for(const [name,count] of Object.entries(scope?counts:{...counts,[personal]:mine.length,...(shots.length||kind===savedShots?{[savedShots]:shots.length}:{})})){
         const button=document.createElement('button')
         button.dataset.kind=name
         button.textContent=name+' · '+count.toLocaleString()
@@ -188,7 +199,9 @@ async function load(){
   }
 }
 
-export function openLibrary(name,category='References',term='',source=null){
+export function openLibrary(name,category='References',term='',source=null,records=null){
+  scope=records
+  $('#libraryAdd').hidden=!!scope
   reference=source
   site=name;kind=category;page=1;counts=null
   $('#libraryTitle').textContent=name

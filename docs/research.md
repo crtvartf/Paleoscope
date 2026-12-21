@@ -15,11 +15,11 @@ The default pipeline needs both keys. [Venice](https://docs.venice.ai/guides/get
 
 ## Research on the map
 
-Open **AI** with a catalogue site selected, or choose **Map area** and pick a centre and radius. Catalogue records and approximate leads appear separately. Choose up to five places. Area lookup is local. For a fresh installation, build the optional lead index from a local p3k14c CSV or regional subset with `python3 lead_index.py path/to/samples.csv`. The index groups named locations with samples at least 4,000 uncalibrated radiocarbon years old. Verify aliases, coordinates and sample context before creating a site.
+Open **Countries & areas → Areas → Research near map centre**. Choose **One site** for the catalogue picker or **Map area** to pick a centre and radius. Catalogue records and approximate leads appear separately. Choose up to five places. Area lookup is local. For a fresh installation, build the optional lead index from a local p3k14c CSV or regional subset with `python3 lead_index.py path/to/samples.csv`. The index groups named locations with samples at least 4,000 uncalibrated radiocarbon years old. Verify aliases, coordinates and sample context before creating a site.
 
 **Preview sources** searches OpenAlex by name and ranks abstracts for the chosen topic. **Run research** uses at most three previewed sources per place and two model requests per source. Up to three places run concurrently. Completed checks are reused. The worker can stop early when findings cover the chosen topic. Cancellation allows in-flight requests to finish.
 
-Only screened claims appear for review. Review catalogue claims with the CLI. Lead queues and the last completed report stay under `local/ai/`. An observation from a lead can prefill a personal site for review. Research never publishes a site automatically.
+The shortlist and flagged drafts are both available for review. Review catalogue claims with the CLI. Lead queues and the last completed report stay under `local/ai/`. An observation from a lead can prefill a personal site for review. Research never publishes a site automatically.
 
 ## Research queue
 
@@ -85,7 +85,7 @@ python3 research.py show 2
 
 **Review.** Inspect `site_score` and each claim’s `screen` in `show`. A paper on Giza and Saqqara can pass the passage check while a Saqqara find attributed to Giza fails the claim check. These thresholds are provisional screening rules. A high score cannot establish the truth of a source or independence from other reports.
 
-| Check | Question | Required score |
+| Check | Question | Shortlist guideline |
 | --- | --- | --- |
 | Site | Does the passage substantively discuss the site or one of its monuments? | ≥ 0.85 |
 | Attribution | Does this particular claim belong to that site? | ≥ 0.85 |
@@ -95,7 +95,7 @@ python3 research.py show 2
 
 A missing, invalid or refused answer leaves the check incomplete. Retry the same batch to resume. Older two-score approvals need a new check and fresh human review.
 
-Use `python3 research.py approve CLAIM_ID` after inspecting an `eligible` claim, or `python3 research.py reject CLAIM_ID` to discard or retract one. Only eligible, explicitly approved summaries and their citations appear under **Sources & media → Research**. Hypotheses carry a visible label. The atlas omits raw passages, quotes, proposed tests, scores and audit results. Reopen the library to see changes. Dates, glyphs and site descriptions stay unchanged.
+Use `python3 research.py approve CLAIM_ID` after inspecting an `eligible` claim, or `python3 research.py reject CLAIM_ID` to discard or retract one. To accept a flagged claim after independent review, use `python3 research.py approve CLAIM_ID --reason "Your review rationale"`. The reason stays private. A missing verbatim quotation, an unresolved known namesake or a hypothesis without a test still requires correction. Only explicitly approved summaries and their citations appear under **Sources & media → Research**. Source interpretations and agent hypotheses carry distinct labels. The atlas omits raw passages, quotes, proposed tests, scores and audit results. Reopen the library to see changes. Dates, glyphs and site descriptions stay unchanged.
 
 See the [roadmap](../ROADMAP.md) for planned layers.
 
@@ -153,3 +153,52 @@ The optional video importer uses the parent Home workspace and its YouTube tooli
 1. From Paleoscope run `../.tools/venv/bin/python video.py URL`. Inspect the sheet and reference JSON. For closer inspection repeat with `--at 125 320 514` in seconds. Use the resulting folder for attachment.
 2. Match an existing site or add a verified row in `data/sites.psv`. Keep proposed dates separate. Prepare a local notes JSON following `data/videos/xwK3XIxTvzU.json`. Each photos or moments entry pairs seconds with a short observation or attributed interpretation. Use only frames seen in the selected folder. Include independent sources as label and HTTPS link pairs.
 3. Run `../.tools/venv/bin/python video.py URL --folder FOLDER --site NAME --notes NOTES.json`. Refresh the atlas and verify the site and timestamp links. Repeating the import updates the same video. A video belongs to one primary site. To restore local pictures on a new installation use the same command with the saved JSON as notes and omit the folder. Availability and resolution depend on YouTube. Keep media and raw captions out of Git.
+
+## Dating evidence
+
+Record the object or event actually dated. Surface finds may suggest activity. Nearby finds alone establish no construction order. An undisturbed deposit sealed by a foundation can establish that the deposit came first. Its contents can be older than deposition. Lower elevation alone does not establish that sequence. Preserve an author’s chronological interpretation separately from an observation. Model advice and keyword checks can both miss context. Inspect the original excavation record before transferring a date to another feature.
+
+## Deep site research
+
+Open **Giza → Claims board** in the local edition. The default list includes shortlisted drafts. Select **Needs review** to see drafts with questions about location, wording, evidence or chronology. Open **Sources** on a draft for its excerpt, locator, authors and claim ID. Search the text, select a topic or compare paired statements. These are private candidates for human review. The public snapshot excludes them. The original Preview sources workflow remains a small, separate search.
+
+Run a campaign from this directory. The first three commands make no paid model requests. Discovery sends public site names and topic queries to OpenAlex. The full-paper reader accepts versioned PubMed Central identifiers from a fixed public archive. It requires explicit CC BY 4.0, author metadata and a site or known monument match. Review the paper and its relevance before adding it.
+
+```sh
+python3 campaign.py Giza --discover
+python3 campaign.py Giza --paper PMC11920056.1 "Khufu · scanning"
+python3 campaign.py Giza --gaps
+python3 campaign.py Giza --target 200 --send 40
+python3 campaign.py Giza
+python3 campaign.py Giza --json > local/ai/giza-review.json
+```
+
+- **Bounded execution.** The target is a cumulative number of screened drafts. The send limit covers paid requests for one invocation, including checks and comparisons. A passage may yield multiple drafts. The default is three workers. Use one process per queue. Rerun to resume. Completed stages persist, pending checks go first, and sources with fewer processed passages have priority. Interrupted provider calls may be billed again on retry. Auth, credit and rate-limit errors stop the batch. No background scheduler runs.
+- **Discovery.** Giza has a dedicated monument and subject plan. Other sites use catalogue monuments and general archaeological topics. Searches are cached until `--refresh`. The gaps pass follows up topics with fewer than three matching cited URLs. Some repository identifiers and speculative title patterns are held for separate review. Explicit `--include-leads` processes them under the same evidence checks. This coarse filter does not establish peer review or reliability.
+- **Evidence.** Venice extracts observations and testable hypotheses. Exact quotation checks exclude article context used only for identification. Gemini Decision 2 screens site relevance, attribution, support, conflict and grounding. Review the original study before approval. Exact wording matches within a category share a display entry with multiple citations. Similar wording triggers comparison, with a second decision when call budget remains. This can miss paraphrases or disagreements. Related statements stay separate. Coverage counts distinct document URLs per keyword topic. They can refer to the same study. Suggested glyphs and measurements in JSON are search hints only.
+- **Privacy and costs.** Campaign tables live in the private SQLite database. Only passages registered through campaign discovery or the paper reader enter this queue. Keep JSON exports private. Usage reports distinguish priced responses from calls with token counts only. Avoid treating missing charges as zero.
+
+### Giza benchmark
+
+The first campaign ran 25 searches, registered 149 document URLs and processed 226 passages from 73 URLs. Of 574 proposed claims, 259 failed attribution or site checks, 74 lacked grounding, 39 lacked support and two conflicted with their own source. The 200 remaining drafts comprised 192 observations and eight hypotheses from 30 URLs. Five papers supplied 164 drafts. Six comparison pairs were assessed as related details. The benchmark measures screening throughput, not archaeological accuracy. Prioritize independent field reports, especially for the Sphinx, boats and dating, before expanding the chamber literature.
+
+### Private shortlist worker
+
+Run `python3 flagship.py` to cache the shortlist source packets under
+`local/ai/flagship/` (requires Beautiful Soup). Run
+`python3 flagship.py --send --pictures` to spend Venice credits on extraction,
+a second pass with the same model, and gap checks, then retrieve Commons credits.
+Use `--pictures` alone to retry missing metadata without inference.
+A completed batch is reused on rerun. Keep its input packet unchanged.
+Do not run two writers on the same cache.
+
+Reload the local atlas to see the latest complete batches. Touch
+`local/ai/flagship/paused` and reload to disable the overlay. Remove that
+file to re-enable it. The CLI writes structured drafts only. The preview
+checks exact excerpts and projects observations, phases and source references.
+Interpretations stay off feature glyphs. Unlocated components stay in
+Monuments. Image selection uses captions and file metadata, with remote
+previews loaded by the browser. The process does not inspect image pixels.
+Treat all output as unreviewed. A second pass by the same model is not
+independent corroboration. Keep source packets, excerpts and output local.
+Nothing here approves redistribution or changes the public seed database.

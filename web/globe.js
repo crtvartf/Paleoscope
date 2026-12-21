@@ -169,7 +169,7 @@ function draw(){
       if(!detailed){s.el.remove();continue}
       if(!s.el.isConnected)wrap.prepend(s.el)
     }
-    if(detailed&&s.places){s.el.hidden=true;continue}
+    if(detailed&&s.places?.some(p=>!p.unmapped)){s.el.hidden=true;continue}
     const [x,y,z]=point(s.lat,s.lon)
     const show=z>.01&&x>0&&x<w&&y>0&&y<h
     s.el.hidden=!show
@@ -278,10 +278,11 @@ export function update(list,features,labels,active,open,group,placeCard){
   clusters=[];openGroup=group
   names=labels
   const rank=s=>s===active?-1:priority.includes(s.name)?priority.indexOf(s.name):99
-  sites=[...list].sort((a,b)=>rank(a)-rank(b))
+  sites=list.filter(s=>!s.areaOnly).sort((a,b)=>rank(a)-rank(b))
   const parents=new Map()
   for(const parent of list){
     for(const place of parent.places||[]){
+      if(place.unmapped||parent.areaOnly)continue
       parents.set(place,parent)
       sites.push(place)
     }
@@ -483,3 +484,5 @@ export async function init(){
   for(const id of ['#layers','#historyDock'])layout.observe(document.querySelector(id))
   window.addEventListener('resize',resize);resize()
 }
+
+export const camera=()=>region.inRegion()?region.camera():[focus,norm(lon),zoom]

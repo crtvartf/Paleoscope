@@ -14,7 +14,6 @@ with sync_playwright() as pw:
         assert p.evaluate("document.querySelector('#about').getBoundingClientRect().left-document.querySelector('#searchBox').getBoundingClientRect().right>=10")
         assert not any('/thumbnail?' in u or '/media/' in u for u in requests)
         assert not p.locator('#key,#scope,#carbon').count()
-        if width<740:p.click('#fold')
         p.click('#display summary')
         for percent in [0,100,75]:
             p.locator('#blend').fill(str(percent))
@@ -39,15 +38,13 @@ with sync_playwright() as pw:
         p.click('#featurePicker')
         assert p.inner_text('[data-glyph=carbon] small')=='30'
         assert p.is_enabled('[data-glyph=submerged]')
-        p.select_option('#siteStatus','debated')
-        assert p.inner_text('#counts')!='77 sites'
-        p.select_option('#siteStatus','both')
+        assert not p.locator('#siteStatus,#form').count()
         p.fill('#glyphQuery','Radiocarbon')
         p.click('[data-glyph=carbon]')
         assert p.inner_text('#counts')=='19 sites'
         assert p.evaluate('window.repaints')==0
         p.click('#doneFeatures')
-        p.click('[data-tab=index]')
+        p.fill('#query','Giza')
         p.locator('.row',has_text='Giza').click()
         assert 'Documented site' not in p.inner_text('#detail')
         assert p.locator('#detail [role=tab]').all_text_contents()==['Overview','Monuments','Finds','Notebook']

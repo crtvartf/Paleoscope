@@ -13,7 +13,8 @@ class Videos(unittest.TestCase):
             images=library_page(db,'Hawara','Images')
             self.assertGreaterEqual(len(images['items']),6)
             self.assertEqual(len(library_page(db,'Giza','Chronology','Schoch')['items']),2)
-            self.assertFalse(library_page(db,'Giza','Videos')['items'])
+            self.assertEqual([v['url'] for v in library_page(db,'Giza','Videos')['items']],
+                             ['https://www.youtube.com/watch?v=rKROhuLpwGM&t=4222s'])
 
     def test_paging(self):
         with database(':memory:') as db:

@@ -1,3 +1,4 @@
+import {library,published} from './catalogue.js'
 import {siteMoments} from './moments.js'
 import {phases} from './dates.js'
 import {names} from './glyphs.js'
@@ -12,10 +13,11 @@ export function catalogueClaims(site){
   }
   // Put individual monuments first, then expose each documented feature in its own right.
   for(const place of site.places||[]){
-    entries.push({name:place.name,label:place.name,text:place.summary,url:place.source,symbol:place.tags[0]})
+    if(!place.unmapped)entries.push({name:place.name,label:place.name,text:place.summary,url:place.source,symbol:place.tags[0]})
   }
   for(const s of [site,...site.places||[]]){
     for(const e of s.evidence){
+      if(e.research)continue
       const monument=s!==site&&e.note===s.summary
       for(const symbol of e.keys){
         if(monument&&symbol===s.tags[0])continue
@@ -24,17 +26,45 @@ export function catalogueClaims(site){
       }
     }
     for(const e of proposals(s)){
+      if(e.claim)continue
       const symbol=e.key==='waste'?'midden':e.key
       entries.push({name:names[symbol]+' · '+s.name,label:'Personal proposal · '+s.name,text:e.note,url:e.url,symbol})
     }
   }
   for(const p of phases(site)){
-    if(p.basis==='Catalogue estimate'||p.basis==='Personal site')continue
+    if(p.research||p.basis==='Catalogue estimate'||p.basis==='Personal site')continue
     const category=({personal:'Personal hypothesis',hypothesis:'Hypothesis',reuse:'Later use'})[p.status]||'Chronology'
     if(p.evidence)entries.push({name:p.subject,label:category+' · '+p.subject,text:p.evidence,url:p.source||'',symbol:'clock'})
     if(p.counter)entries.push({name:p.subject,label:'Counterpoint · '+p.subject,text:p.counter,url:p.response||'',symbol:'clock'})
   }
   return entries
+}
+
+export const advice={
+  wrong_or_uncertain_site:'Check location',weak_evidence:'Check evidence',unsupported:'Check wording',
+  conflict:'Check for contradiction',unchecked:'Awaiting check',check_sequence:'Check dating context',
+  missing_quote:'Missing quotation',untestable:'Missing test'
+}
+
+// Private drafts are requested only for the open catalogue site on loopback.
+export async function researchClaims(site,signal){
+  if(site.local||published)return
+  const response=await fetch('/api/research',{method:'POST',signal,
+    headers:{'Content-Type':'application/json','X-Paleoscope':'research'},
+    body:JSON.stringify({action:'site-claims',site:site.name})})
+  if(!response.ok)throw Error('Drafts unavailable')
+  const {report}=await response.json()
+  const items=[...report.findings,...report.flagged].map(f=>{
+    const refs=f.citations
+    const type={interpretation:'Source interpretation',hypothesis:'Hypothesis',observation:'Observation'}[f.category]
+    const topic=f.topics.find(t=>t!=='Other')
+    const symbol=f.glyphHints.find(k=>Object.hasOwn(names,k))||'claim'
+    const title=topic||names[symbol]||type
+    const label=(f.screen?advice[f.screen]:'Draft')+' · '+type
+    return {name:title,label,text:f.claim,symbol,url:refs[0].url,refs,test:f.test,
+      topics:f.topics,grouping:f.screen?'review':'draft',screen:f.screen}
+  })
+  return {items,pairs:report.comparisons||[]}
 }
 
 // Each response is scoped to the current site and excludes pending research.
@@ -44,7 +74,7 @@ export async function publishedClaims(site,signal,append){
     let page=1
     while(!signal.aborted){
       const params=new URLSearchParams({site:site.name,kind,page})
-      const response=await fetch('/api/library?'+params,{signal})
+      const response=await library(params,{signal})
       if(!response.ok)throw Error('Library unavailable')
       const data=await response.json()
       if(signal.aborted)return

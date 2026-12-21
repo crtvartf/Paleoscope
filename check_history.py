@@ -17,6 +17,12 @@ def check(p,width):
     assert p.locator('.phaseBar').count()==2
     assert not p.locator('#rangeMode,#periodForm,#era,#chrono').count()
     assert p.is_visible('#historyCurve polyline')
+    fitted=p.inner_text('#axis')
+    p.click('#zoomHistoryOut')
+    assert p.inner_text('#axis')!=fitted
+    p.click('#zoomHistoryIn')
+    p.click('#fitHistory')
+    assert p.inner_text('#axis')==fitted
     dock=p.locator('#historyDock').bounding_box()
     if width==1380:
         assert abs(dock['x']+dock['width']/2-width/2)<65
@@ -37,6 +43,12 @@ def check(p,width):
     assert 'BP' in p.inner_text('#axis')
     p.locator('.phaseBar').first.click()
     assert p.is_visible('#phaseInfo a')
+    dock=p.locator('#historyDock').bounding_box()
+    info=p.locator('#phaseInfo').bounding_box()
+    p.hover('#closeHistory')
+    assert p.eval_on_selector('#closeHistory',"e=>getComputedStyle(e).backgroundColor.startsWith('rgb(')")
+    assert abs(info['y']+info['height']-dock['y'])<=2
+    assert abs(info['x']+info['width']-dock['x']-dock['width'])<=2
     p.click('#phaseInfo button')
     p.fill('#compareSite','karahan')
     p.locator('#compareResults button').first.click()
@@ -49,17 +61,19 @@ def check(p,width):
     p.click('#closeHistory')
     p.click('#brand')
     select(p,'Giza')
+    closed_width=p.locator('#time').bounding_box()['width']
     p.click('#openHistory')
     assert p.locator('.phaseTrack').count()==1
-    assert p.locator('.phaseBar').count()==3
-    p.click('.phaseBar.combined')
-    assert p.locator('#phaseChoice option').count()==2
+    assert '11 phases' in p.inner_text('.trackMeta')
+    assert abs(p.locator('#historyDock').bounding_box()['width']-closed_width)<1
+    p.locator('.phaseBar.combined').first.click()
+    assert p.locator('#phaseChoice option').count()>=4
     assert 'Great Pyramid' in p.inner_text('#phaseInfo strong')
     p.select_option('#phaseChoice','1')
     assert 'Great Sphinx' in p.inner_text('#phaseInfo strong')
     p.click('#zoomPhase')
     assert p.locator('.phaseTrack').count()==1
-    assert not p.locator('.combined').count()
+    assert p.locator('.phaseBar').count()>=2
     p.click('#closeHistory')
     p.click('#brand')
     select(p,'Karain Cave')

@@ -4,8 +4,10 @@
 <body>
 <header>
 <button id="brand"><img src="mark.svg?v=4" width="32" alt="">Paleoscope</button>
-<nav><button data-tab="atlas" class="active"><i data-icon="globe"></i>Atlas</button><button data-tab="index"><i data-icon="list"></i>Site index</button><button data-tab="saved"><i data-icon="bookmark"></i>Saved</button><button id="openAI" aria-haspopup="dialog"><i data-icon="ai"></i>AI</button><button id="addSite" aria-pressed="false"><i data-icon="plus"></i>Add site</button></nav>
+<nav><button data-tab="atlas" class="active"><i data-icon="globe"></i>Atlas</button><button data-tab="saved"><i data-icon="bookmark"></i>Saved</button><button id="addSite" aria-pressed="false"><i data-icon="plus"></i>Add site</button></nav>
 <label id="searchBox"><i data-icon="search"></i><input id="query" type="search" placeholder="Search sites, finds, evidence…" aria-label="Search sites, countries, finds" autocomplete="off"><kbd>/</kbd></label>
+<button id="backup" aria-label="Private workspace" title="Private workspace"><i data-icon="backup"></i></button>
+<button id="feedback" aria-label="Report an issue" title="Report an issue"><i data-icon="feedback"></i></button>
 <button id="about" aria-label="About and sources" title="About and sources"><i data-icon="info"></i></button>
 </header>
 <main>
@@ -15,7 +17,7 @@
 <canvas id="traces"></canvas>
 <div id="pins"></div><div id="sample" hidden></div>
 <section class="glass" id="layers">
-<div class="layerHead"><button id="fold" aria-expanded="true"><i data-icon="globe"></i>Explore <span id="total"><span id="counts" role="status"></span></span><i data-icon="chevron"></i></button>
+<div class="layerHead"><div id="exploreHeading"><i data-icon="globe"></i>Explore <span id="total"><span id="counts" role="status"></span></span></div>
 <button id="clearGlyph" title="Clear features" aria-label="Clear features" hidden></button></div>
 <div id="options">
 <details name="panel" id="countries">
@@ -94,13 +96,13 @@
 <div id="historyTools">
 <label id="compareBox"><i data-icon="search"></i><input id="compareSite" type="search" autocomplete="off" placeholder="Compare sites" aria-label="Search sites to compare" aria-controls="compareResults"></label>
 <div id="compareResults" class="glass" hidden></div>
-<div class="timeKey"><span>Period</span><span>Point</span><button id="fitHistory" title="Fit compared phases">Fit</button></div>
+<div class="timeKey"><span>Period</span><span>Point</span><button id="zoomHistoryOut" aria-label="Zoom out on chronology" title="Show more years">−</button><button id="zoomHistoryIn" aria-label="Zoom in on chronology" title="Show fewer years">+</button><button id="fitHistory" title="Fit compared phases">Fit</button></div>
 </div></div>
 <div id="tracks"></div>
 <div id="phaseInfo" class="glass" hidden><button aria-label="Close phase">×</button><strong></strong><small></small><p></p><a target="_blank" rel="noopener">Source ↗</a><p></p><a target="_blank" rel="noopener">Further evidence ↗</a><button id="zoomPhase">Zoom to phase</button><button id="phaseEarth">View Earth then</button></div>
 </section>
 <section id="time" class="glass">
-<button id="expandTime" title="Open chronology" aria-label="Open chronology"><i data-icon="chevron"></i></button><div class="seaValue"><div><strong id="years"></strong><span id="level"></span></div><button title="Return to present" aria-label="Return to present" id="reset"><i data-icon="reset"></i></button></div>
+<button id="expandTime" title="Open chronology" aria-label="Open chronology"><i data-icon="chevron"></i></button>
 <div id="ruler">
 <svg id="curve" viewBox="0 0 480 48" preserveAspectRatio="none" aria-hidden="true"></svg>
 <div id="seaNeedle"></div>
@@ -108,7 +110,7 @@
 <div id="eventMarks" role="group" aria-label="Earth events"></div>
 <div id="ticks"><span>24k</span><span>18k</span><span>12k</span><span>6k</span><span>Now</span></div>
 </div>
-<div id="timelineTools">
+<div id="timelineTools"><div class="seaValue"><div><strong id="years"></strong><span id="level"></span></div><button title="Return to present" aria-label="Return to present" id="reset"><i data-icon="reset"></i></button></div>
 <label><input id="limitAge" type="checkbox"> Hide younger sites</label>
 </div>
 <div id="eventCard" class="glass" hidden><button id="eventClose" class="close" aria-label="Close event">×</button><h2></h2>
@@ -167,8 +169,11 @@
 <p id="recorded"></p>
 <form id="findForm">
 <label>Feature<select id="findType" required></select></label>
+<details id="chooseClaim"><summary>Link an existing claim</summary>
+<input type="search" id="claimLookup" placeholder="Search site claims and sources…" aria-label="Search site claims">
+<div id="claimMatches"></div></details>
 <div id="myFinds" class="citations"></div>
-<label>Observation<input id="findNote" required maxlength="350" placeholder="What was found and where?"></label>
+<label>Observation<input id="findNote" required maxlength="4000" placeholder="What was found and where?"></label>
 <label><span id="linkKind">Source link</span><input id="findSource" required type="url" pattern="https://.+" placeholder="https://…"></label>
 <p>Proposals are unreviewed and saved in this browser.</p>
 <button type="submit">Propose feature</button><output></output>
@@ -255,9 +260,6 @@
 <button id="anyFeature" aria-pressed="true">Match any</button>
 <button id="allFeatures" aria-pressed="false">Match all</button>
 </div></div>
-<div class="facets"><select id="form" aria-label="Architecture"><option value="">All architecture</option><option value="*">Megaliths only</option></select>
-<select id="siteStatus" aria-label="Site status"><option value="both">All site records</option><option value="known">Documented only</option><option value="local">Personal sites</option><option value="debated">Debated only</option></select>
-</div>
 <div id="chosenFeatures"></div>
 <div id="glyphList"><p id="noGlyphs" hidden></p></div>
 <div class="featureFooter">
@@ -265,6 +267,34 @@
 <button id="viewAll">View all sites</button>
 <button id="doneFeatures"><span role="status" id="matchCount"></span> · Done</button>
 </div></dialog>
+<dialog id="sharing" aria-labelledby="shareTitle">
+<button class="close" aria-label="Close"><i data-icon="x"></i></button>
+<h2 id="shareTitle">Share this view</h2>
+<p id="shareHint"></p>
+<div><input id="viewLink" readonly aria-label="View link"><button id="copyView">Copy link</button></div>
+<output role="status" id="shareResult"></output>
+</dialog>
+<dialog id="workspace" aria-labelledby="workspaceTitle">
+<button class="close" aria-label="Close"><i data-icon="x"></i></button>
+<h2 id="workspaceTitle">Private workspace</h2>
+<p>Back up your sites, notes, sources, boards, bookmarks and video moments with stills. Original videos stay on your device.</p>
+<input id="passphrase" type="password" autocomplete="new-password" placeholder="Passphrase · 12+ characters" aria-label="Backup passphrase">
+<p>Keep the passphrase safe. It cannot be recovered. Restore only your own backups.</p>
+<div><button id="exportWorkspace">Save backup</button><button id="restoreWorkspace">Restore backup</button></div>
+<input hidden id="importWorkspace" type="file" accept=".paleo">
+<output role="status" id="backupResult"></output>
+</dialog>
+<dialog id="issues" aria-labelledby="issueTitle">
+<button class="close" aria-label="Close"><i data-icon="x"></i></button>
+<h2 id="issueTitle">Report an issue</h2>
+<p>Saved in this browser only. Nothing is sent to the team.</p>
+<form id="issueForm">
+<label for="issueText">What happened?</label>
+<textarea id="issueText" required maxlength="4000" rows="5" placeholder="What did you try, and what did you expect?"></textarea>
+<div><button id="saveIssue">Save report locally</button></div>
+<output role="status" id="issueResult"></output></form>
+<section id="reports"></section>
+</dialog>
 <dialog id="info"><button aria-label="Close" class="close"><i data-icon="x"></i></button>
 <small>PALEOSCOPE / FIELD GUIDE</small><h2>Reading the atlas</h2>
 <p>Choose Countries &amp; areas → Areas to explore across borders and research nearby sites. Doggerland includes a seabed survey. Click a country to focus it. Shift-click or use Countries to combine regions. Right-click the map or tap the globe × button to clear country selection. Fit selection brings the chosen areas back into view. Satellite imagery appears inside selected borders in country view.</p>
@@ -350,12 +380,14 @@
 <section id="claimShelf">
 <h3>Site claims</h3>
 <input id="claimSearch" type="search" aria-label="Search site claims" placeholder="Search claims and sources…">
+<select id="claimFilter" aria-label="Filter site claims" hidden></select>
 <div id="claimList"></div>
 </section>
 </dialog>
 <dialog id="boardSources" aria-labelledby="boardSourceTitle">
 <div class="top"><h2 id="boardSourceTitle"></h2><button class="close" aria-label="Close sources"><i data-icon="x"></i></button></div>
 <p id="sourceObservation"></p>
+<div id="claimEvidence"></div>
 <div id="boardSourceList"></div>
 <form id="appendForm"><label for="boardSourceURL">Add a source · This browser only</label>
 <div><input id="boardSourceURL" type="url" required maxlength="1600" placeholder="https://…"><button id="appendSource">Add</button></div>

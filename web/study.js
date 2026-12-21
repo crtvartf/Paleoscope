@@ -1,3 +1,4 @@
+import {published} from './catalogue.js'
 import {thumbnail as savedThumb,original,putStill,removeStill,localFrame,jpeg} from './stills.js'
 import {youtube,stamp,at,interval,momentText,moments,saveMoment} from './moments.js'
 import {names,glyph} from './glyphs.js'
@@ -35,6 +36,10 @@ function subtitles(text){
 }
 
 async function api(action,fields,signal){
+  if(published){
+    if(action==='open')return {external:true}
+    throw Error('Available in the local edition')
+  }
   const r=await fetch('/api/video',{method:'POST',signal,
     headers:{'Content-Type':'application/json','X-Paleoscope':'video'},
     body:JSON.stringify({action,...fields})})
@@ -664,7 +669,7 @@ export async function openStudy(site,item,sites,changed){
     el('captureHint').textContent=previous?'':'Still · '+stamp(first)+(url?' · Local file':info.external?' · Add a screenshot after saving':captureSource(first)?' · Local still':' · Fetch from YouTube')
     el('shotSite').value=previous?.site||site
     places()
-    el('shotPlace').value=previous?.place||''
+    el('shotPlace').value=previous?.place??item.place??''
     el('shotGlyph').value=previous?.symbol||''
     el('shotVisible').value=previous?.visible||''
     el('shotIdea').value=previous?.idea||''

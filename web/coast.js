@@ -252,6 +252,7 @@ export function coastlines(redraw){
     button.setAttribute('aria-label',caption.textContent)
     button.setAttribute('aria-controls','eventCard')
     button.append(caption)
+    button.dataset.bp=String(t)
     button.onclick=()=>show(t)
     strip.append(button)
     markers.push(button)

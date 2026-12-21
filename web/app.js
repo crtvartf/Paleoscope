@@ -1,16 +1,20 @@
+import {published,atlas} from './catalogue.js'
+import {setupSharing} from './sharing.js'
 import {setupImpacts} from './impacts.js'
 import {setupHistory} from './history.js'
-import {setupAI} from './ai.js'
 import {setupSites,editSite,cancelPlacement} from './sites.js'
-import {applyFinds,symbols,editFinds,compareSources} from "./finds.js"
+import {applyFinds,symbols,proposals,editFinds,compareSources} from "./finds.js"
 import {names,buildKey,glyph} from './glyphs.js'
 import {openLibrary,librarySites} from './library.js'
 import {match,chronology,evidenceText} from './dates.js'
-import {card,syncLayers,resetLayers} from './panels.js'
+import {card,gallery,syncLayers,resetLayers} from './panels.js'
 import {focusSite,explorePlaces,selectedCountries,countryName,select} from './region.js?v=2'
 import {init,update,move,setLabels,refresh} from './globe.js?v=2'
 const $=s=>document.querySelector(s)
 const icons={
+ share:'M9 10.5l6-4m-6 7 6 4M9 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M21 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M21 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
+ backup:'M3 4H21V9H3ZM5 9V20H19V9M10 13H14',
+ feedback:'M4 4H20V17H10L4 21ZM12 7V11M12 14V14.2',
  type:'M4 8V5h16v3M12 5v14m-4 0h8',
  group:'M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5M8 8h5v5H8zM13 11h3v5h-5v-3',
  link:'M8 16l8-8M8 10l-3 3a4.2 4.2 0 0 0 6 6l3-3M10 8l3-3a4.2 4.2 0 0 1 6 6l-3 3',
@@ -31,7 +35,6 @@ const icon=k=>'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" strok
 document.querySelectorAll('i').forEach(el=>el.innerHTML=icon(el.dataset.icon))
 const results=$('#results'),detail=$('#detail'),query=$('#query'),limit=$('#limitAge')
 let historyPanel,sites=[],filtered=[],tab='atlas',selected,age=0
-const form=$('#form'),status=$('#siteStatus')
 const saved=new Set(JSON.parse(localStorage.getItem('paleoscope.saved')||'[]'))
 const num=n=>n.toLocaleString('en-US')
 const fold=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('ı','i').replaceAll('turkiye','turkey').replace(/\s+tepe\b/g,'tepe')
@@ -41,11 +44,11 @@ let nearby,matchAny=true
 const chosen=new Set()
 function switchTab(next,group){
   if(innerWidth<=950&&(next!=='atlas'||group))historyPanel?.close()
-  if(innerWidth<=740&&next!=='atlas')collapse(false)
+  if(innerWidth<=740&&next!=='atlas')closePanels()
   nearby=group
   tab=next;selected=null;detail.hidden=true
   if(tab==='atlas'&&!group){query.value=''}
-  document.querySelectorAll('nav [data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab))
+  document.querySelectorAll('nav [data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===(tab==='search'?'atlas':tab)))
   render()
 }
 function matchLabel(s){
@@ -53,58 +56,108 @@ function matchLabel(s){
   return (m.proposed&&m.phase.subject!==s.name?m.phase.subject+' · ':'')+m.display+(m.phase.old==null?'':' BP')+(m.label?' · '+m.label:'')
 }
 $('#dating .close').onclick=()=>$('#dating').close()
+function hideTip(){detail.querySelector(':popover-open')?.hidePopover()}
+detail.addEventListener('scroll',hideTip,true)
+window.addEventListener('resize',hideTip)
 function mountFinds(s,p){
   const target=p||s
   const host=$('.siteGlyphs')
   host.innerHTML=symbols(target)+`<button id="addFind" aria-label="Add or manage features" aria-haspopup="dialog">${icon('plus')}</button>`
-  // A dialog restores focus to its opener. Wait for a new interaction before showing its tip.
-  markMatches()
-  host.onpointermove=event=>{
-    if(event.movementX||event.movementY)event.target.closest('button')?.classList.remove('dismissed')
-  }
-  host.onfocusout=event=>{
-    if(!$('#finds').open)event.target.classList.remove('dismissed')
+  for(const button of host.querySelectorAll('[data-find]')){
+    const tip=button.querySelector('[role=tooltip]')
+    function show(){
+      if(button.classList.contains('dismissed')||tip.matches(':popover-open'))return
+      host.querySelector(':popover-open')?.hidePopover()
+      tip.showPopover()
+      const box=button.getBoundingClientRect()
+      tip.style.left=Math.max(6,Math.min(innerWidth-tip.offsetWidth-6,box.left+(box.width-tip.offsetWidth)/2))+'px'
+      tip.style.top=(box.top>tip.offsetHeight+8?box.top-tip.offsetHeight-6:box.bottom+6)+'px'
+    }
+    button.onpointerenter=e=>{if(e.pointerType!=='touch')show()}
+    button.onfocus=()=>{if(button.matches(':focus-visible'))show()}
+    button.onpointerleave=button.onblur=()=>{
+      tip.hidePopover()
+      if(!$('#finds').open)button.classList.remove('dismissed')
+    }
+    button.onpointermove=e=>{
+      if(e.pointerType!=='touch'&&(e.movementX||e.movementY)){
+        button.classList.remove('dismissed')
+        show()
+      }
+    }
   }
   host.onclick=event=>{
     const button=event.target.closest('button')
     if(!button)return
-    editFinds(target,updateFinds,button.dataset.find)
+    button.querySelector(':popover-open')?.hidePopover()
     button.classList.add('dismissed')
+    editFinds(target,updateFinds,button.dataset.find,s)
   }
   function updateFinds(){
     if(p)applyFinds(s)
     for(const key of chosen)if(!sites.some(site=>site.filterTags.has(key)))chosen.delete(key)
     render()
-    if(selected===s)mountFinds(s,p)
+    if(selected!==s)return
+    if(p)placeCard(s,p)
+    else mountFinds(s,p)
   }
 }
 function markMatches(){
   for(const button of detail.querySelectorAll('[data-find]'))button.classList.toggle('matching',chosen.has(button.dataset.find))
 }
 function placeCard(s,p){
-  if(innerWidth<=740)collapse(false)
+  if(innerWidth<=740)closePanels()
   selected=s;results.hidden=true;detail.hidden=false
   detail.innerHTML=`<div class="top"><button id="parentSite">← ${s.name}</button>${close}</div>
-    <h2>${p.name}</h2><div class="siteGlyphs"></div>
-    <p>${p.summary}</p><a href="${p.source}" target="_blank" rel="noopener">Monument source ↗</a>
+    <h2>${escapeText(p.name)}</h2><div class="siteGlyphs"></div>
+    <div id="photoStrip"></div><p>${escapeText(p.summary)}</p>
+    <div id="placeParts"></div>
     <button id="explorePlaces">All places in ${s.name} ${icon('layers')}</button>
     <button id="openLibrary">${icon('layers')} Sources & media ${icon('chevron')}</button>`
-  $('#openLibrary').onclick=()=>openLibrary(s.name)
+  const records=[{kind:'References',label:p.name,url:p.source,parentSite:s.name},...p.media||[]]
+  for(const part of p.parts||[]){
+    const row=document.createElement('details')
+    const title=document.createElement('summary')
+    title.textContent=part.name
+    const text=document.createElement('p')
+    text.textContent=part.note
+    row.append(title,text)
+    $('#placeParts').append(row)
+    records.push({parentSite:s.name,place:p.name,kind:part.url.startsWith('https://www.youtube.com/')?'Videos':'Features',label:part.name+' · '+part.note,url:part.url})
+  }
+  for(const entry of [...p.support||[],...proposals(p)]){
+    records.push({kind:'Features',label:entry.note,url:entry.url,credit:entry.status==='approved'?'Reviewed':'Unreviewed'})
+  }
+  const subjects=[p.name,...({'Great Pyramid of Khufu':['Great Pyramid · Khufu'],'Great Sphinx':['Dream Stela','Sphinx core body']}[p.name]||[])]
+  for(const phase of s.phases.filter(x=>subjects.some(name=>x.subject.startsWith(name)))){
+    if(phase.response)records.push({kind:'Chronology',label:phase.counter,url:phase.response})
+    records.push({kind:'Chronology',label:phase.subject+' · '+phase.evidence,url:phase.source})
+  }
+  const images=records.filter(r=>r.kind==='Images')
+  gallery(p.name,images,images.length,records)
+  if(images.length&&!$('#photoStrip').children.length){
+    const button=document.createElement('button')
+    button.textContent='View '+images.length+' photographs in the excavation report ↗'
+    button.onclick=()=>openLibrary(p.name,'Images','',null,records)
+    $('#photoStrip').after(button)
+  }
+  $('#openLibrary').onclick=()=>openLibrary(p.name,'References','',null,records)
   mountFinds(s,p)
   $('#parentSite').onclick=()=>site(s,false)
   $('#detail .close').onclick=()=>{detail.hidden=true;selected=null;showMap()}
-  $('#explorePlaces').onclick=()=>explore(s)
+  $('#explorePlaces').onclick=()=>{site(s,false);$('#siteTab1').click()}
   detail.scrollTop=0
 }
 function explore(s){
-  collapse(false)
+  closePanels()
   explorePlaces(s)
   switchTab('atlas')
 }
 function site(s,focus=true){
-  if(innerWidth<=740)collapse(false)
+  const mapped=s.places?.filter(p=>!p.unmapped).length
+  if(innerWidth<=740)closePanels()
   selected=s;results.hidden=true;detail.hidden=false
-  detail.innerHTML=`<div class="top siteHeading"><h2>${escapeText(s.name)}</h2><button class="save"></button>${close}</div>
+  detail.innerHTML=`<div class="top siteHeading"><h2>${escapeText(s.name)}</h2>${s.local?'':'<button id="share" title="Share site" aria-label="Share site">'+icon('share')+'</button>'}<button class="save"></button>${close}</div>
     <div class="siteMeta"><span>${escapeText(s.country)}${s.form?' · '+s.form:''}</span>
       <button id="match" class="meta" aria-haspopup="dialog" title="Dating evidence"></button></div>
     ${s.debated?'<small class="debated">Debated claim</small>':''}
@@ -115,12 +168,11 @@ function site(s,focus=true){
       <section id="sitePane0" role="tabpanel" aria-labelledby="siteTab0">
         <div class="siteGlyphs"></div><div id="photoStrip"></div>
         <p>${escapeText(s.summary)}</p>
-        ${s.local?'<div class="top"><small>Personal site</small><button id="editSite">Edit site</button></div>':
-          `<div class="editorial"><small>Field perspective · Editorial</small><p class="note">${escapeText(s.note)}</p></div>`}
+        ${s.local?'<div class="top"><small>Personal site</small><button id="editSite">Edit site</button></div>':''}
       </section>
       <section id="sitePane1" role="tabpanel" aria-labelledby="siteTab1" hidden>
         <div id="monuments"></div>
-        ${s.places?`<button id="explorePlaces">${icon('globe')} Show all ${s.places.length} on map ${icon('chevron')}</button>`:''}
+        ${mapped?`<button id="explorePlaces">${icon('globe')} Show ${mapped} places on map ${icon('chevron')}</button>`:''}
       </section>
       <section id="sitePane2" role="tabpanel" aria-labelledby="siteTab2" hidden>
         <div id="artifacts"></div><div id="findRecords"></div>
@@ -134,7 +186,7 @@ function site(s,focus=true){
     </div>
     <div class="siteActions"><button id="openHistory">${icon('clock')} Chronology</button><button id="openBoard" aria-haspopup="dialog">${icon('layers')} Claims board</button></div>
     <button id="openLibrary" aria-haspopup="dialog">${icon('layers')} Sources & media ${icon('chevron')}</button>`
-  if(s.places)$('#explorePlaces').onclick=()=>explore(s)
+  if(mapped)$('#explorePlaces').onclick=()=>explore(s)
   if(s.local)$('#editSite').onclick=()=>editSite(s)
   $('#openLibrary').onclick=()=>openLibrary(s.name,'References','',s.local?s.source:null)
   $('#openHistory').onclick=()=>historyPanel.open(s)
@@ -143,7 +195,7 @@ function site(s,focus=true){
     button.disabled=true
     try{
       const {openBoard}=await import('./board.js')
-      if(selected===s&&button.isConnected)openBoard(s)
+      if(selected===s&&button.isConnected)openBoard(s,item=>editFinds(s,()=>{render();if(selected===s)site(s,false)},item.symbol,s,item))
     }catch(error){button.textContent='Retry claims board';console.error(error)}
     finally{button.disabled=false}
   }
@@ -196,15 +248,12 @@ function showMap(){
 function render(){
   syncLayers()
   markMatches()
-  const restricted=chosen.size||form.value||status.value!=='both'
-  $('#allSites').hidden=!(restricted||selectedCountries.size||limit.checked||query.value||tab==='saved')
+  $('#allSites').hidden=!(chosen.size||selectedCountries.size||limit.checked||query.value||tab==='saved')
   const term=fold(query.value.trim())
   age=limit.checked?Number($('#sea').value):0
   const eligible=sites.filter(s=>{
     s.match=match(s,age,!limit.checked)
     return s.match&&(!selectedCountries.size||selectedCountries.has(countryName(s.country)))&&
-      (status.value==='both'||status.value===(s.local?'local':s.debated?'debated':'known'))&&
-      (!form.value||(form.value==='*'?!!s.form:s.form===form.value))&&
       (tab!=='saved'||saved.has(s.name))&&
       (term&&videoMatches.has(s.name)||fold([s.name,s.country,s.finds,s.findText,s.summary,s.form,s.form?"megaliths megalithic":"",evidenceText(s)].join(' ')).includes(term))
   })
@@ -218,7 +267,7 @@ function render(){
   if(results.hidden)return
   const rows=nearby?filtered.filter(s=>nearby.includes(s)):filtered
   const outside=rows.filter(s=>s.match.outside).length
-  results.innerHTML=`<div class="top"><h2>${nearby?'Nearby sites':tab==='saved'?'Saved':'Site index'} · ${rows.length}</h2>${close}</div>
+  results.innerHTML=`<div class="top"><h2>${nearby?'Nearby sites':tab==='saved'?'Saved':'Search results'} · ${rows.length}</h2>${close}</div>
   ${outside?'<small>'+outside+' outside the age filter or undated</small>':''}
   ${rows.map(s=>`<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="${s.debated?'diamond':'dot'}"></b><span>${escapeText(s.name)}<em>${escapeText(s.country)} · ${escapeText(s.form||s.finds.split(', ')[0])}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`).join('')||
   '<p>'+(tab==='saved'&&!saved.size?'Open a site and choose Save to keep it here.':'No matches. Check search, age and map layers.')+'</p>'}`
@@ -231,27 +280,24 @@ function render(){
     el.onclick=()=>site(s)
   })
 }
-function collapse(open){
-  $('#options').hidden=!open;$('#fold').setAttribute('aria-expanded',open)
+function closePanels(){
+  for(const panel of document.querySelectorAll('#options details[name=panel]'))panel.open=false
 }
-$('#fold').onclick=()=>collapse($('#options').hidden)
-if(innerWidth<=740)collapse(false)
-matchMedia('(max-width:740px)').onchange=e=>collapse(!e.matches)
 document.querySelectorAll('nav [data-tab]').forEach(b=>b.onclick=()=>{query.value='';switchTab(b.dataset.tab)})
 const guide=$('#guide')
 const glyphQuery=$('#glyphQuery')
 function updateFeatures(keys){
   $('#featureTotal').textContent=keys.length===1?names[keys[0]]:keys.length+' selected'
   $('#featurePicker').title=keys.length?(matchAny?'Any of ':'All of ')+keys.map(k=>names[k]).join(', '):'Filter by feature'
-  $('#clearGlyph').hidden=!keys.length&&!form.value&&status.value==='both'
+  $('#clearGlyph').hidden=!keys.length
   $('#clearGlyph').textContent='Clear ×'
-  if(!keys.length)$('#featureTotal').textContent=form.value||status.value!=='both'?'Filtered':'All'
+  if(!keys.length)$('#featureTotal').textContent='All'
   if(!guide.open)return
   const count=filtered.length
   $('#showEvidence').hidden=!keys.length||!count
   $('#showEvidence').onclick=()=>compareSources(filtered,chosen)
   $('#matchCount').textContent=count+(count===1?' site':' sites')
-  $('#clearFeatures').disabled=!keys.length&&!form.value&&status.value==='both'
+  $('#clearFeatures').disabled=!keys.length
   $('#allFeatures').setAttribute('aria-pressed',String(!matchAny))
   $('#anyFeature').setAttribute('aria-pressed',String(matchAny))
   $('#chosenFeatures').innerHTML=keys.map(k=>`<button data-remove="${k}" aria-label="Remove ${names[k]}">${glyph(k)}${names[k]} ×</button>`).join('')
@@ -278,7 +324,6 @@ function searchGlyphs(){
   noGlyphs.textContent='No matching glyphs. Try a different name.'
 }
 glyphQuery.oninput=searchGlyphs
-form.onchange=status.onchange=render
 $('#featurePicker').onclick=()=>{
   glyphQuery.value=''
   guide.showModal()
@@ -286,7 +331,7 @@ $('#featurePicker').onclick=()=>{
   $('#glyphList').scrollTop=0
 }
 $('#guide .close').onclick=$('#doneFeatures').onclick=()=>guide.close()
-guide.onclose=()=>{if(innerWidth<=740)collapse(false)}
+guide.onclose=()=>{if(innerWidth<=740)closePanels()}
 $('#glyphList').onclick=e=>{
   const k=e.target.closest('[data-glyph]')?.dataset.glyph
   if(!k)return
@@ -301,11 +346,10 @@ $('#chosenFeatures').onclick=e=>{
 $('#allFeatures').onclick=()=>{matchAny=false;render()}
 $('#anyFeature').onclick=()=>{matchAny=true;render()}
 $('#clearGlyph').onclick=$('#clearFeatures').onclick=()=>{
-  chosen.clear();matchAny=true;glyphQuery.value='';form.value='';status.value='both';render()
+  chosen.clear();matchAny=true;glyphQuery.value='';render()
 }
 $('#viewAll').onclick=$('#allSites').onclick=()=>{
   chosen.clear();matchAny=true
-  form.value='';status.value='both'
   limit.checked=false
   historyPanel.reset()
   guide.close()
@@ -313,7 +357,7 @@ $('#viewAll').onclick=$('#allSites').onclick=()=>{
   switchTab('atlas')
 }
 $('#brand').onclick=()=>{
-  if(innerWidth<=740)collapse(false)
+  if(innerWidth<=740)closePanels()
   $('#countrySearch').value=''
   $('#countrySearch').dispatchEvent(new Event('input'))
   $('#allSites').click()
@@ -344,9 +388,9 @@ let videoMatches=new Set(),videoTimer
 query.oninput=()=>{
   videoMatches.clear()
   clearTimeout(videoTimer)
-  switchTab(query.value?'index':'atlas')
+  switchTab(query.value.trim()?'search':'atlas')
   const q=query.value.trim()
-  if(q)videoTimer=setTimeout(async()=>{
+  if(q&&!published)videoTimer=setTimeout(async()=>{
     try{
       const response=await fetch('/api/video-search?'+new URLSearchParams({q}))
       const matches=await response.json()
@@ -363,26 +407,43 @@ window.onkeydown=e=>{
   if(e.key==='/'&&document.activeElement!==query){e.preventDefault();query.focus()}
 }
 try{
-  const [data]=await Promise.all([fetch('/api/atlas').then(r=>r.json()),init()])
+  const [data]=await Promise.all([atlas(),init()])
   sites=data.sites
+  const areas=sites.filter(s=>s.areaOnly)
+  if(areas.length){
+    const picker=$('#areaSelect'),button=document.createElement('button')
+    for(const s of areas){
+      const option=[...picker.options].find(o=>o.textContent===s.name)||new Option(s.name,s.name.toLowerCase())
+      option.dataset.record=s.name
+      if(!option.parentNode)picker.add(option)
+    }
+    button.id='areaRecord'
+    button.textContent='View evidence'
+    button.onclick=()=>{
+      const record=areas.find(s=>s.name===picker.selectedOptions[0].dataset.record)
+      if(!record)return
+      if(!record.match){limit.checked=false;render()}
+      if(record.match)site(record,false)
+    }
+    $('#areaActions').append(button)
+  }
   librarySites(sites)
   setupImpacts(()=>sites,move,refresh)
-  historyPanel=setupHistory(sites,fold,collapse,()=>selected)
-  setupAI(sites,()=>selected)
+  historyPanel=setupHistory(sites,fold,closePanels,()=>selected)
+  if(!published)(await import('./ai.js')).setupAI(sites.filter(s=>!s.researchOnly),()=>selected?.researchOnly?null:selected)
   setupSites(sites,fold,s=>{
     historyPanel.reset()
     if(s)applyFinds(s)
     $('#markers').checked=true
     if(s&&selectedCountries.size&&!selectedCountries.has(countryName(s.country)))select('')
-    chosen.clear();matchAny=true;form.value='';status.value='both';limit.checked=false
+    chosen.clear();matchAny=true;limit.checked=false
     switchTab('atlas')
     if(s)site(s)
   })
   for(const s of sites)applyFinds(s)
   buildKey()
-  for(const name of [...new Set(sites.map(s=>s.form).filter(Boolean))].sort()){
-    form.add(new Option(name,name))
-  }
   $('#back').disabled=$('#fitSelection').disabled=true
   render();$('#loading').hidden=true
 }catch(error){$('#loading').textContent='Unable to load the atlas. Reload to try again.';console.error(error)}
+
+if(historyPanel)setupSharing({sites,site,selected:()=>selected,historyPanel,chosen,render,any:()=>matchAny})

@@ -1,6 +1,6 @@
 # Paleoscope
 
-Explore megalithic and prehistoric sites on a globe that follows the last 24,000 years of changing coastlines and ice cover. The catalogue contains **200 sites** and **977 radiocarbon measurements**. Each site connects observations with their sources, competing dates and places you can explore in detail.
+Explore megalithic and prehistoric sites on a globe that follows the last 24,000 years of changing coastlines and ice cover. The public catalogue contains **200 sites** and **977 radiocarbon measurements**. Each site connects observations with their sources, competing dates and places you can explore in detail.
 
 ![Paleoscope at 21,000 years before present, showing northern European ice cover, exposed continental shelves and Mediterranean sites](docs/screenshots/ice-age.png)
 
@@ -30,7 +30,7 @@ Satellite imagery, close-up elevation tiles and some photo previews use external
 
 **Study a video.** Open **Hawara → Sources & media → Videos → Study video**, or paste a YouTube link into **+ Add source**. Online study requires public, embeddable footage. For other sources use a permitted local video or supply your own screenshot. Search the transcript, mark a moment with **M** or a shot with **I** and **O**, then save observations to [My moments](docs/research.md#video-study). Your stills appear in teal alongside the gold catalogue stills. Revisit the footage from the site's claims board.
 
-**Compare site histories.** Open Yumuktepe and choose [Chronology](docs/atlas.md#comparing-ages). Search for another site to compare its dates with the two recorded phases at Yumuktepe. Bars show periods and diamonds show single estimates. Open the [Claims board](docs/atlas.md#claims-board) to arrange glyphs, attach sources, write notes and connect competing interpretations in this browser.
+**Compare site histories.** Open Yumuktepe and choose [Chronology](docs/atlas.md#comparing-ages). Search for another site to compare its dates with the two recorded phases at Yumuktepe. Bars show periods and diamonds show single estimates. Use **−** and **+** to adjust the time span, drag the scale to pan and choose **Fit** to frame the compared sites. Open the [Claims board](docs/atlas.md#claims-board) to drag claims onto the canvas, attach sources, write notes and connect competing interpretations. Keyboard users can focus a claim and press Enter. Open **Sources** to check its status and original passage.
 
 **Search by observation.** Open **Features** and select several glyphs. Try **Notable chemicals** and **Human remains**. Switch from **Match any** to **Match all** to narrow the results, then open **Sources** to compare citations.
 
@@ -40,9 +40,11 @@ Satellite imagery, close-up elevation tiles and some photo previews use external
 
 **Explore Türkiye.** Search for `Turkey` or `Türkiye` to see 48 sites, including the [20 researched additions](docs/turkiye-research.md#site-by-site-review). Select a glyph to read the cited observation.
 
-**Delegate research.** Open **AI** for a selected site or a map area. Preview sources before starting paid research. Set `VENICE_API_KEY` and `OPENROUTER_API_KEY` in a private `.env` in this directory. DeepSeek on Venice proposes observations and testable hypotheses. Gemini Decision 2 on OpenRouter checks the site and evidence before human review. The [research guide](docs/research.md) covers free previews, passage-level review, credits and short video analysis.
+**Review site research.** Select a site and open **Claims board**. The local edition includes drafts with sources and a **Needs review** filter. To start research, open **Countries & areas → Areas → Research near map centre** and choose a site or area. Preview sources before starting paid research. Set `VENICE_API_KEY` and `OPENROUTER_API_KEY` in a private `.env` in this directory. DeepSeek on Venice proposes observations and testable hypotheses. Gemini Decision 2 on OpenRouter checks the site and evidence before human review. The [research guide](docs/research.md) covers free previews, passage-level review, credits and short video analysis.
 
 **Correct a video moment.** In Video study, open Moments and choose **Replace screenshot** to supply a new image while keeping the note and time. A matching local video gives the most precise capture. Online frames can be approximate.
+
+**Enrich the local atlas.** The [private shortlist worker](docs/research.md#private-shortlist-worker) uses Venice for 16 sites and areas. It checks excerpts and assembles local records for the map, chronology, feature glyphs, monuments and photo galleries. These records are provisional. A fresh checkout contains the public catalogue and the worker code. Research packets and private annotations stay on the original device.
 
 ## Guides
 
@@ -74,3 +76,11 @@ The maps use Natural Earth, NOAA ETOPO1, PaleoMIST and the Spratt–Lisiecki sea
 The Giza screenshot shows clipped [EOxCloudless imagery](https://cloudless.eox.at/) by EOX IT Services GmbH with modified Copernicus Sentinel data from 2016 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The cropped gallery previews show [the pyramids by KennyOMG](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and public-domain photographs by [Auguste Léon](https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg) and [Maison Bonfils](https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg). Font licenses are included in [web/assets](web/assets/).
 
 [Business strategy and creator outreach discussion](docs/business-strategy.md) · Planning notes and proposed experiments.
+
+## Share and transfer research
+
+Open a catalogue site and use the share icon beside its bookmark to copy a view with the current camera, date, layers, filters, selected catalogue site and chronology comparisons. Anyone with the link can see the included map position. Sharing is unavailable for personal sites. Shared links exclude search text, notes, boards and files. A loopback link requires a running local preview. To reopen a research-only site, the recipient also needs that record in their local catalogue. The link carries its name and map position, without its research files.
+
+Open **Private workspace** in the top right and choose **Save backup** to download an encrypted `.paleo` file. Keep its passphrase separately. To move browsers, close other Paleoscope tabs, back up the destination first and choose **Restore backup**. Restoration replaces this browser's Paleoscope workspace, including saved stills. Only restore trusted files you created. Original videos, the server database, API keys and queued research remain separate. See [static beta publishing](HOSTING.md#static-beta-candidate).
+
+Use **Report an issue** in the top right to save feedback locally. Only the text and creation time go into the browser’s `paleoscope.feedback` IndexedDB database. The dialog shows the latest 20 entries. No feedback is sent or included in workspace backups. Clearing site data removes these reports.

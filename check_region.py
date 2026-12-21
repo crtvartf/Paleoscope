@@ -68,7 +68,7 @@ def check(page):
     page.mouse.wheel(0,-120)
     page.wait_for_timeout(300)
     assert not page.is_visible('#sample')
-    pin=page.locator('.pin[aria-label=Giza]:visible')
+    pin=page.locator('.pin[aria-label=Giza]:visible,.cluster[title*="Giza"]:visible')
     pin.hover(timeout=3000)
     def span():
         return page.evaluate("""async()=>{
@@ -90,7 +90,6 @@ def check(page):
     assert not page.is_visible('#region')
     page.set_viewport_size(dict(width=390,height=820))
     page.reload()
-    page.click('#fold')
     page.click('#countries summary')
     page.get_by_label('Malta',exact=True).check()
     page.wait_for_selector('#region')

@@ -15,7 +15,6 @@ with sync_playwright() as pw:
       r.focusSite({country:'Türkiye',lat:37.15,lon:39.08})
       r.magnify(220/6400)
     }""")
-    page.click('#fold')
     page.wait_for_timeout(400)
     names=['Sayburç','Göbekli Tepe','Karahan Tepe','Sefer Tepe']
     boxes=[]

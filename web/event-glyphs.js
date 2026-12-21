@@ -21,7 +21,7 @@ const designs={
     ['Cooling','M5 14V5a3 3 0 0 1 6 0v9a4.5 4.5 0 1 1-6 0ZM8 12v6M18 5v11m-3-3 3 3 3-3']
   ],
   wave:[
-    ['Breaker','M2 17c5-1 5-11 13-11 4 0 6 3 6 6-2-2-5-2-6 0-2 3 2 6 7 5M2 20q3 2 5 0t5 0 5 0 5 0'],
+    ['Breaker','M2 17C7 16 7 2 15 2c4 0 6 4 6 8-2-3-5-3-6 0-2 4 2 8 7 7M2 21q3 2 5 0t5 0 5 0 5 0'],
     ['Surge','M2 18c6 0 7-14 15-14 4 0 5 3 5 3-4-1-7 0-7 4 0 3 3 6 7 7H2ZM8 18q4-3 4-7'],
     ['Wave train','M2 8q5 0 6-5 2 6 7 5 3 0 4-3l3 3M2 14q5 0 6-5 2 6 7 5 3 0 4-3l3 3M2 20q5 0 6-5 2 6 7 5 3 0 4-3l3 3']
   ],
@@ -93,7 +93,7 @@ export function eventPicker(events,markers){
     if(location.hash==='#event-glyphs')history.replaceState(null,'',location.pathname+location.search)
   }
   apply()
-  if(!['localhost','127.0.0.1','[::1]'].includes(location.hostname))return
+  if(document.documentElement.hasAttribute('data-public')||!['localhost','127.0.0.1','[::1]'].includes(location.hostname))return
   const route=()=>{if(location.hash==='#event-glyphs')open()}
   window.addEventListener('hashchange',route)
   route()

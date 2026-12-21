@@ -1,3 +1,4 @@
+import {advice} from './claims.js'
 import {mapCenter,coords,surveyArea} from './globe.js?v=2'
 import {draftLead} from './sites.js'
 import {citation} from './notebook.js'
@@ -86,13 +87,27 @@ function setup(){
   el('aiPrevious').hidden=!last?.items
   choose(area)
 }
+function label(f){
+  const prefix={interpretation:'Source interpretation · ',hypothesis:'Hypothesis · '}[f.category]||''
+  return prefix+f.claim
+}
 function card(section,item){
   const box=append(section,'article')
   append(box,'strong',item.site)
   append(box,'div',item.status,'aiStatus')
   for(const f of item.findings){
-    const p=append(box,'p',(f.category==='hypothesis'?'Hypothesis · ':'')+f.claim)
+    const p=append(box,'p',label(f))
     append(p,'sup',' ['+(f.source+1)+']')
+  }
+  if(item.flagged?.length){
+    const group=append(box,'details','','coverageRows')
+    append(group,'summary','Needs review · '+item.flagged.length)
+    for(const f of item.flagged){
+      append(group,'small',advice[f.screen]+' · Claim '+f.id+' ['+(f.source+1)+']')
+      append(group,'p',label(f))
+      if(f.context)append(group,'p',f.context,'aiHint')
+      append(group,'blockquote',f.quote)
+    }
   }
   item.sources.forEach((s,i)=>{
     const href=citation(s.url)
@@ -136,7 +151,6 @@ function show(data){
   el('aiRun').hidden=!ready
   el('aiReset').hidden=busy(phase)
   el('aiCancel').hidden=!busy(phase)||phase==='stopping'
-  el('openAI').classList.toggle('working',busy(phase))
   el('aiError').textContent=data.warning||''
   if(busy(phase))poll=setTimeout(()=>act('status'),1000)
 }
@@ -155,7 +169,6 @@ async function act(action,options={}){
 export function setupAI(sites,selected){
   const catalogue=sites.filter(s=>!s.local)
   for(const s of catalogue)el('aiSite').add(new Option(s.name+' · '+s.country,s.name))
-  el('openAI').onclick=()=>open()
   document.addEventListener('researcharea',event=>open(event.detail))
   async function open(origin){
     const s=selected()
@@ -166,7 +179,6 @@ export function setupAI(sites,selected){
     else el('aiSite').value=nearest(catalogue,centre).name
     area=!!origin
     desk.showModal()
-    el('openAI').classList.add('active')
     setup()
     const seq=version
     try{
@@ -181,7 +193,6 @@ export function setupAI(sites,selected){
   desk.onclose=()=>{
     ++version
     surveyArea(null)
-    el('openAI').classList.remove('active')
   }
   el('aiSingle').onclick=()=>choose(false)
   el('aiArea').onclick=()=>choose(true)
