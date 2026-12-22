@@ -30,9 +30,9 @@ From the checkout, using Python 3.12 for this optional build, replace the archiv
 work=$(mktemp -d)
 python3 -m venv "$work/env"
 "$work/env/bin/python" -m pip install --no-cache-dir pyshp==3.2.0 pyproj==3.8.0 shapely==2.2.0
-"$work/env/bin/python" doggerland.py /path/to/archives "$work/doggerland.json"
+"$work/env/bin/python" tools/doggerland.py /path/to/archives "$work/doggerland.json"
 cmp "$work/doggerland.json" data/doggerland.json
-python3 -m unittest test_doggerland
+python3 -m unittest tests.test_doggerland
 ```
 
 The packaged GeoJSON takes 205,371 bytes. No GIS tools or source archives are needed to run the atlas. Remove the temporary build directory and ZIPs after verification.

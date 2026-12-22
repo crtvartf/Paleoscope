@@ -4,7 +4,7 @@ Paleoscope is a single-user local preview. Keep it on loopback. It has no accoun
 
 ## Local data
 
-- Store `OPENROUTER_API_KEY` and `VENICE_API_KEY` in the process environment or the Git-ignored `.env` beside `research.py`. Keep the file owner-only and outside `web/`. The CLI and local research worker read this file on demand. The browser never receives keys. Shell variables take precedence.
+- Store `OPENROUTER_API_KEY` and `VENICE_API_KEY` in the process environment or the Git-ignored `.env` in the checkout root. Keep the file owner-only and outside `web/`. The CLI and local research worker read this file on demand. The browser never receives keys. Shell variables take precedence.
 - The private atlas SQLite database includes downloaded passages, pending claims and review decisions. Store backups outside the checkout. Browser storage holds personal sites, notes, links, personal hypotheses, proposals and bookmarks.
 - Video moments and their excerpts stay in browser storage. Personal screenshots and thumbnails use IndexedDB. Clearing site data removes them. The preview keeps downloaded caption tracks under `local/captions/`. Local video files and imported subtitle tracks are read in the browser. Closing the workspace releases the file references.
 - The preview serves files under `web/`, including local media. Entries from `data/private.psv` are visible in the local library. A Git ignore rule only affects version control. Keep sensitive documents and signed URLs out of both locations.

@@ -319,7 +319,8 @@ export function move(a=36,b=23,q=1){
   cancelAnimationFrame(animation)
   const from=[focus,lon,zoom],start=performance.now()
   function tick(now){
-    const t=Math.min(1,(now-start)/650),f=t*t*(3-2*t)
+    // A frame stamp can predate start after a long handler; negative t would extrapolate past the ease.
+    const t=clamp((now-start)/650,0,1),f=t*t*(3-2*t)
     focus=from[0]+(a-from[0])*f;lon=norm(from[1]+norm(b-from[1])*f);zoom=from[2]+(q-from[2])*f
     refresh()
     if(t<1)animation=requestAnimationFrame(tick)

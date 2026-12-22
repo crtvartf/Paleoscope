@@ -37,6 +37,13 @@ export function catalogueClaims(site){
     if(p.evidence)entries.push({name:p.subject,label:category+' · '+p.subject,text:p.evidence,url:p.source||'',symbol:'clock'})
     if(p.counter)entries.push({name:p.subject,label:'Counterpoint · '+p.subject,text:p.counter,url:p.response||'',symbol:'clock'})
   }
+  if(!published)for(const item of site.research||[]){
+    if(!item.note||!item.url)continue
+    const symbol=Object.hasOwn(names,item.glyph)?item.glyph:'claim'
+    const source=item.sourceClass==='independent'?'Independent voice':'Curated source'
+    entries.push({name:names[symbol]||'Research claim',label:'Unreviewed research · '+source,
+      text:item.note,url:item.url,symbol,research:true})
+  }
   return entries
 }
 
