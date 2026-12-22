@@ -4,7 +4,7 @@
 
 ## Local credentials
 
-Run commands from the Paleoscope checkout. Open the private `.env` beside `research.py` in a text editor. If setting up a new clone, create that file with owner-only permissions (`umask 077` before creating it, or `chmod 600 .env` on Unix). Fill in the two lines below. Never paste keys into a site, source, prompt or issue.
+Run commands from the Paleoscope checkout. Open the private `.env` in the checkout root in a text editor. If setting up a new clone, create that file with owner-only permissions (`umask 077` before creating it, or `chmod 600 .env` on Unix). Fill in the two lines below. Never paste keys into a site, source, prompt or issue.
 
 ```dotenv
 VENICE_API_KEY=
@@ -15,7 +15,7 @@ The default pipeline needs both keys. [Venice](https://docs.venice.ai/guides/get
 
 ## Research on the map
 
-Open **Countries & areas → Areas → Research near map centre**. Choose **One site** for the catalogue picker or **Map area** to pick a centre and radius. Catalogue records and approximate leads appear separately. Choose up to five places. Area lookup is local. For a fresh installation, build the optional lead index from a local p3k14c CSV or regional subset with `python3 lead_index.py path/to/samples.csv`. The index groups named locations with samples at least 4,000 uncalibrated radiocarbon years old. Verify aliases, coordinates and sample context before creating a site.
+Open **Countries & areas → Areas → Research near map centre**. Choose **One site** for the catalogue picker or **Map area** to pick a centre and radius. Catalogue records and approximate leads appear separately. Choose up to five places. Area lookup is local. For a fresh installation, build the optional lead index from a local p3k14c CSV or regional subset with `python3 -m paleoscope.lead_index path/to/samples.csv`. The index groups named locations with samples at least 4,000 uncalibrated radiocarbon years old. Verify aliases, coordinates and sample context before creating a site.
 
 **Preview sources** searches OpenAlex by name and ranks abstracts for the chosen topic. **Run research** uses at most three previewed sources per place and two model requests per source. Up to three places run concurrently. Completed checks are reused. The worker can stop early when findings cover the chosen topic. Cancellation allows in-flight requests to finish.
 
@@ -26,15 +26,15 @@ The shortlist and flagged drafts are both available for review. Review catalogue
 Start with a catalogue site. Personal sites and notebook entries stay in the browser and are outside the CLI queue. By default, search sends the query and search parameters to [Europe PMC](https://www.ebi.ac.uk/europepmc/webservices/rest/). It requests three records by default, up to ten. Records without abstracts are skipped. Inspect the results for incidental mentions.
 
 ```sh
-python3 research.py search "Göbekli Tepe" --query '"Gobekli Tepe" AND skull' --limit 2
-python3 research.py list
-python3 research.py show 2
+python3 -m paleoscope.research search "Göbekli Tepe" --query '"Gobekli Tepe" AND skull' --limit 2
+python3 -m paleoscope.research list
+python3 -m paleoscope.research show 2
 ```
 
 For archaeological material, try [OpenAlex](https://openalex.org/) with a geographic or period qualifier for ambiguous names.
 
 ```sh
-python3 research.py search Troy --index openalex --query "Troy Anatolia Bronze Age" --limit 2
+python3 -m paleoscope.research search Troy --index openalex --query "Troy Anatolia Bronze Age" --limit 2
 ```
 
 This sends a search to OpenAlex and ranks up to 20 abstracts locally. It checks spelling variants, archaeological terms and repeated sources. It can miss aliases, non-English terms and records with incomplete metadata. The quoted text comes from reconstructed abstract positions. Verify it against the original publication before approval. See [the Türkiye comparison](turkiye-research.md) for what worked and where the models failed.
@@ -42,14 +42,14 @@ This sends a search to OpenAlex and ranks up to 20 abstracts locally. It checks 
 Replace the example IDs with the IDs printed by your search or import. The local queue stores passages and claims in SQLite. To preview paid work, select the exact passages to process.
 
 ```sh
-python3 research.py run 1 2
+python3 -m paleoscope.research run 1 2
 ```
 
 The preview shows models, input characters and the maximum number of model requests. It sends nothing. To extract and check those passages, repeat with `--send`. The defaults are [DeepSeek V4.1 Flash Uncensored on Venice](https://venice.ai/models/deepseek-v4-1-flash-uncensored) for research and [Gemini Decision 2 on OpenRouter](https://openrouter.ai/google/gemini-decision-2) for verification. The optional `--provider openrouter` switches extraction to Gemini 3.5 Flash Lite. The batch command also accepts explicit model overrides with `--model` and `--judge`.
 
 ```sh
-python3 research.py run 1 2 --send
-python3 research.py show 1 2
+python3 -m paleoscope.research run 1 2 --send
+python3 -m paleoscope.research show 1 2
 ```
 
 Each new passage can trigger one extraction and one check. Both models receive the passage, source type, site name, country, coordinates and known monument names. The researcher also receives the locator. The verifier sees the proposed claims, quotes and tests. Successful extractions are committed before checking, so a failed check can resume without repeating the extraction. Character counts exclude prompts and generated claims. Providers may bill for both input and output. Numeric usage and cost fields, when returned, go to stderr. Check provider billing for actual spend. Missing figures do not mean zero cost.
@@ -59,7 +59,7 @@ Each new passage can trigger one extraction and one check. Both models receive t
 Use a public HTTPS citation and a local UTF-8 text file. This command stages the text without fetching the URL or sending it to a model.
 
 ```sh
-python3 research.py add Giza https://example.org/report "Field report" local/report.txt \
+python3 -m paleoscope.research add Giza https://example.org/report "Field report" local/report.txt \
   --kind report --credit "Survey team, 2025" --locator "Section 4, pp. 36–40" --weight direct --split
 ```
 
@@ -74,14 +74,14 @@ python3 research.py add Giza https://example.org/report "Field report" local/rep
 The individual `extract` and `check` commands below can incur charges immediately. Use them for a single step or a catalogue audit. Search, add, list, show, approve and reject make no model calls.
 
 ```sh
-python3 research.py extract 2
-python3 research.py check 2 --audit
-python3 research.py show 2
+python3 -m paleoscope.research extract 2
+python3 -m paleoscope.research check 2 --audit
+python3 -m paleoscope.research show 2
 ```
 
 **Research.** DeepSeek starts with observations and can propose a hypothesis when the passage warrants one. It must give a specific test that could distinguish the explanation from an alternative. It must separate sample dates from construction, and consider reuse, repair and other explanations. The prompt asks for up to three claims with verbatim excerpts. A failed quotation is discarded individually. If none survive, extraction stops for review or retry. The researcher can return zero claims.
 
-**Verification.** [OpenRouter Decisions](https://openrouter.ai/docs/guides/features/decisions) checks whether the passage discusses the target, even with no claims. Run `python3 research.py check 2` before extraction for a source-only check. Adding `--audit` also compares existing catalogue features, monuments and dating evidence against the passage. Audit results cannot be published. Both commands accept multiple IDs and skip completed work.
+**Verification.** [OpenRouter Decisions](https://openrouter.ai/docs/guides/features/decisions) checks whether the passage discusses the target, even with no claims. Run `python3 -m paleoscope.research check 2` before extraction for a source-only check. Adding `--audit` also compares existing catalogue features, monuments and dating evidence against the passage. Audit results cannot be published. Both commands accept multiple IDs and skip completed work.
 
 **Review.** Inspect `site_score` and each claim’s `screen` in `show`. A paper on Giza and Saqqara can pass the passage check while a Saqqara find attributed to Giza fails the claim check. These thresholds are provisional screening rules. A high score cannot establish the truth of a source or independence from other reports.
 
@@ -95,9 +95,7 @@ python3 research.py show 2
 
 A missing, invalid or refused answer leaves the check incomplete. Retry the same batch to resume. Older two-score approvals need a new check and fresh human review.
 
-Use `python3 research.py approve CLAIM_ID` after inspecting an `eligible` claim, or `python3 research.py reject CLAIM_ID` to discard or retract one. To accept a flagged claim after independent review, use `python3 research.py approve CLAIM_ID --reason "Your review rationale"`. The reason stays private. A missing verbatim quotation, an unresolved known namesake or a hypothesis without a test still requires correction. Only explicitly approved summaries and their citations appear under **Sources & media → Research**. Source interpretations and agent hypotheses carry distinct labels. The atlas omits raw passages, quotes, proposed tests, scores and audit results. Reopen the library to see changes. Dates, glyphs and site descriptions stay unchanged.
-
-See the [roadmap](../ROADMAP.md) for planned layers.
+Use `python3 -m paleoscope.research approve CLAIM_ID` after inspecting an `eligible` claim, or `python3 -m paleoscope.research reject CLAIM_ID` to discard or retract one. To accept a flagged claim after independent review, use `python3 -m paleoscope.research approve CLAIM_ID --reason "Your review rationale"`. The reason stays private. A missing verbatim quotation, an unresolved known namesake or a hypothesis without a test still requires correction. Only explicitly approved summaries and their citations appear under **Sources & media → Research**. Source interpretations and agent hypotheses carry distinct labels. The atlas omits raw passages, quotes, proposed tests, scores and audit results. Reopen the library to see changes. Dates, glyphs and site descriptions stay unchanged.
 
 ## Source library
 
@@ -136,7 +134,7 @@ For **manual study**, select a matching **Local video** or save a moment and cho
 For footage you can share, select a short interval from a local MP4, MOV, WebM or MKV file. The public URL supplies attribution. It is not a download instruction. Use the existing YouTube workflow below for public-video frames and captions.
 
 ```sh
-../.tools/venv/bin/python research.py video Giza https://example.org/footage "Temple walkthrough" \
+../.tools/venv/bin/python -m paleoscope.research video Giza https://example.org/footage "Temple walkthrough" \
   local/visit.mp4 --credit "Camera operator, 2025" --start 120 --seconds 20
 ```
 
@@ -150,9 +148,9 @@ The JSON contains unverified visual leads with approximate seconds from the orig
 
 The optional video importer uses the parent Home workspace and its YouTube tooling. A standalone clone can display reviewed video notes and timestamp links. Local stills are optional. Paleoscope stores the reviewed notes, timestamps and credits in SQLite and publishes full-resolution stills locally. Attaching a reference with captions also caches the track in the Git-ignored `local/captions/` directory. Model requests require an explicit action.
 
-1. From Paleoscope run `../.tools/venv/bin/python video.py URL`. Inspect the sheet and reference JSON. For closer inspection repeat with `--at 125 320 514` in seconds. Use the resulting folder for attachment.
+1. From Paleoscope run `../.tools/venv/bin/python -m paleoscope.video URL`. Inspect the sheet and reference JSON. For closer inspection repeat with `--at 125 320 514` in seconds. Use the resulting folder for attachment.
 2. Match an existing site or add a verified row in `data/sites.psv`. Keep proposed dates separate. Prepare a local notes JSON following `data/videos/xwK3XIxTvzU.json`. Each photos or moments entry pairs seconds with a short observation or attributed interpretation. Use only frames seen in the selected folder. Include independent sources as label and HTTPS link pairs.
-3. Run `../.tools/venv/bin/python video.py URL --folder FOLDER --site NAME --notes NOTES.json`. Refresh the atlas and verify the site and timestamp links. Repeating the import updates the same video. A video belongs to one primary site. To restore local pictures on a new installation use the same command with the saved JSON as notes and omit the folder. Availability and resolution depend on YouTube. Keep media and raw captions out of Git.
+3. Run `../.tools/venv/bin/python -m paleoscope.video URL --folder FOLDER --site NAME --notes NOTES.json`. Refresh the atlas and verify the site and timestamp links. Repeating the import updates the same video. A video belongs to one primary site. To restore local pictures on a new installation use the same command with the saved JSON as notes and omit the folder. Availability and resolution depend on YouTube. Keep media and raw captions out of Git.
 
 ## Dating evidence
 
@@ -165,12 +163,12 @@ Open **Giza → Claims board** in the local edition. The default list includes s
 Run a campaign from this directory. The first three commands make no paid model requests. Discovery sends public site names and topic queries to OpenAlex. The full-paper reader accepts versioned PubMed Central identifiers from a fixed public archive. It requires explicit CC BY 4.0, author metadata and a site or known monument match. Review the paper and its relevance before adding it.
 
 ```sh
-python3 campaign.py Giza --discover
-python3 campaign.py Giza --paper PMC11920056.1 "Khufu · scanning"
-python3 campaign.py Giza --gaps
-python3 campaign.py Giza --target 200 --send 40
-python3 campaign.py Giza
-python3 campaign.py Giza --json > local/ai/giza-review.json
+python3 -m paleoscope.campaign Giza --discover
+python3 -m paleoscope.campaign Giza --paper PMC11920056.1 "Khufu · scanning"
+python3 -m paleoscope.campaign Giza --gaps
+python3 -m paleoscope.campaign Giza --target 200 --send 40
+python3 -m paleoscope.campaign Giza
+python3 -m paleoscope.campaign Giza --json > local/ai/giza-review.json
 ```
 
 - **Bounded execution.** The target is a cumulative number of screened drafts. The send limit covers paid requests for one invocation, including checks and comparisons. A passage may yield multiple drafts. The default is three workers. Use one process per queue. Rerun to resume. Completed stages persist, pending checks go first, and sources with fewer processed passages have priority. Interrupted provider calls may be billed again on retry. Auth, credit and rate-limit errors stop the batch. No background scheduler runs.
@@ -182,11 +180,35 @@ python3 campaign.py Giza --json > local/ai/giza-review.json
 
 The first campaign ran 25 searches, registered 149 document URLs and processed 226 passages from 73 URLs. Of 574 proposed claims, 259 failed attribution or site checks, 74 lacked grounding, 39 lacked support and two conflicted with their own source. The 200 remaining drafts comprised 192 observations and eight hypotheses from 30 URLs. Five papers supplied 164 drafts. Six comparison pairs were assessed as related details. The benchmark measures screening throughput, not archaeological accuracy. Prioritize independent field reports, especially for the Sphinx, boats and dating, before expanding the chamber literature.
 
-### Private shortlist worker
+### Curiosity v3
 
-Run `python3 flagship.py` to cache the shortlist source packets under
+`paleoscope.curiosity_v3` merges the deterministic-first curiosity engine with the flagship projection. It preserves v1 (`paleoscope.flagship`) and v2 (`paleoscope.curiosity`) unchanged and writes separate artifacts under `local/ai/curiosity_v3/`.
+
+```sh
+python3 -m paleoscope.curiosity_v3 Derinkuyu --out local/ai/curiosity_v3/Derinkuyu.dry.json
+python3 -m paleoscope.curiosity_v3 Derinkuyu --send --discover --compare --out local/ai/curiosity_v3/Derinkuyu.live.json
+python3 -m paleoscope.curiosity_v3 Derinkuyu --send --discover --tavily --compare --out local/ai/curiosity_v3/Derinkuyu.live-tavily.json
+python3 -m paleoscope.curiosity_v3 --import-report local/ai/curiosity_v3/Derinkuyu.live-tavily.json --db paleoscope.sqlite
+python3 -m paleoscope.flagship --v3 --site Derinkuyu --send --discover --tavily
+```
+
+- **Dry-run is deterministic.** Without `--send`, the run reads cached flagship packets and never touches the network, models or Tavily.
+- **Bounded exploration.** The v2 budget applies to passages, sources, claims, model calls, rounds, `Q -> D` loops, `S -> D` loops and wall time. Stagnation stops repeated rounds.
+- **Merged output.** Each accepted record keeps the v3 canonical fields (`probe`, `score`, `socialStatus`, start/end offsets, `sourceClass`) and gains a flagship-compatible projection (`note`, `glyph`, `young`, `old`). `flagshipValid` marks rows accepted by `flagship.valid()`. Invalid rows stay in the v3 report but are excluded from `merged.flagshipClaims`. Promotion writes `local/ai/flagship/<site>.v3.result` without changing the v1 `.0.result`; the atlas overlay prefers `.v3.result` when present.
+- **Photos.** Cached Commons rights from `local/ai/flagship/images/` are reused. No remote image metadata is fetched in dry-run. `--vision --send` optionally asks Gemma on OpenRouter for unverified visual leads; these are never accepted claims.
+- **Measurement.** Every report includes `tokens` (`prompt_tokens`, `completion_tokens`, `total_tokens`, `cost`, `priced`) and `usage.wallSeconds`, alongside v2's `usage.seconds`, calls, passages and stop reason.
+- **Tavily (optional).** `--tavily --send` queries Tavily when `TAVILY_API_KEY` is set in the environment or `.env`. Tavily results are leads only: they are cached and still pass exact-quote, site and namesake checks. Without a key the run continues with OpenAlex and reports `tavily.enabled: false`.
+- **Independent voices.** Scholarly and institutional leads remain primary. A bounded 25% exploratory quota (one of four queries, or two of eight) deliberately searches for substantive independent or single-author field reports and alternative readings. Independent leads need a site-anchored title, a real article path, sufficient length and concrete probe vocabulary; platform posts also require explicit attribution. They are marked `sourceClass: "independent"` and their claims stay attributed observations or interpretations rather than established fact. Sensational, conspiracy and low-quality hosts remain rejected.
+- **Front matter filter.** Thesis front matter (degrees, approvals, page counts, "this thesis attempts...") is rejected during deterministic extraction, model validation and DB import. Older reports can be cleaned with the same `is_thesis_metadata` check before promotion.
+- **Private DB import.** `--db-import` or `--import-report` writes `research_runs` and `research_run_claims` rows, registers v3 sources and pending claims with `origin='curiosity_v3'`, including `research_sources.source_class` and `research_runs.tavily`. Imported claims appear on the local claims board as `unchecked`, but never enter the public Research library until approved with `paleoscope.research approve`. Existing `worker` claims and the public snapshot are unchanged.
+
+`research_runs` stores one row per run: site, mode, start time, seconds, stop reason, source/passage/call counts, token totals, cost, budget, usage, ledger, queue, fingerprint and the Tavily summary (`tavily`). `research_run_claims` links each run to its claims with probe, score, social status and quote offsets. `research_sources.source_class` records `curated`, `independent` or `other` provenance.
+
+## Private shortlist worker
+
+Run `python3 -m paleoscope.flagship` to cache the shortlist source packets under
 `local/ai/flagship/` (requires Beautiful Soup). Run
-`python3 flagship.py --send --pictures` to spend Venice credits on extraction,
+`python3 -m paleoscope.flagship --send --pictures` to spend Venice credits on extraction,
 a second pass with the same model, and gap checks, then retrieve Commons credits.
 Use `--pictures` alone to retry missing metadata without inference.
 A completed batch is reused on rerun. Keep its input packet unchanged.

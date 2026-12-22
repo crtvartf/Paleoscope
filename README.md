@@ -44,7 +44,7 @@ Satellite imagery, close-up elevation tiles and some photo previews use external
 
 **Correct a video moment.** In Video study, open Moments and choose **Replace screenshot** to supply a new image while keeping the note and time. A matching local video gives the most precise capture. Online frames can be approximate.
 
-**Enrich the local atlas.** The [private shortlist worker](docs/research.md#private-shortlist-worker) uses Venice for 16 sites and areas. It checks excerpts and assembles local records for the map, chronology, feature glyphs, monuments and photo galleries. These records are provisional. A fresh checkout contains the public catalogue and the worker code. Research packets and private annotations stay on the original device.
+**Enrich the local atlas.** The [private shortlist worker](docs/research.md#private-shortlist-worker) uses Venice for 16 sites and areas. It checks excerpts and assembles local records for the map, chronology, feature glyphs, monuments and photo galleries. Curiosity v3 adds deterministic-first extraction, bounded discovery loops, optional Tavily leads and a 25% independent-voice quota while keeping scholarly and institutional sources primary. Promoted results use `local/ai/flagship/<site>.v3.result` and do not overwrite the v1 cache. These records are provisional. A fresh checkout contains the public catalogue and the worker code. Research packets and private annotations stay on the original device.
 
 ## Guides
 
@@ -56,17 +56,16 @@ Satellite imagery, close-up elevation tiles and some photo previews use external
 | [Dataset downloads](docs/downloads.md) | Transfer sizes, storage limits and integration priorities |
 | [Research and sources](docs/research.md) | Paper discovery, Venice and OpenRouter, claim review, source libraries and video references |
 | [Türkiye research comparison](docs/turkiye-research.md) | 20 new sites, source-by-source comparisons, costs and failures of the live research agent |
-| [Roadmap](ROADMAP.md) · [Hosting proposal](HOSTING.md) | Planned layers and options for sharing collections |
 
 ## Verification
 
-Run the offline suite with `python3 -m unittest`. The optional browser checks use a running preview, Pillow, Playwright for Python and a Chromium-based browser. Set `PALEOSCOPE_BROWSER` to the browser executable if it differs from `/usr/bin/brave-browser`. The checks default to the local preview above. Set `PALEOSCOPE_URL` to test another local instance. Some tests require network access for tiles and photographs.
+Run the offline suite with `python3 -m unittest`. The optional browser checks use a running preview, Pillow, Playwright for Python and a Chromium-based browser. Set `PALEOSCOPE_BROWSER` to the browser executable if it differs from `/usr/bin/brave-browser`. The checks default to the local preview above. Set `PALEOSCOPE_URL` to test another local instance. They expect the public 200-site catalogue from a clean checkout. Local research records add sites and change counts. Some tests require network access for tiles and photographs.
 
 ```sh
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install Pillow playwright
-for check in check_*.py; do python "$check" || break; done
+for check in checks/check_*.py; do python "$check" || break; done
 ```
 
 ## Credits
@@ -75,12 +74,10 @@ The maps use Natural Earth, NOAA ETOPO1, PaleoMIST and the Spratt–Lisiecki sea
 
 The Giza screenshot shows clipped [EOxCloudless imagery](https://cloudless.eox.at/) by EOX IT Services GmbH with modified Copernicus Sentinel data from 2016 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The cropped gallery previews show [the pyramids by KennyOMG](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and public-domain photographs by [Auguste Léon](https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg) and [Maison Bonfils](https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg). Font licenses are included in [web/assets](web/assets/).
 
-[Business strategy and creator outreach discussion](docs/business-strategy.md) · Planning notes and proposed experiments.
-
 ## Share and transfer research
 
 Open a catalogue site and use the share icon beside its bookmark to copy a view with the current camera, date, layers, filters, selected catalogue site and chronology comparisons. Anyone with the link can see the included map position. Sharing is unavailable for personal sites. Shared links exclude search text, notes, boards and files. A loopback link requires a running local preview. To reopen a research-only site, the recipient also needs that record in their local catalogue. The link carries its name and map position, without its research files.
 
-Open **Private workspace** in the top right and choose **Save backup** to download an encrypted `.paleo` file. Keep its passphrase separately. To move browsers, close other Paleoscope tabs, back up the destination first and choose **Restore backup**. Restoration replaces this browser's Paleoscope workspace, including saved stills. Only restore trusted files you created. Original videos, the server database, API keys and queued research remain separate. See [static beta publishing](HOSTING.md#static-beta-candidate).
+Open **Private workspace** in the top right and choose **Save backup** to download an encrypted `.paleo` file. Keep its passphrase separately. To move browsers, close other Paleoscope tabs, back up the destination first and choose **Restore backup**. Restoration replaces this browser's Paleoscope workspace, including saved stills. Only restore trusted files you created. Original videos, the server database, API keys and queued research remain separate.
 
 Use **Report an issue** in the top right to save feedback locally. Only the text and creation time go into the browser’s `paleoscope.feedback` IndexedDB database. The dialog shows the latest 20 entries. No feedback is sent or included in workspace backups. Clearing site data removes these reports.

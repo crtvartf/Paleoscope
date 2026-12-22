@@ -26,7 +26,8 @@ export function proposals(s){
 export function applyFinds(s){
   const personal=proposals(s)
   s.ownTags=[...new Set([...tags(s),...personal.map(featureKey)])]
-  s.findText=[...s.ownTags.map(k=>names[k]),...personal.map(f=>f.note)].join(' ')
+  s.findText=[...s.ownTags.map(k=>names[k]),...personal.map(f=>f.note),
+    ...(s.research||[]).map(r=>[r.note,r.place,r.part].filter(Boolean).join(' '))].join(' ')
   s.filterTags=new Set(s.ownTags)
   for(const place of s.places||[]){
     applyFinds(place)
@@ -89,7 +90,11 @@ function claimPicker(site,initial){
     catch{saved={claims:[]};form.querySelector('output').textContent='Personal claims unavailable.'}
     function append(rows){
       if(signal.aborted)return
-      items.push(...rows)
+      const seen=new Set(items.map(i=>i.text))
+      for(const row of rows){
+        if(!row.text||seen.has(row.text))continue
+        seen.add(row.text);items.push(row)
+      }
       render()
     }
     append([...saved.claims.map(i=>({...i,url:i.url||saved.sources?.find(s=>s.key===i.id)?.url})),...catalogueClaims(site)])

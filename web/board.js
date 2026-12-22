@@ -277,7 +277,9 @@ export function openBoard(site,linkFeature){
     const pair=key.startsWith('pair:')?pairs[Number(key.slice(5))]:null
     const selected=pair?[drafts[pair.first],drafts[pair.second]]:drafts.filter(item=>
       !key?item.grouping==='draft':item.grouping===key||item.screen===key||item.topics.includes(key))
-    const all=key?selected:[...log.value.claims,...entries,...selected]
+    // Unreviewed research also arrives as local drafts; list each claim once.
+    const listed=new Set(selected.map(item=>item.text.trim()))
+    const all=key?selected:[...log.value.claims,...entries.filter(item=>!item.research||!listed.has(item.text.trim())),...selected]
     const direct=[],other=[]
     if(q)for(const item of all){
       if(titleOf(item).toLowerCase().includes(q))direct.push(item)
@@ -296,6 +298,7 @@ export function openBoard(site,linkFeature){
       title.ariaLabel=titleOf(item)
       title.setAttribute('aria-expanded','false')
       if(item.screen)add(body,'small',item.label.split(' · ')[0])
+      else if(item.research)add(body,'small','Unreviewed research')
       add(body,'p',item.text)
       const footer=add(body,'div')
       row.onpointerdown=e=>beginTransfer(e,item,icon)

@@ -23,7 +23,7 @@ Select a site to open four tabs. The date opens dating evidence and **Sources & 
 - **Finds** shows recorded observations and up to three links to external 3D scans. At Giza, select Khafre’s Valley Temple under the statue to inspect the findspot.
 - **Notebook** saves research notes and HTTPS sources in this browser profile. Add a title, type and optional context. The three most recent links appear here. Search, edit or remove links in **Sources & media → My sources**. Personal links and their search terms stay in the browser. Saving a link alone does not activate a feature. Clearing site data removes personal notes, links, feature proposals and bookmarks.
 
-Run `python3 check_panels.py` against the preview for desktop and mobile checks.
+Run `python3 checks/check_panels.py` against the preview for desktop and mobile checks.
 
 ## Claims board
 
@@ -69,7 +69,7 @@ Each row in `data/features.psv` links one observation and URL to one or more gly
 
 Choose **Giza → Monuments → Show all 7 on map** to frame the complex in country view. The country map automatically switches between a site and its places as you zoom. A place has its own source, description, glyphs and personal observations. The parent shows each glyph once. Open it for site and monument citations with their location names. Edit personal citations at their original location. A search or glyph filter matches the parent once. The date filter selects sites. A disputed Sphinx date does not date the pyramids or shafts.
 
-The prototype uses approximate positions from `data/places.psv`. See the [plateau plan](https://commons.wikimedia.org/wiki/File:Giza_pyramid_complex_(multilingual_map).svg), [Valley Temple map](https://mapcarta.com/32903444) (© OpenStreetMap contributors) and [shaft excavation report](https://lah.ru/wp-content/uploads/2018/04/Zahi-Hawass-Shaft-of-Osiris.pdf). The Osiris Shaft pin marks a general area beneath the causeway. The terrain layer has limited detail at monument scale. Run `python3 check_places.py` against the preview for desktop and phone checks.
+The prototype uses approximate positions from `data/places.psv`. See the [plateau plan](https://commons.wikimedia.org/wiki/File:Giza_pyramid_complex_(multilingual_map).svg), [Valley Temple map](https://mapcarta.com/32903444) (© OpenStreetMap contributors) and [shaft excavation report](https://lah.ru/wp-content/uploads/2018/04/Zahi-Hawass-Shaft-of-Osiris.pdf). The Osiris Shaft pin marks a general area beneath the causeway. The terrain layer has limited detail at monument scale. Run `python3 checks/check_places.py` against the preview for desktop and phone checks.
 
 ## Glaciers and past coastlines
 
@@ -77,7 +77,7 @@ The prototype uses approximate positions from `data/places.psv`. See the [platea
 
 The ice margins use [Gowan et al., PaleoMIST 1.0](https://doi.org/10.1594/PANGAEA.905800) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [reconstruction paper](https://doi.org/10.1038/s41467-021-21469-w). The atlas uses 11 quarter-degree grids from 0 to 25,000 years BP at 2,500-year intervals. It treats modeled thickness of at least 10 m as ice to suppress edge noise and interpolates signed grid distances between successive margins. The intermediate outlines are illustrative. This is a continental reconstruction with limited coverage of mountain glaciers. It excludes seasonal snow and sea ice. The shoreline layer uses a separate global sea-level estimate.
 
-To rebuild the local ice asset with NumPy, SciPy, Pillow and netCDF4 installed, extract the dataset and run `python3 glaciers.py ice_reconstruction/global_grid/reconstruction_0.25_degree.nc`.
+To rebuild the local ice asset with NumPy, SciPy, Pillow and netCDF4 installed, extract the dataset and run `python3 tools/glaciers.py ice_reconstruction/global_grid/reconstruction_0.25_degree.nc`.
 
 
 Drag the sea-level timeline from 24,000 years ago to today. The curve interpolates rounded thousand-year estimates in 50-year steps, treating the past 5,000 years as near modern. This is a viewing interval, not dating precision. The event glyphs link to sources on meltwater pulse 1A, the Younger Dryas onset, the Storegga tsunami and the Mount Mazama eruption. Dates are approximate and the shelf model shows global sea level, not local disaster inundation. Enable **Hide younger sites** to filter as the timeline moves. Try the United Kingdom at 21k (−120 m) to explore the North Sea shelf. Search **Submerged site** to locate Bouldnor Cliff and Atlit Yam. Teal shows areas of today’s seabed shallower than the selected fall in sea level. A dashed line traces the estimated shoreline. Its hint disappears after 2.75 seconds. Country outlines, terrain imagery and click targets remain modern.
@@ -88,7 +88,7 @@ The local depth tiles use [NOAA ETOPO1 Ice Surface](https://www.ngdc.noaa.gov/mg
 
 At around 5500 BCE (7,450 calendar years BP), parts of the former Doggerland may still have been exposed. [Walker et al. (2020), figure 2](https://www.cambridge.org/core/journals/antiquity/article/great-wave-the-storegga-tsunami-and-the-end-of-doggerland/CB2E132445086D868BF508041CC1B827) reconstruct a transition from archipelago to coastal remnants. The global curve and modern depths cannot establish which individual islands survived.
 
-For a rebuild, unpack the [grid-registered NetCDF](https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO1/data/ice_surface/grid_registered/netcdf/ETOPO1_Ice_g_gmt4.grd.gz) and run `python3 shelf.py ETOPO1_Ice_g_gmt4.grd` with NumPy, SciPy and Pillow. Check the preview with `python3 check_coast.py`. Run `python3 check_labels.py` to check the four Taş Tepeler labels.
+For a rebuild, unpack the [grid-registered NetCDF](https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO1/data/ice_surface/grid_registered/netcdf/ETOPO1_Ice_g_gmt4.grd.gz) and run `python3 tools/shelf.py ETOPO1_Ice_g_gmt4.grd` with NumPy, SciPy and Pillow. Check the preview with `python3 checks/check_coast.py`. Run `python3 checks/check_labels.py` to check the four Taş Tepeler labels.
 
 ## Comparing ages
 
@@ -115,7 +115,7 @@ The age filter asks whether any qualifying phase could meet the minimum. The old
 - Click the date on the site card to open **Dating evidence**. It separates occupation, construction and later reuse. Reuse never extends the original construction date. The 38 phase entries cover 31 sites. Other records retain approximate catalogue dates until evidence is added.
 - **Add an age hypothesis** saves a structure, observation, basis and proposed age range in this browser. You can edit or remove one proposal per site. This does not modify the SQLite catalogue. A proposal is a scenario, not an archaeological validation.
 
-The sourced phase records are in `data/phases.psv`. Startup adds missing records keyed by site and subject. Run `python3 check_dates.py` with the same prerequisites as the map check to exercise age and hypothesis behavior.
+The sourced phase records are in `data/phases.psv`. Startup adds missing records keyed by site and subject. Run `python3 checks/check_dates.py` with the same prerequisites as the map check to exercise age and hypothesis behavior.
 
 ## Local report figures
 
