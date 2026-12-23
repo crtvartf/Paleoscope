@@ -80,9 +80,9 @@ All `.psv` files are UTF-8, pipe-delimited, one record per line with a header ro
 
 | File | Columns | Contents |
 | --- | --- | --- |
-| `sites.psv` | `name country lat lon age debated finds summary note source scope form rank wikipedia aliases confused_with` | One row per catalogue site. See below. |
+| `sites.psv` | `name country lat lon age finds summary note source scope form rank wikipedia aliases confused_with` | One row per catalogue site. See below. |
 | `features.psv` | `site symbols observation url` | A cited observation supporting one or more space-separated feature glyphs on a site. |
-| `phases.psv` | `site subject status young old basis evidence source counter response` | Dated phases. `status` is `reference`, `reuse` or `hypothesis`. `young` and `old` are years BP, younger first. `counter` and `response` hold an optional sourced counterargument. |
+| `phases.psv` | `site subject status young old basis evidence source counter response` | Dated phases. `status` is `reference` or `reuse`. A phase carries no verdict: a disputed date stays a sourced phase, and its `counter` and `response` cite the other side. `young` and `old` are years BP, younger first. `counter` and `response` hold an optional sourced counterargument. |
 | `places.psv` | `site name lat lon symbols summary source phase_aliases` | Monuments within a site, with their own position, glyphs and source. `phase_aliases` lists, separated by `;`, other phase subjects in `phases.psv` that belong on this monument's card, such as a stela between a statue's paws. |
 | `parts.psv` | `site place name note symbols url` | Cited observations about parts of a monument. |
 | `references.psv` | `site kind label url` | Links shown under **Sources & media**. |
@@ -94,7 +94,7 @@ All `.psv` files are UTF-8, pipe-delimited, one record per line with a header ro
 ### Sites
 
 - **`name`, `country`, `lat`, `lon`.** One distinct site per row, at a public representative location in decimal WGS84 degrees.
-- **`age`** is an approximate age in years for one phase or claim. Leave it empty for an undated lead. **`debated`** is `1` for a disputed early occupation, otherwise `0`.
+- **`age`** is an approximate age in years for one phase or claim. Leave it empty for an undated lead.
 - **`finds`, `summary`, `note`.** Comma-separated physical finds, an original description and an editorial observation or caveat.
 - **`source`** is a direct `https` URL, or a number that refers to the [UNESCO World Heritage List](https://whc.unesco.org/en/list/).
 - **`scope`** is `prehistoric`, `historic` or `lead`. **`form`** is a megalithic form filter such as `Stone circle`, or empty.

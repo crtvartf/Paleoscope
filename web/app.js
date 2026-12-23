@@ -161,7 +161,6 @@ function site(s,focus=true){
   detail.innerHTML=`<div class="top siteHeading"><h2>${escapeText(s.name)}</h2>${s.local?'':'<button id="share" title="Share site" aria-label="Share site">'+icon('share')+'</button>'}<button class="save"></button>${close}</div>
     <div class="siteMeta"><span>${escapeText(s.country)}${s.form?' · '+escapeText(s.form):''}</span>
       <button id="match" class="meta" aria-haspopup="dialog" title="Dating evidence"></button></div>
-    ${s.debated?'<small class="debated">Debated claim</small>':''}
     <div role="tablist" aria-label="Site details">
       ${['Overview','Monuments','Finds','Notebook'].map((name,i)=>`<button role="tab" id="siteTab${i}" aria-controls="sitePane${i}">${name}</button>`).join('')}
     </div>
@@ -270,7 +269,7 @@ function render(){
   const outside=rows.filter(s=>s.match.outside).length
   results.innerHTML=`<div class="top"><h2>${nearby?'Nearby sites':tab==='saved'?'Saved':'Search results'} · ${rows.length}</h2>${close}</div>
   ${outside?'<small>'+outside+' outside the age filter or undated</small>':''}
-  ${rows.map(s=>`<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="${s.debated?'diamond':'dot'}"></b><span>${escapeText(s.name)}<em>${escapeText(s.country)} · ${escapeText(s.form||s.finds.split(', ')[0])}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`).join('')||
+  ${rows.map(s=>`<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="dot"></b><span>${escapeText(s.name)}<em>${escapeText(s.country)} · ${escapeText(s.form||s.finds.split(', ')[0])}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`).join('')||
   '<p>'+(tab==='saved'&&!saved.size?'Open a site and choose Save to keep it here.':'No matches. Check search, age and map layers.')+'</p>'}`
   $('#results .close').onclick=()=>switchTab(nearby?tab:'atlas')
   results.querySelectorAll('.row').forEach((el,i)=>{

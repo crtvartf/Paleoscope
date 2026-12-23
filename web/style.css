@@ -21,8 +21,7 @@ canvas,#sky,#pins{position:absolute;inset:0;width:100%;height:100%}#traces,#pins
 #options label{height:27px;gap:7px;cursor:pointer;color:#e9dfd4;font-size:13px}
 #options label:hover{color:white}#options input{order:-1;accent-color:#79ccca;cursor:pointer;width:14px;height:14px;margin:0 3px 0 0}
 .line{height:1px;background:var(--line);margin:7px 0}
-.dot,.diamond,.bars{display:inline-block;width:10px;height:10px;margin:0 4px;border:2px solid #dec7a7;border-radius:50%;box-shadow:0 0 8px #d7c2a728;flex:none}
-.diamond{transform:rotate(45deg);border-color:var(--gold);border-radius:1px}
+.dot,.bars{display:inline-block;width:10px;height:10px;margin:0 4px;border:2px solid #dec7a7;border-radius:50%;box-shadow:0 0 8px #d7c2a728;flex:none}
 .bars{width:2px;height:10px;border:none;border-radius:0;margin:0 8px;background:#c1ad8a;box-shadow:-4px 3px #c1ad8a,4px 2px #c1ad8a}
 #mapBar{position:absolute;top:16px;left:max(280px,50% - 340px);right:max(16px,50% - 340px);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px;pointer-events:none}
 #mapBar>*{pointer-events:auto}
@@ -38,7 +37,6 @@ canvas,#sky,#pins{position:absolute;inset:0;width:100%;height:100%}#traces,#pins
 #stats,#position{position:absolute;bottom:19px;color:#dfd2c1;font:11px Mono;text-shadow:0 1px 3px black;pointer-events:none}#stats{left:16px;gap:8px}#stats b{width:6px;height:6px;background:var(--hot);border-radius:50%}#position{right:16px}
 .pin{position:absolute;pointer-events:auto;transform:translate(-50%,-50%);width:24px;height:24px;--pin:#e9d7bb}
  .pin:before{content:'';width:9px;height:9px;background:var(--pin);border-radius:50%;border:1px solid #fff4db;box-shadow:0 0 0 4px #2b231cc4,0 1px 6px #000}
-.pin.disputed{--pin:var(--gold)}.pin.disputed:before{border-radius:1px;transform:rotate(45deg)}
 .pin span{position:absolute;white-space:nowrap;top:50%;transform:translateY(-50%);left:25px;color:#fff4ec;font:600 16px Lithic,serif;text-shadow:0 1px 2px #100e0b,0 0 4px #100e0b,0 0 8px #000;padding:3px 4px;border-radius:6px}
 .pin.left span{left:auto;right:25px}.pin:hover,.pin.chosen,.pin:focus-visible{z-index:2}.pin:hover:before,.pin.chosen:before{box-shadow:0 0 0 6px #b3c5fc38,0 0 0 7px var(--pin),0 0 22px var(--pin)}
 .pin:hover span,.pin.chosen span{display:block!important;border-color:var(--pin)}
@@ -94,7 +92,7 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 .phase small{color:var(--dim);letter-spacing:.3px;font-size:10px}
 .phase summary,.editor summary{cursor:pointer}
 .phase strong{display:block;font-weight:500;margin:5px 0 0 16px}
-.phase.personal small,.phase.hypothesis small{color:var(--gold)}
+.phase.personal small{color:var(--gold)}
 .phase p,.editor p{font-size:13px;margin:9px 0}
 .phase a,.editor label{font-size:12px}
 .editor summary,.editor button{color:var(--hot)}
@@ -176,7 +174,6 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 .pin.cluster:before{content:attr(data-count);background:none;width:auto;height:auto;font:600 12px Space;border:0;box-shadow:none}
 .pin.cluster{background:#302b25;border-color:#e4d4b8;outline:1px solid #dfc5a494;outline-offset:2px}
 .pin.uncertain:after{inset:-4px}
-.pin.engraved.disputed{color:var(--gold);border-color:var(--gold)}
 .pin:is(:hover,:focus-visible,.chosen){outline:2px solid #b2c9fa;outline-offset:3px}
 .pin span{pointer-events:none}
 .pinInfo{display:none;white-space:normal;font:12px/1.5 Space;color:#e3d6c6;margin-top:3px}
