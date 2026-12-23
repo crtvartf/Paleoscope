@@ -1,0 +1,84 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "long-meg-and-her-daughters-353f1335",
+      "kind": "observation",
+      "note": "A smaller circle to the south-west of Long Meg and Her Daughters was seen by William Stukeley in 1725 and is no longer extant.",
+      "old": -1,
+      "part": "general",
+      "place": "Long Meg and Her Daughters",
+      "quote": "a smaller circle seen by William Stukeley in 1725 to the south-west, no longer extant",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Long Meg and Her Daughters",
+        "url": "https://en.wikipedia.org/wiki/Long_Meg_and_Her_Daughters"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "long-meg-and-her-daughters-3f03977c",
+      "kind": "observation",
+      "note": "Some stones at Long Meg and Her Daughters bear megalithic art, including a cup and ring mark, a spiral, and concentric circles on Long Meg, and possible cup marks on some of the daughters.",
+      "old": -1,
+      "part": "general",
+      "place": "Long Meg and Her Daughters",
+      "quote": "It is also one of the few stone circles that has megalithic art carved on some of the stones, including a cup and ring mark, a spiral, and concentric circles on Long Meg, and possible cup marks on some of the daughters",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Long Meg and Her Daughters",
+        "title": "Long Meg and her Daughters standing stone and stone circle – Brigantes Nation",
+        "url": "https://brigantesnation.com/sites/world-heritage/brigantia/cumbria/long-meg-and-her-daughters-standing-stone-and-stone-circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "long-meg-and-her-daughters-792b497d",
+      "kind": "observation",
+      "note": "The Long Meg monolith and circle belong to a monument complex in the Penrith area that also includes Little Meg and Mayburgh Henge at Eamont Bridge.",
+      "old": -1,
+      "part": "general",
+      "place": "Long Meg and Her Daughters",
+      "quote": "forms one part of a complex of monuments in the Penrith area that includes, as well as the nearby Little Meg circle",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Long Meg and Her Daughters",
+        "url": "https://en.wikipedia.org/wiki/Long_Meg_and_Her_Daughters"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "menhir"
+      ],
+      "id": "long-meg-and-her-daughters-ca3f083c",
+      "kind": "phase",
+      "note": "The monument is described as dating from the late Neolithic or early Bronze Age, circa 3200-2500 BC.",
+      "old": 5200,
+      "part": "general",
+      "place": "Long Meg and Her Daughters",
+      "quote": "dating from the late Neolithic or early Bronze Age (circa 3200-2500 BC)",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Long Meg and Her Daughters",
+        "title": "Long Meg and her Daughters standing stone and stone circle – Brigantes Nation",
+        "url": "https://brigantesnation.com/sites/world-heritage/brigantia/cumbria/long-meg-and-her-daughters-standing-stone-and-stone-circle"
+      },
+      "young": 4500
+    }
+  ],
+  "site": "Long Meg and Her Daughters"
+}

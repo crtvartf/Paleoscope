@@ -1,0 +1,41 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serabit-el-khadim-22bdfc12",
+      "kind": "observation",
+      "note": "Excavation, begun by Sir Flinders Petrie, revealed ancient mining camps and a long-lived Temple of Hathor.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Serabit el-Khadim",
+      "quote": "Archaeological excavation, initially by Sir Flinders Petrie , revealed ancient mining camps and a long-lived Temple of Hathor",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serabit el-Khadim",
+        "url": "https://en.wikipedia.org/wiki/Serabit_el-Khadim"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serabit-el-khadim-4f657676",
+      "kind": "observation",
+      "note": "Later rulers built various chapels, and expedition and mining groups erected commemorative stelae along the path to the site.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Serabit el-Khadim",
+      "quote": "Various chapels were also constructed by the rulers that would follow, and commemorative stelae were erected along the path by the expedition and mining groups that came to work at this location.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serabit el-Khadim",
+        "url": "https://en.wikipedia.org/wiki/Serabit_el-Khadim"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Serabit el-Khadim"
+}

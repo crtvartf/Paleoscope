@@ -1,0 +1,154 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "pikillaqta-22236d4c",
+      "kind": "observation",
+      "note": "Canal A watered terraces 1 to 4 and was connected to aqueducts.",
+      "old": -1,
+      "part": "water management",
+      "place": "Pikillaqta",
+      "quote": "Canal A provided water for irrigation at terraces 1, 2, 3, and 4 and was connected to aqueducts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pikillaqta",
+        "url": "https://en.wikipedia.org/wiki/Pikillaqta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pikillaqta-2c704ce9",
+      "kind": "observation",
+      "note": "Pikillaqta was garrisoned, and all five entrances to the valley from the altiplano were heavily fortified.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pikillaqta",
+      "quote": "Pikillaqta was garrisoned and all five entrances to the valley accessible from the altiplano were heavily fortified (McEwan 1996:169).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pikillaqta",
+        "url": "https://en.wikipedia.org/wiki/Pikillaqta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pikillaqta-455b41c1",
+      "kind": "interpretation",
+      "note": "A door was blocked and sealed in clay, probably because the building was abandoned during construction.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Pikillaqta",
+      "quote": "The door was blocked and sealed in clay probably because it was abandoned during construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pikillaqta",
+        "url": "https://en.wikipedia.org/wiki/Pikillaqta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pikillaqta-5babed93",
+      "kind": "interpretation",
+      "note": "Completely carbonized beams and burning on the underside of floors suggest the fire was deliberate.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pikillaqta",
+      "quote": "Completely carbonized beams and burning on the underside of floors suggests the fire was deliberate.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pikillaqta",
+        "url": "https://en.wikipedia.org/wiki/Pikillaqta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pikillaqta-751de9f0",
+      "kind": "observation",
+      "note": "Section 4 had most of its architecture finished, with some incomplete walls and unfinished floors.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pikillaqta",
+      "quote": "Section 4 had most of the architecture finished with some incomplete walls and unfinished floors.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pikillaqta",
+        "url": "https://en.wikipedia.org/wiki/Pikillaqta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pikillaqta-8e6d9fd6",
+      "kind": "interpretation",
+      "note": "The Wari sealed up and tried to protect the site as if intending to return.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Pikillaqta",
+      "quote": "The Wari sealed up and tried to protect the site as if intending to return.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pikillaqta",
+        "url": "https://en.wikipedia.org/wiki/Pikillaqta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "pikillaqta-93501bfe",
+      "kind": "observation",
+      "note": "Pikillaqta lies at 3,200 m above sea level in the Lucre Basin of the eastern Cusco Valley, an area of grassy hills mixed with rock and sand.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Pikillaqta is located 3,200 meters above sea level in the Lucre Basin of the eastern Valley of Cusco, an area characterized by grassy hills mixed with rock and sand.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pikillaqta",
+        "url": "https://en.wikipedia.org/wiki/Pikillaqta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pikillaqta-a98d403d",
+      "kind": "observation",
+      "note": "In sector 3, Unit 34 was barely finished: the building was full of sterile soil, the walls were unfinished, the floor was not laid and the offerings were not placed in the corners.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pikillaqta",
+      "quote": "In sector 3 Unit 34 showed little amount of completion; the building was full of sterile soil, the walls were unfinished, the floor was not laid, and the offerings in there were not placed in the corners.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pikillaqta",
+        "url": "https://en.wikipedia.org/wiki/Pikillaqta"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pikillaqta"
+}

@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "ballynoe-stone-circle-1ebf72b8",
+      "kind": "observation",
+      "note": "A ditch may originally have surrounded the circle, and a pair of stones outside its western edge, perhaps marking an entrance, has been recorded as aligned with the spring equinox sunrise.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A ditch may have surrounded it originally, with a pair of stones outside the western edge perhaps marking an entrance point which has been recorded as being aligned with the Spring Equinox (the midpoint between the Winter and Summer Solstices) on 21 March of each year.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ballynoe stone circle",
+        "url": "https://en.wikipedia.org/wiki/Ballynoe_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "ballynoe-stone-circle-287b879a",
+      "kind": "interpretation",
+      "note": "Excavation uncovered a three-compartment slab feature at the west end of the cairn, suggesting the court tomb tradition, and a single stone cist at the east end, suggesting the passage tomb tradition; no interpretation is generally accepted.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ballynoe stone circle",
+      "quote": "Excavation uncovered a slab feature with three compartments at the west end of the cairn, which could suggest the court tomb tradition, and a single stone cist at the east end which could point to the passage tomb tradition, but there is no generally accepted interpretation.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ballynoe stone circle",
+        "title": "Ballynoe ‘Stone Circle’ | Department for Communities",
+        "url": "https://www.communities-ni.gov.uk/heritage-sites/ballynoe-stone-circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "ballynoe-stone-circle-79a17b80",
+      "kind": "interpretation",
+      "note": "Gabriel Cooney suggests the site may originally have been a long cairn in the court tomb tradition, with a kerbed round mound in the passage tomb tradition added later.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Gabriel Cooney suggests that it may originally have been a long cairn in the court tomb tradition (like Audleystown), with a kerbed round mound in the passage tomb tradition added later.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ballynoe stone circle",
+        "url": "https://en.wikipedia.org/wiki/Ballynoe_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro",
+        "ceramic"
+      ],
+      "id": "ballynoe-stone-circle-96241e6e",
+      "kind": "interpretation",
+      "note": "Waddell believed that the cup-marked stones and Carrowkeel Ware connect the site to passage tombs such as Carrowkeel Megalithic Cemetery.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Waddell believed that the cup marked stones and presence of Carrowkeel Ware connects the site to passage tombs like those at Carrowkeel Megalithic Cemetery .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ballynoe stone circle",
+        "url": "https://en.wikipedia.org/wiki/Ballynoe_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "ballynoe-stone-circle-9fa67e36",
+      "kind": "observation",
+      "note": "Three pairs of stones stand outside the circle, and four stones on its western edge form an entrance 2.1 m wide.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Three pairs of stones are positioned outside the circle, and four stones on the western edge of the circle form an entrance, 2.1 m (6 ft 11 in) wide to the circle.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ballynoe stone circle",
+        "url": "https://en.wikipedia.org/wiki/Ballynoe_stone_circle"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ballynoe stone circle"
+}

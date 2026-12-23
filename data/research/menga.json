@@ -1,0 +1,64 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "menga-2ca8850b",
+      "kind": "observation",
+      "note": "A 1988 excavation by the University of Málaga's Area of Prehistory around the Viera dolmen identified significant evidence of settlement and funerary practices in Antiquity.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Viera dolmen",
+      "quote": "The archaeological excavation carried out in 1988 by the University of Málaga’s Area of Prehistory in the surrounding area of the Viera dolmen identified significant evidence of settlement and funerary practices in Antiquity.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Menga",
+        "title": "Evidence for settlemen and burial practices at the dolmens of Menga and Viera in Antiquity: The 1988 excavation - Lund University",
+        "url": "https://portal.research.lu.se/en/publications/evidencias-de-asentamiento-y-pr%C3%A1cticas-funerarias-en-los-d%C3%B3lmenes"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "menga-54b5c9f7",
+      "kind": "observation",
+      "note": "Menga stands 70 metres (230 ft) from the Dolmen de Viera and about 4 kilometres (2.5 mi) from the subterranean Tholos de El Romeral.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Menga",
+      "quote": "The dolmen sits 70 metres (230 ft) from the Dolmen de Viera and about 4 kilometres (2.5 mi) from another subterranean structure known as Tholos de El Romeral .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dolmen of Menga",
+        "url": "https://en.wikipedia.org/wiki/Dolmen_of_Menga"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "layers"
+      ],
+      "id": "menga-a89ebaa5",
+      "kind": "observation",
+      "note": "High-resolution geological mapping and petrographic and stratigraphic analyses establish the precise provenance of the massive stones used to build Menga.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Menga",
+      "quote": "Our study (based on high-resolution geological mapping as well as petrographic and stratigraphic analyses) reveals key geological and archaeological evidence to establish the precise provenance of the massive stones used in the construction of this monument.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Menga",
+        "title": "(PDF) A multimethod approach to the genesis of Menga, a World Heritage megalith",
+        "url": "https://www.academia.edu/106294918/A_multimethod_approach_to_the_genesis_of_Menga_a_World_Heritage_megalith"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Menga"
+}

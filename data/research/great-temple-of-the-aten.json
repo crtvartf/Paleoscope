@@ -1,0 +1,133 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-temple-of-the-aten-038a4566",
+      "kind": "observation",
+      "note": "The first court had a high altar with small chapels and chambers on either side.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Great Temple of the Aten",
+      "quote": "The first court had a high altar with small chapels and chambers on either side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Great Temple of the Aten",
+        "url": "https://en.wikipedia.org/wiki/Great_Temple_of_the_Aten"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-temple-of-the-aten-055538d9",
+      "kind": "observation",
+      "note": "The first great pylon directly ahead was the entrance into the Per-Hai, with swinging doors and five pairs of tall masts with crimson pennants flanking the doorway.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The first great pylon directly ahead was the entrance into the Per-Hai and it had swinging doors and five pairs of tall masts with crimson pennants flanking the doorway.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Great Temple of the Aten",
+        "url": "https://en.wikipedia.org/wiki/Great_Temple_of_the_Aten"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-temple-of-the-aten-0c71ea41",
+      "kind": "observation",
+      "note": "String was used to lay out structural elements such as offering tables and pits on a plaster floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Great Temple of the Aten",
+      "quote": "To lay out structural elements like offering tables and pits on a plaster floor, string was used.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Great Temple of the Aten",
+        "url": "https://en.wikipedia.org/wiki/Great_Temple_of_the_Aten"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-temple-of-the-aten-1bf39571",
+      "kind": "observation",
+      "note": "In some places the string was pushed into the plaster floor, leaving a shallow groove.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Great Temple of the Aten",
+      "quote": "In some instances the string was even pushed into the plaster floor, leaving a shallow groove.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Great Temple of the Aten",
+        "url": "https://en.wikipedia.org/wiki/Great_Temple_of_the_Aten"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-temple-of-the-aten-25e6c454",
+      "kind": "observation",
+      "note": "The Great Temple was oriented east-west, and its western entrance lay along the Royal Road, which ran through the city parallel to the Nile.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The Temple was oriented on an east-west axis and the western entrance to the Great Temple was along the Royal Road, a road that ran through the city and parallel to the Nile River.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Great Temple of the Aten",
+        "url": "https://en.wikipedia.org/wiki/Great_Temple_of_the_Aten"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "great-temple-of-the-aten-5ff18cf6",
+      "kind": "observation",
+      "note": "To the left of the main entrance stood a columned pavilion, with small chapels on both the left and the right.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "On the left of the main entrance to the Temple was a columned pavilion and on both the left and the right were small chapels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Great Temple of the Aten",
+        "url": "https://en.wikipedia.org/wiki/Great_Temple_of_the_Aten"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-temple-of-the-aten-f9eb403e",
+      "kind": "observation",
+      "note": "The chapels beside the first court, originally built for Queen Kiya, were later taken over by the elder princesses.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Great Temple of the Aten",
+      "quote": "These chapels, originally built for Queen Kiya , were later taken over by the elder princesses.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Great Temple of the Aten",
+        "url": "https://en.wikipedia.org/wiki/Great_Temple_of_the_Aten"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Great Temple of the Aten"
+}

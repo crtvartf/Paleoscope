@@ -1,0 +1,192 @@
+{
+  "sites": {
+    "Giza": [
+      {
+        "topic": "Khufu · chambers",
+        "query": "Great Pyramid chambers gallery",
+        "match": "king s chamber|queen s chamber|grand gallery|granite (?:block|beam)|chamber wall"
+      },
+      {
+        "topic": "Khufu · scanning",
+        "query": "Khufu muon corridor void",
+        "match": "north face corridor|\\bnfc\\b|chevron|muon|big void"
+      },
+      {
+        "topic": "Sphinx · geology",
+        "query": "Great Sphinx limestone erosion weathering",
+        "followup": "\"Great Sphinx\" weathering enclosure stratigraphy",
+        "match": "sphinx.*(?:erosion|weather|bedrock|limestone)"
+      },
+      {
+        "topic": "Khafre · temples",
+        "query": "Khafre valley temple causeway",
+        "followup": "\"Khafre\" pyramid temple stone",
+        "match": "valley temple|khafre.*temple|causeway"
+      },
+      {
+        "topic": "Menkaure",
+        "query": "Menkaure pyramid granite",
+        "match": "menkaure|mycerinus"
+      },
+      {
+        "topic": "Osiris Shaft",
+        "query": "Osiris shaft excavation",
+        "followup": "\"Osiris Shaft\" Egypt tomb",
+        "match": "osiris shaft|shaft of osiris"
+      },
+      {
+        "topic": "Settlement",
+        "query": "Heit el Ghurab workers settlement excavation",
+        "followup": "\"Heit el-Ghurab\" animal bones",
+        "match": "heit el|workers settlement|workers village|barracks"
+      },
+      {
+        "topic": "Landscape",
+        "query": "pyramids Nile branch sediment harbour",
+        "followup": "palaeochannel Nile sediment core",
+        "match": "nile|khufu branch|harbou?r|floodplain|pollen"
+      },
+      {
+        "topic": "Quarries",
+        "query": "pyramid limestone quarry petrography",
+        "followup": "petrographic analysis limestone Egyptian pyramids",
+        "match": "quarr|tura limestone"
+      },
+      {
+        "topic": "Dating",
+        "query": "pyramids radiocarbon dating mortar",
+        "followup": "radiocarbon old kingdom monuments chronology dates",
+        "match": "radiocarbon|carbon 14|14c|cal bc"
+      },
+      {
+        "topic": "Cemeteries",
+        "query": "western cemetery mastaba tomb",
+        "match": "cemeter|mastaba|burial|tomb"
+      },
+      {
+        "topic": "Material culture",
+        "query": "settlement pottery faunal remains",
+        "match": "pottery|vessel|ceramic|statuette|sculpture|wooden|pigment"
+      },
+      {
+        "topic": "Khufu · boats",
+        "query": "Khufu solar boat wood",
+        "followup": "\"Khufu\" second boat timbers",
+        "match": "solar boat|khufu ship|boat pit"
+      },
+      {
+        "topic": "Sphinx · restoration",
+        "query": "Sphinx restoration geology conservation",
+        "followup": "\"Great Sphinx\" deterioration conservation groundwater",
+        "match": "sphinx.*(?:restor|repair|conserv)"
+      },
+      {
+        "topic": "Masonry",
+        "query": "pyramid casing stones construction",
+        "match": "mortar|masonry|limestone|casing|stone block|granite"
+      },
+      {
+        "topic": "Survey",
+        "query": "plateau geophysical archaeological survey",
+        "match": "geophys|survey|tomography|resistivity|radar|ultrasonic"
+      },
+      {
+        "topic": "Great Sphinx",
+        "match": "sphinx"
+      },
+      {
+        "topic": "Khufu",
+        "match": "khufu|cheops|great pyramid"
+      },
+      {
+        "topic": "Khafre",
+        "match": "khafre|chephren"
+      }
+    ]
+  },
+  "research": {
+    "Türkiye": {
+      "periods": [
+        "Phrygian",
+        "Hittite",
+        "Roman",
+        "Byzantine",
+        "Seljuk",
+        "Ottoman"
+      ],
+      "terms": [
+        "kazı",
+        "tunç çağ"
+      ],
+      "stop": [
+        "Anatolia",
+        "Cappadocia"
+      ],
+      "fallback_queries": [
+        "{site} kazı raporu"
+      ],
+      "thematic_places": [
+        "Anatolia",
+        "Cappadocia",
+        "Byzantine",
+        "Middle East Technical University"
+      ]
+    },
+    "Peru": {
+      "periods": [
+        "Inca"
+      ]
+    },
+    "Derinkuyu": {
+      "terms": [
+        "tuff",
+        "ignimbrite",
+        "caldera",
+        "underground city"
+      ],
+      "queries": {
+        "local_archives": "{site} underground city excavation report thesis",
+        "geology_formation": "{site} geology tuff tunnel geomechanical survey",
+        "underground_passages": "{site} underground tunnels passages survey",
+        "shafts_ventilation": "{site} ventilation shaft well survey"
+      },
+      "fallback_queries": [
+        "{site} yeraltı şehri kazı raporu jeoloji"
+      ]
+    },
+    "Kaymaklı": {
+      "terms": [
+        "tuff",
+        "ignimbrite",
+        "caldera",
+        "underground city"
+      ],
+      "queries": {
+        "local_archives": "{site} underground city excavation report thesis",
+        "geology_formation": "{site} geology tuff tunnel geomechanical survey",
+        "underground_passages": "{site} underground tunnels passages survey",
+        "shafts_ventilation": "{site} ventilation shaft well survey"
+      },
+      "fallback_queries": [
+        "{site} yeraltı şehri kazı raporu jeoloji"
+      ]
+    },
+    "Özkonak": {
+      "terms": [
+        "tuff",
+        "ignimbrite",
+        "caldera",
+        "underground city"
+      ],
+      "queries": {
+        "local_archives": "{site} underground city excavation report thesis",
+        "geology_formation": "{site} geology tuff tunnel geomechanical survey",
+        "underground_passages": "{site} underground tunnels passages survey",
+        "shafts_ventilation": "{site} ventilation shaft well survey"
+      },
+      "fallback_queries": [
+        "{site} yeraltı şehri kazı raporu jeoloji"
+      ]
+    }
+  }
+}

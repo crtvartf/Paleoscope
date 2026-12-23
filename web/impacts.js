@@ -1,37 +1,24 @@
-// Approximate regional outlines in [latitude, longitude]. Never infer damage from inclusion.
-const ash='https://pubs.usgs.gov/of/1986/0342/report.pdf#page=4'
-const tsunami='https://www.ngi.no/globalassets/dokumenter/prosjekter/initiator/stg_ngi_numerical_modelling_storegga.pdf#page=15'
-const deposits='https://nora.nerc.ac.uk/id/eprint/513298/1/IR_15_043%20%20BGS%20Tsunami%20catalogue%20update.pdf#page=16'
-const records={
-  7700:{
-    origin:[42.94,-122.1],view:[45,-117,1.65],
-    zone:[[42,-122.6],[45,-123.3],[48,-123.5],[50,-122.4],[52,-119.5],[53,-116],[53,-113],[51,-110],[48,-108],[44,-107],[41,-107.5],[39,-109],[37,-112],[36,-116],[36.5,-120],[39,-121.7]],
-    caption:'Stripes show the approximate minimum extent of ashfall.',
-    credit:'USGS · distribution map',url:ash,
-    evidence:[[48.62,-113.75,'Sperry Glacier · ash in moraine soils','https://pubs.usgs.gov/bul/1902/report.pdf#page=50'],
-      [48.8,-121.4,'Upper Skagit · lake sediment','https://www.usgs.gov/publications/deposition-mount-mazama-tephra-a-landslide-dammed-lake-upper-skagit-river-state']]
-  },
-  8150:{
-    origin:[64,4],view:[60,1,2.4],
-    zone:[[64.7,3],[64,6],[62,5],[59,5.5],[57,6],[55,4],[55,-1.5],[56,-3.3],[57.6,-2],[58.5,-3.7],[59.7,-3.8],[61.5,-2.5],[63,0]],
-    caption:'Stripes show part of the wave path, not the flood boundary.',
-    credit:'NGI · wave modelling',url:tsunami,
-    evidence:[[60.45,-1.3,'Sullom Voe · tsunami sand in peat',deposits],[56.05,-3.2,'Firth of Forth · coastal deposits',deposits]]
-  },
-  12900:{view:[72.58,-38.47,2],evidence:[[72.58,-38.47,'Greenland · GISP2 ice core records rapid cooling','https://www.icecoredata.org/GISP2/contribseries/full/06.html']]},
-  14600:{view:[-17.55,-149.5,5],evidence:[[-17.55,-149.5,'Tahiti · coral cores record rising sea level','https://www.nature.com/articles/nature10902']]}
-}
+// Regional outlines are approximate [latitude, longitude] and come from data/events.json. Never infer damage from inclusion.
 const el=id=>document.getElementById(id)
 let current,mode,age,marker,catalogue,move,refresh,pattern
-export function setupImpacts(getSites,focus,redraw){
+const byEvent=new Map()
+const stances=[['supports','Supports'],['disputes','Disputes'],['alternative','Alternative']]
+export function setupImpacts(getSites,focus,redraw,events=[]){
   catalogue=getSites;move=focus;refresh=redraw
-  for(const name of ['affected','evidence'])el(name+'View').onclick=()=>view(mode===name?defaultView():name)
+  byEvent.clear()
+  for(const e of events){
+    byEvent.set(e.id,{...e.map,bp:e.bp,claims:e.claims||[],
+      evidence:(e.evidence||[]).map(([lat,lon,label,url])=>({pos:[lat,lon],label,url}))})
+  }
+  for(const name of ['affected','evidence','claims'])el(name+'View').onclick=()=>view(mode===name?defaultView():name)
 }
 function defaultView(){return current?.zone?'impact':null}
-export function selectImpact(year,button){
-  age=year;marker=button;current=records[year]
-  el('eventViews').hidden=!current
+export function selectImpact(event,button){
+  marker=button;current=event?byEvent.get(event.id):null;age=current?.bp
   el('affectedView').hidden=!current?.zone
+  el('evidenceView').hidden=!current?.evidence.length
+  el('claimsView').hidden=!current?.claims.length
+  el('eventViews').hidden=[...el('eventViews').children].every(b=>b.hidden)
   view(defaultView())
 }
 function inside(site,polygon){
@@ -57,18 +44,45 @@ function view(next){
     return node
   }
   function link(label,url){
-    const a=row('a',label+' ↗')
+    if(!url)return label&&row('p',label)   // a missing URL never becomes a link to "undefined"
+    const a=row('a',(label||'Source')+' ↗')
     a.href=url;a.target='_blank';a.rel='noopener'
   }
   if(mode==='impact'){
     row('p',current.caption)
     link(current.credit,current.url)
   }else if(mode==='evidence'){
-    current.evidence.forEach(([a,b,label,url],i)=>{
+    current.evidence.forEach(({pos,label,url},i)=>{
       const line=row('button',(i+1)+' · '+label)
-      line.onclick=()=>move(a,b,7)
+      line.onclick=()=>move(...pos,7)
       link('Study',url)
     })
+  }else if(mode==='claims'){
+    for(const [stance,heading] of stances){
+      const list=current.claims.filter(c=>c.stance===stance)
+      if(!list.length)continue
+      row('h3',heading)
+      for(const c of list){
+        const item=document.createElement('div')
+        item.className='claim'
+        const topic=document.createElement('b')
+        topic.textContent=c.topic
+        item.append(topic,' '+c.note)
+        // The quote shows as on the site Claims board: the exact words, then the credit and claim id.
+        if(c.quote){
+          const quote=document.createElement('blockquote')
+          quote.textContent=c.quote
+          item.append(quote)
+        }
+        const credit=document.createElement('small')
+        const a=document.createElement('a')
+        a.textContent=(c.source.credit||c.source.title||'Source')+' ↗'
+        a.href=c.source.url;a.target='_blank';a.rel='noopener'
+        credit.append(a,' · Claim '+c.id)
+        item.append(credit)
+        body.append(item)
+      }
+    }
   }else{
     const hits=catalogue().filter(s=>inside(s,current.zone))
     row('p',hits.length?'Within the outline · Impact unconfirmed.':'No catalogue sites inside this outline.')
@@ -80,8 +94,8 @@ function view(next){
       row('button',s.name+' · '+date).onclick=()=>move(s.lat,s.lon,5)
     }
   }
-  if(mode==='evidence'&&age===7700)move(46,-117,2.25)
-  else move(...current.view)
+  const target=mode==='evidence'&&current.evidence_view||current.view
+  if(target)move(...target)
 }
 export function drawImpact(ctx,project,w,h){
   if(!mode||!current)return
@@ -121,6 +135,6 @@ export function drawImpact(ctx,project,w,h){
     ctx.restore()
   }
   if(current.origin)pin(current.origin)
-  if(mode==='evidence')current.evidence.forEach((p,i)=>pin(p,i+1))
+  if(mode==='evidence')current.evidence.forEach((p,i)=>pin(p.pos,i+1))
   ctx.restore()
 }

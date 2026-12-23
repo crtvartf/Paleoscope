@@ -1,0 +1,210 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hattusa-00d21b4c",
+      "kind": "observation",
+      "note": "Signs of final destruction by fire are present, but it probably happened after the Hittite royal family, elites and state apparatus had already left the city.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Hattusa",
+      "quote": "Signs of final destruction by fire have been noted, but this destruction probably occurred after the city had already been abandoned by the Hittite royal family, elites, and state apparatus.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hattusa",
+        "url": "https://en.wikipedia.org/wiki/Hattusa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hattusa-07d6e771",
+      "kind": "observation",
+      "note": "Excavations suggest Hattusa was gradually abandoned over several decades as the Hittite empire disintegrated.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Hattusa",
+      "quote": "Excavations suggest that Hattusa was gradually abandoned over a period of several decades as the Hittite empire disintegrated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hattusa",
+        "url": "https://en.wikipedia.org/wiki/Hattusa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hattusa-0a5db9d6",
+      "kind": "phase",
+      "note": "3400 sealed bullae and clay lumps date from the second half of the 13th century BC.",
+      "old": 3250,
+      "part": "unexcavated extent",
+      "place": "Hattusa",
+      "quote": "3400 sealed bullae and clay lumps dating from the 2nd half of the 13th century BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hattusa",
+        "url": "https://en.wikipedia.org/wiki/Hattusa"
+      },
+      "young": 3201
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "layers"
+      ],
+      "id": "hattusa-2423cba9",
+      "kind": "observation",
+      "note": "Groundwater records show that the ponds were fed by layered aquifers opened at their source horizons directly at the uphill edge of each pond.",
+      "old": -1,
+      "part": "water management",
+      "place": "Hattusa",
+      "quote": "An investigation based on time series of measured groundwater levels, showed that the ponds were supplied from layered aquifers which were opened at their source horizons directly at the uphill edge of the pond.",
+      "source": {
+        "class": "curated",
+        "credit": "Hartmut Wittenberg, Hafzullah Aksoy · 2024",
+        "title": "Filling the ponds of Hattuşa - a geohydrological approach to determine inflows by time and volume",
+        "url": "https://doi.org/10.1007/s12665-024-11781-1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "hattusa-41b41fba",
+      "kind": "observation",
+      "note": "At Hattuşa, the Hittite capital more than 3,000 years ago, large sedimented water storage ponds have been uncovered since 1998.",
+      "old": -1,
+      "part": "water management",
+      "place": "Hattusa",
+      "quote": "In the ruins of Hattuşa, the capital of the Hittite Empire more than 3,000 years ago, large, sedimented water storage ponds have been uncovered since 1998.",
+      "source": {
+        "class": "curated",
+        "credit": "Hartmut Wittenberg, Hafzullah Aksoy · 2024",
+        "title": "Filling the ponds of Hattuşa - a geohydrological approach to determine inflows by time and volume",
+        "url": "https://doi.org/10.1007/s12665-024-11781-1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hattusa-82ac4405",
+      "kind": "observation",
+      "note": "Excavation in 1990-91 in the Westbau building of the upper city found 3400 sealed bullae and clay lumps dating from the second half of the 13th century BC.",
+      "old": 3250,
+      "part": "unexcavated extent",
+      "place": "Hattusa",
+      "quote": "Another significant find during the 1990-91 excavation season in the \"Westbau\" building of the upper city, was 3400 sealed bullae and clay lumps dating from the 2nd half of the 13th century BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hattusa",
+        "url": "https://en.wikipedia.org/wiki/Hattusa"
+      },
+      "young": 3201
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hattusa-85a14f27",
+      "kind": "interpretation",
+      "note": "The Sphinx Gate and an underground tunnel (postern) with 249 hieroglyphic inscriptions are hypothesised to have served ceremonial rather than defensive purposes.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The monument, encompassing a Sphinx Gate and an underground tunnel (postern) featuring 249 hieroglyphic inscriptions, is hypothesised to have served ceremonial rather than defensive purposes.",
+      "source": {
+        "class": "curated",
+        "credit": "Leopoldo Repola, Giovanni Varriale, Massimiliano Marazzi, Vincenzo Morra et al. · 2025",
+        "title": "Survey and Analysis of Hieroglyphic Inscriptions in the Postern of Yerkapı–Ḫattuša",
+        "url": "https://doi.org/10.3390/heritage8080321"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "hattusa-8f0090cf",
+      "kind": "interpretation",
+      "note": "A monument with a Sphinx Gate and an underground tunnel (postern) carrying 249 hieroglyphic inscriptions is hypothesised to have served ceremonial rather than defensive purposes.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The monument, encompassing a Sphinx Gate and an underground tunnel (postern) featuring 249 hieroglyphic inscriptions, is hypothesised to have served ceremonial rather than defensive purposes.",
+      "source": {
+        "class": "curated",
+        "credit": "Leopoldo Repola, Giovanni Varriale, Massimiliano Marazzi, Vincenzo Morra et al. · 2025",
+        "title": "Survey and Analysis of Hieroglyphic Inscriptions in the Postern of Yerkapı–Ḫattuša",
+        "url": "https://doi.org/10.3390/heritage8080321"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hattusa-a4b5ffe7",
+      "kind": "observation",
+      "note": "The site yielded the cuneiform royal archive of clay tablets from the Hittite New Kingdom, known as the Bogazköy Archive.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Hattusa",
+      "quote": "the cuneiform royal archives of clay tablets from the Hittite Empire New Kingdom period, known as the Bogazköy Archive",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hattusa",
+        "url": "https://en.wikipedia.org/wiki/Hattusa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hattusa-b4227987",
+      "kind": "observation",
+      "note": "A tablet now in the Istanbul Archaeology Museum records the terms of a peace settlement between the Hittites and the Egyptians under Ramesses II, reached years after the Battle of Kadesh, in 1259 or 1258 BC.",
+      "old": 3259,
+      "part": "reports and local archives",
+      "place": "Hattusa",
+      "quote": "One particularly important tablet , currently on display at the Istanbul Archaeology Museum , details the terms of a peace settlement reached years after the Battle of Kadesh between the Hittites and the Egyptians under Ramesses II , in 1259 or 1258 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hattusa",
+        "url": "https://en.wikipedia.org/wiki/Hattusa"
+      },
+      "young": 3258
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hattusa-eaf6cb88",
+      "kind": "observation",
+      "note": "The Bogazköy Archive holds official correspondence and contracts, legal codes, cult ceremony procedures, oracular prophecies and literature of the ancient Near East.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Hattusa",
+      "quote": "consisting of official correspondence and contracts, as well as legal codes, procedures for cult ceremony, oracular prophecies and literature of the ancient Near East",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hattusa",
+        "url": "https://en.wikipedia.org/wiki/Hattusa"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Hattusa"
+}

@@ -1,0 +1,161 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tell-es-sultan-04ce0c9d",
+      "kind": "observation",
+      "note": "Kathleen Kenyon introduced the stratigraphic method of excavation at Tell es-Sultan, the first systematic use of it in the region.",
+      "old": -1,
+      "part": "host rock and sediment, reports and local archives",
+      "place": "Tell es-Sultan",
+      "quote": "Tell es-Sultan represents a milestone in the history of modern archaeology, since here K. M. Kenyon introduced and used, for the first time in a systemic way in the region, the stratigraphic method of archaeological excavation.",
+      "source": {
+        "class": "curated",
+        "credit": "Maura Sala · 2023",
+        "title": "Digging Up Jericho: Past, Present and Future",
+        "url": "https://doi.org/10.5325/jeasmedarcherstu.11.1.0132"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "tell-es-sultan-2de64835",
+      "kind": "phase",
+      "note": "The Tower of Jericho is an 8.5-metre-tall stone structure built in the Pre-Pottery Neolithic A period, around 8000 BCE.",
+      "old": 10000,
+      "part": "construction sequence and reuse",
+      "place": "Tell es-Sultan",
+      "quote": "The Tower of Jericho is an 8.5-metre-tall (28 ft) stone structure, built in the Pre-Pottery Neolithic A period around 8000 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell es-Sultan",
+        "url": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
+      },
+      "young": 10000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tell-es-sultan-8882964a",
+      "kind": "observation",
+      "note": "An alabastron, TS.99.A.56, was found in 1999 in a fill of collapsed mudbricks sealing an outer surface between Fortress A1 and House A2.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tell es-Sultan",
+      "quote": "In 1999, in a fill of collapsed mudbricks (F.177) sealing an outer surface (floor L.503) between Fortress A1 and House A2, was found alahastron TS.99.A.56",
+      "source": {
+        "class": "curated",
+        "credit": "Nicolo' Marchetti · 1999",
+        "title": "A Middle Bronze II alabastrom from Tell es-Sultan/Jericho and a Syro-Palestinian class of alabaster Vessels",
+        "url": "https://doi.org/10.15366/isimu1999.2.022"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "tell-es-sultan-b5a2ee43",
+      "kind": "phase",
+      "note": "The town was reoccupied in the Late Bronze Age (1550–1200 BC); the Middle Bronze city wall was refurbished with a mudbrick wall added on top of its surviving crest.",
+      "old": 3550,
+      "part": "construction sequence and reuse",
+      "place": "Tell es-Sultan",
+      "quote": "Following this destruction, the town was reoccupied again during the Late Bronze Age (1550–1200 BC), with the previous Middle Bronze city wall being refurbished by adding a mudbrick wall on top of its surviving crest.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell es-Sultan",
+        "url": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
+      },
+      "young": 3200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tell-es-sultan-bae505b7",
+      "kind": "observation",
+      "note": "The mission's research has reconstructed the long-term history of Jericho from the Neolithic to the Iron Age.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Tell es-Sultan",
+      "quote": "the mission has reconstructed the longue durée history of Jericho, from the Neolithic to the Iron Age",
+      "source": {
+        "class": "curated",
+        "credit": "Lorenzo Nigro · 2025",
+        "title": "Sapienza University Expedition to Palestine: Tell es-Sultan / ancient Jericho, a summary of the archaeological research (2019-2025)",
+        "url": "https://doi.org/10.1400/302993"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead",
+        "core"
+      ],
+      "id": "tell-es-sultan-c043d4bf",
+      "kind": "observation",
+      "note": "Finds include dishes and bowls carved from soft limestone, stone spindle whorls, possible loom weights, spatulae and drills, almost life-size stylised plaster figures, anthropomorphic and animal clay figurines, and shell and malachite beads.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Shafts",
+      "quote": "Other items discovered included dishes and bowls carved from soft limestone, spindle whorls made of stone and possible loom weights, spatulae and drills, stylised anthropomorphic plaster figures, almost life-size, anthropomorphic and theriomorphic clay figurines, as well as shell and malachite",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell es-Sultan",
+        "url": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "tower"
+      ],
+      "id": "tell-es-sultan-ce3f94cf",
+      "kind": "observation",
+      "note": "The settlement had extensive defensive walls strengthened with rectangular towers and a large cemetery of vertical shaft tombs and underground burial chambers; the elaborate funeral offerings in some may reflect the emergence of local kings.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "It was surrounded by extensive defensive walls strengthened with rectangular towers, and possessed an extensive cemetery with vertical shaft-tombs and underground burial chambers; the elaborate funeral offerings in some of these may reflect the emergence of local kings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell es-Sultan",
+        "url": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "tell-es-sultan-d6c8098c",
+      "kind": "observation",
+      "note": "Pre-Pottery Neolithic A villages have small circular dwellings, burial of the dead under building floors, hunting of wild game, cultivation of wild or domestic cereals, and no pottery.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tell es-Sultan",
+      "quote": "PPNA villages are characterized by small circular dwellings, burial of the dead under the floor of buildings, reliance on hunting wild game, the cultivation of wild or domestic cereals, and no use of pottery yet.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell es-Sultan",
+        "url": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Tell es-Sultan"
+}

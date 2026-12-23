@@ -1,0 +1,23 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kakinoshima-site-67456ea2",
+      "kind": "phase",
+      "note": "The Kakinoshima Site in Hakodate, southern Hokkaido, dates from 7000 BCE.",
+      "old": 9000,
+      "part": "general",
+      "place": "Kakinoshima Site",
+      "quote": "The Kakinoshima Site, in Hakodate, southern Hokkaido, dates from 7000 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Kakinoshima Site",
+        "title": "Summary of each archaeological site – 【official website】World Heritage Jomon Prehistoric Sites in Northern Japan",
+        "url": "https://jomon-japan.jp/en/visit/summary-of-each-archaeological-site"
+      },
+      "young": 9000
+    }
+  ],
+  "site": "Kakinoshima Site"
+}

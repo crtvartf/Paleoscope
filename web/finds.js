@@ -26,7 +26,8 @@ export function proposals(s){
 export function applyFinds(s){
   const personal=proposals(s)
   s.ownTags=[...new Set([...tags(s),...personal.map(featureKey)])]
-  s.findText=[...s.ownTags.map(k=>names[k]),...personal.map(f=>f.note)].join(' ')
+  s.findText=[...s.ownTags.map(k=>names[k]),...personal.map(f=>f.note),
+    ...(s.research||[]).map(r=>[r.note,r.place,r.part].filter(Boolean).join(' '))].join(' ')
   s.filterTags=new Set(s.ownTags)
   for(const place of s.places||[]){
     applyFinds(place)
@@ -82,19 +83,22 @@ function claimPicker(site,initial){
     if(!picker.open||started)return
     started=true
     results.textContent='Loading claims…'
-    const {catalogueClaims,journal,researchClaims,publishedClaims}=await import('./claims.js')
+    const {catalogueClaims,journal,publishedClaims}=await import('./claims.js')
     if(signal.aborted)return
     let saved
     try{saved=journal(site).value}
     catch{saved={claims:[]};form.querySelector('output').textContent='Personal claims unavailable.'}
     function append(rows){
       if(signal.aborted)return
-      items.push(...rows)
+      const seen=new Set(items.map(i=>i.text))
+      for(const row of rows){
+        if(!row.text||seen.has(row.text))continue
+        seen.add(row.text);items.push(row)
+      }
       render()
     }
     append([...saved.claims.map(i=>({...i,url:i.url||saved.sources?.find(s=>s.key===i.id)?.url})),...catalogueClaims(site)])
-    const loads=await Promise.allSettled([publishedClaims(site,signal,append),
-      researchClaims(site,signal).then(data=>{if(data)append(data.items)})])
+    const loads=await Promise.allSettled([publishedClaims(site,signal,append)])
     if(!signal.aborted&&loads.some(r=>r.status==='rejected'))results.append('Some sources could not load.')
   }
   dialog.addEventListener('close',()=>{controller.abort();results.replaceChildren();picker.ontoggle=search.oninput=null},{once:true})
@@ -102,9 +106,10 @@ function claimPicker(site,initial){
   return ()=>linked&&linked.text===note.value&&(!linked.url||linked.url===source.value)?linked:null
 }
 
+const attribute=value=>String(value).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll("'",'&#39;').replaceAll('<','&lt;').replaceAll('>','&gt;')
 export function symbols(s){
   const personal=[s,...s.places||[]].flatMap(place=>saved[id(place)]||[]).filter(active)
-  return s.tags.map(k=>`<button data-find="${k}" aria-haspopup="dialog" aria-label="${names[k]}" class="${personal.some(f=>featureKey(f)===k)?'personal':''}">${glyph(k)}<span role="tooltip" popover="manual">${names[k]}</span></button>`).join('')
+  return s.tags.filter(k=>Object.hasOwn(names,k)).map(k=>`<button data-find="${attribute(k)}" aria-haspopup="dialog" aria-label="${attribute(names[k])}" class="${personal.some(f=>featureKey(f)===k)?'personal':''}">${glyph(k)}<span role="tooltip" popover="manual">${attribute(names[k])}</span></button>`).join('')
 }
 
 function card(host,label,text,url){
@@ -186,8 +191,8 @@ export function editFinds(s,changed,key='',site=s,initial=null){
       const label=place===s?'Catalogue citation':place.name+' · Catalogue citation'
       for(const e of place.evidence){
         if(!e.keys.includes(k))continue
-        const row=card(mine,e.research?place.name:label,e.note,citation(e.url))
-        if(k==='carbon'&&!e.research){
+        const row=card(mine,e.claim?place.name:label,e.note,citation(e.url))
+        if(k==='carbon'&&!e.claim){
           const button=document.createElement('button')
           button.type='button'
           button.textContent='Inspect samples'
@@ -197,7 +202,7 @@ export function editFinds(s,changed,key='',site=s,initial=null){
       }
       supportCards(mine,place,new Set([k]))
       if(place!==s)for(const f of saved[id(place)]||[]){
-        if(active(f)&&featureKey(f)===k)card(mine,place.name+' · My proposal · unreviewed',f.note,citation(f.url))
+        if(active(f)&&featureKey(f)===k)card(mine,place.name+' · My proposal',f.note,citation(f.url))
       }
     }
     entries.forEach((f,i)=>{
@@ -207,7 +212,7 @@ export function editFinds(s,changed,key='',site=s,initial=null){
         card(mine,'Wedge slots · Retired feature',f.note,url)
         return
       }
-      const state=f.retracted?'Retracted':f.claim?'Linked claim':url?'My proposal · unreviewed':'Draft · needs a source'
+      const state=f.retracted?'Retracted':f.claim?'Linked claim':url?'My proposal':'Draft · needs a source'
       const row=card(mine,(k?'':names[featureKey(f)]+' · ')+state,f.note,url)
       const action=document.createElement('button')
       action.type='button'
@@ -254,7 +259,7 @@ export function editFinds(s,changed,key='',site=s,initial=null){
       source.setCustomValidity('Already cited for this feature. Restore it if retracted.')
     if(!source.reportValidity())return
     const list=[...entries]
-    list[draft??list.length]={key:k,note:note.value.trim(),url:url.href,...(claim?{claim:claim.id||claim.refs?.[0]?.id||claim.label,claimLabel:claim.label}:{}),created:new Date().toISOString()}
+    list[draft??list.length]={key:k,note:note.value.trim(),url:url.href,...(claim?{claim:claim.claimId||claim.id||claim.refs?.[0]?.id||claim.label,claimLabel:claim.label}:{}),created:new Date().toISOString()}
     save(list)
   }
 }

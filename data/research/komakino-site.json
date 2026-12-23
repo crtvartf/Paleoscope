@@ -1,0 +1,99 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "komakino-site-3f338ee3",
+      "kind": "observation",
+      "note": "Komakino consists of large concentric stone circles on an artificially flattened plateau.",
+      "old": -1,
+      "part": "general",
+      "place": "Komakino Site",
+      "quote": "The site consists of large concentric stone circles located on an artificially flattened plateau",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Komakino Site",
+        "url": "https://en.wikipedia.org/wiki/Komakino_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "komakino-site-84677985",
+      "kind": "observation",
+      "note": "The stone circle is 55 m in diameter, with a 2.5 m central ring, a 29 m middle ring and a 35 m outer ring.",
+      "old": -1,
+      "part": "general",
+      "place": "Komakino Site",
+      "quote": "The stone circle has a diameter of 55 meters, with a 2.5 meter central ring surrounded by a 29-meter diameter middle ring and a 35 meters diameter outer ring.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Komakino Site",
+        "url": "https://en.wikipedia.org/wiki/Komakino_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "komakino-site-92574a7f",
+      "kind": "observation",
+      "note": "The site lies between the Arakawa and Nyunai rivers in the western foothills of the Hakkōda Mountains, southeast of Aomori city centre.",
+      "old": -1,
+      "part": "general",
+      "place": "Komakino Site",
+      "quote": "between the Arakawa River and the Nyunai River in the western foothills of the Hakkōda Mountains to the southeast of the city center of Aomori",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Komakino Site",
+        "url": "https://en.wikipedia.org/wiki/Komakino_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "komakino-site-ca226822",
+      "kind": "observation",
+      "note": "The site was built on a slope that had to be partly levelled.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Komakino Site",
+      "quote": "it was built on a slope which needed to be partially leveled",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Komakino Site",
+        "url": "https://en.wikipedia.org/wiki/Komakino_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "komakino-site-ff6a0d2b",
+      "kind": "phase",
+      "note": "The site contains the ruins of a late Jōmon settlement dated to about 2000–1500 BC.",
+      "old": 4000,
+      "part": "general",
+      "place": "Komakino Site",
+      "quote": "containing the ruins of a late Jōmon period (approx. 2000–1500 BC) settlement",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Komakino Site",
+        "url": "https://en.wikipedia.org/wiki/Komakino_Site"
+      },
+      "young": 3500
+    }
+  ],
+  "site": "Komakino Site"
+}

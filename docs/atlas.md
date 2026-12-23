@@ -2,6 +2,28 @@
 
 [Back to Paleoscope](../README.md)
 
+## Things to try
+
+**Follow a vanished coastline.** Move the timeline to 21,000 years ago and look between Britain and continental Europe. Scrub toward today to see the North Sea return. The map uses modern depths and a global sea-level curve. Local shorelines can differ substantially.
+
+**Explore Doggerland.** Choose **Countries & areas → Areas → Doggerland** to locate the North Sea survey. Select a channel or core to inspect the evidence. The [survey overlay](doggerland.md) spans several periods.
+
+**Open a site.** Choose Egypt, then Giza. Click the date to compare evidence, open a glyph to inspect its citations or use **Monuments → Show all 7 on map** to find individual pyramids, temples and the Osiris Shaft. **Finds** links to 3D scans. **Notebook** keeps personal notes and sources in your browser.
+
+![Egypt in satellite view with Giza selected and its photographs, evidence glyphs, date and site tabs open](screenshots/giza.png)
+
+**Compare site histories.** Open Yumuktepe and choose [Chronology](#comparing-ages). Search for another site to compare its dates. Open the [Claims board](#claims-board) to drag claims onto the canvas, attach sources, write notes and connect competing interpretations.
+
+**Search by observation.** Open **Features** and select several glyphs. Try **Notable chemicals** and **Human remains**. Switch from **Match any** to **Match all** to narrow the results, then open **Sources** to compare citations.
+
+![The feature picker with colored glyphs for objects, human activity and water, and two features selected](screenshots/glyphs.png)
+
+**Open a catastrophe.** Select an event icon below the timeline, such as the Storegga tsunami, to see its outline, affected sites, evidence and [claims](#exploring-an-event).
+
+**Study a video.** Open **Hawara → Sources & media → Videos → Study video**, or paste a YouTube link into **+ Add source**. See [Video study](research.md#video-study).
+
+**Add a personal site.** Choose **+ Add site**, pick a point or enter coordinates, and record an observation and HTTPS citation. [Personal sites](#personal-sites) stay in the current browser.
+
 ## Explore
 
 **Countries** selects the geographic area. Click a country on the map to focus it, Shift-click to toggle additional countries, or use the searchable checkbox list. Selected countries restrict the map, search results and Saved list. An empty selection includes the world. Zooming out preserves that selection. **Fit selection** frames the main landmasses, returning to the globe for widely separated choices. Right-click the map or use the globe × button beside zoom to clear all countries. Shift-click a selected country to remove just that one. Other filters stay in place.
@@ -23,13 +45,13 @@ Select a site to open four tabs. The date opens dating evidence and **Sources & 
 - **Finds** shows recorded observations and up to three links to external 3D scans. At Giza, select Khafre’s Valley Temple under the statue to inspect the findspot.
 - **Notebook** saves research notes and HTTPS sources in this browser profile. Add a title, type and optional context. The three most recent links appear here. Search, edit or remove links in **Sources & media → My sources**. Personal links and their search terms stay in the browser. Saving a link alone does not activate a feature. Clearing site data removes personal notes, links, feature proposals and bookmarks.
 
-Run `python3 check_panels.py` against the preview for desktop and mobile checks.
+Run `python3 checks/check_panels.py` against the preview for desktop and mobile checks.
 
 ## Claims board
 
-Open **Claims board** on a site. Search the list on the right by glyph, text or source. **Claims** shows or hides the list. On phones it starts closed. The list starts with individual monuments and recorded features. A single observation can document multiple features. At Giza, for example, the Osiris Shaft record includes human remains and ceramics. The list also includes dates, differing interpretations, personal proposals, approved research and timestamped video notes where available. Select a name to read the full text. Review source links before relying on an observation. A single research entry may summarize several claims from the same publication. The board keeps a snapshot of the wording when placed. Recheck the list and source for later changes.
+Open **Claims board** on a site. Search the list on the right by glyph, text or source. **Claims** shows or hides the list. On phones it starts closed. The list starts with individual monuments and recorded features. A single observation can document multiple features. At Giza, for example, the Osiris Shaft record includes human remains and ceramics. The list also includes dates, differing interpretations, personal proposals, research claims and timestamped video notes where available. Select a name to read the full text. Review source links before relying on an observation. A single research entry may summarize several claims from the same publication. The board keeps a snapshot of the wording when placed. Recheck the list and source for later changes.
 
-In the local edition, **Site claims** includes shortlisted research drafts alongside catalogue and personal entries. Choose **Research drafts** to isolate the shortlist or **Needs review** for flagged and unchecked drafts. Topic filters include both. Select **Sources** to inspect the quotation and attribution. Placing a draft on your board saves a private snapshot without approving it.
+Research claims from the open dataset appear in the list with their source. Each one is labelled **Curated source** or **Independent voice** after the kind of source it comes from. On your own server, claims from your private local layer in `local/research/` appear too, marked **My research**. Select **Sources** to inspect the quotation and attribution. Placing a claim on your board saves a private snapshot. It does not change the claim.
 
 - Drag a glyph from the list to place it. Dragging it again moves the same card. Pressing Enter on a focused claim places a card automatically and **Locate** recentres it. Each name sits above its glyph. Hover to read the full observation. Click or tap to keep the details open. Select the glyph again or click the background to close them.
 - **Sources** opens the references for one item. You can append HTTPS links before or after placing it. Your links stay in this browser and you can remove them without changing catalogue references.
@@ -63,13 +85,13 @@ Use **+** on a site or monument to propose a feature. Enter an observation and a
 
 Open a glyph to inspect its citations. **Retract** withdraws one personal citation. If it was the last source for a personal feature, the glyph disappears from the card and filters. Use **+** to restore a withdrawn citation or supply a source for an older draft. Catalogue citations are read-only. Use **Features → Sources** after selecting glyphs to compare evidence across the matching sites. The comparison includes individual monuments.
 
-Each row in `data/features.psv` links one observation and URL to one or more glyph keys for a site. Multiple rows can support a feature. For a monument, `data/places.psv` supplies the source, summary and glyph keys. New text in the finds field alone cannot create a glyph. Include specific supporting evidence when adding a site. The catalogue includes broad site references whose coverage still needs individual review. See [the review proposal](../HOSTING.md#community-review-proposal) for the future shared workflow.
+Each row in `data/features.psv` links one observation and URL to one or more glyph keys for a site. Multiple rows can support a feature. For a monument, `data/places.psv` supplies the source, summary and glyph keys. New text in the finds field alone cannot create a glyph. Include specific supporting evidence when adding a site. The catalogue includes broad site references whose coverage still needs individual review. To contribute evidence, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Places within sites
 
 Choose **Giza → Monuments → Show all 7 on map** to frame the complex in country view. The country map automatically switches between a site and its places as you zoom. A place has its own source, description, glyphs and personal observations. The parent shows each glyph once. Open it for site and monument citations with their location names. Edit personal citations at their original location. A search or glyph filter matches the parent once. The date filter selects sites. A disputed Sphinx date does not date the pyramids or shafts.
 
-The prototype uses approximate positions from `data/places.psv`. See the [plateau plan](https://commons.wikimedia.org/wiki/File:Giza_pyramid_complex_(multilingual_map).svg), [Valley Temple map](https://mapcarta.com/32903444) (© OpenStreetMap contributors) and [shaft excavation report](https://lah.ru/wp-content/uploads/2018/04/Zahi-Hawass-Shaft-of-Osiris.pdf). The Osiris Shaft pin marks a general area beneath the causeway. The terrain layer has limited detail at monument scale. Run `python3 check_places.py` against the preview for desktop and phone checks.
+The prototype uses approximate positions from `data/places.psv`. See the [plateau plan](https://commons.wikimedia.org/wiki/File:Giza_pyramid_complex_(multilingual_map).svg), [Valley Temple map](https://mapcarta.com/32903444) (© OpenStreetMap contributors) and [shaft excavation report](https://lah.ru/wp-content/uploads/2018/04/Zahi-Hawass-Shaft-of-Osiris.pdf). The Osiris Shaft pin marks a general area beneath the causeway. The terrain layer has limited detail at monument scale. Run `python3 checks/check_places.py` against the preview for desktop and phone checks.
 
 ## Glaciers and past coastlines
 
@@ -77,7 +99,7 @@ The prototype uses approximate positions from `data/places.psv`. See the [platea
 
 The ice margins use [Gowan et al., PaleoMIST 1.0](https://doi.org/10.1594/PANGAEA.905800) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [reconstruction paper](https://doi.org/10.1038/s41467-021-21469-w). The atlas uses 11 quarter-degree grids from 0 to 25,000 years BP at 2,500-year intervals. It treats modeled thickness of at least 10 m as ice to suppress edge noise and interpolates signed grid distances between successive margins. The intermediate outlines are illustrative. This is a continental reconstruction with limited coverage of mountain glaciers. It excludes seasonal snow and sea ice. The shoreline layer uses a separate global sea-level estimate.
 
-To rebuild the local ice asset with NumPy, SciPy, Pillow and netCDF4 installed, extract the dataset and run `python3 glaciers.py ice_reconstruction/global_grid/reconstruction_0.25_degree.nc`.
+To rebuild the local ice asset with NumPy, SciPy, Pillow and netCDF4 installed, extract the dataset and run `python3 tools/glaciers.py ice_reconstruction/global_grid/reconstruction_0.25_degree.nc`.
 
 
 Drag the sea-level timeline from 24,000 years ago to today. The curve interpolates rounded thousand-year estimates in 50-year steps, treating the past 5,000 years as near modern. This is a viewing interval, not dating precision. The event glyphs link to sources on meltwater pulse 1A, the Younger Dryas onset, the Storegga tsunami and the Mount Mazama eruption. Dates are approximate and the shelf model shows global sea level, not local disaster inundation. Enable **Hide younger sites** to filter as the timeline moves. Try the United Kingdom at 21k (−120 m) to explore the North Sea shelf. Search **Submerged site** to locate Bouldnor Cliff and Atlit Yam. Teal shows areas of today’s seabed shallower than the selected fall in sea level. A dashed line traces the estimated shoreline. Its hint disappears after 2.75 seconds. Country outlines, terrain imagery and click targets remain modern.
@@ -88,7 +110,7 @@ The local depth tiles use [NOAA ETOPO1 Ice Surface](https://www.ngdc.noaa.gov/mg
 
 At around 5500 BCE (7,450 calendar years BP), parts of the former Doggerland may still have been exposed. [Walker et al. (2020), figure 2](https://www.cambridge.org/core/journals/antiquity/article/great-wave-the-storegga-tsunami-and-the-end-of-doggerland/CB2E132445086D868BF508041CC1B827) reconstruct a transition from archipelago to coastal remnants. The global curve and modern depths cannot establish which individual islands survived.
 
-For a rebuild, unpack the [grid-registered NetCDF](https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO1/data/ice_surface/grid_registered/netcdf/ETOPO1_Ice_g_gmt4.grd.gz) and run `python3 shelf.py ETOPO1_Ice_g_gmt4.grd` with NumPy, SciPy and Pillow. Check the preview with `python3 check_coast.py`. Run `python3 check_labels.py` to check the four Taş Tepeler labels.
+For a rebuild, unpack the [grid-registered NetCDF](https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO1/data/ice_surface/grid_registered/netcdf/ETOPO1_Ice_g_gmt4.grd.gz) and run `python3 tools/shelf.py ETOPO1_Ice_g_gmt4.grd` with NumPy, SciPy and Pillow. Check the preview with `python3 checks/check_coast.py`. Run `python3 checks/check_labels.py` to check the four Taş Tepeler labels.
 
 ## Comparing ages
 
@@ -96,7 +118,7 @@ Open **Chronology** from a site or use the chevron above the Earth timeline. Sea
 
 Each site has one row. Overlapping or closely spaced phases share a brighter mark at the current zoom. Select it to choose among the original phases and their sources. Zoom in to separate nearby dates. Bars mark estimated periods, even at low zoom. Diamonds mark single date estimates. The display uses BP (years before present). Select a mark to see its date, evidence and sources. Historical references retain their original wording. A gap means the catalogue has no intervening interval. It cannot establish abandonment or uninterrupted occupation.
 
-Drag the scale to pan. Use **−** and **+** or scroll over it to zoom. **Fit** frames the compared phases. Select a phase to zoom to it or preview Earth at its midpoint. The sea-level curve shares its scale with the site rows. Drag the slider below the curve to preview coastlines and glaciers within the last 24,000 years. Older phases remain available in the comparison.
+Hold the date slider past either edge to move beyond the fitted dates. Drag farther to move faster. Drag the scale to pan or scroll over it to zoom. **Fit** frames the compared phases. Select a phase to zoom to it or preview Earth at its midpoint. The sea-level curve shares its scale with the site rows. Drag the slider below the curve to preview coastlines and glaciers within the last 24,000 years. Older phases remain available in the comparison.
 
 Earth events appear below the planetary slider. Fine ticks preserve the dates when neighbouring icons need more room. Focus, hover or select an icon for its label.
 
@@ -108,6 +130,8 @@ Selecting a regional event automatically centres the map on its source and shows
 
 **Evidence** shows numbered research locations. Select a row to zoom or follow its study link. Locations represent the named areas approximately. For the Younger Dryas and meltwater pulse 1A, only the evidence view is available. A measurement location cannot define the geographic limits of a climate change. Select the active view again to return to the overview.
 
+**Claims** lists the arguments about an event, grouped as **Supports**, **Disputes** and **Alternative**, each with its source. An event is a catastrophe that happened. Its causes, effects, dates and extent are what people argue about, so those are claims on the event. An event researched before anyone has drawn its map geometry opens with its summary and claims only.
+
 The age filter asks whether any qualifying phase could meet the minimum. The oldest end of a range determines inclusion. A dashed amber ring and an index label flag partial overlaps and hypotheses. A range may represent a period of activity, a reign or an estimated date. Read the attached evidence before interpreting it. BCE dates use a rounded 2000 CE reference and single estimates retain their approximate status.
 
 - A separately attributed proposal can keep an individual structure’s site visible beyond its reference age. The date on the card identifies disputed proposals and personal hypotheses. Open the date to compare them with the reference evidence.
@@ -115,7 +139,7 @@ The age filter asks whether any qualifying phase could meet the minimum. The old
 - Click the date on the site card to open **Dating evidence**. It separates occupation, construction and later reuse. Reuse never extends the original construction date. The 38 phase entries cover 31 sites. Other records retain approximate catalogue dates until evidence is added.
 - **Add an age hypothesis** saves a structure, observation, basis and proposed age range in this browser. You can edit or remove one proposal per site. This does not modify the SQLite catalogue. A proposal is a scenario, not an archaeological validation.
 
-The sourced phase records are in `data/phases.psv`. Startup adds missing records keyed by site and subject. Run `python3 check_dates.py` with the same prerequisites as the map check to exercise age and hypothesis behavior.
+The sourced phase records are in `data/phases.psv`. Startup adds missing records keyed by site and subject. Run `python3 checks/check_dates.py` with the same prerequisites as the map check to exercise age and hypothesis behavior.
 
 ## Local report figures
 
@@ -126,3 +150,15 @@ mkdir -p web/media
 pdftoppm -f 17 -l 17 -singlefile -scale-to 1775 -x 231 -y 199 -W 632 -H 418 -jpeg report.pdf web/media/osiris-fig5
 pdftoppm -f 22 -l 22 -singlefile -scale-to 1775 -x 114 -y 213 -W 692 -H 456 -jpeg report.pdf web/media/osiris-fig7
 ```
+
+## Sharing and backups
+
+Open a catalogue site and use the share icon beside its bookmark to copy a view with the current camera, date, layers, filters, selected catalogue site and chronology comparisons. Anyone with the link can see the included map position. Sharing is unavailable for personal sites. Shared links exclude search text, notes, boards and files. A loopback link requires a running local server. To reopen a site that exists only in your local layer, the recipient also needs that record. The link carries its name and map position, without its research files.
+
+Open **Private workspace** in the top right and choose **Save backup** to download an encrypted `.paleo` file. Keep its passphrase separately. To move browsers, close other Paleoscope tabs, back up the destination first and choose **Restore backup**. Restoration replaces this browser's Paleoscope workspace, including saved stills. Only restore trusted files you created. Original videos, the server database, API keys and queued research remain separate. **Export my research** is different: it saves a plain, unencrypted JSON file of your sources and claims for contributing to the dataset. See [Export and merge](research.md#export-and-merge).
+
+Use **Report an issue** in the top right to save feedback locally. Only the text and creation time go into the browser’s `paleoscope.feedback` IndexedDB database. The dialog shows the latest 20 entries. No feedback is sent or included in workspace backups. Clearing site data removes these reports.
+
+## Screenshot credits
+
+The Giza screenshot shows clipped [EOxCloudless imagery](https://cloudless.eox.at/) by EOX IT Services GmbH with modified Copernicus Sentinel data from 2016 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The cropped gallery previews show [the pyramids by KennyOMG](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and public-domain photographs by [Auguste Léon](https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg) and [Maison Bonfils](https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg). The ice-age screenshot shows the map layers credited in [Glaciers and past coastlines](#glaciers-and-past-coastlines).

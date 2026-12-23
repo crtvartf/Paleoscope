@@ -1,0 +1,81 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "temple-of-kom-ombo-25485fe3",
+      "kind": "observation",
+      "note": "A private stela, that of Menekh, was found during the local excavations at the Temple of Kom Ombo.",
+      "old": -1,
+      "part": "general",
+      "place": "Temple of Kom Ombo",
+      "quote": "This research is a detailed study of a private stela; discovered during the proceeds of the local excavations carried out at the temple of Kom Ombo.",
+      "source": {
+        "class": "curated",
+        "credit": "Ahmed Faraman, Sayed Elrekaby, Mostafa Badawi · 2021",
+        "title": "Stela of Menekh recently uncovered at the temple of kom ombo",
+        "url": "https://doi.org/10.21608/jguaa2.2021.92032.1074"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "temple-of-kom-ombo-663a3b04",
+      "kind": "observation",
+      "note": "The Egyptian Supreme Council of Antiquities team carried out archaeological works to prevent the capillary rise of water and salt attack on the temple foundations.",
+      "old": -1,
+      "part": "general",
+      "place": "Temple of Kom Ombo",
+      "quote": "The archaeological works were conducted by the Egyptian Supreme Council of Antiquity team to prevent the capillary rise of water and salt attack on the temple foundations.",
+      "source": {
+        "class": "curated",
+        "credit": "Ahmed Faraman, Sayed Elrekaby, Mostafa Badawi · 2021",
+        "title": "Stela of Menekh recently uncovered at the temple of kom ombo",
+        "url": "https://doi.org/10.21608/jguaa2.2021.92032.1074"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "temple-of-kom-ombo-67308ac6",
+      "kind": "observation",
+      "note": "Work to protect the site from groundwater led to the discovery of the head of a bust of the Roman emperor Marcus Aurelius.",
+      "old": -1,
+      "part": "water management",
+      "place": "Temple of Kom Ombo",
+      "quote": "during work to protect the site from groundwater",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Temple of Kom Ombo",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "temple-of-kom-ombo-d9b252e5",
+      "kind": "observation",
+      "note": "A few of the three hundred crocodile mummies discovered in the vicinity are displayed in the Crocodile Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Temple of Kom Ombo",
+      "quote": "A few of the three hundred crocodile mummies discovered in the vicinity are displayed in The Crocodile Museum.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Temple of Kom Ombo",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Temple of Kom Ombo"
+}

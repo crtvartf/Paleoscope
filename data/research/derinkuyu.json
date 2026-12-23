@@ -1,0 +1,663 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-0716b30e",
+      "kind": "observation",
+      "note": "The main central shaft measures roughly 3 m by 2.8 m and connects to several levels.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The main central shaft which measures roughly 3 m by 2.8 m and connects to several levels",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-1ae7af6b",
+      "kind": "observation",
+      "note": "Knowledge of the city faded until 1963, when it was rediscovered after a resident of the area, while renovating his home, knocked through a basement wall and found a mysterious room behind it.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Derinkuyu",
+      "quote": "Knowledge of the city faded until 1963, when it was rediscovered after a resident of the area, while renovating his home, knocked through a basement wall and found a mysterious room behind it.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-213bbe12",
+      "kind": "observation",
+      "note": "Starting between the third and fourth levels are a series of staircases, which led to a church on the lowest (fifth) level.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Starting between the third and fourth levels are a series of staircases, which led to a church on the lowest (fifth) level.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-216e05ce",
+      "kind": "observation",
+      "note": "Tunnels and rooms might initially have been cut into the soft volcanic rock of the Cappadocia region by the Phrygians , in the 8th-7th century BC.",
+      "old": -1,
+      "part": "host rock and sediment, tunnels and passages",
+      "place": "Geology",
+      "quote": "Tunnels and rooms might initially have been cut into the soft volcanic rock of the Cappadocia region by the Phrygians , in the 8th-7th century BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-3971f2df",
+      "kind": "phase",
+      "note": "The city was significantly enlarged from about 780 to 1180 CE, during the Arab-Byzantine wars, to shelter local Christians from Umayyad and Abbasid raiders.",
+      "old": 1220,
+      "part": "construction sequence and reuse",
+      "place": "Derinkuyu",
+      "quote": "The city was significantly enlarged during the Arab–Byzantine wars from roughly 780 to 1180, when it sheltered the local Christians from Umayyad and later Abbasid raider armies .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": 820
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-4af511fa",
+      "kind": "observation",
+      "note": "A resident renovating his home knocked through a basement wall and found a mysterious room behind it, which led to the city's rediscovery in 1963.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "while renovating his home, knocked through a basement wall and found a mysterious room behind it",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "derinkuyu-4fd98ed0",
+      "kind": "observation",
+      "note": "The underground city at Derinkuyu was carved mostly into tuff , a rock formed from compacted volcanic ash which is widespread in the region.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The underground city at Derinkuyu was carved mostly into tuff , a rock formed from compacted volcanic ash which is widespread in the region.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-62dc7a5d",
+      "kind": "observation",
+      "note": "The complex possesses a large amount of vertical ventilation shafts , divided into smaller air vents that link living quarters and other individual rooms to the wider central shafts.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The complex possesses a large amount of vertical ventilation shafts , divided into smaller air vents that link living quarters and other individual rooms to the wider central shafts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-74417afd",
+      "kind": "observation",
+      "note": "It could be closed from the inside with large rolling stone doors.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Derinkuyu",
+      "quote": "It could be closed from the inside with large rolling stone doors.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-78e89c68",
+      "kind": "observation",
+      "note": "Pasquarè et al. (1988)'s proposal to identify it with one of the Cappadocian neogene calderas, has been rejected by Le Pennec et al. (1994) and Froger et al. (1998), who locate two neogene calderas in a) the Acıgöl-Nevşehir area, and b) the Derinkuyu plain area.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Derinkuyu",
+      "quote": "Pasquarè et al. (1988)'s proposal to identify it with one of the Cappadocian neogene calderas, has been rejected by Le Pennec et al. (1994) and Froger et al. (1998), who locate two neogene calderas in a) the Acıgöl-Nevşehir area, and b) the Derinkuyu plain area.",
+      "source": {
+        "class": "curated",
+        "credit": "Catherine Kuzucuoğlu, Damase Mouralis, Ahmet Türkecan · 2013",
+        "title": "Geomorphological Mapping As An Illustration of Geomorphological Evolution Reconstruction: The Example Of The Çiftlik Plain In Cappadocia (Niğde)",
+        "url": "https://paris1.hal.science/hal-03912621"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-7985c3d7",
+      "kind": "observation",
+      "note": "The structure was later expanded and reorganized during the Roman and Byzantine periods, coinciding with the spread of Christianity and adapted for various purposes.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Derinkuyu",
+      "quote": "The structure was later expanded and reorganized during the Roman and Byzantine periods, coinciding with the spread of Christianity and adapted for various purposes.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Derinkuyu",
+        "title": "Derinkuyu Underground City | KÜRE Encyclopedia",
+        "url": "https://kureansiklopedi.com/en/detay/derinkuyu-underground-city-0dbb8"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-807126b1",
+      "kind": "observation",
+      "note": "The name Derinkuyu means \"deep well\", after the deep shafts that once supplied the settlement and the town above it with water.",
+      "old": -1,
+      "part": "water management, shafts and ventilation",
+      "place": "Shafts",
+      "quote": "The name Derinkuyu means \"deep well\", after the deep shafts that once supplied the settlement and the town above it with water.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "derinkuyu-8c1f402f",
+      "kind": "observation",
+      "note": "If the analysis is narrowed to the presumed 12 most proximal sites the function provides values of less than 20° in the central part of the Derinkuyu basin.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "If the analysis is narrowed to the presumed 12 most proximal sites the function provides values of <20° in the central part of the Derinkuyu basin.",
+      "source": {
+        "class": "curated",
+        "credit": "Jean‐Luc Le Pennec · 2000",
+        "title": "Identifying ash flow sources with directional data: An application to the Kizilkaya ignimbrite, central Anatolia",
+        "url": "https://doi.org/10.1029/2000jb900280"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-8e8b1fa9",
+      "kind": "interpretation",
+      "note": "The layout of the main central shaft appears deliberately engineered to maximise airflow.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "in a layout that appears deliberately engineered to maximise airflow",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-997348f7",
+      "kind": "phase",
+      "note": "Tunnels and rooms may first have been cut into the soft volcanic rock by the Phrygians in the 8th-7th century BC.",
+      "old": 2800,
+      "part": "tunnels and passages",
+      "place": "",
+      "quote": "Tunnels and rooms might initially have been cut into the soft volcanic rock of the Cappadocia region by the Phrygians , in the 8th-7th century BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": 2601
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "derinkuyu-a3cccd05",
+      "kind": "observation",
+      "note": "Application with the data obtained at the 44 AMS sampling sites shows that the function decreases to less than 35° in the Derinkuyu basin.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Application with the data obtained at the 44 AMS sampling sites shows that the function decreases to <35° in the Derinkuyu basin.",
+      "source": {
+        "class": "curated",
+        "credit": "Jean‐Luc Le Pennec · 2000",
+        "title": "Identifying ash flow sources with directional data: An application to the Kizilkaya ignimbrite, central Anatolia",
+        "url": "https://doi.org/10.1029/2000jb900280"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-a567046b",
+      "kind": "observation",
+      "note": "Each floor could be closed off separately.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Derinkuyu",
+      "quote": "Each floor could be closed off separately.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-a6beb4e1",
+      "kind": "observation",
+      "note": "The openings of two different levels never overlap one another at the main central shaft.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "never has the openings of two different levels overlapping one another",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-aeac0543",
+      "kind": "observation",
+      "note": "Inhabitants dug deeper and carved out tunnels, chapels , a school, into what had previously been simpler cave homes .",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Derinkuyu",
+      "quote": "Inhabitants dug deeper and carved out tunnels, chapels , a school, into what had previously been simpler cave homes .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "derinkuyu-b3cf4790",
+      "kind": "observation",
+      "note": "Derinkuyu Underground City is a refuge of rooms and tunnels cut about 85 meters into volcanic rock beneath the town of Derinkuyu in Cappadocia, Turkey.",
+      "old": -1,
+      "part": "host rock and sediment, tunnels and passages",
+      "place": "Geology",
+      "quote": "Derinkuyu Underground City is a refuge of rooms and tunnels cut about 85 meters into volcanic rock beneath the town of Derinkuyu in Cappadocia, Turkey.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Derinkuyu",
+        "title": "Derinkuyu Underground City: Cappadocia's Deep Refuge",
+        "url": "https://www.archaic-knowledge.com/sites/derinkuyu-underground-city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "derinkuyu-b57c6b0e",
+      "kind": "observation",
+      "note": "It was known to Cappadocian Greek speakers as Malakopia ( Μαλακοπέα ) (also recorded in Turkish as Melagobia or Melegobi ), a name plausibly related to Greek μαλακός ( malakos , \"soft\"), in reference to the easily worked local tuff .",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "It was known to Cappadocian Greek speakers as Malakopia ( Μαλακοπέα ) (also recorded in Turkish as Melagobia or Melegobi ), a name plausibly related to Greek μαλακός ( malakos , \"soft\"), in reference to the easily worked local tuff .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-cc1bef3a",
+      "kind": "observation",
+      "note": "The main underground cities observed through field work are Derinkuyu Underground City, Kaymaklı Underground City, Özkonak Underground City, Güzelyurt Underground City and Tatlarin Underground City.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The main underground cities observed through field work are Derinkuyu Underground City, Kaymaklı Underground City, Özkonak Underground City, Güzelyurt Underground City and Tatlarin Underground City.",
+      "source": {
+        "class": "curated",
+        "credit": "Elif KAHYA · 2025",
+        "title": "Evaluation of Underground Cities in Nevşehir and its Surroundings in Terms of Cultural Geography",
+        "url": "https://doi.org/10.17067/asm.1583507"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "derinkuyu-ccdb0777",
+      "kind": "observation",
+      "note": "A 55-metre (180 ft) shaft appears to have been used as a well , providing water to both the villagers above and, if the outside world was not accessible, to those in hiding.",
+      "old": -1,
+      "part": "water management, shafts and ventilation",
+      "place": "Shafts",
+      "quote": "A 55-metre (180 ft) shaft appears to have been used as a well , providing water to both the villagers above and, if the outside world was not accessible, to those in hiding.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "derinkuyu-d4ab74c6",
+      "kind": "observation",
+      "note": "The city was connected with another underground city, Kaymakli , through 8–9 km (5.0–5.6 mi) of tunnels.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Derinkuyu",
+      "quote": "The city was connected with another underground city, Kaymakli , through 8–9 km (5.0–5.6 mi) of tunnels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "derinkuyu-d4e357d6",
+      "kind": "observation",
+      "note": "More than 600 separate tunnel entrances to the complex have since been discovered, some concealed under the basements of private houses in the above town.",
+      "old": -1,
+      "part": "unexcavated extent, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "More than 600 separate tunnel entrances to the complex have since been discovered, some concealed under the basements of private houses in the above town.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "derinkuyu-d642a031",
+      "kind": "observation",
+      "note": "Unique to the Derinkuyu complex is a spacious room with a barrel-vaulted ceiling located on the second floor.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Unique to the Derinkuyu complex is a spacious room with a barrel-vaulted ceiling located on the second floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "derinkuyu-ed21bb19",
+      "kind": "observation",
+      "note": "However, Froger et al. (1998) include the Çiftlik plain in their \"Derinkuyu caldera\".",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "However, Froger et al. (1998) include the Çiftlik plain in their \"Derinkuyu caldera\".",
+      "source": {
+        "class": "curated",
+        "credit": "Catherine Kuzucuoğlu, Damase Mouralis, Ahmet Türkecan · 2013",
+        "title": "Geomorphological Mapping As An Illustration of Geomorphological Evolution Reconstruction: The Example Of The Çiftlik Plain In Cappadocia (Niğde)",
+        "url": "https://paris1.hal.science/hal-03912621"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "derinkuyu-fdc04cc2",
+      "kind": "observation",
+      "note": "The main central shaft which measures roughly 3 m by 2.8 m and connects to several levels, never has the openings of two different levels overlapping one another, in a layout that appears deliberately engineered to maximise airflow .",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "The main central shaft which measures roughly 3 m by 2.8 m and connects to several levels, never has the openings of two different levels overlapping one another, in a layout that appears deliberately engineered to maximise airflow .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Derinkuyu underground city",
+        "url": "https://en.wikipedia.org/wiki/Derinkuyu_underground_city"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Nevit Dilmen ( talk )",
+      "caption": "Derinkuyu Underground City 9910 Nevit.jpg",
+      "credit": "Nevit Dilmen ( talk ) · CC BY-SA 3.0",
+      "frame": "8/86/Derinkuyu_Underground_City_9910_Nevit.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · Derinkuyu Underground City 9910 Nevit.jpg",
+      "license": "CC BY-SA 3.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Derinkuyu_Underground_City_9910_Nevit.jpg/500px-Derinkuyu_Underground_City_9910_Nevit.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9910_Nevit.jpg"
+    },
+    {
+      "author": "Nevit Dilmen ( talk )",
+      "caption": "A deep ventilation well in the city",
+      "credit": "Nevit Dilmen ( talk ) · CC BY-SA 3.0",
+      "frame": "6/6c/Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · A deep ventilation well in the city",
+      "license": "CC BY-SA 3.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg/500px-Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg"
+    },
+    {
+      "author": "DerinGök",
+      "caption": "Derinkuyu underground city 101.jpg",
+      "credit": "DerinGök · CC BY-SA 4.0",
+      "frame": "4/42/Derinkuyu_underground_city_101.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · Derinkuyu underground city 101.jpg",
+      "license": "CC BY-SA 4.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Derinkuyu_underground_city_101.jpg/500px-Derinkuyu_underground_city_101.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu_underground_city_101.jpg"
+    },
+    {
+      "author": "DerinGök",
+      "caption": "Derinkuyu underground city 75.jpg",
+      "credit": "DerinGök · CC BY-SA 4.0",
+      "frame": "6/60/Derinkuyu_underground_city_75.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · Derinkuyu underground city 75.jpg",
+      "license": "CC BY-SA 4.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Derinkuyu_underground_city_75.jpg/500px-Derinkuyu_underground_city_75.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu_underground_city_75.jpg"
+    },
+    {
+      "author": "DerinGök",
+      "caption": "Derinkuyu underground city 60.jpg",
+      "credit": "DerinGök · CC BY-SA 4.0",
+      "frame": "b/bd/Derinkuyu_underground_city_60.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · Derinkuyu underground city 60.jpg",
+      "license": "CC BY-SA 4.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Derinkuyu_underground_city_60.jpg/500px-Derinkuyu_underground_city_60.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu_underground_city_60.jpg"
+    },
+    {
+      "author": "DerinGök",
+      "caption": "Derinkuyu underground city 52.jpg",
+      "credit": "DerinGök · CC BY-SA 4.0",
+      "frame": "6/65/Derinkuyu_underground_city_52.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · Derinkuyu underground city 52.jpg",
+      "license": "CC BY-SA 4.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Derinkuyu_underground_city_52.jpg/500px-Derinkuyu_underground_city_52.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu_underground_city_52.jpg"
+    },
+    {
+      "author": "DerinGök",
+      "caption": "Derinkuyu underground city 43.jpg",
+      "credit": "DerinGök · CC BY-SA 4.0",
+      "frame": "8/81/Derinkuyu_underground_city_43.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · Derinkuyu underground city 43.jpg",
+      "license": "CC BY-SA 4.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Derinkuyu_underground_city_43.jpg/500px-Derinkuyu_underground_city_43.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu_underground_city_43.jpg"
+    },
+    {
+      "author": "Gökhan Can",
+      "caption": "Derinkuyu, Underground City 50.jpg",
+      "credit": "Gökhan Can · CC BY-SA 4.0",
+      "frame": "2/2d/Derinkuyu%2C_Underground_City_50.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · Derinkuyu, Underground City 50.jpg",
+      "license": "CC BY-SA 4.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Derinkuyu%2C_Underground_City_50.jpg/500px-Derinkuyu%2C_Underground_City_50.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu%2C_Underground_City_50.jpg"
+    },
+    {
+      "author": "Gökhan Can",
+      "caption": "Derinkuyu, Underground City 90.jpg",
+      "credit": "Gökhan Can · CC BY-SA 4.0",
+      "frame": "0/0d/Derinkuyu%2C_Underground_City_90.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · Derinkuyu, Underground City 90.jpg",
+      "license": "CC BY-SA 4.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Derinkuyu%2C_Underground_City_90.jpg/500px-Derinkuyu%2C_Underground_City_90.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu%2C_Underground_City_90.jpg"
+    },
+    {
+      "author": "Gökhan Can",
+      "caption": "Derinkuyu, Underground City 27.jpg",
+      "credit": "Gökhan Can · CC BY-SA 4.0",
+      "frame": "2/2d/Derinkuyu%2C_Underground_City_27.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · Derinkuyu, Underground City 27.jpg",
+      "license": "CC BY-SA 4.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Derinkuyu%2C_Underground_City_27.jpg/500px-Derinkuyu%2C_Underground_City_27.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu%2C_Underground_City_27.jpg"
+    },
+    {
+      "author": "Gökhan Can",
+      "caption": "Derinkuyu, Underground City 56.jpg",
+      "credit": "Gökhan Can · CC BY-SA 4.0",
+      "frame": "d/d8/Derinkuyu%2C_Underground_City_56.jpg",
+      "kind": "Images",
+      "label": "Derinkuyu · Derinkuyu, Underground City 56.jpg",
+      "license": "CC BY-SA 4.0",
+      "place": "Derinkuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Derinkuyu%2C_Underground_City_56.jpg/500px-Derinkuyu%2C_Underground_City_56.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu%2C_Underground_City_56.jpg"
+    }
+  ],
+  "site": "Derinkuyu"
+}

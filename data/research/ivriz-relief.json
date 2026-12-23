@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "ivriz-relief-5a746bc2",
+      "kind": "observation",
+      "note": "The İvriz monuments are a group of Hittite monuments in south-central Anatolia, at the town of Aydınkent (formerly İvriz) in Konya Province, about 17 km south-east of Ereğli.",
+      "old": -1,
+      "part": "general",
+      "place": "İvriz relief",
+      "quote": "The İvriz monuments are a group of Hittite monuments found in south-central Anatolia , located in the town of Aydınkent, formerly called İvriz (modern Turkey , Konya Province , about 17 km south-east of the modern town of Ereğli ).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "İvriz relief",
+        "url": "https://en.wikipedia.org/wiki/%C4%B0vriz_relief"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ivriz-relief-6cc64668",
+      "kind": "observation",
+      "note": "One of the reliefs and the stele are in the Konya Ereğli Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "One of the reliefs and the stele are in the Konya Ereğli Museum .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "İvriz relief",
+        "url": "https://en.wikipedia.org/wiki/%C4%B0vriz_relief"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ivriz-relief-c286ae21",
+      "kind": "observation",
+      "note": "Water from the İvriz Suyu has damaged the relief in modern times.",
+      "old": -1,
+      "part": "general",
+      "place": "İvriz Suyu",
+      "quote": "whose water has damaged the relief in modern times",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "İvriz relief",
+        "url": "https://en.wikipedia.org/wiki/%C4%B0vriz_relief"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "ivriz-relief-c5017bb0",
+      "kind": "observation",
+      "note": "The primary rock relief, İvriz 1, is carved on a rock face near the source of the İvriz Suyu.",
+      "old": -1,
+      "part": "general",
+      "place": "İvriz Suyu",
+      "quote": "The primary rock relief (İvriz 1), often known simply as the İvriz relief , is a rock relief on a rock face near the source of the İvriz Suyu",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "İvriz relief",
+        "url": "https://en.wikipedia.org/wiki/%C4%B0vriz_relief"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "ivriz-relief-d4a2b587",
+      "kind": "observation",
+      "note": "The İvriz relief is 4.2 m high and 2.4 m wide.",
+      "old": -1,
+      "part": "general",
+      "place": "İvriz relief",
+      "quote": "measures 4.2 m high by 2.4 m wide",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "İvriz relief",
+        "url": "https://en.wikipedia.org/wiki/%C4%B0vriz_relief"
+      },
+      "young": -1
+    }
+  ],
+  "site": "İvriz relief"
+}

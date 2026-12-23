@@ -1,0 +1,173 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "pyramid-of-teti-23c9b6e5",
+      "kind": "observation",
+      "note": "The peribolos, a sacred area reserved for the king's priests, included a chapel with five naos housing five statues of the king in the aspect of the realm's five principal deities.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "Included in the Peribolos , a sacred part of the royal pyramid reserved for priests of the king, was a chapel containing the five Naos , housing five statues of the King appearing in the aspect of the five principal deities of the realm.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Teti",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Teti"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-teti-44376846",
+      "kind": "observation",
+      "note": "A horizontal passage leads to a funeral serdab, an antechamber and a burial chamber.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The horizontal passage leads to rooms consisting of a funeral serdab , an antechamber, and a burial chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Teti",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Teti"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-teti-4d8d5ac8",
+      "kind": "observation",
+      "note": "Tomb robbers damaged Teti's pyramid, which is missing the north and south walls of the burial chamber and antechamber and the walls of the entrance corridor, and with them the Pyramid Texts inscribed there.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Due to damage by tomb robbers, Teti’s pyramid is missing the north and south walls of the burial chamber and antechamber and the walls of the entrance corridor, and thus the Pyramid Texts that were inscribed on them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Teti",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Teti"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-teti-508de2e1",
+      "kind": "observation",
+      "note": "The descending passage was probably clogged along its length by large limestone blocks that thieves have since broken up.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The descending passage was probably clogged along its length by large blocks of limestone that thieves have broken up.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Teti",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Teti"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-teti-6dc73521",
+      "kind": "observation",
+      "note": "In the middle of the paribolos courtyard, facing east and west, are two landscaped basins in the granite floor.",
+      "old": -1,
+      "part": "host rock and sediment, tunnels and passages",
+      "place": "Pyramid of Teti",
+      "quote": "In the middle of the courtyard of the paribolos, facing east and west, are two landscaped basins in the granite floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Teti",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Teti"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-teti-895aa0b5",
+      "kind": "observation",
+      "note": "The entrance was once blocked by a granite plug, now lost.",
+      "old": -1,
+      "part": "unexcavated extent, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The entrance was once blocked by a plug of granite now lost.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Teti",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Teti"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-teti-b1795a0b",
+      "kind": "interpretation",
+      "note": "Egyptologists dispute the use of the two basins, but their position following the path of the sun suggests ritual practices.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Pyramid of Teti",
+      "quote": "Their use is disputed by Egyptologists, but the location of these basins, following the path of the sun, suggests ritual practices that shed some light on the role of this monument.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Teti",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Teti"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-teti-be5bed5e",
+      "kind": "observation",
+      "note": "Access to the burial chambers is inside the adjoining chapel against the north face of the pyramid.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "Access to the burial chambers are located inside the adjoining chapel against the north face of the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Teti",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Teti"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-teti-beb97ea8",
+      "kind": "observation",
+      "note": "Below ground, the chambers and corridors are in good condition.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Teti",
+      "quote": "Below ground the chambers and corridors are in good condition.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Teti",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Teti"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pyramid of Teti"
+}

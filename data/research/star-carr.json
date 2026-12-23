@@ -1,0 +1,249 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "star-carr-07ee3949",
+      "kind": "interpretation",
+      "note": "An extensive scatter of detrital wood is interpreted as a possible trackway giving access to the lake.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "A previously unknown extensive scatter of detrital wood is interpreted as a possible trackway giving access to the lake.",
+      "source": {
+        "class": "curated",
+        "credit": "Michael Bamforth · 2017",
+        "title": "Woodworking technology and the utilisation of wood resources at Star Carr",
+        "url": "https://openalex.org/W2902443145"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "star-carr-271a457f",
+      "kind": "observation",
+      "note": "During the Mesolithic, the site was near the outflow at the western end of a palaeolake, known as Lake Flixton .",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "During the Mesolithic, the site was near the outflow at the western end of a palaeolake, known as Lake Flixton .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Star Carr",
+        "url": "https://en.wikipedia.org/wiki/Star_Carr"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "star-carr-28f4ddb4",
+      "kind": "observation",
+      "note": "The original excavations at Star Carr recorded a large assemblage of bone and antler tools from peat deposits at the edge of Lake Flixton.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "The original excavations at the site recorded a large assemblage of bone and antler tools from a sequence of peat deposits at the edge of the Lake Flixton.",
+      "source": {
+        "class": "curated",
+        "credit": "Barry Taylor, Ben M. Elliott, Chantal Conneller, Nicky Milner et al. · 2017",
+        "title": "Resolving the Issue of Artefact Deposition at Star Carr",
+        "url": "https://doi.org/10.1017/ppr.2017.8"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "star-carr-2fc7f536",
+      "kind": "observation",
+      "note": "The floor of the structure was covered with a layer of moss, reeds and other soft plant materials 20 to 30 cm deep.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Star Carr",
+      "quote": "There was evidence that the floor was covered with a layer of moss, reeds and other soft plant materials 20–30 cm (8–12 in) deep.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Star Carr",
+        "url": "https://en.wikipedia.org/wiki/Star_Carr"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "star-carr-46260f83",
+      "kind": "observation",
+      "note": "The structure broke the Howick roundhouse record as the oldest known house in Britain.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Star Carr",
+      "quote": "On its discovery, the structure broke the Howick roundhouse's record as the oldest known house in Britain.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Star Carr",
+        "url": "https://en.wikipedia.org/wiki/Star_Carr"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "star-carr-52471014",
+      "kind": "observation",
+      "note": "The site is preserved due to Lake Flixton having been in-filled with peat during the course of the Mesolithic.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "The site is preserved due to Lake Flixton having been in-filled with peat during the course of the Mesolithic.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Star Carr",
+        "url": "https://en.wikipedia.org/wiki/Star_Carr"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "star-carr-62c7acd8",
+      "kind": "interpretation",
+      "note": "Clark, the original excavator, believed the Mesolithic people lived on a brushwood platform at the edge of Lake Flixton.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "Clark, the original excavator, believed the Mesolithic people would have lived on a brushwood platform on the edge of the former Lake Flixton.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Star Carr",
+        "url": "https://en.wikipedia.org/wiki/Star_Carr"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "star-carr-712c6963",
+      "kind": "observation",
+      "note": "Large wooden platforms were constructed on the margins of the lake.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "Some of the most spectacular of these are large wooden platforms which had been constructed on what would have been the margins of the lake.",
+      "source": {
+        "class": "curated",
+        "credit": "Barry Taylor, Nicky Milner, Chantal Conneller · 2020",
+        "title": "Excavations at Star Carr: past and present",
+        "url": "https://doi.org/10.23797/9783529018619-18"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "star-carr-7430c355",
+      "kind": "observation",
+      "note": "During Mesolithic occupation the area around the lake was a mixed forest of birch, aspen and willow.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "During the period of Mesolithic occupation, the area surrounding the lake would have been a mixed forest of birch , aspen , and willow .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Star Carr",
+        "url": "https://en.wikipedia.org/wiki/Star_Carr"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "star-carr-99a28401",
+      "kind": "interpretation",
+      "note": "Recent work re-interpreted the brushwood habitation platform first identified by Clark and found two further similar platforms.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "The efficacy of this approach has allowed a re-interpretation of the ‘brushwood habitation platform’ first identified by Clark, has furthered our understanding of the lake-edge platform first encountered in 1985, and has identified two further similar platforms.",
+      "source": {
+        "class": "curated",
+        "credit": "Michael Bamforth · 2017",
+        "title": "Woodworking technology and the utilisation of wood resources at Star Carr",
+        "url": "https://openalex.org/W2902443145"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "star-carr-a5694578",
+      "kind": "observation",
+      "note": "A large wooden platform on the shore of the former lake is the earliest known example of carpentry in Europe; its purpose is unknown.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "A large wooden platform has been discovered nearby on the shore of the former lake – the earliest known example of carpentry in Europe, though its purpose is as yet unknown.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Star Carr",
+        "url": "https://en.wikipedia.org/wiki/Star_Carr"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "point"
+      ],
+      "id": "star-carr-eb880b63",
+      "kind": "observation",
+      "note": "Survey of the wider landscape around Lake Flixton found several more Mesolithic sites, none with as many unusual artefacts, such as barbed points and antler frontlets, as Star Carr.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "This project investigated the archaeology and ecology of the wider landscape around Lake Flixton and found several more Mesolithic sites but none with as many of the unusual artefacts (such as barbed points and antler frontlets) discovered at Star Carr.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Star Carr",
+        "url": "https://en.wikipedia.org/wiki/Star_Carr"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "star-carr-ebbf41a3",
+      "kind": "observation",
+      "note": "Aspen and willow timbers were split along the grain with wedges, probably of wood and antler, and laid in boggy areas at the lake shore, presumably to give firm footing.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Star Carr",
+      "quote": "Timbers of Aspen and Willow were split along the grain using wedges (probably made of wood and antler); these were then laid in the boggy areas at the lake shore, presumably to provide firm footing.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Star Carr",
+        "url": "https://en.wikipedia.org/wiki/Star_Carr"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Star Carr"
+}

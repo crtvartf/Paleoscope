@@ -1,0 +1,115 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "wayland-s-smithy-03f29c8e",
+      "kind": "observation",
+      "note": "Four large sarsen stones stand at the entrance, originally six with two now lost, re-erected upright after the 1962-63 excavations by Stuart Piggott and Richard Atkinson.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Four large sarsen stones stand at the entrance — originally six, two now lost — re-erected in their upright positions following the 1962-63 excavations by Stuart Piggott and Richard Atkinson.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Wayland's Smithy",
+        "title": "Wayland's Smithy, Oxford — Early Neolithic chambered long | OxfordLocal",
+        "url": "https://oxfordlocal.org/places/landmarks/waylands-smithy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "wayland-s-smithy-38ed3c7f",
+      "kind": "observation",
+      "note": "Excavations have revealed that Wayland's Smithy was built in two distinct phases, separated by approximately two centuries.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Wayland's Smithy",
+      "quote": "Archaeological excavations have revealed that Wayland's Smithy was built in two distinct phases, separated by approximately two centuries.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Wayland's Smithy",
+        "title": "Wayland's Smithy, Ashbury | History & Archaeology",
+        "url": "https://museumsuk.com/museums/ashbury/waylands-smithy-ashbury.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "wayland-s-smithy-4a043b9f",
+      "kind": "observation",
+      "note": "The later stone tomb has two opposing transept chambers and a terminal chamber; with the longer entrance chamber, this gives the burial area a cruciform plan.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The later stone tomb consists of two opposing transept chambers and terminal chamber; along with the longer entrance chamber, this gives the burial area a cruciform appearance in plan.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Wayland's Smithy",
+        "url": "https://en.wikipedia.org/wiki/Wayland%27s_Smithy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "wayland-s-smithy-4f5f7fa8",
+      "kind": "observation",
+      "note": "Finds from the 1962-63 excavations by Stuart Piggott and Richard Atkinson, which revealed the two-phase construction history, are held in the Oxfordshire Museum in Woodstock.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Wayland's Smithy",
+      "quote": "Finds from the 1962–63 excavations by Stuart Piggott and Richard Atkinson, which revealed the two-phase construction history, are held in the Oxfordshire Museum in Woodstock.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Wayland's Smithy",
+        "title": "Wayland's Smithy, Ashbury | History & Archaeology",
+        "url": "https://museumsuk.com/museums/ashbury/waylands-smithy-ashbury.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "wayland-s-smithy-a0729c7f",
+      "kind": "observation",
+      "note": "Wayland's Smithy is mentioned by that name in a charter of King Eadred to Aelfheh dated 955.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Wayland's Smithy",
+      "quote": "the monument is mentioned under the name of Wayland's Smithy in a charter of King Eadred to Aelfheh dated 955",
+      "source": {
+        "class": "curated",
+        "credit": "C. R. Peers, Reginald A. Smith · 1921",
+        "title": "Wayland's Smithy, Berkshire",
+        "url": "https://doi.org/10.1017/s0003581500002237"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "wayland-s-smithy-d6fc7ebb",
+      "kind": "observation",
+      "note": "The wooden mortuary house mainly consisted of a paved stone floor with two large posts at either end.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Wayland's Smithy",
+      "quote": "The wooden mortuary house mainly consisted of a paved stone floor with two large posts at either end.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Wayland's Smithy",
+        "url": "https://en.wikipedia.org/wiki/Wayland%27s_Smithy"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Wayland's Smithy"
+}

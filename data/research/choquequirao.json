@@ -1,0 +1,119 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "choquequirao-19fec41f",
+      "kind": "observation",
+      "note": "The site has a number of ceremonial structures, including a large usnu built on a truncated hill, the Giant Staircase, and an aqueduct supplying the water shrines.",
+      "old": -1,
+      "part": "water management, tunnels and passages",
+      "place": "Choquequirao",
+      "quote": "The site also contains a number of ceremonial structures such as the large usnu built on a truncated hill, the Giant Staircase, and an aqueduct providing water to the water shrines.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Choquequirao",
+        "url": "https://en.wikipedia.org/wiki/Choquequirao"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "choquequirao-318cc30d",
+      "kind": "interpretation",
+      "note": "The Peruvian Tourism Office says Choquequirao was probably one of the entrance checkpoints to Vilcabamba and an administrative hub with political, social and economic functions.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "According to the Peruvian Tourism Office, \"Choquequirao was probably one of the entrance check points to the Vilcabamba , and also an administrative hub serving political, social, and economic functions.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Choquequirao",
+        "url": "https://en.wikipedia.org/wiki/Choquequirao"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "choquequirao-378a3d8a",
+      "kind": "observation",
+      "note": "Choquequirao was occupied during the early colonial years by the Neo-Inca and was abandoned sometime after the death of the last Inca in 1572.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Choquequirao",
+      "quote": "Choquequirao was occupied during the early colonial years by the Neo-Inca, and was abandoned sometime after the death of the last Inca in 1572.",
+      "source": {
+        "class": "curated",
+        "credit": "Gary Ziegler, John McKim Malville · 2011",
+        "title": "Choquequirao, Topa Inca's Machu Picchu: a royal estate and ceremonial center",
+        "url": "https://doi.org/10.1017/s1743921311012580"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "choquequirao-52001934",
+      "kind": "interpretation",
+      "note": "A platform at the site was entered through a double-jamb doorway, indicating that passage was probably limited to those of high status.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The platform was accessed through a double-jamb entranceway, indicating that passage was probably limited to those of high status.",
+      "source": {
+        "class": "curated",
+        "credit": "Gary Ziegler, John McKim Malville · 2011",
+        "title": "Choquequirao, Topa Inca's Machu Picchu: a royal estate and ceremonial center",
+        "url": "https://doi.org/10.1017/s1743921311012580"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "choquequirao-81b4e816",
+      "kind": "observation",
+      "note": "Choquequirao is renowned for its sophisticated stone masonry, water channels, and unique white stone mosaics of llamas built into its terrace walls.",
+      "old": -1,
+      "part": "water management",
+      "place": "Choquequirao",
+      "quote": "It is renowned for its sophisticated stone masonry, water channels, and unique white stone mosaics of llamas built into its terrace walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Choquequirao",
+        "url": "https://en.wikipedia.org/wiki/Choquequirao"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "choquequirao-89517ef5",
+      "kind": "observation",
+      "note": "Entrances and corners were shaped from quartzite, and the walls were made of ashlar, plastered with clay and painted light orange.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Choquequirao",
+      "quote": "Instead, the entrances and corners were shaped from quartzite , and the walls were made of ashlar and plastered with clay and then painted in a light orange color.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Choquequirao",
+        "url": "https://en.wikipedia.org/wiki/Choquequirao"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Choquequirao"
+}

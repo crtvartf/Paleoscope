@@ -1,0 +1,63 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "tassili-n-ajjer-037356ce",
+      "kind": "observation",
+      "note": "The first sediment deposits still present in the Tassili n'Ajjer region formed in the Cambrian period, 541 to 485 million years ago.",
+      "old": -1,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Tassili n’Ajjer",
+      "quote": "During the subsequent Cambrian period (541 to 485 million years ago), the first sediment deposits still present today were formed in the Tassili n'Ajjer region.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tassili n'Ajjer",
+        "url": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tassili-n-ajjer-20c194f9",
+      "kind": "observation",
+      "note": "The shift to pastoralism after the African Humid Period in the early Holocene shows in the archaeological record, rock art and animal bones of Tassili n'Ajjer.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Tassili n’Ajjer",
+      "quote": "The transition to pastoralism following the African Humid period during the early Holocene is reflected in Tassili n'Ajjer's archaeological material record, rock art, and zooarchaeology.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tassili n'Ajjer",
+        "url": "https://en.wikipedia.org/wiki/Tassili_n%27Ajjer"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "tassili-n-ajjer-44e801cf",
+      "kind": "observation",
+      "note": "Four colluvial deposit levels, dated using stone tools, are assigned to the Pleistocene; the most recent fossil level marks the start of human deposits in a rock shelter occupied throughout the Holocene.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Four colluvial deposit levels, dated using stone tools, are assigned to the Pleistocene, while the most recent fossil level relates to the beginning of human deposits in a rock shelter occupied throughout the Holocene.",
+      "source": {
+        "class": "curated",
+        "credit": "Ginette Aumassip · 2002",
+        "title": "Les formations quaternaires du secteur de Tin Hanakaten (Tassili n'Ajjer, Algérie)",
+        "url": "https://doi.org/10.18716/hbi/ap14_31"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Tassili n’Ajjer"
+}

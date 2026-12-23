@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "hac-lar-hoyuk-151e38a1",
+      "kind": "observation",
+      "note": "Mellaart described the walls and floors as carefully plastered, laid on a pebble base.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Hacılar Höyük",
+      "quote": "As Mellaart describes: 'The walls and floors were carefully plastered, laid on a pebble base.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hacılar Höyük",
+        "url": "https://en.wikipedia.org/wiki/Hac%C4%B1lar_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "hac-lar-hoyuk-6170fa57",
+      "kind": "observation",
+      "note": "Over time the housing units were altered, and querns, braziers and mortars appeared in the floors.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Hacılar Höyük",
+      "quote": "Over time changes were made to the housing units; Querns , braziers and mortars appeared in the floors.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hacılar Höyük",
+        "url": "https://en.wikipedia.org/wiki/Hac%C4%B1lar_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "hac-lar-hoyuk-aad7f7b4",
+      "kind": "observation",
+      "note": "Up to 11 stratigraphic levels have been identified.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Hacılar Höyük",
+      "quote": "Up to 11 stratigraphic levels have been identified.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hacılar Höyük",
+        "url": "https://en.wikipedia.org/wiki/Hac%C4%B1lar_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hac-lar-hoyuk-e5a260c7",
+      "kind": "observation",
+      "note": "Archaeological remains indicate that the site was abandoned and reoccupied more than once in its history.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Hacılar Höyük",
+      "quote": "Archaeological remains indicate that the site was abandoned and reoccupied on more than one occasion in its history.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hacılar Höyük",
+        "url": "https://en.wikipedia.org/wiki/Hac%C4%B1lar_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Hacılar Höyük"
+}

@@ -1,0 +1,160 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "lolei-0bfa0492",
+      "kind": "observation",
+      "note": "Lolei was built on an artificial island slightly north of the centre of the reservoir, which is therefore also called the Baray of Lolei.",
+      "old": -1,
+      "part": "water management",
+      "place": "Lolei",
+      "quote": "The Lolei was built on an artificial island slightly north to the centre of this reservoir, which therefore is also called the Baray of Lolei.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Lolei",
+        "title": "Lolei - ANGKOR TEMPLES IN CAMBODIA",
+        "url": "https://www.angkor-temples-in-cambodia.com/lolei.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lolei-734fef27",
+      "kind": "phase",
+      "note": "Lolei was the last of the three temples built as part of the city of Hariharalaya, which once flourished at Roluos.",
+      "old": -1,
+      "part": "general",
+      "place": "Lolei",
+      "quote": "Lolei was the last of the three temples to be built as part of the city of Hariharalaya that once flourished at Roluos",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lolei",
+        "url": "https://en.wikipedia.org/wiki/Lolei"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "lolei-83e3fd08",
+      "kind": "phase",
+      "note": "Lolei is the northernmost temple of the Roluos group of three late 9th century Hindu temples at Angkor, with Preah Ko and the Bakong.",
+      "old": -1,
+      "part": "general",
+      "place": "Lolei",
+      "quote": "Lolei ( Khmer : ប្រាសាទលលៃ ) is the northernmost temple of the Roluos group of three late 9th century Hindu temples at Angkor , Cambodia , the others members of which are Preah Ko and the Bakong .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lolei",
+        "url": "https://en.wikipedia.org/wiki/Lolei"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lolei-872eb1a6",
+      "kind": "observation",
+      "note": "Just as the Bakong at Roluos was a model for Angkor's temple-pyramids, Lolei became the prototype for Khmer lake temples, particularly the East and West Mebon in the East and West Barays of Angkor.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Lolei",
+      "quote": "As the Bakong in Rolous was a kind of model for Angkor's Khmer temple-pyramids, so the Lolei became the prototype for the Khmer's lake-temples, particularly the East- and West-Mebon in the East- and West-Barays of Angkor.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Lolei",
+        "title": "Lolei - ANGKOR TEMPLES IN CAMBODIA",
+        "url": "https://www.angkor-temples-in-cambodia.com/lolei.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "lolei-914e04a3",
+      "kind": "phase",
+      "note": "The Indratataka reservoir was dug in 889 and has not been fed for centuries.",
+      "old": 1111,
+      "part": "water management",
+      "place": "Indratataka reservoir",
+      "quote": "The Indratataka reservoir, dug in 889, has not been fed for centuries.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Lolei",
+        "title": "Lolei Temple: visiting tips | Voyage Seripheap",
+        "url": "https://www.tour-cambodia.com/guide/attraction/lolei-temple"
+      },
+      "young": 1111
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lolei-9ca84034",
+      "kind": "observation",
+      "note": "Today the temple stands next to a monastery, as in the 9th century it stood next to an ashrama.",
+      "old": -1,
+      "part": "general",
+      "place": "Lolei",
+      "quote": "Today, the temple is next to a monastery, just as in the 9th century it was next to an ashrama .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lolei",
+        "url": "https://en.wikipedia.org/wiki/Lolei"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "lolei-c54df470",
+      "kind": "phase",
+      "note": "Lolei was built in 893 by King Yasovarman I as the first Khmer temple constructed in the middle of a baray, a vast reservoir symbolizing the primordial ocean around Mount Meru.",
+      "old": 1107,
+      "part": "water management",
+      "place": "Lolei",
+      "quote": "Built in 893 by King Yasovarman I, it was the first Khmer temple constructed in the middle of a baray—a vast water reservoir symbolizing the primordial ocean surrounding Mount Meru in Hindu cosmology.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Lolei",
+        "title": "Lolei Temple: visiting tips | Voyage Seripheap",
+        "url": "https://www.tour-cambodia.com/guide/attraction/lolei-temple"
+      },
+      "young": 1107
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower",
+        "relief"
+      ],
+      "id": "lolei-eacc3420",
+      "kind": "observation",
+      "note": "The temple towers have false doors, carved lintels, and carved devatas and dvarapalas flanking both real and false doors.",
+      "old": -1,
+      "part": "general",
+      "place": "Lolei",
+      "quote": "their false doors , their carved lintels , and their carved devatas and dvarapalas which flank both real and false doors",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lolei",
+        "url": "https://en.wikipedia.org/wiki/Lolei"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Lolei"
+}

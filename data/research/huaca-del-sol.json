@@ -1,0 +1,120 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "huaca-del-sol-217e50e5",
+      "kind": "observation",
+      "note": "The pyramid is one of several ruins near the volcanic peak of Cerro Blanco, in the coastal desert near Trujillo in the Moche Valley.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Cerro Blanco",
+      "quote": "The pyramid is one of several ruins found near the volcanic peak of Cerro Blanco , in the coastal desert near Trujillo at the Moche Valley.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca del Sol",
+        "url": "https://en.wikipedia.org/wiki/Huaca_del_Sol"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huaca-del-sol-43700ad5",
+      "kind": "observation",
+      "note": "Twenty textiles were excavated in 2013 from the heavily destroyed late Middle Horizon cemetery at Huaca del Sol, Huacas de Moche, in the Moche Valley of northern Peru.",
+      "old": -1,
+      "part": "general",
+      "place": "Huaca del Sol",
+      "quote": "veinte textiles excavados en 2013 en el cementerio muy destruido del Horizonte Medio tardio (d.C. 800-1000) en Huaca del Sol, Huacas de Moche en el Valle Moche del norte de Peru",
+      "source": {
+        "class": "curated",
+        "credit": "Amy Oakland · 2024",
+        "title": "Moche-Wari Textiles from Huaca del Sol, Moche influence in the Middle Horizon",
+        "url": "https://doi.org/10.32873/unl.dc.zea.1611"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huaca-del-sol-a4a7177a",
+      "kind": "phase",
+      "note": "The Huaca Sol textile group was woven with local, Moche style S-spun cotton yarns between AD 888-1050, calibrated radiocarbon dates along with a small number of Wari textiles, late Moche and Wari ceramics and ceramics in Casma and Cajamarca styles.",
+      "old": 1112,
+      "part": "general",
+      "place": "Huaca del Sol",
+      "quote": "The Huaca Sol textile group was woven with local, Moche style S-spun cotton yarns between AD 888-1050, calibrated radiocarbon dates along with a small number of Wari textiles, late Moche and Wari ceramics and ceramics in Casma and Cajamarca styles.",
+      "source": {
+        "class": "curated",
+        "credit": "Amy Oakland · 2024",
+        "title": "Moche-Wari Textiles from Huaca del Sol, Moche influence in the Middle Horizon",
+        "url": "https://doi.org/10.32873/unl.dc.zea.1611"
+      },
+      "young": 950
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "huaca-del-sol-c6b11839",
+      "kind": "phase",
+      "note": "The cemetery on Huaca del Sol dates to the late Middle Horizon, AD 800–1000.",
+      "old": 1200,
+      "part": "general",
+      "place": "",
+      "quote": "the destroyed late Middle Horizon (AD 800-1000) cemetery on Huaca del Sol",
+      "source": {
+        "class": "curated",
+        "credit": "Amy Oakland · 2024",
+        "title": "Moche-Wari Textiles from Huaca del Sol, Moche influence in the Middle Horizon",
+        "url": "https://doi.org/10.32873/unl.dc.zea.1611"
+      },
+      "young": 1000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huaca-del-sol-ddd27f3b",
+      "kind": "phase",
+      "note": "A destroyed cemetery of the late Middle Horizon (AD 800–1000) on Huaca del Sol yielded textiles excavated in 2013.",
+      "old": 1200,
+      "part": "general",
+      "place": "Huaca del Sol",
+      "quote": "This paper analyzes a selection of textiles excavated in 2013 in the destroyed late Middle Horizon (AD 800-1000) cemetery on Huaca del Sol, Huacas de Moche in the Moche Valley of northern Peru.",
+      "source": {
+        "class": "curated",
+        "credit": "Amy Oakland · 2024",
+        "title": "Moche-Wari Textiles from Huaca del Sol, Moche influence in the Middle Horizon",
+        "url": "https://doi.org/10.32873/unl.dc.zea.1611"
+      },
+      "young": 1000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "carbon"
+      ],
+      "id": "huaca-del-sol-f3f95499",
+      "kind": "observation",
+      "note": "The Huaca del Sol textile group was woven with local Moche-style S-spun cotton yarns between AD 888 and 1050 (calibrated radiocarbon), together with a few Wari textiles and late Moche, Wari, Casma and Cajamarca style ceramics.",
+      "old": 1112,
+      "part": "general",
+      "place": "Huaca del Sol",
+      "quote": "The Huaca Sol textile group was woven with local, Moche style S-spun cotton yarns between AD 888-1050, calibrated radiocarbon dates along with a small number of Wari textiles, late Moche and Wari ceramics and ceramics in Casma and Cajamarca styles.",
+      "source": {
+        "class": "curated",
+        "credit": "Amy Oakland · 2024",
+        "title": "Moche-Wari Textiles from Huaca del Sol, Moche influence in the Middle Horizon",
+        "url": "https://doi.org/10.32873/unl.dc.zea.1611"
+      },
+      "young": 950
+    }
+  ],
+  "site": "Huaca del Sol"
+}

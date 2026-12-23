@@ -1,0 +1,147 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "bayon-2cb4be0a",
+      "kind": "observation",
+      "note": "Excavation and boring tests were carried out to investigate the foundation structure of the central towers standing on the elevated terrace.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Bayon",
+      "quote": "To shed light on the foundation structure of the central towers that stand on the elevated terrace, archaeological excavation and boring tests were conducted.",
+      "source": {
+        "class": "curated",
+        "credit": "Ichita Shimoda · 2021",
+        "title": "Towers on the Earthen Foundation: New Insights by the Excavation and Boring Survey at the Bayon Temple",
+        "url": "https://doi.org/10.3390/heritage4040159"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "bayon-2d45bda3",
+      "kind": "observation",
+      "note": "Besides the mass of the central tower, smaller towers stand along the inner gallery at the corners and entrances, and on chapels on the upper terrace.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bayon",
+      "quote": "In addition to the mass of the central tower, smaller towers are located along the inner gallery (at the corners and entrances), and on chapels on the upper terrace.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bayon",
+        "url": "https://en.wikipedia.org/wiki/Bayon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bayon-39556462",
+      "kind": "observation",
+      "note": "The outer gallery encloses a courtyard with two libraries, one on either side of the east entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The outer gallery encloses a courtyard in which there are two libraries (one on either side of the east entrance).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bayon",
+        "url": "https://en.wikipedia.org/wiki/Bayon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bayon-5a8c26c2",
+      "kind": "observation",
+      "note": "Data on the central towers' foundation and materials, including soil properties, water table, water content and bearing capacity, will support future structural assessment of the temple.",
+      "old": -1,
+      "part": "water management",
+      "place": "Bayon",
+      "quote": "Delivered information about the foundation structure and material of central towers, including soil property, water table, water contents, and bearing capacity will be valuable for the future structural assessment of this temple.",
+      "source": {
+        "class": "curated",
+        "credit": "Ichita Shimoda · 2021",
+        "title": "Towers on the Earthen Foundation: New Insights by the Excavation and Boring Survey at the Bayon Temple",
+        "url": "https://doi.org/10.3390/heritage4040159"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bayon-64598dc7",
+      "kind": "observation",
+      "note": "Boring surveys gave new insight into how the elevated terrace supporting the central towers was extended.",
+      "old": -1,
+      "part": "general",
+      "place": "Bayon",
+      "quote": "the extension process of the elevated terrace supporting the central towers",
+      "source": {
+        "class": "curated",
+        "credit": "Ichita Shimoda · 2021",
+        "title": "Towers on the Earthen Foundation: New Insights by the Excavation and Boring Survey at the Bayon Temple",
+        "url": "https://doi.org/10.3390/heritage4040159"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bayon-81cb57e4",
+      "kind": "observation",
+      "note": "Boring surveys revealed the low structural quality of the soil backfilled after an earlier excavation below the central tower.",
+      "old": -1,
+      "part": "general",
+      "place": "Bayon",
+      "quote": "the boring surveys provided new insights into the low structural property of the backfilled soil after the past excavation survey below the central tower",
+      "source": {
+        "class": "curated",
+        "credit": "Ichita Shimoda · 2021",
+        "title": "Towers on the Earthen Foundation: New Insights by the Excavation and Boring Survey at the Bayon Temple",
+        "url": "https://doi.org/10.3390/heritage4040159"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bayon-b00ffd55",
+      "kind": "observation",
+      "note": "The courtyard originally contained 16 chapels, which the Hindu restorationist Jayavarman VIII later demolished.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bayon",
+      "quote": "Originally the courtyard contained 16 chapels, but these were subsequently demolished by the Hindu restorationist Jayavarman VIII.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bayon",
+        "url": "https://en.wikipedia.org/wiki/Bayon"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Manfred Werner - User:Tsui",
+      "credit": "Manfred Werner - User:Tsui · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Bayon · A scene from the eastern gallery shows a Khmer army on the march.",
+      "license": "CC BY-SA 3.0",
+      "place": "Bayon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Bayon_Angkor_Relief1.jpg/500px-Bayon_Angkor_Relief1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bayon_Angkor_Relief1.jpg"
+    }
+  ],
+  "site": "Bayon"
+}

@@ -1,0 +1,245 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "gough-s-cave-171229f8",
+      "kind": "interpretation",
+      "note": "Oblique bands of incisions on the shafts of two perforated batons may have given grip on the smooth antler surface.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Gough's Cave",
+      "quote": "Additionally, oblique bands of incisions were engraved on two of the batons’ shafts possibly to provide grip on the smooth antler surface.",
+      "source": {
+        "class": "curated",
+        "credit": "Claire Lucas, Julia Galway‐Witham, Chris B. Stringer, Silvia M. Bello · 2019",
+        "title": "Investigating the use of Paleolithic perforated batons: new evidence from Gough’s Cave (Somerset, UK)",
+        "url": "https://doi.org/10.1007/s12520-019-00847-y"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "gough-s-cave-17741160",
+      "kind": "interpretation",
+      "note": "Wear on the perforations and shafts of three Gough's Cave batons supports the hypothesis that they were used in a task involving ropes and were subjected to considerable forces.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Gough's Cave",
+      "quote": "Altogether, the modifications of the perforations and shafts of the three batons support the hypothesis that the Gough’s Cave batons were used in a task associated with ropes and subjected to considerable forces.",
+      "source": {
+        "class": "curated",
+        "credit": "Claire Lucas, Julia Galway‐Witham, Chris B. Stringer, Silvia M. Bello · 2019",
+        "title": "Investigating the use of Paleolithic perforated batons: new evidence from Gough’s Cave (Somerset, UK)",
+        "url": "https://doi.org/10.1007/s12520-019-00847-y"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gough-s-cave-42a689bc",
+      "kind": "observation",
+      "note": "After its discovery in the 1880s the cave was developed as a show cave and largely emptied of sediment, at times with minimal archaeological supervision.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Gough's Cave",
+      "quote": "After its discovery in the 1880s, the site was developed as a show cave and largely emptied of sediment, at times with minimal archaeological supervision.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Gough's Cave",
+        "title": "Upper Palaeolithic ritualistic cannibalism at Gough's Cave (Somerset, UK): The human remains from head to toe",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047248415000494"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "gough-s-cave-43c2424b",
+      "kind": "observation",
+      "note": "Gough began excavating and blasting the cave in 1890, cutting trenches through the mound of rock and debris blocking the entrance to improve public access.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Gough began excavation and blasting of the cave in 1890, digging trenches through the mound of rock and debris blocking the entrance to improve public access (Irwin 1985).",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Gough's Cave",
+        "title": "125 years of exploration and research at Gough's Cave (Somerset, UK) - Bello - 2026 - Journal of the Royal Anthropological Institute - Wiley Online Library",
+        "url": "https://rai.onlinelibrary.wiley.com/doi/10.1111/1467-9655.70004"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "gough-s-cave-5f63653b",
+      "kind": "observation",
+      "note": "Previously unrecognised flint-knapping tools were identified during a survey of the Gough's Cave faunal collection at the Natural History Museum, London.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "Here, we record previously unrecognized flint-knapping tools that were identified during a survey of the Gough's Cave faunal collection at the Natural History Museum (London).",
+      "source": {
+        "class": "curated",
+        "credit": "Silvia M. Bello, Lucile Crété, Julia Galway‐Witham, Simon A. Parfitt · 2021",
+        "title": "Knapping tools in Magdalenian contexts: New evidence from Gough’s Cave (Somerset, UK)",
+        "url": "https://doi.org/10.1371/journal.pone.0261031"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "gough-s-cave-6e7b951e",
+      "kind": "observation",
+      "note": "For most of the nineteenth century the cave entrance was gated and used as a cart shed.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "For most of the nineteenth century, the cave entrance was gated and used as a cart shed.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Gough's Cave",
+        "title": "125 years of exploration and research at Gough's Cave (Somerset, UK) - Bello - Journal of the Royal Anthropological Institute - Wiley Online Library",
+        "url": "https://rai.onlinelibrary.wiley.com/doi/abs/10.1111/1467-9655.70004"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "gough-s-cave-74de634b",
+      "kind": "interpretation",
+      "note": "Most of the knapping tools look like single-use pieces, but a horse molar was almost certainly a curated object used over a long period to work many stone tools.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Gough's Cave",
+      "quote": "Most of the pieces appear to be ad hoc (single-use?) tools, but a horse molar was almost certainly a curated object that was used over an extended period to work many stone tools.",
+      "source": {
+        "class": "curated",
+        "credit": "Silvia M. Bello, Lucile Crété, Julia Galway‐Witham, Simon A. Parfitt · 2021",
+        "title": "Knapping tools in Magdalenian contexts: New evidence from Gough’s Cave (Somerset, UK)",
+        "url": "https://doi.org/10.1371/journal.pone.0261031"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gough-s-cave-8776860e",
+      "kind": "observation",
+      "note": "Some of the last surviving sediment in the cave was excavated between 1986 and 1992.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Gough's Cave",
+      "quote": "Some of the last surviving remnants of sediment within the cave were excavated between 1986 and 1992.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Gough's Cave",
+        "title": "Upper Palaeolithic ritualistic cannibalism at Gough's Cave (Somerset, UK): The human remains from head to toe",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0047248415000494"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "gough-s-cave-946d9299",
+      "kind": "observation",
+      "note": "Most of the length of Gough's Cave is a river passage that can only be reached by cave diving.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The greater part of the cave's length is made up of the river passage, which is accessible only by cave diving .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gough's Cave",
+        "url": "https://en.wikipedia.org/wiki/Gough%27s_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "gough-s-cave-e6b2fbd3",
+      "kind": "observation",
+      "note": "Gough's Cave lies at the base of the west-facing cliff near the entrance to Cheddar Gorge, south-west England, at approximately 30 metres above sea level.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "",
+      "quote": "located at the base of the west-facing cliff near the entrance to the gorge",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Gough's Cave",
+        "title": "125 years of exploration and research at Gough's Cave (Somerset, UK) - Bello - Journal of the Royal Anthropological Institute - Wiley Online Library",
+        "url": "https://rai.onlinelibrary.wiley.com/doi/abs/10.1111/1467-9655.70004"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "gough-s-cave-eb8a3658",
+      "kind": "observation",
+      "note": "Beyond Sump 3 a wide ascending passage continues for 370 m to an impassable blockage, still below the water surface.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Following Sump 3, a wide ascending passage continues for 370 m (1,214 ft) before reaching an impassable blockage, still below the water's surface.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gough's Cave",
+        "url": "https://en.wikipedia.org/wiki/Gough%27s_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "gough-s-cave-f7a30cef",
+      "kind": "observation",
+      "note": "A 140 m dive through Sump 1b, ending in a rising passage, leads to Bishop's Palace, a boulder-filled chamber 60 m long and 25 m wide at its widest.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Another dive of 140 m (460 ft) through Sump 1b, finishing with an ascent through a rising passage, leads to another chamber, 60 m (197 ft) long and 25 m (82 ft) wide at its widest point, and full of large boulders, called Bishop's Palace.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gough's Cave",
+        "url": "https://en.wikipedia.org/wiki/Gough%27s_Cave"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Gough's Cave"
+}

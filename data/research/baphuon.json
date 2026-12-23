@@ -1,0 +1,95 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baphuon-1396b547",
+      "kind": "observation",
+      "note": "By the 20th century much of the temple had collapsed.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Baphuon",
+      "quote": "By the 20th century, much of the temple had largely collapsed, and restoration efforts took on an epic quality.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baphuon",
+        "url": "https://en.wikipedia.org/wiki/Baphuon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baphuon-967469cc",
+      "kind": "observation",
+      "note": "Large portions of the temple had probably already collapsed by the time the Buddha was added.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Baphuon",
+      "quote": "Large portions had probably already collapsed by the time the Buddha was added.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baphuon",
+        "url": "https://en.wikipedia.org/wiki/Baphuon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baphuon-a5a4963a",
+      "kind": "observation",
+      "note": "A large-scale project to dismantle the temple, reinforce its core and rebuild it by anastylosis was abandoned when civil war broke out in 1970.",
+      "old": -1,
+      "part": "general",
+      "place": "Baphuon",
+      "quote": "A large-scale project to dismantle the temple so that its core could be re-enforced before the whole is re-constructed again—a process known as anastylosis —was abandoned after civil war broke out in 1970.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baphuon",
+        "url": "https://en.wikipedia.org/wiki/Baphuon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baphuon-bc6ca9df",
+      "kind": "interpretation",
+      "note": "The modification of the Baphuon is the key evidence of Theravada Buddhist power after Angkor's decline in the 15th century.",
+      "old": -1,
+      "part": "general",
+      "place": "Baphuon",
+      "quote": "the modification is the key evidence of Theravada Buddhist power after Angkor's decline in the 15th century",
+      "source": {
+        "class": "curated",
+        "credit": "Stéphanie Leroy, Mitch Hendrickson, Emmanuelle Delqué-Količ, Enrique Vega et al. · 2015",
+        "title": "First Direct Dating for the Construction and Modification of the Baphuon Temple Mountain in Angkor, Cambodia",
+        "url": "https://doi.org/10.1371/journal.pone.0141052"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baphuon-ce2157d7",
+      "kind": "phase",
+      "note": "The Baphuon is the major temple associated with the imperial reformations and territorial consolidation of Suryavarman I (1010-1050 AD).",
+      "old": 990,
+      "part": "general",
+      "place": "Baphuon",
+      "quote": "The Baphuon can now be considered as the major temple associated with the imperial reformations and territorial consolidation of Suryavarman I (1010-1050 AD) for whom no previous building to legitimize his reign could be identified.",
+      "source": {
+        "class": "curated",
+        "credit": "Stéphanie Leroy, Mitch Hendrickson, Emmanuelle Delqué-Količ, Enrique Vega et al. · 2015",
+        "title": "First Direct Dating for the Construction and Modification of the Baphuon Temple Mountain in Angkor, Cambodia",
+        "url": "https://doi.org/10.1371/journal.pone.0141052"
+      },
+      "young": 950
+    }
+  ],
+  "site": "Baphuon"
+}

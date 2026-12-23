@@ -1,0 +1,102 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "la-galgada-171fbbcc",
+      "kind": "phase",
+      "note": "The Initial Period occupation at La Galgada dates to 1700-800 cal BCE.",
+      "old": 3700,
+      "part": "general",
+      "place": "La Galgada",
+      "quote": "the Initial (1700–800 cal BCE) Period occupations at La Galgada",
+      "source": {
+        "class": "curated",
+        "credit": "Eden Washburn, Jason Nesbitt, Richard L. Burger, Elsa Tomasto-Cagigao et al. · 2020",
+        "title": "Maize and dietary change in early Peruvian civilization: Isotopic evidence from the Late Preceramic Period/Initial Period site of La Galgada, Peru",
+        "url": "https://doi.org/10.1016/j.jasrep.2020.102309"
+      },
+      "young": 2800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "la-galgada-4921e8c6",
+      "kind": "observation",
+      "note": "La Galgada is a ceremonial monument of the Kotosh Religious Tradition, built in the preceramic or Late Archaic period of Andean history.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "",
+      "quote": "The archaeological site of La Galgada in Peru is an example of a ceremonial monument built within the Kotosh Religious Tradition during the preceramic , or Late Archaic period of Andean history .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "La Galgada (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/La_Galgada_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "la-galgada-a46dad8f",
+      "kind": "phase",
+      "note": "The ceremonial center of La Galgada, where 32 sampled individuals were buried, dates to 2300-1300 cal BCE.",
+      "old": 4300,
+      "part": "general",
+      "place": "La Galgada",
+      "quote": "32 individuals interred within the ceremonial center of La Galgada (2300–1300 cal BCE)",
+      "source": {
+        "class": "curated",
+        "credit": "Eden Washburn, Jason Nesbitt, Richard L. Burger, Elsa Tomasto-Cagigao et al. · 2020",
+        "title": "Maize and dietary change in early Peruvian civilization: Isotopic evidence from the Late Preceramic Period/Initial Period site of La Galgada, Peru",
+        "url": "https://doi.org/10.1016/j.jasrep.2020.102309"
+      },
+      "young": 3300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "la-galgada-d921f8ae",
+      "kind": "observation",
+      "note": "In burial chamber F-12:B-2 a man and two women, all over 50, were buried in tightly flexed positions with their arms crossed on their chests.",
+      "old": -1,
+      "part": "general",
+      "place": "La Galgada",
+      "quote": "In the burial chamber designated as F-12:B-2 by the archaeological team, a man and two women, all of them over the age of 50, were buried, each in a tightly flexed position with their arms crossed on their chest, and positioned on their left side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "La Galgada (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/La_Galgada_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "carbon"
+      ],
+      "id": "la-galgada-f91f674d",
+      "kind": "observation",
+      "note": "Stable isotope analysis (d13C and d15N) of bone and dentine from 32 individuals buried in the ceremonial center, with radiocarbon dating, estimates their diet and changing subsistence strategies.",
+      "old": 4300,
+      "part": "general",
+      "place": "La Galgada",
+      "quote": "Using stable isotope analysis (δ13C and δ15N) of human bone and dentine, together with radiocarbon dating, this study estimates dietary composition, as well as changing subsistence strategies among 32 individuals interred within the ceremonial center of La Galgada (2300–1300 cal BCE).",
+      "source": {
+        "class": "curated",
+        "credit": "Eden Washburn, Jason Nesbitt, Richard L. Burger, Elsa Tomasto-Cagigao et al. · 2020",
+        "title": "Maize and dietary change in early Peruvian civilization: Isotopic evidence from the Late Preceramic Period/Initial Period site of La Galgada, Peru",
+        "url": "https://doi.org/10.1016/j.jasrep.2020.102309"
+      },
+      "young": 3300
+    }
+  ],
+  "site": "La Galgada"
+}

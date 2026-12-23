@@ -1,0 +1,455 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-16648963",
+      "kind": "observation",
+      "note": "Newgrange, 50 km north of Dublin, receives 200,000 visitors annually and is probably the most famous and most visited passage grave in the world.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Newgrange and the white wall Newgrange, 50 km north of Dublin, receives 200,000 visitors annually and is probably the most famous and most visited passage grave in the world (Figs. 1-2).",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-2a300aa4",
+      "kind": "observation",
+      "note": "The passage grave inside the huge mound was not revealed until 1699.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "It was constructed around 3400 BC.The fact that the huge mound contained a passage grave was not revealed until 1699.",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-2b4334e8",
+      "kind": "observation",
+      "note": "The entrance of the passage grave was completely altered to ease access for visitors.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The entrance of the passage grave was completely altered in order to facilitate access for the many visitors.",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "newgrange-2d6c4aa8",
+      "kind": "interpretation",
+      "note": "A proposed explanation for the astronomically oriented roof-box is that it originated in a previously unidentified extension to the passage during a phase of enlargement.",
+      "old": -1,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "It proposes a possible new explanation for the astronomically oriented ‘roof-box’: that its origins can be found in a previously unidentified extension to the passage during a phase of enlargement.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Hensey · 2017",
+        "title": "Rediscovering the Winter Solstice Alignment at Newgrange, Ireland",
+        "url": "https://doi.org/10.1093/oxfordhb/9780198788218.013.5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-3a57fa19",
+      "kind": "interpretation",
+      "note": "Researchers argue that burial in a passage tomb, while special, need not mean a perpetual elite.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Inclusion in a passage tomb, while ‘special’, need not equate to a perpetual elite.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Smyth, Neil Carlin, Daniela Hofmann, Catherine J. Frieman et al. · 2025",
+        "title": "The ‘king’ of Newgrange? A critical analysis of a Neolithic petrous fragment from the passage tomb chamber",
+        "url": "https://doi.org/10.15184/aqy.2025.63"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-4d7cb1fb",
+      "kind": "phase",
+      "note": "One source dates the construction of Newgrange to around 3400 BC.",
+      "old": 5400,
+      "part": "tunnels and passages",
+      "place": "Newgrange",
+      "quote": "It was constructed around 3400 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": 5400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newgrange-6750b150",
+      "kind": "observation",
+      "note": "A research excavation in July 2018 at Newgrange Farm, Co Meath, examined a massive rectilinear ditched enclosure with a central corridor and rows of great pits.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Newgrange",
+      "quote": "This report outlines the post excavation phase of a research excavation that took place in July 2018 at Newgrange Farm, Co Meath on a massive, rectilinear, ditched enclosure with a central corridor and rows of great pits.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Newgrange",
+        "title": "1. Title:",
+        "url": "https://www.ria.ie/assets/uploads/2024/05/areg_2019_stout_ria_final_report_for_upload.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-6cdab758",
+      "kind": "observation",
+      "note": "Over time the mound was increasingly worn down, and some of the large stones in the chamber and passage became unstable.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "In the course of time, the mound was increasingly worn down, and some of the large stones in the chamber and passage became unstable.",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-6dd1890f",
+      "kind": "interpretation",
+      "note": "Newgrange changed a great deal over time and must contain several phases, like the Irish passage graves of Baltinglass Hill and Newgrange site K.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Newgrange had changed a lot in the course of time; it had to contain several phases, just like the Irish passage graves of Baltinglass Hill and Newgrange site K (Fig. 9).",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-7250fd06",
+      "kind": "observation",
+      "note": "The Brú na Bóinne World Heritage Site is best known for the great passage tombs of Knowth, Dowth and Newgrange and its abundance of megalithic art.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The Brú na Bóinne World Heritage Site, Ireland is best known for its megalithic monuments, in particular the great developed passage tombs of Knowth, Dowth, and Newgrange, and its abundance of megalithic art.",
+      "source": {
+        "class": "curated",
+        "credit": "Stephen Davis, Knut Rassmann · 2021",
+        "title": "Beyond Newgrange: Brú na Bóinne in the later Neolithic",
+        "url": "https://doi.org/10.1017/ppr.2021.6"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newgrange-75944f93",
+      "kind": "observation",
+      "note": "The roof-box was rediscovered in Michael J. O’Kelly’s excavations at the site in the 1960s.",
+      "old": -1,
+      "part": "unexcavated extent, reports and local archives",
+      "place": "Newgrange",
+      "quote": "This thesis explores the unique archaeological feature of Newgrange known as the roof-box, which was rediscovered after the excavations carried out at the site in the 1960s by Michael J. O’Kelly.",
+      "source": {
+        "class": "curated",
+        "credit": "Laura Freeman Marr · 2018",
+        "title": "The ritual origins of the roof-box at Newgrange",
+        "url": "https://openalex.org/W2886192659"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newgrange-7bbe09f1",
+      "kind": "interpretation",
+      "note": "Researchers argue that burial in a passage tomb, while special, need not equate to a perpetual elite.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Inclusion in a passage tomb, while ‘special’, need not equate to a perpetual elite.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Smyth, Neil Carlin, Daniela Hofmann, Catherine J. Frieman et al. · 2025",
+        "title": "The ‘king’ of Newgrange? A critical analysis of a Neolithic petrous fragment from the passage tomb chamber",
+        "url": "https://doi.org/10.15184/aqy.2025.63"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-7d63ec10",
+      "kind": "phase",
+      "note": "A Danish study dates the construction of the mound to around 3400 BC, earlier than the 3100 BC usually given.",
+      "old": 5400,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "It was constructed around 3400 BC.The fact that the huge mound contained a passage grave was not revealed until 1699.",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": 5400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newgrange-84059b90",
+      "kind": "observation",
+      "note": "Isotope data from pigs indicate that feasting likely took place in the weeks around the winter solstice, and that centuries after construction ended, practices at Newgrange still focused on that time.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "This seasonal specificity indicates feasting likely occurred in the weeks around the winter solstice and suggests that, centuries after passage tomb construction ended, practices at Newgrange continued to focus on the general winter solstice timeframe.",
+      "source": {
+        "class": "curated",
+        "credit": "Eric J. Guiry, Fiona Beglane, Neil Carlin, David C. Orton et al. · 2025",
+        "title": "Pigs, pannage, and the solstice: isotopic insights from prehistoric feasting at Newgrange",
+        "url": "https://doi.org/10.1017/ppr.2025.10063"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-868d7980",
+      "kind": "phase",
+      "note": "Newgrange is an exceptionally grand passage tomb built around 3100 BC, older than Stonehenge and the Egyptian pyramids.",
+      "old": 5100,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "It is an exceptionally grand passage tomb built during the Neolithic Period , around 3100 BC, making it older than Stonehenge and the Egyptian pyramids .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Newgrange",
+        "url": "https://en.wikipedia.org/wiki/Newgrange"
+      },
+      "young": 5100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "newgrange-922caffb",
+      "kind": "interpretation",
+      "note": "A study proposes that the astronomically oriented roof-box originated in a previously unidentified extension to the passage, built during a phase of enlargement.",
+      "old": -1,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "It proposes a possible new explanation for the astronomically oriented ‘roof-box’: that its origins can be found in a previously unidentified extension to the passage during a phase of enlargement.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Hensey · 2017",
+        "title": "Rediscovering the Winter Solstice Alignment at Newgrange, Ireland",
+        "url": "https://doi.org/10.1093/oxfordhb/9780198788218.013.5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-96a45497",
+      "kind": "interpretation",
+      "note": "A study argues that Newgrange changed over time and contained several phases, like the Irish passage graves of Baltinglass Hill and Newgrange site K.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Newgrange had changed a lot in the course of time; it had to contain several phases, just like the Irish passage graves of Baltinglass Hill and Newgrange site K (Fig. 9).",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newgrange-970406ac",
+      "kind": "observation",
+      "note": "Newgrange lies 50 km north of Dublin.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Newgrange",
+      "quote": "Newgrange, 50 km north of Dublin",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-9f975021",
+      "kind": "interpretation",
+      "note": "Most passage-grave mounds may originally have had a drum-like appearance, not the gently sloping rounded shape seen in varying states of collapse today.",
+      "old": -1,
+      "part": "unexcavated extent, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "It may be, therefore, that the majority of passage-grave mounds had an original drum-like appearance and were not at all the gently sloping rounded mounds which we see in varying states of collapse to-day.",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-d4f032c8",
+      "kind": "observation",
+      "note": "The Newgrange passage tomb is 76 m in diameter and 12 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Newgrange Passage Tomb is 76m in diameter and 12m high.",
+      "source": {
+        "class": "curated",
+        "credit": "Kevin Barton, Roman Pašteka, Conor Brady, Pavol Zahorec et al. · 2013",
+        "title": "Searching for hidden chambers at Newgrange Passage Tomb; some results with an evaluation of the multi-method geophysical techniques used.",
+        "url": "https://openalex.org/W23116043"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-eed1eafc",
+      "kind": "observation",
+      "note": "That the huge mound contained a passage grave was not revealed until 1699.",
+      "old": 301,
+      "part": "tunnels and passages",
+      "place": "Newgrange",
+      "quote": "The fact that the huge mound contained a passage grave was not revealed until 1699.",
+      "source": {
+        "class": "curated",
+        "credit": "Palle Eriksen · 2004",
+        "title": "Newgrange og den hvide mur",
+        "url": "https://doi.org/10.7146/kuml.v53i53.97369"
+      },
+      "young": 301
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-f578b471",
+      "kind": "observation",
+      "note": "The passage stretches for 19 metres, about a third of the way into the centre of the structure.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The passage stretches for 19 metres (60 ft), or about a third of the way into the centre of the structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Newgrange",
+        "url": "https://en.wikipedia.org/wiki/Newgrange"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "newgrange-f840df61",
+      "kind": "observation",
+      "note": "A single 19 m passage leads to a chamber about 6 m in diameter and height.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A single 19m inner passage leads to a chamber some 6m in diameter and height.",
+      "source": {
+        "class": "curated",
+        "credit": "Kevin Barton, Roman Pašteka, Conor Brady, Pavol Zahorec et al. · 2013",
+        "title": "Searching for hidden chambers at Newgrange Passage Tomb; some results with an evaluation of the multi-method geophysical techniques used.",
+        "url": "https://openalex.org/W23116043"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Newgrange"
+}

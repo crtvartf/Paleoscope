@@ -1,0 +1,115 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sardis-34b988a7",
+      "kind": "observation",
+      "note": "Sardis produced the first coins in the ancient world.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Sardis",
+      "quote": "Sardis produced the first coins in the ancient world",
+      "source": {
+        "class": "curated",
+        "credit": "Theresa Huntsman · 2022",
+        "title": "Lydian Legacies: Hybrid Approaches to Data Management and Publication at the Archaeological Exploration of Sardis",
+        "url": "https://doi.org/10.5744/florida/9780813069302.003.0008"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sardis-92fd89a2",
+      "kind": "observation",
+      "note": "Early Bronze Age cemeteries lie 7 miles away along Lake Marmara, near elite graves of the later Lydian and Persian periods.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Sardis",
+      "quote": "Early Bronze Age cemeteries were found 7 miles away along Lake Marmara , near elite graves of the later Lydian and Persian periods.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sardis",
+        "url": "https://en.wikipedia.org/wiki/Sardis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "sardis-9edf067e",
+      "kind": "observation",
+      "note": "Burials at Sardis include enormous tumuli with extensive grave goods.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Sardis",
+      "quote": "Burials of this period include enormous tumuli with extensive grave goods.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sardis",
+        "url": "https://en.wikipedia.org/wiki/Sardis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sardis-a564441d",
+      "kind": "observation",
+      "note": "Sardis had an early Christian community, appears as one of the seven churches of Asia, and was the seat of the metropolitan bishop of the province of Lydia, formed in 295 AD.",
+      "old": -1,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Sardis",
+      "quote": "Sardis had an early Christian community and features as one of the seven churches of Asia ; later it retained its titular supremacy and continued to be the seat of the metropolitan bishop of the province of Lydia, formed in 295 AD, but after Constantinople became the capital of the Eastern Roman",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sardis",
+        "url": "https://en.wikipedia.org/wiki/Sardis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sardis-adceec96",
+      "kind": "observation",
+      "note": "Textual evidence suggests the city was known for its paradisoi, as well as orchards and hunting parks built by Tissaphernes and Cyrus the Younger.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Shafts",
+      "quote": "Textual evidence suggests that the city was known for its paradisoi as well as orchards and hunting parks built by Tissaphernes and Cyrus the Younger Burials of this period include enormous tumuli with extensive grave goods.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sardis",
+        "url": "https://en.wikipedia.org/wiki/Sardis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sardis-ea0eb603",
+      "kind": "observation",
+      "note": "The destruction of Cyrus left clear and dramatic remains throughout the city.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Sardis",
+      "quote": "the destruction of Cyrus left clear and dramatic remains throughout the city",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sardis",
+        "url": "https://en.wikipedia.org/wiki/Sardis"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Sardis"
+}

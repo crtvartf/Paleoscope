@@ -1,0 +1,98 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "preah-vihear-2939e906",
+      "kind": "observation",
+      "note": "Between Gopura IV and III, about 50 m east of the second pillared avenue, lies a square stone-paved reservoir 9.4 m on each side.",
+      "old": -1,
+      "part": "water management",
+      "place": "Preah Vihear",
+      "quote": "Between Gopura IV and III, some 50 meters to the east of the second pillared avenue, there is a square, stone-paved reservoir, 9.4 meters on each side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Preah Vihear Temple",
+        "url": "https://en.wikipedia.org/wiki/Preah_Vihear_Temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-vihear-448bb103",
+      "kind": "observation",
+      "note": "Khmer National Armed Forces soldiers at Preah Vihear held out after the collapse of the Khmer Republic, even though the Khmer Rouge had captured Phnom Penh in April 1975.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Preah Vihear",
+      "quote": "Even though the Khmer Rouge captured Phnom Penh in April 1975, Khmer National Armed Forces soldiers at Preah Vihear continued to hold out after the collapse of the Khmer Republic .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Preah Vihear Temple",
+        "url": "https://en.wikipedia.org/wiki/Preah_Vihear_Temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-vihear-6bccdc64",
+      "kind": "observation",
+      "note": "Past the modern entrance gate, a steep stairway of 163 steps made of large stone slabs, many cut directly into the rock surface, leads up to the temple.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "When visitors pass the modern entrance gate, they are faced with a steep stairway consisting of 163 steps made of large stone slabs, many of which are cut directly into the rock surface.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Preah Vihear Temple",
+        "url": "https://en.wikipedia.org/wiki/Preah_Vihear_Temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-vihear-b6adedd4",
+      "kind": "observation",
+      "note": "Beyond the modern entrance gate a steep stairway of 163 steps of large stone slabs, many cut directly into the rock surface, climbs the site.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Preah Vihear",
+      "quote": "a steep stairway consisting of 163 steps made of large stone slabs, many of which are cut directly into the rock surface",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Preah Vihear Temple",
+        "url": "https://en.wikipedia.org/wiki/Preah_Vihear_Temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-vihear-cc656c24",
+      "kind": "observation",
+      "note": "Seismic refraction tomography revealed three distinct subsurface lithological units beneath Gopura V of Preah Vihear Temple.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Preah Vihear",
+      "quote": "Seismic refraction tomography (SRT) revealed three distinct subsurface lithological units beneath Gopura V of the Preah Vihear Temple",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Preah Vihear",
+        "title": "Temple of Preah Vihear | World Heritage Explorer",
+        "url": "https://worldheritageexplorer.org/sites/temple_of_preah_vihear.html"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Preah Vihear"
+}

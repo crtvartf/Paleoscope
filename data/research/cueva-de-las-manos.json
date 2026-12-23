@@ -1,0 +1,240 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "cueva-de-las-manos-0ee5b3fc",
+      "kind": "observation",
+      "note": "The site consists of the cave, about 20 m deep, two outcroppings, and the walls on either side of the entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The site is composed of the cave itself, which is about 20 m (66 ft) deep, two outcroppings, and the walls at either side of the entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cueva de las Manos",
+        "url": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "cueva-de-las-manos-2a594564",
+      "kind": "phase",
+      "note": "From around 7,500 BC the site, with Cerro Casa de Piedra-7 near Lake Burmeister, became a landmark in a nomadic circuit between Pinturas Canyon and the surrounding plateau, steppes and Andean forest margins.",
+      "old": 9500,
+      "part": "host rock and sediment",
+      "place": "Cueva de las Manos",
+      "quote": "Beginning around 7,500 BC, the site, along with the Cerro Casa de Piedra-7 site near Lake Burmeister , became important landmarks in a nomadic circuit between Pinturas Canyon and its surrounding areas, the western part of the Central High Plateau, and the steppes and forests of the ecotone bordering",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cueva de las Manos",
+        "url": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+      },
+      "young": 9500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cueva-de-las-manos-4b0eb44a",
+      "kind": "observation",
+      "note": "In the late Pleistocene to early Holocene, the canyon areas between 400 and 500 m above sea level formed a microclimate with grassland hospitable to many animals.",
+      "old": -1,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Cueva de las Manos",
+      "quote": "During the time of the Paleoindians , around the late Pleistocene to early Holocene geological periods , the areas between 400 and 500 meters (1,300 and 1,600 ft) above sea level formed a microclimate in the canyon promoting a grassland ecosystem hospitable to many animals.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cueva de las Manos",
+        "url": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "cueva-de-las-manos-51ec5fb9",
+      "kind": "phase",
+      "note": "Stylistic group A of the art ended with the H1 eruption of the Hudson volcano, around 4,770/4,675 BC, which led to abandonment of the Río Pinturas area.",
+      "old": 6770,
+      "part": "host rock and sediment",
+      "place": "Cueva de las Manos",
+      "quote": "Stylistic group A ended during the H 1 eruption of the Hudson volcano , which took place around 4,770/4,675 BC and led to the abandonment of the Rio Pinturas Area.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cueva de las Manos",
+        "url": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+      },
+      "young": 6675
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cueva-de-las-manos-7e0385ea",
+      "kind": "observation",
+      "note": "The Pinturas River, fed by glacial runoff, cut into the Chon Aike Formation to form Pinturas Canyon.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Cueva de las Manos",
+      "quote": "This erosion was caused by the Pinturas River, fed by glacial runoff, which cut into the Chon Aike Formation to form the Pinturas Canyon.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cueva de las Manos",
+        "url": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave",
+        "painting"
+      ],
+      "id": "cueva-de-las-manos-837ae471",
+      "kind": "observation",
+      "note": "The cave lies in a canyon 10 km from the right bank of the Pinturas River basin and has evidence of human occupation and cave art.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Located in a canyon distant 10 km from the right bank of the Pinturas river basin, it has evidences of human occupation and presence of cave art.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Cueva de las Manos",
+        "title": "Cueva de las Manos and associated sites of the Pinturas river basin - UNESCO Centre du patrimoine mondial",
+        "url": "https://whc.unesco.org/fr/listesindicatives/6297&"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "cueva-de-las-manos-8d54f666",
+      "kind": "observation",
+      "note": "The cave and surrounding overhangs were carved from the rock face by differential erosion, which removes weaker rock and leaves the stronger.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Geology",
+      "quote": "The cave and surrounding overhangs were carved out of the rock face through differential erosion , a process by which weaker rocks are eroded away, leaving formations composed of the stronger rocks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cueva de las Manos",
+        "url": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "cueva-de-las-manos-ba9c0601",
+      "kind": "observation",
+      "note": "The entrance faces northeast and is about 15 m high by 15 m wide.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The entrance faces northeast and is about 15 m (50 ft) in height by 15 m (50 ft) wide.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cueva de las Manos",
+        "url": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "cueva-de-las-manos-c19d33dc",
+      "kind": "observation",
+      "note": "The cave lies at the base of a stepped cliff in Pinturas River Canyon, in the upper Deseado River basin, in an isolated part of Patagonia.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "The cave lies at the base of a stepped cliff in the Pinturas River Canyon , in the upper part of the Deseado River basin, in an isolated part of Patagonia .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cueva de las Manos",
+        "url": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "cueva-de-las-manos-c27ccd0a",
+      "kind": "observation",
+      "note": "The age of the paintings can be calculated from remains of the bone pipes used to spray paint for the stenciled hand collages, from radiocarbon dating of the art itself, and from stratigraphic dating, including a fallen piece of decorated rock wall.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "The age of the paintings can be calculated from the remains of bone pipes used for spraying the paint on the wall of the cave to create the stenciled artwork of the hand collages, radiocarbon dating of the artwork itself, and stratigraphic dating , including from a piece of the rock wall that had",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cueva de las Manos",
+        "url": "https://en.wikipedia.org/wiki/Cueva_de_las_Manos"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "cueva-de-las-manos-c680bd1d",
+      "kind": "phase",
+      "note": "A field survey links the first occupation of the rock shelter to the earliest moments, around 9000 BP.",
+      "old": 9000,
+      "part": "construction sequence and reuse, reports and local archives",
+      "place": "Geology",
+      "quote": "The results of a field survey allowed relating the first period of the rock shelter occupation with the earliest moments (circa 9000 BP).",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Cueva de las Manos",
+        "title": "Cueva de las Manos and associated sites of the Pinturas river basin - UNESCO Centre du patrimoine mondial",
+        "url": "https://whc.unesco.org/fr/listesindicatives/6297&"
+      },
+      "young": 9000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cueva-de-las-manos-da0409f0",
+      "kind": "observation",
+      "note": "Archaeological research shows that Cueva de las Manos is part of a system of sites in the Pinturas river basin and elsewhere in northeast Santa Cruz province.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Shafts",
+      "quote": "Archeological research has proved that Cueva de las Manos is part of a site system located in the Pinturas river basin as well as in other areas of the northeast region of Santa Cruz province.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Cueva de las Manos",
+        "title": "Cueva de las Manos and associated sites of the Pinturas river basin - UNESCO Centre du patrimoine mondial",
+        "url": "https://whc.unesco.org/fr/listesindicatives/6297&"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Cueva de las Manos"
+}

@@ -1,0 +1,85 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "goshono-site-0c12fb87",
+      "kind": "phase",
+      "note": "A pit dwelling that burnt down about 4,000 years ago can be viewed under the glass floor of the site museum.",
+      "old": 4000,
+      "part": "tunnels and passages",
+      "place": "Goshono Site",
+      "quote": "has a glass floor, under which a burnt-down pit dwelling from 4000 years ago can be viewed",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Goshono Site",
+        "url": "https://en.wikipedia.org/wiki/Goshono_Site"
+      },
+      "young": 4000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "goshono-site-35243083",
+      "kind": "interpretation",
+      "note": "The western area is largely unexcavated but appears to be a residential area with between 70 and 100 dwellings.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Goshono Site",
+      "quote": "The western area is largely unexcavated, but appears to be a residential area with between 70 and 100 dwellings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Goshono Site",
+        "url": "https://en.wikipedia.org/wiki/Goshono_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "goshono-site-eed63f75",
+      "kind": "observation",
+      "note": "The site is open to the public as an archaeological park with a museum and reconstructions of some pit dwellings and other structures.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Goshono Site",
+      "quote": "The site is now open to the public as an archaeological park which contains a museum and reconstructions of some pit-dwellings and other structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Goshono Site",
+        "url": "https://en.wikipedia.org/wiki/Goshono_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "goshono-site-f1e50b82",
+      "kind": "observation",
+      "note": "The stratigraphy of the excavated pit corresponds with the Hachinohe volcanic tephra.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Goshono Site",
+      "quote": "Each consists of the same basic stratigraphy of the excavated pit, corresponding with Hachinohe volcanic tephra.4",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Goshono Site",
+        "title": "well-preserved but allow one to clearly explain the process of burning that created the deposition of soil layers. It should be noted that Ichnohe Town, as part of the Goshono Site",
+        "url": "https://goshono-iseki.com/material/files/group/17/pdf3.pdf"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Goshono Site"
+}

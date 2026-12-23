@@ -1,0 +1,191 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-wat-118fa1bb",
+      "kind": "observation",
+      "note": "Galleries run between the towers and two further entrances on either side of the gopura, called 'elephant gates' because they are large enough to admit elephants.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Angkor Wat",
+      "quote": "Galleries run between the towers and two further entrances on either side of the gopura often referred to as \"elephant gates\", as they are large enough to admit those animals.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor Wat",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-wat-22460caa",
+      "kind": "observation",
+      "note": "The main enclosure was also a residential area, built on a grid of blocks of mounds and ponds in the pattern of a Khmer hamlet; the mounds carried residences and the ponds stored water.",
+      "old": -1,
+      "part": "water management",
+      "place": "Angkor Wat",
+      "quote": "The main enclosure also served as a residential area, having been built on a grid system of residential “blocks.” These blocks consist of mounds and ponds indicative of a basic Khmer hamlet structure, with the mounds serving as the basis for residences and ponds providing a means of water storage",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor Wat",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-wat-50210b03",
+      "kind": "observation",
+      "note": "Looting and time have destroyed the gilded stucco on the towers, gilding on some bas-relief figures, and the wooden ceiling panels and doors.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Other elements of the design have been destroyed by looting and the passage of time, including gilded stucco on the towers, gilding on some figures on the bas-reliefs, and wooden ceiling panels and doors.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor Wat",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-wat-60b1abbb",
+      "kind": "interpretation",
+      "note": "Archaeologists have theorized that Angkor Wat served as a defensive fortification in its later period, citing gateway blockages and holes in the outer wall.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Angkor Wat",
+      "quote": "Archaeologists have also theorized that Angkor Wat was used as a defensive fortification during this period, with gateway blockages and holes in the outer wall potentially implying the presence of a defensive structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor Wat",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "angkor-wat-9af328b4",
+      "kind": "observation",
+      "note": "The temple's dam and moats connected to the Angkor water network and stored water between the monsoon and dry seasons.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Angkor Wat",
+      "quote": "with its dam and resulting moats serving as both connections to the Angkor water network and a means of storing water between the monsoon and dry seasons of the region",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor Wat",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-wat-ce38184e",
+      "kind": "observation",
+      "note": "Excavation data from Angkor Wat match other evidence for the region's continued ideological importance and residential use after the polity's capital collapsed and shifted southward.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Angkor Wat",
+      "quote": "Our excavation data are consistent with multiple lines of evidence demonstrating the region's continued ideological importance and residential use, even after the collapse and shift southward of the polity's capital.",
+      "source": {
+        "class": "curated",
+        "credit": "Alison K. Carter, Miriam T. Stark, Seth Quintus, Yijie Zhuang et al. · 2019",
+        "title": "Temple occupation and the tempo of collapse at Angkor Wat, Cambodia",
+        "url": "https://doi.org/10.1073/pnas.1821879116"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "angkor-wat-d522ee9f",
+      "kind": "observation",
+      "note": "Carved lintels and pediments decorate the entrances to the galleries and shrines.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Angkor Wat",
+      "quote": "Carved lintels and pediments decorate the entrances to the galleries and the shrines.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor Wat",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "angkor-wat-dbadb91f",
+      "kind": "observation",
+      "note": "During the spring and autumn equinoxes, the rising sun aligns with the central tower when viewed from the western entrance causeway.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Several studies have observed that during the spring and autumn equinoxes , the rising sun aligns with the central tower when viewed from the western entrance causeway.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor Wat",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-wat-f9c73b82",
+      "kind": "observation",
+      "note": "Each side has a library with entrances at each cardinal point, in front of the third set of stairs from the entrance, and a pond between the library and the temple.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Each side also features a library with entrances at each cardinal point, in front of the third set of stairs from the entrance, and a pond between the library and the temple itself.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor Wat",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-wat-fd2049ac",
+      "kind": "observation",
+      "note": "The temple is approached by an earth bank to the east and a sandstone causeway to the west; the causeway, the main entrance, is a later addition that possibly replaced a wooden bridge.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Access to the temple is by an earth bank to the east and a sandstone causeway to the west; the latter, the main entrance, is a later addition, possibly replacing a wooden bridge.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor Wat",
+        "url": "https://en.wikipedia.org/wiki/Angkor_Wat"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Angkor Wat"
+}

@@ -1,0 +1,154 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nabta-playa-14a5dfac",
+      "kind": "interpretation",
+      "note": "Researchers conclude that the symbolism in the fifth-millennium BC record of Nabta Playa is very basic and centred on cattle, water, death, earth, sun and stars.",
+      "old": 7000,
+      "part": "reports and local archives",
+      "place": "Nabta Playa",
+      "quote": "They conclude their report by writing that \"The symbolism embedded in the archaeological record of Nabta Playa in the Fifth Millennium BC is very basic, focussed on issues of major practical importance to the nomads: cattle, water, death, earth, sun and stars.\"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nabta Playa",
+        "url": "https://en.wikipedia.org/wiki/Nabta_Playa"
+      },
+      "young": 6000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nabta-playa-1b0a6c59",
+      "kind": "observation",
+      "note": "The Combined Prehistoric Expedition explored Neolithic encampments and settlements in the Nabta Playa Basin, about 100 km west of the Nile Valley.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "",
+      "quote": "Further Neolithic encampments and settlements have been explored by the Combined Prehistoric Expedition in the Nabta Playa Basin on the South–Western Desert border around 100 km west of the Nile Valley.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Nabta Playa",
+        "title": "Hunter–Gatherer Cattle-Keepers of Early Neolithic El Adam Type from Nabta Playa: Latest Discoveries from Site E–06–1 | African Archaeological Review | Springer Nature Link",
+        "url": "https://link.springer.com/doi/10.1007/s10437-013-9136-1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nabta-playa-2161a41c",
+      "kind": "interpretation",
+      "note": "Malville, Schild and colleagues (2007) argue that the dates Brophy proposed for the archaeoastronomy conflict with the archaeological evidence.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Nabta Playa",
+      "quote": "However, according to Malville, Schild et al. (2007) the dates proposed by Brophy are inconsistent with the archaeological evidence, and \"inference in archaeoastronomy must always be guided and informed by archaeology, especially when substantial field work has been performed in the region\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nabta Playa",
+        "url": "https://en.wikipedia.org/wiki/Nabta_Playa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nabta-playa-5449caee",
+      "kind": "observation",
+      "note": "Nabta Playa was once a large endorheic basin, a temporary lake or playa, in the Nubian Desert about 100 km west of Abu Simbel in southern Egypt.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Nabta Playa was once a large endorheic basin (a temporary lake, or \"playa\") in the Nubian Desert , located approximately 800 kilometers south of modern-day Cairo or about 100 kilometers west of Abu Simbel in southern Egypt , 22.51° north, 30.73° east.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nabta Playa",
+        "url": "https://en.wikipedia.org/wiki/Nabta_Playa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "carbon"
+      ],
+      "id": "nabta-playa-59ae279c",
+      "kind": "observation",
+      "note": "Site E-06-1 has a perfectly preserved stratigraphic setting with numerous hearths, traces of dwellings, pottery, radiocarbon dates and bone remains.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Nabta Playa",
+      "quote": "The perfectly preserved stratigraphic setting of the new site, numerous hearths and traces of dwellings, rich cultural material including pottery, radiocarbon dates and presence of bone remains render site E–06–1 an exception on the map of settlements of El Adam communities.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Nabta Playa",
+        "title": "Hunter–Gatherer Cattle-Keepers of Early Neolithic El Adam Type from Nabta Playa: Latest Discoveries from Site E–06–1 | African Archaeological Review | Springer Nature Link",
+        "url": "https://link.springer.com/doi/10.1007/s10437-013-9136-1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nabta-playa-9aea6140",
+      "kind": "phase",
+      "note": "The area became habitable when monsoon rains filled a large basin, between 11,000 and 4800 years ago.",
+      "old": 11000,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "The area became habitable when monsoon rains collected in a large basin 11,000-4800 years ago (Wendorf et al., 1993).",
+      "source": {
+        "class": "curated",
+        "credit": "Donald T. Haynie · 2015",
+        "title": "A Great Comet And Ceremonial Site Development At Nabta Playa",
+        "url": "https://doi.org/10.5281/zenodo.15045"
+      },
+      "young": 4800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nabta-playa-bba4b7e4",
+      "kind": "observation",
+      "note": "The region appears to have been occupied only seasonally, most likely in summer, when the lake held enough water for grazing cattle.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Nabta Playa",
+      "quote": "Findings also indicate that the region was occupied only seasonally, most likely only in the summer , when the local lake had adequate water for grazing cattle .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nabta Playa",
+        "url": "https://en.wikipedia.org/wiki/Nabta_Playa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "nabta-playa-f0677df7",
+      "kind": "observation",
+      "note": "In 2011 archaeologists excavated Holocene pottery at Nabta Playa that represents the earliest phase of ceramic production in the Saharan region.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Nabta Playa",
+      "quote": "In 2011, Maciej Jórdeczka, Halina Królik, Mirosław Masojć and Romuald Schild, a team of archaeologists, excavated a series of Holocene pottery from Nabta Playa which represented the earliest phase of ceramic production in the Saharan region and were described as \"relatively sophisticated bowls",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nabta Playa",
+        "url": "https://en.wikipedia.org/wiki/Nabta_Playa"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Nabta Playa"
+}

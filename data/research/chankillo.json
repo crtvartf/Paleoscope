@@ -1,0 +1,122 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "chankillo-4147c2b0",
+      "kind": "interpretation",
+      "note": "According to Ghezzi, a corridor at the site faces west, toward the fortified temple, and aligns with the moon.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chankillo",
+      "quote": "According to Ghezzi, this corridor faces west, toward the fortified temple, and aligns with the moon.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Chankillo",
+        "title": "Peru: Astronomical structure older than Chankillo found in Ancash | Noticias | Agencia Peruana de Noticias Andina",
+        "url": "https://andina.pe/agencia/noticia-peru-astronomical-structure-older-than-chankillo-found-in-ancash-1052545.aspx"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky",
+        "tower"
+      ],
+      "id": "chankillo-54bd0fdb",
+      "kind": "observation",
+      "note": "On the winter solstice the sun rose behind the leftmost tower of Chankillo and, over six months, behind each tower in turn until it reached the rightmost tower on the summer solstice, marking the passage of time.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chankillo",
+      "quote": "On the winter solstice, the sun would rise behind the leftmost tower of Chankillo and rise behind each of the towers until it reached the rightmost tower six months later on the summer solstice, marking the passage of time.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chankillo",
+        "url": "https://en.wikipedia.org/wiki/Chankillo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chankillo-628fd492",
+      "kind": "observation",
+      "note": "Chankillo is a monumental complex in the Peruvian coastal desert, in the Casma-Sechin basin of the Áncash Department.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Chankillo",
+      "quote": "Chankillo is an ancient monumental complex in the Peruvian coastal desert, found in the Casma-Sechin basin in the Áncash Department of Peru.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chankillo",
+        "url": "https://en.wikipedia.org/wiki/Chankillo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "chankillo-84dec5e4",
+      "kind": "interpretation",
+      "note": "New archaeoastronomical evidence clarifies some aspects of the solar observation device and suggests a wider range of alignments visible from the more publicly accessible parts of the ceremonial complex.",
+      "old": -1,
+      "part": "general",
+      "place": "Chankillo",
+      "quote": "we present new archaeoastronomical evidence that not only clarifies some aspects of the solar observation device but suggests a wider range of alignments visible from more publicly accessible parts of the ceremonial complex",
+      "source": {
+        "class": "curated",
+        "credit": "Iván Ghezzi, Clive Ruggles · 2011",
+        "title": "The social and ritual context of horizon astronomical observations at Chankillo",
+        "url": "https://doi.org/10.1017/s1743921311012567"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "chankillo-9c0a958c",
+      "kind": "interpretation",
+      "note": "Researchers suggest a possible interest in marking lunar alignments as well as solar ones.",
+      "old": -1,
+      "part": "general",
+      "place": "Chankillo",
+      "quote": "also suggests a possible interest in marking lunar alignments as well as solar ones",
+      "source": {
+        "class": "curated",
+        "credit": "Iván Ghezzi, Clive Ruggles · 2011",
+        "title": "The social and ritual context of horizon astronomical observations at Chankillo",
+        "url": "https://doi.org/10.1017/s1743921311012567"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chankillo-cf6be7fa",
+      "kind": "interpretation",
+      "note": "Staircases throughout the cultural area were apparently settings for ritual procession, perhaps mimicking shamanic movement between the three worlds.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chankillo",
+      "quote": "Throughout the cultural area, staircases were apparently the scenes of ritual procession, perhaps mimicking shamanic-like movement between the three worlds.",
+      "source": {
+        "class": "curated",
+        "credit": "John McKim Malville · 2011",
+        "title": "Astronomy and ceremony at Chankillo: an Andean perspective",
+        "url": "https://doi.org/10.1017/s1743921311012579"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Chankillo"
+}

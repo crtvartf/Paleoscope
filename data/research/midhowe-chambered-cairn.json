@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "midhowe-chambered-cairn-374ade2e",
+      "kind": "observation",
+      "note": "Midhowe is an extreme example of the form with twelve chambers flanking a passageway 23.6 metres (77 ft) in length.",
+      "old": -1,
+      "part": "general",
+      "place": "Midhowe Chambered Cairn",
+      "quote": "Midhowe is an extreme example of the form with twelve chambers flanking a passageway 23.6 metres (77 ft) in length.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Midhowe Chambered Cairn",
+        "url": "https://en.wikipedia.org/wiki/Midhowe_Chambered_Cairn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "midhowe-chambered-cairn-7c7e6d3e",
+      "kind": "observation",
+      "note": "The tomb is a particularly well preserved example of the Orkney - Cromarty type of chambered cairn.",
+      "old": -1,
+      "part": "general",
+      "place": "Midhowe Chambered Cairn",
+      "quote": "The tomb is a particularly well preserved example of the Orkney - Cromarty type of chambered cairn .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Midhowe Chambered Cairn",
+        "url": "https://en.wikipedia.org/wiki/Midhowe_Chambered_Cairn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "remains"
+      ],
+      "id": "midhowe-chambered-cairn-b0b5fecb",
+      "kind": "observation",
+      "note": "Low stone benches or shelves in the stalls on the north side of the chamber held the laid-out bones of ancestors.",
+      "old": -1,
+      "part": "general",
+      "place": "Midhowe Chambered Cairn",
+      "quote": "The stalls or bays on the north side of the chamber were fitted with low stone benches or shelves on which the bones of ancestors were laid out .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Midhowe Chambered Cairn",
+        "url": "https://en.wikipedia.org/wiki/Midhowe_Chambered_Cairn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "midhowe-chambered-cairn-b7c0bd0b",
+      "kind": "observation",
+      "note": "The monument has a straight central aisle flanked by pillar-like slabs and ending in a shrine-like compartment at the western end.",
+      "old": -1,
+      "part": "general",
+      "place": "Midhowe Chambered Cairn",
+      "quote": "Walking into the monument is a little like walking into a miniature church, the straight central aisle flanked on each side by pillar-like slabs and culminating in a shrine-like end compartment at the western end.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Midhowe Chambered Cairn",
+        "url": "https://en.wikipedia.org/wiki/Midhowe_Chambered_Cairn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "midhowe-chambered-cairn-ef9e2694",
+      "kind": "observation",
+      "note": "The cairn dates to the Neolithic and was built by the ancient people of Orkney.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "",
+      "quote": "The cairn dates back to the Neolithic period, built by the ancient people of Orkney.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Midhowe Chambered Cairn",
+        "title": "Midhowe Chambered Cairn | The Brain Chamber",
+        "url": "https://thebrainchamber.com/midhowe-chambered-cairn"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Midhowe Chambered Cairn"
+}

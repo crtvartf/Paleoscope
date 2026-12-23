@@ -1,0 +1,95 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "aspero-13c73f0d",
+      "kind": "phase",
+      "note": "Áspero was occupied during the Late Archaic period, from around 3700 BC to around 1800 BC.",
+      "old": 5700,
+      "part": "construction sequence and reuse",
+      "place": "Áspero",
+      "quote": "was occupied during the Late Archaic period, from around 3700 BC to around 1800 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Aspero",
+        "url": "https://en.wikipedia.org/wiki/Aspero"
+      },
+      "young": 3800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "aspero-8ab96b4e",
+      "kind": "observation",
+      "note": "The major excavations at Aspero were conducted in the 1970s under archaeologist Robert A. Feldman, who led fieldwork from 1975 to 1983 for the Peabody Museum of Archaeology at Harvard University.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Áspero",
+      "quote": "The major excavations at Aspero were conducted during the 1970s under the direction of archaeologist Robert A. Feldman, who led fieldwork from 1975 to 1983 in affiliation with the Peabody Museum of Archaeology at Harvard University.[\\[3\\]](#ref-3)",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Áspero",
+        "title": "Aspero — Grokipedia",
+        "url": "https://grokipedia.com/page/Aspero"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "aspero-b5728980",
+      "kind": "observation",
+      "note": "Áspero is connected culturally to the ancient city of Caral, located 25 km up-valley, for which it presumably served as a major fishery.",
+      "old": -1,
+      "part": "general",
+      "place": "Áspero",
+      "quote": "It is connected culturally to the ancient city of Caral , located 25 km up-valley, for which it presumably served as a major fishery.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Aspero",
+        "url": "https://en.wikipedia.org/wiki/Aspero"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "aspero-f6bdf0e7",
+      "kind": "observation",
+      "note": "Áspero lies on the right bank of the Supe River, 2 km south of the port of the same name and about 500 meters from the Pacific Ocean, amid sandy hills, wetlands and cultivated fields.",
+      "old": -1,
+      "part": "general",
+      "place": "Áspero",
+      "quote": "Aspero is located on the right bank of the Supe River, 2 km south of the port of the same name, around 500 meters from the Pacific Ocean , in the midst of sandy hills, wetlands and cultivated fields.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Aspero",
+        "url": "https://en.wikipedia.org/wiki/Aspero"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "aspero-f7a03a52",
+      "kind": "observation",
+      "note": "The site features numerous temples or huacas, of which the most prominent are the Huaca Alta, the Huaca de los ídolos and the Huaca de los Sacrificios.",
+      "old": -1,
+      "part": "general",
+      "place": "Áspero",
+      "quote": "features numerous temples or huacas, of which the most prominent are the Huaca Alta, the Huaca de los ídolos and the Huaca de los Sacrificios",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Aspero",
+        "url": "https://en.wikipedia.org/wiki/Aspero"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Áspero"
+}

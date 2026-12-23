@@ -117,7 +117,6 @@
  .boardTools button{padding:0 6px}
  .boardTop{right:8px;top:8px}
 }
-#claimFilter{flex:none;margin-top:6px;padding:7px 9px;width:100%;border:1px solid var(--line);border-radius:6px;background:var(--inset);color:var(--hot);font-size:12px}
 .claimBody small,#claimEvidence small{display:block;color:var(--dim);font-size:11px;line-height:1.55}
 #claimEvidence strong{display:block;margin:10px 0 4px;font-size:13px}
 #claimEvidence{overflow-wrap:anywhere;line-height:1.55;font-size:13px}

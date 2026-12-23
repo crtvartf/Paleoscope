@@ -1,0 +1,156 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kuelap-747bf9bb",
+      "kind": "observation",
+      "note": "Before Inca armies marched north, the Chachapoyas built monumental 20 m (65 ft) limestone outer walls at Kuelap.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kuélap",
+      "quote": "Before Inca armies ever marched north, the Chachapoyas—the \"Cloud Warriors\"—built monumental 65-foot (20 m) limestone outer walls at Kuélap, tucked clay funerary sarcophagi onto sheer unreachable sandstone ledges, and lived amid misty orchid canyons shadowed by Gocta's 2,530-foot (771 m) double",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Kuélap",
+        "title": "Chachapoyas: Visiting Kuélap Fortress & Gocta Waterfall",
+        "url": "https://daspetravel.com/blog/kuelap-fortress-gocta-waterfall-chachapoyas-guide"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "kuelap-83d725cb",
+      "kind": "observation",
+      "note": "Stone water canals are believed to have supplied the settlement from a spring at the top of the mountain.",
+      "old": -1,
+      "part": "water management",
+      "place": "Kuélap",
+      "quote": "There are also water canals made of stone, which are believed to have supplied water to the settlement from a spring at the top of the mountain.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kuélap",
+        "url": "https://en.wikipedia.org/wiki/Ku%C3%A9lap"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor"
+      ],
+      "id": "kuelap-acd8b3f3",
+      "kind": "observation",
+      "note": "The main entrance is trapezoidal, may have had a corbel arch, and narrows until only one person can pass.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The main entrance is trapezoidal in shape and may have had a corbel arch ; it becomes narrower until it allows the passage of one person.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kuélap",
+        "url": "https://en.wikipedia.org/wiki/Ku%C3%A9lap"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kuelap-bee97bdb",
+      "kind": "observation",
+      "note": "Recovered materials include a Regional Inca-style phytomorphic paccha, carved bone artefacts, metal objects, stone mortars and fragments of Spondylus shell.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kuélap",
+      "quote": "The recovered materials included a Regional Inca -style phytomorphic paccha , carved bone artifacts, metal objects, stone mortars, and fragments of Spondylus shell.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kuélap",
+        "url": "https://en.wikipedia.org/wiki/Ku%C3%A9lap"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kuelap-c64b14f0",
+      "kind": "observation",
+      "note": "In the northwest, a sector known as Pueblo Alto (\"high town\") is entered by two narrow entrances through a wall 11.5 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kuélap",
+      "quote": "In the northwest is a sector known as Pueblo Alto (Spanish for \"high town\"), entered by two narrow entrances through a wall 11.5 meters high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kuélap",
+        "url": "https://en.wikipedia.org/wiki/Ku%C3%A9lap"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kuelap-cb9740f0",
+      "kind": "observation",
+      "note": "Since 2013 the site has suffered a series of structural instabilities that culminated in the collapse of a section of the perimeter wall in April 2022.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Kuélap",
+      "quote": "Since 2013, it has suffered a series of structural instabilities that culminated in the collapse of a section of the perimeter wall in April 2022.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kuélap",
+        "url": "https://en.wikipedia.org/wiki/Ku%C3%A9lap"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "relief"
+      ],
+      "id": "kuelap-dd200517",
+      "kind": "phase",
+      "note": "Kuelap was constructed from around 500 CE and expanded through the Chachapoyas era; it spreads across a narrow limestone ridge above the Utcubamba gorge, with over 400 circular stone dwelling foundations decorated with geometric diamond and zigzag sandstone friezes behind towering 20 m walls.",
+      "old": 1500,
+      "part": "tunnels and passages",
+      "place": "Kuélap",
+      "quote": "Constructed from around 500 CE and expanded through the Chachapoyas era, Kuélap spreads across a narrow limestone ridge overlooking the Utcubamba gorge—packing over 400 circular stone dwelling foundations decorated with geometric diamond and zigzag sandstone friezes behind towering 65-foot (20 m)",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Kuélap",
+        "title": "Chachapoyas: Visiting Kuélap Fortress & Gocta Waterfall",
+        "url": "https://daspetravel.com/blog/kuelap-fortress-gocta-waterfall-chachapoyas-guide"
+      },
+      "young": 1500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kuelap-f86fc466",
+      "kind": "observation",
+      "note": "The city has three entrances: two on the east and one on the west.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kuélap",
+      "quote": "The city has three entrances: two on the east, the other on the west.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kuélap",
+        "url": "https://en.wikipedia.org/wiki/Ku%C3%A9lap"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Kuélap"
+}

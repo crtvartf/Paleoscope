@@ -1,0 +1,196 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "fujinoki-tomb-40be1826",
+      "kind": "observation",
+      "note": "The passage is about 8.3 m long and 1.8-2.1 m wide.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The length of the passage is about 8.3 meters, and the width of the passage is about 1.8–2.1 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fujinoki Tomb",
+        "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "tumulus",
+        "waterworks"
+      ],
+      "id": "fujinoki-tomb-49effd45",
+      "kind": "observation",
+      "note": "The burial chamber floor is covered with gravel, and a drainage ditch runs beneath it from the centre through the passage to the base of the mound.",
+      "old": -1,
+      "part": "water management, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The floor of the burial chamber is covered with gravel, and a drainage ditch was laid underneath it from the center through the passage to the base of the mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fujinoki Tomb",
+        "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "layers"
+      ],
+      "id": "fujinoki-tomb-68b3ccb0",
+      "kind": "observation",
+      "note": "The sarcophagus is made of white tuff from Mount Nijō, and its inside and outside were painted with red mercury vermilion.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "The stone material is white tuff from Mount Nijō , and the inside and outside of the sarcophagus were painted with red pigment (mercury vermilion).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fujinoki Tomb",
+        "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "fujinoki-tomb-a8959984",
+      "kind": "observation",
+      "note": "Archaeological excavation began in 1985 and proceeded in six stages through 2006.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Fujinoki Tomb",
+      "quote": "Archaeological excavation began in 1985 and were conducted in six stages between 1985 and 2006.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fujinoki Tomb",
+        "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "fujinoki-tomb-be32f5d1",
+      "kind": "observation",
+      "note": "The burial chamber is just under 14 m long overall, about 2.4-2.7 m wide and 4.2-4.4 m high.",
+      "old": -1,
+      "part": "general",
+      "place": "Fujinoki Tomb",
+      "quote": "The burial chamber was just under 14 meters in total length, with a length of about 6.0 meters on the west wall side and about 5.7 meters on the east wall side, a width of about 2.4–2.7 meters, and a height of about 4.2–4.4 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fujinoki Tomb",
+        "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "fujinoki-tomb-c8d5dd78",
+      "kind": "observation",
+      "note": "Ancient documents and records of Hōryū-ji called the tomb 'Misasaki' or 'Misasagiyama'.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Fujinoki Tomb",
+      "quote": "according to ancient documents and records related to that temple was called \"Misasaki\" or \"Misasagiyama\"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fujinoki Tomb",
+        "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "fujinoki-tomb-d89c0284",
+      "kind": "observation",
+      "note": "A drainage ditch runs beneath the gravel-covered burial chamber floor, from the center through the passage to the base of the mound.",
+      "old": -1,
+      "part": "water management",
+      "place": "Fujinoki Tomb",
+      "quote": "a drainage ditch was laid underneath it from the center through the passage to the base of the mound",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fujinoki Tomb",
+        "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "fujinoki-tomb-e1952c9e",
+      "kind": "observation",
+      "note": "The stone is white tuff from Mount Nijō.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Fujinoki Tomb",
+      "quote": "The stone material is white tuff from Mount Nijō",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fujinoki Tomb",
+        "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "fujinoki-tomb-e29db93a",
+      "kind": "observation",
+      "note": "The Fujinoki Kofun lies about 350 m west of the Western Precinct of Hōryū-ji.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Fujinoki Tomb",
+      "quote": "The Fujinoki Kofun is located about 350 meters west of the Western Precinct of Hōryū-ji",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fujinoki Tomb",
+        "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "fujinoki-tomb-e7bcdfec",
+      "kind": "observation",
+      "note": "The inside and outside of the sarcophagus were painted with red pigment (mercury vermilion).",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Fujinoki Tomb",
+      "quote": "the inside and outside of the sarcophagus were painted with red pigment (mercury vermilion)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fujinoki Tomb",
+        "url": "https://en.wikipedia.org/wiki/Fujinoki_Tomb"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Fujinoki Tomb"
+}

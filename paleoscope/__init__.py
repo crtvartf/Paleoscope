@@ -1,0 +1,1 @@
+"""Paleoscope local application package."""

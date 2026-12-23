@@ -1,0 +1,314 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mycenae-1bb59f2d",
+      "kind": "observation",
+      "note": "Besides its strong defensive and strategic position, it had good farmland and an adequate water supply.",
+      "old": -1,
+      "part": "water management",
+      "place": "Mycenae",
+      "quote": "Besides its strong defensive and strategic position, it had good farmland and an adequate water supply.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mycenae",
+        "url": "https://en.wikipedia.org/wiki/Mycenae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "jewel",
+        "shaft"
+      ],
+      "id": "mycenae-1fe4f998",
+      "kind": "observation",
+      "note": "Excavations uncovered shaft graves filled with pottery, carved stones, skeletons, gold, jewellery and weaponry.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Mycenae",
+      "quote": "His excavations uncovered many priceless treasures, most famously the 'death mask of Agamemnon' and the shaft graves, filled with pottery, carved stones, skeletons, gold, jewellery and weaponry.",
+      "source": {
+        "class": "curated",
+        "credit": "Heinrich Schliemann, W. E. Gladstone · 2010",
+        "title": "Mycenae: A Narrative of Researches and Discoveries at Mycenae and Tiryns",
+        "url": "https://doi.org/10.1017/cbo9780511711688"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "mycenae-20f27b2f",
+      "kind": "observation",
+      "note": "The wall was extended again on the northeast, with a sally port and also a secret passage through and under the wall, of corbelled construction, leading downwards by some 99 steps to a cistern carved out of rock 15 m below the surface.",
+      "old": -1,
+      "part": "water management, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The wall was extended again on the northeast, with a sally port and also a secret passage through and under the wall, of corbelled construction, leading downwards by some 99 steps to a cistern carved out of rock 15 m below the surface.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mycenae",
+        "url": "https://en.wikipedia.org/wiki/Mycenae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mycenae-29969e56",
+      "kind": "observation",
+      "note": "A British School at Athens research program, working with the Archaeological Society of Athens and Spyros Iakovidis, surveyed the wider hinterland around Mycenae, which had not been surveyed since the late 19th century.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Mycenae",
+      "quote": "During her tenure as BSA director, Lisa’s research program centered on working with the Archaeological Society of Athens and Spyros Iakovidis to survey the wider hinterland around Mycenae, which had not been attempted since the late 19th century, and to record what was visible in the landscape.",
+      "source": {
+        "class": "curated",
+        "credit": "Kim S. Shelton · 2021",
+        "title": "Elizabeth B. French, 1931–2021",
+        "url": "https://doi.org/10.1086/718186"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "mycenae-48d86707",
+      "kind": "observation",
+      "note": "Published accounts omitted that another surface lay immediately below the white clay plaster floor in PCC III Extension East, with a deposit of pottery associated with it.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "PCC III Extension East",
+      "quote": "there was another surface immediately below the white clay plaster floor in PCC III Extension East and a deposit of pottery associated with it",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Mason · 2023",
+        "title": "‘A GROUP OF LATE HELLADIC IIIB1 POTTERY FROM MYCENAE’ REVISITED: THE STRATIGRAPHY OF THE TRENCHES ASSOCIATED WITH THE DEPOSIT AND THE POTTERY FROM LEVEL 3 OF THE PREHISTORIC CEMETERY CENTRAL III EXTENSION EAST",
+        "url": "https://doi.org/10.1017/s0068245422000144"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mycenae-56784215",
+      "kind": "interpretation",
+      "note": "The care taken to preserve the shaft graves suggests that they were by then part of the royal heritage, the tombs of the ancestral heroes.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "The care taken to preserve the shaft graves testifies that they were by then part of the royal heritage, the tombs of the ancestral heroes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mycenae",
+        "url": "https://en.wikipedia.org/wiki/Mycenae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "shaft"
+      ],
+      "id": "mycenae-7982f8ac",
+      "kind": "observation",
+      "note": "Pottery spanning the entire Early Helladic was found in 1877 by Panagiotis Stamatakis at a low depth in Shaft Grave VI in Circle A. Further Early and Middle Helladic material lay beneath the palace walls and floors, on the acropolis summit and outside the Lion Gate in the ancient cemetery.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Shafts",
+      "quote": "Pottery material spanning the entire Early Helladic was discovered 1877 by Panagiotis Stamatakis at a low depth in the sixth shaft grave in Circle A. Further EH and MH material was found beneath the walls and floors of the palace, on the summit of the acropolis and outside the Lion Gate in the area",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mycenae",
+        "url": "https://en.wikipedia.org/wiki/Mycenae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "mycenae-7b0166a1",
+      "kind": "observation",
+      "note": "Reanalysis found another surface immediately below the white clay plaster floor in PCC III Extension East, with a deposit of pottery associated with it, which published accounts omitted.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Mycenae",
+      "quote": "In doing so, it reveals several omissions in the published accounts, most notably that there was another surface immediately below the white clay plaster floor in PCC III Extension East and a deposit of pottery associated with it.",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Mason · 2023",
+        "title": "‘A GROUP OF LATE HELLADIC IIIB1 POTTERY FROM MYCENAE’ REVISITED: THE STRATIGRAPHY OF THE TRENCHES ASSOCIATED WITH THE DEPOSIT AND THE POTTERY FROM LEVEL 3 OF THE PREHISTORIC CEMETERY CENTRAL III EXTENSION EAST",
+        "url": "https://doi.org/10.1017/s0068245422000144"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mycenae-8175aac3",
+      "kind": "observation",
+      "note": "The Mycenae Archive of records from the British excavations at the site (1920-69) was given to the Faculty of Classics, University of Cambridge, in 2013 and has been digitized.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Shafts",
+      "quote": "In 2013, she gave the Mycenae Archive of documents and records from the British excavations at the site (1920–69), as well as her own archive of professional papers, to the Faculty of Classics, University of Cambridge, where it has been digitized and is accessible online",
+      "source": {
+        "class": "curated",
+        "credit": "Kim S. Shelton · 2021",
+        "title": "Elizabeth B. French, 1931–2021",
+        "url": "https://doi.org/10.1086/718186"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mycenae-9069b66f",
+      "kind": "observation",
+      "note": "Outside the partial circuit wall, Grave Circle B , named for its enclosing wall, contained ten cist graves in Middle Helladic style and several shaft graves, sunk more deeply, with interments resting in cists.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "Outside the partial circuit wall, Grave Circle B , named for its enclosing wall, contained ten cist graves in Middle Helladic style and several shaft graves, sunk more deeply, with interments resting in cists.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mycenae",
+        "url": "https://en.wikipedia.org/wiki/Mycenae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "remains"
+      ],
+      "id": "mycenae-959891e1",
+      "kind": "observation",
+      "note": "Two skeletons excavated in 1877 in Shaft Grave VI in Circle A at Mycenae by Panayiotis Stamatakis were rediscovered in 2003.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Mycenae",
+      "quote": "the rediscovery in 2003 of two skeletons excavated in 1877 in Shaft Grave VI in Circle A at Mycenae by Panayiotis Stamatakis",
+      "source": {
+        "class": "curated",
+        "credit": "Oliver Dickinson, Lena Papazoglou-Manioudaki, Argyro Nafplioti, A. J. N. W. Prag · 2012",
+        "title": "MYCENAE REVISITED PART 4: ASSESSING THE NEW DATA",
+        "url": "https://doi.org/10.1017/s0068245412000056"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mycenae-c19f3add",
+      "kind": "observation",
+      "note": "Schliemann was motivated by a dream of discovering the palace and sepulchre of Agamemnon, known from the Homeric epics, Pausanias and ancient tragedy.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Mycenae",
+      "quote": "Schliemann was motivated by a dream to discover the palace and sacred sepulcher of Agamemnon, so well-known from the Homeric epics, Pausanias’s records and ancient tragedy.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Mycenae",
+        "title": "From Grave Circle A to the Hellenistic Theater: The Birth of Agamemnon’s Legend on the West Slope of Mycenae – Research Bulletin",
+        "url": "https://research-bulletin.chs.harvard.edu/2019/08/05/report-agamemnon-legend-mycenae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "mycenae-d5f2562b",
+      "kind": "observation",
+      "note": "In 1876 Heinrich Schliemann's excavations found shaft grave evidence for extensive Cretan (Minoan) influence in the region.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "In 1876, archeological digs conducted by Heinrich Schliemann found shaft grave evidence for extensive Cretan influence (Minoan) in the region from c.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mycenae",
+        "url": "https://en.wikipedia.org/wiki/Mycenae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mycenae-d6000d66",
+      "kind": "observation",
+      "note": "The Mycenae Excavation Records, made during the 1920-23 British School at Athens excavations, consist mainly of original site plans, drawings and watercolours of artefacts, with a few notebooks and photographs.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Shafts",
+      "quote": "The Mycenae Excavation Records consist primarily of original site plans, drawings and watercolours of artefacts, as well as a few notebooks and photographs, produced during the 1920-23 British School at Athens excavations at Mycenae.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Mycenae",
+        "title": "BSA Mycenae Excavation Records",
+        "url": "https://cudl.lib.cam.ac.uk/collections/mycenae_bsa_myc"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mycenae-daaff4af",
+      "kind": "observation",
+      "note": "A walled enclosure, Grave Circle A , included six more shaft graves, with nine female, eight male, and two juvenile interments.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "A walled enclosure, Grave Circle A , included six more shaft graves, with nine female, eight male, and two juvenile interments.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mycenae",
+        "url": "https://en.wikipedia.org/wiki/Mycenae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "mycenae-ea2c6c4c",
+      "kind": "observation",
+      "note": "Two well-preserved bodies were found in Shaft Grave VI, and Wolfgang Helbig believed that an embalming preceded the burial.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "Two well-preserved bodies were found in Shaft Grave VI, and Wolfgang Helbig believed that an embalming preceded the burial.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mycenae",
+        "url": "https://en.wikipedia.org/wiki/Mycenae"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Mycenae"
+}

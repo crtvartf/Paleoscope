@@ -1,0 +1,117 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "domuztepe-03111d82",
+      "kind": "observation",
+      "note": "Excavation resumed in 2008 as a joint project of the University of Manchester and the British Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Domuztepe",
+      "quote": "Work resumed in 2008, since when the excavation has been a joint project between the University of Manchester and the British Museum .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Domuztepe",
+        "url": "https://en.wikipedia.org/wiki/Domuztepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "domuztepe-353d120b",
+      "kind": "observation",
+      "note": "Sediment sequences up to 9 m deep, of peats, marls, silts, clays, sands and gravels, lie on all sides of the höyük.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Domuztepe",
+      "quote": "Deep (up to 9 m) sediment sequences consisting of peats, marls, silts, clays, sands, and gravels appear on all sides of the höyük.",
+      "source": {
+        "class": "curated",
+        "credit": "Benjamin R. Gearey, Alexandra C. Fletcher, William G. Fletcher, Stuart Campbell et al. · 2011",
+        "title": "From Site to Landscape: Assessing the Value of Geoarchaeological Data in Understanding the Archaeological Record of Domuztepe, Eastern Mediterranean, Turkey",
+        "url": "https://doi.org/10.3764/aja.115.3.0465"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "domuztepe-39320967",
+      "kind": "interpretation",
+      "note": "The deep sediments around the mound probably mask the actual depth and extent of the archaeological remains at Domuztepe and might obscure other early sites on the Narlı plain.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Domuztepe",
+      "quote": "These sediments probably mask the actual depth and extent of the archaeological remains at Domuztepe and might also obscure other early archaeological sites on the Narlı plain.",
+      "source": {
+        "class": "curated",
+        "credit": "Benjamin R. Gearey, Alexandra C. Fletcher, William G. Fletcher, Stuart Campbell et al. · 2011",
+        "title": "From Site to Landscape: Assessing the Value of Geoarchaeological Data in Understanding the Archaeological Record of Domuztepe, Eastern Mediterranean, Turkey",
+        "url": "https://doi.org/10.3764/aja.115.3.0465"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "domuztepe-670e6590",
+      "kind": "observation",
+      "note": "Obsidian from four other sources in the Kura-Araxes basin was also identified at Domuztepe.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Four other obsidian sources from the Kura-Araxes basin were also identified at Domuztepe.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Domuztepe",
+        "url": "https://en.wikipedia.org/wiki/Domuztepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "domuztepe-b2bc3c0f",
+      "kind": "phase",
+      "note": "Domuztepe was reoccupied during the Hellenistic period and held a significant settlement during the first millennium AD.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Domuztepe",
+      "quote": "The site was reoccupied during the Hellenistic period and was occupied by a significant settlement during the first millennium AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Domuztepe",
+        "url": "https://en.wikipedia.org/wiki/Domuztepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "domuztepe-b852a96f",
+      "kind": "observation",
+      "note": "Alluvial silts and clays around the site seem to have been deposited during the later Holocene, with Roman pottery in the deposits giving a terminus post quem for the uppermost clays.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Domuztepe",
+      "quote": "The deposition of the alluvial silts and clays seems to have occurred during the later Holocene, with Roman pottery in these deposits providing a terminus post quem for the uppermost clays.",
+      "source": {
+        "class": "curated",
+        "credit": "Benjamin R. Gearey, Alexandra C. Fletcher, William G. Fletcher, Stuart Campbell et al. · 2011",
+        "title": "From Site to Landscape: Assessing the Value of Geoarchaeological Data in Understanding the Archaeological Record of Domuztepe, Eastern Mediterranean, Turkey",
+        "url": "https://doi.org/10.3764/aja.115.3.0465"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Domuztepe"
+}

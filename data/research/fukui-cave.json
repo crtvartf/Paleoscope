@@ -1,0 +1,201 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "fukui-cave-02be3328",
+      "kind": "observation",
+      "note": "New discoveries included animal and plant remains and hearths, and photogrammetry was used to identify the stratigraphy and understand how the cave formed.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Shafts",
+      "quote": "New discoveries included identification of animal and plant remains, hearths, as well as using photogrammetry to identify stratigraphy helping to understand formation of the cave.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fukui Cave",
+        "url": "https://en.wikipedia.org/wiki/Fukui_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "fukui-cave-292f6fbb",
+      "kind": "observation",
+      "note": "The steep cliffs of the cave are sandstone, and late Miocene volcanic basalt is found in the surrounding area.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Fukui Cave",
+      "quote": "The steep cliffs of the cave are made of sandstone, and in the surrounding area is found volcanic basalt from the late Miocene era.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fukui Cave",
+        "url": "https://en.wikipedia.org/wiki/Fukui_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave",
+        "layers"
+      ],
+      "id": "fukui-cave-3fd1f2b9",
+      "kind": "observation",
+      "note": "Fukui Cave, in the southwestern Japanese Archipelago, is a cave site with cultural layers dating from the Late Pleistocene to the early Holocene.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Fukui Cave",
+      "quote": "Fukui Cave, located in the southwestern Japanese Archipelago, is a cave site containing cultural layers dating from the Late Pleistocene to the early Holocene.",
+      "source": {
+        "class": "curated",
+        "credit": "Junmei Sawada, Minoru Yoneda, Kentaro Uesugi, Masato Hoshino et al. · 2026",
+        "title": "Non-destructive histomorphological identification of Late Pleistocene burned bone fragments using synchrotron radiation X-ray CT at SPring-8",
+        "url": "https://doi.org/10.1038/s41598-026-50208-8"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "fukui-cave-6d36d30c",
+      "kind": "observation",
+      "note": "Fukui Cave lies in Sasebo City, Nagasaki Prefecture, in the southwestern part of the Japanese Archipelago.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Fukui Cave",
+      "quote": "Fukui Cave (33°17′21″ N, 129°42′36″ E) is located in Sasebo City, Nagasaki Prefecture, in the southwestern part of the Japanese Archipelago (Fig. 1)",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Fukui Cave",
+        "title": "Non-destructive histomorphological identification of Late Pleistocene burned bone fragments using synchrotron radiation X-ray CT at SPring-8 | Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-026-50208-8"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "cave"
+      ],
+      "id": "fukui-cave-71894ae9",
+      "kind": "observation",
+      "note": "Andesite and obsidian flakes of the Jomon period have been excavated at the East rock shelter of Fukui Cave.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Geology",
+      "quote": "At the East rock shelter at Fukui Cave, andesite and obsidian flakes originating in the Jomon period have been excavated.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Fukui Cave",
+        "title": "Excavation at East rock shelter at Fukui Cave | Fukui Cave Web Guide",
+        "url": "https://www.fukuicave.jp/wg/en/2.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "fukui-cave-9f0ba084",
+      "kind": "observation",
+      "note": "A 1964 excavation by archaeologists of the Japanese Archaeological Association revealed significant Neolithic artifacts.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Fukui Cave",
+      "quote": "An archaeological excavation was conducted by a team of archeologists from the Japanese Archaeological Association in 1964 revealing significant neolithic artifacts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fukui Cave",
+        "url": "https://en.wikipedia.org/wiki/Fukui_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "fukui-cave-d88c59c3",
+      "kind": "observation",
+      "note": "From the topsoil to the lowest bedrock, about 5.5 metres deep, there are 15 sedimentary layers, and stratigraphic examination indicates seven cultural layers.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Fukui Cave",
+      "quote": "From the topsoil to the lowest bedrock, there are 15 sedimentary layers at a depth of about 5.5 meters, and stratigraphic examination indicates that there are seven cultural layers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fukui Cave",
+        "url": "https://en.wikipedia.org/wiki/Fukui_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "fukui-cave-df104a24",
+      "kind": "observation",
+      "note": "There are 15 sedimentary layers from the topsoil to the lowest bedrock, at a depth of about 5.5 metres.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Fukui Cave",
+      "quote": "From the topsoil to the lowest bedrock, there are 15 sedimentary layers at a depth of about 5.5 meters",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fukui Cave",
+        "url": "https://en.wikipedia.org/wiki/Fukui_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "fukui-cave-e67b4e63",
+      "kind": "observation",
+      "note": "Stratigraphic examination indicates seven cultural layers.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Fukui Cave",
+      "quote": "stratigraphic examination indicates that there are seven cultural layers",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fukui Cave",
+        "url": "https://en.wikipedia.org/wiki/Fukui_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "fukui-cave-f69f38fe",
+      "kind": "observation",
+      "note": "Fukui Cave is an archaeological site spanning the Late Pleistocene to the earliest Holocene, culturally from the Paleolithic to the emergence of Jomon pottery.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Fukui Cave",
+      "quote": "has long been recognized as an archaeological site spanning the Late Pleistocene to the earliest Holocene, culturally from the Paleolithic to the emergence of Jomon pottery1,2,3,4.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Fukui Cave",
+        "title": "Non-destructive histomorphological identification of Late Pleistocene burned bone fragments using synchrotron radiation X-ray CT at SPring-8 | Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-026-50208-8"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Fukui Cave"
+}

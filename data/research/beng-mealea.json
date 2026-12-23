@@ -1,0 +1,135 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beng-mealea-199225d7",
+      "kind": "observation",
+      "note": "Archaeological excavation began in June 2024 and found that the floor of the causeway had collapsed and its foundations had separated.",
+      "old": -1,
+      "part": "unexcavated extent, tunnels and passages",
+      "place": "Beng Mealea",
+      "quote": "Archaeological excavation began in June 2024 and found that the floor of the causeway had collapsed and its foundations had separated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Beng Mealea",
+        "url": "https://en.wikipedia.org/wiki/Beng_Mealea"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "channel",
+        "waterworks"
+      ],
+      "id": "beng-mealea-cb6eff2e",
+      "kind": "observation",
+      "note": "The restored section is about 100 m long and 13 m wide and includes twelve pillars and thirteen drainage channels.",
+      "old": -1,
+      "part": "water management",
+      "place": "Beng Mealea",
+      "quote": "The restored section is approximately 100 m long and 13 m wide and includes twelve pillars and thirteen drainage channels",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Beng Mealea",
+        "url": "https://en.wikipedia.org/wiki/Beng_Mealea"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beng-mealea-cfa230df",
+      "kind": "observation",
+      "note": "Scholarly investigations in the mid-20th century, including studies by EFEO researchers such as Jean Boisselier, focused on the temple's artistic and historical context, though its remote location limited extensive fieldwork.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Beng Mealea",
+      "quote": "Scholarly investigations in the mid-20th century, including studies published by EFEO researchers like Jean Boisselier, focused on the temple's artistic and historical context, though the site's remote location limited extensive fieldwork.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Beng Mealea",
+        "title": "Beng Mealea Temple - Phumi Boeng Mealea, Cambodia ancient Khmer ruins | Megalithic Builders",
+        "url": "https://www.megalithicbuilders.com/asia/cambodia/phumi-boeng-mealea-beng-mealea-temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beng-mealea-f5f61069",
+      "kind": "observation",
+      "note": "Beng Mealea lies in jungle and undulating hills, characteristic of northern Cambodia's transitional landscape between the Tonle Sap basin and the Dangrek Mountains.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "jungleand undulating hills, characteristic of northern Cambodia's transitional landscape between the Tonle Sap basin and the Dangrek Mountains.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Beng Mealea",
+        "title": "Beng Mealea — Grokipedia",
+        "url": "https://grokipedia.com/page/Beng_Mealea"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beng-mealea-f76891f1",
+      "kind": "observation",
+      "note": "Repair of the first 189 m began in October 2025 and ran from south to north, towards the temple's main entrance; the earlier walkway had decayed with age and exposure.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Repair of the first 189 m began in October 2025 and was carried out from south to north, towards the temple's main entrance; the earlier walkway had decayed with age and exposure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Beng Mealea",
+        "url": "https://en.wikipedia.org/wiki/Beng_Mealea"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beng-mealea-faf7308b",
+      "kind": "observation",
+      "note": "The wooden walkway that visitors use to cross the collapsed centre of the temple is 250 m long.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Beng Mealea",
+      "quote": "The wooden walkway used by visitors to cross the collapsed centre of the temple is 250 m long.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Beng Mealea",
+        "url": "https://en.wikipedia.org/wiki/Beng_Mealea"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beng-mealea-ff1e3619",
+      "kind": "observation",
+      "note": "The basic layout is three enclosing galleries around a central sanctuary, which has collapsed.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Beng Mealea",
+      "quote": "The basic layout is three enclosing galleries around a central sanctuary, collapsed at present.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Beng Mealea",
+        "url": "https://en.wikipedia.org/wiki/Beng_Mealea"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Beng Mealea"
+}

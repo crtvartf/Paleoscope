@@ -1,0 +1,141 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "yoshinogari-0d88fd76",
+      "kind": "observation",
+      "note": "Smaller ditch-enclosed precincts inside the outer ditch surrounded groups of pit-houses and raised-floor buildings.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Yoshinogari",
+      "quote": "Inside of the outer ditch, smaller ditch-enclosed precincts were built that surrounded groups of pit-houses and raised-floor buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yoshinogari site",
+        "url": "https://en.wikipedia.org/wiki/Yoshinogari_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yoshinogari-18ee4b87",
+      "kind": "observation",
+      "note": "Full-scale excavation began in 1986 and is still ongoing.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Yoshinogari",
+      "quote": "A full-scale archaeological excavation began in 1986 and is still ongoing.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yoshinogari site",
+        "url": "https://en.wikipedia.org/wiki/Yoshinogari_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "yoshinogari-3786befc",
+      "kind": "interpretation",
+      "note": "Pit dwellings and raised-floor buildings in the inner bloc are thought to have housed those involved in rituals and their entourage, near the main altar, east altar and shrine.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Yoshinogari",
+      "quote": "Pit dwellings and raised-floor buildings are thought to have been the residences of those involved in rituals and their entourage, and have been found within the inner bloc, along with the main altar, east altar, and shrine where rituals were held.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yoshinogari site",
+        "url": "https://en.wikipedia.org/wiki/Yoshinogari_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "yoshinogari-471d5e49",
+      "kind": "observation",
+      "note": "Three Zenpo-koho-fun keyhole-shaped tombs on the site are thought to have been built after the Yayoi settlement had disappeared.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Yoshinogari",
+      "quote": "Additionally, the three Zenpō-kōhō-fun keyhole-shaped tombs within the ruins are thought to have been built on the site after the Yayoi period settlement had disappeared.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yoshinogari site",
+        "url": "https://en.wikipedia.org/wiki/Yoshinogari_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "yoshinogari-7fe1f538",
+      "kind": "observation",
+      "note": "Excavations uncovered raised-floor warehouses for storing food, storage pits and remains of bronze tool manufacturing.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Yoshinogari",
+      "quote": "Archaeological excavations have also uncovered raised-floor warehouses for storing food, storage pits, pits, and remains of bronze tool manufacturing.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yoshinogari site",
+        "url": "https://en.wikipedia.org/wiki/Yoshinogari_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "yoshinogari-c886ec27",
+      "kind": "observation",
+      "note": "The largest raised-floor building was square, 12.5 by 12.5 m, with post-moulds 40-50 cm across.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Yoshinogari",
+      "quote": "the largest raised floor building was square in shape (12.5 X 12.5 m) with post-moulds that were 40–50 cm in diameter",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yoshinogari site",
+        "url": "https://en.wikipedia.org/wiki/Yoshinogari_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yoshinogari-ca21fdbf",
+      "kind": "phase",
+      "note": "In the later Yayoi period the moats expanded and doubled, and the buildings grew larger.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Yoshinogari",
+      "quote": "During the later Yayoi period, moats expanded and doubled, and buildings grew larger.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yoshinogari site",
+        "url": "https://en.wikipedia.org/wiki/Yoshinogari_site"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Yoshinogari"
+}

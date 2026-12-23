@@ -1,0 +1,115 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "las-haldas-23e5aa60",
+      "kind": "observation",
+      "note": "Las Haldas went undiscovered for a long time because of its unlikely location, far from fresh water and from land that could be irrigated for agriculture.",
+      "old": -1,
+      "part": "general",
+      "place": "Las Haldas",
+      "quote": "It was not discovered earlier because of its unlikely location, far from sources of fresh water and land which could be irrigated for agriculture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Las Haldas",
+        "url": "https://en.wikipedia.org/wiki/Las_Haldas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "las-haldas-74e02199",
+      "kind": "phase",
+      "note": "The site continued to be occupied in the Early Horizon Period, 1000 BCE to 200 BCE.",
+      "old": 3000,
+      "part": "construction sequence and reuse",
+      "place": "Las Haldas",
+      "quote": "continued to be occupied in the Early Horizon Period of 1000 BCE to 200 BCE",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Las Haldas",
+        "url": "https://en.wikipedia.org/wiki/Las_Haldas"
+      },
+      "young": 2200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "las-haldas-998afb1e",
+      "kind": "observation",
+      "note": "Las Haldas is marked by its dependence on maritime resources for subsistence and by the lack of agriculture.",
+      "old": -1,
+      "part": "general",
+      "place": "Las Haldas",
+      "quote": "its dependence upon maritime resources for subsistence, the lack of agriculture",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Las Haldas",
+        "url": "https://en.wikipedia.org/wiki/Las_Haldas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "las-haldas-a020c6c8",
+      "kind": "phase",
+      "note": "The site was occupied in the Late Pre-Ceramic Period, from 3000 BCE to 1800 BCE.",
+      "old": 5000,
+      "part": "construction sequence and reuse",
+      "place": "Las Haldas",
+      "quote": "the site was occupied in the Late Pre-Ceramic Period from 3000 BCE to 1800 BCE",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Las Haldas",
+        "url": "https://en.wikipedia.org/wiki/Las_Haldas"
+      },
+      "young": 3800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "las-haldas-ab443e9f",
+      "kind": "observation",
+      "note": "Las Haldas is isolated from other contemporary sites; the nearest are inland agricultural sites in the Casma River valley, 19 km to the north, which are also the nearest fresh water.",
+      "old": -1,
+      "part": "general",
+      "place": "Las Haldas",
+      "quote": "Las Haldas is isolated from other contemporary archaeological sites, the nearest being the inland agricultural sites in the Casma River valley 12 miles (19 km) to the north which are also the nearest source of fresh water.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Las Haldas",
+        "url": "https://en.wikipedia.org/wiki/Las_Haldas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "las-haldas-d0432ff5",
+      "kind": "observation",
+      "note": "After 1000 BCE Las Haldas was gradually abandoned as irrigation agriculture grew in importance and coastal settlements became smaller and subordinate to inland river-valley communities.",
+      "old": -1,
+      "part": "water management",
+      "place": "Las Haldas",
+      "quote": "After 1000 BCE, Las Haldas was gradually abandoned as the importance of irrigation agriculture grew and coastal settlements became smaller and subsidiary to inland agricultural communities in river valleys.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Las Haldas",
+        "url": "https://en.wikipedia.org/wiki/Las_Haldas"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Las Haldas"
+}

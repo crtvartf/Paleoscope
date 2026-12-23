@@ -1,0 +1,193 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "deir-el-medina-2ae4761f",
+      "kind": "observation",
+      "note": "The French Institute (IFAO) has conducted excavations and other field work at Deir el-Medina since the early 20th century.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Deir el-Medina",
+      "quote": "this chapter details the history of the archaeological excavations and other field activities conducted by the Institute at the site of Deir el-Medina since the early 20th century",
+      "source": {
+        "class": "curated",
+        "credit": "Cédric Gobeil · 2015",
+        "title": "The IFAO Excavations at Deir el-Medina",
+        "url": "https://doi.org/10.1093/oxfordhb/9780199935413.013.32"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "deir-el-medina-3c9465db",
+      "kind": "observation",
+      "note": "The main well was a thirty-minute walk from the village, so carriers kept the village supplied with water.",
+      "old": -1,
+      "part": "water management",
+      "place": "Shafts",
+      "quote": "As the main well was thirty minutes walk from the village, carriers worked to keep the village regularly supplied with water.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Deir el-Medina",
+        "url": "https://en.wikipedia.org/wiki/Deir_el-Medina"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "deir-el-medina-721e5534",
+      "kind": "observation",
+      "note": "The workmen's village gradually became surrounded by chapels and temples.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Deir el-Medina",
+      "quote": "The workmen’s village gradually became surrounded by chapels and temples.",
+      "source": {
+        "class": "curated",
+        "credit": "Jaana Toivari-Viitala · 2011",
+        "title": "Deir el-Medina (Development)",
+        "url": "https://openalex.org/W328986270"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "deir-el-medina-8b620f1b",
+      "kind": "observation",
+      "note": "The community had between 16 and 18 chapels, the larger ones dedicated to Hathor, Ptah and Ramesses II.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Deir el-Medina",
+      "quote": "The community had between 16 and 18 chapels, with the larger ones dedicated to Hathor , Ptah and Ramesses II .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Deir el-Medina",
+        "url": "https://en.wikipedia.org/wiki/Deir_el-Medina"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "deir-el-medina-94ae27a3",
+      "kind": "observation",
+      "note": "The community built its own tombs, including small rock-cut chapels and substructures adorned with small pyramids.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Geology",
+      "quote": "The tombs built by the community for their own use include small rock-cut chapels and substructures adorned with small pyramids .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Deir el-Medina",
+        "url": "https://en.wikipedia.org/wiki/Deir_el-Medina"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "deir-el-medina-a6b883ef",
+      "kind": "observation",
+      "note": "Houses varied in size, averaging about 70 m2 of floor space, but the same construction methods were used throughout the village.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Deir el-Medina",
+      "quote": "The size of the habitations varied, with an average floor space of 70 m , but the same construction methods were used throughout the village.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Deir el-Medina",
+        "url": "https://en.wikipedia.org/wiki/Deir_el-Medina"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "deir-el-medina-b24e1ea2",
+      "kind": "observation",
+      "note": "Fellowship chapel no. 1211 contains a sanctuary with three naoi on the west wall.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "This fellowship chapel (no. 1211) contains a sanctuary with three naos on the west wall.",
+      "source": {
+        "class": "curated",
+        "credit": "Chloé Ragazzoli · 2018",
+        "title": "Graffiti and secondary epigraphy in Deir el-Medina. A progress report",
+        "url": "https://hal.science/hal-03941296"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "deir-el-medina-d27f270e",
+      "kind": "interpretation",
+      "note": "Its strata are preserved because the village was abandoned amid late New Kingdom instability, giving a record of a royal necropolis workforce that contrasts with the elite-centred picture from other Egyptian sources.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Deir el-Medina",
+      "quote": "This site's preservation stems from its abandonment amid late New Kingdom instability, preserving strata that contrast with the elite-centric narratives dominating other Egyptian records, thus enabling causal analysis of socioeconomic structures in a royal necropolis workforce.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Deir el-Medina",
+        "title": "Deir el-Medina — Grokipedia",
+        "url": "https://grokipedia.com/page/Deir_el-Medina"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "deir-el-medina-f8b9f03f",
+      "kind": "observation",
+      "note": "Village records name both a physician who saw patients and prescribed treatments and a 'scorpion charmer' who specialised in magical cures for scorpion bites.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Deir el-Medina",
+      "quote": "Nevertheless, the records at Deir el-Medina indicate some level of division, as records from the village note both a \" physician \" who saw patients and prescribed treatments, and a \"scorpion charmer\" who specialized in magical cures for scorpion bites.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Deir el-Medina",
+        "url": "https://en.wikipedia.org/wiki/Deir_el-Medina"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "deir-el-medina-fcb282c7",
+      "kind": "observation",
+      "note": "Houses had four to five rooms: an entrance, a main room, two smaller rooms, and a kitchen with a cellar and a staircase to the roof.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Houses consisted of four to five rooms: an entrance, main room, two smaller rooms, kitchen with cellar and staircase leading to the roof.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Deir el-Medina",
+        "url": "https://en.wikipedia.org/wiki/Deir_el-Medina"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Deir el-Medina"
+}

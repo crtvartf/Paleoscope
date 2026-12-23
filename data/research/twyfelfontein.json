@@ -1,0 +1,63 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "twyfelfontein-769c1e89",
+      "kind": "observation",
+      "note": "Fieldwork around the site by Erich Wendt in 1968 recovered evidence of occupation, including stone tools, worked ostrich eggshell and stone structures.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Twyfelfontein",
+      "quote": "Archaeological fieldwork around the site undertaken in 1968 by Erich Wendt recovered evidence of occupation including stone tools, worked ostrich eggshell and stone structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Twyfelfontein",
+        "title": "Twyfelfontein",
+        "url": "https://africanrockart.britishmuseum.org/country/namibia/twyfelfontein"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "twyfelfontein-90eb299f",
+      "kind": "observation",
+      "note": "The host rock is the Lower Cretaceous aeolian Twyfelfontein Formation, covered by flood volcanic rock of the Paraná-Etendeka Large Igneous Province in the Huab Basin of northwest Namibia.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Host rock is the Lower Cretaceous aeolian Twyfelfontein Formation, covered by voluminous flood volcanic rock of the Paraná-Etendeka Large Igneous Province in the Huab Basin of NW Namibia.",
+      "source": {
+        "class": "curated",
+        "credit": "Eric Salomon, Anna Nele Meckler, Axel Gerdes, Richard Albert et al. · 2025",
+        "title": "A catalogue of calcite vein types in porous sandstone and their formation conditions (Huab Basin, Namibia)",
+        "url": "https://doi.org/10.1016/j.jsg.2025.105506"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "twyfelfontein-be68a18f",
+      "kind": "observation",
+      "note": "Ernst Scherz visited the site in 1963 while recording rock art sites across South West Africa.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Twyfelfontein",
+      "quote": "In 1963 Ernst Scherz visited the site as part of his work to record rock art sites throughout South West Africa.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Twyfelfontein",
+        "title": "Twyfelfontein",
+        "url": "https://africanrockart.britishmuseum.org/country/namibia/twyfelfontein"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Twyfelfontein"
+}

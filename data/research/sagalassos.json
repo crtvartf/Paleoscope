@@ -1,0 +1,152 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sagalassos-14e6e500",
+      "kind": "observation",
+      "note": "Selçuk Baser, director of the Burdur Museum, and M. Waelkens directed a rescue excavation in the potters' quarter.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Sagalassos",
+      "quote": "For 3 weeks we were joined by Selçuk Baser, director of the Museum of Burdur, who with M. Waelkens, directed a rescue excavation in the potters' quarter.",
+      "source": {
+        "class": "curated",
+        "credit": "Marc Waelkens, Stephen Mitchell, Edwin Owens · 1990",
+        "title": "Sagalassos 1989",
+        "url": "https://doi.org/10.2307/3642801"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sagalassos-1fce8aab",
+      "kind": "observation",
+      "note": "Between about AD 450/75 and 640/50 the countryside around Sagalassos saw a reduction in the number of sites, more nucleated settlement, a new emphasis on strategically located settlements and the founding of rural churches.",
+      "old": 1550,
+      "part": "tunnels and passages",
+      "place": "Sagalassos",
+      "quote": "A.D. 450/75 to A.D. 640/50) saw some marked changes in the countryside: a reduction in the overall number of sites, an increased tendency toward nucleated settlement, a new emphasis on strategically located settlements, and the establishment of rural churches.",
+      "source": {
+        "class": "curated",
+        "credit": "Hannelore Vanhaverbeke, Femke Martens, Marc Waelkens, Jeroen Poblome · 2004",
+        "title": "LATE ANTIQUITY IN THE TERRITORY OF SAGALASSOS",
+        "url": "https://doi.org/10.1163/22134522-90000027"
+      },
+      "young": 1360
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sagalassos-4388284c",
+      "kind": "observation",
+      "note": "After a small-scale excavation in 1989 supervised by the Burdur Museum, M. Waelkens of KU Leuven obtained full excavation rights at Sagalassos in 1990.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Sagalassos",
+      "quote": "Following a small-scale excavation in 1989 supervised by the Burdur Museum, in 1990, M. Waelkens (KU Leuven, Belgium) obtained full excavation rights (Waelkens 1993 1993.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sagalassos",
+        "title": "Sagalassos, Archaeology of | Springer Nature Link",
+        "url": "https://link.springer.com/rwe/10.1007/978-1-4419-0465-2_1121"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sagalassos-81227e66",
+      "kind": "observation",
+      "note": "Three decades of systematic survey around Sagalassos in southwest Anatolia produced one of the most extensive regional survey archives in the Eastern Mediterranean, documenting at least 50,000 years of human activity.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Sagalassos",
+      "quote": "Archaeological survey conducted in the study region of the archaeological site of Sagalassos, southwest Anatolia, has generated one of the most extensive regional survey archives in the Eastern Mediterranean, documenting at least 50,000 years of human activity through more than three decades of",
+      "source": {
+        "class": "curated",
+        "credit": "Patrick T. Willett, Ayşe Iraz Alpay, Jeroen Poblome, Christopher H. Roosevelt et al. · 2026",
+        "title": "Open Access to the Sagalassos Survey Dataset Documenting 50,000 Years of Human Activity in Southwest Anatolia",
+        "url": "https://doi.org/10.21203/rs.3.rs-11919146/v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sagalassos-a40bbc8b",
+      "kind": "observation",
+      "note": "The Sagalassos Survey Database holds 288 recorded locations and 740 archaeological encounters, from the Middle Paleolithic to the Late Ottoman period.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Sagalassos",
+      "quote": "The Sagalassos Survey Database consolidates this legacy archive into a unified digital resource comprising 288 recorded locations with 740 archaeological encounters spanning the Middle Paleolithic to the Late Ottoman Period.",
+      "source": {
+        "class": "curated",
+        "credit": "Patrick T. Willett, Ayşe Iraz Alpay, Jeroen Poblome, Christopher H. Roosevelt et al. · 2026",
+        "title": "Open Access to the Sagalassos Survey Dataset Documenting 50,000 Years of Human Activity in Southwest Anatolia",
+        "url": "https://doi.org/10.21203/rs.3.rs-11919146/v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sagalassos-bbafa7f5",
+      "kind": "observation",
+      "note": "In Roman Imperial times Sagalassos was known as the \"first city of Pisidia\", a region in the western Taurus Mountains now called the Turkish Lakes Region.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Sagalassos",
+      "quote": "In Roman Imperial times, the town was known as the \"first city of Pisidia \", a region in the western Taurus Mountains , currently known as the Turkish Lakes Region .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sagalassos",
+        "url": "https://en.wikipedia.org/wiki/Sagalassos"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sagalassos-c0227d02",
+      "kind": "observation",
+      "note": "Archaeological survey in the Sagalassos study region has documented at least 50,000 years of human activity through more than three decades of systematic fieldwork.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Sagalassos",
+      "quote": "documenting at least 50,000 years of human activity through more than three decades of systematic fieldwork",
+      "source": {
+        "class": "curated",
+        "credit": "Patrick T. Willett, Ayşe Iraz Alpay, Jeroen Poblome, Christopher H. Roosevelt et al. · 2026",
+        "title": "Open Access to the Sagalassos Survey Dataset Documenting 50,000 Years of Human Activity in Southwest Anatolia",
+        "url": "https://doi.org/10.21203/rs.3.rs-11919146/v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "core"
+      ],
+      "id": "sagalassos-e0b413c8",
+      "kind": "observation",
+      "note": "Carved marble toes, drilled with dowel holes to fasten them to the hem of a long mantle, suggest a companion sculpture of Sabina, the emperor's consort, may exist.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Sagalassos",
+      "quote": "The discovery of carved marble toes drilled with dowel holes to fasten them to the hem of a long mantle suggests the possibility of finding a companion sculpture of Sabina , the emperor's consort.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sagalassos",
+        "url": "https://en.wikipedia.org/wiki/Sagalassos"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Sagalassos"
+}

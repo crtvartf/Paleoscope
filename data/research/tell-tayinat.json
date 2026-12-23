@@ -1,0 +1,63 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "tell-tayinat-81f6f526",
+      "kind": "observation",
+      "note": "A farmer who had used a worn cuneiform-inscribed stone from the top of the mound as a paving stone handed it in to the local museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Tell Tayinat",
+      "quote": "A worn stone with cuneiform writing from the top of the mound was turned into the local museum by a farmer who had used it as a paving stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell Tayinat",
+        "url": "https://en.wikipedia.org/wiki/Tell_Tayinat"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tell-tayinat-93371274",
+      "kind": "observation",
+      "note": "Large-scale University of Chicago excavations in the 1930s uncovered several large palaces, a temple, and numerous carved stone reliefs, sculptures and stelae inscribed with Luwian (Neo-Hittite) hieroglyphs.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Tell Tayinat",
+      "quote": "Tell Tayinat was the scene of large-scale excavations by the University of Chicago in the 1930s, which uncovered several large palaces, a temple, and numerous beautifully carved stone reliefs, sculptures, and stelae inscribed with Luwian (Neo-Hittite) hieroglyphic inscriptions",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Tell Tayinat",
+        "title": "Tell Tayinat Archaeological Project | UChicago ISAC",
+        "url": "https://isac.uchicago.edu/research-projects/tell-tayinat-archaeological-project"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tell-tayinat-cd4c3826",
+      "kind": "interpretation",
+      "note": "The 1930s University of Chicago excavations helped identify Tell Tayinat as ancient Kunulua, capital of the Neo-Hittite/Aramaean Kingdom of Patina/Unqi.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Tell Tayinat",
+      "quote": "and helped to identify the site as ancient Kunulua, capital of the Neo-Hittite/Aramaean Kingdom of Patina/Unqi",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Tell Tayinat",
+        "title": "Tell Tayinat Archaeological Project | UChicago ISAC",
+        "url": "https://isac.uchicago.edu/research-projects/tell-tayinat-archaeological-project"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Tell Tayinat"
+}

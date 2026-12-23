@@ -1,0 +1,100 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cukurici-hoyuk-05dd0a77",
+      "kind": "observation",
+      "note": "Fish were often on the menu at Çukuriçi Höyük, as the remains of a tuna fillet on a floor prove.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Çukuriçi Höyük",
+      "quote": "Very often fish were on the menu, as the remains of a tuna fillet on a floor prove.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Çukuriçi Höyük",
+        "url": "https://en.wikipedia.org/wiki/%C3%87ukuri%C3%A7i_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cukurici-hoyuk-43166a40",
+      "kind": "observation",
+      "note": "Volcanic rocks, notably the exceptionally high amount of Melian obsidian found at Çukuriçi Höyük, attest to the supra-regional procurement of distinct rock types.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Çukuriçi Höyük",
+      "quote": "Moreover, volcanic rocks, notably the exceptionally high amount of Melian obsidian found at Çukuriçi Höyük, attest to the supra-regional procurement of distinct rock types.",
+      "source": {
+        "class": "curated",
+        "credit": "Christoph Schwall, Michael Brandl, Tatjana Mirjam Gluhak, Bogdana Milić et al. · 2020",
+        "title": "From near and far: Stone procurement and exchange at Çukuriçi Höyük in Western Anatolia",
+        "url": "https://doi.org/10.2218/jls.3093"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "cukurici-hoyuk-856098bd",
+      "kind": "observation",
+      "note": "The tell was first investigated in 1995 in a short excavation of two small test trenches by a team from the Ephesos Museum in Selçuk.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Çukuriçi Höyük",
+      "quote": "The tell was first investigated in 1995 during a short excavation in the form of two small test trenches, conducted by a team from the Ephesos Museum in Selçuk (Evren and İçten 1997).",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Çukuriçi Höyük",
+        "title": "Çukuriçi Höyük. A New Excavation Project in the Eastern Aegean | Aegeo-Balkan Prehistory",
+        "url": "https://aegeobalkanprehistory.kreas.ff.cuni.cz/2008/02/04/cukurici-hoyuk-a-new-excavation-project-in-the-eastern-aegean"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell",
+        "layers"
+      ],
+      "id": "cukurici-hoyuk-e8cf018b",
+      "kind": "observation",
+      "note": "The hill was built up over thousands of years of settlement and rebuilding in the same place, as massive occupation layers accumulated on top of each other to form an artificial hill.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Çukuriçi Höyük",
+      "quote": "The hill was created due to thousands of years of settlement and rebuilding in the same place, resulting in the accumulation of massive occupation layers overlying each other, forming an artificial hill.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Çukuriçi Höyük",
+        "url": "https://en.wikipedia.org/wiki/%C3%87ukuri%C3%A7i_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cukurici-hoyuk-fe4fe26b",
+      "kind": "phase",
+      "note": "After a hiatus of about 2600 years, the settlement hill was reoccupied in the late Chalcolithic period, in the second half of the 4th millennium BC.",
+      "old": 5500,
+      "part": "construction sequence and reuse",
+      "place": "Çukuriçi Höyük",
+      "quote": "After a hiatus of about 2600 years, the settlement hill was only reoccupied in the late Chalcolithic period, in the 2nd half of the 4th millennium BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Çukuriçi Höyük",
+        "url": "https://en.wikipedia.org/wiki/%C3%87ukuri%C3%A7i_H%C3%B6y%C3%BCk"
+      },
+      "young": 5000
+    }
+  ],
+  "site": "Çukuriçi Höyük"
+}
