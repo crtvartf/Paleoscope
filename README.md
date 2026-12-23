@@ -6,17 +6,25 @@ Paleoscope is an open atlas of ancient sites and the catastrophes that shaped th
 
 *At 12,900 years before present, global sea level was about 65 metres below today. Teal shows the exposed shelf and pale blue shows modelled ice. The Younger Dryas onset is selected on the planetary timeline.*
 
-## What's in the dataset
+## How it works
 
-Counted by hand when this was written:
+Paleoscope is built on a few rules. They explain what you will see and how to read it.
 
-- **209 sites.** 200 catalogue rows in `data/sites.psv` and 9 research-only sites in `data/research/`.
-- **2,597 research claims** on 202 sites in `data/research/`. Each claim cites a source URL. Claims written by the researcher also carry a short verbatim quote from that source.
-- **1,687 photographs** from Wikimedia Commons on 193 sites, each with its author and licence.
-- **977 radiocarbon measurements** from p3k14c, linked to 30 sites.
-- **6 catastrophes** on the timeline in `data/events.json`: meltwater pulse 1A, the Younger Dryas onset, meltwater pulse 1B, the Storegga tsunami, the Mount Mazama eruption and the proposed Burckle impact, with 60 cited claims on their dates, extent, effects and debated causes.
+- **Observation comes before interpretation.** A site first shows what is there: its features, monuments, dates and photographs. Claims about what those mean are kept apart from them, so you can look before you read an argument.
+- **Every claim names its source.** A claim links to the page or paper it came from. Claims written by the researcher also carry a short quote, and are kept only if that quote appears word for word in the source.
+- **The app gives no verdicts.** It does not rank, approve or hide claims. Supporting, disputing and alternative readings sit side by side, so an idea most scholars reject appears next to its rebuttal, each with its own citation. Read the source before you rely on a claim.
+- **The landscape changes with the date.** The timeline covers the last 24,000 years. As you drag it, the coastlines and ice sheets move with sea level, and six catastrophes sit on it, from meltwater pulse 1A to the proposed Burckle impact, each with the arguments about its dates, extent, effects and causes.
+- **Your own work stays on your machine.** Sites, notes and research you add are private to your browser and checkout until you export them. The public dataset changes only through a reviewed merge.
 
-The app does not rank or approve claims. It shows each claim with its source and keeps dissenting claims. Read the source before you rely on a claim. The static website built from this repository and a fresh checkout show the same data. The formats are described in [Data files](docs/data.md).
+## How to use it
+
+- **Find a place.** Search by name, country or feature, or pick feature glyphs such as tool marks or megalithic blocks to see where they occur. Set a date and choose **Hide younger sites** to see what already existed then.
+- **Compare ages.** Open **Chronology** to set the dated phases of several sites against each other and against the sea-level curve.
+- **Weigh the arguments.** Open a site's **Claims board** to lay out its claims, link those that support or challenge each other, and check each quote against its source.
+- **Follow a catastrophe.** Select an event on the timeline to see its outline, evidence, affected sites and claims.
+- **Research and contribute.** Research a site with your own model keys, then export what you found and propose it for the public dataset (see [Research with your own keys](#research-with-your-own-keys) and [Contribute](#contribute)).
+
+The dataset covers about two hundred sites and keeps growing, so the app shows the current counts. The formats are described in [Data files](docs/data.md).
 
 ## Run it locally
 
