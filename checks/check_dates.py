@@ -116,7 +116,7 @@ def check(page):
     cutoff(page,20000)
     page.fill('#query','giza')
     assert 'Your hypothesis' in page.inner_text('#results')
-    assert 'Range overlaps' in page.inner_text('#results')
+    assert 'Range overlaps' not in page.inner_text('#results')
     cutoff(page,21500)
     assert giza.count()==0
     cutoff(page,21000)
@@ -129,7 +129,8 @@ def check(page):
     page.click('#brand')
     cutoff(page,5600)
     page.fill('#query','Poulnabrone')
-    assert 'Range overlaps' in page.inner_text('#results')
+    assert page.locator('.row',has_text='Poulnabrone').count()==1
+    assert 'Range overlaps' not in page.inner_text('#results')
     print('Chronology passed')
 
 

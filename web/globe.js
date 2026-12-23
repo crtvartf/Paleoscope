@@ -306,7 +306,6 @@ export function update(list,features,labels,active,open,group,placeCard){
     const tip=document.createElement('div')
     tip.className='pinInfo'
     tip.textContent=s.site?s.site+" · "+symbols[s.tags[0]]:[s.country,symbols[s.tags[0]]||kind(s),s.match.display+(s.match.phase.old==null?'':' BP'),s.match.label].filter(Boolean).join(' · ')
-    if(matches.length)tip.textContent+=' · Matches '+matches.map(k=>symbols[k]).join(', ')
     label.append(tip)
     el.setAttribute('aria-label',s.name);el.onclick=s.site?()=>placeCard(parents.get(s),s):()=>open(s)
     wrap.prepend(el)

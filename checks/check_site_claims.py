@@ -34,7 +34,7 @@ with sync_playwright() as pw:
         # A research claim shows its verbatim quote, and + Feature prefills the feature form.
         if width<=740:page.click('#toggleClaims')
         page.fill('#claimSearch','Khufu')
-        row=page.locator('#claimList article',has=page.locator('small',has_text='Curated source')).first
+        row=page.locator('#claimList article[data-claim]').first
         row.locator('button',has_text='Sources').click()
         assert page.locator('#claimEvidence blockquote').first.inner_text().strip()
         page.click('#boardSources .close')

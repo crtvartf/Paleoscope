@@ -122,7 +122,8 @@ def check(p,width):
     # Every claim is listed at once; the shelf scrolls.
     assert p.locator('#claimList article').count()==int(p.inner_text('#claimCount'))
     assert not p.evaluate("()=>/unreviewed|needs review|research draft/i.test(document.body.innerText)")
-    assert p.locator('#claimList article small',has_text='Curated source').count()
+    # Curated sources are the default and go unlabelled; only an independent voice is named.
+    assert not p.locator('#claimList article small',has_text='Curated source').count()
     p.fill('#claimSearch','Pregnant Woman')
     assert p.locator('#claimList article').count()>=1
     p.keyboard.press('Escape')

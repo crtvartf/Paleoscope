@@ -132,6 +132,10 @@ def validate_image(i):
     for key, v in i.items():
         if key not in ('url', 'thumbnail') and (not isinstance(v, str) or len(v) > QUOTE_MAX):
             return f'image {key} must be text of at most {QUOTE_MAX} characters'
+    # Readers see the label and caption; a file name such as 'Site 101.jpg' tells them nothing.
+    for key in ('label', 'caption'):
+        if re.search(r'\.(jpe?g|png|gif|tiff?|webp|svg)$', i.get(key, ''), re.I):
+            return f'image {key} must describe the picture, not repeat its file name'
     return None
 
 
