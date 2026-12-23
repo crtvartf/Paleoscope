@@ -175,5 +175,57 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Durrington Walls · Southern Wall of Durrington Walls",
+      "license": "CC BY-SA 4.0",
+      "place": "Durrington Walls",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Southern_Wall_of_Durrington_Walls.jpg/500px-Southern_Wall_of_Durrington_Walls.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Southern_Wall_of_Durrington_Walls.jpg"
+    },
+    {
+      "author": "Dr John Wells",
+      "credit": "Dr John Wells · CC BY 4.0",
+      "kind": "Images",
+      "label": "Durrington Walls · A lidar view of Durrington Walls and Woodhenge",
+      "license": "CC BY 4.0",
+      "place": "Durrington Walls",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/A_lidar_view_of_Durrington_Walls_and_Woodhenge.jpg/500px-A_lidar_view_of_Durrington_Walls_and_Woodhenge.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:A_lidar_view_of_Durrington_Walls_and_Woodhenge.jpg"
+    },
+    {
+      "author": "Dietrich Krieger",
+      "credit": "Dietrich Krieger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Durrington Walls · Panorama Durrington Walls",
+      "license": "CC BY-SA 3.0",
+      "place": "Durrington Walls",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Panorama_Durrington_Walls_3.jpg/500px-Panorama_Durrington_Walls_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Panorama_Durrington_Walls_3.jpg"
+    },
+    {
+      "author": "Midnightblueowl",
+      "credit": "Midnightblueowl · Public domain",
+      "kind": "Images",
+      "label": "Durrington Walls · Durrington Walls, as seen from the south of the monument. It is bisected here to the left by one of the two roads that now cross the prehistoric site.",
+      "license": "Public domain",
+      "place": "Durrington Walls",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Durrington_Walls.JPG/500px-Durrington_Walls.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Durrington_Walls.JPG"
+    },
+    {
+      "author": "Psychostevouk at English Wikipedia",
+      "credit": "Psychostevouk at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Durrington Walls · Durrington Walls, seen from Woodhenge",
+      "license": "CC BY-SA 3.0",
+      "place": "Durrington Walls",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Durringtonwalls.jpg/500px-Durringtonwalls.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Durringtonwalls.jpg"
+    }
+  ],
   "site": "Durrington Walls"
 }

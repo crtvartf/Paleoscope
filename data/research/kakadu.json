@@ -131,5 +131,197 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Thomas Schoch",
+      "credit": "Thomas Schoch · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Kakadu · The Ubirr Aboriginal rock art site",
+      "license": "CC BY-SA 2.5",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Aboriginal_Art_Australia%286%29.jpg/500px-Aboriginal_Art_Australia%286%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aboriginal_Art_Australia%286%29.jpg"
+    },
+    {
+      "author": "Thomas Schoch (= user Mosmas )",
+      "credit": "Thomas Schoch (= user Mosmas ) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kakadu · Rock art painting at Ubirr",
+      "license": "CC BY-SA 3.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Aboriginal_Art_Australia.jpg/500px-Aboriginal_Art_Australia.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aboriginal_Art_Australia.jpg"
+    },
+    {
+      "author": "Mbz1",
+      "credit": "Mbz1 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kakadu · Saltwater croc kakadu",
+      "license": "CC BY-SA 3.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Saltwater_croc_kakadu.jpg/500px-Saltwater_croc_kakadu.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saltwater_croc_kakadu.jpg"
+    },
+    {
+      "author": "Stephen Codrington",
+      "credit": "Stephen Codrington · CC BY 2.5",
+      "kind": "Images",
+      "label": "Kakadu · The Ranger Uranium Mine",
+      "license": "CC BY 2.5",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Ranger_Uranium_Mine_in_Kakadu_National_Park.jpeg/500px-Ranger_Uranium_Mine_in_Kakadu_National_Park.jpeg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ranger_Uranium_Mine_in_Kakadu_National_Park.jpeg"
+    },
+    {
+      "author": "Original uploader was Martybugs ( Martin Pot ) at en.wikipedia",
+      "credit": "Original uploader was Martybugs ( Martin Pot ) at en.wikipedia · CC BY 3.0",
+      "kind": "Images",
+      "label": "Kakadu · The Mamukala wetlands",
+      "license": "CC BY 3.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Mamukala.jpg/500px-Mamukala.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mamukala.jpg"
+    },
+    {
+      "author": "Picture taken by me in July 2001 on a visit to Kakadu Tiles 09:54 2 Jun 2003 (UTC) White borders cropped off by Mark 15:34, 5 Jun 2004 (UTC)",
+      "credit": "Picture taken by me in July 2001 on a visit to Kakadu Tiles 09:54 2 Jun 2003 (UTC) White borders cropped off by Mark 15:34, 5 Jun 2004 (UTC) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kakadu · Yellow Water Billabong, July 2001",
+      "license": "CC BY-SA 3.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Yellow_Waters_Billabong_July_2001.JPG/500px-Yellow_Waters_Billabong_July_2001.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Yellow_Waters_Billabong_July_2001.JPG"
+    },
+    {
+      "author": "Michael Wifall",
+      "credit": "Michael Wifall · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Kakadu · Black Wallaroo Nourlangie Rock in Kakadu NP",
+      "license": "CC BY-SA 2.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Black_Wallaroo_Nourlangie_Rock_in_Kakadu_NP.jpg/500px-Black_Wallaroo_Nourlangie_Rock_in_Kakadu_NP.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Black_Wallaroo_Nourlangie_Rock_in_Kakadu_NP.jpg"
+    },
+    {
+      "author": "fa. b (No Name given)",
+      "credit": "fa. b (No Name given) · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Kakadu · Antilopine Kangaroo Kakadu",
+      "license": "CC BY-SA 2.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Antilopine_Kangaroo_Kakadu.jpg/500px-Antilopine_Kangaroo_Kakadu.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Antilopine_Kangaroo_Kakadu.jpg"
+    },
+    {
+      "author": "Bäras at German Wikipedia ( Original text: Bäras )",
+      "credit": "Bäras at German Wikipedia ( Original text: Bäras ) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kakadu · Petrogale Brachyotis",
+      "license": "CC BY-SA 3.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Petrogale_Brachyotis.jpg/500px-Petrogale_Brachyotis.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Petrogale_Brachyotis.jpg"
+    },
+    {
+      "author": "Stephen Barnett",
+      "credit": "Stephen Barnett · CC BY 2.0",
+      "kind": "Images",
+      "label": "Kakadu · Plumed Whistling Ducks (Dendrocygna eytoni) -5 walking",
+      "license": "CC BY 2.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Plumed_Whistling_Ducks_%28Dendrocygna_eytoni%29_-5_walking.jpg/500px-Plumed_Whistling_Ducks_%28Dendrocygna_eytoni%29_-5_walking.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Plumed_Whistling_Ducks_%28Dendrocygna_eytoni%29_-5_walking.jpg"
+    },
+    {
+      "author": "Gilian McLaughlin",
+      "credit": "Gilian McLaughlin · CC BY 2.0",
+      "kind": "Images",
+      "label": "Kakadu · Kakadu Brolga and Pied Geese",
+      "license": "CC BY 2.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Kakadu_Brolga_and_Pied_Geese.jpg/500px-Kakadu_Brolga_and_Pied_Geese.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kakadu_Brolga_and_Pied_Geese.jpg"
+    },
+    {
+      "author": "BindiS",
+      "credit": "BindiS · CC BY 4.0",
+      "kind": "Images",
+      "label": "Kakadu · Great-billed Heron Kakadu BPS IMG",
+      "license": "CC BY 4.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Great-billed_Heron_Kakadu_BPS_IMG_4036.jpg/500px-Great-billed_Heron_Kakadu_BPS_IMG_4036.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Great-billed_Heron_Kakadu_BPS_IMG_4036.jpg"
+    },
+    {
+      "author": "BindiS",
+      "credit": "BindiS · CC BY 4.0",
+      "kind": "Images",
+      "label": "Kakadu · Black Neck Stork Kakadu 2025 BPS",
+      "license": "CC BY 4.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Black_Neck_Stork_Kakadu_2025_BPS.jpg/500px-Black_Neck_Stork_Kakadu_2025_BPS.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Black_Neck_Stork_Kakadu_2025_BPS.jpg"
+    },
+    {
+      "author": "Cgoodwin",
+      "credit": "Cgoodwin · CC BY 3.0",
+      "kind": "Images",
+      "label": "Kakadu · Brumbies (feral horses) at Yellow Water Billabong (Ngurrungurrudjba)",
+      "license": "CC BY 3.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Kakadu_brumbies.jpg/500px-Kakadu_brumbies.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kakadu_brumbies.jpg"
+    },
+    {
+      "author": "Stuart Edwards.",
+      "credit": "Stuart Edwards. · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kakadu · Estuarine crocodile in Yellow Water Billabong",
+      "license": "CC BY-SA 3.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Kakadu_YellowWaters_Croc.jpg/500px-Kakadu_YellowWaters_Croc.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kakadu_YellowWaters_Croc.jpg"
+    },
+    {
+      "author": "Photo by and ©2002 Dustin M. Ramsey ( Kralizec! )",
+      "credit": "Photo by and ©2002 Dustin M. Ramsey ( Kralizec! ) · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Kakadu · Aboriginal rock painting of Mimi spirits in the Anbangbang gallery at Nourlangie Rock",
+      "license": "CC BY-SA 2.5",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Anbangbang_gallery_Mimi_rock_art_cropped.jpg/500px-Anbangbang_gallery_Mimi_rock_art_cropped.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Anbangbang_gallery_Mimi_rock_art_cropped.jpg"
+    },
+    {
+      "author": "Photo by and ©2002 Dustin M. Ramsey ( Kralizec! )",
+      "credit": "Photo by and ©2002 Dustin M. Ramsey ( Kralizec! ) · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Kakadu · Termite cathedral mounds in an area blackened by the park's annual winter bushfires",
+      "license": "CC BY-SA 2.5",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Termite_cathedral_mounds_in_a_bushfire_blackened_tropical_savanna.jpg/500px-Termite_cathedral_mounds_in_a_bushfire_blackened_tropical_savanna.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Termite_cathedral_mounds_in_a_bushfire_blackened_tropical_savanna.jpg"
+    },
+    {
+      "author": "Tdc",
+      "credit": "Tdc · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kakadu · Maguk , also known as Barramundi Gorge",
+      "license": "CC BY-SA 3.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Maguk_Gorge.jpg/500px-Maguk_Gorge.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Maguk_Gorge.jpg"
+    },
+    {
+      "author": "DaHuzyBru",
+      "credit": "DaHuzyBru · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kakadu · Bowali Visitor Centre, October 2025",
+      "license": "CC BY-SA 4.0",
+      "place": "Kakadu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Bowali_Visitor_Centre%2C_Jabiru_NT%2C_October_2025_08.jpg/500px-Bowali_Visitor_Centre%2C_Jabiru_NT%2C_October_2025_08.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bowali_Visitor_Centre%2C_Jabiru_NT%2C_October_2025_08.jpg"
+    }
+  ],
   "site": "Kakadu"
 }

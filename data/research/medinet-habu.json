@@ -109,5 +109,407 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Templo funerario de Ramsés III, Luxor, Egipto, 2022-04-03, DD",
+      "license": "CC BY-SA 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Templo_funerario_de_Rams%C3%A9s_III%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_22.jpg/500px-Templo_funerario_de_Rams%C3%A9s_III%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_22.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Rams%C3%A9s_III%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_22.jpg"
+    },
+    {
+      "author": "Rémih",
+      "credit": "Rémih · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Wall relief, mortuary temple of Ramses III, Medinet Habu",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Medinet_Habu_Ramses_III21.JPG/500px-Medinet_Habu_Ramses_III21.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III21.JPG"
+    },
+    {
+      "author": "mharrsch",
+      "credit": "mharrsch · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Quartzite statue of a Pharaoh that was usurped from Tutankhamun to represent Horemheb , excavated from the ruins of the Ay and Horemheb temple adjacen",
+      "license": "CC BY-SA 2.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Tutankhamun_oriental_institute_Chicago.jpg/500px-Tutankhamun_oriental_institute_Chicago.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tutankhamun_oriental_institute_Chicago.jpg"
+    },
+    {
+      "author": "Nabbegat",
+      "credit": "Nabbegat · CC BY 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Temple of Ramesses III",
+      "license": "CC BY 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Medinet_Habu_2025.jpg/500px-Medinet_Habu_2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_2025.jpg"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · First Pylon, Temple of Ramesses III at Medinet Habu.",
+      "license": "CC BY 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_First_Pylon%2C_Ancient_Egypt.jpg/500px-Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_First_Pylon%2C_Ancient_Egypt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_First_Pylon%2C_Ancient_Egypt.jpg"
+    },
+    {
+      "author": "User:oncenawhile",
+      "credit": "User:oncenawhile · Public domain",
+      "kind": "Images",
+      "label": "Medinet Habu · Medinet Habu temple inscriptions Breasted",
+      "license": "Public domain",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Medinet_Habu_temple_inscriptions_Breasted.jpeg/500px-Medinet_Habu_temple_inscriptions_Breasted.jpeg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_temple_inscriptions_Breasted.jpeg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Ramses III year 8 inscription at Medinet Habu",
+      "license": "CC BY 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Medinet_Habu_Ramses_III._Tempel_14.JPG/500px-Medinet_Habu_Ramses_III._Tempel_14.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Ramses_III._Tempel_14.JPG"
+    },
+    {
+      "author": "John Beasly Greene (American, born France, 1832 - 1856) (1832 - 1856) – photographer (American) Details on Google Art Project",
+      "credit": "John Beasly Greene (American, born France, 1832 - 1856) (1832 - 1856) – photographer (American) Details on Google Art Project · Public domain",
+      "kind": "Images",
+      "label": "Medinet Habu · John Beasley Greene 's 1854 photo of the temple showing the second pylon before excavations (Albumenized salt, from a calotype negative)",
+      "license": "Public domain",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/John_Beasly_Greene_%28American%2C_born_France_-_%28M%C3%A9dinet-Habou%2C_Palais_de_Rams%C3%A8s_M%C3%A9%C3%AFamoun%2C_Entr%C3%A9e_de_La_Seconde_Cour%29_-_Google_Art_Project.jpg/500px-John_Beasly_Greene_%28American%2C_born_France_-_%28M%C3%A9dinet-Habou%2C_Palais_de_Rams%C3%A8s_M%C3%A9%C3%AFamoun%2C_Entr%C3%A9e_de_La_Seconde_Cour%29_-_Google_Art_Project.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:John_Beasly_Greene_%28American%2C_born_France_-_%28M%C3%A9dinet-Habou%2C_Palais_de_Rams%C3%A8s_M%C3%A9%C3%AFamoun%2C_Entr%C3%A9e_de_La_Seconde_Cour%29_-_Google_Art_Project.jpg"
+    },
+    {
+      "author": "Dcraigtaylor",
+      "credit": "Dcraigtaylor · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Inscribed scene at Mortuary Temple of Rameses III",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Habu_Temple_court_in_sesson.JPG/500px-Habu_Temple_court_in_sesson.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Habu_Temple_court_in_sesson.JPG"
+    },
+    {
+      "author": "William de Wiveleslie Abney",
+      "credit": "William de Wiveleslie Abney · Public domain",
+      "kind": "Images",
+      "label": "Medinet Habu · Palace in 1874 before its remaining brickwork was cleared in 1913 excavation",
+      "license": "Public domain",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/The_King%27s_Palace_%28Thebes_and_its_five_greater_temples_-_plate_6%29.jpg/500px-The_King%27s_Palace_%28Thebes_and_its_five_greater_temples_-_plate_6%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_King%27s_Palace_%28Thebes_and_its_five_greater_temples_-_plate_6%29.jpg"
+    },
+    {
+      "author": "William de Wiveleslie Abney",
+      "credit": "William de Wiveleslie Abney · Public domain",
+      "kind": "Images",
+      "label": "Medinet Habu · Interior of the Small Temple in 1874",
+      "license": "Public domain",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/The_Interior_of_the_Small_Temple_%28Thebes_and_its_five_greater_temples_-_plate_5%29.jpg/500px-The_Interior_of_the_Small_Temple_%28Thebes_and_its_five_greater_temples_-_plate_5%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Interior_of_the_Small_Temple_%28Thebes_and_its_five_greater_temples_-_plate_5%29.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Sight of the entry of the funerary vault of the divine adortrice of Amun Shepenupet II, at Medinet Habou - 25th dynasty of Egypt",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ch_Chep_II_Med_Habou_082005.jpg/500px-Ch_Chep_II_Med_Habou_082005.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ch_Chep_II_Med_Habou_082005.jpg"
+    },
+    {
+      "author": "Wuselig",
+      "credit": "Wuselig · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Door lintel of House of Butehamon, sandstone, with red stucco decoration",
+      "license": "CC BY-SA 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/MUT-9902.jpg/500px-MUT-9902.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MUT-9902.jpg"
+    },
+    {
+      "author": "Uvo Hölscher",
+      "credit": "Uvo Hölscher · Public domain",
+      "kind": "Images",
+      "label": "Medinet Habu · Great church in Medinet Habu before it was destroyed during the excavation",
+      "license": "Public domain",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Ground_Plan_of_Medinet_Habu.jpg/500px-Ground_Plan_of_Medinet_Habu.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ground_Plan_of_Medinet_Habu.jpg"
+    },
+    {
+      "author": "Merlin-UK",
+      "credit": "Merlin-UK · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · SFEC-MEDHABU-MIGDOL-",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/SFEC-MEDHABU-MIGDOL-2009.jpg/500px-SFEC-MEDHABU-MIGDOL-2009.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:SFEC-MEDHABU-MIGDOL-2009.jpg"
+    },
+    {
+      "author": "Steve F-E-Cameron",
+      "credit": "Steve F-E-Cameron · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · SFEC-MEDINETHABU-2009-11-14-",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/SFEC-MEDINETHABU-2009-11-14-0098.JPG/500px-SFEC-MEDINETHABU-2009-11-14-0098.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:SFEC-MEDINETHABU-2009-11-14-0098.JPG"
+    },
+    {
+      "author": "Wilhelm Gentz",
+      "credit": "Wilhelm Gentz · Public domain",
+      "kind": "Images",
+      "label": "Medinet Habu · Wilhelm Gentz - Snake Charmer",
+      "license": "Public domain",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Wilhelm_Gentz_-_Snake_Charmer.jpg/500px-Wilhelm_Gentz_-_Snake_Charmer.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Wilhelm_Gentz_-_Snake_Charmer.jpg"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Thebes, Medinet Habu, Egypt, Temple of Ramesses III, Columns",
+      "license": "CC BY 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Columns.jpg/500px-Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Columns.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Columns.jpg"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Thebes, Medinet Habu, Egypt, Temple of Ramesses III, Ancient Egypt, Guards",
+      "license": "CC BY 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Ancient_Egypt%2C_Guards.jpg/500px-Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Ancient_Egypt%2C_Guards.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Ancient_Egypt%2C_Guards.jpg"
+    },
+    {
+      "author": "Marc Ryckaert",
+      "credit": "Marc Ryckaert · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · 2nd Courtyard Medinet Habu R",
+      "license": "CC BY-SA 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/2nd_Courtyard_Medinet_Habu_R01.jpg/500px-2nd_Courtyard_Medinet_Habu_R01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2nd_Courtyard_Medinet_Habu_R01.jpg"
+    },
+    {
+      "author": "Rémih",
+      "credit": "Rémih · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Medinet Habu migdol",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Medinet_Habu_migdol6.JPG/500px-Medinet_Habu_migdol6.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_migdol6.JPG"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Thebes, Medinet Habu, Egypt, Temple of Ramesses III, Columns",
+      "license": "CC BY 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Columns_2.jpg/500px-Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Columns_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Columns_2.jpg"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Thebes, Medinet Habu, Egypt, Temple of Ramesses III, Egyptian hieroglyphs, Ancient Egypt",
+      "license": "CC BY 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Egyptian_hieroglyphs%2C_Ancient_Egypt.jpg/500px-Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Egyptian_hieroglyphs%2C_Ancient_Egypt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Egyptian_hieroglyphs%2C_Ancient_Egypt.jpg"
+    },
+    {
+      "author": "William Henry Goodyear",
+      "credit": "William Henry Goodyear · Public domain",
+      "kind": "Images",
+      "label": "Medinet Habu · S03 06 01 018 image",
+      "license": "Public domain",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/S03_06_01_018_image_2404.jpg/500px-S03_06_01_018_image_2404.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:S03_06_01_018_image_2404.jpg"
+    },
+    {
+      "author": "William Henry Goodyear",
+      "credit": "William Henry Goodyear · Public domain",
+      "kind": "Images",
+      "label": "Medinet Habu · S03 06 01 018 image",
+      "license": "Public domain",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/S03_06_01_018_image_2384.jpg/500px-S03_06_01_018_image_2384.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:S03_06_01_018_image_2384.jpg"
+    },
+    {
+      "author": "Steven C. Price",
+      "credit": "Steven C. Price · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Medinet Habu TempleCeiling",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Medinet_Habu_TempleCeiling.jpg/500px-Medinet_Habu_TempleCeiling.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_TempleCeiling.jpg"
+    },
+    {
+      "author": "Steven C. Price",
+      "credit": "Steven C. Price · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Medinet Habu Temple Ceiling",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Medinet_Habu_Temple_Ceiling.jpg/500px-Medinet_Habu_Temple_Ceiling.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Temple_Ceiling.jpg"
+    },
+    {
+      "author": "Steven C. Price",
+      "credit": "Steven C. Price · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Medinet Habu Temple, Piles of Hands",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Medinet_Habu_Temple%2C_Piles_of_Hands.jpg/500px-Medinet_Habu_Temple%2C_Piles_of_Hands.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Temple%2C_Piles_of_Hands.jpg"
+    },
+    {
+      "author": "Steven C. Price",
+      "credit": "Steven C. Price · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Medinet Habu Temple, Piles of Genitals",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Medinet_Habu_Temple%2C_Piles_of_Genitals.jpg/500px-Medinet_Habu_Temple%2C_Piles_of_Genitals.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Temple%2C_Piles_of_Genitals.jpg"
+    },
+    {
+      "author": "Steven C. Price",
+      "credit": "Steven C. Price · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Medinet Habu Temple Column Detail",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Medinet_Habu_Temple_Column_Detail.jpg/500px-Medinet_Habu_Temple_Column_Detail.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Temple_Column_Detail.jpg"
+    },
+    {
+      "author": "Steven C. Price",
+      "credit": "Steven C. Price · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Medinet Habu Temple Column Detail",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Medinet_Habu_Temple_Column_Detail3.jpg/500px-Medinet_Habu_Temple_Column_Detail3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Temple_Column_Detail3.jpg"
+    },
+    {
+      "author": "Steven C. Price",
+      "credit": "Steven C. Price · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Medinet Habu Temple Column Detail",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Medinet_Habu_Temple_Column_Detail2.jpg/500px-Medinet_Habu_Temple_Column_Detail2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet_Habu_Temple_Column_Detail2.jpg"
+    },
+    {
+      "author": "Steven C. Price",
+      "credit": "Steven C. Price · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Medinet-Temple-Column-Detail",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Medinet-Temple-Column-Detail4.jpg/500px-Medinet-Temple-Column-Detail4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Medinet-Temple-Column-Detail4.jpg"
+    },
+    {
+      "author": "Dcraigtaylor",
+      "credit": "Dcraigtaylor · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Habu Temple ceiling",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Habu_Temple_ceiling.JPG/500px-Habu_Temple_ceiling.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Habu_Temple_ceiling.JPG"
+    },
+    {
+      "author": "Dcraigtaylor",
+      "credit": "Dcraigtaylor · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Habu Temple Hall",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Habu_Temple_Hall.JPG/500px-Habu_Temple_Hall.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Habu_Temple_Hall.JPG"
+    },
+    {
+      "author": "Michael Barera",
+      "credit": "Michael Barera · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Milwaukee Public Museum November 2022 163 (Crossroads of Civilization--Temple of Ramesses III at Medinet Habu)",
+      "license": "CC BY-SA 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Milwaukee_Public_Museum_November_2022_163_%28Crossroads_of_Civilization--Temple_of_Ramesses_III_at_Medinet_Habu%29.jpg/500px-Milwaukee_Public_Museum_November_2022_163_%28Crossroads_of_Civilization--Temple_of_Ramesses_III_at_Medinet_Habu%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Milwaukee_Public_Museum_November_2022_163_%28Crossroads_of_Civilization--Temple_of_Ramesses_III_at_Medinet_Habu%29.jpg"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Thebes, Medinet Habu, Egypt",
+      "license": "CC BY 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Thebes%2C_Medinet_Habu%2C_Egypt.jpg/500px-Thebes%2C_Medinet_Habu%2C_Egypt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Thebes%2C_Medinet_Habu%2C_Egypt.jpg"
+    },
+    {
+      "author": "Dcraigtaylor",
+      "credit": "Dcraigtaylor · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Habu Temple Exchange",
+      "license": "CC BY-SA 3.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Habu_Temple_Exchange.JPG/500px-Habu_Temple_Exchange.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Habu_Temple_Exchange.JPG"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · Thebes, Medinet Habu, Egypt, Temple of Ramesses III, Entrance",
+      "license": "CC BY 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Entrance.jpg/500px-Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Entrance.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Thebes%2C_Medinet_Habu%2C_Egypt%2C_Temple_of_Ramesses_III%2C_Entrance.jpg"
+    },
+    {
+      "author": "Mohammed Moussa",
+      "credit": "Mohammed Moussa · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Medinet Habu · The Mortuary Temple of Ramesses III",
+      "license": "CC BY-SA 4.0",
+      "place": "Medinet Habu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/The_Mortuary_Temple_of_Ramesses_III.jpg/500px-The_Mortuary_Temple_of_Ramesses_III.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Mortuary_Temple_of_Ramesses_III.jpg"
+    }
+  ],
   "site": "Medinet Habu"
 }

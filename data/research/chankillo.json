@@ -118,5 +118,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "David Edgar",
+      "credit": "David Edgar · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Chankillo · ThirteenTowersOfChanquilloFromFortress",
+      "license": "CC BY-SA 3.0",
+      "place": "Chankillo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/ThirteenTowersOfChanquilloFromFortress.JPG/500px-ThirteenTowersOfChanquilloFromFortress.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:ThirteenTowersOfChanquilloFromFortress.JPG"
+    },
+    {
+      "author": "AgainErick",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Chankillo · Chanquillo Fortaleza (remains)",
+      "license": "CC BY-SA 3.0",
+      "place": "Chankillo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Chanquillo_Fortaleza_%28remains%29.jpg/500px-Chanquillo_Fortaleza_%28remains%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chanquillo_Fortaleza_%28remains%29.jpg"
+    }
+  ],
   "site": "Chankillo"
 }

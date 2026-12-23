@@ -95,5 +95,47 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Harald Gaertner",
+      "credit": "Harald Gaertner · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Elkab · El-Kab Necheb 1 P",
+      "license": "CC BY-SA 4.0",
+      "place": "Elkab",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/El-Kab_Necheb_1_P1120570.jpg/500px-El-Kab_Necheb_1_P1120570.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:El-Kab_Necheb_1_P1120570.jpg"
+    },
+    {
+      "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+      "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Elkab · Fragment of a relief block or stela. Standing male figure below hieroglyphs. Limestone. 4th Dynasty. From the mastaba of Kameni (Ka-Mena) at El-Kab (N",
+      "license": "CC BY-SA 4.0",
+      "place": "Elkab",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Fragment_of_a_relief_block_or_stela._Standing_male_figure_below_hieroglyphs._Limestone._4th_Dynasty._From_the_mastaba_of_Kameni_%28Ka-Mena%29_at_El_Kab_%28Nekheb%29%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg/500px-Fragment_of_a_relief_block_or_stela._Standing_male_figure_below_hieroglyphs._Limestone._4th_Dynasty._From_the_mastaba_of_Kameni_%28Ka-Mena%29_at_El_Kab_%28Nekheb%29%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Fragment_of_a_relief_block_or_stela._Standing_male_figure_below_hieroglyphs._Limestone._4th_Dynasty._From_the_mastaba_of_Kameni_%28Ka-Mena%29_at_El_Kab_%28Nekheb%29%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg"
+    },
+    {
+      "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+      "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Elkab · Calcite model shell, inscribed with cartouche \"Beloved of Nekheb\". 19th Dynasty. From El-Kab, Egypt. Petrie Museum, London",
+      "license": "CC BY-SA 4.0",
+      "place": "Elkab",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Calcite_model_shell%2C_inscribed_with_cartouche_%22Beloved_of_Nekheb%22._19th_Dynasty._From_El_Kab%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg/500px-Calcite_model_shell%2C_inscribed_with_cartouche_%22Beloved_of_Nekheb%22._19th_Dynasty._From_El_Kab%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Calcite_model_shell%2C_inscribed_with_cartouche_%22Beloved_of_Nekheb%22._19th_Dynasty._From_El_Kab%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Elkab · Exterior view of the Temple of Amenhotep III at El-Kab",
+      "license": "CC BY 3.0",
+      "place": "Elkab",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Necheb_Tempel_Amenophis_III._01.JPG/500px-Necheb_Tempel_Amenophis_III._01.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Necheb_Tempel_Amenophis_III._01.JPG"
+    }
+  ],
   "site": "Elkab"
 }

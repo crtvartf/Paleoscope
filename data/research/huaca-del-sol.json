@@ -116,5 +116,27 @@
       "young": 950
     }
   ],
+  "images": [
+    {
+      "author": "uranio (Luís)",
+      "credit": "uranio (Luís) · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Huaca del Sol · Museum Huacas of Moche",
+      "license": "CC BY-SA 2.0",
+      "place": "Huaca del Sol",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/MuseoHuacasDeMoche.jpg/500px-MuseoHuacasDeMoche.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MuseoHuacasDeMoche.jpg"
+    },
+    {
+      "author": "Photo taken by User:Gsd97jks.",
+      "credit": "Photo taken by User:Gsd97jks. · Public domain",
+      "kind": "Images",
+      "label": "Huaca del Sol · Huaca del Sol as seen from the southeast, with the Moche River delta beyond and city ruins in the foreground.",
+      "license": "Public domain",
+      "place": "Huaca del Sol",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Huaca_del_Sol_southeast.jpg/500px-Huaca_del_Sol_southeast.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Huaca_del_Sol_southeast.jpg"
+    }
+  ],
   "site": "Huaca del Sol"
 }

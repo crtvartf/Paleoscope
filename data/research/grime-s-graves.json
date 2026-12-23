@@ -311,5 +311,97 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Geni",
+      "credit": "Geni · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Grime's Graves · Bottom of shaft at grimes graves",
+      "license": "CC BY-SA 4.0",
+      "place": "Grime's Graves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Bottom_of_shaft_at_grimes_graves_2026.JPG/500px-Bottom_of_shaft_at_grimes_graves_2026.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Bottom_of_shaft_at_grimes_graves_2026.JPG"
+    },
+    {
+      "author": "Peterlewis at English Wikipedia",
+      "credit": "Peterlewis at English Wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Grime's Graves · Deer antler pick",
+      "license": "Public domain",
+      "place": "Grime's Graves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Grimesgraves2.jpg/500px-Grimesgraves2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Grimesgraves2.jpg"
+    },
+    {
+      "author": "Dr. Henning Krämer, Geesthacht - de:User:Hinnerk",
+      "credit": "Dr. Henning Krämer, Geesthacht - de:User:Hinnerk · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Grime's Graves · Neolithic flint axe, measuring about 31 cm × 8 cm (12.2 in × 3.1 in)",
+      "license": "CC BY-SA 3.0",
+      "place": "Grime's Graves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Feuersteinaxt.jpg/500px-Feuersteinaxt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Feuersteinaxt.jpg"
+    },
+    {
+      "author": "Ron Strutt",
+      "credit": "Ron Strutt · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Grime's Graves · The remains of mineshafts, pits, and spoil heaps pockmark the surface of Grime's Graves",
+      "license": "CC BY-SA 2.0",
+      "place": "Grime's Graves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Grimes_Graves%2C_near_Thetford%2C_Norfolk_-_geograph.org.uk_-_41510.jpg/500px-Grimes_Graves%2C_near_Thetford%2C_Norfolk_-_geograph.org.uk_-_41510.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Grimes_Graves%2C_near_Thetford%2C_Norfolk_-_geograph.org.uk_-_41510.jpg"
+    },
+    {
+      "author": "Adrian Farwell",
+      "credit": "Adrian Farwell · CC BY 3.0",
+      "kind": "Images",
+      "label": "Grime's Graves · Underground in Grimes Graves",
+      "license": "CC BY 3.0",
+      "place": "Grime's Graves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Underground_in_Grimes_Graves_-_Caught_Knapping_-_panoramio.jpg/500px-Underground_in_Grimes_Graves_-_Caught_Knapping_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Underground_in_Grimes_Graves_-_Caught_Knapping_-_panoramio.jpg"
+    },
+    {
+      "author": "User:Midnightblueowl",
+      "credit": "User:Midnightblueowl · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Grime's Graves · Grimes Graves Hut",
+      "license": "CC BY-SA 3.0",
+      "place": "Grime's Graves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Grimes_Graves_Hut.jpg/500px-Grimes_Graves_Hut.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Grimes_Graves_Hut.jpg"
+    },
+    {
+      "author": "User:Midnightblueowl",
+      "credit": "User:Midnightblueowl · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Grime's Graves · Entrance to Grimes Graves pit",
+      "license": "CC BY-SA 3.0",
+      "place": "Grime's Graves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Entrance_to_Grimes_Graves_pit.jpg/500px-Entrance_to_Grimes_Graves_pit.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Grimes_Graves_pit.jpg"
+    },
+    {
+      "author": "User:Midnightblueowl",
+      "credit": "User:Midnightblueowl · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Grime's Graves · Grimes Grave pits",
+      "license": "CC BY-SA 3.0",
+      "place": "Grime's Graves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Grimes_Grave_pits.jpg/500px-Grimes_Grave_pits.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Grimes_Grave_pits.jpg"
+    },
+    {
+      "author": "User:Midnightblueowl",
+      "credit": "User:Midnightblueowl · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Grime's Graves · Grimes Grave foxhole",
+      "license": "CC BY-SA 3.0",
+      "place": "Grime's Graves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Grimes_Grave_foxhole.jpg/500px-Grimes_Grave_foxhole.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Grimes_Grave_foxhole.jpg"
+    }
+  ],
   "site": "Grime's Graves"
 }

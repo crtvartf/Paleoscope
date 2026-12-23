@@ -294,5 +294,67 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "EU",
+      "credit": "EU · Public domain",
+      "kind": "Images",
+      "label": "Lascaux · Lascaux painting",
+      "license": "Public domain",
+      "place": "Lascaux",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Lascaux_painting.jpg/500px-Lascaux_painting.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Lascaux · Modern entrance to the Lascaux cave",
+      "license": "CC BY-SA 3.0",
+      "place": "Lascaux",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Lascaux_entrance.jpg/500px-Lascaux_entrance.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux_entrance.jpg"
+    },
+    {
+      "author": "Traumrune",
+      "credit": "Traumrune · Public domain",
+      "kind": "Images",
+      "label": "Lascaux · Part of Lascaux IV",
+      "license": "Public domain",
+      "place": "Lascaux",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Lascaux-IV_01.jpg/500px-Lascaux-IV_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux-IV_01.jpg"
+    },
+    {
+      "author": "Jack Versloot",
+      "credit": "Jack Versloot · CC BY 2.0",
+      "kind": "Images",
+      "label": "Lascaux · Reproduction of Lascaux artwork in Lascaux II",
+      "license": "CC BY 2.0",
+      "place": "Lascaux",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Lascaux_II.jpg/500px-Lascaux_II.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux_II.jpg"
+    },
+    {
+      "author": "HTO",
+      "credit": "HTO · Public domain",
+      "kind": "Images",
+      "label": "Lascaux · Irish elk ( Megaloceros giganteus ) with line of dots",
+      "license": "Public domain",
+      "place": "Lascaux",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Lascaux%2C_Megaloceros.jpg/500px-Lascaux%2C_Megaloceros.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux%2C_Megaloceros.jpg"
+    },
+    {
+      "author": "anonymous",
+      "credit": "anonymous · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Lascaux · The famous shaft scene of Lascaux: a man with a bird head and a bison",
+      "license": "CC BY-SA 3.0",
+      "place": "Lascaux",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Lascaux_01.jpg/500px-Lascaux_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascaux_01.jpg"
+    }
+  ],
   "site": "Lascaux"
 }

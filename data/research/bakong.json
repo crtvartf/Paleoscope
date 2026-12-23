@@ -149,5 +149,127 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Photo Dharma from Penang, Malaysia",
+      "credit": "Photo Dharma from Penang, Malaysia · CC BY 2.0",
+      "kind": "Images",
+      "label": "Bakong · Roulos Group - 005 Bakong",
+      "license": "CC BY 2.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Roulos_Group_-_005_Bakong_%288587796725%29.jpg/500px-Roulos_Group_-_005_Bakong_%288587796725%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Roulos_Group_-_005_Bakong_%288587796725%29.jpg"
+    },
+    {
+      "author": "Alcyon",
+      "credit": "Alcyon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Bakong · A statue of a lion guards the stairs on the central pyramid.",
+      "license": "CC BY-SA 3.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Bakong3.JPG/500px-Bakong3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Bakong3.JPG"
+    },
+    {
+      "author": "Alcyon",
+      "credit": "Alcyon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Bakong · Bakong",
+      "license": "CC BY-SA 3.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Bakong2.JPG/500px-Bakong2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Bakong2.JPG"
+    },
+    {
+      "author": "Jean-Pierre Dalbéra from Paris, France",
+      "credit": "Jean-Pierre Dalbéra from Paris, France · CC BY 2.0",
+      "kind": "Images",
+      "label": "Bakong · Le Bakong, temple-montagne (Angkor)",
+      "license": "CC BY 2.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Le_Bakong%2C_temple-montagne_%28Angkor%29_%286960127287%29.jpg/500px-Le_Bakong%2C_temple-montagne_%28Angkor%29_%286960127287%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Le_Bakong%2C_temple-montagne_%28Angkor%29_%286960127287%29.jpg"
+    },
+    {
+      "author": "Greg Willis from Denver, CO, usa",
+      "credit": "Greg Willis from Denver, CO, usa · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Bakong · Bakong - Central Shrine",
+      "license": "CC BY-SA 2.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Bakong_-_Central_Shrine_%284192579495%29.jpg/500px-Bakong_-_Central_Shrine_%284192579495%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bakong_-_Central_Shrine_%284192579495%29.jpg"
+    },
+    {
+      "author": "Panzer VI-II",
+      "credit": "Panzer VI-II · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bakong · The Highest Place of Bakong",
+      "license": "CC BY-SA 4.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/The_Highest_Place_of_Bakong.jpg/500px-The_Highest_Place_of_Bakong.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Highest_Place_of_Bakong.jpg"
+    },
+    {
+      "author": "yeowatzup",
+      "credit": "yeowatzup · CC BY 2.0",
+      "kind": "Images",
+      "label": "Bakong · Bakong, Cambodia",
+      "license": "CC BY 2.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Bakong%2C_Cambodia_%282211534231%29.jpg/500px-Bakong%2C_Cambodia_%282211534231%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bakong%2C_Cambodia_%282211534231%29.jpg"
+    },
+    {
+      "author": "Ziegler175",
+      "credit": "Ziegler175 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Bakong · ICRoluosBakong",
+      "license": "CC BY-SA 3.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/ICRoluosBakong04.jpg/500px-ICRoluosBakong04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:ICRoluosBakong04.jpg"
+    },
+    {
+      "author": "Michael Gunther",
+      "credit": "Michael Gunther · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bakong · Small Tower Bakong, Cambodia",
+      "license": "CC BY-SA 4.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Small_Tower_Bakong%2C_Cambodia_0614.jpg/500px-Small_Tower_Bakong%2C_Cambodia_0614.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Small_Tower_Bakong%2C_Cambodia_0614.jpg"
+    },
+    {
+      "author": "yeowatzup",
+      "credit": "yeowatzup · CC BY 2.0",
+      "kind": "Images",
+      "label": "Bakong · Bakong, Cambodia",
+      "license": "CC BY 2.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Bakong%2C_Cambodia_%282212331038%29.jpg/500px-Bakong%2C_Cambodia_%282212331038%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bakong%2C_Cambodia_%282212331038%29.jpg"
+    },
+    {
+      "author": "yeowatzup",
+      "credit": "yeowatzup · CC BY 2.0",
+      "kind": "Images",
+      "label": "Bakong · Bakong, Cambodia",
+      "license": "CC BY 2.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Bakong%2C_Cambodia_%282212318088%29.jpg/500px-Bakong%2C_Cambodia_%282212318088%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bakong%2C_Cambodia_%282212318088%29.jpg"
+    },
+    {
+      "author": "yeowatzup",
+      "credit": "yeowatzup · CC BY 2.0",
+      "kind": "Images",
+      "label": "Bakong · Bakong, Cambodia",
+      "license": "CC BY 2.0",
+      "place": "Bakong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Bakong%2C_Cambodia_%282211539561%29.jpg/500px-Bakong%2C_Cambodia_%282211539561%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bakong%2C_Cambodia_%282211539561%29.jpg"
+    }
+  ],
   "site": "Bakong"
 }

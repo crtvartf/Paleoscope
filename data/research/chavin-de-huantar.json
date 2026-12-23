@@ -184,5 +184,67 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Apollo⠀",
+      "credit": "Apollo⠀ · CC BY 2.0",
+      "kind": "Images",
+      "label": "Chavín de Huántar · Chavín de Huántar -",
+      "license": "CC BY 2.0",
+      "place": "Chavín de Huántar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Chav%C3%ADn_de_Hu%C3%A1ntar_-_51149086708.jpg/500px-Chav%C3%ADn_de_Hu%C3%A1ntar_-_51149086708.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chav%C3%ADn_de_Hu%C3%A1ntar_-_51149086708.jpg"
+    },
+    {
+      "author": "[archive.cyark.org CyArk]",
+      "credit": "[archive.cyark.org CyArk] · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Chavín de Huántar · The Circular Plaza at Chavín in 2005.",
+      "license": "CC BY-SA 3.0",
+      "place": "Chavín de Huántar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Chavin_circular_plaza_cyark.jpg/500px-Chavin_circular_plaza_cyark.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chavin_circular_plaza_cyark.jpg"
+    },
+    {
+      "author": "CyArk",
+      "credit": "CyArk · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Chavín de Huántar · The Lanzón Stela at Chavín, still image from a video of a photo-textured point cloud using laser scan data collected by nonprofit CyArk .",
+      "license": "CC BY-SA 3.0",
+      "place": "Chavín de Huántar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Chavin_lanzon_stela_cyark.jpg/500px-Chavin_lanzon_stela_cyark.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chavin_lanzon_stela_cyark.jpg"
+    },
+    {
+      "author": "Original uploader was Ghirlandajo at en.wikipedia",
+      "credit": "Original uploader was Ghirlandajo at en.wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Chavín de Huántar · Detail of the stone engraving known as the Raimondi Stela, probably from the site of Chavín de Huántar.",
+      "license": "Public domain",
+      "place": "Chavín de Huántar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Estela.jpg/500px-Estela.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Estela.jpg"
+    },
+    {
+      "author": "Martin St-Amant ( S23678 )",
+      "credit": "Martin St-Amant ( S23678 ) · CC BY 3.0",
+      "kind": "Images",
+      "label": "Chavín de Huántar · El Castillo, part of the Chavín de Huántar ruins",
+      "license": "CC BY 3.0",
+      "place": "Chavín de Huántar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Chavin_-_Ao%C3%BBt_2007.jpg/500px-Chavin_-_Ao%C3%BBt_2007.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chavin_-_Ao%C3%BBt_2007.jpg"
+    },
+    {
+      "author": "Apollo⠀",
+      "credit": "Apollo⠀ · CC BY 2.0",
+      "kind": "Images",
+      "label": "Chavín de Huántar · Aerial view of the archaeological site",
+      "license": "CC BY 2.0",
+      "place": "Chavín de Huántar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Chav%C3%ADn_de_Hu%C3%A1ntar_-_51148191837.jpg/500px-Chav%C3%ADn_de_Hu%C3%A1ntar_-_51148191837.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chav%C3%ADn_de_Hu%C3%A1ntar_-_51148191837.jpg"
+    }
+  ],
   "site": "Chavín de Huántar"
 }

@@ -111,5 +111,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "BlackNose",
+      "credit": "BlackNose · CC BY 3.0",
+      "kind": "Images",
+      "label": "Las Haldas · Las Haldas.",
+      "license": "CC BY 3.0",
+      "place": "Las Haldas",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Las_Aldas_-_panoramio.jpg/500px-Las_Aldas_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Las_Aldas_-_panoramio.jpg"
+    }
+  ],
   "site": "Las Haldas"
 }

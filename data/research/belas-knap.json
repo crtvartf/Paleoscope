@@ -139,5 +139,67 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "QuagSwag",
+      "credit": "QuagSwag · Public domain",
+      "kind": "Images",
+      "label": "Belas Knap · Belas-knap",
+      "license": "Public domain",
+      "place": "Belas Knap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Belas-knap.jpg/500px-Belas-knap.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Belas-knap.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Belas Knap · Chamber C at Belas Knap",
+      "license": "CC BY-SA 4.0",
+      "place": "Belas Knap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Chamber_C_at_Belas_Knap.jpg/500px-Chamber_C_at_Belas_Knap.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chamber_C_at_Belas_Knap.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Belas Knap · Interior of Chamber C at Belas Knap",
+      "license": "CC BY-SA 4.0",
+      "place": "Belas Knap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Interior_of_Chamber_C_at_Belas_Knap.jpg/500px-Interior_of_Chamber_C_at_Belas_Knap.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Chamber_C_at_Belas_Knap.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Belas Knap · Entrance to Chamber D at Belas Knap",
+      "license": "CC BY-SA 4.0",
+      "place": "Belas Knap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Entrance_to_Chamber_D_at_Belas_Knap.jpg/500px-Entrance_to_Chamber_D_at_Belas_Knap.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_Chamber_D_at_Belas_Knap.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Belas Knap · Interior of Chamber B at Belas Knap",
+      "license": "CC BY-SA 4.0",
+      "place": "Belas Knap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Interior_of_Chamber_B_at_Belas_Knap.jpg/500px-Interior_of_Chamber_B_at_Belas_Knap.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_Chamber_B_at_Belas_Knap.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Belas Knap · False Entrance at Belas Knap",
+      "license": "CC BY-SA 4.0",
+      "place": "Belas Knap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/False_Entrance_at_Belas_Knap.jpg/500px-False_Entrance_at_Belas_Knap.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:False_Entrance_at_Belas_Knap.jpg"
+    }
+  ],
   "site": "Belas Knap"
 }

@@ -94,5 +94,87 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "PsamatheM",
+      "credit": "PsamatheM · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Preah Vihear · 03 Prasat Preah Vihear-nX-",
+      "license": "CC BY-SA 4.0",
+      "place": "Preah Vihear",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/03_Prasat_Preah_Vihear-nX-06478.jpg/500px-03_Prasat_Preah_Vihear-nX-06478.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:03_Prasat_Preah_Vihear-nX-06478.jpg"
+    },
+    {
+      "author": "International Court of Justice",
+      "credit": "International Court of Justice · Public domain",
+      "kind": "Images",
+      "label": "Preah Vihear · Provisional demilitarized zone around the temple, as ruled by the ICJ in 2011.",
+      "license": "Public domain",
+      "place": "Preah Vihear",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Provisional_demilitarised_zone_-_icj_-_18_july_2011_-_001.jpg/500px-Provisional_demilitarised_zone_-_icj_-_18_july_2011_-_001.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Provisional_demilitarised_zone_-_icj_-_18_july_2011_-_001.jpg"
+    },
+    {
+      "author": "วารสารสมาคม",
+      "credit": "วารสารสมาคม · Public domain",
+      "kind": "Images",
+      "label": "Preah Vihear · Illustration of temple structures",
+      "license": "Public domain",
+      "place": "Preah Vihear",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/PreahVihear02.jpg/500px-PreahVihear02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:PreahVihear02.jpg"
+    },
+    {
+      "author": "วารสารสยามสมาคม",
+      "credit": "วารสารสยามสมาคม · Public domain",
+      "kind": "Images",
+      "label": "Preah Vihear · Drawing of temple structures",
+      "license": "Public domain",
+      "place": "Preah Vihear",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/PreahVihear01.jpg/500px-PreahVihear01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:PreahVihear01.jpg"
+    },
+    {
+      "author": "Clemens Schmillen",
+      "credit": "Clemens Schmillen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Preah Vihear · Prasat Preah Vihear",
+      "license": "CC BY-SA 4.0",
+      "place": "Preah Vihear",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Prasat_Preah_Vihear1.jpg/500px-Prasat_Preah_Vihear1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Prasat_Preah_Vihear1.jpg"
+    },
+    {
+      "author": "Clemens Schmillen",
+      "credit": "Clemens Schmillen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Preah Vihear · Prasat Preah Vihear",
+      "license": "CC BY-SA 4.0",
+      "place": "Preah Vihear",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Prasat_Preah_Vihear2.jpg/500px-Prasat_Preah_Vihear2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Prasat_Preah_Vihear2.jpg"
+    },
+    {
+      "author": "Tetsuya Kitahata",
+      "credit": "Tetsuya Kitahata · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Preah Vihear · Preah Vihear Temple Cambodia",
+      "license": "CC BY-SA 4.0",
+      "place": "Preah Vihear",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Preah_Vihear_Temple_Cambodia_001.jpg/500px-Preah_Vihear_Temple_Cambodia_001.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Preah_Vihear_Temple_Cambodia_001.jpg"
+    },
+    {
+      "author": "CHAMRAT CHAROENKHET",
+      "credit": "CHAMRAT CHAROENKHET · CC BY 3.0",
+      "kind": "Images",
+      "label": "Preah Vihear · Temple of Preah Vihear - interior",
+      "license": "CC BY 3.0",
+      "place": "Preah Vihear",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Temple_of_Preah_Vihear_-_interior.jpg/500px-Temple_of_Preah_Vihear_-_interior.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Preah_Vihear_-_interior.jpg"
+    }
+  ],
   "site": "Preah Vihear"
 }

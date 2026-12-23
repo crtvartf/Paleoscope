@@ -62,5 +62,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Mccunicano",
+      "credit": "Mccunicano · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ōdai Yamamoto I Site · Odai Yamamoto I site (under construction)",
+      "license": "CC BY-SA 4.0",
+      "place": "Ōdai Yamamoto I Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Odai_Yamamoto_I_site_%28under_construction%29.jpg/500px-Odai_Yamamoto_I_site_%28under_construction%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Odai_Yamamoto_I_site_%28under_construction%29.jpg"
+    },
+    {
+      "author": "らんで at Japanese Wikipedia",
+      "credit": "らんで at Japanese Wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Ōdai Yamamoto I Site · Fragments of earthenware discovered at Ōdai Yamamoto I",
+      "license": "Public domain",
+      "place": "Ōdai Yamamoto I Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/%E5%A4%AA%E5%B9%B3%E5%B1%B1%E6%9C%ACI_%E5%9C%9F%E5%99%A8%E7%A0%B4%E7%89%87.jpg/500px-%E5%A4%AA%E5%B9%B3%E5%B1%B1%E6%9C%ACI_%E5%9C%9F%E5%99%A8%E7%A0%B4%E7%89%87.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E5%B9%B3%E5%B1%B1%E6%9C%ACI_%E5%9C%9F%E5%99%A8%E7%A0%B4%E7%89%87.jpg"
+    }
+  ],
   "site": "Ōdai Yamamoto I Site"
 }

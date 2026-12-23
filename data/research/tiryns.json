@@ -320,5 +320,47 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Nick Stenning",
+      "credit": "Nick Stenning · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Tiryns · Tiryns - Cyclopean masonry",
+      "license": "CC BY-SA 2.0",
+      "place": "Tiryns",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Tiryns_-_Cyclopean_masonry.jpg/500px-Tiryns_-_Cyclopean_masonry.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiryns_-_Cyclopean_masonry.jpg"
+    },
+    {
+      "author": "Napoleon Vier at Dutch Wikipedia",
+      "credit": "Napoleon Vier at Dutch Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tiryns · Plan of Tiryns excavations",
+      "license": "CC BY-SA 3.0",
+      "place": "Tiryns",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/BurchtTiryns2.JPG/500px-BurchtTiryns2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:BurchtTiryns2.JPG"
+    },
+    {
+      "author": "Alun Salt",
+      "credit": "Alun Salt · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Tiryns · Masonry tunnel",
+      "license": "CC BY-SA 2.0",
+      "place": "Tiryns",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Passageway_of_the_galleries_within_the_walls_of_Tiryns.jpg/500px-Passageway_of_the_galleries_within_the_walls_of_Tiryns.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Passageway_of_the_galleries_within_the_walls_of_Tiryns.jpg"
+    },
+    {
+      "author": "Tkoletsis",
+      "credit": "Tkoletsis · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tiryns · Fresco with a representation of a wild boar hunt. From the later Tiryns palace.",
+      "license": "CC BY-SA 3.0",
+      "place": "Tiryns",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Tiryns_fresco.JPG/500px-Tiryns_fresco.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiryns_fresco.JPG"
+    }
+  ],
   "site": "Tiryns"
 }

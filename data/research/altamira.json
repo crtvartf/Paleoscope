@@ -97,5 +97,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Museo de Altamira y D. Rodríguez",
+      "credit": "Museo de Altamira y D. Rodríguez · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Altamira · 9 Bisonte Magdaleniense polícromo",
+      "license": "CC BY-SA 3.0",
+      "place": "Altamira",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg/500px-9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:9_Bisonte_Magdaleniense_pol%C3%ADcromo.jpg"
+    },
+    {
+      "author": "User:MatthiasKabel",
+      "credit": "User:MatthiasKabel · CC BY 2.5",
+      "kind": "Images",
+      "label": "Altamira · Reproduction of the Cave of Altamira in the Deutsches Museum , Munich.",
+      "license": "CC BY 2.5",
+      "place": "Altamira",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Reproduction_cave_of_Altamira_01.jpg/500px-Reproduction_cave_of_Altamira_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Reproduction_cave_of_Altamira_01.jpg"
+    }
+  ],
   "site": "Altamira"
 }

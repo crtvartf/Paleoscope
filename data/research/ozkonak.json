@@ -131,5 +131,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Özkonak · Özkonak Underground City",
+      "license": "CC BY-SA 3.0",
+      "place": "Özkonak",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/%C3%96zkonak_Underground_City.jpg/500px-%C3%96zkonak_Underground_City.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%96zkonak_Underground_City.jpg"
+    },
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Özkonak · Entrance of the Özkonak Underground City",
+      "license": "CC BY-SA 3.0",
+      "place": "Özkonak",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Entrance_of_%C3%96zkonak_Underground_City.jpg/500px-Entrance_of_%C3%96zkonak_Underground_City.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_of_%C3%96zkonak_Underground_City.jpg"
+    }
+  ],
   "site": "Özkonak"
 }

@@ -129,5 +129,47 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Ingeborg Simon",
+      "credit": "Ingeborg Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kaman-Kalehöyük · Kaman-Kalehöyük",
+      "license": "CC BY-SA 3.0",
+      "place": "Kaman-Kalehöyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Kaman-Kaleh%C3%B6y%C3%BCk13.jpg/500px-Kaman-Kaleh%C3%B6y%C3%BCk13.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kaman-Kaleh%C3%B6y%C3%BCk13.jpg"
+    },
+    {
+      "author": "Enemyx",
+      "credit": "Enemyx · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kaman-Kalehöyük · Artifacts from the Kaman-Kalehöyük Museum",
+      "license": "CC BY-SA 3.0",
+      "place": "Kaman-Kalehöyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Kaman_kaleh%C3%B6y%C3%BCk_m%C3%BCze_eserleri.jpg/500px-Kaman_kaleh%C3%B6y%C3%BCk_m%C3%BCze_eserleri.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kaman_kaleh%C3%B6y%C3%BCk_m%C3%BCze_eserleri.jpg"
+    },
+    {
+      "author": "Ingeborg Simon",
+      "credit": "Ingeborg Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kaman-Kalehöyük · Artifacts from the site in the Kaman-Kalehöyük Archaeological Museum",
+      "license": "CC BY-SA 3.0",
+      "place": "Kaman-Kalehöyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Kaman-Kaleh%C3%B6y%C3%BCk05.jpg/500px-Kaman-Kaleh%C3%B6y%C3%BCk05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kaman-Kaleh%C3%B6y%C3%BCk05.jpg"
+    },
+    {
+      "author": "Raicem",
+      "credit": "Raicem · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kaman-Kalehöyük · Display at Kaman Kalehöyük Archeological Museum",
+      "license": "CC BY-SA 4.0",
+      "place": "Kaman-Kalehöyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Kaman_Kaleh%C3%B6y%C3%BCk_Archeological_Museum.jpg/500px-Kaman_Kaleh%C3%B6y%C3%BCk_Archeological_Museum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kaman_Kaleh%C3%B6y%C3%BCk_Archeological_Museum.jpg"
+    }
+  ],
   "site": "Kaman-Kalehöyük"
 }

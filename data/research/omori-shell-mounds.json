@@ -118,5 +118,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "DoWhile",
+      "credit": "DoWhile · Public domain",
+      "kind": "Images",
+      "label": "Ōmori Shell Mounds · Monument of Shell mounds of Omori",
+      "license": "Public domain",
+      "place": "Ōmori Shell Mounds",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Monument_of_Shell_mounds_of_Omori.jpg/500px-Monument_of_Shell_mounds_of_Omori.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Monument_of_Shell_mounds_of_Omori.jpg"
+    },
+    {
+      "author": "DoWhile",
+      "credit": "DoWhile · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ōmori Shell Mounds · Ōmori Shell Mounds Memorial in Ōta",
+      "license": "CC BY-SA 3.0",
+      "place": "Ōmori Shell Mounds",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Omori_kaikyo.jpg/500px-Omori_kaikyo.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Omori_kaikyo.jpg"
+    }
+  ],
   "site": "Ōmori Shell Mounds"
 }

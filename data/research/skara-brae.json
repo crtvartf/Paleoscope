@@ -213,5 +213,67 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Bewahrerderwerte",
+      "credit": "Bewahrerderwerte · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Skara Brae · 2018 07 12 Schottland",
+      "license": "CC BY-SA 4.0",
+      "place": "Skara Brae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/2018_07_12_Schottland_%2894%29.jpg/500px-2018_07_12_Schottland_%2894%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2018_07_12_Schottland_%2894%29.jpg"
+    },
+    {
+      "author": "Wknight94",
+      "credit": "Wknight94 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Skara Brae · Evidence of home furnishings",
+      "license": "CC BY-SA 3.0",
+      "place": "Skara Brae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Skara_Brae_house_1_5.jpg/500px-Skara_Brae_house_1_5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Skara_Brae_house_1_5.jpg"
+    },
+    {
+      "author": "Wknight94",
+      "credit": "Wknight94 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Skara Brae · View over the settlement, showing covering to house No. 7 and proximity to modern shore line. The glass roof has now been replaced by a turf one, as t",
+      "license": "CC BY-SA 3.0",
+      "place": "Skara Brae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Skara_Brae_house_7.jpg/500px-Skara_Brae_house_7.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Skara_Brae_house_7.jpg"
+    },
+    {
+      "author": "Fantoman400",
+      "credit": "Fantoman400 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Skara Brae · Symbols found at Skara Brae and other Neolithic sites",
+      "license": "CC BY-SA 3.0",
+      "place": "Skara Brae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Skara_Brae_symbols1.jpg/500px-Skara_Brae_symbols1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Skara_Brae_symbols1.jpg"
+    },
+    {
+      "author": "Melissa Highton",
+      "credit": "Melissa Highton · CC0",
+      "kind": "Images",
+      "label": "Skara Brae · Skara Brae in the sunshine",
+      "license": "CC0",
+      "place": "Skara Brae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Skarabrae5.jpg/500px-Skarabrae5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Skarabrae5.jpg"
+    },
+    {
+      "author": "V. Gordon Childe",
+      "credit": "V. Gordon Childe · Public domain",
+      "kind": "Images",
+      "label": "Skara Brae · Site plan",
+      "license": "Public domain",
+      "place": "Skara Brae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Skara_Brae_ground_plan_1950.jpg/500px-Skara_Brae_ground_plan_1950.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Skara_Brae_ground_plan_1950.jpg"
+    }
+  ],
   "site": "Skara Brae"
 }

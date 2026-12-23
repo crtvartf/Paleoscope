@@ -147,5 +147,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Pitxiquin",
+      "credit": "Pitxiquin · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kotosh · Templo Blanco de Kotosh amb l'edifici del Templo de las Manos darrera",
+      "license": "CC BY-SA 4.0",
+      "place": "Kotosh",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Templo_Blanco_de_Kotosh_amb_l%27edifici_del_Templo_de_las_Manos_darrera06.jpg/500px-Templo_Blanco_de_Kotosh_amb_l%27edifici_del_Templo_de_las_Manos_darrera06.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Templo_Blanco_de_Kotosh_amb_l%27edifici_del_Templo_de_las_Manos_darrera06.jpg"
+    },
+    {
+      "author": "Simon chara",
+      "credit": "Simon chara · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kotosh · Terracota \"Crossed arms\" from Kotosh, 1800 BC",
+      "license": "CC BY-SA 4.0",
+      "place": "Kotosh",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Manos_cruzadas_Cotosh.JPG/500px-Manos_cruzadas_Cotosh.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Manos_cruzadas_Cotosh.JPG"
+    }
+  ],
   "site": "Kotosh"
 }

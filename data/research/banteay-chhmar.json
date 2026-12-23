@@ -138,5 +138,47 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Andrew Marino - User: (WT-shared) Andrewjmarino at wts wikivoyage",
+      "credit": "Andrew Marino - User: (WT-shared) Andrewjmarino at wts wikivoyage · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Banteay Chhmar · Banteay Chhmar Temple Entrance",
+      "license": "CC BY-SA 3.0",
+      "place": "Banteay Chhmar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Banteay_Chhmar_Temple_Entrance.JPG/500px-Banteay_Chhmar_Temple_Entrance.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Banteay_Chhmar_Temple_Entrance.JPG"
+    },
+    {
+      "author": "Antoinette von Moos",
+      "credit": "Antoinette von Moos · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Banteay Chhmar · Relief of Lokeśvara at Banteay Chhmar",
+      "license": "CC BY-SA 3.0",
+      "place": "Banteay Chhmar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Banteay_Chhmar._Lokeshvara_mit_32_Armen_IMG_0679.JPG/500px-Banteay_Chhmar._Lokeshvara_mit_32_Armen_IMG_0679.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Banteay_Chhmar._Lokeshvara_mit_32_Armen_IMG_0679.JPG"
+    },
+    {
+      "author": "Antoinette von Moos",
+      "credit": "Antoinette von Moos · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Banteay Chhmar · A temple and moat at Banteay Chhmar",
+      "license": "CC BY-SA 3.0",
+      "place": "Banteay Chhmar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Banteay_Chhmar._Satellitentempel_Ta_Prohm_IMG_0745.JPG/500px-Banteay_Chhmar._Satellitentempel_Ta_Prohm_IMG_0745.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Banteay_Chhmar._Satellitentempel_Ta_Prohm_IMG_0745.JPG"
+    },
+    {
+      "author": "Andrew Marino - User: (WT-shared) Andrewjmarino at wts wikivoyage",
+      "credit": "Andrew Marino - User: (WT-shared) Andrewjmarino at wts wikivoyage · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Banteay Chhmar · Tour of the Banteay Chhmar temple complex",
+      "license": "CC BY-SA 3.0",
+      "place": "Banteay Chhmar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Banteay_Chhmar_Temple_Tour.JPG/500px-Banteay_Chhmar_Temple_Tour.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Banteay_Chhmar_Temple_Tour.JPG"
+    }
+  ],
   "site": "Banteay Chhmar"
 }

@@ -115,5 +115,17 @@
       "young": 2400
     }
   ],
+  "images": [
+    {
+      "author": "Wakkubox",
+      "credit": "Wakkubox · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Korekawa Site · Korekawajomonkan",
+      "license": "CC BY-SA 3.0",
+      "place": "Korekawa Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Korekawajomonkan.jpg/500px-Korekawajomonkan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Korekawajomonkan.jpg"
+    }
+  ],
   "site": "Korekawa Site"
 }

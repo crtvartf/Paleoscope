@@ -59,5 +59,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Nedim Ardoğa",
+      "credit": "Nedim Ardoğa · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Yumuktepe · Yümüktepe, Mersin",
+      "license": "CC BY-SA 3.0",
+      "place": "Yumuktepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Y%C3%BCm%C3%BCktepe%2C_Mersin.JPG/500px-Y%C3%BCm%C3%BCktepe%2C_Mersin.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Y%C3%BCm%C3%BCktepe%2C_Mersin.JPG"
+    }
+  ],
   "site": "Yumuktepe"
 }

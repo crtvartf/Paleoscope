@@ -77,5 +77,87 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "LinguisticDemographer at en.wikipedia",
+      "credit": "LinguisticDemographer at en.wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Pentre Ifan · DMPentreIfanSide",
+      "license": "Public domain",
+      "place": "Pentre Ifan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/DMPentreIfanSide.JPG/500px-DMPentreIfanSide.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:DMPentreIfanSide.JPG"
+    },
+    {
+      "author": "LinguisticDemographer at English Wikipedia",
+      "credit": "LinguisticDemographer at English Wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Pentre Ifan · A possible reconstruction under the traditional theory as to its use",
+      "license": "Public domain",
+      "place": "Pentre Ifan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/PentreIfanRecon.jpg/500px-PentreIfanRecon.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:PentreIfanRecon.jpg"
+    },
+    {
+      "author": "Thomas, John",
+      "credit": "Thomas, John · Public domain",
+      "kind": "Images",
+      "label": "Pentre Ifan · Pentre Ifan, c. 1885",
+      "license": "Public domain",
+      "place": "Pentre Ifan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Cromlech_Pentre_Ifan_NLW3362293.jpg/500px-Cromlech_Pentre_Ifan_NLW3362293.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cromlech_Pentre_Ifan_NLW3362293.jpg"
+    },
+    {
+      "author": "LinguisticDemographer at English Wikipedia",
+      "credit": "LinguisticDemographer at English Wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Pentre Ifan · Portal view, 2006",
+      "license": "Public domain",
+      "place": "Pentre Ifan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/DMPentreIfanFront.JPG/500px-DMPentreIfanFront.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:DMPentreIfanFront.JPG"
+    },
+    {
+      "author": "Helge Klaus Rieder",
+      "credit": "Helge Klaus Rieder · CC0",
+      "kind": "Images",
+      "label": "Pentre Ifan · PentreIfanH1a",
+      "license": "CC0",
+      "place": "Pentre Ifan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/PentreIfanH1a.jpg/500px-PentreIfanH1a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:PentreIfanH1a.jpg"
+    },
+    {
+      "author": "Helge Klaus Rieder",
+      "credit": "Helge Klaus Rieder · CC0",
+      "kind": "Images",
+      "label": "Pentre Ifan · PentreIfanH2a",
+      "license": "CC0",
+      "place": "Pentre Ifan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/PentreIfanH2a.jpg/500px-PentreIfanH2a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:PentreIfanH2a.jpg"
+    },
+    {
+      "author": "Helge Klaus Rieder",
+      "credit": "Helge Klaus Rieder · CC0",
+      "kind": "Images",
+      "label": "Pentre Ifan · PentreIfanH3a",
+      "license": "CC0",
+      "place": "Pentre Ifan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/PentreIfanH3a.jpg/500px-PentreIfanH3a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:PentreIfanH3a.jpg"
+    },
+    {
+      "author": "Helge Klaus Rieder",
+      "credit": "Helge Klaus Rieder · CC0",
+      "kind": "Images",
+      "label": "Pentre Ifan · PentreIfanH4a",
+      "license": "CC0",
+      "place": "Pentre Ifan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/PentreIfanH4a.jpg/500px-PentreIfanH4a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:PentreIfanH4a.jpg"
+    }
+  ],
   "site": "Pentre Ifan"
 }

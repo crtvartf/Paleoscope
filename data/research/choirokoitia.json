@@ -97,5 +97,97 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Ophelia2",
+      "credit": "Ophelia2 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choirokoitia · Khirokitia",
+      "license": "CC BY-SA 3.0",
+      "place": "Choirokoitia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Khirokitia3.jpg/500px-Khirokitia3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Khirokitia3.jpg"
+    },
+    {
+      "author": "Ansgar Bovet",
+      "credit": "Ansgar Bovet · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choirokoitia · Chirokitia",
+      "license": "CC BY-SA 3.0",
+      "place": "Choirokoitia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Chirokitia_1.JPG/500px-Chirokitia_1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Chirokitia_1.JPG"
+    },
+    {
+      "author": "Ophelia2",
+      "credit": "Ophelia2 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choirokoitia · Khirokitia",
+      "license": "CC BY-SA 3.0",
+      "place": "Choirokoitia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Khirokitia4.jpg/500px-Khirokitia4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Khirokitia4.jpg"
+    },
+    {
+      "author": "Ansgar Bovet",
+      "credit": "Ansgar Bovet · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choirokoitia · Chirokitia",
+      "license": "CC BY-SA 3.0",
+      "place": "Choirokoitia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Chirokitia_2.JPG/500px-Chirokitia_2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Chirokitia_2.JPG"
+    },
+    {
+      "author": "Ophelia2",
+      "credit": "Ophelia2 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choirokoitia · Khirokitia",
+      "license": "CC BY-SA 3.0",
+      "place": "Choirokoitia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Khirokitia2.jpg/500px-Khirokitia2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Khirokitia2.jpg"
+    },
+    {
+      "author": "Ophelia2",
+      "credit": "Ophelia2 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choirokoitia · Khirokitia",
+      "license": "CC BY-SA 3.0",
+      "place": "Choirokoitia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Khirokitia1.jpg/500px-Khirokitia1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Khirokitia1.jpg"
+    },
+    {
+      "author": "Kritzolina",
+      "credit": "Kritzolina · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choirokoitia · Zypern 11 2013 Choirokoitia, insides of reconstructed huts",
+      "license": "CC BY-SA 3.0",
+      "place": "Choirokoitia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Zypern_11_2013_Choirokoitia%2C_insides_of_reconstructed_huts_03.JPG/500px-Zypern_11_2013_Choirokoitia%2C_insides_of_reconstructed_huts_03.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Zypern_11_2013_Choirokoitia%2C_insides_of_reconstructed_huts_03.JPG"
+    },
+    {
+      "author": "Kritzolina",
+      "credit": "Kritzolina · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choirokoitia · Zypern 11 2013 Choirokoitia, insides of reconstructed huts",
+      "license": "CC BY-SA 3.0",
+      "place": "Choirokoitia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Zypern_11_2013_Choirokoitia%2C_insides_of_reconstructed_huts_02.JPG/500px-Zypern_11_2013_Choirokoitia%2C_insides_of_reconstructed_huts_02.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Zypern_11_2013_Choirokoitia%2C_insides_of_reconstructed_huts_02.JPG"
+    },
+    {
+      "author": "Anatoliy Smaga",
+      "credit": "Anatoliy Smaga · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Choirokoitia · Khirokitia",
+      "license": "CC BY-SA 4.0",
+      "place": "Choirokoitia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Khirokitia_3.JPG/500px-Khirokitia_3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Khirokitia_3.JPG"
+    }
+  ],
   "site": "Choirokoitia"
 }

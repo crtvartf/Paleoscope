@@ -231,5 +231,217 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Draceane",
+      "credit": "Draceane · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Machu Picchu, 2023",
+      "license": "CC BY-SA 4.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/500px-Machu_Picchu%2C_2023_%28012%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_2023_%28012%29.jpg"
+    },
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Ancient houses of the lower town ( Hurin ) within the urban sector",
+      "license": "CC BY-SA 4.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG/500px-Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu%2C_Per%C3%BA%2C_2015-07-30%2C_DD_47.JPG"
+    },
+    {
+      "author": "F Delventhal",
+      "credit": "F Delventhal · CC BY 2.0",
+      "kind": "Images",
+      "label": "Machu Picchu · The andenes (terraces) were mostly used for slope stabilization and corn cultivation.",
+      "license": "CC BY 2.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Andenes_at_Machu_Picchu_%28cropped%29.jpg/500px-Andenes_at_Machu_Picchu_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Andenes_at_Machu_Picchu_%28cropped%29.jpg"
+    },
+    {
+      "author": "Hiram Bingham III",
+      "credit": "Hiram Bingham III · Public domain",
+      "kind": "Images",
+      "label": "Machu Picchu · A 1912 panoramic photograph of Machu Picchu and the Urubamba Canyon, taken during early Western exploration of the site.",
+      "license": "Public domain",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Machu_Picchu_and_the_Urubamba_Canyon.jpg/500px-Machu_Picchu_and_the_Urubamba_Canyon.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu_and_the_Urubamba_Canyon.jpg"
+    },
+    {
+      "author": "Hiram Bingham III",
+      "credit": "Hiram Bingham III · Public domain",
+      "kind": "Images",
+      "label": "Machu Picchu · Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu enhanced",
+      "license": "Public domain",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu_enhanced.jpg/500px-Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu_enhanced.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu_enhanced.jpg"
+    },
+    {
+      "author": "Hiram Bingham III",
+      "credit": "Hiram Bingham III · Public domain",
+      "kind": "Images",
+      "label": "Machu Picchu · Agustín Lizárraga signature on Temple of Three Windows of Machu Picchu enhanced (cropped)",
+      "license": "Public domain",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu_enhanced_%28cropped%29.jpg/500px-Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu_enhanced_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Agust%C3%ADn_Liz%C3%A1rraga_signature_on_Temple_of_Three_Windows_of_Machu_Picchu_enhanced_%28cropped%29.jpg"
+    },
+    {
+      "author": "H. L. Tucker",
+      "credit": "H. L. Tucker · Public domain",
+      "kind": "Images",
+      "label": "Machu Picchu · Partial view of Machu Picchu on 24 July 1911, with much of the site covered by dense vegetation.",
+      "license": "Public domain",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Partial_view_of_Machu_Picchu_in_1911.jpg/500px-Partial_view_of_Machu_Picchu_in_1911.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Partial_view_of_Machu_Picchu_in_1911.jpg"
+    },
+    {
+      "author": "Hiram Bingham III",
+      "credit": "Hiram Bingham III · Public domain",
+      "kind": "Images",
+      "label": "Machu Picchu · The Sacred Plaza, the Main Temple, and the Temple of the Three Windows after the 1912 clearing work. Above these structures is the Sacred Hill, which",
+      "license": "Public domain",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/An_Architectural_Triumph_Machu_Picchu.jpg/500px-An_Architectural_Triumph_Machu_Picchu.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:An_Architectural_Triumph_Machu_Picchu.jpg"
+    },
+    {
+      "author": "Ministerio de Relaciones Exteriores from Perú",
+      "credit": "Ministerio de Relaciones Exteriores from Perú · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Aryballos and bowls part of the first batch of thousands of Machu Picchu artifacts returned by Yale University in 2011.",
+      "license": "CC BY-SA 2.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/LA_EXPOSICI%C3%93N_%E2%80%9CMACHU_PICCHU_100_A%C3%91OS_DESPU%C3%89S-_EL_REENCUENTRO%E2%80%9D_EXHIBE_AR%C3%8DBALOS_Y_CUENCOS_DEVUELTOS_AL_PER%C3%9A_POR_LA_UNIVERSIDAD_DE_YALE_%285592558910%29.jpg/500px-LA_EXPOSICI%C3%93N_%E2%80%9CMACHU_PICCHU_100_A%C3%91OS_DESPU%C3%89S-_EL_REENCUENTRO%E2%80%9D_EXHIBE_AR%C3%8DBALOS_Y_CUENCOS_DEVUELTOS_AL_PER%C3%9A_POR_LA_UNIVERSIDAD_DE_YALE_%285592558910%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:LA_EXPOSICI%C3%93N_%E2%80%9CMACHU_PICCHU_100_A%C3%91OS_DESPU%C3%89S-_EL_REENCUENTRO%E2%80%9D_EXHIBE_AR%C3%8DBALOS_Y_CUENCOS_DEVUELTOS_AL_PER%C3%9A_POR_LA_UNIVERSIDAD_DE_YALE_%285592558910%29.jpg"
+    },
+    {
+      "author": "Jon Gudorf Photography",
+      "credit": "Jon Gudorf Photography · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Lagidium peruanum , one of the 70 species of mammals found in the city",
+      "license": "CC BY-SA 2.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Pair_of_wild_chinchilla_at_Maccu_Piccu_Peru.jpg/500px-Pair_of_wild_chinchilla_at_Maccu_Piccu_Peru.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pair_of_wild_chinchilla_at_Maccu_Piccu_Peru.jpg"
+    },
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Main square of Aguas Calientes , the modern town established near Machu Picchu in the 20th century.",
+      "license": "CC BY-SA 4.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Aguas_Calientes%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-30%2C_DD_68.JPG/500px-Aguas_Calientes%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-30%2C_DD_68.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Aguas_Calientes%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-30%2C_DD_68.JPG"
+    },
+    {
+      "author": "F Delventhal",
+      "credit": "F Delventhal · CC BY 2.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Tourists entering Machu Picchu, which received over 1.5 million visitors in 2025 (about 4,100 per day), a fourfold increase since 2000.",
+      "license": "CC BY 2.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Machu_Picchu_Gate.jpg/500px-Machu_Picchu_Gate.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu_Gate.jpg"
+    },
+    {
+      "author": "McKay Savage from London, UK",
+      "credit": "McKay Savage from London, UK · CC BY 2.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Machu Picchu from Machu Picchu Mountain, showing the site surrounded on three sides by the Urubamba River .",
+      "license": "CC BY 2.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Peru_-_Machu_Picchu_038_-_lush%2C_rugged_valley_%287367125008%29.jpg/500px-Peru_-_Machu_Picchu_038_-_lush%2C_rugged_valley_%287367125008%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Peru_-_Machu_Picchu_038_-_lush%2C_rugged_valley_%287367125008%29.jpg"
+    },
+    {
+      "author": "Martin St-Amant ( S23678 )",
+      "credit": "Martin St-Amant ( S23678 ) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Machu Picchu as seen from Huayna Picchu",
+      "license": "CC BY-SA 3.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/99_-_Machu_Picchu_-_Juin_2009.edit3.jpg/500px-99_-_Machu_Picchu_-_Juin_2009.edit3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:99_-_Machu_Picchu_-_Juin_2009.edit3.jpg"
+    },
+    {
+      "author": "bobistraveling",
+      "credit": "bobistraveling · CC BY 2.0",
+      "kind": "Images",
+      "label": "Machu Picchu · The Intihuatana stone aligns with solar events and sacred mountains; its function as a solar calendar remains debated.",
+      "license": "CC BY 2.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/143_Intiwatana_Machu_Picchu_Peru_2406_%2814977268637%29.jpg/500px-143_Intiwatana_Machu_Picchu_Peru_2406_%2814977268637%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:143_Intiwatana_Machu_Picchu_Peru_2406_%2814977268637%29.jpg"
+    },
+    {
+      "author": "Martin St-Amant ( S23678 )",
+      "credit": "Martin St-Amant ( S23678 ) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Rock-carved \"mortars\" in the Room of the Mortars. Once proposed as water mirrors for astronomical use, studies from 2022 have cast doubt on any calend",
+      "license": "CC BY-SA 3.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/90_-_Machu_Picchu_-_Juin_2009_%28cropped%29.jpg/500px-90_-_Machu_Picchu_-_Juin_2009_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:90_-_Machu_Picchu_-_Juin_2009_%28cropped%29.jpg"
+    },
+    {
+      "author": "WMrapids",
+      "credit": "WMrapids · CC0",
+      "kind": "Images",
+      "label": "Machu Picchu · Interior of the Temple of the Three Windows, originally roofed and featuring the largest windows at Machu Picchu.",
+      "license": "CC0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Room_of_the_Three_Windows_-_Machu_Picchu.jpg/500px-Room_of_the_Three_Windows_-_Machu_Picchu.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Room_of_the_Three_Windows_-_Machu_Picchu.jpg"
+    },
+    {
+      "author": "you f- XtoF",
+      "credit": "you f- XtoF · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Residential section with closely joined stones typical of Inca dry masonry",
+      "license": "CC BY-SA 3.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/MachuPicchu_Residential_%28pixinn.net%29.jpg/500px-MachuPicchu_Residential_%28pixinn.net%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MachuPicchu_Residential_%28pixinn.net%29.jpg"
+    },
+    {
+      "author": "Dennis G. Jarvis",
+      "credit": "Dennis G. Jarvis · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Inca quarry at Machu Picchu, where large irregular granite blocks from a natural granitic chaos were used as building stone.",
+      "license": "CC BY-SA 2.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Peru-190_%282217899833%29.jpg/500px-Peru-190_%282217899833%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Peru-190_%282217899833%29.jpg"
+    },
+    {
+      "author": "bobistraveling",
+      "credit": "bobistraveling · CC BY 2.0",
+      "kind": "Images",
+      "label": "Machu Picchu · Machu Picchu as seen from the Inca Trail , one of the site's three principal access routes",
+      "license": "CC BY 2.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_%2814977553069%29.jpg/500px-218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_%2814977553069%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:218_View_from_Inca_Trail_to_Sun_Gate_Machu_Picchu_Peru_2486_%2814977553069%29.jpg"
+    },
+    {
+      "author": "Jorge Láscar from Australia",
+      "credit": "Jorge Láscar from Australia · CC BY 2.0",
+      "kind": "Images",
+      "label": "Machu Picchu · One of the first pictures of Machu Picchu, taken by Hiram Bingham III in 1912 after major clearing and before reconstruction work began",
+      "license": "CC BY 2.0",
+      "place": "Machu Picchu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Lascar_Avenue_of_the_Dead_and_the_Pyramid_of_the_Sun_in_the_background_%284566574277%29.jpg/500px-Lascar_Avenue_of_the_Dead_and_the_Pyramid_of_the_Sun_in_the_background_%284566574277%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lascar_Avenue_of_the_Dead_and_the_Pyramid_of_the_Sun_in_the_background_%284566574277%29.jpg"
+    }
+  ],
   "site": "Machu Picchu"
 }

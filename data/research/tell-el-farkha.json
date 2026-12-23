@@ -153,5 +153,47 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Anonymous 4th millenium BCE scibe",
+      "credit": "Anonymous 4th millenium BCE scibe · Public domain",
+      "kind": "Images",
+      "label": "Tell el-Farkha · Name of King Iry-Hor , Dynasty 0 , Eastern Kom, Tell el-Farkha.",
+      "license": "Public domain",
+      "place": "Tell el-Farkha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Name_of_King_Iry-Hor%2C_Dynasty_0%2C_Eastern_Kom%2C_Tell_el-Farkha.jpg/500px-Name_of_King_Iry-Hor%2C_Dynasty_0%2C_Eastern_Kom%2C_Tell_el-Farkha.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Name_of_King_Iry-Hor%2C_Dynasty_0%2C_Eastern_Kom%2C_Tell_el-Farkha.jpg"
+    },
+    {
+      "author": "Heidi Kontkanen",
+      "credit": "Heidi Kontkanen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tell el-Farkha · Falcon-headed feline predator or \" griffin \". Late Predynastic period, end of Dynasty 0 , Western Kom, Tell el-Farkha.",
+      "license": "CC BY-SA 4.0",
+      "place": "Tell el-Farkha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Falcon-headed_feline_predator%2C_and_statuettes_from_Tell_el-Farkha._Late_Predynastic_period_%28Naqada_IIIB%2C_c._3200%E2%80%933000_BCE%29._Egyptian_Museum_%28Cairo%29._Cropped.jpg/500px-Falcon-headed_feline_predator%2C_and_statuettes_from_Tell_el-Farkha._Late_Predynastic_period_%28Naqada_IIIB%2C_c._3200%E2%80%933000_BCE%29._Egyptian_Museum_%28Cairo%29._Cropped.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Falcon-headed_feline_predator%2C_and_statuettes_from_Tell_el-Farkha._Late_Predynastic_period_%28Naqada_IIIB%2C_c._3200%E2%80%933000_BCE%29._Egyptian_Museum_%28Cairo%29._Cropped.jpg"
+    },
+    {
+      "author": "Ovedc",
+      "credit": "Ovedc · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tell el-Farkha · Tell el-Farkha golden figurine (60cm tall)",
+      "license": "CC BY-SA 4.0",
+      "place": "Tell el-Farkha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Tell_el-Farkha_golden_figurine_%2860cm_tall%29.jpg/500px-Tell_el-Farkha_golden_figurine_%2860cm_tall%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tell_el-Farkha_golden_figurine_%2860cm_tall%29.jpg"
+    },
+    {
+      "author": "Heidi Kontkanen",
+      "credit": "Heidi Kontkanen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tell el-Farkha · Male figurine from Tell el-Farkha. Late Predynastic period (Naqada IIIB, c. 3200–3000 BCE). Egyptian Museum (Cairo). 30cm height (cropped)",
+      "license": "CC BY-SA 4.0",
+      "place": "Tell el-Farkha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Male_figurine_from_Tell_el-Farkha._Late_Predynastic_period_%28Naqada_IIIB%2C_c._3200%E2%80%933000_BCE%29._Egyptian_Museum_%28Cairo%29._30cm_height_%28cropped%29.jpg/500px-Male_figurine_from_Tell_el-Farkha._Late_Predynastic_period_%28Naqada_IIIB%2C_c._3200%E2%80%933000_BCE%29._Egyptian_Museum_%28Cairo%29._30cm_height_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Male_figurine_from_Tell_el-Farkha._Late_Predynastic_period_%28Naqada_IIIB%2C_c._3200%E2%80%933000_BCE%29._Egyptian_Museum_%28Cairo%29._30cm_height_%28cropped%29.jpg"
+    }
+  ],
   "site": "Tell el-Farkha"
 }

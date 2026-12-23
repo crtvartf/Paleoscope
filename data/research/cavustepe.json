@@ -117,5 +117,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Martijn Munneke from Netherlands",
+      "credit": "Martijn Munneke from Netherlands · CC BY 2.0",
+      "kind": "Images",
+      "label": "Çavuştepe · Urartian fort in Çavuştepe",
+      "license": "CC BY 2.0",
+      "place": "Çavuştepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Urartian_fort_in_%C3%87avu%C5%9Ftepe.jpg/500px-Urartian_fort_in_%C3%87avu%C5%9Ftepe.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Urartian_fort_in_%C3%87avu%C5%9Ftepe.jpg"
+    },
+    {
+      "author": "Anadolu",
+      "credit": "Anadolu · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Çavuştepe · The site of Haykaberd.",
+      "license": "CC BY-SA 3.0",
+      "place": "Çavuştepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/%C3%87avu%C5%9Ftepe.jpg/500px-%C3%87avu%C5%9Ftepe.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%87avu%C5%9Ftepe.jpg"
+    },
+    {
+      "author": "Anadolu",
+      "credit": "Anadolu · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Çavuştepe · Part of Urartian Sardurihinilli.",
+      "license": "CC BY-SA 3.0",
+      "place": "Çavuştepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Taht_Odas%C4%B1_-_%C3%87avu%C5%9Ftepe.jpg/500px-Taht_Odas%C4%B1_-_%C3%87avu%C5%9Ftepe.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Taht_Odas%C4%B1_-_%C3%87avu%C5%9Ftepe.jpg"
+    }
+  ],
   "site": "Çavuştepe"
 }
