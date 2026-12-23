@@ -290,7 +290,7 @@ export function update(list,features,labels,active,open,group,placeCard){
   wrap.replaceChildren()
   for(const s of sites){
     const el=s.el=document.createElement('button')
-    el.className='pin'+(s.site?' landmark':'')+(s.form?' megalith':'')+(s.debated?' disputed':'')+(s.match?.label?' uncertain':'')+(s===active?' chosen':'')
+    el.className='pin'+(s.site?' landmark':'')+(s.form?' megalith':'')+(s.match?.label?' uncertain':'')+(s===active?' chosen':'')
     const label=document.createElement('span');label.textContent=s.name;el.append(label)
     if(s.tags.length){
       el.classList.add('engraved')

@@ -183,7 +183,7 @@ def database(path=DB,*,seed=True):
     db.executescript('''
         CREATE TABLE IF NOT EXISTS sites (
             name TEXT PRIMARY KEY, country TEXT, lat REAL, lon REAL, age INTEGER,
-            debated INTEGER, finds TEXT, summary TEXT, note TEXT, source TEXT
+            finds TEXT, summary TEXT, note TEXT, source TEXT
         );
         CREATE TABLE IF NOT EXISTS phases (
             site TEXT REFERENCES sites(name), subject TEXT, status TEXT,
@@ -269,8 +269,8 @@ def database(path=DB,*,seed=True):
                 if row['source'].isdecimal():
                     row['source'] = f"https://whc.unesco.org/en/list/{row['source']}/"
                 db.execute("""
-                    insert into sites(name,country,lat,lon,age,debated,finds,summary,note,source,scope,form)
-                    values(:name,:country,:lat,:lon,:age,:debated,:finds,:summary,:note,:source,:scope,:form)
+                    insert into sites(name,country,lat,lon,age,finds,summary,note,source,scope,form)
+                    values(:name,:country,:lat,:lon,:age,:finds,:summary,:note,:source,:scope,:form)
                     on conflict(name) do update set
                         scope=coalesce(sites.scope, excluded.scope),
                         form=coalesce(sites.form, excluded.form)
@@ -281,6 +281,8 @@ def database(path=DB,*,seed=True):
             rows = csv.reader(src, delimiter='|')
             next(rows)
             db.executemany('insert or ignore into phases values(?,?,?,?,?,?,?,?,?,?)', rows)
+        # Phases carry no verdict: an older database may still mark a phase as a disputed hypothesis.
+        db.execute("update phases set status='reference' where status='hypothesis'")
         for item in read_sources():
             if not db.execute('select 1 from sites where name=?',(item['site'],)).fetchone():
                 raise ValueError(f"Unknown video site {item['site']}")
@@ -295,6 +297,7 @@ def database(path=DB,*,seed=True):
 RETIRED=BASE/'data/retired.json'
 RETIRABLE=('finds','summary','note','form','scope')
 PHASE_FIELDS=('site','subject','evidence','status','young','old','basis','source','counter','response')
+RENAMED_TABLES=('phases','videos','research_sources','field_search','research_runs','library')
 
 
 def retire(db,path=None):
@@ -309,6 +312,14 @@ def retire(db,path=None):
     for row in data.get('phases',[]):
         db.execute('delete from phases where '+' and '.join(f'{f}=?' for f in PHASE_FIELDS),
                    tuple(row[f] for f in PHASE_FIELDS))
+    # A renamed site was already seeded under its new name: move what the old row gathered, then drop it.
+    # shortcut: local edits to the old row's text are not carried over; copy them if renames become common.
+    present={name for (name,) in db.execute("select name from sqlite_master where type='table'")}
+    for row in data.get('renamed',[]):
+        for table in present.intersection(RENAMED_TABLES):   # field_search exists only after a campaign
+            db.execute(f'update or ignore {table} set site=? where site=?',(row['new'],row['old']))
+            db.execute(f'delete from {table} where site=?',(row['old'],))
+        db.execute('delete from sites where name=?',(row['old'],))
 
 
 SAMPLE_SOURCE=core.SAMPLE_SOURCE
@@ -337,7 +348,7 @@ def index_library(db):
         add(site,'References',f'Wikidata · {qid} · Approximate location',
             f'https://www.wikidata.org/wiki/{qid}?oldid={revision}',f'{author} · {license}')
     for site,subject,status,url,response in db.execute('select site,subject,status,source,response from phases'):
-        add(site,'Chronology',subject,url,'Disputed proposal' if status=='hypothesis' else status.title())
+        add(site,'Chronology',subject,url,status.title())
         if response:
             add(site,'Chronology',subject+' · Further evidence',response)
     with (BASE/'data/media.psv').open(encoding='utf-8') as src:
@@ -424,7 +435,7 @@ def library_page(db,site,kind,query='',page=1):
 
 
 def catalogue(db):
-    result = db.execute('''select name,country,lat,lon,age,debated,finds,summary,note,source,scope,form
+    result = db.execute('''select name,country,lat,lon,age,finds,summary,note,source,scope,form
                            from sites order by name''')
     keys = [field[0] for field in result.description]
     sites = {row[0]: dict(zip(keys,row), rank=TRAITS.get(row[0],{}).get('rank'), phases=[],evidence=[]) for row in result}

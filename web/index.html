@@ -146,7 +146,7 @@
 <label>Country or area<input id="siteCountry" name="country" required maxlength="90"></label>
 <label>Age (BP)<input type="number" name="age" id="siteAge" min="1" max="10000000" placeholder="Unknown"></label>
 </div>
-<label>Feature<select id="siteFeature" name="feature"><option value="">Unclassified</option></select></label>
+<label>Feature<select id="siteFeature" class="glyphSelect" name="feature"><button><selectedcontent></selectedcontent></button><option value="">Unclassified</option></select></label>
 <label>Observation<textarea required name="summary" id="siteSummary" maxlength="1200" rows="2" placeholder="What can you identify here?"></textarea></label>
 <label>Source<input required type="url" name="source" id="siteUrl" maxlength="1600" placeholder="https://…"></label>
 <output role="alert"></output>
@@ -166,7 +166,7 @@
 <small>Feature evidence</small><h2 id="findTitle"></h2>
 <p id="recorded"></p>
 <form id="findForm">
-<label>Feature<select id="findType" required></select></label>
+<label>Feature<select id="findType" class="glyphSelect" required><button><selectedcontent></selectedcontent></button></select></label>
 <details id="chooseClaim"><summary>Link an existing claim</summary>
 <input type="search" id="claimLookup" placeholder="Search site claims and sources…" aria-label="Search site claims">
 <div id="claimMatches"></div></details>
@@ -238,7 +238,7 @@
 <div class="vtTools"><h3 id="shotTime"></h3><button type="button" id="cancelShot" aria-label="Cancel edit">×</button></div>
 <label>Site<select id="shotSite"></select></label>
 <label id="placeLabel">Monument<select id="shotPlace"></select></label>
-<label>Feature<select id="shotGlyph"></select></label>
+<label>Feature<select id="shotGlyph" class="glyphSelect"><button><selectedcontent></selectedcontent></button></select></label>
 <label>What’s visible<textarea id="shotVisible" maxlength="1200" rows="2" placeholder="Only what you can see"></textarea></label>
 <details id="quoteDetails"><summary>Transcript excerpt</summary><p id="shotQuote"></p>
 <button type="button" id="draftShot">Draft narration with AI</button><span id="draftStatus"></span></details>
@@ -298,7 +298,7 @@
 <small>PALEOSCOPE / FIELD GUIDE</small><h2>Reading the atlas</h2>
 <p>Choose Countries &amp; areas → Areas to explore across borders and research nearby sites. Doggerland includes a seabed survey. Click a country to focus it. Shift-click or use Countries to combine regions. Right-click the map or tap the globe × button to clear country selection. Fit selection brings the chosen areas back into view. Satellite imagery appears inside selected borders in country view.</p>
 <h3>Explore</h3><p>Open Features to search the glyph legend, combine filters and compare citations. Open Layers for satellite opacity, coastlines, glaciers and site labels. Glyph counts cover the full atlas. Numbered circles group sites. Small badges indicate matching features. Scroll or pinch to zoom.</p>
-<h3>Dating</h3><p>Hide younger sites uses the oldest end of an eligible phase and excludes undated leads. Disputed proposals and personal hypotheses can keep a site visible. The site date labels these matches. Reuse never extends construction dates. Select a date to inspect its evidence.</p>
+<h3>Dating</h3><p>Hide younger sites uses the oldest end of an eligible phase and excludes undated leads. Personal hypotheses can keep a site visible. The site date labels these matches. Reuse never extends construction dates. Select a date to inspect its evidence.</p>
 <h3>Radiocarbon</h3><p>Open the ¹⁴C glyph for samples from <a href="https://www.p3k14c.org/download/">Bird et al., p3k14c 2022.06</a>. Measurements are uncalibrated years before 1950. They date organic material and do not determine timeline visibility.</p>
 <h3>Glaciers</h3><p>Pale blue shows estimated land ice. The timeline interpolates between <a href="https://doi.org/10.1594/PANGAEA.905800" target="_blank" rel="noopener">PaleoMIST 1.0</a> reconstructions by Gowan et al. at 2,500-year intervals. The outlines show major ice sheets and omit many mountain glaciers. They do not show seasonal snow or sea ice. Turn Glaciers off to see the terrain underneath. Adapted under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h3>Past coastlines</h3><p>Scrub the timeline to preview the coastline. The curve interpolates annual ages between rounded thousand-year estimates and treats the last 5,000 years as near modern. Teal shows seabed above the selected global sea level. Land areas retain modern borders. Dashes trace the estimated shoreline. The model uses <a href="https://www.ngdc.noaa.gov/mgg/global/relief/">NOAA ETOPO1</a> at 1 arc minute (about 1.85 km north to south) with a 4 arc-minute overview and the <a href="https://doi.org/10.5194/cp-12-1079-2016">Spratt and Lisiecki sea-level stack</a>. It omits ice cover, local uplift, subsidence, sediments and changes in drainage. Use it for regional exploration. Site depths and occupation dates require local evidence.</p>
 <h3>Map credits</h3><p>Close zoom loads visible <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen elevation tiles</a> from AWS. <a href="assets/terrain-credits.txt">Terrain data providers and licenses</a>.</p><p>Natural Earth country boundaries. Satellite tiles load from EOX only in country view with Terrain on. Saved records stay in this browser.</p></dialog>
@@ -385,7 +385,7 @@
 <dialog id="claimEdit">
 <form id="claimForm"><div class="top"><h2 id="claimHeading"></h2><button type="button" class="close" aria-label="Close editor"><i data-icon="x"></i></button></div>
 <label>Name<input id="claimName" placeholder="Optional short title" maxlength="120"></label>
-<label>Glyph<select id="claimSymbol"></select></label>
+<label>Glyph<select id="claimSymbol" class="glyphSelect"><button><selectedcontent></selectedcontent></button></select></label>
 <label>Text<textarea id="claimText" autofocus rows="5" required maxlength="2000"></textarea></label>
 <label id="urlLabel">Source · optional<input id="claimURL" type="url" maxlength="1600" placeholder="https://…"></label>
 <p id="editHint"></p>

@@ -1,7 +1,14 @@
-# Low-quality hosts and URL fragments that curiosity_v3 drops from Tavily results.
+# Hosts and URL fragments that curiosity_v3 drops from web search leads.
 # One regular expression per line, matched case-insensitively against the host and the URL.
-# Blank lines and lines starting with # are ignored. Add a site's tourist or fringe domains here.
+# Blank lines and lines starting with # are ignored.
+#
+# Rule: drop a host only when its pages cannot serve as a checkable source for a quoted claim.
+# Never drop a host for the conclusions it argues. Paleoscope does not judge claims; a reading
+# the mainstream rejects is kept as an attributed claim, next to the claims that dispute it.
+# Alternative-history hosts feed the researcher's bounded independent share instead
+# (independent_hosts in paleoscope/curiosity_v3.py), where their claims show as Independent voice.
 
+# Video and social platforms: a claim must quote text, and these pages hold little to quote.
 youtube\.com
 youtu\.be
 vimeo\.com
@@ -13,40 +20,27 @@ x\.com
 pinterest\.
 reddit\.com
 quora\.com
+gaia\.com
+tvi\.show
+mudfossil
+
+# Document dumps and mirrors that republish other people's work without its original citation.
 slideshare\.net
 scribd\.com
-vocal\.media
-github\.io
-curiosmos\.com
-thegalacticmind\.com
-ancient-origins\.net
-derinkuyuundergroundcity\.com
-anunnaki
-4biddenknowledge
-edgepedia
-theoriesofanything
-vocal
-tvi\.show
-storemyr
-per-storemyr
-axaxayacatl
-atlas-anatolia
-derinkuyuundergroundcity
-derinkuyu\.de
-derinkuyuyeraltisehri
-uniproyecta
-seequent\.com
-isbe\.net
+bibliotecapleyades
 s3\.amazonaws\.com/thebarn
-tripadvisor
-booking\.com
-expedia
-hotels\.com
-viator
-getyourguide
-tourist
-tourism
-travelblog
+
+# User-posted feeds, list sites and aggregators that rewrite other reports. Cite the original report.
+vocal\.media
+vocal
+beforeitsnews
+disclose\.tv
+listverse
+ranked
+topten
+buzzfeed
+
+# Tabloid and syndicated news that rewrites other reports. Cite the original report.
 indiatoday\.in
 timesofindia
 news18
@@ -57,27 +51,28 @@ mirror\.co\.uk
 thesun\.co\.uk
 nypost\.com
 express\.co\.uk
-listverse
-ranked
-topten
-buzzfeed
-ancient-code
-ancientcode
-gaia\.com
-beforeitsnews
-disclose\.tv
-awaken
-wakeup
-collective-evolution
-eraoflight
-theeventchronicle
-humansarefree
-newspunch
-veteranstoday
-zerohedge
-naturalnews
-davidicke
-bibliotecapleyades
-stolenhistory
-mudfossil
+
+# Booking, ticket and visitor pages, which sell visits rather than report observations.
+tripadvisor
+booking\.com
+expedia
+hotels\.com
+viator
+getyourguide
+tourist
+tourism
+travelblog
+derinkuyuundergroundcity\.com
+derinkuyuundergroundcity
+derinkuyu\.de
+derinkuyuyeraltisehri
 undergroundcity\.com
+
+# UNDER REVIEW. No reason was recorded for these.
+storemyr
+per-storemyr
+axaxayacatl
+atlas-anatolia
+uniproyecta
+seequent\.com
+isbe\.net

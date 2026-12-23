@@ -4,6 +4,8 @@ const paths = {
   remains:'M7 16a8 7 0 1 1 10 0v5H7zM10 19v2m4-2v2M7 11a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0m7 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0M12 14v1',
   ceramic:'M8 3h8l-1 4c0 2 5 2 5 7 0 3-3 6-4 7H8c-1-1-4-4-4-7 0-5 5-5 5-7zM5 11h14M5 16h14M7 13l2 1 3-1 3 1 2-1',
   jewel:'M3 4c0 15 18 15 18 0M9 18l3-4 3 4-3 4zM5 5h.2M19 5h.2M8 9h.2M16 9h.2',
+  metal:'M2 7h14c0 2.6 2.2 3.8 6 3.8-1.8 1.6-4.4 2.2-7 2.2l-1.2 3H16V20H6v-4h2.2L7 13c-3.2-.4-5-2.6-5-6Z',
+  stonetype:'M2 20l3-6h9l2 6zM6.5 17h.1M10 17.5h.1M15 3a4.5 4.5 0 1 0 0 9 4.5 4.5 0 1 0 0-9M18.2 10.2 22 14',
   midden:'M2 7L6 8 10 5 15 6 18 8 22 7 M2 11L6 12 11 10 16 10 22 11 M3 15Q12 23 21 15 M8 15h.5 M13 14h.5 M16 16h.5',
   pigment:'M12 2C10 6 5 11 5 15a7 7 0 0 0 14 0c0-4-5-9-7-13zM9 15q0 3 3 3',
   shaft:'M2 4H9V20H15V4H22 M5 8H9 M5 12H9 M5 16H9',
@@ -55,7 +57,7 @@ const paths = {
   channel: 'M3 3v9h8v9M8 3v4h8v14' };
 export const names = {
   carbon:'Radiocarbon',
-  remains:'Human remains',ceramic:'Ceramics',jewel:'Jewelry',midden:'Midden & human waste',
+  remains:'Human remains',ceramic:'Ceramics',jewel:'Jewelry',metal:'Metal',stonetype:'Stone type',midden:'Midden & human waste',
   pigment:'Notable chemicals',shaft:'Underground shaft',
 
   tool:'Stone tool',house:'Dwelling',bead:'Bead',waterworks:'Reservoir or dam',
@@ -104,7 +106,7 @@ const groups = [
   ['Masonry & construction','stone','masonry ashlar megablock cyclopean fieldstone mudbrick reuse layered'],
   ['Tool marks','marks','chisel sawcut arcsaw core hole pound boss'],
   ['Art & symbolism','art','relief petro painting statue sky outcrop'],
-  ['Objects & materials','objects','tool bead point ceramic jewel pigment carbon'],
+  ['Objects & materials','objects','tool bead point ceramic jewel metal stonetype pigment carbon'],
   ['Human activity','human','track layers remains midden'],
   ['Water & landscape','water','submerged shipwreck channel waterworks']
 ].map(([title,tone,list])=>[title,tone,list.split(' ')])
@@ -123,7 +125,7 @@ const definitions={
   hole:'Holes bored into a surface',pound:'Rounded depressions or scoops',boss:'Projections left on a stone face',
   relief:'Figures raised above a background',petro:'Images incised into rock',painting:'Colour applied to a surface',statue:'A three-dimensional figure',
   sky:'A proposed celestial orientation',outcrop:'Worked rock still in place',tool:'A shaped stone implement',bead:'A small perforated ornament',
-  point:'A shaped tip for a projectile',ceramic:'Fired clay or pottery fragments',jewel:'Personal adornments',pigment:'Identified substances, pigments or residues',
+  point:'A shaped tip for a projectile',ceramic:'Fired clay or pottery fragments',jewel:'Personal adornments',metal:'Metal objects or working debris, other than jewelry',stonetype:'Identified kinds of stone used at the site',pigment:'Identified substances, pigments or residues',
   track:'Impressions of feet in a surface',layers:'Distinct deposits of sediment',remains:'Human bone, teeth or tissue',midden:'Refuse heaps or deposits of human waste',
   shipwreck:'Remains of a wrecked vessel',submerged:'Remains now below water',channel:'A constructed passage for water',waterworks:'Structures for storing water',
   carbon:'Organic samples with laboratory dates'
@@ -147,6 +149,12 @@ export function glyph(key){
     ? 'fill="currentColor" fill-rule="evenodd" stroke="none"'
     : 'fill="none" stroke="currentColor" stroke-width="'+(heavierStrokes.has(key)?1.65:1.55)+'" stroke-linecap="round" stroke-linejoin="round"'
   return '<svg class="symbol '+tone+(key==='shipwreck'?' shipwreck':'')+'" viewBox="0 0 24 24" '+paint+' aria-hidden="true"><path d="'+paths[key]+'"/></svg>'
+}
+// Customizable selects (appearance:base-select) draw the glyph; other browsers show the label alone.
+export function glyphOption(key){
+  const option=new Option(names[key],key)
+  option.innerHTML=glyph(key)+'<span>'+names[key]+'</span>'
+  return option
 }
 export function buildKey(){
   const list=document.querySelector('#glyphList')

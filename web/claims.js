@@ -33,7 +33,7 @@ export function catalogueClaims(site){
   }
   for(const p of phases(site)){
     if(p.claim||p.basis==='Catalogue estimate'||p.basis==='Personal site')continue
-    const category=({personal:'Personal hypothesis',hypothesis:'Hypothesis',reuse:'Later use'})[p.status]||'Chronology'
+    const category=({personal:'Personal hypothesis',reuse:'Later use'})[p.status]||'Chronology'
     if(p.evidence)entries.push({name:p.subject,label:category+' · '+p.subject,text:p.evidence,url:p.source||'',symbol:'clock'})
     if(p.counter)entries.push({name:p.subject,label:'Counterpoint · '+p.subject,text:p.counter,url:p.response||'',symbol:'clock'})
   }

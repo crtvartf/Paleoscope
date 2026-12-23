@@ -1,4 +1,4 @@
-import {glyph,names} from './glyphs.js'
+import {glyph,glyphOption,names} from './glyphs.js'
 import {citation} from './notebook.js'
 import {catalogueClaims,publishedClaims,journal,removeCard} from './claims.js'
 
@@ -16,7 +16,7 @@ const categories={
   video:['Video','M3 5h18v14H3ZM10 9l5 3-5 3Z']
 }
 for(const [key,[label]] of Object.entries(categories))symbol.add(new Option(label,key))
-for(const key of Object.keys(names).sort((a,b)=>names[a].localeCompare(names[b])))symbol.add(new Option(names[key],key))
+for(const key of Object.keys(names).sort((a,b)=>names[a].localeCompare(names[b])))symbol.add(glyphOption(key))
 function badge(host,key){
   const icon=add(host,'span','','claimGlyph')
   if(Object.hasOwn(names,key)){
@@ -61,6 +61,11 @@ const same=(card,item)=>item.id?card.claim===item.id:
   !card.claim&&!card.note&&item.text===card.text&&card.url===item.url&&card.label===item.label&&
     (!card.symbol||card.symbol===item.symbol)
 
+const words=text=>new Set(String(text||'').toLowerCase().match(/[\p{L}\p{N}]+/gu))
+function restates(note,quote){
+  const a=words(note),b=words(quote)
+  return !!b.size&&[...a].filter(w=>b.has(w)).length>=.8*Math.max(a.size,b.size)
+}
 // Personal claims retain their identity through edits. Catalogue snapshots keep their exact evidence.
 const sourceKey=item=>item.claim||(item.label==='Personal'?item.id:JSON.stringify([item.label,item.symbol,item.text,item.url]))
 function titleOf(item){
@@ -73,7 +78,7 @@ function titleOf(item){
 export function openBoard(site,linkFeature){
   const controller=new AbortController()
   const {signal}=controller
-  let log,mode='',picked=new Set(),drag,visible=20
+  let log,mode='',picked=new Set(),drag
   let tx=0,ty=0,zoom=1,layout=[],writing,wire,transfer
   const entries=catalogueClaims(site)
   const status=el('boardSaved')
@@ -103,6 +108,8 @@ export function openBoard(site,linkFeature){
     const output=form.querySelector('output')
     el('boardSourceTitle').textContent=titleOf(item)
     el('sourceObservation').textContent=item.text
+    // A note that only restates its quote would print the same words twice.
+    el('sourceObservation').hidden=!!item.refs?.some(r=>restates(item.text,r.quote))
     const evidence=el('claimEvidence')
     evidence.replaceChildren()
     if(item.refs){
@@ -278,7 +285,7 @@ export function openBoard(site,linkFeature){
     const rows=q?direct.concat(other):all
     el('claimCount').textContent=rows.length
     list.replaceChildren()
-    for(const item of rows.slice(0,visible)){
+    for(const item of rows){
       const row=add(list,'article')
       const icon=badge(row,item.symbol)
       const body=add(row,'div','','claimBody')
@@ -303,7 +310,6 @@ export function openBoard(site,linkFeature){
       if(placed)action(footer,'Locate','Locate on board',()=>insert(item),'locateClaim')
     }
     if(!rows.length)add(list,'p','No matching claims.')
-    if(rows.length>visible)action(list,'More claims','Show more claims',()=>{visible+=20;showList()})
   }
   function beginTransfer(e,item,icon){
     if(e.button!==0||transfer||drag||wire||e.target.closest('button,a'))return
@@ -711,7 +717,7 @@ export function openBoard(site,linkFeature){
     add(list,'p','Browser storage is unavailable or the board data is invalid.')
     return
   }
-  function resetList(){visible=20;list.scrollTop=0;showList()}
+  function resetList(){list.scrollTop=0;showList()}
   on(search,'input',resetList)
   click('toggleClaims',()=>{sidebar(el('claimShelf').hidden);fit()})
   click('newClaim',()=>edit())

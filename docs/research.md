@@ -63,7 +63,7 @@ python3 -m paleoscope.explore --all --send --only Troy "Hacılar Höyük"
 - After three sites in a row whose model calls all failed, usually a provider limit, the run stops and names the site to resume from (`--stop-after N` changes the three). Run the same command later: sites already done are skipped.
 - One site's error is reported and the run goes on to the next.
 
-The researcher keeps scholarly and institutional sources primary. A bounded share of searches looks for independent field reports and alternative readings. Their claims are marked `"class": "independent"` and shown as **Independent voice**. Hosts listed in `data/blocked-domains.txt` are dropped from web leads. Dissenting claims are kept. Every claim must still cite a source and quote it verbatim.
+The researcher keeps scholarly and institutional sources primary. A bounded share of searches looks for independent field reports and alternative readings. Their claims are marked `"class": "independent"` and shown as **Independent voice**. Hosts listed in `data/blocked-domains.txt` are dropped from web leads only when their pages cannot be quoted as a checkable source, never for the conclusions they argue. Dissenting claims are kept. Every claim must still cite a source and quote it verbatim.
 
 ## Explore a catastrophe
 
