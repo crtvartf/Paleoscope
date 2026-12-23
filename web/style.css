@@ -395,3 +395,13 @@ html[data-public] :is(#areaNearby,#draftShot){display:none!important}
  #searchBox{padding-inline:7px;gap:4px}
  #mapBar{top:7px}
 }
+/* Feature dropdowns list each feature with its glyph where the browser supports customizable selects. */
+.glyphSelect,.glyphSelect::picker(select){appearance:base-select}
+.glyphSelect::picker(select){background:#2c2722;color:#f2eade;border:1px solid var(--line);border-radius:7px;padding:4px;max-height:min(60vh,420px);box-shadow:0 12px 28px #0008}
+.glyphSelect option{display:flex;align-items:center;gap:9px;padding:6px 8px;border-radius:5px;font-size:13px}
+.glyphSelect option:is(:hover,:focus-visible){background:#ffffff14;color:var(--hot)}
+.glyphSelect option:checked{background:#43605b59}
+.glyphSelect :is(option,selectedcontent) .symbol{width:18px;height:18px}
+.glyphSelect selectedcontent{display:flex;align-items:center;gap:9px}
+/* The select's own button must not take the ID-scoped button styles of the dialog around it. */
+.glyphSelect>button{display:flex!important;align-items:center;justify-content:flex-start!important;flex:1;min-width:0;background:none!important;border:0!important;padding:0!important;border-radius:0!important;box-shadow:none!important;color:inherit!important;min-height:0!important;font:inherit!important}
