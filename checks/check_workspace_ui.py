@@ -1,4 +1,5 @@
 """Private feedback, gallery and panel checks in disposable browser profiles."""
+import json
 from playwright.sync_api import sync_playwright
 from browser_checks import URL,BROWSER
 
@@ -26,6 +27,37 @@ with sync_playwright() as pw:
             for img in page.locator('#sourceRows img').all():
                 img.evaluate('image=>image.decode()')
             page.click('#library .close')
+        # Research panel: preview lists sources, Start is the only paid step, rows show claims/seconds/cost.
+        seen=[]
+        job=dict(id='job1',phase='idle')
+        def api(route):
+            body=json.loads(route.request.post_data)
+            seen.append(body)
+            action=body['action']
+            if action=='preview':
+                assert set(body)=={'action','targets'},body
+                job.update(phase='ready',items=[dict(site=t['site'],status='Ready',planned_calls=4,
+                    sources=[dict(url='https://example.org/a'),dict(url='https://example.org/b')]) for t in body['targets']])
+            elif action=='run':
+                job.update(phase='done',items=[dict(i,status='Done',claims=3,seconds=12.4,cost=0.0213,path='local/x.json')
+                                               for i in job['items']])
+            route.fulfill(status=200,content_type='application/json',body=json.dumps(job))
+        page.route('**/api/research',api)
+        page.evaluate("document.dispatchEvent(new CustomEvent('researcharea'))")
+        page.wait_for_selector('#aiDesk[open]')
+        assert not page.locator('#aiFocus,#aiDepth').count()
+        page.click('#aiPreview')
+        page.wait_for_selector('#aiRun:visible')
+        text=page.inner_text('#aiReview')
+        assert 'example.org/a' in text and 'example.org/b' in text and 'Up to 4 billable' in text,text
+        assert not [b for b in seen if b['action']=='run']
+        page.click('#aiRun')
+        page.locator('#aiCards',has_text='3 claims').wait_for()
+        text=page.inner_text('#aiReview')
+        assert '12 s' in text and '$0.0213' in text and '3 claims added' in text,text
+        assert [b['action'] for b in seen if b['action'] in ('preview','run')]==['preview','run']
+        page.unroute('**/api/research')
+        page.click('#aiDesk .close')
         page.click('#feedback')
         page.fill('#issueText','<test> sample')
         page.click('#saveIssue')

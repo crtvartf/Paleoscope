@@ -3,6 +3,7 @@ import argparse
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
+from functools import lru_cache
 import json
 from pathlib import Path
 import re
@@ -13,45 +14,54 @@ from urllib.error import HTTPError
 from . import atlas
 from . import research as r
 
-GIZA={
-    'Khufu · chambers':'Great Pyramid chambers gallery',
-    'Khufu · scanning':'Khufu muon corridor void',
-    'Sphinx · geology':'Great Sphinx limestone erosion weathering',
-    'Khafre · temples':'Khafre valley temple causeway',
-    'Menkaure':'Menkaure pyramid granite',
-    'Osiris Shaft':'Osiris shaft excavation',
-    'Settlement':'Heit el Ghurab workers settlement excavation',
-    'Landscape':'pyramids Nile branch sediment harbour',
-    'Quarries':'pyramid limestone quarry petrography',
-    'Dating':'pyramids radiocarbon dating mortar',
-    'Cemeteries':'western cemetery mastaba tomb',
-    'Material culture':'settlement pottery faunal remains',
-    'Khufu · boats':'Khufu solar boat wood',
-    'Sphinx · restoration':'Sphinx restoration geology conservation',
-    'Masonry':'pyramid casing stones construction',
-    'Survey':'plateau geophysical archaeological survey',
-}
-FOLLOWUPS={
-    'Sphinx · geology':'"Great Sphinx" weathering enclosure stratigraphy',
-    'Sphinx · restoration':'"Great Sphinx" deterioration conservation groundwater',
-    'Khufu · boats':'"Khufu" second boat timbers',
-    'Dating':'radiocarbon old kingdom monuments chronology dates',
-    'Osiris Shaft':'"Osiris Shaft" Egypt tomb',
-    'Khafre · temples':'"Khafre" pyramid temple stone',
-    'Quarries':'petrographic analysis limestone Egyptian pyramids',
-    'Settlement':'"Heit el-Ghurab" animal bones',
-    'Landscape':'palaeochannel Nile sediment core',
-}
-CONTEXT=re.compile(r'\b(pyramid\w*|sphinx|khufu|khafre|menkaure|mastaba\w*|temple\w*|quarr\w*|geophys\w*|tombs?)\b')
+TOPICS=atlas.BASE/'data/topics.json'
+GENERIC_TOPICS={'Chronology':'radiocarbon stratigraphy','Architecture':'architecture excavation',
+                'Material culture':'artifacts pottery tools','Landscape':'palaeoenvironment settlement'}
+CONTEXT=r'pyramid\w*|mastaba\w*|temple\w*|quarr\w*|geophys\w*|tombs?'
+# Words too common in monument names to signal that a paper is about the site.
+COMMON={'great','upper','lower','valley','north','south','east','west','small','large','main','with','from'}
+
+
+@lru_cache(maxsize=4)
+def _read_topics(path,stamp):
+    return json.loads(path.read_text(encoding='utf-8'))
+
+
+def topics(site):
+    """Curated research topics for a site from data/topics.json ('sites'), or an empty list."""
+    try:
+        data=_read_topics(TOPICS,TOPICS.stat().st_mtime_ns)
+    except FileNotFoundError:
+        return []
+    return [t for t in (data.get('sites') or {}).get(site,[]) if t.get('topic')]
 
 
 def plan(site):
-    if site=='Giza':
-        return GIZA
-    topics={p['name']:p['name'] for p in atlas.PLACES if p['site']==site}
-    topics.update({'Chronology':'radiocarbon stratigraphy','Architecture':'architecture excavation',
-                   'Material culture':'artifacts pottery tools','Landscape':'palaeoenvironment settlement'})
-    return topics
+    curated={t['topic']:t['query'] for t in topics(site) if t.get('query')}
+    if curated:
+        return curated
+    found={p['name']:p['name'] for p in atlas.PLACES if p['site']==site}
+    found.update(GENERIC_TOPICS)
+    return found
+
+
+def followups(site):
+    """Follow-up query per planned topic: the curated one, else the topic query widened."""
+    curated={t['topic']:t.get('followup') or t['query'] for t in topics(site) if t.get('query')}
+    return curated or {k:q+' archaeological evidence' for k,q in plan(site).items()}
+
+
+def subjects(site):
+    """Classification pattern per topic, over folded text."""
+    curated={t['topic']:t.get('match') or re.escape(atlas.folded(t['topic'])) for t in topics(site)}
+    return curated or {k:re.escape(atlas.folded(k)) for k in plan(site)}
+
+
+def context(site):
+    """Topic words that mark a paper as relevant: generic monument terms and the site's monument names."""
+    words={w for p in atlas.PLACES if p['site']==site for w in atlas.folded(p['name']).split()
+           if len(w)>3 and w not in COMMON}
+    return re.compile(r'\b('+'|'.join([CONTEXT,*map(re.escape,sorted(words))])+r')\b')
 
 
 def setup(db):
@@ -69,7 +79,7 @@ def setup(db):
 
 
 def papers(site,query):
-    return list(r.openalex_papers(site,query,extra=CONTEXT))
+    return r.paper_search(site,query,extra=context(site))
 
 
 def discover(db,site,topics,refresh=False):
@@ -84,8 +94,12 @@ def discover(db,site,topics,refresh=False):
         if not refresh and db.execute('select 1 from field_search where site=? and topic=? and query=?',
                                       (site,topic,query)).fetchone():
             continue
+        r.last_source=None
         try:
             rows=papers(site,query)
+        except r.QuotaSpent as exc:   # every free paper search is spent: no more papers today, not a crash
+            print(topic,'search stopped:',exc,flush=True,file=sys.stderr)
+            break
         except (OSError,ValueError,KeyError) as exc:
             print(topic,'search failed',type(exc).__name__,flush=True,file=sys.stderr)
             continue
@@ -99,8 +113,9 @@ def discover(db,site,topics,refresh=False):
                     seen.update(dict.fromkeys(keys,sid))
                 if sid in public:
                     db.execute('insert or ignore into field_hits values(?,?,?)',(sid,topic,rank))
-            db.execute('insert or replace into field_search values(?,?,?,?,?)',
-                       (site,topic,query,len(rows),int(time.time())))
+            if r.last_source in (None,'openalex'):   # a fallback's stand-in answer is asked again next run
+                db.execute('insert or replace into field_search values(?,?,?,?,?)',
+                           (site,topic,query,len(rows),int(time.time())))
         print(topic,len(rows),flush=True,file=sys.stderr)
 
 
@@ -186,7 +201,7 @@ def run(db,site,target,calls,include_leads=False,workers=1):
         items=report(db,site)['findings']
         for item in items:
             classify(site,item)
-        for pair in comparisons(db,items):
+        for pair in comparisons(db,items,site):
             if not calls:
                 break
             if pair.get('checked'):
@@ -246,7 +261,8 @@ def sections(db,site,root,topic,url):
              for a in meta.findall('contrib-group/contrib/name')]
     context=title
     named=any(p['site']==site and atlas.folded(p['name']) in atlas.folded(title) for p in atlas.PLACES)
-    if site=='Giza' and re.search(r'\bkhufu (cheops )?pyramid\b',atlas.folded(title)):
+    if any(re.search(r'\b'+re.escape(atlas.folded(a))+r'\b',atlas.folded(title))
+           for a in atlas.TRAITS.get(site,{}).get('aliases',())):
         named=True
     if not named and not atlas.site_pattern(site).search(atlas.folded(title)):
         sentence=next((x for x in re.split(r'(?<=\.) ',text(meta.find('abstract')))
@@ -284,27 +300,6 @@ def sections(db,site,root,topic,url):
 
 
 # Search hits are not evidence of coverage. Classify the screened statement itself.
-SUBJECTS={
-    'Khufu · chambers':r'king s chamber|queen s chamber|grand gallery|granite (?:block|beam)|chamber wall',
-    'Khufu · scanning':r'north face corridor|\bnfc\b|chevron|muon|big void',
-    'Khufu · boats':r'solar boat|khufu ship|boat pit',
-    'Sphinx · restoration':r'sphinx.*(?:restor|repair|conserv)',
-    'Sphinx · geology':r'sphinx.*(?:erosion|weather|bedrock|limestone)',
-    'Great Sphinx':r'sphinx',
-    'Khafre · temples':r'valley temple|khafre.*temple|causeway',
-    'Menkaure':r'menkaure|mycerinus',
-    'Osiris Shaft':r'osiris shaft|shaft of osiris',
-    'Settlement':r'heit el|workers settlement|workers village|barracks',
-    'Landscape':r'nile|khufu branch|harbou?r|floodplain|pollen',
-    'Quarries':r'quarr|tura limestone',
-    'Dating':r'radiocarbon|carbon 14|14c|cal bc',
-    'Cemeteries':r'cemeter|mastaba|burial|tomb',
-    'Material culture':r'pottery|vessel|ceramic|statuette|sculpture|wooden|pigment',
-    'Masonry':r'mortar|masonry|limestone|casing|stone block|granite',
-    'Survey':r'geophys|survey|tomography|resistivity|radar|ultrasonic',
-    'Khufu':r'khufu|cheops|great pyramid',
-    'Khafre':r'khafre|chephren',
-}
 FEATURES={'pyramid':r'pyramid','shaft':r'shaft','ceramic':r'pottery|ceramic',
           'statue':r'statue|statuette','pigment':r'pigment','quarry':r'quarr',
           'tool':r'tool','remains':r'human (?:bone|remains|skull)','column':r'column|pillar',
@@ -313,19 +308,18 @@ FEATURES={'pyramid':r'pyramid','shaft':r'shaft','ceramic':r'pottery|ceramic',
 
 def classify(site,finding):
     text=atlas.folded(finding['claim'])
-    subjects=SUBJECTS if site=='Giza' else {k:re.escape(atlas.folded(k)) for k in plan(site)}
-    finding['topics']=[key for key,pattern in subjects.items() if re.search(pattern,text)] or ['Other']
+    finding['topics']=[key for key,pattern in subjects(site).items() if re.search(pattern,text)] or ['Other']
     finding['glyphHints']=[key for key,pattern in FEATURES.items() if re.search(pattern,text)]
     finding['measurements']=re.findall(r'(?<!\w)\d+(?:[.,]\d+)?\s*(?:mm|cm|m|km|kg|BP|BCE|years)\b',
                                        finding['claim'],re.I)
 
 
-def pairs(items):
+def pairs(items,site=''):
     # A possible discrepancy is a reading prompt, never a contradiction verdict.
+    common={'that','from','with','were','study','passage','great','pyramid','reports',*atlas.folded(site).split()}
     terms=[]
     for i,item in enumerate(items):
-        words={w for w in atlas.folded(item['claim']).split() if len(w)>3 and w not in
-               {'that','from','with','were','study','passage','great','pyramid','giza','reports'}}
+        words={w for w in atlas.folded(item['claim']).split() if len(w)>3 and w not in common}
         for j,other in enumerate(terms):
             overlap=words & other
             if len(overlap)<5 or len(overlap)/len(words|other)<.30:
@@ -352,8 +346,8 @@ def compare(db,pair):
                (*ids,r.JUDGE,r.probability(answers['same']),r.probability(answers['opposed'])))
 
 
-def comparisons(db,items):
-    for pair in pairs(items):
+def comparisons(db,items,site=''):
+    for pair in pairs(items,site):
         ids=[items[pair[key]]['citations'][0]['id'] for key in ('first','second')]
         scores=db.execute('select equivalent,opposed from field_pairs where first_id=? and second_id=? and judge=?',
                           (*ids,r.JUDGE)).fetchone()
@@ -395,7 +389,7 @@ def coverage(db,site):
          where site=? and id in (select sid from field_hits)''',(site,)).fetchone()
     return dict(**data,documents=total,passages=passages,cited=len(documents),topFive=top_five,
                 coverage={k:len(by_topic[k]) for k in dict.fromkeys([*plan(site),*by_topic])},
-                comparisons=list(comparisons(db,items)),usage=summary,remaining=len(queue(db,site)),
+                comparisons=list(comparisons(db,items,site)),usage=summary,remaining=len(queue(db,site)),
                 held=len(queue(db,site,True))-len(queue(db,site)))
 
 
@@ -421,8 +415,7 @@ def main():
             discover(db,args.site,plan(args.site),args.refresh)
         if args.gaps:
             counts=coverage(db,args.site)['coverage']
-            queries={k:FOLLOWUPS.get(k,q) if args.site=='Giza' else q+' archaeological evidence'
-                     for k,q in plan(args.site).items() if counts[k]<3}
+            queries={k:q for k,q in followups(args.site).items() if counts[k]<3}
             discover(db,args.site,queries)
         for pmc,topic in args.paper or []:
             with db:

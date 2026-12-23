@@ -78,8 +78,7 @@ class Review(unittest.TestCase):
         self.assertEqual(api.call_args.args[1]['model'],'google/gemini-decision-2')
         self.assertEqual(public()['total'],0)
         r.review(self.db,1,'approved')
-        self.assertEqual(public()['items'][0]['url'],self.args[1])
-        self.assertNotIn('about a site',str(public()))
+        self.assertEqual(public()['total'],0)  # approval no longer feeds the library; the dataset does
         r.review(self.db,1,'rejected')
         self.assertEqual(public()['total'],0)
 
@@ -136,10 +135,7 @@ class Review(unittest.TestCase):
             r.review(self.db,cid,'approved')
         index_library(self.db)
         page=library_page(self.db,'Giza','Research','Survey team')
-        self.assertEqual(page['total'],1)
-        self.assertIn('p. 7',page['items'][0]['label'])
-        self.assertEqual(page['items'][0]['credit'].count('Survey team'),1)
-        self.assertNotIn('abc ',str(page))
+        self.assertEqual(page['total'],0)
 
     @patch.object(r,'request')
     def test_run_preview(self,request):
@@ -223,7 +219,7 @@ class Review(unittest.TestCase):
         self.db.execute("update claims set status='approved' where id=3")
         index_library(self.db)
         public=library_page(self.db,'Giza','Research')
-        self.assertIn('Hypothesis',public['items'][0]['label'])
+        self.assertEqual(public['total'],0)
         for hidden in ('magic','seal','continuous joint','support','grounding','judge','attribution',passage):
             self.assertNotIn(hidden,str(public))
         r.run(self.db,[sid],send=True)
@@ -303,7 +299,8 @@ class Review(unittest.TestCase):
             index_library(db)
             self.assertEqual(library_page(db,'Giza','Research')['total'],0)
             r.review(db,7,'approved')
-            self.assertEqual(library_page(db,'Giza','Research')['total'],1)
+            index_library(db)
+            self.assertEqual(library_page(db,'Giza','Research')['total'],0)
 
     @patch.object(r,'request')
     def test_openalex_ranks_and_deduplicates_before_staging(self,api):

@@ -6,7 +6,7 @@ import sqlite3
 from urllib.parse import urlsplit, parse_qs
 
 from . import core
-from .atlas import BASE, DB, MEDIA, attach_support, catalogue, database, library_page, open_queue
+from .atlas import BASE, DB, MEDIA, areas, attach_support, catalogue, database, library_page, open_queue
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -69,6 +69,12 @@ class Handler(SimpleHTTPRequestHandler):
             self.end_headers()
             self.wfile.write(out.getvalue())
             return
+        if url.path=='/api/research-export':
+            # Private layer: same custom-header guard as the other private endpoints, and the Host check above.
+            if self.headers.get('X-Paleoscope')!='research':
+                return self.send_error(403)
+            from . import dataset
+            return self.send_json(dataset.export_local())
         if url.path not in ('/api/atlas','/api/library','/api/video-search','/api/doggerland'):
             return super().do_GET()
         params=dict((k,v[0]) for k,v in parse_qs(url.query).items())
@@ -81,9 +87,9 @@ class Handler(SimpleHTTPRequestHandler):
                 page=params.get('page','1')
                 if not page.isdecimal() or len(page)>9 or int(page)<1:
                     return self.send_error(400,'Invalid page')
-                from . import flagship
+                from . import dataset
                 payload=library_page(db,params.get('site',''),params.get('kind','References'),query,int(page))
-                flagship.extra_library(payload,params.get('site',''),params.get('kind','References'),query,int(page))
+                dataset.extra_library(payload,params.get('site',''),params.get('kind','References'),query,int(page),dataset.load(local=True))
             elif url.path=='/api/video-search':
                 payload=[r[0] for r in db.execute(
                     '''select distinct site from library where (kind='Videos' or (frame!='' and url like 'https://www.youtube.com/%'))
@@ -91,8 +97,10 @@ class Handler(SimpleHTTPRequestHandler):
             else:
                 payload=dict(sites=catalogue(db))
                 attach_support(db,payload['sites'])
-                from . import flagship
-                flagship.attach(payload['sites'])
+                from . import dataset
+                dataset.attach(payload['sites'],dataset.load(local=True))
+                payload['events']=dataset.load_events(local=True)
+                payload['areas']=areas()
         self.send_json(payload)
 
     def send_json(self,payload,status=200):
@@ -130,20 +138,9 @@ class Handler(SimpleHTTPRequestHandler):
             from .workspace import workspace
             action=data.get('action')
             if action=='status':payload=workspace.state()
-            elif action=='site-claims':
-                from . import flagship
-                name=data.get('site')
-                if isinstance(name,str) and name in flagship.COUNTRIES:
-                    try:
-                        report=workspace.site_claims(name)
-                    except (ValueError,sqlite3.Error):
-                        report={'findings':[],'flagged':[]}
-                else:
-                    report=workspace.site_claims(name)
-                payload={'report':flagship.report(name,report)}
             elif action=='coverage':payload={'report':workspace.coverage(data.get('site'))}
             elif action=='area':payload=workspace.area(data.get('lat'),data.get('lon'),data.get('radius'))
-            elif action=='preview':payload=workspace.preview(data.get('targets'),data.get('topic'),data.get('depth'))
+            elif action=='preview':payload=workspace.preview(data.get('targets'))
             elif action=='run':payload=workspace.start(data.get('id'))
             elif action=='cancel':payload=workspace.cancel(data.get('id'))
             else:raise ValueError('Unknown research action')
@@ -156,11 +153,24 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_json(payload)
 
 
-def main():
+def port(argv, env):
+    """The local port: --port N, else the PORT environment variable, else 8765."""
+    import argparse
+    parser=argparse.ArgumentParser(prog='atlas.py', description='Serve the Paleoscope atlas on 127.0.0.1.')
+    parser.add_argument('--port', help='port to listen on (default: $PORT or 8765)')
+    value=parser.parse_args(argv).port or env.get('PORT') or '8765'
+    if not value.isdigit() or not 0<int(value)<65536:
+        parser.error(f'port must be a number from 1 to 65535, not {value!r}')
+    return int(value)
+
+
+def main(argv=None):
+    import os, sys
+    chosen=port(sys.argv[1:] if argv is None else argv, os.environ)
     database().close()
-    print('Paleoscope at http://127.0.0.1:8765', flush=True)
+    print(f'Paleoscope at http://127.0.0.1:{chosen}', flush=True)
     from .video_study import player_server
-    with ThreadingHTTPServer(('127.0.0.1',8765),Handler) as server, player_server(server.server_port) as player:
+    with ThreadingHTTPServer(('127.0.0.1',chosen),Handler) as server, player_server(server.server_port) as player:
         server.player=player
         server.serve_forever()
 

@@ -116,6 +116,14 @@ def check(p,width):
     assert p.locator('#edges path').count()==1
     assert p.locator('.clusterBox').count()==1
     assert p.eval_on_selector('#board','e=>e.scrollWidth<=e.clientWidth+1')
+    p.keyboard.press('Escape')
+    board('Baalbek')
+    if width<=740:p.click('#toggleClaims')
+    assert int(p.inner_text('#claimCount'))>=97,p.inner_text('#claimCount')
+    assert not p.evaluate("()=>/unreviewed|needs review|research draft/i.test(document.body.innerText)")
+    assert p.locator('#claimList article small',has_text='Curated source').count()
+    p.fill('#claimSearch','Pregnant Woman')
+    assert p.locator('#claimList article').count()>=1
     assert not errors,errors
     print(width,'board passed')
 

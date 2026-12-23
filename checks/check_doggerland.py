@@ -45,14 +45,14 @@ with sync_playwright() as pw:
         page.wait_for_selector('#aiTargets section')
         assert page.input_value('#aiRadius')=='150'
         assert page.inner_text('#aiOrigin') in page.text_content('#dogInfo')
-        assert not page.is_visible('#aiFocus')
+        assert not page.is_visible('#aiSettings')
         if page.is_visible('#aiFilter'):
             page.fill('#aiFilter','unlikely match 094831')
             assert not page.locator('#aiTargets label:visible').count()
             page.fill('#aiFilter','')
             assert page.locator('#aiTargets label:visible').count()
             page.locator('#aiTargets input').first.check()
-            assert page.is_visible('#aiFocus') and page.is_enabled('#aiPreview')
+            assert page.is_visible('#aiSettings') and page.is_enabled('#aiPreview')
         page.click('#aiDesk .close')
         page.click('#dogClose')
         if width<740:page.click('#countries > summary')

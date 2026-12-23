@@ -119,7 +119,7 @@ def check(p):
     p.click('#fitHistory')
     # Schoch's 12,000 BP proposal and the modern 0 BP records are points; the rest are periods.
     assert p.locator('.phaseBar.instant').count()==2
-    assert p.locator('.phaseBar:not(.instant)').count()==3
+    assert p.locator('.phaseBar:not(.instant)').count()==4
     p.locator('#earthCursor').fill('12000')
     assert p.input_value('#sea')=='12000'
     p.locator('.phaseBar').last.click()

@@ -170,7 +170,6 @@ export async function card(s,showPlace){
   }
   const records=(s.places||[]).flatMap(place=>place.evidence.map(item=>({...item,place:place.name})))
   for(const item of s.evidence){
-    if(item.research)continue
     if(!records.some(e=>e.place&&e.url===item.url&&item.keys.every(k=>e.keys.includes(k))))records.push(item)
   }
   const finds=new Set(['tool','bead','point','ceramic','jewel','pigment','statue','remains','midden','track','layers','painting','petro','relief'])

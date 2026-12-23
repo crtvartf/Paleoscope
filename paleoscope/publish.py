@@ -1,5 +1,4 @@
 """Build a static beta from audited seed files. Never read a running atlas."""
-import hashlib
 import json
 from pathlib import Path
 import re
@@ -9,9 +8,10 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parent.parent
-SEEDS = """density.json doggerland.json features.psv gazetteer.psv media.psv
+from . import dataset
+SEEDS = """areas.json density.json doggerland.json retired.json features.psv gazetteer.psv media.psv
 parts.psv phases.psv places.psv references.psv samples.psv sites.psv""".split()
-MODULES = """app areas backup board claims coast dates doggerland event-glyphs finds globe
+MODULES = """app areas backup board claims coast dates doggerland event-glyphs export finds globe
 glyphs history impacts library moments notebook panels region relief sharing sites
 stills study terrain catalogue""".split()
 ASSETS = """OFL-cormorant.txt OFL-inter.txt OFL-mono.txt OFL-space.txt cormorant.woff2
@@ -24,6 +24,14 @@ HEADERS = """/*
 """
 
 
+def csp_meta():
+    """The _headers Content-Security-Policy as a meta tag, for hosts that ignore _headers (GitHub Pages).
+    frame-ancestors is left out: browsers ignore it in a meta tag and log an error."""
+    policy=next(l.split(':',1)[1].strip() for l in HEADERS.splitlines() if l.strip().startswith('Content-Security-Policy:'))
+    policy='; '.join(d for d in policy.split('; ') if not d.startswith('frame-ancestors'))
+    return f'<meta http-equiv="Content-Security-Policy" content="{policy}">'
+
+
 def snapshot(out):
     # Executed only in a clean temporary directory.
     from . import atlas
@@ -34,7 +42,9 @@ def snapshot(out):
 
     db = atlas.database(':memory:')
     sites = atlas.catalogue(db)
-    write('atlas.json',dict(sites=sites))
+    docs = dataset.load(local=False)
+    dataset.attach(sites,docs)
+    write('atlas.json',dict(sites=sites,events=dataset.load_events(local=False),areas=atlas.areas()))
     write('doggerland.json',core.doggerland(db))
     (out/'sources').mkdir()
     for i, site in enumerate(sites):
@@ -46,6 +56,11 @@ def snapshot(out):
             items = groups[kind] = page['items']
             for n in range(2, 2+(page['total']-1)//page['size']):
                 items.extend(atlas.library_page(db,site['name'],kind,page=n)['items'])
+        for item in dataset.library_items(docs.get(site['name']) or {}):
+            rows = groups.setdefault(item['kind'],[])
+            if item['kind']=='References' and any(r.get('url')==item['url'] for r in rows):
+                continue
+            rows.append(item)
         write(f'sources/{i}.json',groups)
     db.close()
 
@@ -70,10 +85,20 @@ def build(out):
         for name in SEEDS:
             dest = work/'data'/name
             copy(ROOT/'data'/name,dest)
-            if hashlib.sha256(dest.read_bytes().replace(b'\r\n', b'\n')).hexdigest()!=reviewed[name]:
+            if dataset.seed_hash(dest.read_bytes())!=reviewed[name]:
                 raise ValueError(f'Unreviewed public seed: {name}')
+        files = sorted((ROOT/'data/research').glob('*.json'))
+        if (ROOT/'data/events.json').exists():
+            files.append(ROOT/'data/events.json')
+        for src in files:
+            key = src.relative_to(ROOT/'data').as_posix()
+            dest = work/'data'/key
+            copy(src,dest)
+            if dataset.seed_hash(dest.read_bytes())!=reviewed.get(key):
+                raise ValueError(f'Unreviewed public seed: {key}')
         for src in (ROOT/'paleoscope').glob('*.py'):
             copy(src,work/'paleoscope'/src.name)
+        copy(ROOT/'web/glyphs.js',work/'web/glyphs.js')   # atlas.GLYPHS, the glyph keys claims may use
         subprocess.run([sys.executable,'-ES','-c',"import paleoscope.publish as publish; publish.snapshot(publish.ROOT/'public')"],
                        cwd=work,env={},check=True)
         web=ROOT/'web'
@@ -87,7 +112,11 @@ def build(out):
                     copy(src,stage/'assets'/layer/src.name)
         copy(web/'index.html',stage/'index.html')
         index=stage/'index.html'
-        index.write_text(index.read_text(encoding='utf8').replace('<html lang="en">','<html lang="en" data-public>'),encoding='utf8')
+        page=index.read_text(encoding='utf8').replace('<html lang="en">','<html lang="en" data-public>')
+        page=page.replace('<meta charset="utf-8">','<meta charset="utf-8">'+csp_meta(),1)
+        if csp_meta() not in page:
+            raise ValueError('index.html has no <meta charset="utf-8"> to place the Content-Security-Policy after')
+        index.write_text(page,encoding='utf8')
         (stage/'_headers').write_text(HEADERS)
         (stage/'404.html').write_text('<title>Paleoscope</title>Page unavailable')
         stage.rename(out)

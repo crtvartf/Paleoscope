@@ -10,6 +10,7 @@ import {match,chronology,evidenceText} from './dates.js'
 import {card,gallery,syncLayers,resetLayers} from './panels.js'
 import {focusSite,explorePlaces,selectedCountries,countryName,select} from './region.js?v=2'
 import {init,update,move,setLabels,refresh} from './globe.js?v=2'
+import {addAreas} from './areas.js'
 const $=s=>document.querySelector(s)
 const icons={
  share:'M9 10.5l6-4m-6 7 6 4M9 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M21 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M21 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
@@ -38,7 +39,7 @@ let historyPanel,sites=[],filtered=[],tab='atlas',selected,age=0
 const saved=new Set(JSON.parse(localStorage.getItem('paleoscope.saved')||'[]'))
 const num=n=>n.toLocaleString('en-US')
 const fold=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('ı','i').replaceAll('turkiye','turkey').replace(/\s+tepe\b/g,'tepe')
-const escapeText=value=>value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const escapeText=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
 const close='<button class="close" aria-label="Close">'+icon('x')+'</button>'
 let nearby,matchAny=true
 const chosen=new Set()
@@ -108,11 +109,11 @@ function markMatches(){
 function placeCard(s,p){
   if(innerWidth<=740)closePanels()
   selected=s;results.hidden=true;detail.hidden=false
-  detail.innerHTML=`<div class="top"><button id="parentSite">← ${s.name}</button>${close}</div>
+  detail.innerHTML=`<div class="top"><button id="parentSite">← ${escapeText(s.name)}</button>${close}</div>
     <h2>${escapeText(p.name)}</h2><div class="siteGlyphs"></div>
     <div id="photoStrip"></div><p>${escapeText(p.summary)}</p>
     <div id="placeParts"></div>
-    <button id="explorePlaces">All places in ${s.name} ${icon('layers')}</button>
+    <button id="explorePlaces">All places in ${escapeText(s.name)} ${icon('layers')}</button>
     <button id="openLibrary">${icon('layers')} Sources & media ${icon('chevron')}</button>`
   const records=[{kind:'References',label:p.name,url:p.source,parentSite:s.name},...p.media||[]]
   for(const part of p.parts||[]){
@@ -126,9 +127,9 @@ function placeCard(s,p){
     records.push({parentSite:s.name,place:p.name,kind:part.url.startsWith('https://www.youtube.com/')?'Videos':'Features',label:part.name+' · '+part.note,url:part.url})
   }
   for(const entry of [...p.support||[],...proposals(p)]){
-    records.push({kind:'Features',label:entry.note,url:entry.url,credit:entry.status==='approved'?'Reviewed':'Unreviewed'})
+    records.push({kind:'Features',label:entry.note,url:entry.url})
   }
-  const subjects=[p.name,...({'Great Pyramid of Khufu':['Great Pyramid · Khufu'],'Great Sphinx':['Dream Stela','Sphinx core body']}[p.name]||[])]
+  const subjects=[p.name,...p.phase_aliases||[]]
   for(const phase of s.phases.filter(x=>subjects.some(name=>x.subject.startsWith(name)))){
     if(phase.response)records.push({kind:'Chronology',label:phase.counter,url:phase.response})
     records.push({kind:'Chronology',label:phase.subject+' · '+phase.evidence,url:phase.source})
@@ -158,7 +159,7 @@ function site(s,focus=true){
   if(innerWidth<=740)closePanels()
   selected=s;results.hidden=true;detail.hidden=false
   detail.innerHTML=`<div class="top siteHeading"><h2>${escapeText(s.name)}</h2>${s.local?'':'<button id="share" title="Share site" aria-label="Share site">'+icon('share')+'</button>'}<button class="save"></button>${close}</div>
-    <div class="siteMeta"><span>${escapeText(s.country)}${s.form?' · '+s.form:''}</span>
+    <div class="siteMeta"><span>${escapeText(s.country)}${s.form?' · '+escapeText(s.form):''}</span>
       <button id="match" class="meta" aria-haspopup="dialog" title="Dating evidence"></button></div>
     ${s.debated?'<small class="debated">Debated claim</small>':''}
     <div role="tablist" aria-label="Site details">
@@ -183,9 +184,9 @@ function site(s,focus=true){
         <div class="top"><b>My sources</b><button id="addSource">+ Add source</button></div>
         <div id="recentLinks"></div>
       </section>
-    </div>
-    <div class="siteActions"><button id="openHistory">${icon('clock')} Chronology</button><button id="openBoard" aria-haspopup="dialog">${icon('layers')} Claims board</button></div>
-    <button id="openLibrary" aria-haspopup="dialog">${icon('layers')} Sources & media ${icon('chevron')}</button>`
+      <div class="siteActions"><button id="openHistory">${icon('clock')} Chronology</button><button id="openBoard" aria-haspopup="dialog">${icon('layers')} Claims board</button></div>
+      <button id="openLibrary" aria-haspopup="dialog">${icon('layers')} Sources & media ${icon('chevron')}</button>
+    </div>`
   if(mapped)$('#explorePlaces').onclick=()=>explore(s)
   if(s.local)$('#editSite').onclick=()=>editSite(s)
   $('#openLibrary').onclick=()=>openLibrary(s.name,'References','',s.local?s.source:null)
@@ -407,15 +408,21 @@ window.onkeydown=e=>{
   if(e.key==='/'&&document.activeElement!==query){e.preventDefault();query.focus()}
 }
 try{
-  const [data]=await Promise.all([atlas(),init()])
+  const loaded=atlas()
+  const [data]=await Promise.all([loaded,init(loaded.then(d=>d.events||[],()=>[]))])
   sites=data.sites
+  for(const s of sites)applyFinds(s)   // before any await: a search typed during loading needs glyph tags
+  addAreas(data.areas)
   const areas=sites.filter(s=>s.areaOnly)
   if(areas.length){
     const picker=$('#areaSelect'),button=document.createElement('button')
     for(const s of areas){
       const option=[...picker.options].find(o=>o.textContent===s.name)||new Option(s.name,s.name.toLowerCase())
       option.dataset.record=s.name
-      if(!option.parentNode)picker.add(option)
+      if(!option.parentNode){
+        Object.assign(option.dataset,{lat:s.lat,lon:s.lon,added:''})
+        picker.add(option)
+      }
     }
     button.id='areaRecord'
     button.textContent='View evidence'
@@ -428,7 +435,7 @@ try{
     $('#areaActions').append(button)
   }
   librarySites(sites)
-  setupImpacts(()=>sites,move,refresh)
+  setupImpacts(()=>sites,move,refresh,data.events||[])
   historyPanel=setupHistory(sites,fold,closePanels,()=>selected)
   if(!published)(await import('./ai.js')).setupAI(sites.filter(s=>!s.researchOnly),()=>selected?.researchOnly?null:selected)
   setupSites(sites,fold,s=>{
@@ -440,7 +447,7 @@ try{
     switchTab('atlas')
     if(s)site(s)
   })
-  for(const s of sites)applyFinds(s)
+  for(const s of sites)applyFinds(s)   // again, for the personal sites setupSites added
   buildKey()
   $('#back').disabled=$('#fitSelection').disabled=true
   render();$('#loading').hidden=true

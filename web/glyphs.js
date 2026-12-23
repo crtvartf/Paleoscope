@@ -132,8 +132,9 @@ names.tumulus='Mound'
 names.statue='Sculpture or figurine'
 names.painting='Painting or stencil'
 names.petro='Rock engraving'
+// Only keys this list draws: a key from data that it does not know is never shown or written into markup.
 export function tags(site){
-  return [...new Set(site.evidence.flatMap(e=>e.keys))]
+  return [...new Set(site.evidence.flatMap(e=>e.keys))].filter(k=>Object.hasOwn(names,k))
 }
 const heavierStrokes=new Set(['column','shaft','masonry','megablock','reuse','chisel','arcsaw'])
 export function setWreck(path){

@@ -30,9 +30,7 @@
 <div class="commands"><button id="fitSelection">Fit selection</button><button id="back">Clear countries</button></div>
 </div>
 <div id="areaChoices" hidden>
-<select id="areaSelect" aria-label="Explore an area"><option value="">Choose an area…</option>
-<option value="doggerland">Doggerland</option><option value="sundaland">Sundaland</option>
-<option value="azores">Azores</option><option value="rapanui">Rapa Nui · East Pacific</option></select>
+<select id="areaSelect" aria-label="Explore an area"><option value="">Choose an area…</option></select>
 <p id="areaIntro">Explore across borders. Choosing an area clears country filters.</p>
 <div id="dogKey" hidden>
 <strong>Where did the rivers run?</strong>
@@ -114,7 +112,7 @@
 <label><input id="limitAge" type="checkbox"> Hide younger sites</label>
 </div>
 <div id="eventCard" class="glass" hidden><button id="eventClose" class="close" aria-label="Close event">×</button><h2></h2>
-<div id="eventViews"><button id="affectedView">Affected sites</button><button id="evidenceView">Evidence</button></div>
+<div id="eventViews"><button id="affectedView">Affected sites</button><button id="evidenceView">Evidence</button><button id="claimsView">Claims</button></div>
 <div id="eventBody"><p id="eventSummary"></p><div id="eventData" hidden></div></div>
 <div class="top"><a id="eventSource" target="_blank" rel="noopener">Read source ↗</a></div></div>
 <div id="shelf" hidden role="status"></div>
@@ -175,7 +173,7 @@
 <div id="myFinds" class="citations"></div>
 <label>Observation<input id="findNote" required maxlength="4000" placeholder="What was found and where?"></label>
 <label><span id="linkKind">Source link</span><input id="findSource" required type="url" pattern="https://.+" placeholder="https://…"></label>
-<p>Proposals are unreviewed and saved in this browser.</p>
+<p>Proposals are saved in this browser.</p>
 <button type="submit">Propose feature</button><output></output>
 </form>
 </dialog>
@@ -280,7 +278,8 @@
 <p>Back up your sites, notes, sources, boards, bookmarks and video moments with stills. Original videos stay on your device.</p>
 <input id="passphrase" type="password" autocomplete="new-password" placeholder="Passphrase · 12+ characters" aria-label="Backup passphrase">
 <p>Keep the passphrase safe. It cannot be recovered. Restore only your own backups.</p>
-<div><button id="exportWorkspace">Save backup</button><button id="restoreWorkspace">Restore backup</button></div>
+<div><button id="exportWorkspace">Save backup</button><button id="restoreWorkspace">Restore backup</button><button id="exportResearch">Export my research</button></div>
+<p>Export my research saves a plain, unencrypted JSON file of your sources and claims for sharing. It needs no passphrase.</p>
 <input hidden id="importWorkspace" type="file" accept=".paleo">
 <output role="status" id="backupResult"></output>
 </dialog>
@@ -318,21 +317,12 @@
       <div class="aiLocation"><button id="aiPick" title="Pick a point on the map"><i data-icon="fit"></i><span></span></button>
         <select id="aiRadius" aria-label="Radius"><option value="25">25 km</option><option value="75">75 km</option><option value="150" selected>150 km</option><option value="300">300 km</option><option value="500">500 km</option></select>
       </div>
-      <div class="aiHint">Select up to five places. <span id="aiCount"></span></div>
+      <div class="aiHint">Select up to five catalogue places. <span id="aiCount"></span></div>
       <input id="aiFilter" type="search" aria-label="Filter nearby results" placeholder="Find a place or lab ID…" hidden>
       <div id="aiTargets"></div>
     </div>
     <div id="aiSettings">
-    <label>Research focus<select id="aiFocus">
-      <option value="overview">Site overview</option><option value="dating">Dating &amp; stratigraphy</option>
-      <option value="architecture">Architecture &amp; masonry</option><option value="finds">Finds &amp; materials</option><option value="landscape">Past landscapes</option>
-    </select></label>
-    <fieldset><legend>Sources per place</legend><div class="aiModes" id="aiDepth">
-      <label><input type="radio" name="aiDepth" value="1">Quick <b>1</b></label>
-      <label><input type="radio" name="aiDepth" value="2" checked>Balanced <b>2</b></label>
-      <label><input type="radio" name="aiDepth" value="3">Deep <b>3</b></label>
-    </div></fieldset>
-    <p class="aiHint">Preview searches public literature by name. Model calls start only when you run research.</p>
+    <p class="aiHint">Preview lists the public sources that will be read. Model calls start only when you run research.</p>
     <button id="aiPreview" class="aiPrimary">Preview sources <i data-icon="arrow"></i></button>
     </div>
     <button id="aiPrevious" hidden>View last research</button>
@@ -380,7 +370,6 @@
 <section id="claimShelf">
 <h3>Site claims</h3>
 <input id="claimSearch" type="search" aria-label="Search site claims" placeholder="Search claims and sources…">
-<select id="claimFilter" aria-label="Filter site claims" hidden></select>
 <div id="claimList"></div>
 </section>
 </dialog>

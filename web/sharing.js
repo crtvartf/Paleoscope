@@ -17,7 +17,8 @@ export function setupSharing({sites,site,selected,historyPanel,chosen,render,any
       p.set('map',[lat,lon,z,aspect].filter(Number.isFinite).map(n=>+n.toFixed(6)).join(','))
       if(region)p.set('region',region)
       for(const country of selectedCountries)p.append('country',country)
-      if(el('areaSelect').value&&el('areaSelect').value!=='angkor')p.set('area',el('areaSelect').value)
+      // Areas added at runtime from research records stay out of links.
+      if(el('areaSelect').value&&!('added' in el('areaSelect').selectedOptions[0].dataset))p.set('area',el('areaSelect').value)
     }
     for(const name of historyPanel.comparison())if(published.has(name))p.append('compare',name)
     for(const key of chosen)p.append('feature',key)
@@ -55,6 +56,11 @@ export function setupSharing({sites,site,selected,historyPanel,chosen,render,any
       result.textContent=await transfer(pass,file)
     }catch{result.textContent=file?'Restore failed. Check your passphrase, file and available storage.':'Backup failed. Check browser storage and try again.'}
     finally{controls.forEach(b=>b.disabled=false)}
+  }
+  el('exportResearch').onclick=async()=>{
+    const result=el('backupResult')
+    try{result.textContent=await (await import('./export.js')).downloadResearch()}
+    catch{result.textContent='Export failed. Try again.'}
   }
   el('exportWorkspace').onclick=()=>backup()
   el('importWorkspace').onchange=e=>{

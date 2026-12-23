@@ -1,4 +1,4 @@
-"""Private research integration on the site board, using fixture data only."""
+"""Site panel, library and claim-to-feature linking, using the committed dataset only."""
 from playwright.sync_api import sync_playwright
 from browser_checks import BROWSER, URL
 
@@ -7,16 +7,6 @@ with sync_playwright() as pw:
     for width in (1380,390):
         page=browser.new_page(viewport={'width':width,'height':845})
         page.set_default_timeout(8000)
-        def reply(route):
-            data=route.request.post_data_json
-            if data['action']!='site-claims':
-                route.continue_()
-                return
-            assert data['site']=='Giza'
-            citation=dict(id=34,title='Survey',credit='Team',locator='Section 3',quote='Original passage',url='https://example.org/study')
-            claim=dict(claim='A reported contour.',category='interpretation',topics=['Sphinx'],glyphHints=['statue'],citations=[citation])
-            route.fulfill(json={'report':dict(findings=[claim],flagged=[dict(claim,claim='Uncertain object',screen='wrong_or_uncertain_site')],comparisons=[])})
-        page.route('**/api/research',reply)
         page.goto(URL+'/#site=Giza')
         page.wait_for_selector('#openBoard')
         assert not page.locator('#openAI').count()
@@ -33,29 +23,22 @@ with sync_playwright() as pw:
         page.click('#library .close')
         page.click('#addFind')
         page.click('#chooseClaim summary')
-        page.fill('#claimLookup','Uncertain object')
-        page.locator('#claimMatches button',has_text='Uncertain object').first.click()
-        assert page.input_value('#findSource')=='https://example.org/study'
+        page.fill('#claimLookup','Khufu')
+        match=page.locator('#claimMatches button').first
+        match.click()
+        assert page.input_value('#findNote')
         page.click('#finds .close')
         page.click('#parentSite')
         page.click('#openBoard')
+        page.wait_for_selector('#board[open]')
+        # A research claim shows its verbatim quote, and + Feature prefills the feature form.
         if width<=740:page.click('#toggleClaims')
-        page.select_option('#claimFilter','draft')
-        assert 'A reported contour' in page.inner_text('#claimList')
-        assert 'Uncertain object' not in page.inner_text('#claimList')
-        page.click('#claimList [title="Link claim to feature"]')
-        assert page.input_value('#findNote')=='A reported contour.'
-        page.select_option('#findType','tool')
-        page.click('#findForm [type=submit]')
-        assert page.locator('#detail [data-find=tool]').count()==1
-        page.click('#claimList .sources')
-        assert 'Original passage' in page.inner_text('#boardSources')
-        page.keyboard.press('Escape')
-        assert not page.locator('#claimList .placeClaim').count()
-        page.locator('#claimList article').first.press('Enter')
-        assert page.locator('.paper').count()==1
-        if width<=740:page.click('#toggleClaims')
-        page.select_option('#claimFilter','review')
-        assert 'Check location' in page.text_content('#claimList'),page.text_content('#claimList')
-        page.close()
-        print(width,'site claims passed')
+        page.fill('#claimSearch','Khufu')
+        row=page.locator('#claimList article',has=page.locator('small',has_text='Curated source')).first
+        row.locator('button',has_text='Sources').click()
+        assert page.locator('#claimEvidence blockquote').first.inner_text().strip()
+        page.click('#boardSources .close')
+        note=row.locator('p').first.inner_text()
+        row.locator('button',has_text='+ Feature').click()
+        page.wait_for_selector('#finds[open]')
+        assert page.input_value('#findNote')==note,(page.input_value('#findNote'),note)
