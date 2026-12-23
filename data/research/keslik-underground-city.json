@@ -1,0 +1,127 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "trapdoor"
+      ],
+      "id": "keslik-underground-city-00358830",
+      "kind": "observation",
+      "note": "An elderly resident, quoted in 2025, recalls walking nearly 500 m inside and describes stone doors that work only from within.",
+      "old": -1,
+      "part": "",
+      "place": "Keşlik Underground City",
+      "quote": "Elder resident Kemal Taş recalls having ventured nearly 500 meters inside when he was a young man. He describes massive stone doors operable only from within",
+      "source": {
+        "class": "curated",
+        "credit": "Yeni Şafak (news report)",
+        "title": "Hidden underground city in Kayseri awaits protection and tourism (news report, Nov 2025)",
+        "url": "https://en.yenisafak.com/life/hidden-underground-city-in-kayseri-awaits-protection-3711179"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "keslik-underground-city-08693762",
+      "kind": "observation",
+      "note": "Blockages said to come from past flooding limit exploration, according to a resident quoted in 2025.",
+      "old": -1,
+      "part": "",
+      "place": "Keşlik Underground City",
+      "quote": "Metin added that limited access due to blockages caused by past flooding prevents deeper exploration.",
+      "source": {
+        "class": "curated",
+        "credit": "Yeni Şafak (news report)",
+        "title": "Hidden underground city in Kayseri awaits protection and tourism (news report, Nov 2025)",
+        "url": "https://en.yenisafak.com/life/hidden-underground-city-in-kayseri-awaits-protection-3711179"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "keslik-underground-city-0a0a72ac",
+      "kind": "interpretation",
+      "note": "Locals quoted in 2025 call the chambers catacombs used by Christians fleeing Byzantine and Roman persecution; no survey supports this.",
+      "old": -1,
+      "part": "",
+      "place": "Keşlik Underground City",
+      "quote": "Locals explain that these underground chambers — often referred to as “catacombs” — were once used by Christian communities fleeing Byzantine and Roman persecution.",
+      "source": {
+        "class": "curated",
+        "credit": "Yeni Şafak (news report)",
+        "title": "Hidden underground city in Kayseri awaits protection and tourism (news report, Nov 2025)",
+        "url": "https://en.yenisafak.com/life/hidden-underground-city-in-kayseri-awaits-protection-3711179"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "shaft"
+      ],
+      "id": "keslik-underground-city-0ca07a82",
+      "kind": "observation",
+      "note": "A Nov 2025 news report says narrow corridors lead to several rooms and ventilation shafts are visible.",
+      "old": -1,
+      "part": "",
+      "place": "Keşlik Underground City",
+      "quote": "Narrow corridors lead to multiple rooms, with ventilation shafts visible even today.",
+      "source": {
+        "class": "curated",
+        "credit": "Yeni Şafak (news report)",
+        "title": "Hidden underground city in Kayseri awaits protection and tourism (news report, Nov 2025)",
+        "url": "https://en.yenisafak.com/life/hidden-underground-city-in-kayseri-awaits-protection-3711179"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "keslik-underground-city-1a23d754",
+      "kind": "observation",
+      "note": "A local resident says a stair leads into a place locals call Kestel, with corridors and several rooms.",
+      "old": -1,
+      "part": "",
+      "place": "Keşlik Underground City",
+      "quote": "Halk arasında ‘Kestel’ adı verilmiş olan yer altı şehrine girdiğimizde bizi bir merdiven karşılıyor. İçeride koridorlar ve farklı farklı odalar bulunmakta.",
+      "source": {
+        "class": "curated",
+        "credit": "Sözcü (news report)",
+        "title": "1700 yıllık mağaralar turizme kazandırılacak (news report)",
+        "url": "https://www.sozcu.com.tr/1700-yillik-magaralar-turizme-kazandirilacak-p262431"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "keslik-underground-city-bc0769eb",
+      "kind": "interpretation",
+      "note": "A resident says a large underground city beneath the rocks deserves professional research, meaning its extent is unconfirmed.",
+      "old": -1,
+      "part": "",
+      "place": "Keşlik Underground City",
+      "quote": "says the existence of a large underground city beneath the rocks deserves professional research.",
+      "source": {
+        "class": "curated",
+        "credit": "Yeni Şafak (news report)",
+        "title": "Hidden underground city in Kayseri awaits protection and tourism (news report, Nov 2025)",
+        "url": "https://en.yenisafak.com/life/hidden-underground-city-in-kayseri-awaits-protection-3711179"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Keşlik Underground City"
+}

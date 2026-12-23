@@ -1,0 +1,497 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-rawash-0c85fa92",
+      "kind": "observation",
+      "note": "On the east side there is a cult niche to the north and a L-shaped chapel to the south.",
+      "old": -1,
+      "part": "cemetery F mastabas",
+      "place": "Abu Rawash",
+      "quote": "On the east side there is a cult niche to the north and a L-shaped chapel to the south.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Rawash",
+        "url": "https://en.wikipedia.org/wiki/Abu_Rawash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abu-rawash-10928192",
+      "kind": "interpretation",
+      "note": "Excavations led by Michel Baud of the Louvre suggest the pyramid was more than half finished and would have matched Menkaure's in size, against older views that it was left unfinished.",
+      "old": -1,
+      "part": "completion dispute",
+      "place": "Pyramid of Djedefre",
+      "quote": "recent excavations at Abu Rawash carried out by Dr. Michel Baud of the Louvre Museum in Paris suggest the pyramid was in fact more than half finished.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djedefre (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djedefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "abu-rawash-12386b4b",
+      "kind": "interpretation",
+      "note": "Whether it was a pyramid or a mastaba is debated, since some Egyptologists see its shape as a mastaba.",
+      "old": -1,
+      "part": "form",
+      "place": "Lepsius I Pyramid",
+      "quote": "The shape of the monument is still subject to debate since some Egyptologists see it as a mastaba .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius I Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_I_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-rawash-1f9edf29",
+      "kind": "observation",
+      "note": "A rectangular enclosure wall oriented north-south recalls those of Djoser and Sekhemkhet, a return to an earlier tradition.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Pyramid of Djedefre",
+      "quote": "The builder also returned to an earlier architectural tradition by constructing a rectangular enclosure wall oriented north–south, similar to those of Djoser and Sekhemkhet.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djedefre (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djedefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abu-rawash-2cb346ab",
+      "kind": "observation",
+      "note": "The site holds Egypt's most northerly pyramid, the mostly ruined Pyramid of Djedefre, son and successor of Khufu.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Djedefre",
+      "quote": "is the site of Egypt 's most northerly pyramid , also known as the lost pyramid – the mostly ruined Pyramid of Djedefre , the son and successor of Khufu",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Rawash",
+        "url": "https://en.wikipedia.org/wiki/Abu_Rawash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "outcrop"
+      ],
+      "id": "abu-rawash-326226c3",
+      "kind": "interpretation",
+      "note": "The French-Swiss team reports a finished pyramid of 200 by 125 cubits built over a natural rock promontory forming about 45 percent of the core, which weakens the argument that a short reign left it unfinished.",
+      "old": -1,
+      "part": "completion dispute",
+      "place": "Pyramid of Djedefre",
+      "quote": "Therefore, the argument that Djedefre enjoyed a short reign because his pyramid was unfinished is somewhat discredited.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Djedefre (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Djedefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop",
+        "pyramid",
+        "quarry"
+      ],
+      "id": "abu-rawash-500a62ee",
+      "kind": "observation",
+      "note": "Quarrying at Abu Rawash began in Roman times and left little apart from a few courses of stone superimposed upon the natural hillock that formed part of the pyramid's core.",
+      "old": -1,
+      "part": "quarrying and core",
+      "place": "Pyramid of Djedefre",
+      "quote": "Quarrying , which began in Roman times, has left little apart from a few courses of stone superimposed upon the natural hillock that formed part of the pyramid's core.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Rawash",
+        "url": "https://en.wikipedia.org/wiki/Abu_Rawash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick",
+        "pyramid"
+      ],
+      "id": "abu-rawash-53115ff4",
+      "kind": "observation",
+      "note": "The ruin of a large mudbrick monument east of Djedefre's pyramid, not attributed to any ruler; its name comes from placing first in Lepsius's list.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius I Pyramid",
+      "quote": "The Lepsius I Pyramid is the ruin of a large mud brick monument in Abu Rawash near Cairo .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius I Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_I_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "abu-rawash-54443f49",
+      "kind": "observation",
+      "note": "A red quartzite head of Djedefre, probably from a ka statue, is held in the Louvre; the king's name and Horus name Kheper appear on related statue fragments.",
+      "old": -1,
+      "part": "finds",
+      "place": "Pyramid of Djedefre",
+      "quote": "Red Quartzite head of Djedefre, likely a part of a Ka statue , in the Louvre",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Djedefre (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Djedefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abu-rawash-5e631126",
+      "kind": "observation",
+      "note": "In Lepsius's list of pyramids, number III is a subsidiary pyramid of Djedefre's complex at Abu Rawash.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of Djedefre",
+      "quote": "III Abu Rawash Pyramid complex of Djedefre, subsidiary pyramid",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius list of pyramids (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_list_of_pyramids"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "under"
+      ],
+      "id": "abu-rawash-619aea2d",
+      "kind": "observation",
+      "note": "The chambers lie beneath the pyramid rather than inside it, built by a pit-and-ramp method in a pit 21 by 9 m and 20 m deep cut into a natural mound, then filled in before the pyramid was erected.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Pyramid of Djedefre",
+      "quote": "Djedefre dug a pit 21 m × 9 m and 20 m deep in the natural mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djedefre (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djedefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-rawash-6dc5a1b0",
+      "kind": "observation",
+      "note": "Around fifty mastabas lie about one and a half kilometres from Djedefre's pyramid.",
+      "old": -1,
+      "part": "cemetery F mastabas",
+      "place": "Abu Rawash",
+      "quote": "around fifty mastabas (located one and a half kilometres from Djedefre’s pyramid)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Rawash",
+        "url": "https://en.wikipedia.org/wiki/Abu_Rawash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abu-rawash-6f27ae0a",
+      "kind": "observation",
+      "note": "Egypt's northernmost pyramid, believed built by Khufu's son Djedefre, now mostly ruins at Abu Rawash; its excavation report was published in 2011.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Djedefre",
+      "quote": "The pyramid of Djedefre is Egypt's northernmost pyramid .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djedefre (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djedefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-rawash-6f74d762",
+      "kind": "observation",
+      "note": "Abu Rawash lies 8 kilometres (5.0 mi) north of Giza.",
+      "old": -1,
+      "part": "general",
+      "place": "Abu Rawash",
+      "quote": "8 kilometres (5.0 mi) north of Giza",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Rawash",
+        "url": "https://en.wikipedia.org/wiki/Abu_Rawash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-rawash-6fdc220b",
+      "kind": "observation",
+      "note": "Proposed First to Second Dynasty dates for the Abu Rawash funerary boats could not be confirmed by stratigraphy or absolute dating.",
+      "old": -1,
+      "part": "funerary boats",
+      "place": "Abu Rawash",
+      "quote": "However their proposed dates, between 1st and 2nd Dynasty, could not be confirmed by either stratigraphy or absolute dating.",
+      "source": {
+        "class": "curated",
+        "credit": "Yann Tristant · 2014",
+        "title": "The 1st Dynasty funerary boats of Abu Rawash",
+        "url": "https://researchers.mq.edu.au/en/publications/07108280-2cd3-4979-bda5-21d87883592f"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abu-rawash-77fd31f1",
+      "kind": "observation",
+      "note": "Djedefre’s pyramid at Abu Rawash is a Fourth Dynasty monument built by Khufu’s son and successor.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Pyramid of Djedefre",
+      "quote": "Djedefre’s pyramid at Abu Rawash is a Fourth Dynasty monument built by Khufu’s son and successor.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Abu Rawash",
+        "title": "Abu Rawash’s Fourth Dynasty pyramid and the video’s early-block claim | Ancient Nerds",
+        "url": "https://ancientnerds.com/news-archive/abu-rawashs-fourth-dynasty-pyramid-and-the-videos-early-block-claim-7242"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-rawash-7c3cad65",
+      "kind": "observation",
+      "note": "Lepsius numbered the pyramids from north to south starting at Abu Rawash and recorded 67 pyramids and 130 tombs, a few of which are now known to be mastabas.",
+      "old": -1,
+      "part": "list",
+      "place": "Satellite pyramid of Djedefre",
+      "quote": "The pyramids, dating from the Third Dynasty (c. 2686–2613 BCE) until the Thirteenth Dynasty (c. 1800–1650 BCE), were given Roman numerals from north to south, starting from Abu Rawash in the north.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius list of pyramids (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_list_of_pyramids"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "abu-rawash-90041d07",
+      "kind": "observation",
+      "note": "Destruction began at the end of the New Kingdom at the latest and was intense in Roman and early Christian times; as late as the 19th century stone left at about three hundred camel loads a day.",
+      "old": -1,
+      "part": "quarrying",
+      "place": "Pyramid of Djedefre",
+      "quote": "It has been proven, moreover, that at the end of the nineteenth century, stone was still being hauled away at the rate of three hundred camel loads a day.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djedefre (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djedefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-rawash-b2ee8b05",
+      "kind": "observation",
+      "note": "The fourth dynasty necropolis at Abu Rawash (cemetery F) lies some distance from Djedefre’s pyramid, and its mastabas seem to have been built to order and laid out in a more haphazard manner, unlike the fourth dynasty mastabas of Giza.",
+      "old": -1,
+      "part": "cemetery F mastabas",
+      "place": "Abu Rawash",
+      "quote": "the fourth dynasty necropolis at Abu Rawash (cemetery F) lies some distance from Djedefre’s pyramid and the mastabas seem to have been built to order and laid out in a more haphazard manner",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Rawash",
+        "url": "https://en.wikipedia.org/wiki/Abu_Rawash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "abu-rawash-b7b7c819",
+      "kind": "observation",
+      "note": "Some of the southern chapels have brick annexes to extend them.",
+      "old": -1,
+      "part": "cemetery F mastabas",
+      "place": "Abu Rawash",
+      "quote": "Some of the southern chapels have brick annexes to extend them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Rawash",
+        "url": "https://en.wikipedia.org/wiki/Abu_Rawash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abu-rawash-ebc0f18a",
+      "kind": "observation",
+      "note": "The pyramid of Djedefre at Abu Rawash is also known as Radjedef.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Djedefre",
+      "quote": "the pyramid of Djedefre (also known as Radjedef)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Rawash",
+        "url": "https://en.wikipedia.org/wiki/Abu_Rawash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "outcrop"
+      ],
+      "id": "abu-rawash-f4bd2b4d",
+      "kind": "observation",
+      "note": "Rock foundations of the Kephren and Kheops pyramids are examined in comparison with other Fourth Dynasty monuments: the Sphinx, Queen Kentkawes' mastaba and the Abu Rawash pyramid.",
+      "old": -1,
+      "part": "rock foundations",
+      "place": "Pyramid of Djedefre",
+      "quote": "Rock foundations of the Kephren and Kheops pyramids are examined in comparison with other Fourth Dynasty monuments: the Sphinx, Queen Kentkawes' mastaba and the Abu Rawash pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Suzanne Raynaud, Henri De La Boisse, Farid Mahmoud Makroum, Joël Bertho · 2008",
+        "title": "Geological and Geomorphological study of the original hill at the base of Fourth Dynasty Egyptian monuments. Etude géologique et géomorphologique de la colline originelle à la base des monuments de la quatrième dynastie égyptienne",
+        "url": "https://hal.science/hal-00319586v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-rawash-f855b1fa",
+      "kind": "interpretation",
+      "note": "John Perring in 1837 thought it a very early pyramid, the Pyramid of Djer, while Lepsius dated it to the late Third Dynasty and proposed the Pyramid of Huni.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Lepsius I Pyramid",
+      "quote": "However, Lepsius dated the pyramid to the late 3rd dynasty and proposed it was the Pyramid of Huni .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius I Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_I_Pyramid"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "AhlyMan",
+      "credit": "AhlyMan · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Djedefre · Burial pit",
+      "license": "Public domain",
+      "place": "Pyramid of Djedefre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Abu_Rawash_Burial_Pit.jpg/500px-Abu_Rawash_Burial_Pit.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abu_Rawash_Burial_Pit.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djedefre · Boat pit",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Djedefre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/RowashPyramidBoatPit2.jpg/500px-RowashPyramidBoatPit2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:RowashPyramidBoatPit2.jpg"
+    },
+    {
+      "author": "AhlyMan",
+      "credit": "AhlyMan · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Djedefre · ruined stub of the pyramid",
+      "license": "Public domain",
+      "place": "Pyramid of Djedefre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Abu_Rawash_Pyramid.jpg/500px-Abu_Rawash_Pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abu_Rawash_Pyramid.jpg"
+    },
+    {
+      "author": "Scan by NYPL",
+      "credit": "Scan by NYPL · Public domain",
+      "kind": "Images",
+      "label": "Lepsius I Pyramid · historic photograph of the mudbrick pyramid from the south-east",
+      "license": "Public domain",
+      "place": "Lepsius I Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Abu_Roash_%28Ab%C3%BB_Raww%C3%A2sh_Site%29-_Ziegel_Pyramide_von_S%C3%BCdosten%3B_Ziegel_Pyramide_von_Nordwesten_%28NYPL_b14291191-37515%29.jpg/500px-Abu_Roash_%28Ab%C3%BB_Raww%C3%A2sh_Site%29-_Ziegel_Pyramide_von_S%C3%BCdosten%3B_Ziegel_Pyramide_von_Nordwesten_%28NYPL_b14291191-37515%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abu_Roash_%28Ab%C3%BB_Raww%C3%A2sh_Site%29-_Ziegel_Pyramide_von_S%C3%BCdosten%3B_Ziegel_Pyramide_von_Nordwesten_%28NYPL_b14291191-37515%29.jpg"
+    }
+  ],
+  "site": "Abu Rawash"
+}

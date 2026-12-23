@@ -1,0 +1,220 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "umataka-site-13b664c7",
+      "kind": "observation",
+      "note": "The site is the type site of flame-style pottery, the Umataka type; Sanjūinaba, across a stream, has an early Late Jōmon style.",
+      "old": -1,
+      "part": "",
+      "place": "Umataka Site",
+      "quote": "馬高遺跡はいわゆる 火炎土器 （「馬高式」土器）の 標式遺跡 となっている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "馬高遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "umataka-site-17752657",
+      "kind": "observation",
+      "note": "A reconstructed pit dwelling has been open to the public since 2011.",
+      "old": -1,
+      "part": "",
+      "place": "Umataka Site",
+      "quote": "2011年 （平成23年）からは、復元された 竪穴建物 が一般公開されている",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "馬高遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "umataka-site-2361ab38",
+      "kind": "observation",
+      "note": "The dogū from Umataka is known as Miss Umataka.",
+      "old": -1,
+      "part": "",
+      "place": "Umataka Site",
+      "quote": "出土した土偶は「ミス馬高」と呼ばれている",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "馬高遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "umataka-site-6d490b11",
+      "kind": "observation",
+      "note": "The flame-style pot excavated in 1936 by Kondō Tokusaburō is the standard for the type and became an Important Cultural Property in 1990.",
+      "old": -1,
+      "part": "",
+      "place": "Umataka Site",
+      "quote": "1936年 （ 昭和 11年）に近藤篤三郎によって発掘されたもの。新潟県および福島県西部に分布する、いわゆる火焔型土器の標準となる土器であり、学史的にも重要である",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "馬高遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "umataka-site-7c050544",
+      "kind": "observation",
+      "note": "Umataka is a Middle Jōmon site on a hill west of the Shinano River in Nagaoka; with the neighbouring Late Jōmon Sanjūinaba site it is a designated Historic Site (1979).",
+      "old": -1,
+      "part": "",
+      "place": "Umataka Site",
+      "quote": "信濃川 西岸の丘陵上に立地している。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "馬高遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "tool"
+      ],
+      "id": "umataka-site-8f75ebde",
+      "kind": "observation",
+      "note": "The finds are designated Important Cultural Properties: 127 pot and clay items and 173 stone items.",
+      "old": -1,
+      "part": "",
+      "place": "Umataka Site",
+      "quote": "土器・土製品 127点 石器・石製品 173点",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "馬高遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "ceramic",
+        "bead"
+      ],
+      "id": "umataka-site-bc392610",
+      "kind": "observation",
+      "note": "Rich ritual finds include dogū, earrings, stone rods and jade beads.",
+      "old": -1,
+      "part": "",
+      "place": "Umataka Site",
+      "quote": "土偶 、 耳飾 、 石棒 、 ヒスイ 製玉類などの各種の祭祀にかかわる 遺物 も豊富に認められる。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "馬高遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Daderot",
+      "credit": "Daderot · CC0",
+      "kind": "Images",
+      "label": "Umataka Site · Jomon Vessel with Flame-like Ornamentation, attributed provenance Umataka, Nagaoka-shi, Niigata, Jomon period, 3000-2000 BC - Tokyo National Museum -",
+      "license": "CC0",
+      "place": "Umataka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Jomon_Vessel_with_Flame-like_Ornamentation%2C_attributed_provenance_Umataka%2C_Nagaoka-shi%2C_Niigata%2C_Jomon_period%2C_3000-2000_BC_-_Tokyo_National_Museum_-_DSC05620.JPG/500px-Jomon_Vessel_with_Flame-like_Ornamentation%2C_attributed_provenance_Umataka%2C_Nagaoka-shi%2C_Niigata%2C_Jomon_period%2C_3000-2000_BC_-_Tokyo_National_Museum_-_DSC05620.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Jomon_Vessel_with_Flame-like_Ornamentation%2C_attributed_provenance_Umataka%2C_Nagaoka-shi%2C_Niigata%2C_Jomon_period%2C_3000-2000_BC_-_Tokyo_National_Museum_-_DSC05620.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Umataka Site · 馬高遺跡出土 深鉢形土器 火焔型土器",
+      "license": "Public domain",
+      "place": "Umataka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E6%B7%B1%E9%89%A2%E5%BD%A2%E5%9C%9F%E5%99%A8_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG/500px-%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E6%B7%B1%E9%89%A2%E5%BD%A2%E5%9C%9F%E5%99%A8_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E6%B7%B1%E9%89%A2%E5%BD%A2%E5%9C%9F%E5%99%A8_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Umataka Site · 馬高遺跡出土 浅鉢形土器 火焔型土器",
+      "license": "Public domain",
+      "place": "Umataka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E6%B5%85%E9%89%A2%E5%BD%A2%E5%9C%9F%E5%99%A8_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG/500px-%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E6%B5%85%E9%89%A2%E5%BD%A2%E5%9C%9F%E5%99%A8_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E6%B5%85%E9%89%A2%E5%BD%A2%E5%9C%9F%E5%99%A8_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Umataka Site · 馬高遺跡出土 石製品 石棒",
+      "license": "Public domain",
+      "place": "Umataka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%9F%B3%E8%A3%BD%E5%93%81_%E7%9F%B3%E6%A3%92.JPG/500px-%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%9F%B3%E8%A3%BD%E5%93%81_%E7%9F%B3%E6%A3%92.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%9F%B3%E8%A3%BD%E5%93%81_%E7%9F%B3%E6%A3%92.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Umataka Site · 馬高遺跡出土 土偶",
+      "license": "Public domain",
+      "place": "Umataka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E5%9C%9F%E5%81%B6.JPG/500px-%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E5%9C%9F%E5%81%B6.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E5%9C%9F%E5%81%B6.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Umataka Site · 馬高遺跡出土 土版",
+      "license": "Public domain",
+      "place": "Umataka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E5%9C%9F%E7%89%88.JPG/500px-%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E5%9C%9F%E7%89%88.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E9%AB%98%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E5%9C%9F%E7%89%88.JPG"
+    },
+    {
+      "author": "photo: Qurren Taken with Canon IXY 430F (Digital IXUS 245 HS)",
+      "credit": "photo: Qurren Taken with Canon IXY 430F (Digital IXUS 245 HS) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Umataka Site · Umataka Jomon Museum",
+      "license": "CC BY-SA 3.0",
+      "place": "Umataka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Umataka_Jomon_Museum.jpg/500px-Umataka_Jomon_Museum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Umataka_Jomon_Museum.jpg"
+    }
+  ],
+  "site": "Umataka Site"
+}

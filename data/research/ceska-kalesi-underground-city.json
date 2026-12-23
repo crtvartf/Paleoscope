@@ -1,0 +1,220 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ceska-kalesi-underground-city-0ce5cdad",
+      "kind": "observation",
+      "note": "Galleries from the north entrance open into a large rectangular hall with barrel-vaulted ceilings about 1.3 m high and many niches.",
+      "old": -1,
+      "part": "northern part",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "Birinden girildikten sonra 10 metre mesafee geniş dikdörtgen şeklinde bir salona çıkılmakta ve bu salona iki büyük oda kapısı, iki küçük oda ve karşılıklı iki galeri kapısı açılmaktadır.",
+      "source": {
+        "class": "curated",
+        "credit": "Yozgat İl Kültür ve Turizm Müdürlüğü, Türkiye Ministry of Culture and Tourism",
+        "title": "Arkeolojik Sit Alanları (Çeşka Yer Altı Şehri)",
+        "url": "https://yozgat.ktb.gov.tr/TR-92283/arkeolojik-sit-alanlari.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ceska-kalesi-underground-city-15768956",
+      "kind": "observation",
+      "note": "The south entrance leads into a half-collapsed two-storey rock-cut space with three rooms, a niche and an air vent, but its galleries are partly filled.",
+      "old": -1,
+      "part": "southern part",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "İkinci bir giriş yeri olan güney kısmında iki katlı ve kayaya oyulmuş mekanın yarısı yıkılmış olup, iki ayrı odadan iki ayrı galeri ile içeri girilmektedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Yozgat İl Kültür ve Turizm Müdürlüğü, Türkiye Ministry of Culture and Tourism",
+        "title": "Arkeolojik Sit Alanları (Çeşka Yer Altı Şehri)",
+        "url": "https://yozgat.ktb.gov.tr/TR-92283/arkeolojik-sit-alanlari.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ceska-kalesi-underground-city-29c31dd9",
+      "kind": "observation",
+      "note": "Large and small rock-cut tombs are recorded at the highest part of the complex.",
+      "old": -1,
+      "part": "highest level",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "Yeraltı şehrinin en üst kısmında kayalara oyulmuş büyük ve küçük kaya mezarları tespit edilmiştir.",
+      "source": {
+        "class": "curated",
+        "credit": "Yozgat İl Kültür ve Turizm Müdürlüğü, Türkiye Ministry of Culture and Tourism",
+        "title": "Arkeolojik Sit Alanları (Çeşka Yer Altı Şehri)",
+        "url": "https://yozgat.ktb.gov.tr/TR-92283/arkeolojik-sit-alanlari.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "ceska-kalesi-underground-city-392f51ec",
+      "kind": "observation",
+      "note": "Surface pottery from the hill slopes includes plain and slipped Roman and Byzantine sherds and painted Phrygian ware.",
+      "old": -1,
+      "part": "",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "Tepenin eteklerinden yıkıntı taşlar arasında tek renkli astarlı ve astarsız Roma, Bizans ve boyalı Frig seramiğine rastlanılmıştır.",
+      "source": {
+        "class": "curated",
+        "credit": "Yozgat İl Kültür ve Turizm Müdürlüğü, Türkiye Ministry of Culture and Tourism",
+        "title": "Arkeolojik Sit Alanları (Çeşka Yer Altı Şehri)",
+        "url": "https://yozgat.ktb.gov.tr/TR-92283/arkeolojik-sit-alanlari.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ceska-kalesi-underground-city-3afaa4c5",
+      "kind": "observation",
+      "note": "An anthropomorphic rock-cut tomb (khamosorion type) near the summit measures 1.94 x 0.65 m and 0.72 m deep.",
+      "old": -1,
+      "part": "summit tomb M22",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "Antropomorfik Khamosorion tipindeki mezarın dış ölçüleri 1,94 x 0,65 m, iç ölçüleri 1,91 x 0,55 m ve derinliği de 0,72 m’dir.",
+      "source": {
+        "class": "curated",
+        "credit": "Hacer Sancaktar and Kudret Sezgin · Cedrus",
+        "title": "Son Dönem Araştırmaları Işığında Yozgat ve Çevresindeki Kaya Mezarları (Cedrus VIII, 2020)",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1184307"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ceska-kalesi-underground-city-559e86c3",
+      "kind": "observation",
+      "note": "The 2008 cleaning revealed a rock-cut east-west chapel of 5.65 x 2.02 m in the south-west of the fortress.",
+      "old": -1,
+      "part": "south-west chapel",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "2008 yılında Yozgat Müze Müdürlüğü tarafından yapılan temizlik çalışmaları sonucunda kalenin güneybatı kısmında 5,65 x 2,02 m boyutlarında, doğu-batı doğrultulu, kayaya oyulmuş bir şapel tespit edilmiştir.",
+      "source": {
+        "class": "curated",
+        "credit": "Hacer Sancaktar and Kudret Sezgin · Cedrus",
+        "title": "Son Dönem Araştırmaları Işığında Yozgat ve Çevresindeki Kaya Mezarları (Cedrus VIII, 2020)",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1184307"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ceska-kalesi-underground-city-ab34adde",
+      "kind": "interpretation",
+      "note": "The authors report an identification of the mountain with Piskurunuwa, a place in Hittite texts visited on royal cult journeys, which would make its sanctity Hittite in origin.",
+      "old": -1,
+      "part": "",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "Hitit metinlerinde adı geçen ve kralın kült gezileri sırasında uğradığı “Piskurunuwa” ile özdeşleştirilmesi",
+      "source": {
+        "class": "curated",
+        "credit": "Hacer Sancaktar and Kudret Sezgin · Cedrus",
+        "title": "Son Dönem Araştırmaları Işığında Yozgat ve Çevresindeki Kaya Mezarları (Cedrus VIII, 2020)",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1184307"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "waterworks"
+      ],
+      "id": "ceska-kalesi-underground-city-ad8c4d45",
+      "kind": "observation",
+      "note": "Two tunnels run into the rock north-east of the chapel, and a cistern about 1.4 m across lies to its north-west.",
+      "old": -1,
+      "part": "",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "Şapelin hemen kuzeydoğusunda dağın içlerine doğru giden iki tünel ve ayrıca kuzeybatısında kısa bir koridorla geçiş sağlanan yaklaşık 1,40 m çapında sarnıç yer almaktadır.",
+      "source": {
+        "class": "curated",
+        "credit": "Hacer Sancaktar and Kudret Sezgin · Cedrus",
+        "title": "Son Dönem Araştırmaları Işığında Yozgat ve Çevresindeki Kaya Mezarları (Cedrus VIII, 2020)",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1184307"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ceska-kalesi-underground-city-ba9d9040",
+      "kind": "observation",
+      "note": "The directorate lists three entrances; the main one on the north-west side is closed.",
+      "old": -1,
+      "part": "entrances",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "Üç ayrı yerden girildiği tespit edilen yeraltı şehrinin kuzeybatı kısmındaki esas giriş kapısı kapanmıştır.",
+      "source": {
+        "class": "curated",
+        "credit": "Yozgat İl Kültür ve Turizm Müdürlüğü, Türkiye Ministry of Culture and Tourism",
+        "title": "Arkeolojik Sit Alanları (Çeşka Yer Altı Şehri)",
+        "url": "https://yozgat.ktb.gov.tr/TR-92283/arkeolojik-sit-alanlari.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ceska-kalesi-underground-city-d1a9b527",
+      "kind": "interpretation",
+      "note": "The authors suggest the stepped entrance and summit position hint that the place was seen as sacred.",
+      "old": -1,
+      "part": "summit platform",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "Gerek kalenin çevreye hakim en üst noktasında bulunması, gerekse de basamaklı bir girişe sahip olması, yapıya bir kutsallık atfedildiği görüşünü akla getirmektedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Hacer Sancaktar and Kudret Sezgin · Cedrus",
+        "title": "Son Dönem Araştırmaları Işığında Yozgat ve Çevresindeki Kaya Mezarları (Cedrus VIII, 2020)",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1184307"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ceska-kalesi-underground-city-e1205333",
+      "kind": "observation",
+      "note": "The Yozgat Museum cleaned the galleries in 2008.",
+      "old": -1,
+      "part": "",
+      "place": "Çeşka Kalesi Underground City",
+      "quote": "Müze Müdürlüğünce 2008 Yılında galerilerde temizlik çalışması yapılmıştır.",
+      "source": {
+        "class": "curated",
+        "credit": "Yozgat İl Kültür ve Turizm Müdürlüğü, Türkiye Ministry of Culture and Tourism",
+        "title": "Arkeolojik Sit Alanları (Çeşka Yer Altı Şehri)",
+        "url": "https://yozgat.ktb.gov.tr/TR-92283/arkeolojik-sit-alanlari.html"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Çeşka Kalesi Underground City"
+}

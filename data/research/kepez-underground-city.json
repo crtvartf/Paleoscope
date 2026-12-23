@@ -1,0 +1,218 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor"
+      ],
+      "id": "kepez-underground-city-1bc629ff",
+      "kind": "observation",
+      "note": "Showcaves counts 14 entrances around the hill, each closed by a huge circular rock rolled across the passage.",
+      "old": -1,
+      "part": "",
+      "place": "Kepez Underground City",
+      "quote": "This city has 14 entrances on all sides of the hill. Each is closed by a huge circular rock, which is rolled to close the passage.",
+      "source": {
+        "class": "independent",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Subterranea of Turkey: Kepez Yeraltı Şehri",
+        "url": "https://showcaves.com/english/tr/subterranea/Kepez.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kepez-underground-city-34db262e",
+      "kind": "observation",
+      "note": "Excavation and cleaning took place in 2002 with the Kırşehir governorate's support.",
+      "old": -1,
+      "part": "",
+      "place": "Kepez Underground City",
+      "quote": "2002 yılında yeraltı şehrinde kazı ve temizlik çalışması yapılmış",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Kırşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Kepez Yeraltı Şehri",
+        "url": "https://kirsehir.ktb.gov.tr/TR-195659/kepez-yeralti-sehri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kepez-underground-city-42d6b9a2",
+      "kind": "interpretation",
+      "note": "The MTA authors say the city was made in the Early Christian period and is the largest underground city in the Kırşehir area.",
+      "old": -1,
+      "part": "",
+      "place": "Kepez Underground City",
+      "quote": "Kepez Yeraltı şehri Erken Hıristiyanlık döneminde yapılmış olup, Kırşehir yöresinde bulunan en büyük yeraltı şehridir.",
+      "source": {
+        "class": "curated",
+        "credit": "Çakır et al. (MTA) · 69. Türkiye Jeoloji Kurultayı, 2016",
+        "title": "Yeraltı Şehirlerinin Mağaracılık Yöntemleri ile Ölçümü ve Korunmasına Yönelik Bir Çalışma: Kepez Yeraltı Şehri (Kırşehir)",
+        "url": "https://www.jmo.org.tr/resimler/ekler/ea0928fac8d3019_ek.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "stonetype"
+      ],
+      "id": "kepez-underground-city-45b9a089",
+      "kind": "observation",
+      "note": "An MTA geological paper places the city in the easily dug Kızılöz Formation, Oligocene-Lower Miocene river-deposited conglomerate, sandstone and mudstone.",
+      "old": -1,
+      "part": "",
+      "place": "Kepez Underground City",
+      "quote": "Kazılması kolay olan Kızılöz Formasyonun içerisinde Kepez Yeraltı Şehri oluşmuştur.",
+      "source": {
+        "class": "curated",
+        "credit": "Çakır et al. (MTA) · 69. Türkiye Jeoloji Kurultayı, 2016",
+        "title": "Yeraltı Şehirlerinin Mağaracılık Yöntemleri ile Ölçümü ve Korunmasına Yönelik Bir Çalışma: Kepez Yeraltı Şehri (Kırşehir)",
+        "url": "https://www.jmo.org.tr/resimler/ekler/ea0928fac8d3019_ek.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kepez-underground-city-4789e948",
+      "kind": "phase",
+      "note": "Showcaves lists a 3rd-4th century construction date with no named excavation.",
+      "old": 1700,
+      "part": "",
+      "place": "Kepez Underground City",
+      "quote": "3rd and 4th century cave city built.",
+      "source": {
+        "class": "independent",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Subterranea of Turkey: Kepez Yeraltı Şehri",
+        "url": "https://showcaves.com/english/tr/subterranea/Kepez.html"
+      },
+      "young": 1600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kepez-underground-city-530aa209",
+      "kind": "observation",
+      "note": "Many passages and rooms have red walls and a white ceiling, because the rock is of two colours.",
+      "old": -1,
+      "part": "",
+      "place": "Kepez Underground City",
+      "quote": "Unique is the fact that the rocks have two different colours, many passages and rooms have red walls and a white ceiling.",
+      "source": {
+        "class": "independent",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Subterranea of Turkey: Kepez Yeraltı Şehri",
+        "url": "https://showcaves.com/english/tr/subterranea/Kepez.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kepez-underground-city-97fb60a1",
+      "kind": "interpretation",
+      "note": "Showcaves reads the regular plan as the result of planned construction rather than digging as needed, on a hilltop beside the village; this is its inference.",
+      "old": -1,
+      "part": "",
+      "place": "Kepez Underground City",
+      "quote": "This is probably a result of a planned construction of the structure instead of being dug as needed.",
+      "source": {
+        "class": "independent",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Subterranea of Turkey: Kepez Yeraltı Şehri",
+        "url": "https://showcaves.com/english/tr/subterranea/Kepez.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kepez-underground-city-a54c7c0d",
+      "kind": "observation",
+      "note": "The directorate describes rectangular halls in groups of three linked by galleries and tunnels, calling it one of the most orderly underground cities in Cappadocia.",
+      "old": -1,
+      "part": "",
+      "place": "Kepez Underground City",
+      "quote": "Dikdörtgen şeklinde üçerli gruplar hâlindeki salonlar ve bu salonları birbirine bağlayan galeri ve tünellerden oluşmaktadır.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Kırşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Kepez Yeraltı Şehri",
+        "url": "https://kirsehir.ktb.gov.tr/TR-195659/kepez-yeralti-sehri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kepez-underground-city-d2b0bb44",
+      "kind": "interpretation",
+      "note": "Showcaves calls it the most beautiful and largest of the underground cities, a broader 'largest' claim than the MTA's regional one.",
+      "old": -1,
+      "part": "",
+      "place": "Kepez Underground City",
+      "quote": "This is considered the most beautiful and largest of the underground cities.",
+      "source": {
+        "class": "independent",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Subterranea of Turkey: Kepez Yeraltı Şehri",
+        "url": "https://showcaves.com/english/tr/subterranea/Kepez.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kepez-underground-city-d5601292",
+      "kind": "observation",
+      "note": "The MTA survey identified 4 entrances and a neighbouring tunnel; showcaves counts 14 entrances instead.",
+      "old": -1,
+      "part": "",
+      "place": "Kepez Underground City",
+      "quote": "Yeraltı Şehrinin tespit edilen 4 girişi bulunmakta olup hemen yanında bir tünel daha tespit edilmiştir.",
+      "source": {
+        "class": "curated",
+        "credit": "Çakır et al. (MTA) · 69. Türkiye Jeoloji Kurultayı, 2016",
+        "title": "Yeraltı Şehirlerinin Mağaracılık Yöntemleri ile Ölçümü ve Korunmasına Yönelik Bir Çalışma: Kepez Yeraltı Şehri (Kırşehir)",
+        "url": "https://www.jmo.org.tr/resimler/ekler/ea0928fac8d3019_ek.pdf"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Hajo-Muc",
+      "credit": "Hajo-Muc · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kepez Underground City · rock-cut room",
+      "license": "CC BY-SA 3.0",
+      "place": "Kepez Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Kepez_1.JPG/500px-Kepez_1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Kepez_1.JPG"
+    },
+    {
+      "author": "Hajo-Muc",
+      "credit": "Hajo-Muc · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kepez Underground City · round closing stone in its passage",
+      "license": "CC BY-SA 3.0",
+      "place": "Kepez Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Kepez_3.JPG/500px-Kepez_3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Kepez_3.JPG"
+    }
+  ],
+  "site": "Kepez Underground City"
+}

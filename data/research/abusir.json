@@ -1,0 +1,2183 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-0016a0bd",
+      "kind": "phase",
+      "note": "The pyramid is dated to the Fifth Dynasty, in the 25th century BC; the span here is that whole century.",
+      "old": 4500,
+      "part": "",
+      "place": "Pyramid of Neferirkare",
+      "quote": "is the funerary monument built for the Egyptian pharaoh Neferirkare Kakai of the Fifth Dynasty in the 25th century BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferirkare - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare"
+      },
+      "young": 4401
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-008755ae",
+      "kind": "interpretation",
+      "note": "Work stopped early; the article ties this to a short reign, and Shepseskare's burial place is unknown.",
+      "old": -1,
+      "part": "",
+      "place": "Unfinished Pyramid of Abusir",
+      "quote": "The project was abandoned after only a few weeks",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Pyramid of Abusir - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Pyramid_of_Abusir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-0168c4c8",
+      "kind": "observation",
+      "note": "Fragments of a grey-black granite pyramidion were found in the ruins, so the apex was capped in granite.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Khentkaus II",
+      "quote": "The top of the pyramid was formed by a grey-black granite pyramidion",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus II - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-02ee049b",
+      "kind": "phase",
+      "note": "Construction graffiti naming the vizier Ptahshepses place the building in Nyuserre's reign, mid-25th century BC; the century is used here.",
+      "old": 4500,
+      "part": "",
+      "place": "Lepsius XXIV",
+      "quote": "who organised all royal construction under Nyuserre, which indicates that the pyramid was built during his reign.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius XXIV - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_XXIV"
+      },
+      "young": 4401
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-030ecb78",
+      "kind": "phase",
+      "note": "Work began under Neferirkare as a queen's pyramid, stalled, and was finished under Nyuserre; all in the Fifth Dynasty, of which the 25th century BC is used here.",
+      "old": 4500,
+      "part": "",
+      "place": "Pyramid of Khentkaus II",
+      "quote": "Construction of the pyramid of Khentkaus II began in the reign of her husband Neferirkare and appears to have been originally planned as a simple queen's pyramid within the pyramid complex of Neferirkare.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus II - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_II"
+      },
+      "young": 4401
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-051963bd",
+      "kind": "observation",
+      "note": "Nyuserre took over the valley temple and causeway begun for Neferirkare, so the causeway bends partway along.",
+      "old": -1,
+      "part": "valley temple and causeway",
+      "place": "Pyramid of Nyuserre",
+      "quote": "Nyuserre co-opted the valley temple and causeway that had been under construction for Neferirkare's monument.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "abusir-082ca2d9",
+      "kind": "observation",
+      "note": "Czech work under sand uncovered a hypostyle hall with wooden lotus columns in the mortuary temple, reported as the first found in Egypt.",
+      "old": -1,
+      "part": "mortuary temple",
+      "place": "Pyramid of Neferefre",
+      "quote": "The most significant architectural discovery was made in the southern temple, where, under nearly 4 m (13 ft) of sand, a long east–west oriented hypostyle hall with twenty-six wooden lotus columns, arranged in four rows of five columns, was uncovered.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferefre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-0a939e84",
+      "kind": "observation",
+      "note": "The identity of the tomb owner is known from hieratic inscriptions in his tomb chapel, which tell us about his name, nickname and titles.",
+      "old": -1,
+      "part": "rock-cut tomb at Abusir South",
+      "place": "Church",
+      "quote": "The identity of the tomb owner is known from hieratic inscriptions in his tomb chapel, which tell us about his name, nickname and titles.",
+      "source": {
+        "class": "curated",
+        "credit": "Hana Vymazalová, Petra Havelková · 2016",
+        "title": "Shepespuptah Idu According to Evidence from his Rock-Cut Tomb at Abusir South",
+        "url": "https://doi.org/10.1515/anpm-2017-0014"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-0eccbb10",
+      "kind": "interpretation",
+      "note": "The purpose of the satellite pyramid is unclear; its chamber was never used for a burial and is read as symbolic.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of Sahure",
+      "quote": "The purpose of the cult pyramid remains unclear. Its burial chamber was not used for burials, but instead appears to have been a purely symbolic structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-0edde286",
+      "kind": "interpretation",
+      "note": "The unusual L-shaped mortuary temple is explained by earlier mastabas lying to the east.",
+      "old": -1,
+      "part": "mortuary temple",
+      "place": "Pyramid of Nyuserre",
+      "quote": "This alteration was a result of the presence of mastabas built during Sahure's reign to the east.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-13d54e3b",
+      "kind": "observation",
+      "note": "One of the highlights of the relevant research is the discovery of a piece of cement (Basaltic mortar/concrete), which consists of several materials and which is harder than any cement produced today and detection of a clear and significant Anorthite mineral (Plagioclase) in the mortar sample which had been proven by XRD, XRF (analysis) and Polarized light microscope (investigation).",
+      "old": -1,
+      "part": "construction materials",
+      "place": "Pyramid of Sahure",
+      "quote": "One of the highlights of the relevant research is the discovery of a piece of cement (Basaltic mortar/concrete), which consists of several materials and which is harder than any cement produced today and detection of a clear and significant Anorthite mineral (Plagioclase) in the mortar sample which",
+      "source": {
+        "class": "curated",
+        "credit": "Ahmed AMFS, Helmy FM · 2021 · via Europe PMC",
+        "title": "Geo-Environmental investigation of Sahure pyramid complex, Abusir Archeological site, Giza, Egypt",
+        "url": "https://doi.org/10.21203/rs.3.rs-282899/v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-144a2738",
+      "kind": "interpretation",
+      "note": "Dušan Magdolen disputes the double pyramid reading and sees a double mastaba, as Borchardt had classed it.",
+      "old": -1,
+      "part": "",
+      "place": "Double Pyramid",
+      "quote": "This conclusion is debated, with the Egyptologist Dušan Magdolen arguing that it is simply a double mastaba",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Double Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Double_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-1632b735",
+      "kind": "interpretation",
+      "note": "The unfinished casing is read as the result of the king's death, which stopped work after only the lowest casing course was laid.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Neferirkare",
+      "quote": "The premature death of the king halted the project after only the lowest level(s) of the casing had been completed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferirkare - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "abusir-1667d108",
+      "kind": "phase",
+      "note": "A cemetery of shaft tombs at Abusir is dated to the end of the Twenty-sixth and beginning of the Twenty-seventh Dynasty, roughly the late 6th century BCE.",
+      "old": 2540,
+      "part": "Late Period shaft cemetery",
+      "place": "Abusir",
+      "quote": "the discovery of a cemetery with shaft tombs dating from the end of the Twenty-sixth and the beginning of the Twenty-seventh Dynasty—that is, from the end of what is known as the Saite Period and the beginning of the first period of Persian domination over Egypt",
+      "source": {
+        "class": "curated",
+        "credit": "Miroslav Verner · 2017",
+        "title": "The Other Abusir",
+        "url": "https://doi.org/10.5743/cairo/9789774167904.003.0005"
+      },
+      "young": 2500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-17af149e",
+      "kind": "interpretation",
+      "note": "The owner is not firmly known; Shepseskare is proposed as the only workable candidate among Fifth Dynasty kings.",
+      "old": -1,
+      "part": "",
+      "place": "Unfinished Pyramid of Abusir",
+      "quote": "The site has not been definitively attributed to any pharaoh, but has been tentatively assigned to Shepseskare on the basis that he is the sole viable candidate among the pharaohs of the Fifth Dynasty.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Pyramid of Abusir - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Pyramid_of_Abusir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-1c85f3ab",
+      "kind": "observation",
+      "note": "Borchardt excavated the pyramid between January 1902 and April 1904 and published the results in 1907.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Nyuserre",
+      "quote": "His results at Nyuserre's pyramid, which he had excavated between January 1902 and April 1904",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-1e2e3938",
+      "kind": "interpretation",
+      "note": "The owner is unnamed; a wife of Nyuserre, perhaps Reptynub, is the probable candidate.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius XXIV",
+      "quote": "It is probable, however, that Nyuserre had the pyramid built for one of his wives, perhaps Reptynub",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius XXIV - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_XXIV"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry",
+        "megablock"
+      ],
+      "id": "abusir-258c279b",
+      "kind": "observation",
+      "note": "The single step was framed by massive grey limestone blocks, with rubble fill between outer and inner frames.",
+      "old": -1,
+      "part": "core",
+      "place": "Pyramid of Neferefre",
+      "quote": "The pyramid faces were framed by massive grey limestone blocks up to 5 m (16 ft) by 5.5 m (18 ft) by 1 m (3.3 ft) in size.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferefre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-26c68d93",
+      "kind": "observation",
+      "note": "Borchardt first explored the area early in the 20th century and took it for a double mastaba; Verner's 1970s work showed a small pyramid complex.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Khentkaus II",
+      "quote": "The area of the pyramid of Khentkaus II, directly south of the pyramid complex of Neferirkare was first explored at the beginning of the 20th century by Ludwig Borchardt",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus II - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "abusir-2a7ff9b5",
+      "kind": "interpretation",
+      "note": "Why a step pyramid was chosen is not settled; one proposal links it to the king's place in the Turin Canon, others to religion or politics.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Neferirkare",
+      "quote": "The reasoning behind this choice is not understood.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferirkare - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-2ef511cd",
+      "kind": "interpretation",
+      "note": "An alternative reading makes the woman a consort of Neferefre rather than of Nyuserre.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius XXIV",
+      "quote": "Dating suggests that the mummy was either the consort to Nyuserre, or possibly, to his short lived pharaoh brother, Neferefre.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "steppyr"
+      ],
+      "id": "abusir-2ef6b3c1",
+      "kind": "observation",
+      "note": "A seven-step core was cased in Tura limestone; the finished pyramid had a 78.9 m base, about 52-degree slope and a height near 52 m.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Nyuserre",
+      "quote": "On completion, it had a base length of 78.9 m (259 ft; 150.6 cu) sloping inwards at approximately 52° resulting in a summit height of around 52 m (171 ft; 99 cu)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-32f7e5d3",
+      "kind": "observation",
+      "note": "Potentially, these features were tied to boat-landing places, which could imply that a lake existed at the wadi-floodplain interface, not far from the investigated zone.",
+      "old": -1,
+      "part": "lake and geology",
+      "place": "Abusir",
+      "quote": "Potentially, these features were tied to boat-landing places, which could imply that a lake existed at the wadi-floodplain interface, not far from the investigated zone.",
+      "source": {
+        "class": "curated",
+        "credit": "Willem H. J. Toonen, Martin Odler, Katarína Arias, Jaromír Krejčí et al. · 2020",
+        "title": "Short contribution on the past desert edge landscape at (Lake) Abusir, Egypt",
+        "url": "https://doaj.org/article/440a74b84c994864b57fbe74f67786c2"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-3e5d3692",
+      "kind": "interpretation",
+      "note": "The owner was identified as Neferefre from a single cursive inscription on a block, settling an earlier uncertainty with Shepseskare.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Neferefre",
+      "quote": "The owner was identified as Neferefre from a single cursive inscription",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferefre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-4a4a0caf",
+      "kind": "observation",
+      "note": "Mineralogical content in the construction materials was an intrinsic problem due to the presence of swellable (expansive) clays, which are considered responsible for pyramid decay and damage.",
+      "old": -1,
+      "part": "stone decay",
+      "place": "Pyramid of Sahure",
+      "quote": "the results showed that mineralogical content in the construction materials was an intrinsic problem due to the presence of swellable (expansive) clays, which are considered responsible for pyramid decay and damage",
+      "source": {
+        "class": "curated",
+        "credit": "Abdelrhman Fahmy, Eduardo Molina-Piernas, Salvador Domínguez Bella, Javier Martínez-López et al. · 2022",
+        "title": "Geoenvironmental investigation of Sahure’s pyramid, Abusir archeological site, Giza, Egypt",
+        "url": "https://doi.org/10.1186/s40494-022-00699-1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layered"
+      ],
+      "id": "abusir-4bce7dfe",
+      "kind": "interpretation",
+      "note": "Borchardt described the core as accretion layers; later examiners found only horizontal courses and rejected that reading.",
+      "old": -1,
+      "part": "core",
+      "place": "Pyramid of Sahure",
+      "quote": "Borchardt, who conducted the excavations at Sahure's pyramid, described the pyramid core as composed of accretion layers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "trapdoor"
+      ],
+      "id": "abusir-4eabb891",
+      "kind": "observation",
+      "note": "The entrance corridor was fitted with red granite lining and a portcullis plus an interlocking granite barrier not seen elsewhere.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Pyramid of Neferefre",
+      "quote": "In the middle of the corridor was a further security measure in the form of a massive red granite interlocking",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferefre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-61a23a2c",
+      "kind": "phase",
+      "note": "The pyramid is placed in the mid-25th century BC; the span here is the 25th century BC.",
+      "old": 4500,
+      "part": "",
+      "place": "Pyramid of Nyuserre",
+      "quote": "is the funerary monument built for the Egyptian pharaoh Nyuserre Ini of the Fifth Dynasty in the mid-25th-century BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": 4401
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-61b58096",
+      "kind": "phase",
+      "note": "Recently unearthed Greek imports are presented as evidence for fairly close Graeco-Egyptian relations during the end of the Saite Dynasty, from the middle of the 6th century BCE to the Persian occupation of Egypt in 525 BCE.",
+      "old": 2545,
+      "part": "Late Period shaft cemetery",
+      "place": "Abusir",
+      "quote": "from the middle of the 6th century BCE to the Persian occupation of Egypt in 525 BCE",
+      "source": {
+        "class": "curated",
+        "credit": "Květa Smoláriková · 2014",
+        "title": "Greek Imports Unearthed at the Saite-Persian Cemetery at Abusir",
+        "url": "https://doi.org/10.2458/azu_jaei_v06i3_smolarikova"
+      },
+      "young": 2525
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "remains"
+      ],
+      "id": "abusir-637bbdc2",
+      "kind": "observation",
+      "note": "Despite robbery, four alabaster canopic jars, offering vessels and a partial mummy were recovered from the substructure.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Pyramid of Neferefre",
+      "quote": "pieces of four alabaster canopic jars, alabaster sacrificial offering containers, and a partial mummy were recovered.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferefre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "remains"
+      ],
+      "id": "abusir-6e774cbd",
+      "kind": "observation",
+      "note": "The eastern burial chamber had been stripped, but parts of a woman's remains, limestone canopic jars and grave goods were found.",
+      "old": -1,
+      "part": "eastern burial chamber",
+      "place": "Double Pyramid",
+      "quote": "In addition to parts of a woman's remains, fragments of her limestone canopic jars and grave goods were found in the rubble of the chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Double Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Double_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-6f0fd625",
+      "kind": "observation",
+      "note": "Wooden fragments come from the pyramid complex Lepsius no. 24 (AC 22 [J]) and the pyramid complex of Queen Khentkaus II (AC 14 [A]) at Central Abusir.",
+      "old": -1,
+      "part": "Central Abusir wooden fragments",
+      "place": "Abusir",
+      "quote": "wooden fragments from the pyramid complex Lepsius no. 24 (AC 22 [J]) and the pyramid complex of Queen Khentkaus II (AC 14 [A]) at Central Abusir",
+      "source": {
+        "class": "curated",
+        "credit": "Marie Peterková Hlouchová, Jaromír Krejčí · 2025",
+        "title": "Towards the Origins of the Pyramid Texts",
+        "url": "https://doi.org/10.1163/15692124-12341347"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "steppyr"
+      ],
+      "id": "abusir-72e7f99f",
+      "kind": "observation",
+      "note": "The first build was a step pyramid, an old-fashioned form for a Fifth Dynasty king, with six carefully laid steps.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Neferirkare",
+      "quote": "It was originally built as a step pyramid",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferirkare - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-750be2d3",
+      "kind": "observation",
+      "note": "In the late nineteenth century, a number of Western museums acquired collections of fragmentary papyri from the administrative (temple) records of one Abusir funerary cult, that of king Neferirkare Kakai.",
+      "old": -1,
+      "part": "papyrus archive",
+      "place": "Pyramid of Neferirkare",
+      "quote": "In the late nineteenth century, a number of Western museums acquired collections of fragmentary papyri from the administrative (temple) records of one Abusir funerary cult, that of king Neferirkare Kakai .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abusir",
+        "url": "https://en.wikipedia.org/wiki/Abusir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-77f210d9",
+      "kind": "phase",
+      "note": "The pyramid dates to Sahure's reign, late 26th to 25th century BC by the article; that whole span is used here.",
+      "old": 4600,
+      "part": "",
+      "place": "Pyramid of Sahure",
+      "quote": "is the funerary monument built for the Egyptian pharaoh Sahure of the Fifth Dynasty in the late 26th to 25th century BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": 4401
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-789a9d17",
+      "kind": "observation",
+      "note": "The pyramid had a 31.5 m square base and a 60-degree slope, with an original height of about 27.3 m.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius XXIV",
+      "quote": "With a base measuring 31.5 m x 31.5 m and a slope of 60°15′, the Lepsius XXIV Pyramid originally had a height of 27.3 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius XXIV - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_XXIV"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-7ad2369a",
+      "kind": "observation",
+      "note": "Borchardt had the pyramid thoroughly investigated from March 1907 to March 1908, with trial digs at nearby sites, and published it in 1910-13.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Sahure",
+      "quote": "From March 1907 to March 1908, Borchardt had Sahure's pyramid thoroughly investigated, and had trial digs conducted at nearby sites",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-7bec0096",
+      "kind": "observation",
+      "note": "Czech excavation under Miroslav Verner from 2001 to 2004 first showed the monument's unusual double character.",
+      "old": -1,
+      "part": "",
+      "place": "Double Pyramid",
+      "quote": "A Czech archaeological team led by Miroslav Verner conducted the first intensive excavation between 2001 and 2004",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Double Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Double_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "abusir-80a9fd89",
+      "kind": "observation",
+      "note": "A geological survey of ten boreholes was carried out at the desert edge near Abusir to investigate the location and age of former lakes.",
+      "old": -1,
+      "part": "drill cores and boreholes, host rock and sediment",
+      "place": "Abusir",
+      "quote": "A geological survey of ten boreholes was carried out at the desert edge near Abusir to investigate the location and age of former lakes.",
+      "source": {
+        "class": "curated",
+        "credit": "Willem H. J. Toonen, Martin Odler, Katarína Arias, Jaromír Krejčí et al. · 2020",
+        "title": "Short contribution on the past desert edge landscape at (Lake) Abusir, Egypt",
+        "url": "https://doaj.org/article/440a74b84c994864b57fbe74f67786c2"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-8247f961",
+      "kind": "observation",
+      "note": "Only one step was built, and it was hastily turned into a square mastaba-like mound after Neferefre's early death.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Neferefre",
+      "quote": "The pyramid was hastily converted into a square mastaba or primeval mound after",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferefre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "abusir-88699706",
+      "kind": "observation",
+      "note": "The smaller western monument, 21.7 by 15.7 m, is of rough grey limestone and was built after the eastern one.",
+      "old": -1,
+      "part": "western monument",
+      "place": "Double Pyramid",
+      "quote": "The smaller, west tomb's base measures 21.7 x 15.7 m and also has an incline of 78°. Thus, this portion appears also to have been a mastaba or truncated pyramid-like structure. Unlike the eastern tomb, the western one is made of roughly hewn grey limestone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Double Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Double_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-8a9d1e73",
+      "kind": "observation",
+      "note": "Abusir is an elaborate burial area in Egypt, dotted with 19 pyramids and other temples, stretching on the western side of the Nile from the south of the Giza Plateau to the northern rim of Saqqara.",
+      "old": -1,
+      "part": "overview",
+      "place": "Abusir, Egypt",
+      "quote": "Abusir is the name of an elaborate burial area in Egypt, dotted with 19 pyramids and other temples, stretching on the western side of the Nile from the south of the Giza Plateau to the northern rim of Saqqara.",
+      "source": {
+        "class": "curated",
+        "credit": "Abdelrhman Fahmy, Eduardo Molina-Piernas, Salvador Domínguez Bella, Javier Martínez-López et al. · 2022",
+        "title": "Geoenvironmental investigation of Sahure’s pyramid, Abusir archeological site, Giza, Egypt",
+        "url": "https://doi.org/10.1186/s40494-022-00699-1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "abusir-934335e6",
+      "kind": "observation",
+      "note": "Investigation of the burial chamber revealed surviving sections of its fine limestone walls and original floor, elements of its three-layered gabled ceiling, a canopic-chest pit, and substantial remains of the royal basalt sarcophagus.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Pyramid of Sahure",
+      "quote": "Investigation of the burial chamber revealed surviving sections of its fine limestone walls and original floor, elements of its three-layered gabled ceiling, a canopic-chest pit, and substantial remains of the royal basalt sarcophagus.",
+      "source": {
+        "class": "curated",
+        "credit": "Mohamed Ismail Khaled · 2026",
+        "title": "The Discovery of the Burial Chamber of Sahura’s Pyramid at Abusir: New Architectural and Archaeological Evidence",
+        "url": "https://doi.org/10.1177/03075133261496303"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "trapdoor",
+        "under"
+      ],
+      "id": "abusir-94cfa683",
+      "kind": "observation",
+      "note": "The blocking system, a stone porticullis applied to the vertical shaft, is known from the Third Dynasty to the early Fourth Dynasty, so Chamber AKT02 is thought to have been dug in the early Old Kingdom period.",
+      "old": -1,
+      "part": "Abusir South Hill, chamber AKT02",
+      "place": "Shafts",
+      "quote": "The blocking system, a stone porticullis applied to the vertical shaft, is known from the Third Dynasty to the early Fourth Dynasty, so Chamber AKT02 is thought to have been dug in the early Old Kingdom period.",
+      "source": {
+        "class": "curated",
+        "credit": "裕之 柏木 · 2004",
+        "title": "On the Early Old Kingdom Monuments from the Slope of Abusir-South Hill, Egypt",
+        "url": "https://doi.org/10.5356/jorient.47.66"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-991b7b6f",
+      "kind": "interpretation",
+      "note": "The levelling and pit are read as a planned pyramid about as large as Neferirkare's, abandoned after a few weeks of work.",
+      "old": -1,
+      "part": "",
+      "place": "Unfinished Pyramid of Abusir",
+      "quote": "The dimensions of the levelled area and the pit allow it to be suggested that the building would have been a similar size to the Pyramid of Neferirkare (105 m x 105 m)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Pyramid of Abusir - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Pyramid_of_Abusir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-9be5cc42",
+      "kind": "interpretation",
+      "note": "One reading of the queen's unusual title makes her a ruler in her own right, supported by her depiction with royal symbols.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Khentkaus II",
+      "quote": "The first interpretation would indicate that Khentkaus II had reigned as monarch in her own right for at least a short time - a possibility which is also supported by the depiction of her with the symbols of the king.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus II - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-9f34679e",
+      "kind": "observation",
+      "note": "There was no mortuary temple; an offering chapel stood on the east side of the eastern monument.",
+      "old": -1,
+      "part": "offering chapel",
+      "place": "Double Pyramid",
+      "quote": "The excavations were able to show that there was no mortuary temple in the complex. The area that had erroneously been identified as a mortuary temple, turned out to be further remnants of the western tomb. However, there was an offering chapel on the east side of the eastern tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Double Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Double_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "remains"
+      ],
+      "id": "abusir-a2954a06",
+      "kind": "observation",
+      "note": "The burial chamber held grave goods and the damaged mummy of a woman of about 23, whose identity is unknown.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Lepsius XXIV",
+      "quote": "parts of the grave goods and the damaged mummy of a woman aged about 23, whose identity is unknown.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius XXIV - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_XXIV"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "abusir-a7cc4f32",
+      "kind": "observation",
+      "note": "The paper focuses on selected fragments of relief decoration from non-royal tombs in the cemetery between the pyramids of Nyuserre and Sahure and around the latter.",
+      "old": -1,
+      "part": "cemetery between pyramids of Nyuserre and Sahure",
+      "place": "Abusir",
+      "quote": "This paper focuses on selected fragments of relief decoration from non¬ royal tombs, which extend our knowledge of afterlife dwellings in the hitherto almost unexplored cemetery situated between the pyramids of Nyuserre and Sahure and around the latter.",
+      "source": {
+        "class": "curated",
+        "credit": "Veronika Dulíková · 2025",
+        "title": "Borchardt’s cache as a source for Old Kingdom prosopography: First approach to unearthed non-royal tombs in Abusir",
+        "url": "https://openalex.org/W7125355527"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "abusir-a834b456",
+      "kind": "observation",
+      "note": "The work has revealed a mud-brick structure of the middle 18th dynasty and a stone monument belonging to Prince Khaemwaset, the fourth son of Ramesses II.Since 2001, excavations have been extended to the slope of the outcrop and have exposed two rock-cut subterranean chambers (AKT01 and AKT02) and a layered stone structure.",
+      "old": -1,
+      "part": "Abusir South Hill",
+      "place": "Geology",
+      "quote": "The work has revealed a mud-brick structure of the middle 18th dynasty and a stone monument belonging to Prince Khaemwaset, the fourth son of Ramesses II.Since 2001, excavations have been extended to the slope of the outcrop and have exposed two rock-cut subterranean chambers (AKT01 and AKT02) and a",
+      "source": {
+        "class": "curated",
+        "credit": "裕之 柏木 · 2004",
+        "title": "On the Early Old Kingdom Monuments from the Slope of Abusir-South Hill, Egypt",
+        "url": "https://doi.org/10.5356/jorient.47.66"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-a8fb34e1",
+      "kind": "phase",
+      "note": "The monument is placed in Nyuserre's reign from its location at Abusir, since no inscription names an owner; the century is used here.",
+      "old": 4500,
+      "part": "",
+      "place": "Double Pyramid",
+      "quote": "The suggestion that it was built during the reign of Nyuserre is based on its location at Abusir, which was abandoned as a royal necropolis after Nyuserre's death.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Double Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Double_Pyramid"
+      },
+      "young": 4401
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-a93ca623",
+      "kind": "observation",
+      "note": "It stands at the south-east corner of the main pyramid inside its own enclosure, reached from the temple's transverse corridor or through a side portico.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of Sahure",
+      "quote": "By the main pyramid's south-east corner, confined to a separate enclosure, lies a cult pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-aa5f8c41",
+      "kind": "observation",
+      "note": "The small cult pyramid had a base of 15.7 m, a 56-degree slope and a height of about 11.6 m, built like the main pyramid with a stepped core and white limestone casing.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of Sahure",
+      "quote": "It had a base length of 15.7 m (52 ft; 30.0 cu) converging at 56° towards the apex 11.6 m (38 ft; 22.1 cu) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-aaf3574c",
+      "kind": "observation",
+      "note": "The cult pyramid in the complex's south-east corner has its own enclosure and a T-shaped substructure, about 15.5 m a side and 10.5 m high.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of Nyuserre",
+      "quote": "It had a base length of approximately 15.5 m (51 ft; 29.6 cu) and a peak approximately 10.5 m (34 ft; 20.0 cu) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-ad9978a3",
+      "kind": "interpretation",
+      "note": "The site was chosen because it was the only free ground not deep in the desert, which may also have limited the pyramid's size.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Nyuserre",
+      "quote": "Mindful of the cost to his family, he commissioned his pyramid to lie in the only available free space not in the desert.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-adacb41e",
+      "kind": "interpretation",
+      "note": "Borchardt took this structure for a consort's pyramid; later work identified it as the cult pyramid.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of Nyuserre",
+      "quote": "Borchardt erroneously ascribed the structure found in the south-east corner of the complex to Nyuserre's consort; it was, in fact, the cult pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "abusir-b152e37c",
+      "kind": "interpretation",
+      "note": "Other scholars dispute the Middle Kingdom start for brain removal, citing earlier mummies that show it.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius XXIV",
+      "quote": "Professors Eugen Strouhal, Viktor Černý, and Luboš Vyhnánek challenge this, stating that some mummies from the Eighth Dynasty and one from the Sixth Dynasty are confirmed to have undergone the procedure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-b30389fb",
+      "kind": "observation",
+      "note": "A Czech team under Miroslav Verner noticed the levelled ground and T-shaped trench at the start of the 1980s.",
+      "old": -1,
+      "part": "",
+      "place": "Unfinished Pyramid of Abusir",
+      "quote": "The structure was discovered at the beginning of the 1980s by a Czech archaeological team led by Miroslav Verner",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Pyramid of Abusir - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Pyramid_of_Abusir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "abusir-b3a990f7",
+      "kind": "interpretation",
+      "note": "The mummy may not be the owner but a later intrusive burial, since brain removal is otherwise attested from the Middle Kingdom.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius XXIV",
+      "quote": "She was probably the owner of the pyramid, but it is also possible that she is an intrusive burial from a later period, since the remains of the mummy show traces of the removal of the brains",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius XXIV - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_XXIV"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "abusir-b69b447e",
+      "kind": "phase",
+      "note": "A carved limestone false door from the Abusir area is dated to the late Sixth Dynasty or the First Intermediate Period, roughly 2250 to 2100 BCE.",
+      "old": 4250,
+      "part": "false door",
+      "place": "Abusir archaeological area",
+      "quote": "Carved limestone false door dating back to the late Sixth Dynasty or the First Intermediate Period in Abusir archaeological area",
+      "source": {
+        "class": "curated",
+        "credit": "HESHAM HAKEM, Mona Fouad Ali, Miroslav Bárta, Ashraf Youssef · 2021",
+        "title": "ASSESSMENT OF DETERIORATION PROCESS IN EXPOSED CARVED LIMESTONE FALSE DOOR OF ABUSIR ARCHAEOLOGICAL AREA",
+        "url": "https://doi.org/10.46939/j.sci.arts-21.1-b01"
+      },
+      "young": 4100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-b7b5d23c",
+      "kind": "observation",
+      "note": "A cemetery of tombs from the Saite period lies on a small hill directly south of the pyramid of Neferefre.",
+      "old": -1,
+      "part": "Saite cemetery south of Neferefre pyramid",
+      "place": "Abusir",
+      "quote": "On a small hill directly south of the pyramid of Neferefre is a cemetery of tombs from the Saite period",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abusir",
+        "url": "https://en.wikipedia.org/wiki/Abusir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "abusir-b93ed671",
+      "kind": "observation",
+      "note": "Only the ground was prepared: a levelled square platform with a T-shaped pit for the chambers and entrance; no pyramid masonry was started.",
+      "old": -1,
+      "part": "",
+      "place": "Unfinished Pyramid of Abusir",
+      "quote": "Construction of the actual pyramid structure was never begun. Only the levelling of the terrain to a flat, square area was carried out. In the middle of the levelled area is a T-shaped pit, in which the burial chamber and its entranceway would have been installed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Pyramid of Abusir - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Pyramid_of_Abusir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-bb0d5d80",
+      "kind": "interpretation",
+      "note": "The same title can alternatively be read as Mother of two kings, which would make her a king's mother rather than a ruler.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Khentkaus II",
+      "quote": "which might be read as \"Mother of the King of Upper and Lower Egypt and King of Upper and Lower Egypt\" or as \"Mother of two kings of Upper and Lower Egypt.\"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus II - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-bbaaae93",
+      "kind": "observation",
+      "note": "Based on our research, it can be excluded that an Old Kingdom lake was present at the investigated zone near Abusir, as the local subsoil was dominated by colluvial, aeolian and prehistorical fluvial deposits typical for the wadi and desert edge setting.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Abusir",
+      "quote": "Based on our research, it can be excluded that an Old Kingdom lake was present at the investigated zone near Abusir, as the local subsoil was dominated by colluvial, aeolian and prehistorical fluvial deposits typical for the wadi and desert edge setting.",
+      "source": {
+        "class": "curated",
+        "credit": "Willem H. J. Toonen, Martin Odler, Katarína Arias, Jaromír Krejčí et al. · 2020",
+        "title": "Short contribution on the past desert edge landscape at (Lake) Abusir, Egypt",
+        "url": "https://doaj.org/article/440a74b84c994864b57fbe74f67786c2"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "masonry"
+      ],
+      "id": "abusir-bfff09c3",
+      "kind": "observation",
+      "note": "The core was three stages of small limestone blocks in clay mortar, reusing leftover material from Neferirkare's pyramid.",
+      "old": -1,
+      "part": "core",
+      "place": "Pyramid of Khentkaus II",
+      "quote": "The core of the pyramid was formed by three stages of small limestone blocks, which were held together by clay morter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus II - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "abusir-c3416b23",
+      "kind": "observation",
+      "note": "Archaeological excavations of a cluster of shaft tombs in the Late Period necropolis at Abusir are far from being complete.",
+      "old": -1,
+      "part": "Late Period shaft cemetery",
+      "place": "Abusir",
+      "quote": "the archaeological excavations of a cluster of shaft tombs in the Late Period necropolis at Abusir are far from being complete",
+      "source": {
+        "class": "curated",
+        "credit": "Květa Smoláriková · 2014",
+        "title": "Greek Imports Unearthed at the Saite-Persian Cemetery at Abusir",
+        "url": "https://doi.org/10.2458/azu_jaei_v06i3_smolarikova"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "abusir-c3d56e61",
+      "kind": "observation",
+      "note": "The substructure is badly damaged, with a collapsed layer of roof beams covering the burial chamber.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Pyramid of Neferirkare",
+      "quote": "the collapse of a layer of the limestone beams has covered the burial chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferirkare - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "abusir-c69ffead",
+      "kind": "observation",
+      "note": "The entrance is on the north face, with a sloping corridor lined in white limestone and pink granite.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Pyramid of Nyuserre",
+      "quote": "It is accessed by a north–south downwards-sloping corridor whose entrance is located on the north face of the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-c70c6511",
+      "kind": "observation",
+      "note": "The queen's pyramid measured 25 m a side; with a usual 52-degree slope it would have stood about 17 m high.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Khentkaus II",
+      "quote": "The pyramid had a base which measured 25 metres by 25 metres and, if its slope was the 52° angle which was usual for pyramids in the 5th dynasty, then it would have been about 17 metres tall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus II - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-c74ce4f6",
+      "kind": "phase",
+      "note": "The pyramid complexes Lepsius no. 24 and of Queen Khentkaus II at Central Abusir are dated to the Fifth Dynasty, roughly 2494 to 2345 BCE.",
+      "old": 4494,
+      "part": "Central Abusir",
+      "place": "Central Abusir",
+      "quote": "both dated to the Fifth Dynasty",
+      "source": {
+        "class": "curated",
+        "credit": "Marie Peterková Hlouchová, Jaromír Krejčí · 2025",
+        "title": "Towards the Origins of the Pyramid Texts",
+        "url": "https://doi.org/10.1163/15692124-12341347"
+      },
+      "young": 4345
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "abusir-cf509921",
+      "kind": "observation",
+      "note": "The eastern monument measures 27.7 by 21.53 m in large white limestone blocks, with walls sloping at 78 degrees.",
+      "old": -1,
+      "part": "eastern monument",
+      "place": "Double Pyramid",
+      "quote": "The larger of the two tombs has a base measurement of 27.7 m x 21.53 m and is made of large blocks of white limestone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Double Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Double_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "abusir-d33d3f8c",
+      "kind": "observation",
+      "note": "The complex had only a mortuary temple, hastily built of mudbrick and wood, and the main pyramid.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Neferirkare",
+      "quote": "Neferirkare's mortuary complex had only two of these basic elements: a mortuary temple which had been hastily constructed from cheap mudbrick and wood",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferirkare - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-d67d6b1b",
+      "kind": "observation",
+      "note": "Temple papyrus fragments, the Abusir papyri, were first found by illicit diggers in 1893.",
+      "old": -1,
+      "part": "mortuary temple",
+      "place": "Pyramid of Neferirkare",
+      "quote": "The first fragments of the Abusir papyri were discovered by illicit diggers in 1893",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferirkare - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "abusir-d6ac1525",
+      "kind": "observation",
+      "note": "The single burial room was empty when found and its walls were badly damaged by stone robbers.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Satellite pyramid of Sahure",
+      "quote": "The chamber was found void of any content, and its walls had been severely damaged by stone thieves.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-d76b5f45",
+      "kind": "observation",
+      "note": "The survey of the looted features brought to light among other material mollusc shells from mud-brick, mud plaster and layers covering and filling tombs and shafts.",
+      "old": -1,
+      "part": "looted tombs",
+      "place": "Abusir",
+      "quote": "The survey of the looted features brought to light among other material mollusc shells from mud-brick, mud plaster and layers covering and filling tombs and shafts.",
+      "source": {
+        "class": "curated",
+        "credit": "Martin Odler, Veronika Dulíková, Lucie Juřičková · 2013",
+        "title": "Molluscs from the Stone and Mud-brick Tombs in Abusir (Egypt) and the Provenance of so-called “Nile-mud”",
+        "url": "https://doi.org/10.24916/iansa.2013.1.1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "abusir-d959e252",
+      "kind": "observation",
+      "note": "From at least Thutmose III, the south corridor of the mortuary temple housed a cult of Sekhmet, a later reuse of the complex; the quote gives the start date of that use.",
+      "old": -1,
+      "part": "mortuary temple",
+      "place": "Pyramid of Sahure",
+      "quote": "became home to a cult of Sekhmet",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "steppyr"
+      ],
+      "id": "abusir-dd6e556b",
+      "kind": "observation",
+      "note": "The step pyramid was later enlarged by about 10 m all round and raised by two steps to turn it into a true pyramid, leaving it 105 m a side.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Neferirkare",
+      "quote": "To convert the step into a genuine pyramid, the whole structure was extended outwards by about 10 m (33 ft; 19 cu) and raised a further two steps in height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferirkare - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-e17c075a",
+      "kind": "observation",
+      "note": "The false door suffers from physiochemical and mechanical deterioration factors producing distorted carvings, lost paint, cracks at different depths, and salt calcification.",
+      "old": -1,
+      "part": "false door",
+      "place": "Abusir archaeological area",
+      "quote": "suffers from many physiochemical and mechanical deterioration factors, which lead to various deterioration phenomena, such as distort the carvings, decorations, the disappearance of paint, cracks in different depths, and salt calcification",
+      "source": {
+        "class": "curated",
+        "credit": "HESHAM HAKEM, Mona Fouad Ali, Miroslav Bárta, Ashraf Youssef · 2021",
+        "title": "ASSESSMENT OF DETERIORATION PROCESS IN EXPOSED CARVED LIMESTONE FALSE DOOR OF ABUSIR ARCHAEOLOGICAL AREA",
+        "url": "https://doi.org/10.46939/j.sci.arts-21.1-b01"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-e7816a5d",
+      "kind": "interpretation",
+      "note": "The temple was built in three stages under Nyuserre and possibly Shepseskare, who may have commissioned the first phase.",
+      "old": -1,
+      "part": "mortuary temple",
+      "place": "Pyramid of Neferefre",
+      "quote": "and a mortuary temple built in three stages during the reigns of Nyuserre and, possibly, Shepseskare.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferefre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferefre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-e9831a77",
+      "kind": "phase",
+      "note": "The unfinished monument belongs to the Fifth Dynasty, in the 25th century BC; the span here is that whole century.",
+      "old": 4500,
+      "part": "",
+      "place": "Pyramid of Neferefre",
+      "quote": "is the unfinished funerary monument built for the Egyptian pharaoh Neferefre of the Fifth Dynasty in the 25th century BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Neferefre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Neferefre"
+      },
+      "young": 4401
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-ec8f362c",
+      "kind": "interpretation",
+      "note": "Verner treats it as a distinct tomb type, a double pyramid, because it lacks a mortuary temple and has an internal chapel.",
+      "old": -1,
+      "part": "",
+      "place": "Double Pyramid",
+      "quote": "the monument is seen as a distinct type of Ancient Egyptian tomb, called a \"double pyramid\" by the Egyptologist Miroslav Verner",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Double Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Double_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abusir-f094397b",
+      "kind": "observation",
+      "note": "Czech teams excavated in 1980-81, 1987, 1990 and fully in 1994, identifying a pyramid with cult pyramid and mortuary temple.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius XXIV",
+      "quote": "A Czech team led by Miroslav Verner undertook exploratory excavations from 1980-1981, 1987, and 1990, as well as a full excavation in 1994",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius XXIV - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_XXIV"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "abusir-f6b1e1c2",
+      "kind": "observation",
+      "note": "With the casing removed for lime, the core eroded to a ruinous, formless mound.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Nyuserre",
+      "quote": "the core was exposed to further human destruction and natural erosion which has left it as a ruinous, formless mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nyuserre - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "abusir-f8b0ac60",
+      "kind": "observation",
+      "note": "The damaged burial chamber held fragments of a pink granite sarcophagus, mummy bindings and alabaster grave goods.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Pyramid of Khentkaus II",
+      "quote": "The chamber itself is heavily damaged, but fragments of a pink granite sarcophagus have been found. Some of the bindings from the mummy and fragments of alabaster grave goods were also found.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus II - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "under"
+      ],
+      "id": "pyramid-of-sahure-0ee07445",
+      "kind": "observation",
+      "note": "One room had a polished basalt floor, a red granite dado under limestone bas-relief, and a blue-painted limestone ceiling with relief-carved golden stars representing the entrance into the Duat.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "Its floor was paved with polished basalt, its walls had a red granite dado above which was limestone decorated with bas-relief, and it had a blue-painted limestone ceiling decorated with relief-carved golden stars representing the entrance into the Duat .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "chisel"
+      ],
+      "id": "pyramid-of-sahure-1cfc05a9",
+      "kind": "interpretation",
+      "note": "Chisel marks on the sarcophagus fragments and their state suggest the burial chamber was looted in antiquity, with tomb robbers breaking the sarcophagus apart to reach the pharaoh's now-lost mummy.",
+      "old": -1,
+      "part": "tool marks and cutting",
+      "place": "Pyramid of Sahure",
+      "quote": "The state of the sarcophagus and chisel marks on the fragments suggest that the chamber had been anciently looted and damaged by tomb robbers, who broke apart the sarcophagus to get to the now-lost mummy of the pharaoh.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "pyramid-of-sahure-55f495ba",
+      "kind": "observation",
+      "note": "The columns, each 6.4 m tall, were carved as date palms symbolising fertility and immortality, with the king's name and titulary inscribed and painted green.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "Each was 6.4 m (21 ft) tall, and carved into the form of date palms, symbolising fertility and immortality, upon which the king's name and titulary was inscribed and painted in green.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "pyramid-of-sahure-63931264",
+      "kind": "observation",
+      "note": "The staircase of the transverse corridor leads to the five-niche statue chapel, a room of considerable religious importance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "The transverse corridor staircase leads into the five-niche statue chapel, a room with considerable religious importance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "pyramid-of-sahure-640e02cb",
+      "kind": "observation",
+      "note": "A chamber had a square pit cut into its limestone floor that presumably held the canopic chest.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "The chamber also contained a square pit cut into its limestone floor that presumably held the canopic chest .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "pyramid-of-sahure-78160a89",
+      "kind": "observation",
+      "note": "One corridor is 4.25 m long, sloped at 24 degrees 48 minutes, and 1.27 m wide by 1.87 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "The corridor is 4.25 m (14 ft) long sloped at 24° 48′, with a passage 1.27 m (4.2 ft) wide and 1.87 m (6.1 ft) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "under"
+      ],
+      "id": "pyramid-of-sahure-95ec5df4",
+      "kind": "observation",
+      "note": "One room was entered through a black granite door onto a white alabaster floor; its walls had a black granite dado under fine white limestone with polychrome bas-relief of divinities bringing offerings to the king, and a vaulted ceiling painted with stars.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "It was entered through a black granite door that opened up to a white alabaster paved floor, and walls with dado of black granite above which was fine white limestone decorated with polychromatic bas-relief depicting divinities bringing offerings to the king, and covered along its length by a",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-9f515fb1",
+      "kind": "observation",
+      "note": "A path south out of the chapel leads through two rooms, including a rectangular vestibule that appears to be a predecessor of the antichambre carree, around a great stone massif and into the offering hall at the temple's western end.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "Exiting the chapel to the south is a path leading through two rooms – including a rectangular vestibule that appears to be a predecessor of the antichambre carrée , first found in Nyuserre's mortuary temple – passing around a great stone massif and into the westernmost room of the temple, the",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "under"
+      ],
+      "id": "pyramid-of-sahure-a724a26f",
+      "kind": "observation",
+      "note": "One room, reached through a double door, had a white alabaster floor, red granite sheathing in the niches and dado, richly relief-decorated white limestone walls, and a limestone ceiling decorated with stars evoking the night sky of the Duat.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "Accessed through a double-door, it had a floor paved with white alabaster, red granite sheathing in the niches and dado, fine white limestone sheathed walls elsewhere which was lavishly decorated in relief, and a limestone ceiling decorated with stars evoking the night sky of the Duat .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-dd75c5f8",
+      "kind": "observation",
+      "note": "A ditch was left in the pyramid's north face during construction so that workers could build the inner corridor and chambers while the core rose around it; it was then filled with rubble.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "A ditch was left in the pyramid's north face during construction, which allowed workers to build the inner corridor and chambers while the core was being erected around it, before filling it in with rubble.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-e62d0336",
+      "kind": "observation",
+      "note": "The northern gallery had ten rooms in two rows, each with its own staircase cut directly into the limestone walls and leading to the second story.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "The northern gallery consisted of ten rooms arranged in two rows, each outfitted with its own staircase – cut directly into the limestone walls – leading to the second story.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "pyramid-of-sahure-f697eea6",
+      "kind": "observation",
+      "note": "A room originally held a black granite statue and an offering basin in a recessed niche in its south-west corner, with an outflow of copper piping.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Pyramid of Sahure",
+      "quote": "The room also originally contained a black granite statue and an offering basin, located in a recessed niche in its south-west corner, with an outflow of copper piping.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Sahure · Pyramide de Sahourê Abousir",
+      "license": "Public domain",
+      "place": "Pyramid of Sahure",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Pyramide_de_Sahour%C3%AA_Abousir.JPG/500px-Pyramide_de_Sahour%C3%AA_Abousir.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramide_de_Sahour%C3%AA_Abousir.JPG"
+    },
+    {
+      "author": "Mukhranov A.N.",
+      "credit": "Mukhranov A.N. · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Sahure · Pyramid of Sahure",
+      "license": "Public domain",
+      "place": "Pyramid of Sahure",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Pyramid_of_Sahure_%281%29.jpg/500px-Pyramid_of_Sahure_%281%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Sahure_%281%29.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Sahure · Sahoure",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Sahure",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Sahoure3.JPG/500px-Sahoure3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sahoure3.JPG"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Sahure · AbuSirSahureEast",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Sahure",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/AbuSirSahureEast.jpg/500px-AbuSirSahureEast.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:AbuSirSahureEast.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Sahure · Abousir Sahoure",
+      "license": "Public domain",
+      "place": "Pyramid of Sahure",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Abousir_Sahoure_03.jpg/500px-Abousir_Sahoure_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_Sahoure_03.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Sahure · Sahoure",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Sahure",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Sahoure10.JPG/500px-Sahoure10.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sahoure10.JPG"
+    },
+    {
+      "author": "isawnyu",
+      "credit": "isawnyu · CC BY 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Sahure · Mortuary Temple of Sahure (V)",
+      "license": "CC BY 2.0",
+      "place": "Pyramid of Sahure",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Mortuary_Temple_of_Sahure_%28V%29.jpg/500px-Mortuary_Temple_of_Sahure_%28V%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mortuary_Temple_of_Sahure_%28V%29.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Sahure · Abousir Sahoure",
+      "license": "Public domain",
+      "place": "Pyramid of Sahure",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Abousir_Sahoure_07.jpg/500px-Abousir_Sahoure_07.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_Sahoure_07.jpg"
+    },
+    {
+      "author": "Chanel Wheeler",
+      "credit": "Chanel Wheeler · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Abusir · Pyramids of Nyuserre and Neferirkare, 2009",
+      "license": "CC BY-SA 2.0",
+      "place": "Abusir",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Pyramids_of_Nyuserre_Ini_and_Neferirkare.jpg/500px-Pyramids_of_Nyuserre_Ini_and_Neferirkare.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramids_of_Nyuserre_Ini_and_Neferirkare.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Neferirkare · the pyramid ruin",
+      "license": "Public domain",
+      "place": "Pyramid of Neferirkare",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Abousir_Neferirkare_01.jpg/500px-Abousir_Neferirkare_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_Neferirkare_01.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Neferirkare · the pyramid ruin",
+      "license": "Public domain",
+      "place": "Pyramid of Neferirkare",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Abousir_Neferirkare_02.jpg/500px-Abousir_Neferirkare_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_Neferirkare_02.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Neferirkare · the pyramid ruin",
+      "license": "Public domain",
+      "place": "Pyramid of Neferirkare",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Abousir_Neferirkare_03.jpg/500px-Abousir_Neferirkare_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_Neferirkare_03.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Neferirkare · the pyramid ruin",
+      "license": "Public domain",
+      "place": "Pyramid of Neferirkare",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Abousir_Neferirkare_04.jpg/500px-Abousir_Neferirkare_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_Neferirkare_04.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Neferirkare · the stepped core",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Neferirkare",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Neferirkare1.JPG/500px-Neferirkare1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Neferirkare1.JPG"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Neferirkare · the stepped core",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Neferirkare",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Neferirkare2.JPG/500px-Neferirkare2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Neferirkare2.JPG"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Neferirkare · the pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Neferirkare",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Neferirkare3.JPG/500px-Neferirkare3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Neferirkare3.JPG"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Neferirkare · the pyramid",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Neferirkare",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Pyramide_de_Neferirkare_1.jpg/500px-Pyramide_de_Neferirkare_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramide_de_Neferirkare_1.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Khentkaus II · the ruined pyramid",
+      "license": "Public domain",
+      "place": "Pyramid of Khentkaus II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Abousir_KhentkaousII_01.jpg/500px-Abousir_KhentkaousII_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_KhentkaousII_01.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Khentkaus II · the ruined pyramid",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Khentkaus II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Pyramide_Khentkaous_II.jpg/500px-Pyramide_Khentkaous_II.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramide_Khentkaous_II.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Khentkaus II · beside Neferirkare's pyramid",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Khentkaus II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Pyramides_Neferirkare_Khentkaous_II.jpg/500px-Pyramides_Neferirkare_Khentkaous_II.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramides_Neferirkare_Khentkaous_II.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Khentkaus II · beside Neferirkare's pyramid",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Khentkaus II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Pyramides_Neferirkare_Khentkaous_II_2.jpg/500px-Pyramides_Neferirkare_Khentkaous_II_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramides_Neferirkare_Khentkaous_II_2.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Neferefre · the unfinished pyramid stump",
+      "license": "Public domain",
+      "place": "Pyramid of Neferefre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Abousir_Neferefre_01.jpg/500px-Abousir_Neferefre_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_Neferefre_01.jpg"
+    },
+    {
+      "author": "Wannabe Egyptologist",
+      "credit": "Wannabe Egyptologist · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Neferefre · the unfinished pyramid stump in the 1970s",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Neferefre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Pyramid_of_Neferefre%2C_Abusir%2C_1970ies.jpg/500px-Pyramid_of_Neferefre%2C_Abusir%2C_1970ies.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Neferefre%2C_Abusir%2C_1970ies.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Neferefre · the unfinished pyramid stump",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Neferefre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Pyramide_de_Neferefre_1.jpg/500px-Pyramide_de_Neferefre_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramide_de_Neferefre_1.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Nyuserre · the north-east corner of the pyramid",
+      "license": "Public domain",
+      "place": "Pyramid of Nyuserre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Abousir_Niouserre_01.jpg/500px-Abousir_Niouserre_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_Niouserre_01.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Nyuserre · the north face",
+      "license": "Public domain",
+      "place": "Pyramid of Nyuserre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Abousir_Niouserre_03.jpg/500px-Abousir_Niouserre_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_Niouserre_03.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Nyuserre · the north face",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Nyuserre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Niouserre1.JPG/500px-Niouserre1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Niouserre1.JPG"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Nyuserre · the pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Nyuserre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Niouserre2.JPG/500px-Niouserre2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Niouserre2.JPG"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Nyuserre · ruins of the mortuary temple court",
+      "license": "Public domain",
+      "place": "Pyramid of Nyuserre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Abousir_Niouserre_02.jpg/500px-Abousir_Niouserre_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abousir_Niouserre_02.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Nyuserre · the mortuary temple",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Nyuserre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Niouserre4.JPG/500px-Niouserre4.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Niouserre4.JPG"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Nyuserre · the pyramid seen from the valley temple",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Nyuserre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Pyramide_de_Niouserre_3.jpg/500px-Pyramide_de_Niouserre_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramide_de_Niouserre_3.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Nyuserre · temple and pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Nyuserre",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Niouserre_Neferikare3.JPG/500px-Niouserre_Neferikare3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Niouserre_Neferikare3.JPG"
+    }
+  ],
+  "site": "Abusir"
+}

@@ -1,0 +1,299 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kasori-shell-mound-68b9acfa",
+      "kind": "observation",
+      "note": "Kasori consists of two ring-shaped shell mounds joined in a figure-eight: the North Mound about 130 m across and the South Mound about 170 m long, covering about 13.4 ha.",
+      "old": -1,
+      "part": "",
+      "place": "Kasori Shell Mound",
+      "quote": "直径約130メートルの北貝塚と、長径約170メートルの南貝塚が連結し、全体としては8の字形をしている",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "加曽利貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9B%BD%E5%88%A9%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kasori-shell-mound-6977e4fd",
+      "kind": "observation",
+      "note": "In 1971, Kasori Kita Shell Midden was designated as a National Historic Site; the Kasori Minami Shell Mound was added in 1978, and from 1986 the area was maintained as Kasori Kaizuka Park, with the Kasori Shell Mounds Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Kasori Shell Mound",
+      "quote": "In 1971, Kasori Kita Shell Midden was designated as a National Historic Site; the Kasori Minami Shell Mound was added in 1978, and from 1986 the area was maintained as Kasori Kaizuka Park, with the Kasori Shell Mounds Museum",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kasori Shell Mound",
+        "url": "https://en.wikipedia.org/wiki/Kasori_Shell_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kasori-shell-mound-79b1f77e",
+      "kind": "observation",
+      "note": "The Kasori Shell Mound was built over a period of over 1000 years.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kasori Shell Mound",
+      "quote": "It was built over a period of over 1000 years.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kasori Shell Mound",
+        "url": "https://en.wikipedia.org/wiki/Kasori_Shell_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kasori-shell-mound-875ff14f",
+      "kind": "observation",
+      "note": "In 2017 Kasori became the first shell midden designated a National Special Historic Site, after designation as Historic Site in 1971 (North) and 1977 (South).",
+      "old": -1,
+      "part": "",
+      "place": "Kasori Shell Mound",
+      "quote": "2017年（平成29年） 10月13日 、 貝塚 として初めて国の 特別史跡 に指定された",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "加曽利貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9B%BD%E5%88%A9%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "kasori-shell-mound-917afad5",
+      "kind": "observation",
+      "note": "The pottery type from the North Mound's Locus E is the Kasori E style, and from the South Mound's Locus B the Kasori B style, both used as chronological markers.",
+      "old": -1,
+      "part": "",
+      "place": "Kasori Shell Mound",
+      "quote": "北貝塚のE地点の 土器 は、 縄文 中期後半の 加曽利E式 、南貝塚のB地点の土器は、縄文後期後半の加曽利B式として 編年 の指標となる土器と位置づけられている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "加曽利貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9B%BD%E5%88%A9%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kasori-shell-mound-a383bd6e",
+      "kind": "phase",
+      "note": "The North Mound was built in the Middle Jōmon, about 5,000 to 4,000 years ago.",
+      "old": 5000,
+      "part": "North Mound",
+      "place": "Kasori Shell Mound",
+      "quote": "加曽利北貝塚は縄文中期（約5000 - 4000年前）に作られたものである。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "加曽利貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9B%BD%E5%88%A9%E8%B2%9D%E5%A1%9A"
+      },
+      "young": 4000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kasori-shell-mound-c0d2f1ca",
+      "kind": "phase",
+      "note": "The South Mound dates to the Late Jōmon, about 4,000 to 3,000 years ago, a horseshoe-shaped mound built over about 1,000 years.",
+      "old": 4000,
+      "part": "South Mound",
+      "place": "Kasori Shell Mound",
+      "quote": "加曽利南貝塚は縄文後期（約4000 - 3000年前）のもので、約1000年かけて長径約170メートルの馬蹄形の貝塚が作られた。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "加曽利貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9B%BD%E5%88%A9%E8%B2%9D%E5%A1%9A"
+      },
+      "young": 3000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "midden"
+      ],
+      "id": "kasori-shell-mound-d0fc8e8e",
+      "kind": "observation",
+      "note": "Dwelling remains about 7,000 years old were found at the place, but no shell mound from that time survives.",
+      "old": -1,
+      "part": "",
+      "place": "Kasori Shell Mound",
+      "quote": "この場所では約7000年前の住居跡が発見されているが、当時の貝塚は残されていない。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "加曽利貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9B%BD%E5%88%A9%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kasori-shell-mound-de00814b",
+      "kind": "observation",
+      "note": "The Kasori Shell Mounds is located on a tongue-shaped plateau about 500 meters east-to-west by 800 meters north-to-south on the west bank of the Sakatsuki River, which is a tributary of the Miyakogawa River that flows east-west through the city of Chiba.",
+      "old": -1,
+      "part": "general",
+      "place": "Kasori Shell Mound",
+      "quote": "The Kasori Shell Mounds is located on a tongue-shaped plateau about 500 meters east-to-west by 800 meters north-to-south on the west bank of the Sakatsuki River, which is a tributary of the Miyakogawa River that flows east-west through the city of Chiba.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kasori Shell Mound",
+        "url": "https://en.wikipedia.org/wiki/Kasori_Shell_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "midden"
+      ],
+      "id": "kasori-shell-mound-e876d34a",
+      "kind": "interpretation",
+      "note": "A 2024 excavation of the North Mound, the first in 57 years, found Late Jōmon (about 4,000 to 3,000 years ago) dwelling remains, reported as possibly pushing the occupation date of the North Mound later than the accepted view.",
+      "old": -1,
+      "part": "North Mound",
+      "place": "Kasori Shell Mound",
+      "quote": "北貝塚に人間が居住していた年代が従来の定説よりも繰り下がる可能性が出たと報じられた",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "加曽利貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9B%BD%E5%88%A9%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kasori-shell-mound-f06849b4",
+      "kind": "observation",
+      "note": "It contains the largest known shell midden found in Japan",
+      "old": -1,
+      "part": "general",
+      "place": "Kasori Shell Mound",
+      "quote": "It contains the largest known shell midden found in Japan",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kasori Shell Mound",
+        "url": "https://en.wikipedia.org/wiki/Kasori_Shell_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "kasori-shell-mound-f2102a52",
+      "kind": "observation",
+      "note": "Dog bones buried with humans were confirmed at the site.",
+      "old": -1,
+      "part": "",
+      "place": "Kasori Shell Mound",
+      "quote": "イヌ の骨が人間とともに葬られていることが確認され、話題を呼んだ。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "加曽利貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E6%9B%BD%E5%88%A9%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Namazu-tron",
+      "credit": "Namazu-tron · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kasori Shell Mound · Kasori midden",
+      "license": "CC BY-SA 3.0",
+      "place": "Kasori Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Kasori_midden.jpg/500px-Kasori_midden.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kasori_midden.jpg"
+    },
+    {
+      "author": "Namazu-tron",
+      "credit": "Namazu-tron · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kasori Shell Mound · Kasori midden preserve north",
+      "license": "CC BY-SA 3.0",
+      "place": "Kasori Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Kasori_midden_preserve_north.jpg/500px-Kasori_midden_preserve_north.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kasori_midden_preserve_north.jpg"
+    },
+    {
+      "author": "Namazu-tron",
+      "credit": "Namazu-tron · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kasori Shell Mound · Kasori midden preserve south",
+      "license": "CC BY-SA 3.0",
+      "place": "Kasori Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Kasori_midden_preserve_south.jpg/500px-Kasori_midden_preserve_south.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kasori_midden_preserve_south.jpg"
+    },
+    {
+      "author": "Xser21",
+      "credit": "Xser21 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kasori Shell Mound · Kasori Shell Midden Dugouts",
+      "license": "CC BY-SA 4.0",
+      "place": "Kasori Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Kasori_Shell_Midden_Dugouts.jpg/500px-Kasori_Shell_Midden_Dugouts.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kasori_Shell_Midden_Dugouts.jpg"
+    },
+    {
+      "author": "三人日",
+      "credit": "三人日 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kasori Shell Mound · KasoriShellMoundsMuseum",
+      "license": "CC BY-SA 3.0",
+      "place": "Kasori Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/KasoriShellMoundsMuseum20110918.jpg/500px-KasoriShellMoundsMuseum20110918.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:KasoriShellMoundsMuseum20110918.jpg"
+    }
+  ],
+  "site": "Kasori Shell Mound"
+}

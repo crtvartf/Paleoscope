@@ -1,0 +1,168 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "nishinomae-site-0ea8875a",
+      "kind": "observation",
+      "note": "Another 47 figurine fragments from the same dig are designated with it.",
+      "old": -1,
+      "part": "",
+      "place": "Nishinomae Site",
+      "quote": "この発掘調査で縄文の女神以外にも47点の土偶残欠が出土し、国宝の附（つけたり）として指定されている",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "縄文の女神 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E3%81%AE%E5%A5%B3%E7%A5%9E"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "nishinomae-site-200808d5",
+      "kind": "observation",
+      "note": "The face has four small holes but no drawn eyes or nose; the legs are pyramid-shaped and hollowed from the soles, thought to avoid underfiring.",
+      "old": -1,
+      "part": "",
+      "place": "Nishinomae Site",
+      "quote": "顔面には4か所に小孔を穿つほか、目鼻等の表現はない。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "縄文の女神 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E3%81%AE%E5%A5%B3%E7%A5%9E"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "nishinomae-site-27c60fa5",
+      "kind": "observation",
+      "note": "The nearly complete figure is described as rare, since many Jōmon figurines were found deliberately broken; the height is among the largest known.",
+      "old": -1,
+      "part": "",
+      "place": "Nishinomae Site",
+      "quote": "縄文土偶は故意に破壊された状態で出土するものが多いなかで、本土偶は全体をほぼ完存する点で貴重であり、大きさ（高さ45 cm）も縄文土偶としては最大級",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "縄文の女神 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E3%81%AE%E5%A5%B3%E7%A5%9E"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "nishinomae-site-55b78cb7",
+      "kind": "observation",
+      "note": "It was found in August 1992 during road-construction excavation, in a pottery dump about 2.5 m across and 1 m deep, in five broken pieces.",
+      "old": -1,
+      "part": "",
+      "place": "Nishinomae Site",
+      "quote": "直径約2.5 メートル (m)、地下1 mの土器の捨て場とされる範囲から左足、腰、頭、胴、右足など5つに割れた土偶が次々と出土",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "縄文の女神 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E3%81%AE%E5%A5%B3%E7%A5%9E"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "nishinomae-site-c05b3bd0",
+      "kind": "observation",
+      "note": "The Jōmon Goddess is a 45 cm figurine from Nishinomae, Funagata, designated a National Treasure; it is kept at the Yamagata Prefectural Museum.",
+      "old": -1,
+      "part": "",
+      "place": "Nishinomae Site",
+      "quote": "最上郡 舟形町 の 西ノ前遺跡 から出土した 縄文時代 中期頃の 土偶",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "縄文の女神 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E3%81%AE%E5%A5%B3%E7%A5%9E"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "ceramic"
+      ],
+      "id": "nishinomae-site-e0915117",
+      "kind": "phase",
+      "note": "Daigi 8a pottery came from around the findspot, so the figurine is thought to date to the same period, the Middle Jōmon.",
+      "old": -1,
+      "part": "",
+      "place": "Nishinomae Site",
+      "quote": "本土偶の出土地点周辺からは縄文中期の大木8a式土器が出土しており、本土偶の製作年代も同時期と見られる。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "縄文の女神 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E3%81%AE%E5%A5%B3%E7%A5%9E"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "nishinomae-site-e2fcf896",
+      "kind": "observation",
+      "note": "Designated Important Cultural Property in 1998 and National Treasure on 6 September 2012.",
+      "old": -1,
+      "part": "",
+      "place": "Nishinomae Site",
+      "quote": "2012年 9月6日に同じ名称で 国宝 に指定された",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "縄文の女神 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E3%81%AE%E5%A5%B3%E7%A5%9E"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Nishinomae Site · Jōmon Goddess figurine found here, Yamagata Prefectural Museum",
+      "license": "CC0",
+      "place": "Nishinomae Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Nishi-no-mae_Iseki_dogu-1.JPG/500px-Nishi-no-mae_Iseki_dogu-1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Nishi-no-mae_Iseki_dogu-1.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Nishinomae Site · Jōmon Goddess figurine found here, Yamagata Prefectural Museum",
+      "license": "CC0",
+      "place": "Nishinomae Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Nishi-no-mae_Iseki_dogu-2.JPG/500px-Nishi-no-mae_Iseki_dogu-2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Nishi-no-mae_Iseki_dogu-2.JPG"
+    }
+  ],
+  "site": "Nishinomae Site"
+}

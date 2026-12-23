@@ -1,0 +1,626 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "zawyet-el-aryan-051a5c70",
+      "kind": "observation",
+      "note": "The condition of both burial shafts is uncertain and most possibly disastrous.",
+      "old": -1,
+      "part": "condition",
+      "place": "Zawyet El Aryan",
+      "quote": "The condition of both burial shafts is uncertain and most possibly disastrous.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-079bcb4f",
+      "kind": "observation",
+      "note": "Perring examined it in 1839, de Morgan found the entrance in 1896, Barsanti uncovered the shaft in 1900 and Reisner and Fisher excavated in 1910-11; it lies in a restricted military area since 1970.",
+      "old": -1,
+      "part": "excavation history",
+      "place": "Layer Pyramid",
+      "quote": "The pyramid lies within a restricted military area since 1970 and consequently no excavation has been undertaken there since Reisner and Fisher's superficial work",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Layer Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Layer_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "mudbrick"
+      ],
+      "id": "zawyet-el-aryan-0adc6ccd",
+      "kind": "observation",
+      "note": "The square base is about 84 m a side; planned with five steps, only two remain, about 17 m high.",
+      "old": -1,
+      "part": "superstructure",
+      "place": "Layer Pyramid",
+      "quote": "Today, only two of these steps remain, reaching a height of about 17 m (56 ft) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Layer Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Layer_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-16513bb8",
+      "kind": "interpretation",
+      "note": "Most scholars attribute it to Khaba, from stone bowls with his serekh in Mastaba Z500 north of the pyramid; Stadelmann identifies Khaba with Huni, which most Egyptologists contest.",
+      "old": -1,
+      "part": "ownership",
+      "place": "Layer Pyramid",
+      "quote": "Most scholars today believe that it was likely king Khaba of the late 3rd Dynasty.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Layer Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Layer_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "zawyet-el-aryan-29291514",
+      "kind": "observation",
+      "note": "The Layer Pyramid was built in the Third Dynasty, probably during the reign of Khaba.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Layer Pyramid",
+      "quote": "The Layer Pyramid was built in the Third Dynasty , probably during the reign of Khaba .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-32fd8cae",
+      "kind": "observation",
+      "note": "In Zawyet El Aryan, there are two pyramid complexes and five mastaba cemeteries.",
+      "old": -1,
+      "part": "general",
+      "place": "Zawyet El Aryan",
+      "quote": "In Zawyet El Aryan, there are two pyramid complexes and five mastaba cemeteries.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-35339b8a",
+      "kind": "observation",
+      "note": "The planned complex had a 465 by 420 m enclosure wall, but with no first layer started there is no trace of mortuary temple, causeway or valley temple.",
+      "old": -1,
+      "part": "complex",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "It consisted of a 465 m × 420 m (1,526 ft × 1,378 ft) enclosure wall within which the mortuary temple should have been located.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Northern Pyramid of Zawyet El Aryan (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Northern_Pyramid_of_Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-4aa31a46",
+      "kind": "interpretation",
+      "note": "No artefacts or burial were found, so it is unclear whether a pharaoh was buried or the pyramid was abandoned after an early death.",
+      "old": -1,
+      "part": "use",
+      "place": "Layer Pyramid",
+      "quote": "For this reason, it is unclear whether the pyramid was used to bury a pharaoh or was abandoned following the premature death of the king.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Layer Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Layer_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-4cbf2324",
+      "kind": "observation",
+      "note": "Zawyet El Aryan is located between Giza and Abusir.",
+      "old": -1,
+      "part": "general",
+      "place": "Zawyet El Aryan",
+      "quote": "located between Giza and Abusir",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "zawyet-el-aryan-548108e7",
+      "kind": "observation",
+      "note": "All that stands now is a square base on which the core of the pyramid would have been constructed.",
+      "old": -1,
+      "part": "general",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "All that stands now is a square base on which the core of the pyramid would have been constructed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "under"
+      ],
+      "id": "zawyet-el-aryan-5cae4561",
+      "kind": "observation",
+      "note": "Barsanti's team cleared a deep vertical shaft descending over 30 meters into the bedrock, revealing a T-shaped subterranean complex with smoothed walls and a basal chamber containing an oval limestone sarcophagus carved from a single block, though it yielded no human remains or grave goods.",
+      "old": -1,
+      "part": "shaft and sarcophagus",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "Barsanti's team cleared a deep vertical shaft descending over 30 meters into the bedrock, revealing a T-shaped subterranean complex with smoothed walls and a basal chamber containing an oval limestone sarcophagus carved from a single block, though it yielded no human remains or grave goods.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Zawyet El Aryan",
+        "title": "Unfinished Pyramid - Zawyet El Aryan, Egypt ancient Egyptian ruins | Megalithic Builders",
+        "url": "https://www.megalithicbuilders.com/africa/egypt/lower-egypt/zawyet-el-aryan-unfinished-pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "zawyet-el-aryan-7d251e4e",
+      "kind": "interpretation",
+      "note": "Whether it was finished is disputed: Stadelmann thinks it was completed, Verner that the king's premature death left it unfinished, and no sarcophagus or cladding was found.",
+      "old": -1,
+      "part": "completion",
+      "place": "Layer Pyramid",
+      "quote": "Whether the pyramid was finished or left unfinished is disputed among experts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Layer Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Layer_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "shaft"
+      ],
+      "id": "zawyet-el-aryan-807e7010",
+      "kind": "observation",
+      "note": "The entrance on the east leads down a 36 m stair, a shaft and a lower corridor to a burial chamber 26 m below ground, with a comb-shaped gallery of 32 chambers; the galleries were found clean and empty.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Layer Pyramid",
+      "quote": "The gallery proved to be \"clean and empty, as if the workmen had only left\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Layer Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Layer_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-893837c8",
+      "kind": "observation",
+      "note": "Access to the pyramids has been restricted since 1964.",
+      "old": -1,
+      "part": "access",
+      "place": "Zawyet El Aryan",
+      "quote": "Access to the pyramids has been restricted since 1964.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick",
+        "layers",
+        "masonry"
+      ],
+      "id": "zawyet-el-aryan-915d80b0",
+      "kind": "observation",
+      "note": "A rough-stone core sits inside a 2.6 m stone casing surrounded by 14 nearly vertical layers of mudbrick set in clay mortar, each 2.6 m thick.",
+      "old": -1,
+      "part": "construction",
+      "place": "Layer Pyramid",
+      "quote": "This is in turn surrounded by 14 layers of mud bricks bonded with clay mortar and disposed almost vertically,",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Layer Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Layer_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "under"
+      ],
+      "id": "zawyet-el-aryan-93ed5db2",
+      "kind": "observation",
+      "note": "The unfinished pyramid belongs to a king with an illegible name and comprises little more than a massive descendry.",
+      "old": -1,
+      "part": "general",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "This unfinished pyramid belongs to a king with an illegible name and comprises little more than a massive descendry.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-9c6ef4d0",
+      "kind": "interpretation",
+      "note": "Most Egyptologists, such as Verner, attribute it to a king called Bikheris, perhaps Baka(re); Helck and others doubt this.",
+      "old": -1,
+      "part": "ownership",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "The pyramid owner is not known for certain and most Egyptologists, such as Miroslav Verner , think it should be a king known under his hellenized name, Bikheris , perhaps from the Egyptian Baka(re) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Northern Pyramid of Zawyet El Aryan (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Northern_Pyramid_of_Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "zawyet-el-aryan-a3d28aee",
+      "kind": "phase",
+      "note": "Archaeologists generally place it in the early or mid-Fourth Dynasty (2613-2494 BC), while Sethe, Swelim and Helck argue for the late Third Dynasty from granite flooring and shaft-tomb traditions.",
+      "old": 4613,
+      "part": "dating dispute",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "Archaeologists are generally of the opinion that it belongs to the early or the mid- 4th Dynasty (2613 – 2494 BC) during the Old Kingdom period .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Northern Pyramid of Zawyet El Aryan (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Northern_Pyramid_of_Zawyet_El_Aryan"
+      },
+      "young": 4494
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "zawyet-el-aryan-a912839d",
+      "kind": "observation",
+      "note": "An oval vat 3.15 m long was embedded in a floor block and found sealed with its lid in place, too large to fit through the passage; Barsanti saw traces of a substance inside that were never studied.",
+      "old": -1,
+      "part": "oval vat",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "The oval lid was found in situ, indicating that the vat was found sealed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Northern Pyramid of Zawyet El Aryan (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Northern_Pyramid_of_Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "pyramid"
+      ],
+      "id": "zawyet-el-aryan-ac8d58ce",
+      "kind": "phase",
+      "note": "The step pyramid belongs to the Third Dynasty (2686-2613 BC) and is dated by architectural likeness to Sekhemkhet's Buried Pyramid, with a stated construction of about 2630 BC.",
+      "old": 4686,
+      "part": "",
+      "place": "Layer Pyramid",
+      "quote": "is a ruined step pyramid dating to the 3rd Dynasty of Egypt (2686 BC to 2613 BC) and located in the necropolis of Zawyet El Aryan .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Layer Pyramid (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Layer_Pyramid"
+      },
+      "young": 4613
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-b473524a",
+      "kind": "observation",
+      "note": "Since 1960, much of the area near Zawyet El Aryan has been restricted for use as a military base.",
+      "old": -1,
+      "part": "access",
+      "place": "Zawyet El Aryan",
+      "quote": "Since 1960, much of the area near Zawyet El Aryan has been restricted for use as a military base .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-b8f08f45",
+      "kind": "observation",
+      "note": "Mastaba Z500 yielded eight marble bowls inscribed with the serekh of king Khaba.",
+      "old": -1,
+      "part": "Mastaba Z500",
+      "place": "Zawyet El Aryan",
+      "quote": "which yielded eight marble bowls inscribed with the serekh of king Khaba",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "zawyet-el-aryan-c870f472",
+      "kind": "observation",
+      "note": "A corridor leading into the interior has thirty-two side chambers meant for storage of the burial equipment.",
+      "old": -1,
+      "part": "corridor and chambers",
+      "place": "Layer Pyramid",
+      "quote": "A corridor leading into the interior has thirty-two side chambers meant for storage of the burial equipment.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-cc50a9ea",
+      "kind": "observation",
+      "note": "Since 1964 it lies in a military restricted area; the shaft is misused as a local dump and the site's status is uncertain, after clearing for the 1954 film Land of the Pharaohs.",
+      "old": -1,
+      "part": "condition",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "Since 1964, the pyramid of Zawyet El Aryan lies within a military restricted area.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Northern Pyramid of Zawyet El Aryan (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Northern_Pyramid_of_Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-cfe7301d",
+      "kind": "observation",
+      "note": "The area of Zawyet El Aryan is surrounded by a total of five cemeteries dating to the 1st Dynasty, 2nd Dynasty, late 3rd Dynasty, 18th Dynasty and Roman Period.",
+      "old": -1,
+      "part": "general",
+      "place": "Zawyet El Aryan",
+      "quote": "The area of Zawyet El Aryan is surrounded by a total of five cemeteries dating to the 1st Dynasty , 2nd Dynasty , late 3rd Dynasty, 18th Dynasty and Roman Period .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "shaft"
+      ],
+      "id": "zawyet-el-aryan-dac26201",
+      "kind": "observation",
+      "note": "The T-shaped shaft has a steep stair to a chamber whose floor is paved with granite blocks of up to 9 tons each; its ceiling is missing.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "Only the floor of the chamber was finished and covered with massive granite blocks, each being 4.5 m (15 ft) long and 2.5 m (8.2 ft) thick and weighing up to 9 tons each.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Northern Pyramid of Zawyet El Aryan (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Northern_Pyramid_of_Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-e07db75f",
+      "kind": "interpretation",
+      "note": "Helck and Otto doubt Barsanti's size estimates and his unpublished find of a dedication tablet of Djedefre, which was used to support a Fourth Dynasty date.",
+      "old": -1,
+      "part": "dating dispute",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "They also doubt the finding of Djedefre's dedication tablet, because this artifact was never published.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Northern Pyramid of Zawyet El Aryan (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Northern_Pyramid_of_Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-efd995bd",
+      "kind": "observation",
+      "note": "Around 200 metres north of the Layer Pyramid is a huge mastaba, today known as \"Mastaba Z500\".",
+      "old": -1,
+      "part": "Mastaba Z500",
+      "place": "Zawyet El Aryan",
+      "quote": "around 200 metres (660 ft) north of the Layer Pyramid is a huge mastaba, today known as \"Mastaba Z500\"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "under"
+      ],
+      "id": "zawyet-el-aryan-f4e037b1",
+      "kind": "observation",
+      "note": "Only the 200 by 200 m rock-cut base was finished; no casing blocks or pyramidion were found, so the planned size is unknown.",
+      "old": -1,
+      "part": "superstructure",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "It measures 200 m × 200 m (660 ft × 660 ft) and shows traces of a surrounding pedestal, preserved for the limestone covering.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Northern Pyramid of Zawyet El Aryan (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Northern_Pyramid_of_Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zawyet-el-aryan-f8a9f7c4",
+      "kind": "interpretation",
+      "note": "The cartouche in ink inscriptions is illegible: Sethe reads Nebka, Lauer Bik-Ka, Kaplony Schena-Ka and Maspero Nefer-Ka; Dodson reads Seth-Ka and proposes the prince Setka.",
+      "old": -1,
+      "part": "ownership readings",
+      "place": "Unfinished Northern Pyramid of Zawyet el'Aryan",
+      "quote": "As a consequence there are several alternative readings of the cartouche name: Kurt Sethe reads Nebka",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Unfinished Northern Pyramid of Zawyet El Aryan (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Unfinished_Northern_Pyramid_of_Zawyet_El_Aryan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "zawyet-el-aryan-fb660928",
+      "kind": "observation",
+      "note": "No excavations are allowed, the original necropolis is overbuilt with military bungalows, and the shaft of the Unfinished Pyramid has allegedly been misused as a trash dump.",
+      "old": -1,
+      "part": "condition",
+      "place": "Zawyet El Aryan",
+      "quote": "No excavations are allowed, the original necropolis is overbuilt with military bungalows, and the shaft of the Unfinished Pyramid has allegedly been misused as a trash dump.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Zawyet El Aryan",
+        "url": "https://en.wikipedia.org/wiki/Zawyet_El_Aryan"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "MONNIER Franck",
+      "credit": "MONNIER Franck · Public domain",
+      "kind": "Images",
+      "label": "Zawyet El Aryan · Photo-cuve-grande-excavation",
+      "license": "Public domain",
+      "place": "Zawyet El Aryan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Photo-cuve-grande-excavation.jpg/500px-Photo-cuve-grande-excavation.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Photo-cuve-grande-excavation.jpg"
+    },
+    {
+      "author": "Pottery Fan",
+      "credit": "Pottery Fan · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Layer Pyramid · ruined step pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Layer Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Khaba_pyramid_at_Zawyet_el%27Aryan.jpg/500px-Khaba_pyramid_at_Zawyet_el%27Aryan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Khaba_pyramid_at_Zawyet_el%27Aryan.jpg"
+    }
+  ],
+  "site": "Zawyet El Aryan"
+}

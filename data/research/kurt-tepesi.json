@@ -1,0 +1,200 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "kurt-tepesi-063faace",
+      "kind": "observation",
+      "note": "A looters' pit shows the negative impression of a T-shaped standing stone.",
+      "old": -1,
+      "part": "",
+      "place": "Kurt Tepesi",
+      "quote": "bir kaçak kazı çukurunda “T” şeklinde dikilitaşın negatif izine rastlanmıştır",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik and Hatice Tosyagülü Çelik · 2023",
+        "title": "Kurt Tepesi Çevresindeki Yerleşimler ve Avlaklar",
+        "url": "https://dergipark.org.tr/en/download/article-file/3272386"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar",
+        "relief"
+      ],
+      "id": "kurt-tepesi-2fb7548c",
+      "kind": "observation",
+      "note": "One recovered pillar carries a broad tie-shaped groove and a single-band chevron.",
+      "old": -1,
+      "part": "",
+      "place": "Kurt Tepesi",
+      "quote": "hem kravat şeklinde geniş bir yiv hem de tek bantlı chevron motifi yer",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "kurt-tepesi-372f9afa",
+      "kind": "observation",
+      "note": "Arkeonews reports groups of cavities and a pool cut into the bedrock around the mound.",
+      "old": -1,
+      "part": "",
+      "place": "Kurt Tepesi",
+      "quote": "Small groups of cavities and a pool carved into the bedrock were found on the limestone rocks around the mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Arkeonews",
+        "title": "Turkey's Taş Tepeler marks the beginning of civilization",
+        "url": "https://arkeonews.net/turkeys-tas-tepeler-marks-the-beginning-of-civilization/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "kurt-tepesi-6bea3a06",
+      "kind": "observation",
+      "note": "The small mound stands at 730 m on a rocky hill about 45 km east of Şanlıurfa and 3 km south of Sumaklı village.",
+      "old": -1,
+      "part": "",
+      "place": "Kurt Tepesi",
+      "quote": "Yerleşim küçük bir höyük niteliğinde olup deniz seviyesinden 730 m yüksekliktedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik and Hatice Tosyagülü Çelik · 2023",
+        "title": "Kurt Tepesi Çevresindeki Yerleşimler ve Avlaklar",
+        "url": "https://dergipark.org.tr/en/download/article-file/3272386"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kurt-tepesi-6bf42277",
+      "kind": "interpretation",
+      "note": "Çelik counts Kurt Tepesi among small cult centres of the late PPNA and early PPNB, without excavation to test it.",
+      "old": -1,
+      "part": "",
+      "place": "Kurt Tepesi",
+      "quote": "Geç PPNA ve erken PPNB Dönemleri arasına tarihlenen ve küçük kült merkezleri olarak, Sefer Tepe, Taşlı Tepe, Kurt Tepesi ve Harbetsuvan Tepesi gösterilebilir.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kurt-tepesi-915a2932",
+      "kind": "observation",
+      "note": "It controls the Çoban Deresi gorge, a passage between the Harran Plain and the Viranşehir region.",
+      "old": -1,
+      "part": "",
+      "place": "Kurt Tepesi",
+      "quote": "Kurt Tepesi was built on a hill overlooking the Çoban Deresi Boğazı, which serves as a passage between the Harran Plain and the Viranşehir region.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik and Hatice Tosyagülü Çelik · 2023",
+        "title": "Kurt Tepesi Çevresindeki Yerleşimler ve Avlaklar",
+        "url": "https://dergipark.org.tr/en/download/article-file/3272386"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kurt-tepesi-a9cd7858",
+      "kind": "interpretation",
+      "note": "Çelik argues that Kurt Tepesi and its pillar-bearing neighbours should be only small cult centres, while Hamzan Tepe and Yeni Mahalle mix civil and cult buildings.",
+      "old": -1,
+      "part": "",
+      "place": "Kurt Tepesi",
+      "quote": "Sefer Tepe, Taşlı Tepe, Kurt Tepesi ve Harbetsuvan Tepesi yerleşimleri de sadece küçük kült merkezleri olmalıdırlar.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "kurt-tepesi-ada48584",
+      "kind": "observation",
+      "note": "Standing stones removed from the site were recovered at Kösecik village, 6 km to the south-east.",
+      "old": -1,
+      "part": "",
+      "place": "Kurt Tepesi",
+      "quote": "Kurt Tepesi’nin 6 km. güneydoğusunda yer alan Kösecik köyünde ele geçirilmiştir",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik and Hatice Tosyagülü Çelik · 2023",
+        "title": "Kurt Tepesi Çevresindeki Yerleşimler ve Avlaklar",
+        "url": "https://dergipark.org.tr/en/download/article-file/3272386"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "kurt-tepesi-ea8b89cd",
+      "kind": "observation",
+      "note": "Arkeonews reports quarries north-east of the hill thought to have supplied its stelae.",
+      "old": -1,
+      "part": "",
+      "place": "Kurt Tepesi",
+      "quote": "The quarries, which are thought to have excavated the stelae found in the mound, are also located northeast of the hill.",
+      "source": {
+        "class": "curated",
+        "credit": "Arkeonews",
+        "title": "Turkey's Taş Tepeler marks the beginning of civilization",
+        "url": "https://arkeonews.net/turkeys-tas-tepeler-marks-the-beginning-of-civilization/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "kurt-tepesi-f4a2c674",
+      "kind": "observation",
+      "note": "Çelik and Tosyagülü Çelik give the mound as about 10 decares, with two Roman tumuli around it.",
+      "old": -1,
+      "part": "",
+      "place": "Kurt Tepesi",
+      "quote": "Yaklaşık 10 dekarlık bir alana sahiptir. Höyüğün etrafında Roma Dönemine ait iki Tümülüs yer almaktadır.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik and Hatice Tosyagülü Çelik · 2023",
+        "title": "Kurt Tepesi Çevresindeki Yerleşimler ve Avlaklar",
+        "url": "https://dergipark.org.tr/en/download/article-file/3272386"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Kurt Tepesi"
+}

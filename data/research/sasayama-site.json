@@ -1,0 +1,218 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "tool"
+      ],
+      "id": "sasayama-site-32729f6e",
+      "kind": "observation",
+      "note": "The National Treasure designation also covers attached finds including 34 dogū, 777 stone tools and 8 lumps of red ochre.",
+      "old": -1,
+      "part": "",
+      "place": "Sasayama Site",
+      "quote": "土偶 34点",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "笹山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "sasayama-site-4dea2b52",
+      "kind": "observation",
+      "note": "Sasayama sits on a Shinano River terrace in Tōkamachi, with Jōmon and medieval remains layered together; the 1981-1990 digs came before sports facilities.",
+      "old": -1,
+      "part": "",
+      "place": "Sasayama Site",
+      "quote": "笹山遺跡は 信濃川 右岸の 河岸段丘 上に位置する。スポーツ関連施設などの建設に伴い、1981年（昭和56年）から1990年（平成2年）にかけて7次に亘る調査が実施された。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "笹山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "ceramic",
+        "statue"
+      ],
+      "id": "sasayama-site-54e4822a",
+      "kind": "observation",
+      "note": "The Jōmon remains include 7 pit dwellings, 105 hearths, 5 pits, 1 stone arrangement and 36 buried pots, with flame-style pottery, dogū and stone tools.",
+      "old": -1,
+      "part": "",
+      "place": "Sasayama Site",
+      "quote": "竪穴建物 跡7軒、炉跡105基（竪穴建物跡に伴うものを除く）、土坑5基、配石遺構1基、埋設土器36基などの遺構と、火焔型土器を含む多数の土器、土偶、石器などの 遺物 が出土した。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "笹山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "sasayama-site-591dd278",
+      "kind": "observation",
+      "note": "The flame-style name comes from S-shaped decoration, cockscomb-like handles and spiked rim projections that suggest flames; the type belongs to the Umataka pottery style of the Middle Jōmon.",
+      "old": -1,
+      "part": "",
+      "place": "Sasayama Site",
+      "quote": "全体の形姿が燃え上がる炎を連想させることから、「火焔型土器」と呼ばれている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "笹山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sasayama-site-5a3f7a04",
+      "kind": "observation",
+      "note": "Medieval remains from the 13th to 16th centuries, including 27 post-set buildings and 2 smithy sites, overlie the same terrace.",
+      "old": -1,
+      "part": "",
+      "place": "Sasayama Site",
+      "quote": "掘立柱建物 跡27基・鍛冶工房跡2基・井戸跡1基・溝跡1基・土坑などの遺構と",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "笹山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "sasayama-site-e592b53c",
+      "kind": "observation",
+      "note": "The designated group of 57 deep pots (14 flame-style, 3 crown-style) is the only Jōmon pottery National Treasure and Niigata's only National Treasure as of 2016, per Wikipedia.",
+      "old": -1,
+      "part": "",
+      "place": "Sasayama Site",
+      "quote": "縄文時代の土器として国宝に指定されている資料としては唯一で、新潟県唯一の国宝である",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "笹山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "sasayama-site-f54216e5",
+      "kind": "observation",
+      "note": "Buildings and hearths were laid out in a ring or horseshoe, with buried pots clustered in a small group at the centre.",
+      "old": -1,
+      "part": "",
+      "place": "Sasayama Site",
+      "quote": "竪穴建物跡や炉跡などが環状ないし馬蹄形に配置された集落跡で、中央域には埋設土器が小規模に集中していた。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "笹山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "sasayama-site-fbd39b3d",
+      "kind": "phase",
+      "note": "By pottery type the village was occupied from early Middle Jōmon to early Late Jōmon, mainly in the middle to late part of the Middle Jōmon.",
+      "old": -1,
+      "part": "",
+      "place": "Sasayama Site",
+      "quote": "土器型式からみると、集落は縄文時代中期前葉から後期前葉に営まれたもので、主体的な時期は中期中葉から後葉とみられる。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "笹山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Takuma-sa",
+      "credit": "Takuma-sa · CC BY 3.0",
+      "kind": "Images",
+      "label": "Sasayama Site · flame-style pot found here, museum display",
+      "license": "CC BY 3.0",
+      "place": "Sasayama Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Kaen_type_vessel_of_Sasayama-iseki.jpg/500px-Kaen_type_vessel_of_Sasayama-iseki.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kaen_type_vessel_of_Sasayama-iseki.jpg"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Sasayama Site · flame-style pot found here, museum display",
+      "license": "Public domain",
+      "place": "Sasayama Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E6%B7%B1%E9%89%A2%E5%BD%A2%E5%9C%9F%E5%99%A8_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG/500px-%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E6%B7%B1%E9%89%A2%E5%BD%A2%E5%9C%9F%E5%99%A8_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E6%B7%B1%E9%89%A2%E5%BD%A2%E5%9C%9F%E5%99%A8_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Sasayama Site · flame-style pot found here, museum display",
+      "license": "Public domain",
+      "place": "Sasayama Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG/500px-%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Sasayama Site · flame-style pot found here, museum display",
+      "license": "Public domain",
+      "place": "Sasayama Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8_%28%E6%B7%B1%E9%89%A2%E5%BD%A2%29_%28%E5%9B%BD%E5%AE%9D%E6%8C%87%E5%AE%9A%E7%95%AA%E5%8F%B71%29.JPG/500px-%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8_%28%E6%B7%B1%E9%89%A2%E5%BD%A2%29_%28%E5%9B%BD%E5%AE%9D%E6%8C%87%E5%AE%9A%E7%95%AA%E5%8F%B71%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8_%28%E6%B7%B1%E9%89%A2%E5%BD%A2%29_%28%E5%9B%BD%E5%AE%9D%E6%8C%87%E5%AE%9A%E7%95%AA%E5%8F%B71%29.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Sasayama Site · flame-style pot found here, museum display",
+      "license": "Public domain",
+      "place": "Sasayama Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8_%28%E6%B7%B1%E9%89%A2%E5%BD%A2%29_%28%E5%9B%BD%E5%AE%9D%E6%8C%87%E5%AE%9A%E7%95%AA%E5%8F%B714%29.JPG/500px-%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8_%28%E6%B7%B1%E9%89%A2%E5%BD%A2%29_%28%E5%9B%BD%E5%AE%9D%E6%8C%87%E5%AE%9A%E7%95%AA%E5%8F%B714%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%87%BA%E5%9C%9F_%E7%81%AB%E7%84%94%E5%9E%8B%E5%9C%9F%E5%99%A8_%28%E6%B7%B1%E9%89%A2%E5%BD%A2%29_%28%E5%9B%BD%E5%AE%9D%E6%8C%87%E5%AE%9A%E7%95%AA%E5%8F%B714%29.JPG"
+    }
+  ],
+  "site": "Sasayama Site"
+}

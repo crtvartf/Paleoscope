@@ -130,7 +130,8 @@ function placeCard(s,p){
     records.push({kind:'Features',label:entry.note,url:entry.url})
   }
   const subjects=[p.name,...p.phase_aliases||[]]
-  for(const phase of s.phases.filter(x=>subjects.some(name=>x.subject.startsWith(name)))){
+  // A whole name, or the name before ' · ': 'Pyramid of Pepi I' must not take 'Pyramid of Pepi II · …'.
+  for(const phase of s.phases.filter(x=>subjects.some(name=>x.subject===name||x.subject.startsWith(name+' · ')))){
     if(phase.response)records.push({kind:'Chronology',label:phase.counter,url:phase.response})
     records.push({kind:'Chronology',label:phase.subject+' · '+phase.evidence,url:phase.source})
   }

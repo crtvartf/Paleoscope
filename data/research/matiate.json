@@ -1,0 +1,391 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "matiate-069c2908",
+      "kind": "phase",
+      "note": "A 2025 excavation paper dates the first use of building A-10, a wine workshop, to the Late Roman period, supported by Cilicia and Cyprus type ceramics.",
+      "old": 1700,
+      "part": "Building A-10",
+      "place": "Matiate",
+      "quote": "First of all, the building was used as a workshop and dates back to the Late Roman Period (3rd and 4th centuries AD). Cilicia and Cyprus type ceramics support the dating criteria.",
+      "source": {
+        "class": "curated",
+        "credit": "Durmuş Ersun · Oannes 7(1), 2025 · CC BY-NC 4.0",
+        "title": "The Wine Workshops and Production Techniques in the Ancient City of Matiate",
+        "url": "https://dergipark.org.tr/en/download/article-file/4415527"
+      },
+      "young": 1600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "matiate-0f850c45",
+      "kind": "observation",
+      "note": "100 metres (330 ft) of tunnels and 49 rooms have been unearthed, but it is assumed that only 3% of the city has been discovered.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Matiate",
+      "quote": "100 metres (330 ft) of tunnels and 49 rooms have been unearthed, but it is assumed that only 3% of the city has been discovered.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Matiate",
+        "url": "https://en.wikipedia.org/wiki/Matiate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-12f8d700",
+      "kind": "interpretation",
+      "note": "The name Matiate occurs in Assyrian texts of Ashurnasirpal II and Shalmaneser III; this is the toponym of Midyat, and does not itself date the rock-cut complex.",
+      "old": -1,
+      "part": "",
+      "place": "Matiate",
+      "quote": "Matiate kenti ismine Asur kralı II. Assurnasirpal ve III. Salmanassar Dönemlerine tarihlenen metinlerde rastlanmaktadır.",
+      "source": {
+        "class": "curated",
+        "credit": "Durmuş Ersun · Sinop Üniversitesi Sosyal Bilimler Dergisi 5(2), 2021",
+        "title": "Matiate (Midyat) Yeraltı Şehri A-1 ve A-4 Mekânlarının İşlevine Yönelik Bir Değerlendirme",
+        "url": "https://dergipark.org.tr/en/download/article-file/2018166"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-1d62fc21",
+      "kind": "interpretation",
+      "note": "The directorate gives a probable population of 50 thousand; the Oannes paper calls this an estimate from surface area, and Wikipedia gives 60,000-70,000.",
+      "old": -1,
+      "part": "",
+      "place": "Matiate",
+      "quote": "an area where probably 50 thousand people can live indoors for years",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Mardin İl Kültür ve Turizm Müdürlüğü",
+        "title": "Matiate Yeraltı Şehri Estel Mağaraları",
+        "url": "https://mardin.ktb.gov.tr/TR-312250/matiate-yeralti-sehri-estel--magaralari.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-1e7cd1ef",
+      "kind": "phase",
+      "note": "Wikipedia says researchers assume it was a hiding place from the 1st to the 6th century, later a wine cellar and catacomb; this span differs from the directorate's 3rd-4th to 7th.",
+      "old": 1950,
+      "part": "",
+      "place": "Matiate",
+      "quote": "Researchers assume it was used as a hiding place between the 1st and 6th century .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Matiate",
+        "url": "https://en.wikipedia.org/wiki/Matiate"
+      },
+      "young": 1400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-1f81ba3b",
+      "kind": "observation",
+      "note": "Area 1 was excavated and cleaned in 2020 and 2021; the A-4 space has seven architectural storage elements.",
+      "old": -1,
+      "part": "Space A-4",
+      "place": "Matiate",
+      "quote": "A-4 mekânında da depolama amacıyla kullanılan 7 adet mimari yapı elemanına yer verilmiştir.",
+      "source": {
+        "class": "curated",
+        "credit": "Durmuş Ersun · Sinop Üniversitesi Sosyal Bilimler Dergisi 5(2), 2021",
+        "title": "Matiate (Midyat) Yeraltı Şehri A-1 ve A-4 Mekânlarının İşlevine Yönelik Bir Değerlendirme",
+        "url": "https://dergipark.org.tr/en/download/article-file/2018166"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "matiate-321fd073",
+      "kind": "observation",
+      "note": "The tunnel system was discovered by chance in 2020 during renovation works in Midyat's old town.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Matiate",
+      "quote": "The tunnel system was discovered by chance in 2020 during renovation works in Midyat's old town.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Matiate",
+        "url": "https://en.wikipedia.org/wiki/Matiate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-37d41dbf",
+      "kind": "observation",
+      "note": "Ersun reports two wine workshops in the excavated part, in building A-1 and complex A-10, using wedge-press and screw-press mechanisms respectively.",
+      "old": -1,
+      "part": "Buildings A-1 and A-10",
+      "place": "Matiate",
+      "quote": "production is carried out using the wedge press in the building a-1. The production is carried out by the screw press technique in the building a-10.",
+      "source": {
+        "class": "curated",
+        "credit": "Durmuş Ersun · Oannes 7(1), 2025 · CC BY-NC 4.0",
+        "title": "The Wine Workshops and Production Techniques in the Ancient City of Matiate",
+        "url": "https://dergipark.org.tr/en/download/article-file/4415527"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "matiate-4deacb7c",
+      "kind": "observation",
+      "note": "The directorate describes catacomb-style architecture: galleries, a cemetery with a dromos, a winery, storage areas, residences and worship areas.",
+      "old": -1,
+      "part": "",
+      "place": "Matiate",
+      "quote": "The city was built in a catacomb architecture with its galleries, a cemetery with a dromos, a winery, storage areas, residences and worship areas.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Mardin İl Kültür ve Turizm Müdürlüğü",
+        "title": "Matiate Yeraltı Şehri Estel Mağaraları",
+        "url": "https://mardin.ktb.gov.tr/TR-312250/matiate-yeralti-sehri-estel--magaralari.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-5b30be34",
+      "kind": "interpretation",
+      "note": "The same paper says A-10 was later turned into a religious place, its workshop pool interpreted as a Mikveh, which points to a Jewish phase.",
+      "old": -1,
+      "part": "Building A-10",
+      "place": "Matiate",
+      "quote": "In its final phase, the building was converted into a religious place. The workshop was transformed into a pool, which is interpreted as a Mikveh.",
+      "source": {
+        "class": "curated",
+        "credit": "Durmuş Ersun · Oannes 7(1), 2025 · CC BY-NC 4.0",
+        "title": "The Wine Workshops and Production Techniques in the Ancient City of Matiate",
+        "url": "https://dergipark.org.tr/en/download/article-file/4415527"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-658b4f43",
+      "kind": "interpretation",
+      "note": "Wikipedia's lead calls Matiate the largest such system in the world, while the Culture Ministry made the same claim for Kayaşehir in 2020; the claims are not reconciled by a common measure.",
+      "old": -1,
+      "part": "",
+      "place": "Matiate",
+      "quote": "is considered to be the largest such system in the world",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Matiate",
+        "url": "https://en.wikipedia.org/wiki/Matiate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-752ace3a",
+      "kind": "interpretation",
+      "note": "During the Roman era, the Christian religion was persecuted and its adherents were known to have lived in similar underground cities throughout Anatolia.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Matiate",
+      "quote": "During the Roman era, the Christian religion was persecuted and its adherents were known to have lived in similar underground cities throughout Anatolia.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Matiate",
+        "url": "https://en.wikipedia.org/wiki/Matiate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-7f2a0be1",
+      "kind": "interpretation",
+      "note": "The directorate reads the caves as built by local people to escape Roman pressure on Christians, citing Diocletian's presence in the region (Ersun 2021).",
+      "old": -1,
+      "part": "",
+      "place": "Matiate",
+      "quote": "It was built by the local residents in order to be protect themselves from the pressures of the pagan Roman administration against the Christian religion.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Mardin İl Kültür ve Turizm Müdürlüğü",
+        "title": "Matiate Yeraltı Şehri Estel Mağaraları",
+        "url": "https://mardin.ktb.gov.tr/TR-312250/matiate-yeralti-sehri-estel--magaralari.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-ac262970",
+      "kind": "observation",
+      "note": "A-1 mekânında üzüm işliği düzeneğiyle birlikte depolama amacıyla kullanılan silolara yer verilmiştir.",
+      "old": -1,
+      "part": "Space A-1",
+      "place": "Matiate",
+      "quote": "A-1 mekânında üzüm işliği düzeneğiyle birlikte depolama amacıyla kullanılan silolara yer verilmiştir.",
+      "source": {
+        "class": "curated",
+        "credit": "Durmuş ERSUN · 2021",
+        "title": "Matiate (Midyat) Yeraltı Şehri A-1 ve A-4 Mekanlarının İşlevine Yönelik Bir Değerlendirme",
+        "url": "https://doi.org/10.30561/sinopusd.1007461"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-b11da603",
+      "kind": "observation",
+      "note": "Excavation works were performed in co-operation with the Ministry of Culture and Tourism , Midyat's municipality and the Museum of Mardin and excavations would extend to the whole district of Midyat.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Matiate",
+      "quote": "Excavation works were performed in co-operation with the Ministry of Culture and Tourism , Midyat's municipality and the Museum of Mardin and excavations would extend to the whole district of Midyat.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Matiate",
+        "url": "https://en.wikipedia.org/wiki/Matiate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "matiate-b85a5f98",
+      "kind": "observation",
+      "note": "Construction workers unearthed a limestone cave which led to a tunnel and other caves.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Matiate",
+      "quote": "Construction workers unearthed a limestone cave which led to a tunnel and other caves.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Matiate",
+        "url": "https://en.wikipedia.org/wiki/Matiate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "matiate-b8e80316",
+      "kind": "phase",
+      "note": "The excavator reports that the earliest archaeological material found so far dates to the 2nd century AD, although inscriptions are said to show an Assyrian-period origin for the city.",
+      "old": 1900,
+      "part": "",
+      "place": "Matiate",
+      "quote": "During the excavations, archaeological material dating back to the 2nd century AD has been found so far.",
+      "source": {
+        "class": "curated",
+        "credit": "Durmuş Ersun · Oannes 7(1), 2025 · CC BY-NC 4.0",
+        "title": "The Wine Workshops and Production Techniques in the Ancient City of Matiate",
+        "url": "https://dergipark.org.tr/en/download/article-file/4415527"
+      },
+      "young": 1800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-f2ed082b",
+      "kind": "interpretation",
+      "note": "A separate 2024 paper reads the A-10 hamsa figure and its second phase as pointing to a possible Jewish place of worship.",
+      "old": -1,
+      "part": "Building A-10",
+      "place": "Matiate",
+      "quote": "İkinci kullanım evresinde dini bir karakter kazanan mekân ve hamsa figürü ilişkisi burasının Yahudilere ait bir ibadet merkezi olasılığını ortaya çıkarmıştır",
+      "source": {
+        "class": "curated",
+        "credit": "Durmuş Ersun · Edebiyat ve Beşeri Bilimler Dergisi, 2024",
+        "title": "Figür ve Mekân İlişkisi: Matiate Şehri Örneği",
+        "url": "https://dergipark.org.tr/en/download/article-file/3821117"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "matiate-f6f3894a",
+      "kind": "phase",
+      "note": "The Mardin culture directorate says finds from the excavation support use between the 3rd-4th and the 7th century AD.",
+      "old": 1700,
+      "part": "",
+      "place": "Matiate",
+      "quote": "Archaeological finds unearthed in the Matiate Underground City also support the period between the 3-4th and 7th centuries AD.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Mardin İl Kültür ve Turizm Müdürlüğü",
+        "title": "Matiate Yeraltı Şehri Estel Mağaraları",
+        "url": "https://mardin.ktb.gov.tr/TR-312250/matiate-yeralti-sehri-estel--magaralari.html"
+      },
+      "young": 1300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "matiate-fccac080",
+      "kind": "observation",
+      "note": "Wikipedia lists a Christian church and a room with a Star of David, the latter assumed to be a synagogue, plus wells, silos, coins, lamps and human and animal bones.",
+      "old": -1,
+      "part": "",
+      "place": "Matiate",
+      "quote": "In the cave system there is a Christian church and a room with a Star of David , which is assumed to be a Jewish synagogue .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Matiate",
+        "url": "https://en.wikipedia.org/wiki/Matiate"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Clemens Schmillen",
+      "credit": "Clemens Schmillen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Matiate · Underground city of Matiate",
+      "license": "CC BY-SA 4.0",
+      "place": "Matiate",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Matiate2.jpg/500px-Matiate2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Matiate2.jpg"
+    }
+  ],
+  "site": "Matiate"
+}

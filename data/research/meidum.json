@@ -1,0 +1,548 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-030a4978",
+      "kind": "observation",
+      "note": "The Meidum Pyramid’s location on the Western Desert Plateau of Egypt, far from the modern Nile River, provides compelling evidence for the existence of an ancient fluvial system in its vicinity.",
+      "old": -1,
+      "part": "ancient river course",
+      "place": "Meidum",
+      "quote": "The Meidum Pyramid’s location on the Western Desert Plateau of Egypt, far from the modern Nile River, provides compelling evidence for the existence of an ancient fluvial system in its vicinity.",
+      "source": {
+        "class": "curated",
+        "credit": "Eman M. Ghoneim, Timothy J. Ralph, Suzanne Onstine, Raghda El-Behaedi et al. · 2026",
+        "title": "Unveiling the lost rivers of Meidum Pyramid:reconstructing Egypt’s ancient waterscape",
+        "url": "https://researchers.mq.edu.au/en/publications/79c17041-adf4-416b-a69b-ead375298ff4"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "pyramid"
+      ],
+      "id": "meidum-073fb069",
+      "kind": "observation",
+      "note": "Sneferu began a seven-step pyramid about 65 m high, later enlarged; these are the E1 and E2 phases.",
+      "old": -1,
+      "part": "",
+      "place": "Meidum Pyramid",
+      "quote": "At Meidum, Sneferu began building a seven-step pyramid that would have been 65 metres high.",
+      "source": {
+        "class": "curated",
+        "credit": "Egyptian Ministry of Tourism and Antiquities",
+        "title": "The Pyramid of Meidum",
+        "url": "https://egymonuments.gov.eg/monuments/the-pyramid-of-meidum/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "meidum-16526777",
+      "kind": "phase",
+      "note": "The ministry gives Sneferu's reign as c. 2613-2589 BCE and names him as the builder; the plotted range is his reign, not a dated sample.",
+      "old": 4613,
+      "part": "",
+      "place": "Meidum Pyramid",
+      "quote": "Sneferu (c. 2613–2589 BC), chose Meidum as the site of his royal tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Egyptian Ministry of Tourism and Antiquities",
+        "title": "The Pyramid of Meidum",
+        "url": "https://egymonuments.gov.eg/monuments/the-pyramid-of-meidum/"
+      },
+      "young": 4589
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-166b20da",
+      "kind": "observation",
+      "note": "The Meidum Pyramid is flanked by a non-royal cemetery.",
+      "old": -1,
+      "part": "non-royal cemetery",
+      "place": "Meidum Pyramid",
+      "quote": "which is flanked by a non‐royal cemetery",
+      "source": {
+        "class": "curated",
+        "credit": "Leslie Anne Warden · 2012",
+        "title": "Meidum",
+        "url": "https://doi.org/10.1002/9781444338386.wbeah15262"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-1b2beb4e",
+      "kind": "interpretation",
+      "note": "Earlier scholarship gave the pyramid to Huni, the last Third Dynasty king; the ministry says this is no longer the consensus, though the Wikipedia article notes it has been argued.",
+      "old": -1,
+      "part": "",
+      "place": "Meidum Pyramid",
+      "quote": "According to earlier scholarship, the Meidum pyramid was constructed by Sneferu’s predecessor, the last king of the 3rd Dynasty, Huni (c. 2637–2613 BC). This is no longer the consensus.",
+      "source": {
+        "class": "curated",
+        "credit": "Egyptian Ministry of Tourism and Antiquities",
+        "title": "The Pyramid of Meidum",
+        "url": "https://egymonuments.gov.eg/monuments/the-pyramid-of-meidum/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "meidum-288028b7",
+      "kind": "observation",
+      "note": "A ruined satellite pyramid on the south side of the courtyard is described as the oldest known cult pyramid.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of the Meidum Pyramid",
+      "quote": "On the south side of the courtyard there is a ruined satellite pyramid which is the oldest known example of a cult pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Ancient Egypt Online (J Hill)",
+        "title": "Pyramid of Meidum",
+        "url": "https://ancientegyptonline.co.uk/pyramid-meidum/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers",
+        "steppyr"
+      ],
+      "id": "meidum-31519199",
+      "kind": "observation",
+      "note": "The surviving three-step tower is the pyramid's core, set in a rubble mound whose layers are read as gradual destruction.",
+      "old": -1,
+      "part": "",
+      "place": "Meidum Pyramid",
+      "quote": "the debris consists of layers—strata—demonstrating that the erosion and destruction of the pyramid was, in fact, gradual.",
+      "source": {
+        "class": "curated",
+        "credit": "Egyptian Ministry of Tourism and Antiquities",
+        "title": "The Pyramid of Meidum",
+        "url": "https://egymonuments.gov.eg/monuments/the-pyramid-of-meidum/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "meidum-3ef6f0a5",
+      "kind": "observation",
+      "note": "The seven-stepped internal core of the Meidum Pyramid is physically visible following the partial collapse of its outer casing.",
+      "old": -1,
+      "part": "core and casing",
+      "place": "Meidum Pyramid",
+      "quote": "is physically visible following the partial collapse of its outer casing",
+      "source": {
+        "class": "curated",
+        "credit": "Anthony Vondoom · 2026",
+        "title": "The Mastaba Within: Structural and Geophysical Evidence for a Stepped Internal Core in the Great Pyramid of Khufu",
+        "url": "https://doi.org/10.5281/zenodo.20618040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "meidum-4a243f2e",
+      "kind": "observation",
+      "note": "The Meidum Pyramid has a seven-stepped internal core documented across three construction phases designated E1, E2, and E3 by Borchardt (1910).",
+      "old": -1,
+      "part": "construction phases",
+      "place": "Meidum Pyramid",
+      "quote": "seven-stepped internal core — documented across three construction phases designated E1, E2, and E3 by Borchardt (1910)",
+      "source": {
+        "class": "curated",
+        "credit": "Anthony Vondoom · 2026",
+        "title": "The Mastaba Within: Structural and Geophysical Evidence for a Stepped Internal Core in the Great Pyramid of Khufu",
+        "url": "https://doi.org/10.5281/zenodo.20618040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "meidum-4ed17553",
+      "kind": "observation",
+      "note": "A north-face entrance leads to a small chamber where fragments of a limestone stela with Horus were found.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of the Meidum Pyramid",
+      "quote": "The entrance on the north face leads down to a small burial chamber in which fragments of a limestone stele bearing the image of Horus were found.",
+      "source": {
+        "class": "curated",
+        "credit": "Ancient Egypt Online (J Hill)",
+        "title": "Pyramid of Meidum",
+        "url": "https://ancientegyptonline.co.uk/pyramid-meidum/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-53e4773c",
+      "kind": "interpretation",
+      "note": "Franck Monnier and others place the collapse no earlier than the New Kingdom; the article argues against this.",
+      "old": -1,
+      "part": "",
+      "place": "Meidum Pyramid",
+      "quote": "and others believe the pyramid did not collapse until the",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Meidum",
+        "url": "https://en.wikipedia.org/wiki/Meidum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "shaft"
+      ],
+      "id": "meidum-54b117a2",
+      "kind": "observation",
+      "note": "The steep descending passage 57 feet (17 meters) long leads to a horizontal passage, just below the original ground level, that then leads to a vertical shaft 10 feet (3.0 meters) high that leads to the corbelled burial chamber itself.",
+      "old": -1,
+      "part": "descending passage and shaft",
+      "place": "Meidum Pyramid",
+      "quote": "The steep descending passage 57 feet (17 meters) long leads to a horizontal passage, just below the original ground level, that then leads to a vertical shaft 10 feet (3.0 meters) high that leads to the corbelled burial chamber itself.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Meidum",
+        "url": "https://en.wikipedia.org/wiki/Meidum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-593ded41",
+      "kind": "observation",
+      "note": "The Meidum Pyramid was constructed under Sneferu approximately one generation before Khufu's reign.",
+      "old": -1,
+      "part": "construction",
+      "place": "Meidum Pyramid",
+      "quote": "the Meidum Pyramid, constructed under Sneferu approximately one generation before Khufu's reign",
+      "source": {
+        "class": "curated",
+        "credit": "Anthony Vondoom · 2026",
+        "title": "The Mastaba Within: Structural and Geophysical Evidence for a Stepped Internal Core in the Great Pyramid of Khufu",
+        "url": "https://doi.org/10.5281/zenodo.20618040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-6103f937",
+      "kind": "interpretation",
+      "note": "Collectively, these findings offer a plausible explanation for the partial collapse of the Meidum Pyramid and the subsequent abandonment of the site.",
+      "old": -1,
+      "part": "collapse",
+      "place": "Meidum Pyramid",
+      "quote": "Collectively, these findings offer a plausible explanation for the partial collapse of the Meidum Pyramid and the subsequent abandonment of the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Eman M. Ghoneim, Timothy J. Ralph, Suzanne Onstine, Raghda El-Behaedi et al. · 2026",
+        "title": "Unveiling the lost rivers of Meidum Pyramid:reconstructing Egypt’s ancient waterscape",
+        "url": "https://researchers.mq.edu.au/en/publications/79c17041-adf4-416b-a69b-ead375298ff4"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-8530fec3",
+      "kind": "interpretation",
+      "note": "Petrie wrote in the 1892 excavation report that there is an exactly analogous theory for the dimensions of Meidum to that of the Great Pyramid, with an approximate ratio of 7:44 adopted in each, referred to the radius and circle.",
+      "old": -1,
+      "part": "dimensions (Petrie)",
+      "place": "Meidum Pyramid",
+      "quote": "We see then that there is an exactly analogous theory for the dimensions of Meidum [sic] to that of the Great Pyramid; in each the approximate ratio of 7:44 is adopted, as referred to the radius and circle",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Meidum",
+        "url": "https://en.wikipedia.org/wiki/Meidum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-8df94e4e",
+      "kind": "interpretation",
+      "note": "These proportions equated to the four outer faces sloping in by precisely 51.842° or 51°50'35\", which would have been understood and expressed by the Ancient Egyptians as a seked slope of 5 1/2 palms.",
+      "old": -1,
+      "part": "slope (seked)",
+      "place": "Meidum Pyramid",
+      "quote": "These proportions equated to the four outer faces sloping in by precisely 51.842° or 51°50'35\", which would have been understood and expressed by the Ancient Egyptians as a seked slope of 5 1 ⁄ 2 palms.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Meidum",
+        "url": "https://en.wikipedia.org/wiki/Meidum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-9fc40fc8",
+      "kind": "observation",
+      "note": "In its ruined state, the structure is 213 feet (65 meters) high, and its entrance is aligned north-south, with the entrance in the north, 66 feet (20 meters) above present ground level.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Meidum Pyramid",
+      "quote": "In its ruined state, the structure is 213 feet (65 meters) high, and its entrance is aligned north-south, with the entrance in the north, 66 feet (20 meters) above present ground level.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Meidum",
+        "url": "https://en.wikipedia.org/wiki/Meidum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "meidum-a61fa820",
+      "kind": "interpretation",
+      "note": "Another reading holds that a catastrophic collapse is more probable than a gradual one, citing intact finds beneath the rubble and later stone theft.",
+      "old": -1,
+      "part": "",
+      "place": "Meidum Pyramid",
+      "quote": "This makes a catastrophic collapse more probable than a gradual one.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Meidum",
+        "url": "https://en.wikipedia.org/wiki/Meidum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "meidum-b04fa864",
+      "kind": "observation",
+      "note": "Corbelled weight-relieving spaces above the niches and lower descending passage were found only in 1998; the entrance is unusually high on the north face.",
+      "old": -1,
+      "part": "",
+      "place": "Meidum Pyramid",
+      "quote": "These were only discovered in 1998.",
+      "source": {
+        "class": "curated",
+        "credit": "Egyptian Ministry of Tourism and Antiquities",
+        "title": "The Pyramid of Meidum",
+        "url": "https://egymonuments.gov.eg/monuments/the-pyramid-of-meidum/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-e82958cc",
+      "kind": "interpretation",
+      "note": "One source says no sarcophagus was found and there is no evidence that Sneferu or anyone else was buried in the pyramid.",
+      "old": -1,
+      "part": "",
+      "place": "Meidum Pyramid",
+      "quote": "there is no evidence that Sneferu or anyone else was ever buried in this pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Ancient Egypt Online (J Hill)",
+        "title": "Pyramid of Meidum",
+        "url": "https://ancientegyptonline.co.uk/pyramid-meidum/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meidum-eee1de6c",
+      "kind": "observation",
+      "note": "Perring, Lepsius, Petrie, Borchardt, Rowe and el-Kholi are listed as successive investigators; Petrie located the east-facing mortuary temple.",
+      "old": -1,
+      "part": "",
+      "place": "Meidum Pyramid",
+      "quote": "The Meidum Pyramid was excavated by John Shae Perring in 1837, Lepsius in 1843 and then by Flinders Petrie later in the nineteenth century",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Meidum",
+        "url": "https://en.wikipedia.org/wiki/Meidum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "meidum-f8f6feaf",
+      "kind": "observation",
+      "note": "The final E3 stage filled the steps into a true pyramid with a 144 m base; the Wikipedia article instead counts five steps raised to seven in E2.",
+      "old": -1,
+      "part": "",
+      "place": "Meidum Pyramid",
+      "quote": "He then transformed the eight-step E2 pyramid into a true pyramid (E3) which stood between 92 and 95 metres high, with a base length of 144 metres.",
+      "source": {
+        "class": "curated",
+        "credit": "Egyptian Ministry of Tourism and Antiquities",
+        "title": "The Pyramid of Meidum",
+        "url": "https://egymonuments.gov.eg/monuments/the-pyramid-of-meidum/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Meidum · Meidoum",
+      "license": "CC BY-SA 3.0",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Meidoum03.jpg/500px-Meidoum03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Meidoum03.jpg"
+    },
+    {
+      "author": "anonymous",
+      "credit": "anonymous · Public domain",
+      "kind": "Images",
+      "label": "Meidum · .Pirámide escalonada de Meidum",
+      "license": "Public domain",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/.Pir%C3%A1mide_escalonada_de_Meidum.jpg/500px-.Pir%C3%A1mide_escalonada_de_Meidum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:.Pir%C3%A1mide_escalonada_de_Meidum.jpg"
+    },
+    {
+      "author": "William Henry Goodyear",
+      "credit": "William Henry Goodyear · Public domain",
+      "kind": "Images",
+      "label": "Meidum · Meidum Pyramid S10.08 Gizeh, image",
+      "license": "Public domain",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Meidum_Pyramid_S10.08_Gizeh%2C_image_9942.jpg/500px-Meidum_Pyramid_S10.08_Gizeh%2C_image_9942.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Meidum_Pyramid_S10.08_Gizeh%2C_image_9942.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Meidum · MeidumMastaba16SouthSide",
+      "license": "CC BY-SA 3.0",
+      "place": "Meidum",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/MeidumMastaba16SouthSide.jpg/500px-MeidumMastaba16SouthSide.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MeidumMastaba16SouthSide.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Meidum Pyramid · the pyramid in the desert",
+      "license": "Public domain",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Meidoum_pyramide_001.JPG/500px-Meidoum_pyramide_001.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Meidoum_pyramide_001.JPG"
+    },
+    {
+      "author": "Zezinho68",
+      "credit": "Zezinho68 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Meidum Pyramid · the pyramid",
+      "license": "CC BY-SA 4.0",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Meidum_Pyramid_2.jpg/500px-Meidum_Pyramid_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Meidum_Pyramid_2.jpg"
+    },
+    {
+      "author": "Peterkoelbl",
+      "credit": "Peterkoelbl · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Meidum Pyramid · the pyramid with a mastaba at left",
+      "license": "CC BY-SA 2.5",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Meidum_Pyramide.jpg/500px-Meidum_Pyramide.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Meidum_Pyramide.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Meidum Pyramid · the north side",
+      "license": "CC BY-SA 3.0",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Meidum97NorthSide.jpg/500px-Meidum97NorthSide.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Meidum97NorthSide.jpg"
+    },
+    {
+      "author": "Chanel Wheeler",
+      "credit": "Chanel Wheeler · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Meidum Pyramid · the entry passage",
+      "license": "CC BY-SA 2.0",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Entry_passage_into_pyramid_at_Meidum.jpg/500px-Entry_passage_into_pyramid_at_Meidum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Entry_passage_into_pyramid_at_Meidum.jpg"
+    },
+    {
+      "author": "Peterkoelbl",
+      "credit": "Peterkoelbl · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Meidum Pyramid · the corbelled central chamber",
+      "license": "CC BY-SA 2.5",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Meidum_Pyramide_zentrale_Kammer.jpg/500px-Meidum_Pyramide_zentrale_Kammer.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Meidum_Pyramide_zentrale_Kammer.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Meidum Pyramid · the east mortuary temple",
+      "license": "CC BY-SA 3.0",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/MeidumTemple.jpg/500px-MeidumTemple.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MeidumTemple.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Meidum Pyramid · the corbelled vault of the first burial chamber",
+      "license": "CC BY-SA 3.0",
+      "place": "Meidum Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Meidoumvoute.jpg/500px-Meidoumvoute.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Meidoumvoute.jpg"
+    }
+  ],
+  "site": "Meidum"
+}

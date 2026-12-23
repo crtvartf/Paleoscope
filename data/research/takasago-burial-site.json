@@ -1,0 +1,200 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "takasago-burial-site-122204f5",
+      "kind": "observation",
+      "note": "The shell mounds contain shells, herring, flounder and tuna bones, and deer and dolphin bones.",
+      "old": -1,
+      "part": "",
+      "place": "Takasago Burial Site",
+      "quote": "From the shell mounds, shells (from Littorina brevicula , scallops, short-necked clams, etc.), fish bones (from herring, right-eye flounder, tuna, etc.), and mammal bones (from Hokkaido sika deer, dolphins, etc.) have been unearthed.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Takasago Burial Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/takasago"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "pigment",
+        "ceramic"
+      ],
+      "id": "takasago-burial-site-345a3bd3",
+      "kind": "observation",
+      "note": "Pit graves held pots, stone tools and other stone objects, and powdered red iron-oxide pigment was sprinkled in all of them.",
+      "old": -1,
+      "part": "",
+      "place": "Takasago Burial Site",
+      "quote": "The pit graves have yielded burial goods such as pots, stone tools, and other stone objects, and a powdered red pigment (an iron oxide known as Bengala)was sprinkled in all the pit graves.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Takasago Burial Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/takasago"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "takasago-burial-site-ad247cdf",
+      "kind": "observation",
+      "note": "Clay figurines were unearthed near the shell mounds.",
+      "old": -1,
+      "part": "",
+      "place": "Takasago Burial Site",
+      "quote": "Clay figurines: These were unearthed near the shell mounds.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Takasago Burial Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/takasago"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "takasago-burial-site-b53c2bde",
+      "kind": "phase",
+      "note": "Official stage date for Takasago is Stage IIIb, about 1,000 BCE, within the shared Irie and Takasago Historic Site range of about 3,500 to 800 BCE.",
+      "old": 3000,
+      "part": "",
+      "place": "Takasago Burial Site",
+      "quote": "Stage IIIb (ca. 1,000 BCE) ( Historic Site [Irie Site and Takasago Burial Site]: ca. 3,500 BCE – 800 BCE )",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Takasago Burial Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/takasago"
+      },
+      "young": 3000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "takasago-burial-site-c9aede24",
+      "kind": "interpretation",
+      "note": "Numerous short-necked clams and flounder bones are read as showing a sandy beach near the mounds and the start of a cold period.",
+      "old": -1,
+      "part": "",
+      "place": "Takasago Burial Site",
+      "quote": "The unearthing of numerous short-necked clams and the bones of right-eye flounders suggests that a sandy beach once extended near the shell mounds and that the site dates from the beginning of a cold period.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Takasago Burial Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/takasago"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "takasago-burial-site-df6dc565",
+      "kind": "observation",
+      "note": "Human bones include some with traces of tooth extraction and those of a woman with an unborn baby.",
+      "old": -1,
+      "part": "",
+      "place": "Takasago Burial Site",
+      "quote": "Human bones have also been unearthed, including those showing traces of tooth extraction and those of a woman with an unborn baby.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Takasago Burial Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/takasago"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "remains"
+      ],
+      "id": "takasago-burial-site-e68bffba",
+      "kind": "observation",
+      "note": "The site lies in lowlands about 10 m above Uchiura Bay and includes shell mounds and a burial area of pit graves and stone arrangements.",
+      "old": -1,
+      "part": "",
+      "place": "Takasago Burial Site",
+      "quote": "The site includes shell mounds and a burial area that consists of pit graves and stone arrangements.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Takasago Burial Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/takasago"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Takasago Burial Site · Takasago shell mound and burial area (Commons: 高砂貝塚_01)",
+      "license": "CC BY-SA 4.0",
+      "place": "Takasago Burial Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_01.jpg/500px-%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_01.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Takasago Burial Site · Takasago shell mound and burial area (Commons: 高砂貝塚_02)",
+      "license": "CC BY-SA 4.0",
+      "place": "Takasago Burial Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_02.jpg/500px-%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_02.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Takasago Burial Site · Takasago shell mound and burial area (Commons: 高砂貝塚_03)",
+      "license": "CC BY-SA 4.0",
+      "place": "Takasago Burial Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_03.jpg/500px-%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_03.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Takasago Burial Site · Takasago shell mound and burial area (Commons: 高砂貝塚_04)",
+      "license": "CC BY-SA 4.0",
+      "place": "Takasago Burial Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_04.jpg/500px-%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_04.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Takasago Burial Site · Takasago shell mound and burial area (Commons: 高砂貝塚_05)",
+      "license": "CC BY-SA 4.0",
+      "place": "Takasago Burial Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_05.jpg/500px-%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E7%A0%82%E8%B2%9D%E5%A1%9A_05.jpg"
+    }
+  ],
+  "site": "Takasago Burial Site"
+}

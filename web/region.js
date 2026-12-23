@@ -229,8 +229,9 @@ export function explorePlaces(s){
   latitude=(north+south)/2
   longitude=(east+west)/2
   aspect=Math.cos(latitude*Math.PI/180)
+  // Leave room above the time panel: pins nudged apart in a tight group can sit a pin's height past the fitted box.
   scale=clamp(Math.min((canvas.clientWidth-152)/((east-west)*aspect),
-    (canvas.clientHeight-330)/(north-south)),16000,80000)
+    (canvas.clientHeight-400)/(north-south)),16000,80000)
   if(canvas.clientWidth<=740)longitude+=24/(scale*aspect)
   invalidate();refresh()
 }

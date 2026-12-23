@@ -10,7 +10,8 @@ with sync_playwright() as pw:
         p.goto(URL)
         p.wait_for_selector('.pin:visible')
         p.fill('#query','Göbekli Tepe')
-        p.click('.row')
+        rows=p.locator('.row')
+        rows.nth(rows.evaluate_all("(rows,name)=>rows.findIndex(x=>x.querySelector('span').firstChild.textContent===name)",'Göbekli Tepe')).click()
         wait_until(p,"""()=>{const imgs=[...document.querySelectorAll('#photoStrip img')];return imgs.length===3 && imgs.every(i=>i.naturalWidth)}""")
         assert 'Monument building' not in p.inner_text('#detail')
         for label in ['Human remains','Notable chemicals','Sculpture or figurine']:
@@ -59,7 +60,8 @@ with sync_playwright() as pw:
         p.get_by_role('button',name='Retract',exact=True).click()
         assert not p.is_visible('#detail [aria-label=Ceramics]')
         p.fill('#query','Göbekli Tepe')
-        p.click('.row')
+        rows=p.locator('.row')
+        rows.nth(rows.evaluate_all("(rows,name)=>rows.findIndex(x=>x.querySelector('span').firstChild.textContent===name)",'Göbekli Tepe')).click()
         p.click('#addFind')
         p.get_by_role('button',name='Restore',exact=True).first.click()
         assert p.is_visible('#detail [aria-label=Ceramics]')
@@ -68,7 +70,8 @@ with sync_playwright() as pw:
         p.reload()
         p.wait_for_selector('.pin:visible')
         p.fill('#query','Göbekli Tepe')
-        p.click('.row')
+        rows=p.locator('.row')
+        rows.nth(rows.evaluate_all("(rows,name)=>rows.findIndex(x=>x.querySelector('span').firstChild.textContent===name)",'Göbekli Tepe')).click()
         assert not p.is_visible('#detail [data-find=midden]')
         p.click('#addFind')
         p.click('#myFinds button')
@@ -89,8 +92,9 @@ with sync_playwright() as pw:
         p.get_by_role('tab',name='Monuments').click()
         p.click('#explorePlaces')
         p.wait_for_selector('.pin[aria-label="Great Sphinx"]:visible')
-        assert p.locator('.pin:visible').count()==7
-        assert p.locator('.pin.landmark span:visible').count()==7
+        assert p.locator('.pin:visible').count()==16
+        # Sixteen Giza places: every name fits on a desktop; a phone shows the names that fit.
+        assert p.locator('.pin.landmark span:visible').count()==(16 if width>740 else 6)
         for pin in p.locator('.pin:visible').all():
             pin.click(trial=True,timeout=1600)
         p.click('.pin[aria-label="Osiris Shaft"]')
@@ -111,7 +115,7 @@ with sync_playwright() as pw:
         for _ in range(6):
             p.click('#minus')
         p.wait_for_selector('.pin[aria-label=Giza]:visible')
-        assert p.locator('.pin:visible').count()==1
+        assert not p.locator('.pin.landmark:visible').count()
         print(width,'passed')
         p.close()
     browser.close()

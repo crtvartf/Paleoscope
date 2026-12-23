@@ -1,0 +1,217 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "tumulus"
+      ],
+      "id": "karinba-site-392b4f7c",
+      "kind": "observation",
+      "note": "The 1999 pre-road dig found Late Jōmon (about 3,000 years ago) pit graves, including four large multiple burials, three with people wearing many lacquered ornaments.",
+      "old": 3000,
+      "part": "",
+      "place": "Karinba Site",
+      "quote": "平成11(1999)年の市道建設の前に恵庭市教育委員会が行った発掘調査で、縄文時代後期末(約3,000年前)の土坑墓群が見つかり、一つの穴に2人以上埋葬した大型合葬墓も4個確認されました。",
+      "source": {
+        "class": "curated",
+        "credit": "Eniwa City Board of Education",
+        "title": "カリンバ遺跡について (Eniwa City)",
+        "url": "https://www.city.eniwa.hokkaido.jp/soshikikarasagasu/kyouikuiinkaikyouikubu/kyodoshiryokan/eniwashikyodoshiryokan/1/2666.html"
+      },
+      "young": 3000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "karinba-site-4522182d",
+      "kind": "observation",
+      "note": "In 1999, during road construction as part of a land readjustment project, excavations were conducted south of the former Karinba River, resulting in the discovery of numerous pit burials, including a group of pit burials from the late Jōmon period, along with a large number of grave goods.",
+      "old": -1,
+      "part": "general",
+      "place": "Karinba Site",
+      "quote": "In 1999, during road construction as part of a land readjustment project, excavations were conducted south of the former Karinba River, resulting in the discovery of numerous pit burials, including a group of pit burials from the late Jōmon period, along with a large number of grave goods.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karinba site",
+        "url": "https://en.wikipedia.org/wiki/Karinba_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karinba-site-47c10471",
+      "kind": "observation",
+      "note": "In 2005, approximately 4.26 hectares of terrace and low ground was designated as a National Historic Site.",
+      "old": -1,
+      "part": "general",
+      "place": "Karinba Site",
+      "quote": "in 2005, approximately 4.26 hectares of terrace and low ground was designated as a National Historic Site",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karinba site",
+        "url": "https://en.wikipedia.org/wiki/Karinba_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "jewel"
+      ],
+      "id": "karinba-site-54421e82",
+      "kind": "observation",
+      "note": "The remains of communal burials at the Karinba site contained large quantities of grave goods, including numerous lacquerware produced from the late to final Jōmon period.",
+      "old": -1,
+      "part": "general",
+      "place": "Karinba Site",
+      "quote": "The remains of communal burials, containing large quantities of grave goods , including numerous lacquerware produced from the late to final Jōmon period (approximately 3,000 years ago), are particularly noteworthy",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karinba site",
+        "url": "https://en.wikipedia.org/wiki/Karinba_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karinba-site-6ea20061",
+      "kind": "observation",
+      "note": "The Karinba site contains the remains of tombs and dwellings ranging from the Initial Jōmon period (approximately 7000 BCE) to the early modern Ainu culture.",
+      "old": -1,
+      "part": "general",
+      "place": "Karinba Site",
+      "quote": "The Karinba site contains the remains of tombs and dwellings ranging from the Initial Jōmon period (approximately 7000 BCE ) to the early modern Ainu culture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karinba site",
+        "url": "https://en.wikipedia.org/wiki/Karinba_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel",
+        "remains"
+      ],
+      "id": "karinba-site-7aff2563",
+      "kind": "observation",
+      "note": "Joint burials yielded lacquered head, forehead, ear and waist ornaments and cord-like objects, not seen before.",
+      "old": -1,
+      "part": "",
+      "place": "Karinba Site",
+      "quote": "合葬墓からは頭飾り、額飾り、耳飾り、腰飾り帯、紐状製品など、これまで例を見ない漆製装身具類が出土している。",
+      "source": {
+        "class": "curated",
+        "credit": "Agency for Cultural Affairs",
+        "title": "地域から見る 文化遺産オンライン カリンバ遺跡 (Agency for Cultural Affairs)",
+        "url": "https://online.bunka.go.jp/heritages/region/1/1231"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "remains"
+      ],
+      "id": "karinba-site-b83686bd",
+      "kind": "observation",
+      "note": "The Agency says the finds from the late Late Jōmon to the early Final Jōmon include pit dwellings, pits, pit graves and burnt earth, the graves dense on the low terrace.",
+      "old": -1,
+      "part": "",
+      "place": "Karinba Site",
+      "quote": "縄文時代後期後半から晩期初頭にかけての竪穴住居、土坑、土坑墓、焼土などを検出した。なかでも土坑墓は低位段丘面に密集して分布し",
+      "source": {
+        "class": "curated",
+        "credit": "Agency for Cultural Affairs",
+        "title": "地域から見る 文化遺産オンライン カリンバ遺跡 (Agency for Cultural Affairs)",
+        "url": "https://online.bunka.go.jp/heritages/region/1/1231"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "karinba-site-ba6416dc",
+      "kind": "observation",
+      "note": "Lacquered combs, bracelets and waist belts were found; Eniwa calls the variety unprecedented in quality and quantity.",
+      "old": -1,
+      "part": "",
+      "place": "Karinba Site",
+      "quote": "質・量とも前例のない素晴らしいものであった",
+      "source": {
+        "class": "curated",
+        "credit": "Eniwa City Board of Education",
+        "title": "カリンバ遺跡について (Eniwa City)",
+        "url": "https://www.city.eniwa.hokkaido.jp/soshikikarasagasu/kyouikuiinkaikyouikubu/kyodoshiryokan/eniwashikyodoshiryokan/1/2666.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "karinba-site-bb225e4d",
+      "kind": "observation",
+      "note": "All grave goods excavated from three communal burials at the Karinba site were collectively designated an Important Cultural Property.",
+      "old": -1,
+      "part": "general",
+      "place": "Karinba Site",
+      "quote": "all grave goods excavated from three communal burials were collectively designated an Important Cultural Property",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karinba site",
+        "url": "https://en.wikipedia.org/wiki/Karinba_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "karinba-site-d4c854b4",
+      "kind": "observation",
+      "note": "The lacquerware from the communal burials at the Karinba site is attributed to the late to final Jōmon period, approximately 3,000 years ago.",
+      "old": -1,
+      "part": "general",
+      "place": "Karinba Site",
+      "quote": "lacquerware produced from the late to final Jōmon period (approximately 3,000 years ago)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karinba site",
+        "url": "https://en.wikipedia.org/wiki/Karinba_site"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Prosperosity",
+      "credit": "Prosperosity · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Karinba Site · Eniwa-KarinbaRuins",
+      "license": "CC BY-SA 3.0",
+      "place": "Karinba Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Eniwa-KarinbaRuins1.JPG/500px-Eniwa-KarinbaRuins1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Eniwa-KarinbaRuins1.JPG"
+    }
+  ],
+  "site": "Karinba Site"
+}

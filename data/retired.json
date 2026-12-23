@@ -139,6 +139,38 @@
     {
       "old": "Aswan unfinished obelisk",
       "new": "Aswan Quarry"
+    },
+    {
+      "old": "Pyramid of Djoser",
+      "new": "Saqqara"
+    },
+    {
+      "old": "Pyramid of Unas",
+      "new": "Saqqara"
+    },
+    {
+      "old": "Pyramid of Teti",
+      "new": "Saqqara"
+    },
+    {
+      "old": "Red Pyramid",
+      "new": "Dahshur"
+    },
+    {
+      "old": "Bent Pyramid",
+      "new": "Dahshur"
+    },
+    {
+      "old": "Pyramid of Sahure",
+      "new": "Abusir"
+    },
+    {
+      "old": "Pyramid of Senusret I",
+      "new": "Lisht"
+    },
+    {
+      "old": "Pyramid of Senusret II",
+      "new": "El Lahun"
     }
   ]
 }
