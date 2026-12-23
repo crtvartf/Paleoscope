@@ -452,7 +452,7 @@ def catalogue(db):
         if place:
             record=next(p for p in record['places'] if p['name']==place)
         record['evidence'].append(dict(keys=['carbon'],url=SAMPLE_SOURCE,
-            note=f'{count} radiocarbon sample'+('s' if count!=1 else '')+' in p3k14c 2022.06. Construction link unverified.'))
+            note=f'{count} radiocarbon sample'+('s' if count!=1 else '')+'. They date material found here, not the construction.'))
     for site in sites.values():
         if not site.get('places'):
             continue

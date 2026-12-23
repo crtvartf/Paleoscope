@@ -57,7 +57,7 @@ class Chain(unittest.TestCase):
             second = r.paper_search('Avebury', 'Avebury stones')
         self.assertEqual(oa.call_count, 1)
         self.assertEqual(first[0]['url'], 'https://doi.org/10.1/epmc')
-        self.assertIn('via Europe PMC', first[0]['credit'])
+        self.assertNotIn('via', first[0]['credit'])
         self.assertEqual(len(second), 1)
         self.assertEqual(r.last_source, 'europepmc')
         self.assertIn('openalex', r.spent)
@@ -147,7 +147,7 @@ class Parsers(unittest.TestCase):
         self.assertTrue(row['url'].startswith('https://'))
         self.assertIn('Avebury', row['body'])
         self.assertNotIn('<', row['body'])
-        self.assertIn('via ' + label, row['credit'])
+        self.assertNotIn(label, row['credit'])   # which index found a paper is not part of its citation
         self.assertEqual((row['kind'], row['weight']), ('abstract', 'lead'))
 
     def test_europepmc(self):

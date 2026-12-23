@@ -272,8 +272,9 @@ def _optional_key(*names):
     return None
 
 
-def _kept(site,rows,extra=None,via=None):
-    """Rank and dedupe raw rows {url,title,body,authors,year,doi,retracted} into packet rows."""
+def _kept(site,rows,extra=None):
+    """Rank and dedupe raw rows {url,title,body,authors,year,doi,retracted} into packet rows.
+    The credit names the authors and year only: which index found a paper is not part of its citation."""
     mention=site_pattern(site)
     # Local-language words for a site or its country come in through extra (data/topics.json 'terms').
     ranked=[]
@@ -289,7 +290,7 @@ def _kept(site,rows,extra=None,via=None):
             continue
         authors=[a for a in p.get('authors') or [] if a]
         names=', '.join(authors[:4])+(' et al.' if len(authors)>4 else '')
-        credit=' · '.join(str(v) for v in (names,p.get('year'),via and 'via '+via) if v)
+        credit=' · '.join(str(v) for v in (names,p.get('year')) if v)
         rank=(bool(mention.search(folded(title))),bool(p.get('doi')),hit.start()<300,len(body)>=500)
         ranked.append((rank,url,title,body,credit))
     seen=set()
@@ -334,7 +335,7 @@ def europepmc_papers(site,query,*,extra=None):
         record=f"https://europepmc.org/article/{p['source']}/{p['id']}" if p.get('source') and p.get('id') else ''
         rows.append(dict(url=doi or record,title=_clean(p.get('title')),body=_clean(p.get('abstractText')),doi=doi,
                          year=p.get('pubYear'),authors=[a.strip() for a in (p.get('authorString') or '').rstrip('.').split(',')]))
-    return _kept(site,rows,extra,'Europe PMC')
+    return _kept(site,rows,extra)
 
 
 def crossref_papers(site,query,*,extra=None):
@@ -347,7 +348,7 @@ def crossref_papers(site,query,*,extra=None):
         rows.append(dict(url=_doi(p.get('DOI')),title=_clean((p.get('title') or [''])[0]),body=_clean(p.get('abstract')),
                          doi=p.get('DOI'),year=year,
                          authors=[' '.join(filter(None,(a.get('given'),a.get('family')))) for a in p.get('author') or []]))
-    return _kept(site,rows,extra,'Crossref')
+    return _kept(site,rows,extra)
 
 
 def semanticscholar_papers(site,query,*,extra=None):
@@ -359,7 +360,7 @@ def semanticscholar_papers(site,query,*,extra=None):
         doi=_doi((p.get('externalIds') or {}).get('DOI'))
         rows.append(dict(url=doi or p.get('url') or '',title=p.get('title'),body=_clean(p.get('abstract')),doi=doi,
                          year=p.get('year'),authors=[a.get('name') for a in p.get('authors') or []]))
-    return _kept(site,rows,extra,'Semantic Scholar')
+    return _kept(site,rows,extra)
 
 
 def core_papers(site,query,*,extra=None):
@@ -372,7 +373,7 @@ def core_papers(site,query,*,extra=None):
         rows.append(dict(url=doi or (f"https://core.ac.uk/works/{p['id']}" if p.get('id') else ''),title=p.get('title'),
                          body=_clean(p.get('abstract')),doi=doi,year=p.get('yearPublished'),
                          authors=[a.get('name') for a in p.get('authors') or []]))
-    return _kept(site,rows,extra,'CORE')
+    return _kept(site,rows,extra)
 
 
 def arxiv_papers(site,query,*,extra=None):
@@ -386,7 +387,7 @@ def arxiv_papers(site,query,*,extra=None):
         rows.append(dict(url=url,title=_clean(e.findtext('a:title','',ns)),body=_clean(e.findtext('a:summary','',ns)),
                          year=(e.findtext('a:published','',ns) or '')[:4] or None,
                          authors=[_clean(a.findtext('a:name','',ns)) for a in e.findall('a:author',ns)]))
-    return _kept(site,rows,extra,'arXiv')
+    return _kept(site,rows,extra)
 
 
 # (name, search function, key it needs or None). OpenAlex first; the rest stand in while its allowance is spent.

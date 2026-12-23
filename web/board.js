@@ -1,5 +1,5 @@
 import {glyph,glyphOption,names} from './glyphs.js'
-import {citation} from './notebook.js'
+import {citation,locator} from './notebook.js'
 import {catalogueClaims,publishedClaims,journal,removeCard} from './claims.js'
 
 const el=id=>document.getElementById(id)
@@ -30,6 +30,8 @@ function badge(host,key){
   icon.setAttribute('aria-label',icon.title)
   return icon
 }
+// Curated sources are the default, so only an independent voice or the reader's own research is named.
+const sourceTag=label=>label.replace(/^Curated source( · )?/,'')
 function add(parent,tag,content='',cls=''){
   const node=document.createElement(tag)
   node.className=cls
@@ -113,11 +115,11 @@ export function openBoard(site,linkFeature){
     const evidence=el('claimEvidence')
     evidence.replaceChildren()
     if(item.refs){
-      add(evidence,'small',item.label)
+      if(sourceTag(item.label))add(evidence,'small',sourceTag(item.label))
       if(item.test)add(evidence,'p',item.test)
       for(const ref of item.refs){
         add(evidence,'strong',ref.title)
-        add(evidence,'small',[ref.credit,ref.locator,'Claim '+ref.id].filter(Boolean).join(' · '))
+        add(evidence,'small',[ref.credit,locator(ref.locator)].filter(Boolean).join(' · '))
         if(ref.datedObject)add(evidence,'p','Material under review · '+ref.datedObject)
         if(ref.context)add(evidence,'p',ref.context)
         add(evidence,'blockquote',ref.quote)
@@ -156,7 +158,7 @@ export function openBoard(site,linkFeature){
     preview.classList.toggle('pinned',keep)
     add(preview,'h3',titleOf(n))
     if(n.claim||n.label.startsWith('Personal'))add(preview,'small','Personal')
-    if(n.claimId)add(preview,'small',n.label)
+    if(n.claimId&&sourceTag(n.label))add(preview,'small',sourceTag(n.label))
     add(preview,'p',n.text)
     if(keep){
       const footer=add(preview,'div')
@@ -287,6 +289,7 @@ export function openBoard(site,linkFeature){
     list.replaceChildren()
     for(const item of rows){
       const row=add(list,'article')
+      if(item.claimId)row.dataset.claim=item.claimId
       const icon=badge(row,item.symbol)
       const body=add(row,'div','','claimBody')
       const title=action(body,titleOf(item),'Show full observation',()=>{
@@ -294,7 +297,7 @@ export function openBoard(site,linkFeature){
       },'claimTitle')
       title.ariaLabel=titleOf(item)
       title.setAttribute('aria-expanded','false')
-      if(item.claimId)add(body,'small',item.label)
+      if(item.claimId&&sourceTag(item.label))add(body,'small',sourceTag(item.label))
       add(body,'p',item.text)
       const footer=add(body,'div')
       row.onpointerdown=e=>beginTransfer(e,item,icon)

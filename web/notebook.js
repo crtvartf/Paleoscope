@@ -3,6 +3,11 @@ const editor=document.querySelector('#linkEditor')
 const form=editor.querySelector('form')
 const key=site=>'paleoscope.links.'+site
 
+// Where in a source a quote sits, as readers can use it: a page or a figure. The research pipeline's own
+// markers (a search result, a passage, a character range within a stored excerpt) are left out.
+export function locator(value){
+  return String(value||'').split(' · ').filter(part=>!/^(Search result|Passage|chars \d+–\d+)$/.test(part)).join(' · ')
+}
 export function citation(value){
   try{
     const url=new URL(value)
