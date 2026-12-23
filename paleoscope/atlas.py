@@ -12,24 +12,31 @@ from pathlib import Path
 BASE = Path(__file__).resolve().parent.parent
 DB = BASE / 'paleoscope.sqlite'
 SOURCES = BASE/'data/videos'
+# Stills are frames of someone else's footage, so they stay on this device: a private record with the same
+# video id replaces the public one, which carries only the link and timestamped notes.
+PRIVATE_SOURCES = BASE/'local/videos'
 MEDIA = BASE/'web/media'
 
 
-def read_sources(folder=SOURCES):
-    for path in sorted(folder.glob('*.json')):
-        item = json.loads(path.read_text())
-        if not re.fullmatch(r'[\w-]{11}', item['id'], re.ASCII) or path.stem != item['id']:
-            raise ValueError(f'Invalid video ID in {path}')
-        validate(item)
-        yield item
+def read_sources(folder=None):
+    """Video records from one folder, or the public ones each replaced by a private record of the same id."""
+    items = {}
+    for place in ((folder,) if folder is not None else (SOURCES, PRIVATE_SOURCES)):
+        for path in sorted(Path(place).glob('*.json')):
+            item = json.loads(path.read_text())
+            if not re.fullmatch(r'[\w-]{11}', item['id'], re.ASCII) or path.stem != item['id']:
+                raise ValueError(f'Invalid video ID in {path}')
+            validate(item)
+            items[item['id']] = item
+    yield from (items[k] for k in sorted(items))
 
 
 def validate(item):
     for seconds, caption in item['photos'] + item['moments']:
         if type(seconds) is not int or not 0 <= seconds < item['duration'] or not caption.strip():
             raise ValueError('Invalid timestamp or caption')
-    if not item['photos'] or not item['moments']:
-        raise ValueError('Include at least one still and one timestamped note')
+    if not item['moments']:
+        raise ValueError('Include at least one timestamped note')
 
 
 with (BASE/'data/places.psv').open(encoding='utf-8') as src:

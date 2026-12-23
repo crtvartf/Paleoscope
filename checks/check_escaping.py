@@ -55,7 +55,7 @@ with sync_playwright() as pw:
     assert NAME in page.inner_text('#explorePlaces')
     assert injected(page)==0
     # The Mazama event map has a credit but, here, no URL.
-    page.locator('#eventMarks button').last.click()
+    page.locator('#eventMarks button',has_text='Mazama').click()
     page.wait_for_selector('#eventData:visible')
     assert 'undefined' not in page.inner_text('#eventBody')
     assert not page.locator('#eventBody a[href*=undefined]').count()

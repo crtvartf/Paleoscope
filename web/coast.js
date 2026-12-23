@@ -1,5 +1,6 @@
 import {selectImpact} from './impacts.js'
 import {eventPicker} from './event-glyphs.js'
+import {readGrid} from './grid.js'
 // Spratt & Lisiecki (2016), short stack, rounded metres below modern sea level.
 const depths=[0,4,6,9,16,25,36,51,66,77,87,98,107,113,117,118,120,126,129,130]
 const control=document.querySelector('#sea')
@@ -16,31 +17,41 @@ function shorelineNotice(limit,error){
 }
 const tiles=new Map()
 
-async function load(file){
+// Grids decode in a worker where the browser allows it, and on the page otherwise.
+let worker,jobs=0
+const waiting=new Map()
+async function decode(url){
   const image=new Image()
-  image.src='assets/'+file+'.png'
+  image.src=url
   await image.decode()
-  const {width,height}=image
-  const canvas=document.createElement('canvas')
-  // Read strips so a large depth grid never needs a full RGBA canvas and copy.
-  canvas.width=width;canvas.height=256
-  const ctx=canvas.getContext('2d',{willReadFrequently:true})
-  const data=new Uint8Array(width*height).fill(255)
-  for(let y=1;y<height-1;y+=256){
-    const rows=Math.min(256,height-y-1)
-    ctx.drawImage(image,0,y,width,rows,0,0,width,rows)
-    const rgba=ctx.getImageData(0,0,width,rows).data
-    for(let j=0;j<rows;j++){
-      const end=(j+1)*width-1
-      // These PNGs are grayscale. A noisy canvas channel can create false 1 m contours.
-      for(let i=j*width+1;i<end;i++){
-        const k=4*i,r=rgba[k],g=rgba[k+1]
-        data[y*width+i]=r===g?r:rgba[k+2]
-      }
-    }
+  return readGrid(image,document.createElement('canvas'))
+}
+function start(){
+  const w=new Worker(new URL('./grid-worker.js',import.meta.url),{type:'module'})
+  w.onmessage=({data})=>{
+    const job=waiting.get(data.id)
+    if(!job)return
+    waiting.delete(data.id)
+    if(data.error)decode(job.url).then(job.resolve,job.reject)
+    else job.resolve(data)
   }
-  canvas.width=0
-  return {data,width,height}
+  w.onerror=()=>{
+    // A worker that cannot start sends every pending and later grid to the page instead.
+    worker=null
+    for(const [id,job] of waiting){waiting.delete(id);decode(job.url).then(job.resolve,job.reject)}
+  }
+  return w
+}
+function load(file){
+  const url=new URL('assets/'+file+'.png',location.href).href
+  if(worker===null||typeof OffscreenCanvas==='undefined')return decode(url)
+  try{worker??=start()}
+  catch{worker=null;return decode(url)}
+  return new Promise((resolve,reject)=>{
+    const id=++jobs
+    waiting.set(id,{resolve,reject,url})
+    worker.postMessage({id,url})
+  })
 }
 
 // Marching squares. Begin at each unvisited deep-to-shallow crossing,
@@ -344,4 +355,8 @@ export function coastlines(redraw,all=[]){
   }
   control.oninput=update
   update()
+  // Decode the shelf while the page is idle, so the first change of sea level only has to trace contours.
+  const warm=()=>{(loading??=load('shelf')).catch(()=>{})}
+  if('requestIdleCallback' in window)requestIdleCallback(warm,{timeout:4000})
+  else setTimeout(warm,1500)
 }

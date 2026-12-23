@@ -96,11 +96,13 @@ with sync_playwright() as pw:
         p.keyboard.press('Escape')
         p.keyboard.press('Escape')
         p.click('#brand')
-        assert p.inner_text('#counts')=='207 sites'
+        assert p.inner_text('#counts')=='209 sites'
         p.fill('#query','Hawara')
         p.click('.row')
         images=p.request.get(URL+'/api/library?site=Hawara&kind=Images').json()['items']
-        frames=sum(bool(item.get('frame')) for item in images)
+        # The public Hawara record has no video stills; its strip shows Commons photos.
+        frames=sum(bool(item.get('frame') or item.get('thumbnail')) for item in images)
+        assert frames>=6
         if frames:
             p.wait_for_selector('#photoStrip img')
             assert p.locator('#photoStrip img').count()==min(frames,3)
@@ -113,7 +115,6 @@ with sync_playwright() as pw:
         else:
             p.click('#openLibrary')
             p.click('[data-kind=Images]')
-            p.wait_for_selector('#sourceRows figcaption:has-text("Video only")')
         p.wait_for_selector('#sourceRows figure')
         assert not any('/media/' in u for u in requests)
         p.reload()

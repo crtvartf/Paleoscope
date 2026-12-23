@@ -174,6 +174,34 @@ class ExploreSite(unittest.TestCase):
     def files(self):
         return [p for d in (self.data, self.local) if d.exists() for p in d.rglob('*') if p.is_file()]
 
+    def test_pictures_adds_only_photos_with_checked_rights(self):
+        import hashlib
+        frames = {'a/ab/Temple.jpg': 'The temple.', 'c/cd/Refused.jpg': 'No licence.'}
+        (self.home / 'Baalbek.json').write_text(json.dumps([dict(url=flagship.wiki('Baalbek'), title='Baalbek',
+                                                                 body=BODY, kind='article', images=frames)]))
+        (self.home / 'images').mkdir()
+        rights = lambda frame: self.home / 'images' / (hashlib.sha256(frame.encode()).hexdigest() + '.json')
+        rights('a/ab/Temple.jpg').write_text(json.dumps(dict(
+            frame='a/ab/Temple.jpg', url='https://commons.wikimedia.org/wiki/File:Temple.jpg',
+            thumbnail='https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Temple.jpg/500px-Temple.jpg',
+            author='Ann Lee', license='CC BY 4.0', credit='Ann Lee · CC BY 4.0')))
+        rights('c/cd/Refused.jpg').write_text('{}')
+        rows = explore.add_pictures(['Baalbek'])
+        self.assertEqual(rows, [dict(site='Baalbek', checked=0, images=1)])
+        doc = json.loads((self.local / 'baalbek.json').read_text())
+        self.assertEqual([i['url'] for i in doc['images']], ['https://commons.wikimedia.org/wiki/File:Temple.jpg'])
+        self.assertEqual(doc['images'][0]['credit'], 'Ann Lee · CC BY 4.0')
+        self.assertFalse(self.data.exists())
+        self.assertEqual(self.seeds.read_text(), '{}\n')
+
+    def test_topic_searches_its_sides_first_with_site_extraction(self):
+        explore.explore_site('Baalbek', topic='red coating')
+        kw = self.run.call_args.kwargs
+        self.assertEqual(kw['questions'], explore.event_terms('red coating'))
+        self.assertNotIn('event', kw)
+        explore.explore_site('Baalbek')
+        self.assertNotIn('questions', self.run.call_args.kwargs)
+
     def test_dry_run_writes_nothing(self):
         out = explore.explore_site('Baalbek')
         self.assertEqual(self.files(), [])
@@ -1036,11 +1064,13 @@ class QuotaMidRun(unittest.TestCase):
             with patch.object(flagship, 'HOME', home), patch.object(dataset, 'LOCAL', local), \
                     patch.object(dataset, 'DATA', root / 'data'), patch.object(dataset, 'SEEDS', seeds), \
                     patch.object(explore, 'REPORTS', root / 'reports'), patch.object(explore, 'known_sites', return_value=list(SITES)), \
+                    patch.object(v3, 'HOME', root / 'cache'), \
                     patch.object(r, 'api_key', side_effect=ValueError('no key')), \
                     patch.object(v3, 'db_import', return_value=dict(runId=1)), \
                     patch.object(v3.c2, 'request_model', side_effect=model), \
                     patch.object(r, 'paper_search', side_effect=spent):
                 out = explore.explore_site('Baalbek', send=True, vision=False)
+            self.assertTrue((root / 'cache' / 'Baalbek.openalex.json').exists())
             self.assertTrue(list((root / 'reports').glob('baalbek.*.report.json')))
             kept = json.loads(next((root / 'reports').glob('baalbek.*.report.json')).read_text())
             self.assertTrue(kept['paperQuota'])

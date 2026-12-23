@@ -17,7 +17,7 @@ class PublicSnapshot(unittest.TestCase):
             self.assertGreaterEqual(len(json.loads((out/'atlas.json').read_text())['sites']),207)
             sites=json.loads((out/'atlas.json').read_text())['sites']
             events=json.loads((out/'atlas.json').read_text())['events']
-            self.assertEqual([e['bp'] for e in events],[14600,12900,8150,7700])
+            self.assertEqual([e['bp'] for e in events],[14600,12900,11300,8150,7700,4750])
             self.assertFalse(any(e.get('local') or any(c.get('local') for c in e['claims']) for e in events))
             researched=[s for s in sites if s.get('research')]
             self.assertTrue(researched)
