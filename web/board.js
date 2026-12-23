@@ -1,6 +1,6 @@
 import {glyph,names} from './glyphs.js'
 import {citation} from './notebook.js'
-import {advice,researchClaims,catalogueClaims,publishedClaims,journal,removeCard} from './claims.js'
+import {catalogueClaims,publishedClaims,journal,removeCard} from './claims.js'
 
 const el=id=>document.getElementById(id)
 const board=el('board'),surface=el('surface'),world=el('world'),editor=el('claimEdit')
@@ -62,12 +62,12 @@ const same=(card,item)=>item.id?card.claim===item.id:
     (!card.symbol||card.symbol===item.symbol)
 
 // Personal claims retain their identity through edits. Catalogue snapshots keep their exact evidence.
-const sourceKey=item=>item.claim||(item.label==='Personal · Unreviewed'?item.id:JSON.stringify([item.label,item.symbol,item.text,item.url]))
+const sourceKey=item=>item.claim||(item.label==='Personal'?item.id:JSON.stringify([item.label,item.symbol,item.text,item.url]))
 function titleOf(item){
   if(item.name)return item.name
   if(item.label==='Observation')return names[item.symbol]||'Observation'
-  if(item.claim||item.label==='Personal · Unreviewed')return names[item.symbol]||item.text.slice(0,70)
-  return item.label.replace(/^(Counterpoint|Chronology|Hypothesis|Later use|Personal hypothesis|Reviewed|Video) · /,'')
+  if(item.claim||item.label==='Personal')return names[item.symbol]||item.text.slice(0,70)
+  return item.label.replace(/^(Counterpoint|Chronology|Hypothesis|Later use|Personal hypothesis|Video) · /,'')
 }
 
 export function openBoard(site,linkFeature){
@@ -76,10 +76,6 @@ export function openBoard(site,linkFeature){
   let log,mode='',picked=new Set(),drag,visible=20
   let tx=0,ty=0,zoom=1,layout=[],writing,wire,transfer
   const entries=catalogueClaims(site)
-  const filter=el('claimFilter')
-  filter.hidden=true
-  filter.replaceChildren()
-  let drafts=[],pairs=[]
   const status=el('boardSaved')
   const hint=el('boardHint')
   const search=el('claimSearch')
@@ -152,8 +148,8 @@ export function openBoard(site,linkFeature){
     preview.hidden=false
     preview.classList.toggle('pinned',keep)
     add(preview,'h3',titleOf(n))
-    if(n.claim||n.label.startsWith('Personal'))add(preview,'small','Personal · unreviewed')
-    if(n.screen)add(preview,'small',n.label.split(' · ')[0])
+    if(n.claim||n.label.startsWith('Personal'))add(preview,'small','Personal')
+    if(n.claimId)add(preview,'small',n.label)
     add(preview,'p',n.text)
     if(keep){
       const footer=add(preview,'div')
@@ -273,17 +269,11 @@ export function openBoard(site,linkFeature){
   function showList(){
     if(transfer)return
     const q=search.value.trim().toLowerCase()
-    const key=filter.value
-    const pair=key.startsWith('pair:')?pairs[Number(key.slice(5))]:null
-    const selected=pair?[drafts[pair.first],drafts[pair.second]]:drafts.filter(item=>
-      !key?item.grouping==='draft':item.grouping===key||item.screen===key||item.topics.includes(key))
-    // Unreviewed research also arrives as local drafts; list each claim once.
-    const listed=new Set(selected.map(item=>item.text.trim()))
-    const all=key?selected:[...log.value.claims,...entries.filter(item=>!item.research||!listed.has(item.text.trim())),...selected]
+    const all=[...log.value.claims,...entries]
     const direct=[],other=[]
     if(q)for(const item of all){
       if(titleOf(item).toLowerCase().includes(q))direct.push(item)
-      else if([item.text,item.label,names[item.symbol],...(item.topics||[]),...(item.refs||[]).map(r=>r.title+' '+r.credit+' Claim '+r.id),...citations(item)].join(' ').toLowerCase().includes(q))other.push(item)
+      else if([item.text,item.label,names[item.symbol],...citations(item)].join(' ').toLowerCase().includes(q))other.push(item)
     }
     const rows=q?direct.concat(other):all
     el('claimCount').textContent=rows.length
@@ -297,8 +287,7 @@ export function openBoard(site,linkFeature){
       },'claimTitle')
       title.ariaLabel=titleOf(item)
       title.setAttribute('aria-expanded','false')
-      if(item.screen)add(body,'small',item.label.split(' · ')[0])
-      else if(item.research)add(body,'small','Unreviewed research')
+      if(item.claimId)add(body,'small',item.label)
       add(body,'p',item.text)
       const footer=add(body,'div')
       row.onpointerdown=e=>beginTransfer(e,item,icon)
@@ -357,7 +346,7 @@ export function openBoard(site,linkFeature){
     url.value=item?.url||''
     symbol.value=item?.symbol||'claim'
     text.setCustomValidity('');url.setCustomValidity('')
-    el('editHint').textContent='Personal claim · Unreviewed. A source can be added later.'
+    el('editHint').textContent='Personal claim. A source can be added later.'
     el('deleteClaim').hidden=!item
     el('saveClaim').textContent=item?'Save':'Add to board'
     el('deleteClaim').onclick=()=>{
@@ -371,7 +360,7 @@ export function openBoard(site,linkFeature){
     }
     el('claimForm').onsubmit=e=>{
       e.preventDefault()
-      const fields={name:el('claimName').value.trim(),text:text.value.trim(),url:url.value.trim(),symbol:symbol.value,label:'Personal · Unreviewed'}
+      const fields={name:el('claimName').value.trim(),text:text.value.trim(),url:url.value.trim(),symbol:symbol.value,label:'Personal'}
       if(!fields.text){text.setCustomValidity('Write something first.');text.reportValidity();return}
       if(fields.url&&!citation(fields.url)){url.setCustomValidity('Use a public HTTPS source.');url.reportValidity();return}
       const ok=item?update(data=>{
@@ -724,7 +713,6 @@ export function openBoard(site,linkFeature){
   }
   function resetList(){visible=20;list.scrollTop=0;showList()}
   on(search,'input',resetList)
-  on(filter,'change',resetList)
   click('toggleClaims',()=>{sidebar(el('claimShelf').hidden);fit()})
   click('newClaim',()=>edit())
   click('addNote',()=>write())
@@ -766,22 +754,6 @@ export function openBoard(site,linkFeature){
   })
   on(window,'resize',()=>{if(!drag&&!wire&&!writing)fit()})
   showList();draw();fit()
-  researchClaims(site,signal).then(data=>{
-    if(signal.aborted||!data?.items.length)return
-    drafts=data.items
-    pairs=data.pairs
-    filter.add(new Option('Site claims',''))
-    const counts=new Map()
-    for(const item of drafts){
-      for(const k of [item.grouping,item.screen,...item.topics])if(k)counts.set(k,(counts.get(k)||0)+1)
-    }
-    for(const k of ['draft','review',...Object.keys(advice),...new Set(drafts.flatMap(d=>d.topics))]){
-      if(counts.has(k))filter.add(new Option(({draft:'Research drafts',review:'Needs review'}[k]||advice[k]||k)+' · '+counts.get(k),k))
-    }
-    pairs.forEach((pair,i)=>filter.add(new Option(pair.reason+' · pair '+(i+1),'pair:'+i)))
-    filter.hidden=false
-    showList()
-  }).catch(()=>{if(!signal.aborted)hint.textContent='Could not load local research drafts.'})
   publishedClaims(site,signal,items=>{entries.push(...items);showList()})
     .catch(()=>{if(!signal.aborted)hint.textContent='Some library claims could not load.'})
 }

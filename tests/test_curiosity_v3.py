@@ -42,6 +42,66 @@ class Projection(unittest.TestCase):
         for row in report["merged"]["flagshipClaims"]:
             self.assertTrue(flagship.valid(row, report["sourceDocuments"]))
 
+    def test_projection_keeps_model_years_and_the_dataset_converts_once(self):
+        from paleoscope import explore
+        body = ("The AD 1170 earthquake ruined the walls of Zzyzx Hall. "
+                "Zzyzx Hall was inscribed as a World Heritage Site in 1984. "
+                "A shrine below the hall is dated 1100–700 BCE. "
+                "The town flourished from AD 800 to 1200.")
+        docs = [source("https://example.org/zz", "Zzyzx Hall", body)]
+        def claim(quote, young, old):
+            return dict(doc=0, quote=quote, claim=quote, note=quote, kind="phase", part="event",
+                        place="Zzyzx Hall", glyph="", young=young, old=old)
+        rows = [claim("The AD 1170 earthquake ruined the walls of Zzyzx Hall.", 1170, 1170),
+                claim("Zzyzx Hall was inscribed as a World Heritage Site in 1984.", 1984, 1984),
+                claim("A shrine below the hall is dated 1100–700 BCE.", 1100, 700),
+                claim("The town flourished from AD 800 to 1200.", 1200, 1200)]
+        merged, flagship_claims = v3.project("Zzyzx Hall", dict(accepted=rows), docs, [])
+        # Projecting the projection again changes nothing: no conversion happens here.
+        again, _ = v3.project("Zzyzx Hall", dict(accepted=merged), docs, [])
+        raw = [(1170, 1170), (1984, 1984), (700, 1100), (1200, 1200)]
+        for got in (merged, flagship_claims, again):
+            self.assertEqual([(r["young"], r["old"]) for r in got], raw)
+        report = dict(accepted=again, sourceDocuments=docs)
+        out = {c["note"][:12]: (c["kind"], c["young"], c["old"]) for c in explore.to_dataset("Zzyzx Hall", report)}
+        self.assertEqual(out, {"The AD 1170 ": ("phase", 830, 830), "Zzyzx Hall w": ("observation", -1, -1),
+                               "A shrine bel": ("phase", 2700, 3100), "The town flo": ("phase", 1200, 1200)})
+
+    def test_model_phase_survives_to_dataset_with_its_bounds(self):
+        from paleoscope import dataset, explore
+        body = ("Zzyzx Hall was built about 1600-1100 BC on a terrace above the river. "
+                "Zzyzx Hall was rebuilt in AD 1170 after an earthquake damaged its walls.")
+        rows = [{"claim": "Zzyzx Hall was built about 1600-1100 BC on the river terrace.",
+                 "quote": "Zzyzx Hall was built about 1600-1100 BC on a terrace above the river.",
+                 "kind": "phase", "place": "Zzyzx Hall", "young": 3100, "old": 3600},
+                {"claim": "Zzyzx Hall was rebuilt in AD 1170 after an earthquake.",
+                 "quote": "Zzyzx Hall was rebuilt in AD 1170 after an earthquake damaged its walls.",
+                 "kind": "phase", "place": "Zzyzx Hall", "young": 1170, "old": 1170},
+                {"claim": "Zzyzx Hall has a terrace of unknown date above the river.",
+                 "quote": "Zzyzx Hall was built about 1600-1100 BC on a terrace above the river.",
+                 "kind": "phase", "place": "Zzyzx Hall", "young": -1, "old": 3600}]
+        def model(site, passage, probe_name="", prior=()):
+            return [row for row in rows if row["quote"] in passage["text"]]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(v3.c2, "request_model", side_effect=model):
+            tmp = Path(tmp)
+            report = v3.run("Zzyzx Hall", send=True, docs=[source("https://example.org/zz", "Zzyzx Hall", body)],
+                            flagship_home=tmp, cache_home=tmp / "cache",
+                            budget=v3.c2.Budget(max_passages=4, max_calls=4, max_claims=6))
+        claims = {c["note"][:24]: c for c in explore.to_dataset("Zzyzx Hall", report)}
+        built, rebuilt = claims["Zzyzx Hall was built abo"], claims["Zzyzx Hall was rebuilt i"]
+        self.assertEqual((built["kind"], built["young"], built["old"]), ("phase", 3100, 3600))
+        self.assertEqual((rebuilt["kind"], rebuilt["young"], rebuilt["old"]), ("phase", 830, 830))
+        self.assertEqual((claims["Zzyzx Hall has a terrace"]["kind"], claims["Zzyzx Hall has a terrace"]["young"]),
+                         ("observation", -1))
+        for c in claims.values():
+            self.assertIsNone(dataset.validate_claim(c))
+
+    def test_extraction_prompts_ask_for_years_before_the_reference_year(self):
+        self.assertIn("years before 2000 (a BCE year plus 2000, a CE year subtracted from 2000", flagship.SYSTEM)
+        self.assertIn("An event after 1950", flagship.SYSTEM)
+        self.assertNotIn("1950)", flagship.SYSTEM)
+        self.assertIn("years before 2000", flagship.REVIEW_DATING)
+
     def test_independent_source_class_survives_projection(self):
         body = ("Derinkuyu contains a central ventilation shaft measuring 3 m by 2.8 m "
                 "that connects several levels.")
@@ -197,6 +257,20 @@ class MeasurementAndDiscovery(unittest.TestCase):
         self.assertIn("etd.lib.metu.edu.tr", docs[0]["url"])
         self.assertEqual(docs[0]["origin"], "tavily")
 
+    def test_tavily_filter_blocks_domains_listed_in_data(self):
+        rows = [{
+            "url": "https://kel-mound-tours.example/visit",
+            "title": "Kel Mound excavation report",
+            "content": "The Kel Mound excavation exposed a stone gate and timber posts. " * 8,
+        }]
+        self.assertEqual(len(v3._normalize_tavily_results("Kel Mound", rows)), 1)
+        with tempfile.TemporaryDirectory() as tmp:
+            blocked = Path(tmp) / "blocked-domains.txt"
+            blocked.write_text("# test list\n\nkel-mound-tours\\.example\n", encoding="utf-8")
+            with patch.object(v3, "BLOCKED_DOMAINS", blocked):
+                self.assertEqual(v3._normalize_tavily_results("Kel Mound", rows), [])
+        self.assertTrue(v3.blocked_domains().search("derinkuyuundergroundcity.com"))
+
     def test_tavily_leads_do_not_crowd_out_curated_sources(self):
         with tempfile.TemporaryDirectory() as tmp:
             tmp = Path(tmp)
@@ -226,6 +300,21 @@ class MeasurementAndDiscovery(unittest.TestCase):
         self.assertEqual(report["sources"][0]["url"], core["url"])
         self.assertEqual(report["tavily"]["documents"], 1)
         self.assertTrue(report["tavily"]["enabled"])
+
+    def test_tavily_keeps_two_slots_when_the_packet_is_full(self):
+        """A full seed packet still leaves room for two search finds, so paid searches are never discarded."""
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            core = [source(f"https://example.org/derinkuyu-{n}", f"Derinkuyu study {n}",
+                           f"Derinkuyu contains ventilation shaft {n} that connects several levels. " * 8)
+                    for n in range(3)]
+            leads = [{"url": f"https://etd.lib.metu.edu.tr/upload/{n}/index.pdf", "title": f"Derinkuyu survey {n}",
+                      "body": f"Derinkuyu has unexcavated lower tunnel {n} and a borehole study. " * 8,
+                      "kind": "excerpt", "credit": "Tavily lead", "origin": "tavily"} for n in range(3)]
+            with patch("paleoscope.curiosity_v3.tavily_discover", return_value=leads):
+                report = v3.run("Derinkuyu", send=True, tavily=True, docs=core, flagship_home=tmp, cache_home=tmp,
+                                budget=v3.c2.Budget(max_sources=3, max_passages=6, max_calls=0, max_claims=8))
+        self.assertEqual(report["tavily"]["documents"], 2)
 
     def test_tavily_keeps_bounded_independent_voices(self):
         body = (
@@ -334,6 +423,77 @@ class MeasurementAndDiscovery(unittest.TestCase):
                 exploratory = [q for q in requested if "independent researcher" in q]
                 self.assertEqual(len(exploratory), max(1, round(count * 0.25)))
 
+    def tavily(self, tmp, answers, topics=None):
+        """Run tavily_discover for Kel Mound with a fake Tavily; return the queries sent."""
+        requested = []
+
+        class Response:
+            def __init__(self, rows):
+                self.rows = rows
+            def __enter__(self):
+                return self
+            def __exit__(self, *args):
+                return False
+            def read(self):
+                return json.dumps({"results": self.rows}).encode()
+
+        def fake_urlopen(req, timeout=0):
+            requested.append(json.loads(req.data.decode("utf-8"))["query"])
+            answer = answers(requested[-1])
+            if isinstance(answer, Exception):
+                raise answer
+            return Response(answer)
+        path = Path(tmp) / "topics.json"
+        path.write_text(json.dumps(topics or {}))
+        probes = [{"name": n, "status": "missing"} for n in ("local_archives", "chronology_reuse", "tool_marks",
+                                                             "geology_formation", "underground_passages")]
+        with patch("paleoscope.curiosity_v3.r.api_key", return_value="test"), \
+                patch("paleoscope.curiosity_v3.urlopen", side_effect=fake_urlopen), \
+                patch.object(atlas, "TOPICS", path):
+            v3.tavily_discover("Kel Mound", probes, cache_home=Path(tmp) / "cache", max_queries=8)
+        return requested
+
+    def test_tavily_queries_are_generic(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            sent = self.tavily(tmp, lambda q: [])
+        self.assertEqual(sent[:4], ["Kel Mound excavation report", "Kel Mound chronology dating",
+                                    "Kel Mound construction technique", "Kel Mound geology setting"])
+        self.assertTrue(any("criticism" in q for q in sent))
+        self.assertFalse([q for q in sent if "underground" in q or "tuff" in q])
+
+    def test_tavily_site_queries_and_fallback_come_from_data(self):
+        topics = {"research": {"Kelland": {"fallback_queries": ["{site} kel rapor"]},
+                               "Kel Mound": {"queries": {"local_archives": "{site} kel archive"}}}}
+        traits = dict(atlas.TRAITS, **{"Kel Mound": dict(rank=None, wikipedia="", country="Kelland",
+                                                          aliases=[], confused_with=[])})
+        with tempfile.TemporaryDirectory() as tmp, patch.object(atlas, "TRAITS", traits):
+            sent = self.tavily(tmp, lambda q: [], topics)
+        self.assertEqual(sent[0], "Kel Mound kel archive")
+        self.assertEqual(sent[-1], "Kel Mound kel rapor")
+
+    def test_failed_tavily_query_is_not_cached(self):
+        failing = {"Kel Mound excavation report"}
+
+        def answers(query):
+            return OSError("timed out") if query in failing else []
+        with tempfile.TemporaryDirectory() as tmp:
+            self.tavily(tmp, answers)
+            cache = json.loads((Path(tmp) / "cache" / "Kel Mound.tavily.json").read_text())
+            self.assertNotIn("Kel Mound excavation report", cache)
+            self.assertIn("Kel Mound chronology dating", cache)
+            failing.clear()
+            again = self.tavily(tmp, answers)
+        self.assertEqual(again, ["Kel Mound excavation report"])
+
+    def test_failed_tavily_query_is_logged_not_printed(self):
+        import io, contextlib
+        out = io.StringIO()
+        with tempfile.TemporaryDirectory() as tmp, contextlib.redirect_stdout(out), \
+                self.assertLogs("paleoscope.curiosity_v3", level="WARNING") as logs:
+            self.tavily(tmp, lambda query: OSError("timed out"))
+        self.assertEqual(out.getvalue(), "")
+        self.assertIn("tavily query failed: OSError", logs.output[0])
+
     def test_discovery_mix_caps_independent_share(self):
         curated = [
             {"url": f"https://doi.org/10.1/x{i}", "title": f"Derinkuyu study {i}",
@@ -382,11 +542,6 @@ class DatabaseImport(unittest.TestCase):
             with atlas.open_queue(db_path) as db:
                 atlas.core.attach(db, db_path)
                 self.assertEqual(atlas.library_page(db, "Derinkuyu", "Research")["total"], 0)
-            from paleoscope import workspace
-            ws = workspace.Workspace(db_path, tmp / "home")
-            data = ws.site_claims("Derinkuyu")
-            self.assertTrue(data["flagged"])
-            self.assertTrue(all(item["screen"] for item in data["flagged"]))
 
     def test_import_rejects_unknown_site(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -397,6 +552,43 @@ class DatabaseImport(unittest.TestCase):
                       "sources": [], "accepted": []}
             with self.assertRaises(ValueError):
                 v3.db_import("Not A Site", report, path=db_path)
+
+
+
+class EventDiscovery(unittest.TestCase):
+    def test_event_run_sends_every_side_to_discovery_and_extraction(self):
+        body = "Younger Dryas cooling began abruptly and its cause is debated. " * 6
+        terms = ["impact", "impact criticism", "impact alternative explanation"]
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch("paleoscope.curiosity_v3.tavily_discover", return_value=[]) as tavily, \
+                patch.object(v3.c2, "discover_sources", return_value=[]) as openalex, \
+                patch.object(v3.c2, "request_model", return_value=[]) as model:
+            tmp = Path(tmp)
+            report = v3.run("Younger Dryas", send=True, discover=True, tavily=True, event=True, terms=terms,
+                            docs=[source("https://example.org/yd", "Younger Dryas", body)],
+                            flagship_home=tmp, cache_home=tmp / "cache",
+                            budget=v3.c2.Budget(max_passages=2, max_calls=1))
+        queries = ["Younger Dryas impact", "Younger Dryas impact criticism",
+                   "Younger Dryas impact alternative explanation"]
+        self.assertEqual(tavily.call_args.kwargs["queries"], queries)
+        self.assertEqual(openalex.call_args_list[0].kwargs["queries"], queries)
+        self.assertTrue(model.call_args.kwargs["event"])
+        self.assertEqual(report["discoveryQueries"], queries)
+
+    def test_site_run_passes_no_event_arguments(self):
+        body = "Derinkuyu contains a central ventilation shaft measuring 3 m by 2.8 m. " * 4
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch("paleoscope.curiosity_v3.tavily_discover", return_value=[]) as tavily, \
+                patch.object(v3.c2, "request_model", return_value=[]) as model:
+            tmp = Path(tmp)
+            report = v3.run("Derinkuyu", send=True, tavily=True,
+                            docs=[source("https://example.org/a", "Derinkuyu", body)],
+                            flagship_home=tmp, cache_home=tmp / "cache",
+                            budget=v3.c2.Budget(max_passages=2, max_calls=1))
+        self.assertNotIn("queries", tavily.call_args.kwargs)
+        self.assertNotIn("terms", tavily.call_args.kwargs)
+        self.assertNotIn("event", model.call_args.kwargs)
+        self.assertNotIn("discoveryQueries", report)
 
 
 if __name__ == "__main__":

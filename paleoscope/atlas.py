@@ -1,4 +1,5 @@
 """Catalogue data layer: the SQLite atlas, its seeds and library queries."""
+from functools import lru_cache
 from urllib.parse import urlsplit, quote
 from . import core
 import csv
@@ -34,6 +35,8 @@ def validate(item):
 with (BASE/'data/places.psv').open(encoding='utf-8') as src:
     PLACES=list(csv.DictReader(src,delimiter='|'))
 for place in PLACES:
+    # Other phase subjects that belong to this place's card, such as a stela between a statue's paws.
+    place['phase_aliases']=[a.strip() for a in (place.get('phase_aliases') or '').split(';') if a.strip()]
     place['lat']=float(place['lat'])
     place['lon']=float(place['lon'])
     place['evidence']=[dict(keys=place.pop('symbols').split(),note=place['summary'],url=place['source'])]
@@ -44,35 +47,70 @@ with (BASE/'data/parts.psv').open(encoding='utf-8') as src:
         place['evidence'].append(dict(keys=part['symbols'].split(),note=part['note'],url=part['url']))
 with (BASE/'data/features.psv').open(encoding='utf-8') as src:
     FEATURES=list(csv.DictReader(src,delimiter='|'))
-# Keep existing local edits. Only replace these exact retired seed values.
-LEGACY = {'Göbekli Tepe': {'finds': 'T-shaped pillars, Animal reliefs, Flint tools', 'summary': 'Early Neolithic builders set carved limestone pillars in monumental enclosures in southeast Anatolia. The site is part of the Taş Tepeler research project.'},
-          'Newgrange': {'summary': 'A passage tomb in the Boyne Valley admits the winter solstice '
-                          'sunrise through an opening above the entrance.',
-               'form': 'Passage tomb'},
- 'Ħaġar Qim': {'form': 'Megalithic temple'},
- 'Giza': {'finds': 'Pyramids, Boat pits, Sarcophagi',
-          'summary': 'Old Kingdom royal tombs dominate a plateau of smaller burials and '
-                     'mortuary buildings.',
-          'note': 'The smaller tombs and causeways show how much social organization lay '
-                  'behind the famous silhouettes.'},
- 'Poulnabrone': {'summary': 'A sloping limestone capstone covers a Neolithic burial chamber '
-                            'in the Burren. The people buried here span several centuries.'},
- 'Ġgantija': {'summary': 'Two prehistoric temples stand side by side within a massive stone '
-                         'boundary on Gozo.',
-              'form': 'Megalithic temple'},
- 'West Kennet Long Barrow': {'summary': 'A long earthen mound covers a sequence of stone '
-                                        'burial chambers near Avebury.',
-                             'form': 'Chambered tomb'}}
+with (BASE/'data/sites.psv').open(encoding='utf-8') as src:
+    # Per-site traits that steer code: label rank, Wikipedia title, title aliases and
+    # similarly named neighbours. They live in the seed so any site can gain them.
+    TRAITS={row['name']:dict(rank=int(row['rank']) if row['rank'] else None,wikipedia=row['wikipedia'],country=row['country'],
+                             aliases=[a.strip() for a in row['aliases'].split(';') if a.strip()],
+                             confused_with=[a.strip() for a in row['confused_with'].split(';') if a.strip()])
+            for row in csv.DictReader(src,delimiter='|')}
 
 
-RETIRED_SUMMARIES = {
-    'Stonehenge': 'A circular earthwork preceded the famous stone settings on Salisbury Plain.',
-    'Giza': 'Three large pyramids, smaller pyramids, cut chambers, causeways and the Great Sphinx occupy the plateau. Their construction and use span multiple phases.',
-    'Caral': 'Large platforms and circular sunken courts form a monumental settlement in the Supe Valley.',
-    'Derinkuyu': 'Narrow passages connect chambers, shafts and a chapel beneath Derinkuyu in Cappadocia.',
-    'Hawara': 'At the edge of the Fayum, the pyramid of Amenemhat III overlooks the remains of the complex known as the Egyptian Labyrinth. The marker locates the pyramid. The Labyrinth lies to its south.',
-    'Sacsayhuamán': 'Inca citadel on a steep hill above Cusco with massive mortarless walls, terraces, towers and underground buildings, later pillaged by Spaniards.',
-}
+# Glyph key -> name, read from the one list the web app draws (web/glyphs.js).
+GLYPHS=dict(re.findall(r"(\w+):\s*'([^']+)'",(BASE/'web/glyphs.js').read_text(encoding='utf-8')
+                       .split('export const names = {')[1].split('};')[0]))
+
+
+TOPICS=BASE/'data/topics.json'
+RESEARCH_KEYS=('periods','terms','stop','queries','fallback_queries','thematic_places')
+
+
+def _topics(path,stamp):
+    try:
+        data=json.loads(path.read_text(encoding='utf-8'))
+    except FileNotFoundError:
+        return {}
+    return data if isinstance(data,dict) else {}
+_topics=lru_cache(maxsize=4)(_topics)
+
+
+def topics():
+    """data/topics.json, re-read when it changes: {'sites': {site: [topic]}, 'research': {key: terms}}."""
+    try:
+        stamp=TOPICS.stat().st_mtime_ns
+    except FileNotFoundError:
+        return {}
+    return _topics(TOPICS,stamp)
+
+
+def research_terms(site,country=None):
+    """Research vocabulary for one site from data/topics.json 'research': the entry for its country, overlaid
+    by the entry for the site itself (a site key replaces the country's). Keys: periods (named periods and
+    cultures for chronology), terms (topic words for discovery), stop (words never searched), queries
+    (probe -> search template with {site}), fallback_queries (searched when nothing else is found) and
+    thematic_places (place values that name a theme or region, not a monument). Empty without an entry."""
+    entries=(topics().get('research') or {})
+    by_key={folded(k):v for k,v in entries.items() if isinstance(v,dict)}
+    country=country if country is not None else (TRAITS.get(site) or {}).get('country','')
+    out={}
+    for key in (country,site):
+        entry=by_key.get(folded(key or ''))
+        if entry:
+            out.update({k:v for k,v in entry.items() if k in RESEARCH_KEYS})
+    return out
+
+
+AREAS=BASE/'data/areas.json'
+
+
+def areas(path=None):
+    """Map areas for the area picker: key, name, centre, zoom, search radius and optional layer."""
+    rows=json.loads(Path(path or AREAS).read_text(encoding='utf-8'))
+    for row in rows:
+        if not (isinstance(row.get('key'),str) and re.fullmatch(r'[a-z0-9-]+',row['key']) and isinstance(row.get('name'),str)
+                and all(type(row.get(k)) in (int,float) for k in ('lat','lon','zoom','radius'))):
+            raise ValueError(f'Invalid area {row!r:.80}')
+    return rows
 
 
 def folded(text):
@@ -81,22 +119,30 @@ def folded(text):
     return ' '.join(re.findall(r'[^\W_]+',''.join(c for c in text if not unicodedata.combining(c))))
 
 
-OTHER_SITES={'Boncuklu Höyük':'tarla','Hacılar Höyük':'buyuk'}
+def _stem(site):
+    return re.sub(r' (hoyuk|tepesi|cave)$','',folded(site))
+
+
+def _neighbours(site):
+    """Folded names of similarly named settlements that are not spelling variants of this site."""
+    stem=_stem(site)
+    names=[folded(n) for n in TRAITS.get(site,{}).get('confused_with',())]
+    return [n for n in names if n.startswith(stem+' ')]
 
 
 def site_pattern(site):
-    name=re.sub(r' (hoyuk|tepesi|cave)$','',folded(site))
-    # These are neighbouring or similarly named settlements, not spelling variants.
-    exclude=r'(?! '+OTHER_SITES[site]+r'\b)' if site in OTHER_SITES else ''
+    name=_stem(site)
+    exclude=''.join(r'(?! '+re.escape(n[len(name)+1:])+r'\b)' for n in _neighbours(site))
     return re.compile(r'\b'+r'\s*'.join(map(re.escape,name.split()))+r'\b'+exclude)
 
 
 def ambiguous_site(site,body,excerpt):
-    if site not in OTHER_SITES:
+    others=_neighbours(site)
+    if not others:
         return False
     # In a comparison passage, only a quotation naming the right settlement can resolve it.
-    other=folded(site).split()[0]+' '+OTHER_SITES[site]
-    return other in folded(body) and not site_pattern(site).search(folded(excerpt or ''))
+    text=folded(body)
+    return any(n in text for n in others) and not site_pattern(site).search(folded(excerpt or ''))
 
 
 def open_queue(path):
@@ -223,20 +269,7 @@ def database(path=DB,*,seed=True):
                         form=coalesce(sites.form, excluded.form)
                     where sites.scope is null or sites.form is null
                 """, row)
-                if row['name'] in RETIRED_SUMMARIES:
-                    db.execute('update sites set summary=? where name=? and summary=?',
-                               (row['summary'],row['name'],RETIRED_SUMMARIES[row['name']]))
-                if row['name']=='Göbekli Tepe':
-                    db.execute('update sites set summary=? where name=? and summary=?',
-                               (row['summary'],row['name'],'Early Neolithic builders set carved limestone pillars in monumental enclosures in southeast Anatolia.'))
-                for field, previous in LEGACY.get(row['name'], {}).items():
-                    db.execute(f'update sites set {field}=? where name=? and {field}=?',
-                               (row[field],row['name'],previous))
-        # Replace only the previous editorial seed, preserving user edits.
-        db.execute("""delete from phases where site='Sacsayhuamán' and subject='Earlier occupation · Pottery'
-                      and evidence=? and status='reference' and young=1100 and old=1100
-                      and basis='Approximate chronology' and source='https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n'
-                      and counter='' and response=''""",('Surface pottery points to activity around 900 CE. The massive retaining walls belong to the later Inca complex.',))
+        retire(db)
         with (BASE / 'data/phases.psv').open(encoding='utf-8') as src:
             rows = csv.reader(src, delimiter='|')
             next(rows)
@@ -251,6 +284,25 @@ def database(path=DB,*,seed=True):
                            json.loads((BASE / 'data/density.json').read_text()))
         index_library(db)
     return db
+
+RETIRED=BASE/'data/retired.json'
+RETIRABLE=('finds','summary','note','form','scope')
+PHASE_FIELDS=('site','subject','evidence','status','young','old','basis','source','counter','response')
+
+
+def retire(db,path=None):
+    """Replace retired seed values that an existing catalogue still holds, preserving local edits.
+    A value changes only while it still equals the retired text; a phase row goes only on an exact match."""
+    data=json.loads(Path(path or RETIRED).read_text(encoding='utf-8'))
+    for row in data.get('sites',[]):
+        if row['column'] not in RETIRABLE:
+            raise ValueError(f"Cannot retire sites.{row['column']}")
+        db.execute(f"update sites set {row['column']}=? where name=? and {row['column']}=?",
+                   (row['new'],row['site'],row['old']))
+    for row in data.get('phases',[]):
+        db.execute('delete from phases where '+' and '.join(f'{f}=?' for f in PHASE_FIELDS),
+                   tuple(row[f] for f in PHASE_FIELDS))
+
 
 SAMPLE_SOURCE=core.SAMPLE_SOURCE
 KINDS = ('References','Research','Chronology','Radiocarbon','Images','Videos','3D scans','Plans','Monuments','Features')
@@ -290,25 +342,6 @@ def index_library(db):
                     moments=dict(author=row['author'],license=row['license']))
             else:
                 add(row['site'],row['kind'],row['label'],row['url'],row['credit'],row['preview'])
-    # Only human-approved summaries enter the public index. Keep full texts and scores local.
-    approved={}
-    for site,url,title,kind,credit,locator,claim,category in db.execute("""
-            select site,url,title,kind,credit,locator,claim,category from research_sources s
-            join screened_claims c on c.source_id=s.id where c.status='approved' and c.origin in ('worker','curiosity_v3')
-            and (c.screen='eligible' or length(trim(c.review_note))>0)
-            and c.screen not in ('missing_quote','untestable')
-            and length(trim(c.quote))>0 and instr(s.body,c.quote)>0
-            and not ambiguous_site(s.site,s.body,c.quote)
-            and (c.category!='hypothesis' or length(trim(c.test))>0) order by s.id,c.id"""):
-        credits,claims=approved.setdefault((site,url),({},[]))
-        credits[' · '.join(filter(None,(title,kind,credit)))]=None
-        if category=='hypothesis':
-            claim='Hypothesis — '+claim
-        elif category=='interpretation':
-            claim='Source interpretation — '+claim
-        claims.append(f'{claim} ({locator})' if locator else claim)
-    for (site,url),(credits,claims) in approved.items():
-        add(site,'Research',' · '.join(claims),url,' / '.join(credits))
     for file in ('references.psv','private.psv'):
         path=BASE/'data'/file
         if path.exists():
@@ -387,7 +420,7 @@ def catalogue(db):
     result = db.execute('''select name,country,lat,lon,age,debated,finds,summary,note,source,scope,form
                            from sites order by name''')
     keys = [field[0] for field in result.description]
-    sites = {row[0]: dict(zip(keys,row), phases=[],evidence=[]) for row in result}
+    sites = {row[0]: dict(zip(keys,row), rank=TRAITS.get(row[0],{}).get('rank'), phases=[],evidence=[]) for row in result}
     for row in FEATURES:
         sites[row['site']]['evidence'].append(dict(keys=row['symbols'].split(),note=row['observation'],url=row['url']))
     phases = db.execute('select * from phases order by rowid')

@@ -1,12 +1,17 @@
 import {setupDoggerland,showSurvey} from './doggerland.js'
 
 const el=id=>document.getElementById(id)
-const areas={
-  angkor:[13.41,103.87,14,50],
-  doggerland:[54.5,3,9,300],
-  sundaland:[2,109,1.8,500],
-  azores:[38.5,-28,6,300],
-  rapanui:[-27.12,-109.35,3,500]
+const RECORD_ZOOM=14,RECORD_RADIUS=50
+// Map areas come from data/areas.json with the atlas. An area-only site record opens at its own coordinates.
+const areas={}
+
+export function addAreas(list){
+  const picker=el('areaSelect')
+  for(const a of list||[]){
+    if(areas[a.key])continue
+    areas[a.key]=a
+    picker.add(new Option(a.name,a.key))
+  }
 }
 
 export function setupAreas(move,refresh){
@@ -20,8 +25,15 @@ export function setupAreas(move,refresh){
   }
   el('countriesTab').onclick=()=>tab(false)
   el('areasTab').onclick=()=>tab(true)
+  function view(){
+    const option=picker.selectedOptions[0]
+    const area=areas[picker.value]
+    if(area)return [area.lat,area.lon,area.zoom,area.radius]
+    if(option?.dataset.lat)return [+option.dataset.lat,+option.dataset.lon,RECORD_ZOOM,RECORD_RADIUS]
+    return []
+  }
   function locate(){
-    const [lat,lon,zoom]=areas[picker.value]
+    const [lat,lon,zoom]=view()
     if(innerWidth<=740)el('countries').open=false
     move(lat,lon,innerWidth<=740?zoom*.56:zoom)
   }
@@ -33,9 +45,11 @@ export function setupAreas(move,refresh){
     el('areaActions').hidden=!key
     if(el('areaRecord'))el('areaRecord').hidden=!picker.selectedOptions[0].dataset.record
     el('areaNearby').textContent=key?'Research nearby sites ↗':'Research near map centre ↗'
-    intro.hidden=key==='doggerland'
+    // An area with its own survey layer shows that layer's key in place of the intro.
+    const survey=areas[key]?.layer==='survey'
+    intro.hidden=survey
     intro.textContent=key?'Map view only · Explore the coastline over time or search around the centre of this area.':prompt
-    showSurvey(key==='doggerland')
+    showSurvey(survey)
   }
   picker.onchange=()=>{
     const key=picker.value
@@ -52,7 +66,7 @@ export function setupAreas(move,refresh){
   })
   el('brand').addEventListener('click',()=>{display('');tab(false)})
   el('areaNearby').onclick=()=>{
-    const [lat,lon,,radius]=areas[picker.value]||[]
+    const [lat,lon,,radius]=view()
     const detail=radius?{centre:[lat,lon],radius,name:picker.selectedOptions[0].textContent}:{name:'Map centre'}
     document.dispatchEvent(new CustomEvent('researcharea',{detail}))
   }

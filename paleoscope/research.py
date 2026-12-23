@@ -12,7 +12,9 @@ import sqlite3
 import subprocess
 import sys
 import tempfile
+import time
 from urllib.parse import urlencode, urlsplit, quote
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from .atlas import database, index_library, FEATURES, PLACES, folded, site_pattern
@@ -53,7 +55,7 @@ def dating_context(claim,excerpt,association):
         return 'uncertain'
     if association in ('none','direct') and re.search(
             r'\b(walls?|structures?|masonry|foundations?|monuments?|buildings?|construction)\b',claim,re.I
-            ) and re.search(r'\d{3,4}|\b(earlier|later|older|younger|predates?|postdates?|built|dated|inca)\b',claim,re.I):
+            ) and re.search(r'\d{3,4}|\b(earlier|later|older|younger|predates?|postdates?|built|dated)\b',claim,re.I):
         if re.search(r'\b(surface|nearby|next to|beside|adjacent|near|alongside)\b',excerpt,re.I):
             return 'uncertain'
     return association
@@ -117,7 +119,8 @@ SCHEMA={'type':'object','additionalProperties':False,'required':['claims'],'prop
 
 def api_key(name):
     value=os.getenv(name)
-    if value is None and name in ('VENICE_API_KEY','OPENROUTER_API_KEY','TAVILY_API_KEY') and ENV.is_file():
+    if value is None and name in ('VENICE_API_KEY','OPENROUTER_API_KEY','TAVILY_API_KEY','OPENALEX_API_KEY','OPENALEX',
+                                     'SEMANTIC_SCHOLAR_API_KEY','CORE_API_KEY') and ENV.is_file():
         for line in ENV.read_text(encoding='utf-8-sig').splitlines():
             field,sep,raw=line.partition('=')
             if sep and field.strip()==name:
@@ -145,13 +148,44 @@ def usage(result):
         print('Provider usage',json.dumps(amounts),file=sys.stderr)
 
 
-def request(url,body=None,key=None):
+RETRY_CODES=(429,503)
+
+
+class QuotaSpent(RuntimeError):
+    """A paper-search source's daily allowance is used up (429 with a Retry-After longer than RETRY_CAP). Only
+    the paper-search path raises it (quota=True); model, vision and Wikipedia calls keep failing as HTTPError.
+    Not an OSError, so the handlers that skip one failed search let it through."""
+    def __init__(self,message,wait=0):
+        super().__init__(message)
+        self.wait=wait
+
+MAX_RETRIES=3
+RETRY_CAP=30
+def open_with_backoff(req,timeout,quota=False):
+    """urlopen that waits and retries on HTTP 429 and 503: Retry-After seconds when given, else 2, 4, 8 s,
+    never more than RETRY_CAP s; after MAX_RETRIES retries the HTTPError is raised. With quota=True (paper
+    search only) a Retry-After longer than RETRY_CAP is a spent allowance and raises QuotaSpent at once."""
+    for attempt in range(MAX_RETRIES+1):
+        try:
+            return urlopen(req,timeout=timeout)
+        except HTTPError as exc:
+            if exc.code not in RETRY_CODES or attempt==MAX_RETRIES:
+                raise
+            try:wait=float((exc.headers or {}).get('Retry-After',''))
+            except (TypeError,ValueError):wait=2**(attempt+1)
+            if wait>RETRY_CAP and quota:
+                host=getattr(req,'host',None) or 'the service'
+                raise QuotaSpent(f'{host} daily allowance is used up; it resets in about {round(wait/3600,1)} h',wait) from exc
+            time.sleep(min(max(wait,0),RETRY_CAP))
+
+
+def request(url,body=None,key=None,quota=False):
     data=json.dumps(body).encode() if body else None
     req=Request(url,data=data,headers={'Accept':'application/json'})
     if key:
         req.add_header('Content-Type','application/json')
         req.add_unredirected_header('Authorization','Bearer '+api_key(key))
-    with urlopen(req,timeout=60) as response:
+    with open_with_backoff(req,60,quota) as response:
         result=json.load(response)
     if key:
         usage(result)
@@ -209,32 +243,53 @@ def stage(db,site,url,title,body,*,split=False,locator='',**metadata):
     return list(dict.fromkeys(ids))
 
 
-def openalex_papers(site,query,*,extra=None):
-    params=urlencode(dict(search=query or site,per_page=20,
-        select='id,doi,title,authorships,publication_year,abstract_inverted_index,is_retracted,primary_location',
-        filter='has_abstract:true'))
-    papers=request('https://api.openalex.org/works?'+params)['results']
+# Free paper search -------------------------------------------------------------------------------
+# Every source maps its answer to raw rows; one filter keeps the abstracts that name the site and read as
+# archaeology, so a fallback is held to the same standard as OpenAlex.
+PAPER_CONTEXT=re.compile(r'archaeol|archeol|arkeolo|excavat|prehistor|neolit|palaeolit|paleolit|chalcolit|'
+                         r'bronze age|iron age|obsidian|pottery|ceramic|stone tool|burial')
+UA={'User-Agent':'Paleoscope/0.1 (open archaeology catalogue)'}
+
+
+def _fetch(url,*,headers=None,timeout=60):
+    """Bytes from a free API through the shared backoff; headers carry any key, never the URL."""
+    req=Request(url,headers=UA)
+    for name,value in (headers or {}).items():
+        # A key must not follow a redirect to another host.
+        (req.add_unredirected_header if name.lower() in ('x-api-key','authorization') else req.add_header)(name,value)
+    with open_with_backoff(req,timeout,True) as response:
+        return response.read()
+
+
+def _clean(text):
+    return ' '.join(html.unescape(re.sub(r'<[^>]+>',' ',text or '')).split())
+
+
+def _optional_key(*names):
+    for name in names:
+        try:return api_key(name)
+        except ValueError:pass
+    return None
+
+
+def _kept(site,rows,extra=None,via=None):
+    """Rank and dedupe raw rows {url,title,body,authors,year,doi,retracted} into packet rows."""
     mention=site_pattern(site)
-    context=re.compile(r'archaeol|archeol|arkeolo|excavat|prehistor|neolit|palaeolit|paleolit|chalcolit|'
-                       r'bronze age|iron age|obsidian|pottery|ceramic|stone tool|burial|kaz[iı]|tun[cç] cag')
+    # Local-language words for a site or its country come in through extra (data/topics.json 'terms').
     ranked=[]
-    for p in papers:
-        title=p.get('title')
-        if not title or p.get('is_retracted'):
+    for p in rows:
+        title=(p.get('title') or '').strip()
+        body=(p.get('body') or '').strip()
+        url=p.get('url') or ''
+        if not title or p.get('retracted') or not url.startswith('https://'):
             continue
-        index=p.get('abstract_inverted_index') or {}
-        words=sorted((pos,w) for w,positions in index.items() for pos in positions)
-        body=' '.join(w for pos,w in words).strip()
         text=folded(body)
         hit=mention.search(text)
-        if not hit or not (context.search(text) or (extra and extra.search(text))) or not 100<=len(body)<=32000:
+        if not hit or not (PAPER_CONTEXT.search(text) or (extra and extra.search(text))) or not 100<=len(body)<=32000:
             continue
-        url=p.get('doi') or (p.get('primary_location') or {}).get('landing_page_url') or p['id']
-        if not url.startswith('https://'):
-            url=p['id']
-        authors=[(a.get('author') or {}).get('display_name') for a in p.get('authorships',[])]
-        names=', '.join(filter(None,authors[:4]))+(' et al.' if len(authors)>4 else '')
-        credit=' · '.join(str(v) for v in (names,p.get('publication_year')) if v)
+        authors=[a for a in p.get('authors') or [] if a]
+        names=', '.join(authors[:4])+(' et al.' if len(authors)>4 else '')
+        credit=' · '.join(str(v) for v in (names,p.get('year'),via and 'via '+via) if v)
         rank=(bool(mention.search(folded(title))),bool(p.get('doi')),hit.start()<300,len(body)>=500)
         ranked.append((rank,url,title,body,credit))
     seen=set()
@@ -243,6 +298,144 @@ def openalex_papers(site,query,*,extra=None):
             continue
         seen.update((url,folded(title),body))
         yield dict(url=url,title=title[:500],body=body,kind='abstract',credit=credit[:500],weight='lead')
+
+
+def _doi(value):
+    value=(value or '').strip()
+    if value.startswith('https://doi.org/'):return value
+    return 'https://doi.org/'+value if value.startswith('10.') else ''
+
+
+def openalex_papers(site,query,*,extra=None):
+    params=urlencode(dict(search=query or site,per_page=20,
+        select='id,doi,title,authorships,publication_year,abstract_inverted_index,is_retracted,primary_location',
+        filter='has_abstract:true'))
+    key=_optional_key('OPENALEX_API_KEY','OPENALEX')   # optional: a free key raises the daily allowance
+    if key:params+='&'+urlencode(dict(api_key=key))
+    papers=request('https://api.openalex.org/works?'+params,quota=True)['results']
+    rows=[]
+    for p in papers:
+        index=p.get('abstract_inverted_index') or {}
+        words=sorted((pos,w) for w,positions in index.items() for pos in positions)
+        url=p.get('doi') or (p.get('primary_location') or {}).get('landing_page_url') or p.get('id') or ''
+        if not url.startswith('https://'):
+            url=p.get('id') or ''
+        rows.append(dict(url=url,title=p.get('title'),body=' '.join(w for pos,w in words),doi=p.get('doi'),
+                         retracted=p.get('is_retracted'),year=p.get('publication_year'),
+                         authors=[(a.get('author') or {}).get('display_name') for a in p.get('authorships',[])]))
+    return _kept(site,rows,extra)
+
+
+def europepmc_papers(site,query,*,extra=None):
+    params=urlencode(dict(query=query or f'"{site}"',resultType='core',format='json',pageSize=20))
+    rows=[]
+    for p in request('https://www.ebi.ac.uk/europepmc/webservices/rest/search?'+params,quota=True)['resultList']['result']:
+        doi=_doi(p.get('doi'))
+        record=f"https://europepmc.org/article/{p['source']}/{p['id']}" if p.get('source') and p.get('id') else ''
+        rows.append(dict(url=doi or record,title=_clean(p.get('title')),body=_clean(p.get('abstractText')),doi=doi,
+                         year=p.get('pubYear'),authors=[a.strip() for a in (p.get('authorString') or '').rstrip('.').split(',')]))
+    return _kept(site,rows,extra,'Europe PMC')
+
+
+def crossref_papers(site,query,*,extra=None):
+    # No contact address is sent: Crossref answers anonymous requests from its public pool.
+    params=urlencode(dict(query=query or site,rows=20,filter='has-abstract:true',
+                          select='DOI,title,abstract,author,issued'))
+    rows=[]
+    for p in request('https://api.crossref.org/works?'+params,quota=True)['message']['items']:
+        year=((p.get('issued') or {}).get('date-parts') or [[None]])[0][0]
+        rows.append(dict(url=_doi(p.get('DOI')),title=_clean((p.get('title') or [''])[0]),body=_clean(p.get('abstract')),
+                         doi=p.get('DOI'),year=year,
+                         authors=[' '.join(filter(None,(a.get('given'),a.get('family')))) for a in p.get('author') or []]))
+    return _kept(site,rows,extra,'Crossref')
+
+
+def semanticscholar_papers(site,query,*,extra=None):
+    params=urlencode(dict(query=query or site,limit=20,fields='title,abstract,year,authors,externalIds,url'))
+    data=json.loads(_fetch('https://api.semanticscholar.org/graph/v1/paper/search?'+params,
+                           headers={'x-api-key':api_key('SEMANTIC_SCHOLAR_API_KEY'),'Accept':'application/json'}))
+    rows=[]
+    for p in data.get('data') or []:
+        doi=_doi((p.get('externalIds') or {}).get('DOI'))
+        rows.append(dict(url=doi or p.get('url') or '',title=p.get('title'),body=_clean(p.get('abstract')),doi=doi,
+                         year=p.get('year'),authors=[a.get('name') for a in p.get('authors') or []]))
+    return _kept(site,rows,extra,'Semantic Scholar')
+
+
+def core_papers(site,query,*,extra=None):
+    params=urlencode(dict(q=query or site,limit=20))
+    data=json.loads(_fetch('https://api.core.ac.uk/v3/search/works?'+params,
+                           headers={'Authorization':'Bearer '+api_key('CORE_API_KEY'),'Accept':'application/json'}))
+    rows=[]
+    for p in data.get('results') or []:
+        doi=_doi(p.get('doi'))
+        rows.append(dict(url=doi or (f"https://core.ac.uk/works/{p['id']}" if p.get('id') else ''),title=p.get('title'),
+                         body=_clean(p.get('abstract')),doi=doi,year=p.get('yearPublished'),
+                         authors=[a.get('name') for a in p.get('authors') or []]))
+    return _kept(site,rows,extra,'CORE')
+
+
+def arxiv_papers(site,query,*,extra=None):
+    import xml.etree.ElementTree as ET
+    ns={'a':'http://www.w3.org/2005/Atom'}
+    params=urlencode(dict(search_query=f'all:"{site}"',max_results=20))
+    feed=ET.fromstring(_fetch('https://export.arxiv.org/api/query?'+params,headers={'Accept':'application/atom+xml'}))
+    rows=[]
+    for e in feed.findall('a:entry',ns):
+        url=(e.findtext('a:id','',ns) or '').strip().replace('http://','https://',1)
+        rows.append(dict(url=url,title=_clean(e.findtext('a:title','',ns)),body=_clean(e.findtext('a:summary','',ns)),
+                         year=(e.findtext('a:published','',ns) or '')[:4] or None,
+                         authors=[_clean(a.findtext('a:name','',ns)) for a in e.findall('a:author',ns)]))
+    return _kept(site,rows,extra,'arXiv')
+
+
+# (name, search function, key it needs or None). OpenAlex first; the rest stand in while its allowance is spent.
+PAPER_SOURCES=(('openalex',openalex_papers,None),('europepmc',europepmc_papers,None),('crossref',crossref_papers,None),
+               ('semanticscholar',semanticscholar_papers,'SEMANTIC_SCHOLAR_API_KEY'),('core',core_papers,'CORE_API_KEY'),
+               ('arxiv',arxiv_papers,None))
+spent={}            # source -> time its allowance comes back, for the life of this process
+used={}             # source -> papers it supplied, reset by the caller per site
+last_source=None    # the source that answered the latest paper_search
+
+
+FALLBACK_WANTED=4   # papers per query the stand-ins pool towards; each caller keeps at most four
+
+
+def paper_search(site,query,*,extra=None):
+    """Papers for one query. OpenAlex answers alone when it can; while it is spent or failing, the free
+    fallbacks are asked in order and pooled until FALLBACK_WANTED papers are found. A spent allowance skips
+    that source for this and every later query until its reset; a passing error skips it for this query only.
+    Raises QuotaSpent when every source is spent, else the last error (an OSError or ValueError the
+    per-search handlers skip) when no source answered."""
+    global last_source
+    error,rows,answered=None,[],[]
+    for name,fn,key in PAPER_SOURCES:
+        if spent.get(name,0)>time.time() or (key and not _optional_key(key)):
+            continue
+        try:
+            found=list(globals()[fn.__name__](site,query,extra=extra))
+        except QuotaSpent as exc:
+            spent[name]=time.time()+(exc.wait or 3600)
+            continue
+        except (OSError,ValueError,KeyError,TypeError) as exc:
+            error=exc
+            continue
+        spent.pop(name,None)
+        answered.append(name)
+        seen={k for row in rows for k in (row['url'],folded(row['title']))}
+        fresh=[row for row in found if row['url'] not in seen and folded(row['title']) not in seen]
+        used[name]=used.get(name,0)+len(fresh)
+        rows+=fresh
+        if name=='openalex' or len(rows)>=FALLBACK_WANTED:
+            break
+    if answered:
+        last_source=answered[0]
+        return rows
+    last_source=None
+    if error is not None:
+        raise error
+    raise QuotaSpent('every free paper search has used up its daily allowance',
+                     max(0,min(spent.values(),default=time.time()+3600)-time.time()))
 
 
 def openalex(db,site,query,limit):

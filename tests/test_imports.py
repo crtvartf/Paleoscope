@@ -4,9 +4,7 @@ from pathlib import Path
 import unittest
 
 PACKAGE=Path(__file__).resolve().parent.parent/'paleoscope'
-# shortcut: flagship.run_v3 lazily imports curiosity_v3, which imports flagship. Remove once the
-# research agents settle and run_v3 moves into curiosity_v3.
-KNOWN={frozenset({'flagship','curiosity_v3'})}
+KNOWN=set()
 
 
 def local_imports(path):

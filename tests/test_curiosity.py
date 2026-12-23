@@ -368,5 +368,155 @@ class DerinkuyuComparison(unittest.TestCase):
         self.assertEqual(report["stopReason"], report["comparison"]["stopReason"])
 
 
+
+class EventMode(unittest.TestCase):
+    PASSAGE = {"title": "Younger Dryas", "url": "https://example.org/yd", "sourceClass": "curated",
+               "text": "Younger Dryas cooling began abruptly."}
+
+    def payload(self, **kwargs):
+        captured = {}
+
+        def fake(url, payload, key):
+            captured["payload"] = payload
+            return {"choices": [{"message": {"content": '{"claims": []}'}}]}
+        with patch.object(c.r, "request", side_effect=fake):
+            c.request_model("Younger Dryas", self.PASSAGE, "drill_core", prior=["a"], **kwargs)
+        return captured["payload"]
+
+    def test_site_request_allows_dated_phases(self):
+        payload = self.payload()
+        item = payload["response_format"]["json_schema"]["schema"]["properties"]["claims"]["items"]
+        self.assertEqual(list(item["properties"]), ["claim", "quote", "kind", "place", "young", "old"])
+        self.assertEqual(item["required"], ["claim", "quote", "kind", "place", "young", "old"])
+        self.assertEqual(item["properties"]["kind"]["enum"], ["observation", "interpretation", "phase"])
+        self.assertEqual((item["properties"]["young"], item["properties"]["old"]), ({"type": "integer"},) * 2)
+        prompt = payload["messages"][0]["content"]
+        self.assertEqual(prompt, c.compact_prompt("Younger Dryas", "drill_core"))
+        from paleoscope import flagship
+        self.assertIn("phase only when the passage explicitly dates the subject", prompt)
+        self.assertIn(flagship.DATING, prompt)
+        self.assertIn("-1 for an unknown bound", prompt)
+
+    def test_event_request_keeps_its_own_schema(self):
+        item = self.payload(event=True)["response_format"]["json_schema"]["schema"]["properties"]["claims"]["items"]
+        self.assertEqual(item["properties"]["kind"]["enum"], ["observation", "interpretation"])
+        self.assertNotIn("young", item["properties"])
+        self.assertEqual(item["required"], ["claim", "quote", "kind", "place", "topic", "stance"])
+
+    def test_model_phase_keeps_whole_number_bounds_and_holds_others(self):
+        body = "Zzyzx Hall was built about 1600-1100 BC on bedrock and enlarged in later phases."
+        rows = [{"claim": "Zzyzx Hall was built about 1600-1100 BC.", "quote": "Zzyzx Hall was built about 1600-1100 BC",
+                 "kind": "phase", "place": "Zzyzx Hall", "young": 3100, "old": 3600},
+                {"claim": "Zzyzx Hall stands on bedrock beneath its walls.", "quote": "Zzyzx Hall was built about 1600-1100 BC on bedrock",
+                 "kind": "phase", "place": "Zzyzx Hall", "young": "3100", "old": 3600}]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(c, "request_model", return_value=rows):
+            tmp = Path(tmp)
+            report = c.run("Zzyzx Hall", send=True, docs=[source("https://example.org/z", "Zzyzx Hall", body)],
+                           flagship_home=tmp, cache_home=tmp / "cache",
+                           budget=c.Budget(max_passages=4, max_calls=1, max_claims=4))
+        phases = [a for a in report["accepted"] if a["kind"] == "phase"]
+        self.assertEqual([(a["young"], a["old"]) for a in phases], [(3100, 3600)])
+        self.assertIn("phase without whole-number bounds", [r for h in report["held"] for r in h["reasons"]])
+
+    def test_event_request_adds_stance_and_topic(self):
+        payload = self.payload(event=True)
+        item = payload["response_format"]["json_schema"]["schema"]["properties"]["claims"]["items"]
+        self.assertEqual(item["properties"]["topic"]["enum"], ["cause", "effect", "date", "extent"])
+        self.assertEqual(item["properties"]["stance"]["enum"], ["supports", "disputes", "alternative"])
+        self.assertIn("topic", item["required"])
+        self.assertIn("stance", item["required"])
+        prompt = payload["messages"][0]["content"]
+        self.assertNotEqual(prompt, c.compact_prompt("Younger Dryas", "drill_core"))
+        self.assertIn("disputes", prompt)
+        from paleoscope import dataset
+        self.assertEqual((c.TOPICS, c.STANCES), (dataset.TOPICS, dataset.STANCES))
+
+    def test_event_run_keeps_contested_claims_with_stance(self):
+        body = ("Younger Dryas boundary layers hold platinum peaks, yet we reject the impact hypothesis "
+                "because the markers are not reproducible.")
+        rows = [
+            {"claim": "Platinum peaks at the boundary point to an impact cause.",
+             "quote": "Younger Dryas boundary layers hold platinum peaks", "kind": "observation",
+             "place": "Younger Dryas", "topic": "cause", "stance": "supports"},
+            {"claim": "The impact hypothesis is rejected for lack of reproducible markers.",
+             "quote": "we reject the impact hypothesis because the markers are not reproducible",
+             "kind": "interpretation", "place": "Younger Dryas", "topic": "cause", "stance": "disputes"},
+            {"claim": "A claim that names no stance is held for review.",
+             "quote": "Younger Dryas boundary layers hold platinum peaks", "kind": "observation",
+             "place": "Younger Dryas", "topic": "cause", "stance": "neutral"},
+        ]
+        calls = []
+
+        def fake_model(site, passage, probe_name="", prior=(), event=False):
+            calls.append(event)
+            return rows
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp = Path(tmp)
+            with patch.object(c, "request_model", side_effect=fake_model):
+                report = c.run("Younger Dryas", send=True, event=True,
+                               docs=[source("https://example.org/yd", "Younger Dryas", body)],
+                               flagship_home=tmp, cache_home=tmp / "cache",
+                               budget=c.Budget(max_passages=2, max_calls=1, max_claims=6))
+        self.assertEqual(calls, [True])
+        self.assertEqual([(a["stance"], a["topic"], a["origin"]) for a in report["accepted"]],
+                         [("supports", "cause", "model"), ("disputes", "cause", "model")])
+        self.assertEqual(len(report["held"]), 1)
+
+    def test_an_unexpected_model_error_is_a_failed_call(self):
+        from http.client import IncompleteRead
+        body = "Derinkuyu contains a central ventilation shaft measuring 3 m by 2.8 m that connects several levels."
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch.object(c, "request_model", side_effect=IncompleteRead(b"partial")):
+            tmp = Path(tmp)
+            report = c.run("Derinkuyu", send=True, docs=[source("https://example.org/a", "Derinkuyu", body)],
+                           flagship_home=tmp, cache_home=tmp / "cache", budget=c.Budget(max_passages=2, max_calls=2))
+        self.assertGreater(report["usage"]["calls"], 0)
+        self.assertEqual(report["usage"]["failed_calls"], report["usage"]["calls"])
+        self.assertIn("IncompleteRead", json.dumps(report["held"]))
+
+    def test_failed_model_calls_are_counted(self):
+        body = "Derinkuyu contains a central ventilation shaft measuring 3 m by 2.8 m that connects several levels."
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch.object(c, "request_model", side_effect=c.HTTPError("u", 429, "Too Many Requests", {}, None)):
+            tmp = Path(tmp)
+            report = c.run("Derinkuyu", send=True, docs=[source("https://example.org/a", "Derinkuyu", body)],
+                           flagship_home=tmp, cache_home=tmp / "cache", budget=c.Budget(max_passages=2, max_calls=2))
+        self.assertGreater(report["usage"]["calls"], 0)
+        self.assertEqual(report["usage"]["failed_calls"], report["usage"]["calls"])
+
+    def test_failed_openalex_search_is_not_cached(self):
+        answers = [OSError("timed out"), [dict(url="https://doi.org/10.1/a", title="Paper", body="b" * 200)]]
+
+        def papers(site, query, extra=None):
+            answer = answers.pop(0)
+            if isinstance(answer, Exception):
+                raise answer
+            return answer
+        with tempfile.TemporaryDirectory() as tmp, patch.object(c.r, "paper_search", side_effect=papers), patch.object(c.r, "last_source", "openalex"):
+            self.assertEqual(c.discover_sources("Kel Mound", [], cache_home=tmp, queries=["Kel Mound survey"]), [])
+            self.assertEqual(json.loads((Path(tmp) / "Kel Mound.openalex.json").read_text()), {})
+            found = c.discover_sources("Kel Mound", [], cache_home=tmp, queries=["Kel Mound survey"])
+        self.assertEqual([d["url"] for d in found], ["https://doi.org/10.1/a"])
+
+    def test_fallback_papers_are_not_cached(self):
+        row = dict(url="https://doi.org/10.1/b", title="Paper", body="b" * 200, credit="via Crossref")
+        with tempfile.TemporaryDirectory() as tmp, patch.object(c.r, "paper_search", return_value=[row]), \
+                patch.object(c.r, "last_source", "crossref"):
+            found = c.discover_sources("Kel Mound", [], cache_home=tmp, queries=["Kel Mound survey"])
+            self.assertEqual(json.loads((Path(tmp) / "Kel Mound.openalex.json").read_text()), {})
+        self.assertEqual([d["url"] for d in found], ["https://doi.org/10.1/b"])
+
+    def test_discover_sources_runs_explicit_queries(self):
+        seen = []
+
+        def fake_papers(site, query, extra=None):
+            seen.append(query)
+            return []
+        with tempfile.TemporaryDirectory() as tmp, patch.object(c.r, "paper_search", side_effect=fake_papers):
+            c.discover_sources("Younger Dryas", [], cache_home=tmp,
+                               queries=["Younger Dryas impact", "Younger Dryas impact criticism"])
+        self.assertEqual(seen, ["Younger Dryas impact", "Younger Dryas impact criticism"])
+
+
 if __name__ == "__main__":
     unittest.main()

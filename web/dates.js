@@ -2,6 +2,9 @@ const key='paleoscope.hypotheses.v1'
 const notes=JSON.parse(localStorage.getItem(key)||'{}')
 const num=n=>n.toLocaleString('en-US')
 const range=p=>p.old==null?"Undated":p.young===p.old?'≈ '+num(p.old):num(p.young)+'–'+num(p.old)
+// Rows of dating evidence shown before a "Show more" button: the same for every site.
+export const SHOWN=8
+export const shown=(p,i)=>i<SHOWN||p.status==='personal'
 const labels={unknown:'First cutting',reference:'Reference',reuse:'Later use',hypothesis:'Disputed proposal',personal:'Your hypothesis'}
 
 export function phases(site){
@@ -13,18 +16,30 @@ export function phases(site){
   return list
 }
 
+// A site dated only by research claims is shown by the span of all its dated claims, so no single claim
+// becomes its age. The same rule holds for every site; catalogue phases always take precedence.
+function claimSpan(site,records){
+  const own=records.filter(p=>p.status!=='personal')
+  const dated=own.filter(p=>p.old!=null&&p.young>=0)
+  if(!dated.length||!own.every(p=>p.claim))return null
+  return {subject:site.name,status:'reference',basis:'Span of dated research claims',span:true,source:site.source,
+    young:Math.min(...dated.map(p=>p.young)),old:Math.max(...dated.map(p=>p.old))}
+}
+const display=p=>(p.span?'≈ '+range(p).replace(/^≈ /,''):range(p))
+
 export function match(site,cutoff,leads){
   const records=phases(site)
-  const phase=records.find(p=>p.old!=null&&p.status!=='reuse'&&p.old>=cutoff)
+  const span=claimSpan(site,records)
+  const phase=(span&&span.old>=cutoff?span:null)||records.find(p=>p.old!=null&&p.status!=='reuse'&&p.old>=cutoff&&!(span&&p.claim))
   if(!phase){
     if(site.scope!=='lead'||!leads)return null
-    const reference=records.find(p=>p.status==='reference'||p.status==='unknown')
+    const reference=span||records.find(p=>p.status==='reference'||p.status==='unknown')
     if(!reference)return null
-    return {outside:true,phase:reference,display:range(reference),label:reference.old==null?'Research lead':'Outside age filter'}
+    return {outside:true,phase:reference,display:display(reference),label:reference.old==null?'Research lead':'Outside age filter'}
   }
   const proposed=['hypothesis','personal'].includes(phase.status)
   const reason=phase.young<cutoff?'Range overlaps':''
-  return {phase, proposed, reason, display:range(phase), label:[proposed?labels[phase.status]:'',reason].filter(Boolean).join(' · ')}
+  return {phase, proposed, reason, display:display(phase), label:[proposed?labels[phase.status]:'',reason].filter(Boolean).join(' · ')}
 }
 
 export function evidenceText(site){
@@ -46,9 +61,12 @@ export function chronology(site,host,change){
       <button type="submit">Save hypothesis</button>
       ${notes[site.name]?'<button type="button" class="remove">Remove</button>':''}
     </form></details>`
-  for(const p of records){
+  const rows=[]
+  for(const [i,p] of records.entries()){
     const row=document.createElement('details')
     row.className='phase '+p.status
+    row.hidden=!shown(p,i)
+    rows.push(row)
     row.open=p.status==='hypothesis'||p.status==='personal'
     row.innerHTML=`<summary><small>${labels[p.status]} · ${range(p)}${p.old==null?'':' BP'}</small><strong></strong></summary><p></p>`
     row.querySelector('strong').textContent=p.subject
@@ -65,6 +83,15 @@ export function chronology(site,host,change){
       source(p.response,'Further evidence')
     }
     host.querySelector('.phases').append(row)
+  }
+  const hidden=rows.filter(row=>row.hidden)
+  if(hidden.length){
+    const more=document.createElement('button')
+    more.type='button'
+    more.className='showMore'
+    more.textContent='Show '+hidden.length+' more dates'
+    more.onclick=()=>{for(const row of hidden)row.hidden=false;more.remove()}
+    host.querySelector('.phases').append(more)
   }
   const form=host.querySelector('form')
   const fields=form.elements

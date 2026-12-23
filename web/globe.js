@@ -16,7 +16,6 @@ let focus=36,lon=23,zoom=1,frame,animation
 const clamp=(v,a,b)=>Math.max(a,Math.min(v,b))
 const norm=a=>((a+180)%360+360)%360-180
 export const coords=(a,b)=>Math.abs(a).toFixed(2)+'°'+(a>=0?'N':'S')+'  '+Math.abs(norm(b)).toFixed(2)+'°'+(norm(b)>=0?'E':'W')
-const priority=['Göbekli Tepe','Stonehenge','Giza','Carnac','Liangzhu','Tassili n’Ajjer','Ħaġar Qim','Dholavira','Chauvet Cave','Sannai-Maruyama','White Sands']
 const regions=[['ATLANTIC OCEAN',26,-32],['AFRICA',14,14],['EUROPE',53,19],['ASIA',53,85],['INDIAN OCEAN',-13,74],['NORTH AMERICA',50,-105],['SOUTH AMERICA',-14,-58],['AUSTRALIA',-24,135],['PACIFIC OCEAN',8,-147],['ARABIAN SEA',13,65]]
 function point(a,b){
   if(region.inRegion())return region.project(a,b)
@@ -277,7 +276,8 @@ export function setLabels(value){
 export function update(list,features,labels,active,open,group,placeCard){
   clusters=[];openGroup=group
   names=labels
-  const rank=s=>s===active?-1:priority.includes(s.name)?priority.indexOf(s.name):99
+  // Sites with a lower data rank claim their label space first; unranked sites keep catalogue order.
+  const rank=s=>s===active?-1e12:Number.isFinite(s.rank)?s.rank:1e9
   sites=list.filter(s=>!s.areaOnly).sort((a,b)=>rank(a)-rank(b))
   const parents=new Map()
   for(const parent of list){
@@ -451,8 +451,9 @@ function resize(){
   traces.width=w*d;traces.height=h*d;ink.setTransform(d,0,0,d,0,0)
   draw()
 }
-export async function init(){
+export async function init(events){
   const composite=await region.countries(refresh)
+  const timeline=await events
   renderGPU=terrainRenderer(earth)
   if(!renderGPU)ctx=earth.getContext('2d')
   function upload(){
@@ -472,7 +473,7 @@ export async function init(){
   document.querySelector('#country').addEventListener('selection',invalidate)
   document.querySelector('#country').addEventListener('wide',e=>move(...e.detail,.48))
   upload()
-  coastlines(invalidate)
+  coastlines(invalidate,timeline)
   setupAreas(move,refresh)
   const stars=document.createElement('canvas');stars.width=820;stars.height=620
   const sky=stars.getContext('2d')

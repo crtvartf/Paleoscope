@@ -12,14 +12,12 @@ from paleoscope import atlas
 from paleoscope.server import Handler
 from paleoscope import workspace as w
 from paleoscope.lead_index import build_index
+from paleoscope import explore
 from paleoscope import research as r
-from .test_research import answers, completion, observation
 
 
 class Research(unittest.TestCase):
     def setUp(self):
-        w.discover.cache_clear()
-        self.addCleanup(w.discover.cache_clear)
         folder=tempfile.TemporaryDirectory()
         self.addCleanup(folder.cleanup)
         home=Path(folder.name)
@@ -37,17 +35,6 @@ class Research(unittest.TestCase):
         build_index(csv,home)
         self.site={'site':'Aşıklı Höyük'}
 
-    def test_board_includes_only_pending_worker_drafts_for_this_site(self):
-        with atlas.open_queue(self.w.db) as db:
-            for site in ('Giza','Caral'):
-                sid=r.add(db,site,'https://example.org/study','Study','A public observation.')
-                for status,origin in [('pending','worker'),('approved','worker'),('rejected','worker'),('pending','catalogue')]:
-                    db.execute('insert into claims(source_id,origin,status,claim,quote) values(?,?,?,?,?)',
-                               (sid,origin,status,site+' '+status,'A public observation.'))
-        report=self.w.site_claims('Caral')
-        self.assertEqual([x['claim'] for x in report['flagged']],['Caral pending'])
-        self.assertEqual(report['findings'],[])
-
     def test_radius(self):
         area=self.w.area(38.349,34.23,25)
         self.assertIn('Aşıklı Höyük',[s['site'] for s in area['sites']])
@@ -57,20 +44,9 @@ class Research(unittest.TestCase):
         for args in [(95,10,25),(0,0,-7),(0,0,50000),(None,2,25)]:
             with self.assertRaises(ValueError):self.w.area(*args)
 
-    def test_separate_leads(self):
-        lead=self.w.area(38.349,34.23,25)['leads'][0]
-        record=self.w.resolve({'lead':lead['lead']})
-        self.assertEqual(record['site'],'West')
-        with self.w.connection(record) as db:
-            r.known_site(db,'West')
-            self.assertEqual(db.execute('select count(*) from sites').fetchone()[0],1)
-        with atlas.database(self.w.db) as db:
-            with self.assertRaises(ValueError):r.known_site(db,'West')
-
     def test_limits(self):
-        for targets in ([],[self.site]*6,[{'site':'Unknown'}],[{'lead':'../abc'}]):
-            with self.assertRaises(ValueError):self.w.preview(targets,'overview',2)
-        with self.assertRaises(ValueError):self.w.preview([self.site],'overview',10)
+        for targets in ([],[self.site]*6,[{'site':'Unknown'}],[{'lead':'abcdefabcdefabcdefab'}],[{'site':'x','extra':1}]):
+            with self.assertRaises(ValueError):self.w.preview(targets)
 
     def wait(self):
         for _ in range(250):
@@ -79,67 +55,92 @@ class Research(unittest.TestCase):
             time.sleep(.025)
         self.fail('Job did not finish')
 
+    def fake(self,calls,block=None):
+        def run(name,*,send=False,**kw):
+            calls.append((name,send))
+            if block:block()
+            if not send:return dict(site=name,wikipedia=None,sources=['https://example.org/'+name],planned_calls=3)
+            return dict(site=name,claims_added=2,sources=['https://example.org/'+name],seconds=1.5,cost=0.02,
+                        path='/x/'+name+'.json',report='/x/r.json')
+        return run
+
     @patch.object(r,'api_key',return_value='dummy')
-    @patch.object(r,'request')
-    def test_progress_followup_cache_and_no_publication(self,request,key):
-        def fake(url,body=None,key=None):
-            if 'openalex' in url:
-                return {'results':[paper('house'),paper('pottery')]}
-            if '/chat/' in url:
-                evidence=json.loads(body['messages'][1]['content'])
-                if 'house' in evidence['passage']:return completion([])
-                return completion([dict(observation('pottery'),claim='Pottery found at Aşıklı Höyük.')])
-            return answers(1)
-        request.side_effect=fake
-        for attempt in range(2):
-            self.w.preview([self.site],'overview',2)
-            result=self.wait()
-            self.assertEqual(result['phase'],'ready',result)
-            self.assertEqual(request.call_count,1 if not attempt else calls)
-            with self.assertRaises(ValueError): self.w.start('other')
-            self.w.start(result['id'])
-            with self.assertRaises(ValueError): self.w.start(result['id'])
-            result=self.wait()
-            self.assertEqual(result['phase'],'done')
-            self.assertEqual(result['items'][0]['findings'][0]['claim'],'Pottery found at Aşıklı Höyük.')
-            self.assertNotIn('grounding',str(result))
-            if attempt:self.assertEqual(request.call_count,calls)
-            calls=request.call_count
-        with atlas.database(self.w.db) as db:
-            self.assertEqual(atlas.library_page(db,self.site['site'],'Research')['total'],0)
+    def test_start_runs_explore_per_site(self,key):
+        calls=[]
+        sites=['Aşıklı Höyük','Caral']
+        with atlas.open_queue(self.w.db) as db:
+            db.execute("insert or ignore into sites(name,country,lat,lon,source) values('Caral','Peru',-10.9,-77.5,'')")
+        with patch.object(explore,'explore_site',side_effect=self.fake(calls)):
+            plan=self.w.preview([{'site':n} for n in sites])
+            plan=self.wait()
+            self.assertEqual(plan['phase'],'ready',plan)
+            self.assertEqual(sorted(calls),sorted((n,False) for n in sites))
+            self.assertEqual(plan['items'][0]['sources'],[dict(url='https://example.org/'+sites[0])])
+            self.assertEqual(plan['items'][0]['planned_calls'],3)
+            calls.clear()
+            with self.assertRaises(ValueError):self.w.start('other')
+            self.w.start(plan['id'])
+            with self.assertRaises(ValueError):self.w.start(plan['id'])
+            done=self.wait()
+        self.assertEqual(done['phase'],'done')
+        self.assertEqual(sorted(calls),sorted((n,True) for n in sites))
+        for item in done['items']:
+            self.assertEqual((item['claims'],item['seconds'],item['cost']),(2,1.5,0.02))
+            self.assertEqual(item['path'],'/x/'+item['site']+'.json')
+            self.assertFalse(item.get('failed'))
         self.assertEqual(w.Workspace(self.w.db,self.w.home).state()['phase'],'done')
 
-    @patch.object(r,'api_key',return_value='dummy')
-    @patch.object(r,'request')
-    def test_only_previewed_sources(self,api,key):
-        def fake(url,body=None,key=None):
-            if 'openalex' in url:
-                return {'results':[paper('house'),paper('pottery'),paper('dated')]}
-            if '/chat/' in url:return completion([])
-            return answers(0)
-        api.side_effect=fake
-        self.w.preview([self.site],'overview',2)
-        plan=self.wait()
-        self.w.start(plan['id'])
-        report=self.wait()
-        self.assertEqual(report['items'][0]['sources'],plan['items'][0]['sources'])
-        self.assertFalse(report['items'][0].get('failed'))
+    @patch.object(r,'api_key',side_effect=ValueError('Set VENICE_API_KEY'))
+    def test_start_needs_provider_keys_and_preview_spends_nothing(self,key):
+        calls=[]
+        with patch.object(explore,'explore_site',side_effect=self.fake(calls)):
+            self.w.preview([self.site])
+            plan=self.wait()
+            self.assertEqual(calls,[(self.site['site'],False)])
+            with self.assertRaises(ValueError):self.w.start(plan['id'])
+        self.assertEqual(calls,[(self.site['site'],False)])
+        self.assertEqual(self.w.state()['phase'],'ready')
 
-    @patch.object(r,'request')
-    def test_cancel_during_search(self,api):
-        release=threading.Event()
-        entered=threading.Event()
-        def block(*args):
+    def test_failed_site_is_reported_not_raised(self):
+        def boom(name,**kw):raise ValueError('no Wikipedia article found for '+repr(name))
+        with patch.object(explore,'explore_site',side_effect=boom):
+            self.w.preview([self.site])
+            data=self.wait()
+        self.assertEqual(data['phase'],'empty')
+        self.assertTrue(data['items'][0]['failed'])
+        self.assertIn('no Wikipedia article',data['items'][0]['status'])
+
+    @patch.object(r,'api_key',return_value='dummy')
+    def test_start_marks_sites_whose_preview_failed(self,key):
+        calls=[]
+        ok=self.fake(calls)
+        def run(name,**kw):
+            if name=='Caral':raise ValueError('no Wikipedia article found')
+            return ok(name,**kw)
+        with atlas.open_queue(self.w.db) as db:
+            db.execute("insert or ignore into sites(name,country,lat,lon,source) values('Caral','Peru',-10.9,-77.5,'')")
+        with patch.object(explore,'explore_site',side_effect=run):
+            self.w.preview([self.site,{'site':'Caral'}])
+            plan=self.wait()
+            self.w.start(plan['id'])
+            done=self.wait()
+        caral=next(i for i in done['items'] if i['site']=='Caral')
+        self.assertTrue(caral['failed'])
+        self.assertEqual(caral['status'],'Not researched · preview failed: no Wikipedia article found')
+        self.assertNotIn(('Caral',True),calls)
+
+    def test_cancel_during_preview(self):
+        release,entered,calls=threading.Event(),threading.Event(),[]
+        def block():
             entered.set()
             release.wait(3)
-            return {'results':[paper('tools')]}
-        api.side_effect=block
-        plan=self.w.preview([self.site],'overview',1)
-        self.assertTrue(entered.wait(2))
-        self.w.cancel(plan['id'])
-        release.set()
-        self.assertEqual(self.wait()['phase'],'cancelled')
-        self.assertEqual(api.call_count,1)
+        with patch.object(explore,'explore_site',side_effect=self.fake(calls,block)):
+            plan=self.w.preview([self.site])
+            self.assertTrue(entered.wait(2))
+            self.w.cancel(plan['id'])
+            release.set()
+            self.assertEqual(self.wait()['phase'],'cancelled')
+        self.assertEqual(calls,[(self.site['site'],False)])
 
     def test_browser_permissions(self):
         server=ThreadingHTTPServer(('127.0.0.1',0),Handler)
@@ -147,21 +148,15 @@ class Research(unittest.TestCase):
         self.addCleanup(server.shutdown)
         threading.Thread(target=server.serve_forever,daemon=True).start()
         port=server.server_port
-        def post(origin,marker=True):
+        def post(origin,marker=True,action='status'):
             conn=HTTPConnection('127.0.0.1',port,timeout=3)
             self.addCleanup(conn.close)
             headers={'Content-Type':'application/json','Origin':origin}
             if marker:headers['X-Paleoscope']='research'
-            conn.request('POST','/api/research',json.dumps({'action':'status'}),headers)
+            conn.request('POST','/api/research',json.dumps({'action':action}),headers)
             return conn.getresponse().status
         origin=f'http://127.0.0.1:{port}'
         self.assertEqual(post('https://unrelated.example'),403)
         self.assertEqual(post(origin,False),403)
         self.assertEqual(post(origin),200)
-
-
-def paper(topic):
-    words=('Aşıklı Höyük archaeological excavations in Turkey found '+topic+' in the early Neolithic settlement in layer one.').split()
-    index={}
-    for i,word in enumerate(words):index.setdefault(word,[]).append(i)
-    return dict(title='Aşıklı Höyük '+topic,doi='https://doi.org/10.000/'+topic,abstract_inverted_index=index)
+        self.assertEqual(post(origin,action='site-claims'),400)  # review tiers are gone

@@ -12,6 +12,7 @@ It adds:
 import argparse
 import hashlib
 import json
+import logging
 import re
 import time
 from dataclasses import asdict
@@ -23,6 +24,8 @@ from . import atlas
 from . import curiosity as c2
 from . import flagship
 from . import research as r
+
+log = logging.getLogger(__name__)
 
 ROOT = Path(__file__).resolve().parent.parent
 HOME = ROOT / "local/ai/curiosity_v3"
@@ -131,7 +134,11 @@ def to_flagship_claim(claim, docs, site):
     young = claim.get("young", -1)
     old = claim.get("old", -1)
     if kind == "phase":
-        if not (isinstance(young, int) and isinstance(old, int) and 0 <= young <= old):
+        # Keep the model's values, only ordered: calendar years are converted exactly once, where claims enter
+        # the dataset (explore.to_dataset, dataset.migrate), so this projection can run more than once.
+        if isinstance(young, int) and isinstance(old, int) and young >= 0 and old >= 0:
+            young, old = sorted((young, old))
+        else:
             kind, young, old = "observation", -1, -1
     else:
         young, old = -1, -1
@@ -310,30 +317,25 @@ def inspect_images(site, photos, *, send=False, flagship_home=None, model=None, 
     return leads
 
 
+BLOCKED_DOMAINS = atlas.BASE / "data/blocked-domains.txt"
+
+
+def blocked_domains(path=None):
+    """Compile data/blocked-domains.txt (one pattern per line, # comments) into one regex."""
+    path = Path(path or BLOCKED_DOMAINS)
+    try:
+        lines = path.read_text(encoding="utf-8").splitlines()
+    except FileNotFoundError:
+        lines = []
+    patterns = [line.strip() for line in lines if line.strip() and not line.lstrip().startswith("#")]
+    return re.compile("(?:" + "|".join(patterns) + ")", re.I) if patterns else re.compile(r"(?!)")
+
+
 def _normalize_tavily_results(site, results):
     """Turn Tavily hits into bounded, site-anchored, quality-gated leads."""
     from urllib.parse import urlsplit
 
-    low_quality = re.compile(
-        r"(?:youtube\.com|youtu\.be|vimeo\.com|tiktok\.com|facebook\.com|instagram\.com|"
-        r"twitter\.com|x\.com|pinterest\.|reddit\.com|quora\.com|"
-        r"slideshare\.net|scribd\.com|vocal\.media|github\.io|curiosmos\.com|thegalacticmind\.com|"
-        r"ancient-origins\.net|derinkuyuundergroundcity\.com|"
-        r"anunnaki|4biddenknowledge|edgepedia|theoriesofanything|vocal|tvi\.show|"
-        r"storemyr|per-storemyr|axaxayacatl|atlas-anatolia|derinkuyuundergroundcity|"
-        r"derinkuyu\.de|derinkuyuyeraltisehri|uniproyecta|seequent\.com|"
-        r"isbe\.net|s3\.amazonaws\.com/thebarn|tripadvisor|booking\.com|expedia|"
-        r"hotels\.com|viator|getyourguide|tourist|tourism|travelblog|"
-        r"indiatoday\.in|timesofindia|news18|ndtv|hindustantimes|dailymail|"
-        r"mirror\.co\.uk|thesun\.co\.uk|nypost\.com|express\.co\.uk|"
-        r"listverse|ranked|topten|buzzfeed|"
-        r"ancient-code|ancientcode|gaia\.com|beforeitsnews|disclose\.tv|"
-        r"awaken|wakeup|collective-evolution|eraoflight|theeventchronicle|"
-        r"humansarefree|newspunch|veteranstoday|zerohedge|naturalnews|"
-        r"davidicke|bibliotecapleyades|stolenhistory|mudfossil|"
-        r"derinkuyuundergroundcity|undergroundcity\.com)",
-        re.I,
-    )
+    low_quality = blocked_domains()
     sensational = re.compile(
         r"(?:\banunnaki\b|\bsitchin\b|\bnephilim\b|\breptilian|\bparanormal\b|"
         r"\bconspiracy\b|\barea\s*51\b|\bancient\s+aliens?\b|\baliens?\s+(?:built|made|carved)\b|"
@@ -482,14 +484,43 @@ def _normalize_tavily_results(site, results):
     return c2.dedupe_sources([doc for _, doc in ranked])
 
 
+# One Tavily search per research gap, the same for every site. A site or its country can replace a search with
+# its own wording in data/topics.json ("queries"); {site} is the site name.
+QUERY_MAP = {
+    "local_archives": "{site} excavation report",
+    "chronology_reuse": "{site} chronology dating",
+    "drill_core": "{site} construction technique",
+    "tool_marks": "{site} construction technique",
+    "geology_formation": "{site} geology setting",
+    "unexcavated_extent": "{site} archaeological survey",
+    "shafts_ventilation": "{site} archaeological survey",
+    "water_management": "{site} archaeological survey",
+    "underground_passages": "{site} archaeological survey",
+}
+# The other side of the record: criticism and independent or alternative readings.
+EXPLORATORY_QUERIES = (
+    "{site} criticism alternative interpretation independent researcher",
+    "{site} independent researcher alternative theory field observations",
+)
+
+
+# Search finds a site run keeps even when its Wikipedia and paper packet fills every source slot.
+TAVILY_RESERVED = 2
+
+
+def _with_site(template, site):
+    return template.replace("{site}", site)
+
+
 def tavily_discover(site, probes, *, refresh=False, cache_home=None, max_queries=None, terms=None,
-                    exploratory_share=EXPLORATORY_SHARE):
+                    exploratory_share=EXPLORATORY_SHARE, queries=None):
     """Optional Tavily search for obscure pages OpenAlex misses.
 
     Requires TAVILY_API_KEY and an explicit caller flag. Results are cached as
     leads and must still pass the same exact-quote and site validation. A small
     fraction of queries deliberately searches for independent authors so the
     researcher sees outside perspectives, not only institutional summaries.
+    queries, when given, replaces the probe and exploratory queries with these exact strings.
     """
     cache_home = Path(cache_home) if cache_home else HOME
     cache_home.mkdir(parents=True, exist_ok=True)
@@ -512,78 +543,55 @@ def tavily_discover(site, probes, *, refresh=False, cache_home=None, max_queries
     share = max(0.0, min(float(exploratory_share), 1.0))
     exploratory_slots = _exploratory_slots(total_queries, share)
     probe_slots = max(0, total_queries - exploratory_slots)
-    queries = useful[:probe_slots] or probes[: max(0, probe_slots - 1)]
     suffix = " ".join(dict.fromkeys(terms or []))[:120]
     docs = []
-    query_map = {
-        "local_archives": f"{site} underground city thesis pdf",
-        "chronology_reuse": f"{site} construction sequence Byzantine Roman excavation",
-        "drill_core": f"{site} geology borehole drill core survey",
-        "tool_marks": f"{site} stone cutting tool marks quarry archaeology",
-        "geology_formation": f"{site} geomechanical evaluation geology tuff tunnel survey",
-        "shafts_ventilation": f"{site} ventilation shaft well geology survey",
-        "water_management": f"{site} cistern water system archaeology survey",
-        "unexcavated_extent": f"{site} unexcavated extent survey archaeology",
-        "underground_passages": f"{site} underground tunnels passages survey",
-    }
-    local_query = f"{site} yeraltı şehri kazı raporu jeoloji"
-    exploratory_queries = [
-        f"{site} independent researcher alternative theory site survey field notes",
-        f"{site} independent researcher hypothesis field observations site report",
-    ]
+    extra = atlas.research_terms(site)
+    query_map = {name: _with_site(template, site) for name, template in QUERY_MAP.items()}
+    query_map.update({name: _with_site(template, site) for name, template in (extra.get("queries") or {}).items()
+                      if isinstance(template, str)})
     planned = []
-    for probe in queries:
-        planned.append(query_map.get(probe.get("name"), probe.get("query") or f"{site} archaeology"))
+    for probe in useful or probes[: max(0, probe_slots - 1)]:
+        if len(planned) >= probe_slots:
+            break
+        query = query_map.get(probe.get("name"), probe.get("query") or f"{site} archaeology")
+        if query not in planned:
+            planned.append(query)
+    exploratory_queries = [_with_site(template, site) for template in EXPLORATORY_QUERIES]
     for index in range(exploratory_slots):
         planned.append(exploratory_queries[index % len(exploratory_queries)])
+    if queries is not None:
+        planned = list(queries)
+
+    def search(query):
+        """Tavily rows for a query from the cache, else live; a failed search is not cached, so it is retried."""
+        if query in cache and not refresh:
+            return cache[query]
+        body = {"query": query, "search_depth": "basic", "max_results": 5,
+                "include_answer": False, "include_raw_content": False}
+        try:
+            req = Request(
+                "https://api.tavily.com/search",
+                data=json.dumps(body).encode("utf-8"),
+                headers={"Content-Type": "application/json", "Authorization": "Bearer " + key},
+            )
+            with urlopen(req, timeout=30) as response:
+                result = json.load(response)
+        except (HTTPError, OSError, ValueError, TypeError) as exc:
+            log.warning("tavily query failed: %s", type(exc).__name__)
+            return []
+        rows = result.get("results", []) if isinstance(result, dict) else []
+        cache[query] = rows
+        return rows
+
     for query in planned:
         if suffix and suffix not in query:
             query = f"{query} {suffix}"[:220]
-        if query in cache and not refresh:
-            rows = cache[query]
-        else:
-            body = {
-                "query": query,
-                "search_depth": "basic",
-                "max_results": 5,
-                "include_answer": False,
-                "include_raw_content": False,
-            }
-            try:
-                req = Request(
-                    "https://api.tavily.com/search",
-                    data=json.dumps(body).encode("utf-8"),
-                    headers={"Content-Type": "application/json", "Authorization": "Bearer " + key},
-                )
-                with urlopen(req, timeout=30) as response:
-                    result = json.load(response)
-                rows = result.get("results", []) if isinstance(result, dict) else []
-            except (HTTPError, OSError, ValueError, TypeError) as exc:
-                print(f"tavily query failed: {type(exc).__name__}")
-                rows = []
-            cache[query] = rows
-        docs.extend(_normalize_tavily_results(site, rows))
-    catalogue = c2.site_catalogue(site)
-    country = atlas.folded(catalogue.get("country") or "")
-    if not docs and re.search(r"turkiye|turkey|turkei", country):
-        if local_query in cache and not refresh:
-            rows = cache[local_query]
-        else:
-            try:
-                body = {"query": local_query, "search_depth": "basic", "max_results": 5,
-                        "include_answer": False, "include_raw_content": False}
-                req = Request(
-                    "https://api.tavily.com/search",
-                    data=json.dumps(body).encode("utf-8"),
-                    headers={"Content-Type": "application/json", "Authorization": "Bearer " + key},
-                )
-                with urlopen(req, timeout=30) as response:
-                    result = json.load(response)
-                rows = result.get("results", []) if isinstance(result, dict) else []
-            except (HTTPError, OSError, ValueError, TypeError):
-                rows = []
-            cache[local_query] = rows
-        docs.extend(_normalize_tavily_results(site, rows))
+        docs.extend(_normalize_tavily_results(site, search(query)))
+    # Nothing found: try the site's or its country's own fallback searches (data/topics.json), such as a
+    # search in the local language.
+    for template in ([] if docs or queries is not None else extra.get("fallback_queries") or []):
+        if isinstance(template, str):
+            docs.extend(_normalize_tavily_results(site, search(_with_site(template, site))))
     try:
         cache_file.write_text(json.dumps(cache, ensure_ascii=False))
     except OSError:
@@ -863,14 +871,34 @@ def project(site, report, docs, photos):
 
 
 def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_home=None,
-        compare=False, refresh=False, discover=False, tavily=False, vision=False):
-    """Run curiosity v3 and return a JSON-serializable report."""
+        compare=False, refresh=False, discover=False, tavily=False, vision=False, terms=(), event=False):
+    """Run curiosity v3 and return a JSON-serializable report.
+
+    terms are extra discovery terms. For a site they narrow the Tavily probe queries. With event
+    true the subject is a catastrophe: each term becomes its own search ("<site> <term>") on
+    OpenAlex and Tavily, run before extraction, and every extracted claim carries a topic and a stance.
+    """
     budget = (budget or c2.Budget()).validate()
     flagship_home = Path(flagship_home) if flagship_home else FLAGSHIP
     cache_home = Path(cache_home) if cache_home else HOME
     started_at = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     wall_start = time.monotonic()
     input_docs = list(docs or [])
+    queries = [" ".join(f"{site} {term}".split()) for term in dict.fromkeys(terms or ())] if event else None
+    if event:
+        search = {"queries": queries, "max_queries": len(queries)}
+    else:
+        search = {"terms": list(terms)} if terms else {}
+
+    # An event searches every side up front; dry runs never touch the network.
+    if event and discover and send and queries:
+        try:
+            event_state = {}
+            found = c2.discover_sources(site, [], refresh=refresh, cache_home=cache_home, queries=queries,
+                                        state=event_state)
+        except (HTTPError, OSError, ValueError, TypeError):
+            found = []
+        input_docs = c2.dedupe_sources([*input_docs, *found])
 
     # Optional Tavily broadening: live search only with --send and a key.
     tavily_docs = []
@@ -888,7 +916,7 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
                     seed_queue,
                     refresh=refresh,
                     cache_home=cache_home,
-                    max_queries=min(4, max(1, budget.max_sources)),
+                    **{"max_queries": min(4, max(1, budget.max_sources)), **search},
                 )
                 # Keep the curated packet first and cap discovery leads so they
                 # extend the corpus instead of replacing its scholarly sources.
@@ -899,7 +927,9 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
                     if key in core_urls or key in {d.get("url", "").rstrip("/").casefold() for d in extras}:
                         continue
                     extras.append(doc)
-                cap = max(0, min(4, max(0, budget.max_sources - len(seed_docs))))
+                # An event's searches are its other sides, so they keep their slots however large the packet;
+                # a site keeps at least two, so a full packet never throws away the searches it paid for.
+                cap = 4 if event else max(TAVILY_RESERVED, min(4, budget.max_sources - len(seed_docs)))
                 tavily_docs = c2.select_discovery_mix(extras, cap)
             except (HTTPError, OSError, ValueError, TypeError) as exc:
                 tavily_error = type(exc).__name__
@@ -917,6 +947,7 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
             compare=compare,
             refresh=refresh,
             discover=discover,
+            **({"event": True} if event else {}),
         )
         source_docs = _source_documents(site, report, [*input_docs, *tavily_docs], flagship_home, cache_home)
         photos = collect_photos(site, source_docs, flagship_home)
@@ -951,6 +982,8 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
     }
     report["usage"]["wallSeconds"] = wall_seconds
     report["usage"]["tokens"] = tokens
+    if event:
+        report["discoveryQueries"] = queries
     if tavily:
         report["tavily"] = {
             "requested": True,

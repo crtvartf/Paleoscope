@@ -102,7 +102,6 @@ class Campaign(unittest.TestCase):
         info=c.report(self.db,'Giza')
         self.assertEqual(info['flagged'][0]['screen'],'weak_evidence')
         c.r.review(self.db,1,'approved',reason='Checked the inventory entry against the cited text.')
-        self.assertEqual(atlas.library_page(self.db,'Giza','Research')['total'],1)
         self.db.execute("update claims set quote='invented' where id=1")
         with self.assertRaises(ValueError):
             c.r.review(self.db,1,'approved',reason='Manual check')

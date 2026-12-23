@@ -103,25 +103,27 @@ def check(page):
     page.click('#display summary')
     page.check('#relief')
     # A point on Dogger Bank is now submerged but shallower than 120 m.
-    def pixel():
-        return page.evaluate("""async()=>{
+    # The relief and shelf tiles load asynchronously, so wait for the drawn state, never a fixed delay.
+    dogger="""async()=>{
           const region=await import('./region.js?v=2')
           const canvas=document.querySelector('#region')
           const [x,y]=region.project(54.7,2.4)
           return [...canvas.getContext('2d').getImageData(x,y,1,1).data].slice(0,3)
-        }""")
-    page.wait_for_timeout(300)
-    red,green,blue=pixel()
-    assert red < blue < green < 110, pixel()
+        }"""
+    def pixel():
+        return page.evaluate(dogger)
+    def wait_for_pixel(test):
+        try:
+            wait_until(page,f"async()=>{{const [red,green,blue]=await ({dogger})();return {test}}}",timeout=10000)
+        except AssertionError:
+            raise AssertionError((test,pixel()))
+    wait_for_pixel('red<blue&&blue<green&&green<110')
     page.uncheck('#coasts')
-    page.wait_for_timeout(450)
-    assert pixel()[1]<80, pixel()
+    wait_for_pixel('green<80')
     assert page.input_value('#sea')=='24000'
     page.check('#coasts')
     page.click('#reset')
-    page.wait_for_timeout(300)
-    red,green,blue=pixel()
-    assert red<green<blue and green<80, pixel()
+    wait_for_pixel('red<green&&green<blue&&green<80')
     page.evaluate("document.getElementById('back').click()")
     page.locator('#sea').fill('21000')
     page.evaluate("async name=>(await import('./region.js?v=2')).select(name)",'Sweden')

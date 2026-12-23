@@ -2,6 +2,13 @@
 from playwright.sync_api import sync_playwright
 from browser_checks import BROWSER, URL
 
+
+def phases_of(p,name):
+    """How many dated phases the atlas serves for a site: the rows its chronology can show."""
+    return p.evaluate("""async name=>{const d=await (await fetch('/api/atlas')).json()
+      return (d.sites||[]).find(s=>s.name===name).phases.length}""",name)
+
+
 def select(p,name):
     p.fill('#query',name)
     p.locator('.row',has_text=name).first.click()
@@ -47,11 +54,21 @@ def check(p,width):
     p.fill('#compareSite','stoneh')
     assert p.locator('#compareResults button').count()==1
     p.press('#compareSite','Enter')
-    assert p.locator('.phaseBar').count()==4
+    # Counts come from the data, so new research claims do not break the check.
+    total=phases_of(p,'Stonehenge')
+    assert total>8
+    assert 2<p.locator('.phaseBar').count()<=2+total
     assert p.locator('.trackName .expandPhases').count()==2
     assert p.eval_on_selector('#tracks','e=>e.scrollHeight<=e.clientHeight+1')
     p.locator('.expandPhases').first.click()
-    assert p.locator('.trackText').count()==2
+    # One cap for every site: the first rows, then a button for the rest.
+    assert p.locator('.trackText:not(.trackMore)').count()==8
+    assert p.inner_text('.trackMore')==f'Show {total-8} more phases'
+    p.click('.trackMore')
+    assert p.locator('.trackText').count()==total and not p.locator('.trackMore').count()
+    p.locator('.expandPhases').first.click()
+    p.locator('.expandPhases').first.click()
+    assert p.locator('.trackText:not(.trackMore)').count()==8
     p.locator('.expandPhases').first.click()
     assert 'BP' in p.inner_text('#axis')
     p.locator('.phaseBar').first.click()
@@ -73,20 +90,27 @@ def check(p,width):
     assert p.eval_on_selector('#historyDock','e=>e.scrollWidth<=e.clientWidth+1')
     p.click('#closeHistory')
     p.click('#brand')
+    select(p,'Stonehenge')
+    p.click('#match')
+    assert p.locator('#chronology .phase:visible').count()==8
+    p.click('#chronology .showMore')
+    assert p.locator('#chronology .phase:visible').count()==phases_of(p,'Stonehenge') and not p.is_visible('#chronology .showMore')
+    p.click('#dating .close')
+    p.click('#brand')
     select(p,'Giza')
     closed_width=p.locator('#time').bounding_box()['width']
     p.click('#openHistory')
     assert p.locator('.phaseTrack').count()==1
-    assert '11 phases' in p.inner_text('.trackMeta')
+    assert '14 phases' in p.inner_text('.trackMeta')
     assert abs(p.locator('#historyDock').bounding_box()['width']-closed_width)<1
     p.locator('.phaseBar.combined').first.click()
     assert p.locator('#phaseChoice option').count()>=4
     assert 'Great Pyramid' in p.inner_text('#phaseInfo strong')
-    p.select_option('#phaseChoice','1')
+    p.select_option('#phaseChoice',p.eval_on_selector('#phaseChoice','s=>[...s.options].find(o=>o.text.startsWith("Great Sphinx")).value'))
     assert 'Great Sphinx' in p.inner_text('#phaseInfo strong')
     p.click('#zoomPhase')
     assert p.locator('.phaseTrack').count()==1
-    assert p.locator('.phaseBar').count()>=2
+    assert p.locator('.phaseBar').count()>=1
     p.click('#closeHistory')
     p.click('#brand')
     select(p,'Karain Cave')

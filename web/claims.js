@@ -1,4 +1,4 @@
-import {library,published} from './catalogue.js'
+import {library} from './catalogue.js'
 import {siteMoments} from './moments.js'
 import {phases} from './dates.js'
 import {names} from './glyphs.js'
@@ -17,7 +17,7 @@ export function catalogueClaims(site){
   }
   for(const s of [site,...site.places||[]]){
     for(const e of s.evidence){
-      if(e.research)continue
+      if(e.claim)continue
       const monument=s!==site&&e.note===s.summary
       for(const symbol of e.keys){
         if(monument&&symbol===s.tags[0])continue
@@ -32,70 +32,44 @@ export function catalogueClaims(site){
     }
   }
   for(const p of phases(site)){
-    if(p.research||p.basis==='Catalogue estimate'||p.basis==='Personal site')continue
+    if(p.claim||p.basis==='Catalogue estimate'||p.basis==='Personal site')continue
     const category=({personal:'Personal hypothesis',hypothesis:'Hypothesis',reuse:'Later use'})[p.status]||'Chronology'
     if(p.evidence)entries.push({name:p.subject,label:category+' · '+p.subject,text:p.evidence,url:p.source||'',symbol:'clock'})
     if(p.counter)entries.push({name:p.subject,label:'Counterpoint · '+p.subject,text:p.counter,url:p.response||'',symbol:'clock'})
   }
-  if(!published)for(const item of site.research||[]){
-    if(!item.note||!item.url)continue
-    const symbol=Object.hasOwn(names,item.glyph)?item.glyph:'claim'
-    const source=item.sourceClass==='independent'?'Independent voice':'Curated source'
-    entries.push({name:names[symbol]||'Research claim',label:'Unreviewed research · '+source,
-      text:item.note,url:item.url,symbol,research:true})
+  for(const item of site.research||[]){
+    const url=item.source?.url
+    if(!item.note||!url)continue
+    const symbol=(item.glyphs||[]).find(k=>Object.hasOwn(names,k))||'claim'
+    const label=(item.source.class==='independent'?'Independent voice':'Curated source')+(item.local?' · My research':'')
+    const name=names[symbol]||'Research claim'
+    // The quote lets a reader check the claim against its source in the Sources dialog.
+    const refs=item.quote?{refs:[{id:item.id,title:item.source.title,credit:item.source.credit,url,quote:item.quote}]}:{}
+    entries.push({name:item.place&&item.place!==site.name?name+' · '+item.place:name,label,
+      text:item.note,url,symbol,claimId:item.id,local:!!item.local,...refs})
   }
   return entries
 }
 
-export const advice={
-  wrong_or_uncertain_site:'Check location',weak_evidence:'Check evidence',unsupported:'Check wording',
-  conflict:'Check for contradiction',unchecked:'Awaiting check',check_sequence:'Check dating context',
-  missing_quote:'Missing quotation',untestable:'Missing test'
-}
-
-// Private drafts are requested only for the open catalogue site on loopback.
-export async function researchClaims(site,signal){
-  if(site.local||published)return
-  const response=await fetch('/api/research',{method:'POST',signal,
-    headers:{'Content-Type':'application/json','X-Paleoscope':'research'},
-    body:JSON.stringify({action:'site-claims',site:site.name})})
-  if(!response.ok)throw Error('Drafts unavailable')
-  const {report}=await response.json()
-  const items=[...report.findings,...report.flagged].map(f=>{
-    const refs=f.citations
-    const type={interpretation:'Source interpretation',hypothesis:'Hypothesis',observation:'Observation'}[f.category]
-    const topic=f.topics.find(t=>t!=='Other')
-    const symbol=f.glyphHints.find(k=>Object.hasOwn(names,k))||'claim'
-    const title=topic||names[symbol]||type
-    const label=(f.screen?advice[f.screen]:'Draft')+' · '+type
-    return {name:title,label,text:f.claim,symbol,url:refs[0].url,refs,test:f.test,
-      topics:f.topics,grouping:f.screen?'review':'draft',screen:f.screen}
-  })
-  return {items,pairs:report.comparisons||[]}
-}
-
-// Each response is scoped to the current site and excludes pending research.
+// Each response is scoped to the current site.
 export async function publishedClaims(site,signal,append){
   if(site.local)return
-  for(const kind of ['Research','Videos']){
-    let page=1
-    while(!signal.aborted){
-      const params=new URLSearchParams({site:site.name,kind,page})
-      const response=await library(params,{signal})
-      if(!response.ok)throw Error('Library unavailable')
-      const data=await response.json()
-      if(signal.aborted)return
-      const entries=[]
-      for(const row of data.items){
-        if(kind==='Research')entries.push({symbol:'claim',label:'Reviewed · '+row.credit,text:row.label,url:row.url})
-        else for(const [t,text] of row.moments||[]){
-          entries.push({symbol:'video',label:'Video · '+row.label,text,url:row.url+'&t='+t+'s'})
-        }
+  let page=1
+  while(!signal.aborted){
+    const params=new URLSearchParams({site:site.name,kind:'Videos',page})
+    const response=await library(params,{signal})
+    if(!response.ok)throw Error('Library unavailable')
+    const data=await response.json()
+    if(signal.aborted)return
+    const entries=[]
+    for(const row of data.items){
+      for(const [t,text] of row.moments||[]){
+        entries.push({symbol:'video',label:'Video · '+row.label,text,url:row.url+'&t='+t+'s'})
       }
-      if(entries.length)append(entries)
-      if(!data.items.length||page*data.size>=data.total)break
-      page++
     }
+    if(entries.length)append(entries)
+    if(!data.items.length||page*data.size>=data.total)break
+    page++
   }
 }
 
