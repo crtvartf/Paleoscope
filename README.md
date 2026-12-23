@@ -10,10 +10,11 @@ Paleoscope is an open atlas of ancient sites and the catastrophes that shaped th
 
 Counted by hand when this was written:
 
-- **207 sites.** 200 catalogue rows in `data/sites.psv` and 7 research-only sites in `data/research/`.
-- **2,555 research claims** on 200 sites in `data/research/`. Each claim cites a source URL. Claims written by the researcher also carry a short verbatim quote from that source.
+- **209 sites.** 200 catalogue rows in `data/sites.psv` and 9 research-only sites in `data/research/`.
+- **2,597 research claims** on 202 sites in `data/research/`. Each claim cites a source URL. Claims written by the researcher also carry a short verbatim quote from that source.
+- **1,687 photographs** from Wikimedia Commons on 193 sites, each with its author and licence.
 - **977 radiocarbon measurements** from p3k14c, linked to 30 sites.
-- **4 catastrophes** on the timeline in `data/events.json`: meltwater pulse 1A, the Younger Dryas onset, the Storegga tsunami and the Mount Mazama eruption, with 38 cited claims on their dates, extent, effects and debated causes.
+- **6 catastrophes** on the timeline in `data/events.json`: meltwater pulse 1A, the Younger Dryas onset, meltwater pulse 1B, the Storegga tsunami, the Mount Mazama eruption and the proposed Burckle impact, with 60 cited claims on their dates, extent, effects and debated causes.
 
 The app does not rank or approve claims. It shows each claim with its source and keeps dissenting claims. Read the source before you rely on a claim. The static website built from this repository and a fresh checkout show the same data. The formats are described in [Data files](docs/data.md).
 

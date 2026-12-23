@@ -20,9 +20,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "hole"
-      ],
+      "glyphs": [],
       "id": "stonehenge-06883118",
       "kind": "observation",
       "note": "John Aubrey recorded the pits now bearing his name, the Aubrey holes, in his 1666 plan of the monument.",
@@ -40,9 +38,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "core"
-      ],
+      "glyphs": [],
       "id": "stonehenge-0744424d",
       "kind": "observation",
       "note": "Automated mineralogy measured 7.2 to 9.2 area percent porosity as a moderately connected intergranular network in the sarsen.",
@@ -100,9 +96,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "core"
-      ],
+      "glyphs": [],
       "id": "stonehenge-113af15e",
       "kind": "interpretation",
       "note": "A 1958 core sample, recently returned, was destructively analysed in 2020 and matched West Woods sarsens for 50 of 52 megaliths, identifying the probable stone source 25 km north.",
@@ -276,9 +270,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "core"
-      ],
+      "glyphs": [],
       "id": "stonehenge-1cf61565",
       "kind": "interpretation",
       "note": "The chemistry of Stone 58 has been identified as representative of 50 of the 52 remaining sarsens at the monument.",
@@ -392,9 +384,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "hole"
-      ],
+      "glyphs": [],
       "id": "stonehenge-24357a33",
       "kind": "observation",
       "note": "William Hawley located the concentric circular holes outside the Sarsen Circle called the Y and Z Holes during the 1920 restoration.",
@@ -590,9 +580,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "core"
-      ],
+      "glyphs": [],
       "id": "stonehenge-37263eeb",
       "kind": "observation",
       "note": "Cathodoluminescence revealed an initial non-luminescing quartz zone followed by about 16 separate cement growth zones.",
@@ -998,9 +986,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "hole"
-      ],
+      "glyphs": [],
       "id": "stonehenge-6a9dc039",
       "kind": "observation",
       "note": "Two concentric arrays of stone sockets, the Q and R Holes, were dug in the centre; only partly known and sometimes described as crescents, possibly a double ring, holding up to 80 stones of which 43 are traceable.",
@@ -1487,9 +1473,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "core"
-      ],
+      "glyphs": [],
       "id": "stonehenge-97286a2c",
       "kind": "interpretation",
       "note": "Neodymium isotope analyses are read as indicating host sediments derived from eroded Mesozoic rocks incorporating older Mesoproterozoic material.",
@@ -1547,9 +1531,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "hole"
-      ],
+      "glyphs": [],
       "id": "stonehenge-9d77ab32",
       "kind": "phase",
       "note": "The Y and Z Holes are the last known construction at the site, built around 1600 BC.",
@@ -1585,9 +1567,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "core"
-      ],
+      "glyphs": [],
       "id": "stonehenge-9ff0eb2c",
       "kind": "observation",
       "note": "Petrography of the Stone 58 cores records a texturally mature groundwater silcrete with syntaxial quartz overgrowth cement.",
@@ -1605,9 +1585,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "hole"
-      ],
+      "glyphs": [],
       "id": "stonehenge-a06666e2",
       "kind": "observation",
       "note": "Circle of 56 pits about 3.3 ft (1 m) across, the Aubrey holes, within the enclosure's outer edge; pits plus bank and ditch called the Palisade or Gate Ditch.",
@@ -1625,9 +1603,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "core"
-      ],
+      "glyphs": [],
       "id": "stonehenge-a06d566a",
       "kind": "observation",
       "note": "Two cores were drilled from the stone during conservation work in 1958.",
@@ -2241,9 +2217,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "core"
-      ],
+      "glyphs": [],
       "id": "stonehenge-e137850e",
       "kind": "observation",
       "note": "Two 1958 drill cores from Stone 58 show the sarsen is a pure quartz silcrete with 99.7 wt. % SiO2.",
@@ -2493,9 +2467,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "hole"
-      ],
+      "glyphs": [],
       "id": "stonehenge-fe6c865d",
       "kind": "observation",
       "note": "Early third-millennium postholes about 16 in (0.4 m) across, smaller and much less regularly spaced than Aubrey holes, suggest a timber structure; posts also at the northeast entrance and a parallel alignment inward from the southern entrance.",
@@ -2562,6 +2534,136 @@
       "place": "Stonehenge",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Stonehenge_cloudy_sunset.jpg/500px-Stonehenge_cloudy_sunset.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Stonehenge_cloudy_sunset.jpg"
+    },
+    {
+      "author": "garethwiscombe",
+      "credit": "garethwiscombe · CC BY 2.0",
+      "kind": "Images",
+      "label": "Stonehenge · Stonehenge2007 07",
+      "license": "CC BY 2.0",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/500px-Stonehenge2007_07_30.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge2007_07_30.jpg"
+    },
+    {
+      "author": "Lucas de Heere",
+      "credit": "Lucas de Heere · Public domain",
+      "kind": "Images",
+      "label": "Stonehenge · Watercolour of Stonehenge by Lucas de Heere , 1574",
+      "license": "Public domain",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Stonehenge_Lucas_de_Heere.jpg/500px-Stonehenge_Lucas_de_Heere.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge_Lucas_de_Heere.jpg"
+    },
+    {
+      "author": "Drawn by Adamsan",
+      "credit": "Drawn by Adamsan · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Stonehenge · Plan of Stonehenge in 2004. After Cleal et al. and Pitts. Italicised numbers in the text refer to the labels on this plan. Trilithon lintels omitted f",
+      "license": "CC BY-SA 3.0",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Stonehenge_plan.jpg/500px-Stonehenge_plan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge_plan.jpg"
+    },
+    {
+      "author": "Drawing by Adamsan",
+      "credit": "Drawing by Adamsan · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Stonehenge · Stonehenge 1. After Cleal et al.",
+      "license": "CC BY-SA 3.0",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Stonehenge_phase_one.jpg/500px-Stonehenge_phase_one.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge_phase_one.jpg"
+    },
+    {
+      "author": "Anthony Johnson",
+      "credit": "Anthony Johnson · CC BY 3.0",
+      "kind": "Images",
+      "label": "Stonehenge · Plan of the central stone structure today; after Johnson 2008",
+      "license": "CC BY 3.0",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Stone_Plan.jpg/500px-Stone_Plan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stone_Plan.jpg"
+    },
+    {
+      "author": "Blaeu, J",
+      "credit": "Blaeu, J · Public domain",
+      "kind": "Images",
+      "label": "Stonehenge · 17th-century depiction of Stonehenge from the Atlas van Loon",
+      "license": "Public domain",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Stonehenge_-_Wiltonia_sive_Comitatus_Wiltoniensis%3B_Anglice_Wilshire_%28Atlas_van_Loon%29.jpg/500px-Stonehenge_-_Wiltonia_sive_Comitatus_Wiltoniensis%3B_Anglice_Wilshire_%28Atlas_van_Loon%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge_-_Wiltonia_sive_Comitatus_Wiltoniensis%3B_Anglice_Wilshire_%28Atlas_van_Loon%29.jpg"
+    },
+    {
+      "author": "Richard Gough (1735 – 1809)",
+      "credit": "Richard Gough (1735 – 1809) · Public domain",
+      "kind": "Images",
+      "label": "Stonehenge · As shown in Camden's Britannia , edition of 1789",
+      "license": "Public domain",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Stonehenge%2C_from_Gough%E2%80%99s_edition_of_Britannia%2C_1789.jpg/500px-Stonehenge%2C_from_Gough%E2%80%99s_edition_of_Britannia%2C_1789.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge%2C_from_Gough%E2%80%99s_edition_of_Britannia%2C_1789.jpg"
+    },
+    {
+      "author": "John Constable",
+      "credit": "John Constable · Public domain",
+      "kind": "Images",
+      "label": "Stonehenge · Stonehenge , by John Constable , 1835",
+      "license": "Public domain",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Constable_-_Stonehenge%2C_1629-1888%2C_2006AK8142.jpg/500px-Constable_-_Stonehenge%2C_1629-1888%2C_2006AK8142.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Constable_-_Stonehenge%2C_1629-1888%2C_2006AK8142.jpg"
+    },
+    {
+      "author": "Edwin J. Acott",
+      "credit": "Edwin J. Acott · Public domain",
+      "kind": "Images",
+      "label": "Stonehenge · An early photograph of Stonehenge taken July 1877",
+      "license": "Public domain",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Stonehenge_1877.JPG/500px-Stonehenge_1877.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge_1877.JPG"
+    },
+    {
+      "author": "Mavratti",
+      "credit": "Mavratti · Public domain",
+      "kind": "Images",
+      "label": "Stonehenge · The monument from a similar angle in 2008 showing the extent of reconstruction",
+      "license": "Public domain",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Stonehenge_on_27.01.08.jpg/500px-Stonehenge_on_27.01.08.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge_on_27.01.08.jpg"
+    },
+    {
+      "author": "Richmond times-dispatch",
+      "credit": "Richmond times-dispatch · Public domain",
+      "kind": "Images",
+      "label": "Stonehenge · A contemporary newspaper depiction of the 1920 restoration",
+      "license": "Public domain",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Stone_Henge_1920_restoration_-_newspaperphoto.jpg/500px-Stone_Henge_1920_restoration_-_newspaperphoto.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stone_Henge_1920_restoration_-_newspaperphoto.jpg"
+    },
+    {
+      "author": "Royal Air Force",
+      "credit": "Royal Air Force · Public domain",
+      "kind": "Images",
+      "label": "Stonehenge · 1928 image of Stonehenge with the remains of the aerodrome site in the background",
+      "license": "Public domain",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Stonehenge_and_Aerodrome_1928.jpg/500px-Stonehenge_and_Aerodrome_1928.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge_and_Aerodrome_1928.jpg"
+    },
+    {
+      "author": "Salix alba",
+      "credit": "Salix alba · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Stonehenge · Dancing inside the stones, 1984 Stonehenge Free Festival",
+      "license": "CC BY-SA 3.0",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Stonehenge84.jpg/500px-Stonehenge84.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge84.jpg"
     }
   ],
   "site": "Stonehenge"

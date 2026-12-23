@@ -1,0 +1,158 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ishibutai-kofun-1ac9a45f",
+      "kind": "observation",
+      "note": "The entrance path is unusually long, at 38 m.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The Ishibutai has a particularly long entrance path, which measures 38 m (125 ft) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ishibutai Kofun",
+        "url": "https://en.wikipedia.org/wiki/Ishibutai_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "ishibutai-kofun-493cbbe2",
+      "kind": "observation",
+      "note": "A shallow drainage channel 11.5 m long and 2.55 m wide runs the length of the entrance path.",
+      "old": -1,
+      "part": "water management, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A shallow drainage channel 11.5 m (38 ft) long and 2.55 m (8 ft) wide runs the length of the entrance path.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ishibutai Kofun",
+        "url": "https://en.wikipedia.org/wiki/Ishibutai_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ishibutai-kofun-4e8fab90",
+      "kind": "observation",
+      "note": "Stone shards southeast of the tomb are the remains of a tuff sarcophagus.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Stone shards to the southeast of the tomb are the remains of a tuff sarcophagus .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ishibutai Kofun",
+        "url": "https://en.wikipedia.org/wiki/Ishibutai_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "ishibutai-kofun-6fd667f7",
+      "kind": "observation",
+      "note": "Drains were built to carry water collecting on the north side of the tomb south into the shallow drainage channel in the entrance.",
+      "old": -1,
+      "part": "water management",
+      "place": "Ishibutai Kofun",
+      "quote": "These were constructed to drain water collects on the north side of the tomb to feed south into the shallow drainage channel in the kofun entry.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ishibutai Kofun",
+        "url": "https://en.wikipedia.org/wiki/Ishibutai_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ishibutai-kofun-aaede19b",
+      "kind": "observation",
+      "note": "The tomb's entrance passage was originally covered like the tomb itself, but its stone ceiling no longer exists.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "This entrance was originally covered like the tomb, but its stone ceiling no longer exists.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ishibutai Kofun",
+        "url": "https://en.wikipedia.org/wiki/Ishibutai_Kofun"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "663highland",
+      "credit": "663highland · CC BY 2.5",
+      "kind": "Images",
+      "label": "Ishibutai Kofun · Ishibutai-kofun Asuka Nara pref05n",
+      "license": "CC BY 2.5",
+      "place": "Ishibutai Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ishibutai-kofun_Asuka_Nara_pref05n4592.jpg/500px-Ishibutai-kofun_Asuka_Nara_pref05n4592.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ishibutai-kofun_Asuka_Nara_pref05n4592.jpg"
+    },
+    {
+      "author": "663highland",
+      "credit": "663highland · CC BY 2.5",
+      "kind": "Images",
+      "label": "Ishibutai Kofun · Stone entrance of the Ishibutai Kofun",
+      "license": "CC BY 2.5",
+      "place": "Ishibutai Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Ishibutai-kofun_Asuka_Nara_pref06n4592.jpg/500px-Ishibutai-kofun_Asuka_Nara_pref06n4592.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ishibutai-kofun_Asuka_Nara_pref06n4592.jpg"
+    },
+    {
+      "author": "Kumamushi",
+      "credit": "Kumamushi · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ishibutai Kofun · Ishibutai illuminated",
+      "license": "CC BY-SA 3.0",
+      "place": "Ishibutai Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Ishibutai_illuminated.jpg/500px-Ishibutai_illuminated.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ishibutai_illuminated.jpg"
+    },
+    {
+      "author": "663highland",
+      "credit": "663highland · CC BY 2.5",
+      "kind": "Images",
+      "label": "Ishibutai Kofun · Ishibutai-kofun Asuka Nara pref08s",
+      "license": "CC BY 2.5",
+      "place": "Ishibutai Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Ishibutai-kofun_Asuka_Nara_pref08s4592.jpg/500px-Ishibutai-kofun_Asuka_Nara_pref08s4592.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ishibutai-kofun_Asuka_Nara_pref08s4592.jpg"
+    },
+    {
+      "author": "663highland",
+      "credit": "663highland · CC BY 2.5",
+      "kind": "Images",
+      "label": "Ishibutai Kofun · Ishibutai-kofun Asuka Nara pref09n",
+      "license": "CC BY 2.5",
+      "place": "Ishibutai Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ishibutai-kofun_Asuka_Nara_pref09n4592.jpg/500px-Ishibutai-kofun_Asuka_Nara_pref09n4592.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ishibutai-kofun_Asuka_Nara_pref09n4592.jpg"
+    }
+  ],
+  "record": {
+    "country": "Japan",
+    "lat": 34.416789,
+    "lon": 135.82615,
+    "summary": "These were constructed to drain water collects on the north side of the tomb to feed south into the shallow drainage channel in the kofun entry. A shallow drainage channel 11.5 m (38 ft) long and 2.55 m (8 ft) wide runs the length of the entrance path.",
+    "wikipedia": "Ishibutai_Kofun"
+  },
+  "site": "Ishibutai Kofun"
+}

@@ -1,7 +1,7 @@
 """Private Venice-only, resumable field research. Never edits the seed catalogue."""
 import argparse, hashlib, json, re, time, sys
 from pathlib import Path
-from urllib.parse import quote,unquote,urlsplit
+from urllib.parse import quote,unquote,urlencode,urlsplit
 from urllib.request import Request,urlopen
 from concurrent.futures import ThreadPoolExecutor
 from . import research as r
@@ -234,6 +234,75 @@ def photo(item):
     if not author or not safe(author,160) or '@' in author or 'unknown' in author.lower():return
     thumb='https://upload.wikimedia.org/wikipedia/commons/thumb/'+frame+'/500px-'+file
     return dict(item,url=url,thumbnail=thumb,author=author,license=permitted,credit=author+' · '+permitted)
+
+COMMONS_API='https://commons.wikimedia.org/w/api.php'
+REUSABLE=re.compile(r'CC (BY(-SA)? [1-4]\.\d|0 1\.0)|CC0(?: 1\.0)?|Public domain')
+RIGHTS_BATCH=40   # titles per Commons API request
+
+def _rights_file(frame):
+    return HOME/'images'/(hashlib.sha256(frame.encode()).hexdigest()+'.json')
+
+MAP_FILE=re.compile(r'(?i)(?:^|[_ .-])(?:location[_ -]?map|map|locator|karte|carte)(?:[_ .-]|$)|\.svg')
+
+def _author(html):
+    """Plain author name from a Commons Artist field, or None when it names no one."""
+    name=' '.join(re.sub(r'<[^>]+>',' ',html or '').split())
+    name=re.sub(r'^No machine-readable author provided\.\s*(.+?)\s+assumed \(based on copyright claims\)\.?$',r'\1',name)
+    name=' '.join(re.sub(r'\(\s*talk\s*\)','',name).split()).strip(' ,;')
+    if not name or not safe(name,160) or '@' in name or 'unknown' in name.lower():return None
+    return name
+
+def check_pictures(site):
+    """Check the licence and author of the photos in a site's seed packet through the Commons API, a batch
+    of titles per request, and cache each answer (an empty record for a photo that may not be reused).
+    Photos checked before are not asked again. Returns how many were checked; a request that fails checks
+    and caches nothing for its batch, so the next run asks again."""
+    packet=HOME/f'{site}.json'
+    try:
+        cached=json.loads(packet.read_text())
+        images=cached[0].get('images',{}) if cached and isinstance(cached[0],dict) else {}
+    except (OSError,ValueError):
+        return 0
+    todo={}
+    for frame,caption in (images or {}).items():
+        if not isinstance(frame,str) or not re.fullmatch(r'[a-f0-9]/[a-f0-9]{2}/[^/?#]+\.jpe?g',frame,re.I):continue
+        file=frame[5:]
+        if '/' in unquote(file) or not safe(unquote(file),240) or _rights_file(frame).exists():continue
+        if MAP_FILE.search(unquote(file)):continue   # a location map or plan is not a photograph of the site
+        todo['File:'+unquote(file).replace('_',' ')]=(frame,caption if isinstance(caption,str) else '')
+    checked=0
+    titles=list(todo)
+    for i in range(0,len(titles),RIGHTS_BATCH):
+        batch=titles[i:i+RIGHTS_BATCH]
+        url=COMMONS_API+'?'+urlencode(dict(action='query',format='json',prop='imageinfo',iiprop='extmetadata',
+                                           iiextmetadatafilter='LicenseShortName|Artist',titles='|'.join(batch)))
+        try:
+            reply=json.loads(fetch(url)).get('query') or {}
+        except Exception as e:   # pictures are optional: a failed batch is asked again next time
+            print('picture rights',type(e).__name__,flush=True)
+            continue
+        renamed={n.get('to'):n.get('from') for n in reply.get('normalized') or []}
+        found={}
+        for page in (reply.get('pages') or {}).values():
+            title=page.get('title')
+            found[title]=found[renamed.get(title)]=page
+        (HOME/'images').mkdir(exist_ok=True)
+        for title in batch:
+            frame,caption=todo[title]
+            page=found.get(title)
+            if page is None:continue
+            meta=((page.get('imageinfo') or [{}])[0].get('extmetadata') or {})
+            licence=' '.join(str((meta.get('LicenseShortName') or {}).get('value','')).split())
+            author=_author((meta.get('Artist') or {}).get('value',''))
+            record={}
+            if REUSABLE.fullmatch(licence) and author:
+                file=frame[5:]
+                record=dict(frame=frame,caption=caption[:210],url='https://commons.wikimedia.org/wiki/File:'+file,
+                            thumbnail='https://upload.wikimedia.org/wikipedia/commons/thumb/'+frame+'/500px-'+file,
+                            author=author,license=licence,credit=author+' · '+licence)
+            write(_rights_file(frame),record)
+            checked+=1
+    return checked
 
 def media():
     checked=HOME/'images'

@@ -98,7 +98,7 @@
       "author": "researcher",
       "glyphs": [
         "bead",
-        "core"
+        "tool"
       ],
       "id": "tell-es-sultan-c043d4bf",
       "kind": "observation",
@@ -155,6 +155,38 @@
         "url": "https://en.wikipedia.org/wiki/Tell_es-Sultan"
       },
       "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Fullo88 at Italian Wikipedia",
+      "credit": "Fullo88 at Italian Wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Tell es-Sultan · Tell es-sultan",
+      "license": "Public domain",
+      "place": "Tell es-Sultan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Tell_es-sultan.jpg/500px-Tell_es-sultan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tell_es-sultan.jpg"
+    },
+    {
+      "author": "A. Sobkowski",
+      "credit": "A. Sobkowski · Public domain",
+      "kind": "Images",
+      "label": "Tell es-Sultan · Dwelling foundations unearthed at Tell es-Sultan in Jericho",
+      "license": "Public domain",
+      "place": "Tell es-Sultan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Jerycho8.jpg/500px-Jerycho8.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Jerycho8.jpg"
+    },
+    {
+      "author": "Reinhard Dietrich",
+      "credit": "Reinhard Dietrich · Public domain",
+      "kind": "Images",
+      "label": "Tell es-Sultan · Tower of Jericho",
+      "license": "Public domain",
+      "place": "Tell es-Sultan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tower_of_Jericho.jpg/500px-Tower_of_Jericho.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tower_of_Jericho.jpg"
     }
   ],
   "site": "Tell es-Sultan"

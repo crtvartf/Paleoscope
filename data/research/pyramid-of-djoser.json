@@ -288,5 +288,327 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Sakkara",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Sakkara_01.jpg/500px-Sakkara_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sakkara_01.jpg"
+    },
+    {
+      "author": "Jorge Láscar from Melbourne, Australia",
+      "credit": "Jorge Láscar from Melbourne, Australia · CC BY 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Renovations of the Step Pyramid",
+      "license": "CC BY 2.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Pyramid_of_Djoser_%28Step_Pyramid%29_%2814613620207%29.jpg/500px-Pyramid_of_Djoser_%28Step_Pyramid%29_%2814613620207%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Djoser_%28Step_Pyramid%29_%2814613620207%29.jpg"
+    },
+    {
+      "author": "R.F.Morgan",
+      "credit": "R.F.Morgan · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Perspective, plan, and elevation views of a 3D model of the pyramid complex",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/001_Djoser.jpg/500px-001_Djoser.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:001_Djoser.jpg"
+    },
+    {
+      "author": "Martin Doudoroff",
+      "credit": "Martin Doudoroff · CC BY 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Statue of King Djoser",
+      "license": "CC BY 2.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Egypt_Museum_%2852758954081%29.jpg/500px-Egypt_Museum_%2852758954081%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Egypt_Museum_%2852758954081%29.jpg"
+    },
+    {
+      "author": "Panegyrics of Granovetter",
+      "credit": "Panegyrics of Granovetter · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · 26685- elaborate blue faience inlays from Djoser's mortuary complex",
+      "license": "CC BY-SA 2.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/26685-_elaborate_blue_faience_inlays_from_Djoser%27s_mortuary_complex.jpg/500px-26685-_elaborate_blue_faience_inlays_from_Djoser%27s_mortuary_complex.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:26685-_elaborate_blue_faience_inlays_from_Djoser%27s_mortuary_complex.jpg"
+    },
+    {
+      "author": "Juan R. Lazaro",
+      "credit": "Juan R. Lazaro · CC BY 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Djoser",
+      "license": "CC BY 2.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Djoser_1.jpg/500px-Djoser_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Djoser_1.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Pyramid in Saqqara",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Pyramid_in_Saqqara_2.jpg/500px-Pyramid_in_Saqqara_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_in_Saqqara_2.jpg"
+    },
+    {
+      "author": "MONNIER Franck",
+      "credit": "MONNIER Franck · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Djoser-complexe-couleurs",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Djoser-complexe-couleurs.jpg/500px-Djoser-complexe-couleurs.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Djoser-complexe-couleurs.jpg"
+    },
+    {
+      "author": "Franck Monnier ( Bakha )",
+      "credit": "Franck Monnier ( Bakha ) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Djoser-vue-générale",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Djoser-vue-g%C3%A9n%C3%A9rale2.jpg/500px-Djoser-vue-g%C3%A9n%C3%A9rale2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Djoser-vue-g%C3%A9n%C3%A9rale2.jpg"
+    },
+    {
+      "author": "Berthold Werner",
+      "credit": "Berthold Werner · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Saqqara BW",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Saqqara_BW_1.jpg/500px-Saqqara_BW_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saqqara_BW_1.jpg"
+    },
+    {
+      "author": "Holger Uwe Schmitt",
+      "credit": "Holger Uwe Schmitt · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · 2650 v. Chr. (ca.) wurde die Totenstadt rund um die Stufenpyramide erbaut.",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/2650_v._Chr._%28ca.%29_wurde_die_Totenstadt_rund_um_die_Stufenpyramide_erbaut._02.jpg/500px-2650_v._Chr._%28ca.%29_wurde_die_Totenstadt_rund_um_die_Stufenpyramide_erbaut._02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2650_v._Chr._%28ca.%29_wurde_die_Totenstadt_rund_um_die_Stufenpyramide_erbaut._02.jpg"
+    },
+    {
+      "author": "Neithsabes ( talk · contribs )",
+      "credit": "Neithsabes ( talk · contribs ) · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Saqqarah Djeser",
+      "license": "Public domain",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Saqqarah_Djeser_01.jpg/500px-Saqqarah_Djeser_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saqqarah_Djeser_01.jpg"
+    },
+    {
+      "author": "MONNIER Franck",
+      "credit": "MONNIER Franck · CC BY 2.5",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Location of the entrance colonnade",
+      "license": "CC BY 2.5",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Djoser-entr%C3%A9e-colonnade.jpg/500px-Djoser-entr%C3%A9e-colonnade.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Djoser-entr%C3%A9e-colonnade.jpg"
+    },
+    {
+      "author": "Sailko",
+      "credit": "Sailko · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Saqqara, tempio di Djoser,",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Saqqara%2C_tempio_di_Djoser%2C_02.JPG/500px-Saqqara%2C_tempio_di_Djoser%2C_02.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Saqqara%2C_tempio_di_Djoser%2C_02.JPG"
+    },
+    {
+      "author": "William Henry Goodyear",
+      "credit": "William Henry Goodyear · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · S10.08 Sakkara, image",
+      "license": "Public domain",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/S10.08_Sakkara%2C_image_9630.jpg/500px-S10.08_Sakkara%2C_image_9630.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:S10.08_Sakkara%2C_image_9630.jpg"
+    },
+    {
+      "author": "Panegyrics of Granovetter",
+      "credit": "Panegyrics of Granovetter · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · 26645- colonnaded entrance to Djoser's step pyramid complex at Saqqara",
+      "license": "CC BY-SA 2.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/26645-_colonnaded_entrance_to_Djoser%27s_step_pyramid_complex_at_Saqqara.jpg/500px-26645-_colonnaded_entrance_to_Djoser%27s_step_pyramid_complex_at_Saqqara.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:26645-_colonnaded_entrance_to_Djoser%27s_step_pyramid_complex_at_Saqqara.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Djoser",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Djoser8.jpg/500px-Djoser8.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Djoser8.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Saqqarah Djeser",
+      "license": "Public domain",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Saqqarah_Djeser_04.jpg/500px-Saqqarah_Djeser_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saqqarah_Djeser_04.jpg"
+    },
+    {
+      "author": "Daniel Mayer",
+      "credit": "Daniel Mayer · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Saqqara - Step Pyramid and Great South Court panorama",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Saqqara_-_Step_Pyramid_and_Great_South_Court_panorama.jpg/500px-Saqqara_-_Step_Pyramid_and_Great_South_Court_panorama.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saqqara_-_Step_Pyramid_and_Great_South_Court_panorama.jpg"
+    },
+    {
+      "author": "franck Monnier",
+      "credit": "franck Monnier · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Location of the south tomb",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Djoser-tombe-sud3.jpg/500px-Djoser-tombe-sud3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Djoser-tombe-sud3.jpg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Sakkara",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Sakkara_29.jpg/500px-Sakkara_29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sakkara_29.jpg"
+    },
+    {
+      "author": "David Broad",
+      "credit": "David Broad · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Snake frieze at the Step Pyramid of Djoser at Saqqara - panoramio",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Snake_frieze_at_the_Step_Pyramid_of_Djoser_at_Saqqara_-_panoramio.jpg/500px-Snake_frieze_at_the_Step_Pyramid_of_Djoser_at_Saqqara_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Snake_frieze_at_the_Step_Pyramid_of_Djoser_at_Saqqara_-_panoramio.jpg"
+    },
+    {
+      "author": "Cecil M. Firth",
+      "credit": "Cecil M. Firth · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Djoser-tombe-sud-firth",
+      "license": "Public domain",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Djoser-tombe-sud-firth.jpg/500px-Djoser-tombe-sud-firth.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Djoser-tombe-sud-firth.jpg"
+    },
+    {
+      "author": "Franck Monnier",
+      "credit": "Franck Monnier · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Temple-nord-Djoser",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Temple-nord-Djoser.jpg/500px-Temple-nord-Djoser.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple-nord-Djoser.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Saqqarah Djeser",
+      "license": "Public domain",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Saqqarah_Djeser_11.jpg/500px-Saqqarah_Djeser_11.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saqqarah_Djeser_11.jpg"
+    },
+    {
+      "author": "Panegyrics of Granovetter",
+      "credit": "Panegyrics of Granovetter · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · 26654- serdab of Djoser",
+      "license": "CC BY-SA 2.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/26654-_serdab_of_Djoser.jpg/500px-26654-_serdab_of_Djoser.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:26654-_serdab_of_Djoser.jpg"
+    },
+    {
+      "author": "Alberto-g-rovi",
+      "credit": "Alberto-g-rovi · CC BY 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Complejo de la pimaride de Djoser-Saqqara",
+      "license": "CC BY 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Complejo_de_la_pimaride_de_Djoser-Saqqara_%281%29.jpg/500px-Complejo_de_la_pimaride_de_Djoser-Saqqara_%281%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Complejo_de_la_pimaride_de_Djoser-Saqqara_%281%29.jpg"
+    },
+    {
+      "author": "Monnier franck",
+      "credit": "Monnier franck · CC BY 2.5",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Location of the Heb-sed court chapels",
+      "license": "CC BY 2.5",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Djoser-heb-sed.jpg/500px-Djoser-heb-sed.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Djoser-heb-sed.jpg"
+    },
+    {
+      "author": "William Henry Goodyear",
+      "credit": "William Henry Goodyear · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · S10.08 Sakkara, image",
+      "license": "Public domain",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/S10.08_Sakkara%2C_image_9948.jpg/500px-S10.08_Sakkara%2C_image_9948.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:S10.08_Sakkara%2C_image_9948.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Cour du Heb Sed",
+      "license": "Public domain",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Cour_du_Heb_Sed.jpg/500px-Cour_du_Heb_Sed.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cour_du_Heb_Sed.jpg"
+    },
+    {
+      "author": "Richard Mortel",
+      "credit": "Richard Mortel · CC BY 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Step Pyramid complex of Djoser at Saqqara, ca. 2700 BCE",
+      "license": "CC BY 2.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Step_Pyramid_complex_of_Djoser_at_Saqqara%2C_ca._2700_BCE_%281%29.jpg/500px-Step_Pyramid_complex_of_Djoser_at_Saqqara%2C_ca._2700_BCE_%281%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Step_Pyramid_complex_of_Djoser_at_Saqqara%2C_ca._2700_BCE_%281%29.jpg"
+    },
+    {
+      "author": "Daniel Mayer",
+      "credit": "Daniel Mayer · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Djoser · Saqqara - Pyramid of Djoser complex - Heb-sed Court - 3 unfinished Osirian statues",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Djoser",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Saqqara_-_Pyramid_of_Djoser_complex_-_Heb-sed_Court_-_3_unfinished_Osirian_statues.JPG/500px-Saqqara_-_Pyramid_of_Djoser_complex_-_Heb-sed_Court_-_3_unfinished_Osirian_statues.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Saqqara_-_Pyramid_of_Djoser_complex_-_Heb-sed_Court_-_3_unfinished_Osirian_statues.JPG"
+    }
+  ],
   "site": "Pyramid of Djoser"
 }

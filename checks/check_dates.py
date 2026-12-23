@@ -49,8 +49,11 @@ def check(page):
     page.click('#openLibrary')
     page.click('[data-kind=Images]')
     page.wait_for_selector('#library figure')
-    assert page.locator('#library figure').count()==9
-    page.fill('#sourceQuery','exposed courses')
+    # The stills from the UnchartedX video are private, so the first page shows public photos: one figure for
+    # each item with a picture (a page holds 12).
+    items=page.request.get(URL+'/api/library?site=Hawara&kind=Images').json()['items']
+    wait_until(page,f"document.querySelectorAll('#library figure').length==={sum(bool(i.get('thumbnail') or i.get('frame')) for i in items)}")
+    page.fill('#sourceQuery','crocodiles')
     wait_until(page,"document.querySelector('#sourceStatus').textContent==='1–1 of 1'")
     assert page.locator('#library figure').count()==1
     page.click('[data-kind=Videos]')

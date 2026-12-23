@@ -91,5 +91,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Dravinia",
+      "credit": "Dravinia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Áspero · Aspero",
+      "license": "CC BY-SA 4.0",
+      "place": "Áspero",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Aspero.jpg/500px-Aspero.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aspero.jpg"
+    }
+  ],
   "site": "Áspero"
 }

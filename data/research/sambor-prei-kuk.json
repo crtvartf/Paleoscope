@@ -131,5 +131,167 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Chanrasmey Miech",
+      "credit": "Chanrasmey Miech · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · A temple in Sambor Prei Kuk",
+      "license": "CC BY-SA 4.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/One_of_many_temples_in_Sambor_Prei_Kuk.jpg/500px-One_of_many_temples_in_Sambor_Prei_Kuk.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:One_of_many_temples_in_Sambor_Prei_Kuk.jpg"
+    },
+    {
+      "author": "Baldiri",
+      "credit": "Baldiri · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Sambor Prei Kuk S",
+      "license": "CC BY-SA 3.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Sambor_Prei_Kuk_S.jpg/500px-Sambor_Prei_Kuk_S.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk_S.jpg"
+    },
+    {
+      "author": "BluesyPete",
+      "credit": "BluesyPete · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Cambodge-Sambor",
+      "license": "CC BY-SA 3.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Cambodge-Sambor.JPG/500px-Cambodge-Sambor.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Cambodge-Sambor.JPG"
+    },
+    {
+      "author": "Vassil",
+      "credit": "Vassil · Public domain",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Musée Guimet 897",
+      "license": "Public domain",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Mus%C3%A9e_Guimet_897_01.jpg/500px-Mus%C3%A9e_Guimet_897_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_Guimet_897_01.jpg"
+    },
+    {
+      "author": "© Pierre André",
+      "credit": "© Pierre André · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Yeai Poeun Temple group S en 2014",
+      "license": "CC BY-SA 4.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Yeai_Poeun_Temple_group_S_en_2014_%286%29.jpg/500px-Yeai_Poeun_Temple_group_S_en_2014_%286%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yeai_Poeun_Temple_group_S_en_2014_%286%29.jpg"
+    },
+    {
+      "author": "Baldiri",
+      "credit": "Baldiri · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Sambor Prei Kuk N07 B",
+      "license": "CC BY-SA 3.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Sambor_Prei_Kuk_N07_B.jpg/500px-Sambor_Prei_Kuk_N07_B.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk_N07_B.jpg"
+    },
+    {
+      "author": "Vassil",
+      "credit": "Vassil · Public domain",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Vajimukha Musée Guimet 1197",
+      "license": "Public domain",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Vajimukha_Mus%C3%A9e_Guimet_1197_1.jpg/500px-Vajimukha_Mus%C3%A9e_Guimet_1197_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Vajimukha_Mus%C3%A9e_Guimet_1197_1.jpg"
+    },
+    {
+      "author": "Baldiri",
+      "credit": "Baldiri · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Sambor Prei Kuk S01 B",
+      "license": "CC BY-SA 3.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Sambor_Prei_Kuk_S01_B.jpg/500px-Sambor_Prei_Kuk_S01_B.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk_S01_B.jpg"
+    },
+    {
+      "author": "© Pierre André",
+      "credit": "© Pierre André · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Yeai Poeun Temple group S en 2014",
+      "license": "CC BY-SA 4.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Yeai_Poeun_Temple_group_S_en_2014_%288%29.jpg/500px-Yeai_Poeun_Temple_group_S_en_2014_%288%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yeai_Poeun_Temple_group_S_en_2014_%288%29.jpg"
+    },
+    {
+      "author": "© Pierre André",
+      "credit": "© Pierre André · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Prasat Boram (Cambodia) en",
+      "license": "CC BY-SA 4.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Prasat_Boram_%28Cambodia%29_en_2014.jpg/500px-Prasat_Boram_%28Cambodia%29_en_2014.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Prasat_Boram_%28Cambodia%29_en_2014.jpg"
+    },
+    {
+      "author": "© Pierre André",
+      "credit": "© Pierre André · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Sambor Prei kuk.- S1 en 2014",
+      "license": "CC BY-SA 4.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Sambor_Prei_kuk.-_S1_en_2014_.jpg/500px-Sambor_Prei_kuk.-_S1_en_2014_.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_kuk.-_S1_en_2014_.jpg"
+    },
+    {
+      "author": "Baldiri",
+      "credit": "Baldiri · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Sambor Prei Kuk S01 C",
+      "license": "CC BY-SA 3.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Sambor_Prei_Kuk_S01_C.jpg/500px-Sambor_Prei_Kuk_S01_C.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk_S01_C.jpg"
+    },
+    {
+      "author": "Baldiri",
+      "credit": "Baldiri · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Sambor Prei Kuk S",
+      "license": "CC BY-SA 3.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sambor_Prei_Kuk_S02.jpg/500px-Sambor_Prei_Kuk_S02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk_S02.jpg"
+    },
+    {
+      "author": "Baldiri",
+      "credit": "Baldiri · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Sambor Prei Kuk N",
+      "license": "CC BY-SA 3.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Sambor_Prei_Kuk_N18.jpg/500px-Sambor_Prei_Kuk_N18.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk_N18.jpg"
+    },
+    {
+      "author": "Baldiri",
+      "credit": "Baldiri · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Sambor Prei Kuk N16 B",
+      "license": "CC BY-SA 3.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Sambor_Prei_Kuk_N16_B.jpg/500px-Sambor_Prei_Kuk_N16_B.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk_N16_B.jpg"
+    },
+    {
+      "author": "Pierre André Leclercq",
+      "credit": "Pierre André Leclercq · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sambor Prei Kuk · Sambor Prei Kuk.- Statue de Yeay Mao du Sanctuaire S",
+      "license": "CC BY-SA 4.0",
+      "place": "Sambor Prei Kuk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Sambor_Prei_Kuk.-_Statue_de_Yeay_Mao_du_Sanctuaire_S1.jpg/500px-Sambor_Prei_Kuk.-_Statue_de_Yeay_Mao_du_Sanctuaire_S1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sambor_Prei_Kuk.-_Statue_de_Yeay_Mao_du_Sanctuaire_S1.jpg"
+    }
+  ],
   "site": "Sambor Prei Kuk"
 }

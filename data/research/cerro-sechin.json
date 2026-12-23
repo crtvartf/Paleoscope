@@ -151,5 +151,47 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "AgainErick",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Cerro Sechín · Relief of a warrior at Cerro Sechin.",
+      "license": "CC BY-SA 3.0",
+      "place": "Cerro Sechín",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Sech%C3%ADn_Archaeological_site_-_relief_%28warrior%29.jpg/500px-Sech%C3%ADn_Archaeological_site_-_relief_%28warrior%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sech%C3%ADn_Archaeological_site_-_relief_%28warrior%29.jpg"
+    },
+    {
+      "author": "Sylvain2803",
+      "credit": "Sylvain2803 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Cerro Sechín · Sechin Complex in the Casma Valley.",
+      "license": "CC BY-SA 3.0",
+      "place": "Cerro Sechín",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Sechin_casma_valley.JPG/500px-Sechin_casma_valley.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sechin_casma_valley.JPG"
+    },
+    {
+      "author": "AgainErick",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Cerro Sechín · Sechín Archaeological site - relief (head profile left)",
+      "license": "CC BY-SA 3.0",
+      "place": "Cerro Sechín",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Sech%C3%ADn_Archaeological_site_-_relief_%28head_profile_left%29.jpg/500px-Sech%C3%ADn_Archaeological_site_-_relief_%28head_profile_left%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sech%C3%ADn_Archaeological_site_-_relief_%28head_profile_left%29.jpg"
+    },
+    {
+      "author": "AgainErick",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Cerro Sechín · Sechín Archaeological site - relief (hands)",
+      "license": "CC BY-SA 3.0",
+      "place": "Cerro Sechín",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Sech%C3%ADn_Archaeological_site_-_relief_%28hands%29.jpg/500px-Sech%C3%ADn_Archaeological_site_-_relief_%28hands%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sech%C3%ADn_Archaeological_site_-_relief_%28hands%29.jpg"
+    }
+  ],
   "site": "Cerro Sechín"
 }

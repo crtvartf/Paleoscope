@@ -73,5 +73,47 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "小池 隆",
+      "credit": "小池 隆 · CC BY 3.0",
+      "kind": "Images",
+      "label": "Katsusaka Site · 勝坂遺跡1号住居",
+      "license": "CC BY 3.0",
+      "place": "Katsusaka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A11%E5%8F%B7%E4%BD%8F%E5%B1%85.JPG/500px-%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A11%E5%8F%B7%E4%BD%8F%E5%B1%85.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A11%E5%8F%B7%E4%BD%8F%E5%B1%85.JPG"
+    },
+    {
+      "author": "小池 隆",
+      "credit": "小池 隆 · CC BY 3.0",
+      "kind": "Images",
+      "label": "Katsusaka Site · 勝坂遺跡1号住居内部",
+      "license": "CC BY 3.0",
+      "place": "Katsusaka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A11%E5%8F%B7%E4%BD%8F%E5%B1%85%E5%86%85%E9%83%A8.JPG/500px-%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A11%E5%8F%B7%E4%BD%8F%E5%B1%85%E5%86%85%E9%83%A8.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A11%E5%8F%B7%E4%BD%8F%E5%B1%85%E5%86%85%E9%83%A8.JPG"
+    },
+    {
+      "author": "小池 隆",
+      "credit": "小池 隆 · CC BY 3.0",
+      "kind": "Images",
+      "label": "Katsusaka Site · 勝坂遺跡3号住居",
+      "license": "CC BY 3.0",
+      "place": "Katsusaka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A13%E5%8F%B7%E4%BD%8F%E5%B1%85.JPG/500px-%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A13%E5%8F%B7%E4%BD%8F%E5%B1%85.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A13%E5%8F%B7%E4%BD%8F%E5%B1%85.JPG"
+    },
+    {
+      "author": "小池 隆",
+      "credit": "小池 隆 · CC BY 3.0",
+      "kind": "Images",
+      "label": "Katsusaka Site · 勝坂遺跡30号住居",
+      "license": "CC BY 3.0",
+      "place": "Katsusaka Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A130%E5%8F%B7%E4%BD%8F%E5%B1%85.JPG/500px-%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A130%E5%8F%B7%E4%BD%8F%E5%B1%85.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8B%9D%E5%9D%82%E9%81%BA%E8%B7%A130%E5%8F%B7%E4%BD%8F%E5%B1%85.JPG"
+    }
+  ],
   "site": "Katsusaka Site"
 }

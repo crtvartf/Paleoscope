@@ -98,5 +98,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Ingeborg Simon",
+      "credit": "Ingeborg Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Beycesultan · A ceramic goblet drum ( darbuka ) from Beycesultan. 17th to 16th century BC. Museum of Anatolian Civilizations , Ankara",
+      "license": "CC BY-SA 3.0",
+      "place": "Beycesultan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Beycesultan_Trommel_24.jpg/500px-Beycesultan_Trommel_24.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Beycesultan_Trommel_24.jpg"
+    },
+    {
+      "author": "Isabeau",
+      "credit": "Isabeau · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Beycesultan · Beycesultan excavations",
+      "license": "CC BY-SA 4.0",
+      "place": "Beycesultan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Beycesultan.jpg/500px-Beycesultan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Beycesultan.jpg"
+    }
+  ],
   "site": "Beycesultan"
 }

@@ -12,7 +12,7 @@ from . import dataset
 SEEDS = """areas.json density.json doggerland.json retired.json features.psv gazetteer.psv media.psv
 parts.psv phases.psv places.psv references.psv samples.psv sites.psv""".split()
 MODULES = """app areas backup board claims coast dates doggerland event-glyphs export finds globe
-glyphs history impacts library moments notebook panels region relief sharing sites
+glyphs grid grid-worker history impacts library moments notebook panels region relief sharing sites
 stills study terrain catalogue""".split()
 ASSETS = """OFL-cormorant.txt OFL-inter.txt OFL-mono.txt OFL-space.txt cormorant.woff2
 countries.json inter-ext.woff2 inter.woff2 mono.ttf relief.jpg shelf.png space.ttf terrain-credits.txt""".split()

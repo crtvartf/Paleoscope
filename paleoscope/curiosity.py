@@ -613,8 +613,9 @@ def probe_matches(probe_name, text, site=None):
     return bool(pattern and re.search(site_pattern(pattern, site), text, re.I))
 
 
-def select_passages(site, docs, max_passages=18, max_chars=2200, exclude=()):
-    """Pick deterministic, site-anchored sentences across sources, keeping offsets intact."""
+def select_passages(site, docs, max_passages=18, max_chars=2200, exclude=(), focus=()):
+    """Pick deterministic, site-anchored sentences across sources, keeping offsets intact. Each focus word a
+    sentence contains ranks it far higher, so a run asked one question reads the passages about it first."""
     docs = dedupe_sources(docs)
     if max_passages <= 0:
         return [], docs
@@ -660,6 +661,8 @@ def select_passages(site, docs, max_passages=18, max_chars=2200, exclude=()):
                          r"stair|church|tuff|rock|cut|carved|excavat|survey|sample|core|drill|"
                          r"water|drain|cistern|sealed|blocked|inaccessible|closed|floor|doors?)\b", sentence, re.I):
                 score += 3
+            folded = fold(sentence)
+            score += 15 * sum(1 for word in focus if word in folded)
             candidates.append(
                 {
                     "doc": doc_index,
@@ -1161,8 +1164,9 @@ def budget_state(usage, budget, start):
 
 
 def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_home=None,
-        compare=False, refresh=False, discover=False, event=False):
+        compare=False, refresh=False, discover=False, event=False, focus=()):
     """Run one bounded research pass and return a JSON-serializable report.
+    focus words rank the passages that contain them first (see select_passages).
 
     event researches a catastrophe: only model claims are kept, each with a topic and a stance.
     """
@@ -1240,6 +1244,7 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
             max_passages=select_limit or budget.max_passages,
             max_chars=2200,
             exclude=seen_passages,
+            focus=focus,
         )
         for passage in passages:
             if budget_state(usage, budget, started):

@@ -82,5 +82,17 @@
       "young": 8000
     }
   ],
+  "images": [
+    {
+      "author": "Ranger Steve",
+      "credit": "Ranger Steve · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Bouldnor Cliff · Bouldnor",
+      "license": "CC BY-SA 3.0",
+      "place": "Bouldnor Cliff",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Bouldnor.jpg/500px-Bouldnor.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bouldnor.jpg"
+    }
+  ],
   "site": "Bouldnor Cliff"
 }

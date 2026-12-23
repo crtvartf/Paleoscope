@@ -59,5 +59,77 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Tayinat Archaeological Project - credit Murat Akar",
+      "credit": "Tayinat Archaeological Project - credit Murat Akar · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tell Tayinat · Tayinat Flyover (Photo credit Murat Akar)",
+      "license": "CC BY-SA 4.0",
+      "place": "Tell Tayinat",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Tayinat_Flyover_%28Photo_credit_Murat_Akar%29.jpg/500px-Tayinat_Flyover_%28Photo_credit_Murat_Akar%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tayinat_Flyover_%28Photo_credit_Murat_Akar%29.jpg"
+    },
+    {
+      "author": "Daderot",
+      "credit": "Daderot · CC0",
+      "kind": "Images",
+      "label": "Tell Tayinat · Depas amphikypellon (two-handled drinking cup), Tell Tayinat, Amuq J, 2200-2000 BC, ceramic. Oriental Institute Museum, University of Chicago",
+      "license": "CC0",
+      "place": "Tell Tayinat",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Depas_amphikypellon_%28two-handled_drinking_cup%29%2C_Tell_Tayinat%2C_Amuq_J%2C_2200-2000_BC%2C_ceramic_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07685.JPG/500px-Depas_amphikypellon_%28two-handled_drinking_cup%29%2C_Tell_Tayinat%2C_Amuq_J%2C_2200-2000_BC%2C_ceramic_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07685.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Depas_amphikypellon_%28two-handled_drinking_cup%29%2C_Tell_Tayinat%2C_Amuq_J%2C_2200-2000_BC%2C_ceramic_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07685.JPG"
+    },
+    {
+      "author": "Maarten Sepp",
+      "credit": "Maarten Sepp · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tell Tayinat · Twin lion column base, portico of Temple II (1930s finding), maybe from gate-like structure for Temples XVI or II (mid-9th century BCE) Antakya Archae",
+      "license": "CC BY-SA 4.0",
+      "place": "Tell Tayinat",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Antakya_Archaeological_Museum_Neo_Hittite_Pillar_base_with_double_lion_0146.jpg/500px-Antakya_Archaeological_Museum_Neo_Hittite_Pillar_base_with_double_lion_0146.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Antakya_Archaeological_Museum_Neo_Hittite_Pillar_base_with_double_lion_0146.jpg"
+    },
+    {
+      "author": "Daderot",
+      "credit": "Daderot · CC0",
+      "kind": "Images",
+      "label": "Tell Tayinat · Fragmentary basalt inscription in hieroglyphic Luwian script from royal monument, 8th century BC (Iron Age II, Amuq O). Oriental Institute Museum, Chi",
+      "license": "CC0",
+      "place": "Tell Tayinat",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Inscription_in_hieroglyphic_Luwian_script%2C_Amuq_Valley%2C_Tell_Tayinat%2C_Amuq_O%2C_Iron_Age_II%2C_8th_century_BC%2C_basalt_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07690.JPG/500px-Inscription_in_hieroglyphic_Luwian_script%2C_Amuq_Valley%2C_Tell_Tayinat%2C_Amuq_O%2C_Iron_Age_II%2C_8th_century_BC%2C_basalt_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07690.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Inscription_in_hieroglyphic_Luwian_script%2C_Amuq_Valley%2C_Tell_Tayinat%2C_Amuq_O%2C_Iron_Age_II%2C_8th_century_BC%2C_basalt_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07690.JPG"
+    },
+    {
+      "author": "Tayinat Archaeological Project - credit Stephen Batiuk",
+      "credit": "Tayinat Archaeological Project - credit Stephen Batiuk · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tell Tayinat · Iron Age Temple",
+      "license": "CC BY-SA 4.0",
+      "place": "Tell Tayinat",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Iron_Age_Temple_%28photo_credit_Stephen_Batiuk%29.jpg/500px-Iron_Age_Temple_%28photo_credit_Stephen_Batiuk%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Iron_Age_Temple_%28photo_credit_Stephen_Batiuk%29.jpg"
+    },
+    {
+      "author": "Nicoleon",
+      "credit": "Nicoleon · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tell Tayinat · King Suppiluliuma in Hatay Archaeology Museum",
+      "license": "CC BY-SA 4.0",
+      "place": "Tell Tayinat",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/SUPPILULIUMA.jpg/500px-SUPPILULIUMA.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:SUPPILULIUMA.jpg"
+    },
+    {
+      "author": "Daderot",
+      "credit": "Daderot · CC0",
+      "kind": "Images",
+      "label": "Tell Tayinat · Sargon Stele, cuneiform-inscribed basalt fragment with king's lower back and belt, 750-650 BC (Iron Age III, Amuq O). Oriental Institute Museum, Chica",
+      "license": "CC0",
+      "place": "Tell Tayinat",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Cuneiform-inscribed_fragment%2C_Amuq_Valley%2C_Tell_Tayinat%2C_Amuq_O%2C_Iron_Age_III%2C_750-650_BC%2C_basalt_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07664.JPG/500px-Cuneiform-inscribed_fragment%2C_Amuq_Valley%2C_Tell_Tayinat%2C_Amuq_O%2C_Iron_Age_III%2C_750-650_BC%2C_basalt_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07664.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Cuneiform-inscribed_fragment%2C_Amuq_Valley%2C_Tell_Tayinat%2C_Amuq_O%2C_Iron_Age_III%2C_750-650_BC%2C_basalt_-_Oriental_Institute_Museum%2C_University_of_Chicago_-_DSC07664.JPG"
+    }
+  ],
   "site": "Tell Tayinat"
 }

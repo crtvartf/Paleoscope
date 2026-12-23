@@ -118,5 +118,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "US Geological Service",
+      "credit": "US Geological Service · Public domain",
+      "kind": "Images",
+      "label": "White Sands · Ancient footprints from White Sands National Park",
+      "license": "Public domain",
+      "place": "White Sands",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Human_fossil_tracks_at_White_Sands_New_Mexico.jpg/500px-Human_fossil_tracks_at_White_Sands_New_Mexico.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Human_fossil_tracks_at_White_Sands_New_Mexico.jpg"
+    },
+    {
+      "author": "NPS",
+      "credit": "NPS · Public domain",
+      "kind": "Images",
+      "label": "White Sands · More footprints from White Sands National Park",
+      "license": "Public domain",
+      "place": "White Sands",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Multiple_tracks_and_directions_suggest_that_the_area_was_a_commonly_used_route._The_tracks_were_possibly_formed_by_the_same_%28d69086f1-e6b2-428f-9c1b-71a898713dbd%29.jpg/500px-Multiple_tracks_and_directions_suggest_that_the_area_was_a_commonly_used_route._The_tracks_were_possibly_formed_by_the_same_%28d69086f1-e6b2-428f-9c1b-71a898713dbd%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Multiple_tracks_and_directions_suggest_that_the_area_was_a_commonly_used_route._The_tracks_were_possibly_formed_by_the_same_%28d69086f1-e6b2-428f-9c1b-71a898713dbd%29.jpg"
+    },
+    {
+      "author": "National Park Service",
+      "credit": "National Park Service · Public domain",
+      "kind": "Images",
+      "label": "White Sands · Footprint of a giant ground sloth found in White Sands National Park",
+      "license": "Public domain",
+      "place": "White Sands",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Fossil_footprint%2C_Harlan%27s_ground_sloth%2C_White_Sands_National_Park%2C_New_Mexico%2C_United_States.jpg/500px-Fossil_footprint%2C_Harlan%27s_ground_sloth%2C_White_Sands_National_Park%2C_New_Mexico%2C_United_States.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Fossil_footprint%2C_Harlan%27s_ground_sloth%2C_White_Sands_National_Park%2C_New_Mexico%2C_United_States.jpg"
+    }
+  ],
   "site": "White Sands"
 }

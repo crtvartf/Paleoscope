@@ -165,5 +165,47 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Sonnyhill",
+      "credit": "Sonnyhill · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Assos · Assos-Tempel",
+      "license": "CC BY-SA 4.0",
+      "place": "Assos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Assos-Tempel.jpg/500px-Assos-Tempel.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Assos-Tempel.jpg"
+    },
+    {
+      "author": "Dietmar Giljohann at German Wikipedia",
+      "credit": "Dietmar Giljohann at German Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Assos · Temple of Athena in Assos, overlooking the Aegean",
+      "license": "CC BY-SA 3.0",
+      "place": "Assos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Assos_Tuerkei_Mrz2005.jpg/500px-Assos_Tuerkei_Mrz2005.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Assos_Tuerkei_Mrz2005.jpg"
+    },
+    {
+      "author": "self",
+      "credit": "self · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Assos · Ancient theatre of Assos overlooking the Aegean, with the island of Lesbos on the horizon to the right",
+      "license": "CC BY-SA 3.0",
+      "place": "Assos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Theatre%40Assos%28Turkey%29%2C_April_%2709.JPG/500px-Theatre%40Assos%28Turkey%29%2C_April_%2709.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Theatre%40Assos%28Turkey%29%2C_April_%2709.JPG"
+    },
+    {
+      "author": "Leon petrosyan",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Assos · City walls",
+      "license": "CC BY-SA 4.0",
+      "place": "Assos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Assos2.jpg/500px-Assos2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Assos2.jpg"
+    }
+  ],
   "site": "Assos"
 }

@@ -116,5 +116,67 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Wilson44691",
+      "credit": "Wilson44691 · CC0",
+      "kind": "Images",
+      "label": "Standing Stones of Stenness · Standing Stones of Stenness",
+      "license": "CC0",
+      "place": "Standing Stones of Stenness",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Standing_Stones_of_Stenness_062015.jpg/500px-Standing_Stones_of_Stenness_062015.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Standing_Stones_of_Stenness_062015.jpg"
+    },
+    {
+      "author": "William Day",
+      "credit": "William Day · Public domain",
+      "kind": "Images",
+      "label": "Standing Stones of Stenness · Stones of Stenness, Orkney, Scotland, 1829",
+      "license": "Public domain",
+      "place": "Standing Stones of Stenness",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Stenness_stones_1829.jpg/500px-Stenness_stones_1829.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stenness_stones_1829.jpg"
+    },
+    {
+      "author": "D. Gordon E. Robertson",
+      "credit": "D. Gordon E. Robertson · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Standing Stones of Stenness · Stenness, Watchstone",
+      "license": "CC BY-SA 3.0",
+      "place": "Standing Stones of Stenness",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Stenness%2C_Watchstone.jpg/500px-Stenness%2C_Watchstone.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stenness%2C_Watchstone.jpg"
+    },
+    {
+      "author": "Francis Sylvester Walker (1848–1916)",
+      "credit": "Francis Sylvester Walker (1848–1916) · Public domain",
+      "kind": "Images",
+      "label": "Standing Stones of Stenness · Francis Sylvester Walker etching, Stones of Stennis",
+      "license": "Public domain",
+      "place": "Standing Stones of Stenness",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Francis_Sylvester_Walker_etching%2C_Stones_of_Stennis.jpg/500px-Francis_Sylvester_Walker_etching%2C_Stones_of_Stennis.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Francis_Sylvester_Walker_etching%2C_Stones_of_Stennis.jpg"
+    },
+    {
+      "author": "Fantoman400",
+      "credit": "Fantoman400 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Standing Stones of Stenness · Standing Stones of Stenness",
+      "license": "CC BY-SA 3.0",
+      "place": "Standing Stones of Stenness",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Standing_Stones_of_Stenness.jpg/500px-Standing_Stones_of_Stenness.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Standing_Stones_of_Stenness.jpg"
+    },
+    {
+      "author": "The original uploader was Srvban at German Wikipedia . ( Original text: Elizabeth, Marchioness of Stafford )",
+      "credit": "The original uploader was Srvban at German Wikipedia . ( Original text: Elizabeth, Marchioness of Stafford ) · Public domain",
+      "kind": "Images",
+      "label": "Standing Stones of Stenness · Odin-Stone sketch",
+      "license": "Public domain",
+      "place": "Standing Stones of Stenness",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Odin-Stone_sketch.jpeg/500px-Odin-Stone_sketch.jpeg",
+      "url": "https://commons.wikimedia.org/wiki/File:Odin-Stone_sketch.jpeg"
+    }
+  ],
   "site": "Standing Stones of Stenness"
 }

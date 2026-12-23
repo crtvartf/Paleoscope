@@ -169,5 +169,87 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "S Marshall",
+      "credit": "S Marshall · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ness of Brodgar · Ness of Brodgar 19 - 6.7.",
+      "license": "CC BY-SA 4.0",
+      "place": "Ness of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Ness_of_Brodgar_19_-_6.7.16.jpg/500px-Ness_of_Brodgar_19_-_6.7.16.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ness_of_Brodgar_19_-_6.7.16.jpg"
+    },
+    {
+      "author": "S Marshall",
+      "credit": "S Marshall · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ness of Brodgar · Structure 1 in July 2016",
+      "license": "CC BY-SA 4.0",
+      "place": "Ness of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Ness_of_Brodgar_21_-_6.7.16.jpg/500px-Ness_of_Brodgar_21_-_6.7.16.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ness_of_Brodgar_21_-_6.7.16.jpg"
+    },
+    {
+      "author": "S Marshall",
+      "credit": "S Marshall · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ness of Brodgar · In this image taken in July 2016, structure 8 is visible to the rear. The prominent structure is structure 1.",
+      "license": "CC BY-SA 4.0",
+      "place": "Ness of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Ness_of_Brodgar_11_-_6.7.16.jpg/500px-Ness_of_Brodgar_11_-_6.7.16.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ness_of_Brodgar_11_-_6.7.16.jpg"
+    },
+    {
+      "author": "S Marshall",
+      "credit": "S Marshall · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ness of Brodgar · Archaeologists at work on structure 10 in July 2016",
+      "license": "CC BY-SA 4.0",
+      "place": "Ness of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Ness_of_Brodgar_18_-_6.7.16.jpg/500px-Ness_of_Brodgar_18_-_6.7.16.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ness_of_Brodgar_18_-_6.7.16.jpg"
+    },
+    {
+      "author": "S Marshall",
+      "credit": "S Marshall · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ness of Brodgar · Structure 12 in July 2016. Just visible at the back of this photograph is Neil Oliver .",
+      "license": "CC BY-SA 4.0",
+      "place": "Ness of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Ness_of_Brodgar_15_-_6.7.16.jpg/500px-Ness_of_Brodgar_15_-_6.7.16.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ness_of_Brodgar_15_-_6.7.16.jpg"
+    },
+    {
+      "author": "S Marshall",
+      "credit": "S Marshall · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ness of Brodgar · Structure 14 as it appeared in July 2016. The tarpaulins visible in this image are left over from when the site was covered and closed down (dig resta",
+      "license": "CC BY-SA 4.0",
+      "place": "Ness of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Ness_of_Brodgar_5_-_6.7.16.jpg/500px-Ness_of_Brodgar_5_-_6.7.16.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ness_of_Brodgar_5_-_6.7.16.jpg"
+    },
+    {
+      "author": "Kenny Arne Lang Antonsen",
+      "credit": "Kenny Arne Lang Antonsen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ness of Brodgar · Structure 10, artistic reconstruction c. 3000 BC",
+      "license": "CC BY-SA 4.0",
+      "place": "Ness of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Ness_of_Brodgar%2C_Structure_Ten.jpg/500px-Ness_of_Brodgar%2C_Structure_Ten.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ness_of_Brodgar%2C_Structure_Ten.jpg"
+    },
+    {
+      "author": "Gaius Cornelius",
+      "credit": "Gaius Cornelius · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ness of Brodgar · Dig at the Ness of Brodgar in August 2018",
+      "license": "CC BY-SA 4.0",
+      "place": "Ness of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Dig_at_the_Ness_of_Brodgar_in_August_2018_d.jpg/500px-Dig_at_the_Ness_of_Brodgar_in_August_2018_d.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dig_at_the_Ness_of_Brodgar_in_August_2018_d.jpg"
+    }
+  ],
   "site": "Ness of Brodgar"
 }

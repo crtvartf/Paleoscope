@@ -189,5 +189,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "8-hachiro",
+      "credit": "8-hachiro · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitora Tomb · The Kitora Tomb",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitora Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Kitora_201611a.jpg/500px-Kitora_201611a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kitora_201611a.jpg"
+    },
+    {
+      "author": "New Japan",
+      "credit": "New Japan · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kitora Tomb · Rear view of building that houses the Kitora Tomb",
+      "license": "CC BY-SA 3.0",
+      "place": "Kitora Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Kitora_Tomb2.jpg/500px-Kitora_Tomb2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kitora_Tomb2.jpg"
+    }
+  ],
   "site": "Kitora Tomb"
 }

@@ -189,5 +189,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Rueparadis",
+      "credit": "Rueparadis · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Lake Mungo · A close up of the Lake Mungo lunette",
+      "license": "CC BY-SA 4.0",
+      "place": "Lake Mungo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Lake_Mungo_lunette.jpg/500px-Lake_Mungo_lunette.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lake_Mungo_lunette.jpg"
+    }
+  ],
   "site": "Lake Mungo"
 }

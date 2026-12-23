@@ -49,8 +49,10 @@ with sync_playwright() as pw:
         p.locator('.row',has_text='Atlit Yam').click()
         symbol=p.locator('#detail [aria-label="Submerged site"]')
         assert symbol.is_visible()
+        # The card's photo gallery arrives just after it opens; hover once it is in place.
+        p.wait_for_selector('#photoStrip img',timeout=6000)
         symbol.hover()
-        assert p.is_visible('#detail .siteGlyphs [role=tooltip]')
+        p.wait_for_selector('#detail .siteGlyphs [role=tooltip]',state='visible',timeout=2000)
         p.click('#openLibrary')
         p.wait_for_selector('#library a')
         assert p.evaluate("document.querySelector('#library').scrollWidth<=document.querySelector('#library').clientWidth")
@@ -82,7 +84,7 @@ with sync_playwright() as pw:
         assert p.inner_text('#counts')=='24 sites',p.inner_text('#counts')
         p.click('#doneFeatures')
         p.click('#clearGlyph')
-        assert p.inner_text('#counts')=='207 sites'
+        assert p.inner_text('#counts')=='209 sites'
         p.fill('#query','Turkey')
         p.click('#featurePicker')
         assert p.is_enabled('[data-glyph=pyramid]')
@@ -92,7 +94,7 @@ with sync_playwright() as pw:
         p.click('#clearFeatures')
         assert p.locator('.row').count()==48
         p.click('#viewAll')
-        assert p.inner_text('#counts')=='207 sites'
+        assert p.inner_text('#counts')=='209 sites'
         assert p.input_value('#query')==''
         assert not p.locator('#scope,#key').count()
         assert p.evaluate('document.body.scrollWidth<=innerWidth')

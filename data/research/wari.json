@@ -39,5 +39,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Madeleine Price Ball",
+      "credit": "Madeleine Price Ball · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Wari · Tomb at Wari ruins near Ayacucho",
+      "license": "CC BY-SA 2.0",
+      "place": "Wari",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Tomb_at_Wari_ruins_near_Ayacucho.jpg/500px-Tomb_at_Wari_ruins_near_Ayacucho.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tomb_at_Wari_ruins_near_Ayacucho.jpg"
+    }
+  ],
   "site": "Wari"
 }

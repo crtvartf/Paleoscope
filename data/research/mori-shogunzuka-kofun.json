@@ -97,5 +97,57 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Mori Shōgunzuka Kofun · Mori-shogunzuka-kofun zenkei",
+      "license": "CC0",
+      "place": "Mori Shōgunzuka Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Mori-shogunzuka-kofun_zenkei.JPG/500px-Mori-shogunzuka-kofun_zenkei.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Mori-shogunzuka-kofun_zenkei.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Mori Shōgunzuka Kofun · Mori-shogunzuka-kofun sekishitsu (inside)",
+      "license": "CC0",
+      "place": "Mori Shōgunzuka Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Mori-shogunzuka-kofun_sekishitsu_%28inside%29.JPG/500px-Mori-shogunzuka-kofun_sekishitsu_%28inside%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Mori-shogunzuka-kofun_sekishitsu_%28inside%29.JPG"
+    },
+    {
+      "author": "G41rn8",
+      "credit": "G41rn8 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Mori Shōgunzuka Kofun · Shogunzuka IMG 20161013",
+      "license": "CC BY-SA 4.0",
+      "place": "Mori Shōgunzuka Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Shogunzuka_IMG_20161013_100138.jpg/500px-Shogunzuka_IMG_20161013_100138.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shogunzuka_IMG_20161013_100138.jpg"
+    },
+    {
+      "author": "G41rn8",
+      "credit": "G41rn8 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Mori Shōgunzuka Kofun · Shogunzuka IMG 20161013",
+      "license": "CC BY-SA 4.0",
+      "place": "Mori Shōgunzuka Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Shogunzuka_IMG_20161013_102106.jpg/500px-Shogunzuka_IMG_20161013_102106.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shogunzuka_IMG_20161013_102106.jpg"
+    },
+    {
+      "author": "G41rn8",
+      "credit": "G41rn8 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Mori Shōgunzuka Kofun · Shogunzuka IMG 20161013",
+      "license": "CC BY-SA 4.0",
+      "place": "Mori Shōgunzuka Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Shogunzuka_IMG_20161013_093555.jpg/500px-Shogunzuka_IMG_20161013_093555.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shogunzuka_IMG_20161013_093555.jpg"
+    }
+  ],
   "site": "Mori Shōgunzuka Kofun"
 }

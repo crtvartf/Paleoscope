@@ -97,5 +97,57 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Gaius Cornelius",
+      "credit": "Gaius Cornelius · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Barnhouse Settlement · Neolithic Barnhouse Settlement 2018a",
+      "license": "CC BY-SA 4.0",
+      "place": "Barnhouse Settlement",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Neolithic_Barnhouse_Settlement_2018a.jpg/500px-Neolithic_Barnhouse_Settlement_2018a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Neolithic_Barnhouse_Settlement_2018a.jpg"
+    },
+    {
+      "author": "Sandy Gerrard",
+      "credit": "Sandy Gerrard · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Barnhouse Settlement · Barnhouse settlement",
+      "license": "CC BY-SA 2.0",
+      "place": "Barnhouse Settlement",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Barnhouse_settlement1.jpg/500px-Barnhouse_settlement1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Barnhouse_settlement1.jpg"
+    },
+    {
+      "author": "Otter",
+      "credit": "Otter · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Barnhouse Settlement · Barnhouse Settlement 20110525 Structure 8 within wall",
+      "license": "CC BY-SA 3.0",
+      "place": "Barnhouse Settlement",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Barnhouse_Settlement_20110525_Structure_8_within_wall.jpg/500px-Barnhouse_Settlement_20110525_Structure_8_within_wall.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Barnhouse_Settlement_20110525_Structure_8_within_wall.jpg"
+    },
+    {
+      "author": "Stephen McKay",
+      "credit": "Stephen McKay · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Barnhouse Settlement · The Barnhouse Settlement - geograph.org.uk -",
+      "license": "CC BY-SA 2.0",
+      "place": "Barnhouse Settlement",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/The_Barnhouse_Settlement_-_geograph.org.uk_-_1446691.jpg/500px-The_Barnhouse_Settlement_-_geograph.org.uk_-_1446691.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Barnhouse_Settlement_-_geograph.org.uk_-_1446691.jpg"
+    },
+    {
+      "author": "Colin Smith",
+      "credit": "Colin Smith · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Barnhouse Settlement · Barnhouse Stone-age Village - geograph.org.uk -",
+      "license": "CC BY-SA 2.0",
+      "place": "Barnhouse Settlement",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Barnhouse_Stone-age_Village_-_geograph.org.uk_-_488352.jpg/500px-Barnhouse_Stone-age_Village_-_geograph.org.uk_-_488352.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Barnhouse_Stone-age_Village_-_geograph.org.uk_-_488352.jpg"
+    }
+  ],
   "site": "Barnhouse Settlement"
 }

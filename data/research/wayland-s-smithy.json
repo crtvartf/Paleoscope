@@ -111,5 +111,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Msemmett",
+      "credit": "Msemmett · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Wayland's Smithy · Wayland Smithy Long barrow",
+      "license": "CC BY-SA 3.0",
+      "place": "Wayland's Smithy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Wayland_Smithy_Long_barrow.jpg/500px-Wayland_Smithy_Long_barrow.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Wayland_Smithy_Long_barrow.jpg"
+    },
+    {
+      "author": "TristramBrelstaff",
+      "credit": "TristramBrelstaff · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Wayland's Smithy · The site is used for rituals by Modern Pagans",
+      "license": "CC BY-SA 3.0",
+      "place": "Wayland's Smithy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Waylands-smithy-2006-10-23.jpg/500px-Waylands-smithy-2006-10-23.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Waylands-smithy-2006-10-23.jpg"
+    },
+    {
+      "author": "User:Ethan Doyle White",
+      "credit": "User:Ethan Doyle White · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Wayland's Smithy · The top of the barrow",
+      "license": "CC BY-SA 3.0",
+      "place": "Wayland's Smithy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Waylands_Smithy_length.JPG/500px-Waylands_Smithy_length.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Waylands_Smithy_length.JPG"
+    }
+  ],
   "site": "Wayland's Smithy"
 }

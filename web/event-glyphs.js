@@ -64,14 +64,17 @@ export function eventPicker(events,markers){
     if(dialog.open)return
     draft={}
     host.replaceChildren()
-    const rows=[...events.map(e=>[e.bp,e.title,e.glyph]),[null,'Shipwreck · Water','shipwreck'],[null,'Comet impact','comet']]
-    for(const [age,title,type] of rows){
+    // One row per glyph type: events that share a glyph share its row, and a type no event uses keeps its own name.
+    const named=new Map()
+    for(const e of events)named.set(e.glyph,[...(named.get(e.glyph)||[]),e.title+'  ·  '+e.bp.toLocaleString('en-US')+' BP'])
+    for(const [type,title] of [['shipwreck','Shipwreck · Water'],['comet','Comet impact']])if(!named.has(type))named.set(type,[title])
+    for(const [type,titles] of named){
       if(!designs[type])continue
       draft[type]=[0,1,2].includes(saved[type])?saved[type]:0
       const row=document.createElement('fieldset')
       row.dataset.type=type
       const legend=document.createElement('legend')
-      legend.textContent=age?title+'  ·  '+age.toLocaleString('en-US')+' BP':title
+      legend.textContent=titles.join(', ')
       row.append(legend)
       designs[type].forEach(([name,path],i)=>{
         const b=document.createElement('button')

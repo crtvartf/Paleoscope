@@ -241,5 +241,77 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Gwen and James Anderson",
+      "credit": "Gwen and James Anderson · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Gough's Cave · Goughscave",
+      "license": "CC BY-SA 2.0",
+      "place": "Gough's Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Goughscave.jpg/500px-Goughscave.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Goughscave.jpg"
+    },
+    {
+      "author": "Philippa Crabbe",
+      "credit": "Philippa Crabbe · CC BY 2.0",
+      "kind": "Images",
+      "label": "Gough's Cave · The entrance to Gough's Cave",
+      "license": "CC BY 2.0",
+      "place": "Gough's Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Gough%27s_cave_entrance%2C_Cheddar.jpg/500px-Gough%27s_cave_entrance%2C_Cheddar.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gough%27s_cave_entrance%2C_Cheddar.jpg"
+    },
+    {
+      "author": "Rwendland",
+      "credit": "Rwendland · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Gough's Cave · Alladdin's Cave, a chamber and mirror pool inside Gough's Cave",
+      "license": "CC BY-SA 4.0",
+      "place": "Gough's Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Gough%27s_Cave%2C_Alladdin%27s_Cave.jpg/500px-Gough%27s_Cave%2C_Alladdin%27s_Cave.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gough%27s_Cave%2C_Alladdin%27s_Cave.jpg"
+    },
+    {
+      "author": "Gary Bembridge",
+      "credit": "Gary Bembridge · CC BY 2.0",
+      "kind": "Images",
+      "label": "Gough's Cave · Cheddar cheese maturing in the cave",
+      "license": "CC BY 2.0",
+      "place": "Gough's Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Cheddar_cave_cheese.jpg/500px-Cheddar_cave_cheese.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cheddar_cave_cheese.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Gough's Cave · Skull cup from Gough's cave",
+      "license": "CC BY-SA 3.0",
+      "place": "Gough's Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Gough%27s_Cave_skull_potentially_evidencing_cannibalism.jpg/500px-Gough%27s_Cave_skull_potentially_evidencing_cannibalism.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gough%27s_Cave_skull_potentially_evidencing_cannibalism.jpg"
+    },
+    {
+      "author": "José-Manuel Benito Alvarez",
+      "credit": "José-Manuel Benito Alvarez · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Gough's Cave · Fractured part of a human skull from the Magdalenian occupation of Gough's Cave",
+      "license": "CC BY-SA 4.0",
+      "place": "Gough's Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Skull_of_Gough%27s_Cave.jpg/500px-Skull_of_Gough%27s_Cave.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Skull_of_Gough%27s_Cave.jpg"
+    },
+    {
+      "author": "Emőke Dénes",
+      "credit": "Emőke Dénes · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Gough's Cave · Skeleton of Cheddar Man",
+      "license": "CC BY-SA 4.0",
+      "place": "Gough's Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Em_-_Cheddar_Man_-_2.jpg/500px-Em_-_Cheddar_Man_-_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Em_-_Cheddar_Man_-_2.jpg"
+    }
+  ],
   "site": "Gough's Cave"
 }

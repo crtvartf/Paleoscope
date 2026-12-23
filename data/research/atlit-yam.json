@@ -143,5 +143,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Hanay",
+      "credit": "Hanay · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Atlit Yam · Atlit-Yam, Ritual structure made of stones",
+      "license": "CC BY-SA 3.0",
+      "place": "Atlit Yam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Atlit-Yam%2C_Ritual_structure_made_of_stones.JPG/500px-Atlit-Yam%2C_Ritual_structure_made_of_stones.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Atlit-Yam%2C_Ritual_structure_made_of_stones.JPG"
+    },
+    {
+      "author": "Hanay",
+      "credit": "Hanay · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Atlit Yam · Atlit-Yam, Ritual structure made of stones, artist's reconstruction",
+      "license": "CC BY-SA 3.0",
+      "place": "Atlit Yam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Atlit-Yam%2C_Ritual_structure_made_of_stones%2C_restoration.JPG/500px-Atlit-Yam%2C_Ritual_structure_made_of_stones%2C_restoration.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Atlit-Yam%2C_Ritual_structure_made_of_stones%2C_restoration.JPG"
+    },
+    {
+      "author": "Hanay",
+      "credit": "Hanay · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Atlit Yam · Human skeleton in flexed position, discovered at Atlit Yam",
+      "license": "CC BY-SA 3.0",
+      "place": "Atlit Yam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Alit-Yam_%E2%80%93_Human_skeleton.JPG/500px-Alit-Yam_%E2%80%93_Human_skeleton.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Alit-Yam_%E2%80%93_Human_skeleton.JPG"
+    }
+  ],
   "site": "Atlit Yam"
 }

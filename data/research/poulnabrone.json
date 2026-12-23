@@ -61,5 +61,47 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "User Kglavin on en.wikipedia",
+      "credit": "User Kglavin on en.wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Poulnabrone · Paulnabrone",
+      "license": "Public domain",
+      "place": "Poulnabrone",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Paulnabrone.jpg/500px-Paulnabrone.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Paulnabrone.jpg"
+    },
+    {
+      "author": "jai",
+      "credit": "jai · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Poulnabrone · View with karst limestone pavement in foreground",
+      "license": "CC BY-SA 2.0",
+      "place": "Poulnabrone",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Poulnabrone_Tomb_and_surrounding_land_-_geograph.org.uk_-_491420.jpg/500px-Poulnabrone_Tomb_and_surrounding_land_-_geograph.org.uk_-_491420.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Poulnabrone_Tomb_and_surrounding_land_-_geograph.org.uk_-_491420.jpg"
+    },
+    {
+      "author": "Jon Sullivan",
+      "credit": "Jon Sullivan · Public domain",
+      "kind": "Images",
+      "label": "Poulnabrone · View from the south-side, with a portal stone at the right (east-facing side)",
+      "license": "Public domain",
+      "place": "Poulnabrone",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Paulnabrone_tombs_dolmens_burren_rocks.jpg/500px-Paulnabrone_tombs_dolmens_burren_rocks.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Paulnabrone_tombs_dolmens_burren_rocks.jpg"
+    },
+    {
+      "author": "Einaz80",
+      "credit": "Einaz80 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Poulnabrone · Another view of the dolmen",
+      "license": "CC BY-SA 4.0",
+      "place": "Poulnabrone",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Poulnabrone_Dolmen_1.jpg/500px-Poulnabrone_Dolmen_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Poulnabrone_Dolmen_1.jpg"
+    }
+  ],
   "site": "Poulnabrone"
 }

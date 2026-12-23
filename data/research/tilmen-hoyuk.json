@@ -59,5 +59,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tilmen Höyük · Tilmen",
+      "license": "CC BY-SA 3.0",
+      "place": "Tilmen Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Tilmen1.jpg/500px-Tilmen1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tilmen1.jpg"
+    },
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tilmen Höyük · King's palace at Tilmen Höyük",
+      "license": "CC BY-SA 3.0",
+      "place": "Tilmen Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Tilmen4.jpg/500px-Tilmen4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tilmen4.jpg"
+    }
+  ],
   "site": "Tilmen Höyük"
 }

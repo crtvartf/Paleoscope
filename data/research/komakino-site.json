@@ -2,6 +2,24 @@
   "claims": [
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "komakino-site-1334b3fb",
+      "kind": "observation",
+      "note": "The site lies a short distance, about 20 minutes by car, south of the Sannai-Maruyama Site.",
+      "old": -1,
+      "part": "general",
+      "place": "Komakino Site",
+      "quote": "The site is located a short distance (approximately 20 minutes by car) to the south of the famous Sannai-Maruyama Site .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Komakino Site",
+        "url": "https://en.wikipedia.org/wiki/Komakino_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
         "circle"
       ],
@@ -37,6 +55,24 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Komakino Site",
         "url": "https://en.wikipedia.org/wiki/Komakino_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "komakino-site-84b633a4",
+      "kind": "observation",
+      "note": "The Komakino Site Preservation Museum in Aomori displays artifacts unearthed from the stone circle and uses models to explain how it was created.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Komakino Stone Circle",
+      "quote": "In addition to displaying artifacts unearthed from the Komakino Stone Circle, this facility uses models to explain in detail how the stone circle was created.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Komakino Site",
+        "title": "Komakino Stone Circle – 【official website】World Heritage Jomon Prehistoric Sites in Northern Japan",
+        "url": "https://jomon-japan.jp/en/jomon-sites/komakino"
       },
       "young": -1
     },
@@ -79,6 +115,24 @@
     {
       "author": "researcher",
       "glyphs": [],
+      "id": "komakino-site-e6d94c8b",
+      "kind": "observation",
+      "note": "The plateau lies at an altitude of 80 to 160 m, overlooking the Aomori Plain.",
+      "old": -1,
+      "part": "general",
+      "place": "Komakino Site",
+      "quote": "at an altitude of 80 to 160 meters overlooking the Aomori Plain",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Komakino Site",
+        "url": "https://en.wikipedia.org/wiki/Komakino_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
       "id": "komakino-site-ff6a0d2b",
       "kind": "phase",
       "note": "The site contains the ruins of a late Jōmon settlement dated to about 2000–1500 BC.",
@@ -93,6 +147,18 @@
         "url": "https://en.wikipedia.org/wiki/Komakino_Site"
       },
       "young": 3500
+    }
+  ],
+  "images": [
+    {
+      "author": "Sapphire at Japanese Wikipedia",
+      "credit": "Sapphire at Japanese Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Komakino Site · 小牧野遺跡",
+      "license": "CC BY-SA 3.0",
+      "place": "Komakino Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/%E5%B0%8F%E7%89%A7%E9%87%8E%E9%81%BA%E8%B7%A11.jpg/500px-%E5%B0%8F%E7%89%A7%E9%87%8E%E9%81%BA%E8%B7%A11.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E7%89%A7%E9%87%8E%E9%81%BA%E8%B7%A11.jpg"
     }
   ],
   "site": "Komakino Site"

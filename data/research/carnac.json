@@ -64,5 +64,317 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Steffen Heilfort",
+      "credit": "Steffen Heilfort · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · 4748.1099 Menhire, bis zu 4 Meter hoch, von OstnachWest in 1167 Meter Langen Alignements (Granit-Steinreihen) in einem Halbkreis endend Le Ménec, Carn",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/4748.1099_Menhire%2C_bis_zu_4_Meter_hoch%2C_von_OstnachWest_in_1167_Meter_Langen_Alignements_%28Granit-Steinreihen%29_in_einem_Halbkreis_endend_Le_M%C3%A9nec%2C_Carnac%2C_Departement_Morbihan%2C_Bretagne_Steffen_Heilfort.jpg/500px-4748.1099_Menhire%2C_bis_zu_4_Meter_hoch%2C_von_OstnachWest_in_1167_Meter_Langen_Alignements_%28Granit-Steinreihen%29_in_einem_Halbkreis_endend_Le_M%C3%A9nec%2C_Carnac%2C_Departement_Morbihan%2C_Bretagne_Steffen_Heilfort.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:4748.1099_Menhire%2C_bis_zu_4_Meter_hoch%2C_von_OstnachWest_in_1167_Meter_Langen_Alignements_%28Granit-Steinreihen%29_in_einem_Halbkreis_endend_Le_M%C3%A9nec%2C_Carnac%2C_Departement_Morbihan%2C_Bretagne_Steffen_Heilfort.jpg"
+    },
+    {
+      "author": "Snjeschok",
+      "credit": "Snjeschok · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · The Ménec alignments, the best-known megalithic site among the Carnac stones",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Carnac_megalith_alignment_1.jpg/500px-Carnac_megalith_alignment_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Carnac_megalith_alignment_1.jpg"
+    },
+    {
+      "author": "Myrabella",
+      "credit": "Myrabella · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · Stones in the Kerlescan alignments",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Alignement_Kerlescan_Carnac.jpg/500px-Alignement_Kerlescan_Carnac.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Alignement_Kerlescan_Carnac.jpg"
+    },
+    {
+      "author": "Lionel Allorge",
+      "credit": "Lionel Allorge · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · Megalithic alignments at Carnac",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/M%C3%A9galithes_vus_depuis_la_Maison_des_M%C3%A9galithes_%C3%A0_Carnac_le_1er_septembre_2019_-_2.jpg/500px-M%C3%A9galithes_vus_depuis_la_Maison_des_M%C3%A9galithes_%C3%A0_Carnac_le_1er_septembre_2019_-_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:M%C3%A9galithes_vus_depuis_la_Maison_des_M%C3%A9galithes_%C3%A0_Carnac_le_1er_septembre_2019_-_2.jpg"
+    },
+    {
+      "author": "Marek . 69 talk",
+      "credit": "Marek . 69 talk · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · Kermario",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Kermario.JPG/500px-Kermario.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Kermario.JPG"
+    },
+    {
+      "author": "Marek . 69 talk",
+      "credit": "Marek . 69 talk · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · Kerlescan",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Kerlescan.JPG/500px-Kerlescan.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Kerlescan.JPG"
+    },
+    {
+      "author": "Marek . 69 talk",
+      "credit": "Marek . 69 talk · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · Menec",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Menec.JPG/500px-Menec.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Menec.JPG"
+    },
+    {
+      "author": "Szilas",
+      "credit": "Szilas · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carnac · Le Menec alignments with the Saint-Michel tumulus in the distance",
+      "license": "CC BY-SA 4.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/View_of_the_Carnac_stone_lines_and_the_tumulus_St_Michel%2C_c_1862%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac.jpg/500px-View_of_the_Carnac_stone_lines_and_the_tumulus_St_Michel%2C_c_1862%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_the_Carnac_stone_lines_and_the_tumulus_St_Michel%2C_c_1862%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac.jpg"
+    },
+    {
+      "author": "Yolan Chériaux, YolanC",
+      "credit": "Yolan Chériaux, YolanC · CC BY 2.0",
+      "kind": "Images",
+      "label": "Carnac · Tumulus of Saint-Michel",
+      "license": "CC BY 2.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Tumulus_carnac.jpg/500px-Tumulus_carnac.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tumulus_carnac.jpg"
+    },
+    {
+      "author": "Stéphane Batigne",
+      "credit": "Stéphane Batigne · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · Tumulus of Tumiac",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Tumulus_Tumiac.jpg/500px-Tumulus_Tumiac.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tumulus_Tumiac.jpg"
+    },
+    {
+      "author": "Llann Wé²",
+      "credit": "Llann Wé² · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · Entrance to the Mané-er-Hroëk burial chamber",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/W1541-Locmariaquer_ManeErHroech_80783.JPG/500px-W1541-Locmariaquer_ManeErHroech_80783.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:W1541-Locmariaquer_ManeErHroech_80783.JPG"
+    },
+    {
+      "author": "Szilas",
+      "credit": "Szilas · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carnac · Callais necklace, 99+",
+      "license": "CC BY-SA 4.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Callais_necklace%2C_99%2B9.jpg/500px-Callais_necklace%2C_99%2B9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Callais_necklace%2C_99%2B9.jpg"
+    },
+    {
+      "author": "Cangadoba",
+      "credit": "Cangadoba · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carnac · Collier néolithique en variscite",
+      "license": "CC BY-SA 4.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Collier_n%C3%A9olithique_en_variscite.jpg/500px-Collier_n%C3%A9olithique_en_variscite.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Collier_n%C3%A9olithique_en_variscite.jpg"
+    },
+    {
+      "author": "Vassil",
+      "credit": "Vassil · CC0",
+      "kind": "Images",
+      "label": "Carnac · Callais Neolithique Musée Vannes 19082012",
+      "license": "CC0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_05.jpg/500px-Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_05.jpg"
+    },
+    {
+      "author": "Vassil",
+      "credit": "Vassil · CC0",
+      "kind": "Images",
+      "label": "Carnac · Callais Neolithique Musée Vannes 19082012",
+      "license": "CC0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_04.jpg/500px-Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_04.jpg"
+    },
+    {
+      "author": "Vassil",
+      "credit": "Vassil · CC0",
+      "kind": "Images",
+      "label": "Carnac · Callais Neolithique Musée Vannes 19082012",
+      "license": "CC0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_01.jpg/500px-Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_01.jpg"
+    },
+    {
+      "author": "Vassil",
+      "credit": "Vassil · CC0",
+      "kind": "Images",
+      "label": "Carnac · Callais Neolithique Musée Vannes 19082012",
+      "license": "CC0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_03.jpg/500px-Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Callais_Neolithique_Mus%C3%A9e_Vannes_19082012_03.jpg"
+    },
+    {
+      "author": "Szilas",
+      "credit": "Szilas · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carnac · Polished axes from alpine jadeit, Musée de Préhistoire, Carnac, 2019-09-05",
+      "license": "CC BY-SA 4.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Polished_axes_from_alpine_jadeit%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05_.jpg/500px-Polished_axes_from_alpine_jadeit%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05_.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Polished_axes_from_alpine_jadeit%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05_.jpg"
+    },
+    {
+      "author": "Szilas",
+      "credit": "Szilas · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carnac · Polished stone rings, Musée de Préhistoire, Carnac, 2019-09-",
+      "license": "CC BY-SA 4.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Polished_stone_rings%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg/500px-Polished_stone_rings%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Polished_stone_rings%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg"
+    },
+    {
+      "author": "Szilas",
+      "credit": "Szilas · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carnac · Polished stone axes from Kerham, Musée de Préhistoire, Carnac, 2019-09-",
+      "license": "CC BY-SA 4.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Polished_stone_axes_from_Kerham%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg/500px-Polished_stone_axes_from_Kerham%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Polished_stone_axes_from_Kerham%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg"
+    },
+    {
+      "author": "Szilas",
+      "credit": "Szilas · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carnac · Polished stone axes made from alpine rocks, Musée de Préhistoire, Carnac, 2019-09-",
+      "license": "CC BY-SA 4.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Polished_stone_axes_made_from_alpine_rocks%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg/500px-Polished_stone_axes_made_from_alpine_rocks%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Polished_stone_axes_made_from_alpine_rocks%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg"
+    },
+    {
+      "author": "Calame",
+      "credit": "Calame · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · Axe polished",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Axe_polished.JPG/500px-Axe_polished.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Axe_polished.JPG"
+    },
+    {
+      "author": "Szilas",
+      "credit": "Szilas · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carnac · Pieces of stone axes, Musée de Préhistoire, Carnac, 2019-09-05 txt",
+      "license": "CC BY-SA 4.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Pieces_of_stone_axes%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05_txt.jpg/500px-Pieces_of_stone_axes%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05_txt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pieces_of_stone_axes%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05_txt.jpg"
+    },
+    {
+      "author": "Szilas",
+      "credit": "Szilas · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carnac · Display of finds from the Tumulus Saint-Michel, Musée de Préhistoire, Carnac, 2019-09-",
+      "license": "CC BY-SA 4.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Display_of_finds_from_the_Tumulus_Saint-Michel%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg/500px-Display_of_finds_from_the_Tumulus_Saint-Michel%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Display_of_finds_from_the_Tumulus_Saint-Michel%2C_Mus%C3%A9e_de_Pr%C3%A9histoire%2C_Carnac%2C_2019-09-05.jpg"
+    },
+    {
+      "author": "Stevage",
+      "credit": "Stevage · CC BY 2.5",
+      "kind": "Images",
+      "label": "Carnac · The dolmen Er-Roc'h-Feutet. An inscription next to every standing stone formation proclaims ownership by the state of France.",
+      "license": "CC BY 2.5",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Dolmen_Roch-Feutet.JPG/500px-Dolmen_Roch-Feutet.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_Roch-Feutet.JPG"
+    },
+    {
+      "author": "Michael Kranewitter",
+      "credit": "Michael Kranewitter · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · The Dolmen of Kercado, constructed c . 4600 BCE — smaller and older than St. Michel",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Tumulus_de_Kercado_2005_02.jpg/500px-Tumulus_de_Kercado_2005_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tumulus_de_Kercado_2005_02.jpg"
+    },
+    {
+      "author": "Myrabella",
+      "credit": "Myrabella · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · The Crucuno dolmen",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Crucuno_dolmen.jpg/500px-Crucuno_dolmen.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Crucuno_dolmen.jpg"
+    },
+    {
+      "author": "Stevage",
+      "credit": "Stevage · CC BY 2.5",
+      "kind": "Images",
+      "label": "Carnac · The Manio \"Giant\"",
+      "license": "CC BY 2.5",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Carnac_Geant_du_Manio.jpg/500px-Carnac_Geant_du_Manio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Carnac_Geant_du_Manio.jpg"
+    },
+    {
+      "author": "Marek . 69 talk",
+      "credit": "Marek . 69 talk · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Carnac · Large upright in the Ménec alignment",
+      "license": "CC BY-SA 3.0",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Menec_Single.JPG/500px-Menec_Single.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Menec_Single.JPG"
+    },
+    {
+      "author": "Stevage",
+      "credit": "Stevage · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Carnac · The Ménec alignments of some 1,100 stones in 11 columns",
+      "license": "CC BY-SA 2.5",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Carnac_M%C3%A9nec_alignments.jpg/500px-Carnac_M%C3%A9nec_alignments.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Carnac_M%C3%A9nec_alignments.jpg"
+    },
+    {
+      "author": "Stevage",
+      "credit": "Stevage · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Carnac · Sheep grazing around the Kerlescan alignment, part of a new management strategy",
+      "license": "CC BY-SA 2.5",
+      "place": "Carnac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Carnac_Kerlescan_sheep.jpg/500px-Carnac_Kerlescan_sheep.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Carnac_Kerlescan_sheep.jpg"
+    }
+  ],
   "site": "Carnac"
 }

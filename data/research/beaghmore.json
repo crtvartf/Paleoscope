@@ -115,5 +115,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Wax0nightmare",
+      "credit": "Wax0nightmare · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Beaghmore · A stone circle at Beaghmore.",
+      "license": "CC BY-SA 4.0",
+      "place": "Beaghmore",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/A_stone_circle_at_Beaghmore..jpg/500px-A_stone_circle_at_Beaghmore..jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:A_stone_circle_at_Beaghmore..jpg"
+    },
+    {
+      "author": "Wax0nightmare",
+      "credit": "Wax0nightmare · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Beaghmore · A stone row at Beaghmore.",
+      "license": "CC BY-SA 4.0",
+      "place": "Beaghmore",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Stone_row_at_Beaghmore..jpg/500px-Stone_row_at_Beaghmore..jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stone_row_at_Beaghmore..jpg"
+    },
+    {
+      "author": "Wax0nightmare",
+      "credit": "Wax0nightmare · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Beaghmore · A cairn at Beaghmore.",
+      "license": "CC BY-SA 4.0",
+      "place": "Beaghmore",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/A_cairn_at_Beaghmore..jpg/500px-A_cairn_at_Beaghmore..jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:A_cairn_at_Beaghmore..jpg"
+    }
+  ],
   "site": "Beaghmore"
 }
