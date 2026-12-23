@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 # Words of three letters or fewer (el, la, ta, abu, red, ...) are ignored by length for the same reason.
 GENERIC = {
     # English landscape and monument nouns and adjectives (Arbor Low, Long Meg, Aswan Quarry, South Abydos,
-    # Mazı Underground City, Takasago Burial Site, Hoshigatō Obsidian Mine Site, ...).
+    # Takasago Burial Site, Hoshigatō Obsidian Mine Site, ...).
     'arbor', 'barrow', 'bent', 'burial', 'cave', 'chambered', 'circle', 'circles', 'city', 'giant', 'great', 'head',
     'hill', 'lake', 'long', 'mound', 'mounds', 'mount', 'obsidian', 'pyramid', 'quarry', 'ring', 'sands', 'shell', 'site',
     'south', 'standing', 'star', 'stone', 'stones', 'temple', 'tomb', 'underground', 'west', 'white',
@@ -17,10 +17,10 @@ GENERIC = {
     # (İvriz relief, Barnhouse Settlement, Durrington Walls).
     'relief', 'settlement', 'walls',
     # Common nouns in Turkish, Spanish, Quechua, Arabic, Khmer, Japanese and Scots place names:
-    # tell/tepe/tepesi/höyük (mound), cueva (cave), cerro (hill), huaca (shrine), deir (monastery),
+    # tell/tepe/tepesi/höyük (mound), han (inn, and the underground city Han), cueva (cave), cerro (hill), huaca (shrine), deir (monastery),
     # preah (sacred), beng (pond), chan (plain), kosk (pavilion), mori (forest), odai (heights),
     # knap (hillock), ness (headland).
-    'tell', 'tepe', 'tepesi', 'hoyuk', 'cueva', 'cerro', 'huaca', 'deir', 'preah', 'beng', 'chan', 'kosk',
+    'tell', 'tepe', 'tepesi', 'hoyuk', 'han', 'cueva', 'cerro', 'huaca', 'deir', 'preah', 'beng', 'chan', 'kosk',
     'mori', 'odai', 'knap', 'ness',
 }
 

@@ -107,7 +107,7 @@ with sync_playwright() as pw:
     assert 'Meltwater pulse 1B' in choices.first.locator('legend').inner_text()
     p.locator('#eventOptions fieldset[data-type=shipwreck] button').nth(1).click()
     p.click('#useGlyphs')
-    assert p.locator('[data-glyph=shipwreck] svg.water path').get_attribute('d').startswith('M2 8l8')
+    assert p.locator('[data-glyph=shipwreck] svg.water path').get_attribute('d').startswith('M2 2.5l8')
     p.goto(URL)
     p.reload()
     p.wait_for_selector('.pin:visible')

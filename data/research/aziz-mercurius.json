@@ -5,12 +5,12 @@
       "glyphs": [
         "shaft"
       ],
-      "id": "aziz-mercurius-underground-city-0a5dce8a",
+      "id": "aziz-mercurius-0a5dce8a",
       "kind": "observation",
       "note": "The leaflet says one access from the first to the second level is a vertical passage climbed using hollows cut on either side.",
       "old": -1,
       "part": "second-level access",
-      "place": "Aziz Mercurius Underground City",
+      "place": "Aziz Mercurius",
       "quote": "Here it is accessed by pressing the hollows carved on either side.",
       "source": {
         "class": "curated",
@@ -23,12 +23,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "aziz-mercurius-underground-city-5988fade",
+      "id": "aziz-mercurius-5988fade",
       "kind": "interpretation",
       "note": "Showcaves explains the name by Saint Mercurius, a soldier of AD 225-250 exiled to Cappadocia; the name does not date the rooms themselves.",
       "old": -1,
       "part": "",
-      "place": "Aziz Mercurius Underground City",
+      "place": "Aziz Mercurius",
       "quote": "Mercurius (225-250 AD) was a Roman soldier who was exiled to Cappadocia by the Roman Emperor after he declared that he was a Christ.",
       "source": {
         "class": "independent",
@@ -43,12 +43,12 @@
       "glyphs": [
         "relief"
       ],
-      "id": "aziz-mercurius-underground-city-5f954a21",
+      "id": "aziz-mercurius-5f954a21",
       "kind": "observation",
       "note": "A room beside the shrine has reliefs carved in the stone that look like a duck or swan.",
       "old": -1,
       "part": "Develi Dam",
-      "place": "Aziz Mercurius Underground City",
+      "place": "Aziz Mercurius",
       "quote": "Bu mekanın yanındaki odada ise taşa kazınmış ördek veya kuğuya benzeyen kabartmalar bulunmaktadır.",
       "source": {
         "class": "curated",
@@ -63,12 +63,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "aziz-mercurius-underground-city-7f813d2f",
+      "id": "aziz-mercurius-7f813d2f",
       "kind": "observation",
       "note": "The entrance is through a Seljuk-period han that locals call Develik, and the three cleared levels are part of a seven-level city.",
       "old": -1,
       "part": "entrance",
-      "place": "Aziz Mercurius Underground City",
+      "place": "Aziz Mercurius",
       "quote": "Yeraltı şehrine halkın Develik olarak ifade ettiği Selçuklu döneminden kalma bir handan giriliyor.",
       "source": {
         "class": "curated",
@@ -81,12 +81,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "aziz-mercurius-underground-city-950de9f8",
+      "id": "aziz-mercurius-950de9f8",
       "kind": "interpretation",
       "note": "The directorate adds that the place saw most use in the Eastern Roman period; the AD 250s and Eastern Roman statements are not reconciled on the page.",
       "old": -1,
       "part": "",
-      "place": "Aziz Mercurius Underground City",
+      "place": "Aziz Mercurius",
       "quote": "Burası Doğu Roma döneminde daha çok kullanım görmüştür.",
       "source": {
         "class": "curated",
@@ -101,12 +101,12 @@
       "glyphs": [
         "remains"
       ],
-      "id": "aziz-mercurius-underground-city-970855a5",
+      "id": "aziz-mercurius-970855a5",
       "kind": "observation",
       "note": "Excavation in the church opened 20 graves of children and adults, most with skeletons.",
       "old": -1,
       "part": "church floor graves",
-      "place": "Aziz Mercurius Underground City",
+      "place": "Aziz Mercurius",
       "quote": "Kilise içinde yapılar kazılarda çocuk ve yetişkinlerden oluşan 20 mezar açığa çıkarılırken, çoğunda iskelet bulundu.",
       "source": {
         "class": "curated",
@@ -121,12 +121,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "aziz-mercurius-underground-city-a863f06e",
+      "id": "aziz-mercurius-a863f06e",
       "kind": "observation",
       "note": "The directorate says the church resembles a cathedral, unlike the small churches of other underground cities.",
       "old": -1,
       "part": "church",
-      "place": "Aziz Mercurius Underground City",
+      "place": "Aziz Mercurius",
       "quote": "Yeraltı şehirlerinde bulunan kiliseler genelde küçükken, burada bulunan kilise bir katedrali andırmaktadır.",
       "source": {
         "class": "curated",
@@ -139,12 +139,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "aziz-mercurius-underground-city-c870349a",
+      "id": "aziz-mercurius-c870349a",
       "kind": "phase",
       "note": "The directorate says the city and church were in common use as a refuge in the AD 250s, when Christianity was banned; it gives no dated find, and the date follows the namesake saint.",
       "old": 1750,
       "part": "",
-      "place": "Aziz Mercurius Underground City",
+      "place": "Aziz Mercurius",
       "quote": "Aziz Mercurius Yeraltı Şehri ve kilisesi, Hıristiyanlığın yasak olduğu M.S. 250'li yıllarda yaygın olarak kullanılırken, bu dönemde daha çok sığınak olarak kullanılmıştır.",
       "source": {
         "class": "curated",
@@ -159,12 +159,12 @@
       "glyphs": [
         "remains"
       ],
-      "id": "aziz-mercurius-underground-city-e10fa513",
+      "id": "aziz-mercurius-e10fa513",
       "kind": "observation",
       "note": "In one grave a man and a woman were laid one above the other in the same sarcophagus.",
       "old": -1,
       "part": "church floor graves",
-      "place": "Aziz Mercurius Underground City",
+      "place": "Aziz Mercurius",
       "quote": "Kilise içindeki mezarlardan birinde ise bir erkek ve kadın aynı lahit içinde üst üste konulmuştur.",
       "source": {
         "class": "curated",
@@ -179,12 +179,12 @@
       "glyphs": [
         "ceramic"
       ],
-      "id": "aziz-mercurius-underground-city-ffb16d68",
+      "id": "aziz-mercurius-ffb16d68",
       "kind": "observation",
       "note": "Storage jars were uncovered during work inside the city.",
       "old": -1,
       "part": "",
-      "place": "Aziz Mercurius Underground City",
+      "place": "Aziz Mercurius",
       "quote": "Yeraltı şehri içinde yapılan çalışmalarda erzak küpleri açığa çıkartıldı.",
       "source": {
         "class": "curated",
@@ -195,5 +195,5 @@
       "young": -1
     }
   ],
-  "site": "Aziz Mercurius Underground City"
+  "site": "Aziz Mercurius"
 }

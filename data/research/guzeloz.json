@@ -6,12 +6,12 @@
         "under",
         "shaft"
       ],
-      "id": "guzeloz-underground-city-332f37a1",
+      "id": "guzeloz-332f37a1",
       "kind": "observation",
       "note": "The main tunnel is about 4 m wide and 2 m high and rises at 20 degrees for 54 m to the upper level through a 6.5 m shaft.",
       "old": -1,
       "part": "main tunnel",
-      "place": "Güzelöz Underground City",
+      "place": "Güzelöz",
       "quote": "ortalama 4 metre eninde ve 2 metre yüksekliğindedir, 20 derece eğimle 54 metre devam ederek üst kata yaklaşır. Tünelin son bölümünde, üst kota ulaşan 6,5 metre yüksekliğinde bir baca bulunmaktadır.",
       "source": {
         "class": "curated",
@@ -26,12 +26,12 @@
       "glyphs": [
         "trapdoor"
       ],
-      "id": "guzeloz-underground-city-3af9eaad",
+      "id": "guzeloz-3af9eaad",
       "kind": "observation",
       "note": "Two door stones at the lower entrance are 1.92 m across, described as the largest known in Cappadocia.",
       "old": -1,
       "part": "lower entrance",
-      "place": "Güzelöz Underground City",
+      "place": "Güzelöz",
       "quote": "Alt girişte bulunan iki kapı taşı 1,92 metre çapındadır ve bu ölçüleriyle Kapadokya’da bilinen en büyük kapı taşlarıdır.",
       "source": {
         "class": "curated",
@@ -47,12 +47,12 @@
         "under",
         "trapdoor"
       ],
-      "id": "guzeloz-underground-city-a85bcabf",
+      "id": "guzeloz-a85bcabf",
       "kind": "observation",
       "note": "The two-level city's present entrance is a collapse; the original entrance is a stone-door-guarded tunnel behind a rock-cut three-room house about 40 m higher.",
       "old": -1,
       "part": "entrances",
-      "place": "Güzelöz Underground City",
+      "place": "Güzelöz",
       "quote": "İki katlı olan yeraltı şehrinde günümüzde kullanılan çöküntü özgün giriş değildir; asıl giriş, bu çöküntünün yaklaşık 40 metre üstündeki kayalık duvarda kayalara oyularak inşa edilmiş üç odalı bir evin arka duvarındaki, taş kapıyla savunulan tüneldir.",
       "source": {
         "class": "curated",
@@ -67,12 +67,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "guzeloz-underground-city-d6327c88",
+      "id": "guzeloz-d6327c88",
       "kind": "interpretation",
       "note": "The inventory notes no dwelling space and suggests living areas may lie beyond the blocked lower tunnel towards the old village.",
       "old": -1,
       "part": "lower level",
-      "place": "Güzelöz Underground City",
+      "place": "Güzelöz",
       "quote": "Alt kotta köye doğru uzanan tıkalı tünelin devamında yaşam yerleri bulunması ya da tıkalı bölümden sonra yaklaşık 100 metre daha ilerleyerek eski köy yerleşimlerine ulaşması mümkündür.",
       "source": {
         "class": "curated",
@@ -87,12 +87,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "guzeloz-underground-city-e585c30e",
+      "id": "guzeloz-e585c30e",
       "kind": "observation",
       "note": "The upper level has seven rooms, at least five used for storage.",
       "old": -1,
       "part": "upper level",
-      "place": "Güzelöz Underground City",
+      "place": "Güzelöz",
       "quote": "Üst kotta yedi oda vardır; bunlardan en az beşi depo olarak kullanılmıştır.",
       "source": {
         "class": "curated",
@@ -103,5 +103,5 @@
       "young": -1
     }
   ],
-  "site": "Güzelöz Underground City"
+  "site": "Güzelöz"
 }

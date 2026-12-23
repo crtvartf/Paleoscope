@@ -33,7 +33,7 @@ def headline_span(page):
     assert got['one']==['≈ 1,200',1200,1200],got
     assert got['known']==['≈ 5,000',5000,5000],got
     assert got['filtered']=='≈ 193–3,050' and got['outside'] is None,got
-    assert got['undated']==['Undated','Research lead',None] and got['undatedFiltered'] is None,got
+    assert got['undated']==['Undated','',None] and got['undatedFiltered'] is None,got
 
 
 def check(page):

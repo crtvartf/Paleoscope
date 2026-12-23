@@ -35,7 +35,8 @@ export function match(site,cutoff,leads){
     if(site.scope!=='lead'||!leads)return null
     const reference=span||records.find(p=>p.status==='reference'||p.status==='unknown')
     if(!reference)return null
-    return {outside:true,phase:reference,display:display(reference),label:reference.old==null?'Research lead':'Outside age filter'}
+    // An undated lead carries no tag: 'Undated' already says it, and leads are listed like every other site.
+    return {outside:true,phase:reference,display:display(reference),label:reference.old==null?'':'Outside age filter'}
   }
   const proposed=phase.status==='personal'
   const reason=phase.young<cutoff?'Range overlaps':''

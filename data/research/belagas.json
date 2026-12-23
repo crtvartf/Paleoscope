@@ -5,12 +5,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "belagas-underground-city-377876ea",
+      "id": "belagas-377876ea",
       "kind": "observation",
       "note": "The survey counts 52 rooms in Belagasi Underground City No 2, mostly under 10 m2, in a maze-like plan.",
       "old": -1,
       "part": "City No 2",
-      "place": "Belağası Underground City",
+      "place": "Belağası",
       "quote": "There are a total of 52 rooms in “Belagasi Underground City No 2”, most of them are smaller than 10 m2 and that underground shelter has a maze appearance which is a real abnormal architectural phenomenon.",
       "source": {
         "class": "curated",
@@ -25,12 +25,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "belagas-underground-city-5a7a004e",
+      "id": "belagas-5a7a004e",
       "kind": "interpretation",
       "note": "A 2017 news report quotes a foundation representative saying the number of chambers is thought to have grown with the needs of its inhabitants.",
       "old": -1,
       "part": "",
-      "place": "Belağası Underground City",
+      "place": "Belağası",
       "quote": "The number of chambers is thought to have increased in line with the demands of ancient inhabitants living in the city, Özsoy said.",
       "source": {
         "class": "curated",
@@ -45,12 +45,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "belagas-underground-city-5f6664fd",
+      "id": "belagas-5f6664fd",
       "kind": "interpretation",
       "note": "The authors call such a room count unexplained in a village with only 28 cave houses and another shelter nearby.",
       "old": -1,
       "part": "City No 2",
-      "place": "Belağası Underground City",
+      "place": "Belağası",
       "quote": "it is still unexplainable to have an underground city with so many rooms in a village which has only 28 cave houses and also having another underground shelter within the same area.",
       "source": {
         "class": "curated",
@@ -65,12 +65,12 @@
       "glyphs": [
         "remains"
       ],
-      "id": "belagas-underground-city-63cf6ecc",
+      "id": "belagas-63cf6ecc",
       "kind": "observation",
       "note": "Archaeology magazine reports that the team found traces of a church and other structures above ground at the site.",
       "old": -1,
       "part": "",
-      "place": "Belağası Underground City",
+      "place": "Belağası",
       "quote": "Above ground, the team found traces of a church and other structures.",
       "source": {
         "class": "curated",
@@ -86,12 +86,12 @@
         "under",
         "trapdoor"
       ],
-      "id": "belagas-underground-city-6b7ee088",
+      "id": "belagas-6b7ee088",
       "kind": "observation",
       "note": "City No 1 has 24 small rooms spaced evenly along both sides of a 34 m passage, after a 42 m entrance tunnel closed by an in-place millstone door.",
       "old": -1,
       "part": "City No 1",
-      "place": "Belağası Underground City",
+      "place": "Belağası",
       "quote": "There are 24 small rooms in total concatenated in equal spaces on the right and left of a 34 m length passageway.",
       "source": {
         "class": "curated",
@@ -106,12 +106,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "belagas-underground-city-8bf58a9c",
+      "id": "belagas-8bf58a9c",
       "kind": "interpretation",
       "note": "The authors say the first establishment of the village and its four underground cities is uncertain and suggest the village is at least a thousand years old.",
       "old": -1,
       "part": "",
-      "place": "Belağası Underground City",
+      "place": "Belağası",
       "quote": "First establishment of both the village and all these four underground cities are uncertain. Probably, we can think that the village is at least millennial.",
       "source": {
         "class": "curated",
@@ -126,12 +126,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "belagas-underground-city-b986bb5d",
+      "id": "belagas-b986bb5d",
       "kind": "observation",
       "note": "A 2017 news report quotes the same representative saying Cappadocian cities were vertical while Belağası is horizontal, as is common in Kayseri.",
       "old": -1,
       "part": "",
-      "place": "Belağası Underground City",
+      "place": "Belağası",
       "quote": "While underground cities in Cappadocia were built in a vertical fashion, Belağası was built in a horizontal manner, Özsoy said, which is a common feature among underground cities in Kayseri province.",
       "source": {
         "class": "curated",
@@ -146,12 +146,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "belagas-underground-city-ca5487c9",
+      "id": "belagas-ca5487c9",
       "kind": "observation",
       "note": "A 2017 news report says researchers found the 80 m long Belağası underground city after locals and shepherds reported a cave in the Gesi area.",
       "old": -1,
       "part": "",
-      "place": "Belağası Underground City",
+      "place": "Belağası",
       "quote": "Upon examination, the researchers discovered the 80-meter long Belağası Underground City.",
       "source": {
         "class": "curated",
@@ -162,5 +162,5 @@
       "young": -1
     }
   ],
-  "site": "Belağası Underground City"
+  "site": "Belağası"
 }

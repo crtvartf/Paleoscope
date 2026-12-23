@@ -36,12 +36,12 @@ with sync_playwright() as pw:
           ctx.fillRect=(...args)=>{window.repaints++;fill(...args)}
         }''')
         p.click('#featurePicker')
-        assert p.inner_text('[data-glyph=carbon] small')=='40'
+        assert p.inner_text('[data-glyph=carbon] small')=='83'
         assert p.is_enabled('[data-glyph=submerged]')
         assert not p.locator('#siteStatus,#form').count()
         p.fill('#glyphQuery','Radiocarbon')
         p.click('[data-glyph=carbon]')
-        assert p.inner_text('#counts')=='20 sites'
+        assert p.inner_text('#counts')=='34 sites'
         assert p.evaluate('window.repaints')==0
         p.click('#doneFeatures')
         p.fill('#query','Giza')

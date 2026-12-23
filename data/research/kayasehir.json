@@ -3,12 +3,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "kayasehir-underground-city-152c5a75",
+      "id": "kayasehir-152c5a75",
       "kind": "phase",
       "note": "Showcaves dates the cutting to about the 4th-6th century and rejects the 5,000-year figure in some press.",
       "old": 1700,
       "part": "",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "like the others it was built around the 4th to 6th century.",
       "source": {
         "class": "independent",
@@ -21,30 +21,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "kayasehir-underground-city-19e93e13",
-      "kind": "observation",
-      "note": "A 2020 ministry statement says first-phase cleaning of 120,000 square metres revealed a monastery dated to the 6th century and a Byzantine church of the 12th, with water channels, tombs and tunnels.",
-      "old": -1,
-      "part": "water management, construction sequence and reuse",
-      "place": "Kayaşehir Underground City",
-      "quote": "According to a 2020 statement by Mehmet Nuri Ersoy, the Minister of Culture and Tourism, cleaning works carried out in an area of 120,000 square metres in the first phase revealed a monastery dated to the 6th century and a Byzantine church dated to the 12th century, as well as water channels,",
-      "source": {
-        "class": "curated",
-        "credit": "Wikipedia contributors · CC BY-SA 4.0",
-        "title": "Kayaşehir underground city",
-        "url": "https://en.wikipedia.org/wiki/Kaya%C5%9Fehir_underground_city"
-      },
-      "young": -1
-    },
-    {
-      "author": "researcher",
-      "glyphs": [],
-      "id": "kayasehir-underground-city-1f047763",
+      "id": "kayasehir-1f047763",
       "kind": "interpretation",
       "note": "Showcaves disputes the 'largest' claim: it counts only one or perhaps two levels below the surface and says several cities are bigger.",
       "old": -1,
       "part": "",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "That’s not true, actually it has only one (perhaps two) levels below the surface, there are several bigger cities.",
       "source": {
         "class": "independent",
@@ -59,12 +41,12 @@
       "glyphs": [
         "relief"
       ],
-      "id": "kayasehir-underground-city-213e063b",
+      "id": "kayasehir-213e063b",
       "kind": "observation",
       "note": "A large smoke-blackened space on the ninth terrace carries relief palm and arched-cross motifs, which the authors compare with 6th-century Cappadocian architecture.",
       "old": -1,
       "part": "ninth terrace",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "dokuzuncu terasta yer alan ve kaya yüzeyi kalın is tabakasıyla kaplı geniş mekândaki kabartma palmiye ve kemerli haç betimleri",
       "source": {
         "class": "curated",
@@ -79,12 +61,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "kayasehir-underground-city-35b821e7",
+      "id": "kayasehir-35b821e7",
       "kind": "observation",
       "note": "Across the settlement there are frescoed rock-cut churches, passage tunnels and close to a thousand rooms.",
       "old": -1,
       "part": "tunnels and passages",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "Across the settlement there are frescoed rock-cut churches, passage tunnels and close to a thousand rooms.",
       "source": {
         "class": "curated",
@@ -97,12 +79,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "kayasehir-underground-city-472151c6",
+      "id": "kayasehir-472151c6",
       "kind": "interpretation",
       "note": "Showcaves says the caves were already known to residents of the houses above and used as cellars before the city bought and demolished those houses, disputing the 'discovery'.",
       "old": -1,
       "part": "",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "actually the caves were well known to the inhabitants of the houses above and used as cellars.",
       "source": {
         "class": "independent",
@@ -117,12 +99,12 @@
       "glyphs": [
         "painting"
       ],
-      "id": "kayasehir-underground-city-a4e07e9d",
+      "id": "kayasehir-a4e07e9d",
       "kind": "phase",
       "note": "A rock-cut church with partly preserved wall paintings is dated by the authors to the early 13th century, later than the ministry's 12th-century church.",
       "old": 800,
       "part": "rock-cut church",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "on üçüncü yüzyıl başlarına kesin olarak tarihlendirebileceğimiz ve kısmen korunmuş duvar resimleriyle bezeli kaya oyma kilisedir",
       "source": {
         "class": "curated",
@@ -134,15 +116,33 @@
     },
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "kayasehir-a62837b6",
+      "kind": "observation",
+      "note": "A 2020 ministry statement says first-phase cleaning of 120,000 square metres revealed a monastery dated to the 6th century and a Byzantine church of the 12th, with water channels, tombs and tunnels.",
+      "old": -1,
+      "part": "water management, construction sequence and reuse",
+      "place": "Kayaşehir",
+      "quote": "According to a 2020 statement by Mehmet Nuri Ersoy, the Minister of Culture and Tourism, cleaning works carried out in an area of 120,000 square metres in the first phase revealed a monastery dated to the 6th century and a Byzantine church dated to the 12th century, as well as water channels,",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kayaşehir underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaya%C5%9Fehir_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
         "relief"
       ],
-      "id": "kayasehir-underground-city-a6caed5d",
+      "id": "kayasehir-a6caed5d",
       "kind": "phase",
       "note": "On that basis the authors place at least the first phase of the rock settlement in the 6th century.",
       "old": 1500,
       "part": "",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "Nevşehir Kalesi’nin eteklerindeki kaya yerleşimini, tümünün olmasa da en azından ilk evresinin, altıncı yüzyıl tarihi coğrafyasının bir parçası olduğunu göstermesi açısından",
       "source": {
         "class": "curated",
@@ -155,12 +155,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "kayasehir-underground-city-abda703b",
+      "id": "kayasehir-abda703b",
       "kind": "observation",
       "note": "Kayaşehir underground city was discovered by chance in 2014 during the cleaning of the old settlement areas in the region, as part of the \"Nevşehir Castle and Surroundings Urban Transformation Project\" carried out by TOKİ.",
       "old": -1,
       "part": "general",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "Kayaşehir underground city was discovered by chance in 2014 during the cleaning of the old settlement areas in the region, as part of the \"Nevşehir Castle and Surroundings Urban Transformation Project\" carried out by TOKİ.",
       "source": {
         "class": "curated",
@@ -173,12 +173,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "kayasehir-underground-city-b186090d",
+      "id": "kayasehir-b186090d",
       "kind": "observation",
       "note": "Showcaves says each cave has its own entrance to the surface and the rooms are not linked by tunnels, so it reads the site as a rock-cut quarter, not a hideout city.",
       "old": -1,
       "part": "",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "Each cave has an entrance to the surface, that’s actually the opposite of a city intended as a hideout with a single door, protected by a huge millstone door and traps.",
       "source": {
         "class": "independent",
@@ -193,12 +193,12 @@
       "glyphs": [
         "house"
       ],
-      "id": "kayasehir-underground-city-b586ba78",
+      "id": "kayasehir-b586ba78",
       "kind": "interpretation",
       "note": "Nevşehir archaeologists write that the slope settlement around the castle has all the characteristics of the region's civil rock-cut settlements, not of a refuge city.",
       "old": -1,
       "part": "",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "Nevşehir Kalesi çevresini saran yamaç yerleşiminin, Kapadokya bölgesinde son yıllarda bilimsel anlamda sıklıkla araştırmalara konu olan, sivil kaya oyma yerleşmelerin tüm karakteristik özelliklerini taşıdığını söyleyebiliriz.",
       "source": {
         "class": "curated",
@@ -211,12 +211,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "kayasehir-underground-city-c759d934",
+      "id": "kayasehir-c759d934",
       "kind": "observation",
       "note": "Kayaşehir underground city is a rock-cut historic settlement carved into the slopes of the hill on which Nevşehir Castle stands, in the centre of Nevşehir .",
       "old": -1,
       "part": "tunnels and passages",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "Kayaşehir underground city is a rock-cut historic settlement carved into the slopes of the hill on which Nevşehir Castle stands, in the centre of Nevşehir .",
       "source": {
         "class": "curated",
@@ -232,12 +232,12 @@
         "house",
         "channel"
       ],
-      "id": "kayasehir-underground-city-dac8409c",
+      "id": "kayasehir-dac8409c",
       "kind": "phase",
       "note": "In its visible form the authors say the rock settlement resembles a late 19th-early 20th-century Ottoman town, with rooms, kitchens, hearths, stables, wine presses and water channels.",
       "old": 120,
       "part": "",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "tipik bir geç on dokuzuncu, erken yirminci yüzyıl Osmanlı kasabasını andıran bu kaya yerleşimi",
       "source": {
         "class": "curated",
@@ -250,12 +250,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "kayasehir-underground-city-de7f39a9",
+      "id": "kayasehir-de7f39a9",
       "kind": "observation",
       "note": "Clearing began in 2015 under Nevşehir Museum supervision by the municipality, with a separate short rescue excavation inside the castle in 2018.",
       "old": -1,
       "part": "",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "Nevşehir Belediyesi’nin tarihi kent merkezinde 2015 yılında başlattığı temizlik çalışmaları",
       "source": {
         "class": "curated",
@@ -268,12 +268,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "kayasehir-underground-city-e61a4190",
+      "id": "kayasehir-e61a4190",
       "kind": "interpretation",
       "note": "Minister Ersoy said excavations produced data that this is the world's largest underground settlement area.",
       "old": -1,
       "part": "",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "alandaki arkeolojik kazılarda, dünyanın en büyük yeraltı yerleşim alanı olduğuna dair veriler elde edildiğini vurguladı",
       "source": {
         "class": "curated",
@@ -286,12 +286,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "kayasehir-underground-city-f14e9bcb",
+      "id": "kayasehir-f14e9bcb",
       "kind": "observation",
       "note": "1,271 historical artefacts recovered during the works were placed in the protection of Nevşehir Museum.",
       "old": -1,
       "part": "reports and local archives",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "quote": "1,271 historical artefacts recovered during the works were placed in the protection of Nevşehir Museum .",
       "source": {
         "class": "curated",
@@ -307,9 +307,9 @@
       "author": "DerinGök",
       "credit": "DerinGök · CC BY-SA 4.0",
       "kind": "Images",
-      "label": "Kayaşehir Underground City · Nevşehir, Rock Town",
+      "label": "Kayaşehir · Nevşehir, Rock Town",
       "license": "CC BY-SA 4.0",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Nev%C5%9Fehir%2C_Rock_Town_01.jpg/500px-Nev%C5%9Fehir%2C_Rock_Town_01.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir%2C_Rock_Town_01.jpg"
     },
@@ -317,9 +317,9 @@
       "author": "DerinGök",
       "credit": "DerinGök · CC BY-SA 4.0",
       "kind": "Images",
-      "label": "Kayaşehir Underground City · Nevşehir, Rock Town",
+      "label": "Kayaşehir · Nevşehir, Rock Town",
       "license": "CC BY-SA 4.0",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Nev%C5%9Fehir%2C_Rock_Town_03.jpg/500px-Nev%C5%9Fehir%2C_Rock_Town_03.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir%2C_Rock_Town_03.jpg"
     },
@@ -327,9 +327,9 @@
       "author": "DerinGök",
       "credit": "DerinGök · CC BY-SA 4.0",
       "kind": "Images",
-      "label": "Kayaşehir Underground City · Nevşehir, Rock Town",
+      "label": "Kayaşehir · Nevşehir, Rock Town",
       "license": "CC BY-SA 4.0",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Nev%C5%9Fehir%2C_Rock_Town_10.jpg/500px-Nev%C5%9Fehir%2C_Rock_Town_10.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir%2C_Rock_Town_10.jpg"
     },
@@ -337,9 +337,9 @@
       "author": "DerinGök",
       "credit": "DerinGök · CC BY-SA 4.0",
       "kind": "Images",
-      "label": "Kayaşehir Underground City · Nevşehir, Rock Town",
+      "label": "Kayaşehir · Nevşehir, Rock Town",
       "license": "CC BY-SA 4.0",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Nev%C5%9Fehir%2C_Rock_Town_17.jpg/500px-Nev%C5%9Fehir%2C_Rock_Town_17.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir%2C_Rock_Town_17.jpg"
     },
@@ -347,9 +347,9 @@
       "author": "DerinGök",
       "credit": "DerinGök · CC BY-SA 4.0",
       "kind": "Images",
-      "label": "Kayaşehir Underground City · Nevşehir, Rock Town",
+      "label": "Kayaşehir · Nevşehir, Rock Town",
       "license": "CC BY-SA 4.0",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Nev%C5%9Fehir%2C_Rock_Town_20.jpg/500px-Nev%C5%9Fehir%2C_Rock_Town_20.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir%2C_Rock_Town_20.jpg"
     },
@@ -357,9 +357,9 @@
       "author": "Gökhan Can",
       "credit": "Gökhan Can · CC BY-SA 4.0",
       "kind": "Images",
-      "label": "Kayaşehir Underground City · Nevşehir, Rock Town 2026",
+      "label": "Kayaşehir · Nevşehir, Rock Town 2026",
       "license": "CC BY-SA 4.0",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Nev%C5%9Fehir%2C_Rock_Town_2026_10.jpg/500px-Nev%C5%9Fehir%2C_Rock_Town_2026_10.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir%2C_Rock_Town_2026_10.jpg"
     },
@@ -367,9 +367,9 @@
       "author": "Gökhan Can",
       "credit": "Gökhan Can · CC BY-SA 4.0",
       "kind": "Images",
-      "label": "Kayaşehir Underground City · Nevşehir, Rock Town 2026",
+      "label": "Kayaşehir · Nevşehir, Rock Town 2026",
       "license": "CC BY-SA 4.0",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Nev%C5%9Fehir%2C_Rock_Town_2026_30.jpg/500px-Nev%C5%9Fehir%2C_Rock_Town_2026_30.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir%2C_Rock_Town_2026_30.jpg"
     },
@@ -377,9 +377,9 @@
       "author": "Gökhan Can",
       "credit": "Gökhan Can · CC BY-SA 4.0",
       "kind": "Images",
-      "label": "Kayaşehir Underground City · Nevşehir, Rock Town 2026",
+      "label": "Kayaşehir · Nevşehir, Rock Town 2026",
       "license": "CC BY-SA 4.0",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Nev%C5%9Fehir%2C_Rock_Town_2026_50.jpg/500px-Nev%C5%9Fehir%2C_Rock_Town_2026_50.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir%2C_Rock_Town_2026_50.jpg"
     },
@@ -387,12 +387,12 @@
       "author": "DerinGök",
       "credit": "DerinGök · CC BY-SA 4.0",
       "kind": "Images",
-      "label": "Kayaşehir Underground City · Nevşehir Castle",
+      "label": "Kayaşehir · Nevşehir Castle",
       "license": "CC BY-SA 4.0",
-      "place": "Kayaşehir Underground City",
+      "place": "Kayaşehir",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Nev%C5%9Fehir_Castle_01.jpg/500px-Nev%C5%9Fehir_Castle_01.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Nev%C5%9Fehir_Castle_01.jpg"
     }
   ],
-  "site": "Kayaşehir Underground City"
+  "site": "Kayaşehir"
 }
