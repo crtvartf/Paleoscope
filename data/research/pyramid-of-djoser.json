@@ -1,0 +1,292 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-djoser-00184ef0",
+      "kind": "observation",
+      "note": "The mastaba was extended 8.4 m east to cover eleven shafts, 33 m deep, that ended in passages leading west to the burial chambers of members of Djoser's family.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Pyramid of Djoser",
+      "quote": "The mastaba was then extended 8.4 m (28 ft; 16 cu) east to cover a series of eleven shafts 33 m (108 ft; 63 cu) deep that ended in passages that led west to the burial chambers of members of Djoser's family.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-djoser-05e7f267",
+      "kind": "observation",
+      "note": "A narrow corridor 1.05 m wide and 6 m long was cut into the bastion of the enclosure wall.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Djoser",
+      "quote": "The first is a narrow 1.05 m (3.4 ft) wide by 6 m (20 ft) long corridor cut into the enclosure walls bastion.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "pyramid-of-djoser-0c0528e9",
+      "kind": "observation",
+      "note": "The entrance was flanked by two towers leading to a passage, past which lay the colonnaded entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The entrance was flanked by two towers leading to a passage past which lay the colonnaded entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "pyramid-of-djoser-1037f0cc",
+      "kind": "observation",
+      "note": "Between the twelfth and thirteenth alcoves is a transverse vestibule with a passage flanked by eight 5 m tall columns and cross-walls leading to a sanctuary.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Between the twelfth and thirteenth alcove is a \"transverse vestibule\" with a passage flanked by eight 5 m (16 ft) tall columns and cross-walls leading to a sanctuary.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-djoser-12765cdc",
+      "kind": "observation",
+      "note": "Heinrich Menu von Minutoli and Girolamo Segato examined the monument in 1821 and entered its underground passages; the objects and mummy remains they removed were lost when the transport ship sank.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Djoser",
+      "quote": "Heinrich Menu von Minutoli and Girolamo Segato examined the monument in 1821 and entered its underground passages, but objects and mummy remains removed during their work were lost when the transport ship carrying them sank.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Pyramid of Djoser",
+        "title": "Pyramid of Djoser: Egypt’s Third-Dynasty Royal Funerary Complex - Ancient History Sites",
+        "url": "https://www.ancient-history-sites.com/sites/pyramid-of-djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-djoser-63e61117",
+      "kind": "observation",
+      "note": "Each chapel has a sanctuary reached by a roofless passage whose walls show false doors and latches.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Each of the chapels has a sanctuary accessed by a roofless passage with walls that depict false doors and latches.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "pyramid-of-djoser-6a908f46",
+      "kind": "observation",
+      "note": "The west wall of the entrance colonnade is shaped like an open door leading into the south court.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The west wall of the entrance colonnade has the form of an open door which leads into the south court.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-djoser-700695ee",
+      "kind": "interpretation",
+      "note": "Researchers now think Djoser restored the original tombs of his ancestors and then sealed the grave goods in the galleries to save them.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Pyramid of Djoser",
+      "quote": "It is now thought that Djoser once restored the original tombs of the ancestors, and then sealed the grave goods in the galleries in an attempt to save them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-djoser-8c4658f5",
+      "kind": "observation",
+      "note": "The substructure of the south tomb is entered through a tunnel-like corridor with a staircase that descends about 30 m to a pink granite burial chamber.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The substructure of the south tomb is entered through a tunnel-like corridor with a staircase that descends about 30 m before opening up into the pink granite burial chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-djoser-8e8c99b8",
+      "kind": "observation",
+      "note": "John Shae Perring and Howard Vyse investigated the complex in 1837, and Karl Richard Lepsius later explored the subterranean chambers further.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Djoser",
+      "quote": "John Shae Perring and Howard Vyse investigated the complex in 1837, followed by further exploration of the subterranean chambers by Karl Richard Lepsius.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Pyramid of Djoser",
+        "title": "Pyramid of Djoser: Egypt’s Third-Dynasty Royal Funerary Complex - Ancient History Sites",
+        "url": "https://www.ancient-history-sites.com/sites/pyramid-of-djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "pyramid-of-djoser-b859a6ae",
+      "kind": "observation",
+      "note": "The structure had one opening, sealed with a 3.5 ton block after the burial.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Pyramid of Djoser",
+      "quote": "It had one opening, which was sealed with a 3.5 ton block after the burial.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "pyramid-of-djoser-c6bdd87a",
+      "kind": "observation",
+      "note": "Mariette identified the remains of the temenos wall, the Heb-Sed Courtyard and the colonnaded entrance galleries, and proposed that the whole site was a unified architectural program of a single ruler.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Mariette identified the remains of the temenos wall, the Heb-Sed Courtyard, and the colonnaded entrance galleries, proposing that the entire site represented a unified architectural program belonging to a single ruler.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Pyramid of Djoser",
+        "title": "Pyramid of Djoser | KÜRE Encyclopedia",
+        "url": "https://kureansiklopedi.com/en/detay/pyramid-of-djoser-c2be9"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "steppyr"
+      ],
+      "id": "pyramid-of-djoser-ded01dcb",
+      "kind": "observation",
+      "note": "Beneath the step pyramid is a labyrinth of tunneled chambers and galleries nearly 6 km long, connected to a central shaft 7 m square and 28 m deep.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "Under the step pyramid is a labyrinth of tunneled chambers and galleries that total nearly 6 km in length and connect to a central shaft 7 m square and 28 m deep.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-djoser-e4be85fe",
+      "kind": "observation",
+      "note": "The entrance to the 28 m shaft was built on the north side of the pyramid, a placement that remained standard throughout the Old Kingdom.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Shafts",
+      "quote": "The entrance to the 28 m shaft was built on the north side of the pyramid, a trend that would remain throughout the Old Kingdom.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-djoser-e7555017",
+      "kind": "observation",
+      "note": "An extensive network of underground galleries lay north, west and south of the central burial chamber, with crude horizontal magazines carved into them.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Djoser",
+      "quote": "An extensive network of underground galleries was located to the north, west and south of the central burial chamber and crude horizontal magazines were carved into these.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Djoser",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Djoser"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pyramid of Djoser"
+}

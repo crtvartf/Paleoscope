@@ -1,5 +1,5 @@
 import {depth} from './coast.js'
-import {phases} from './dates.js'
+import {phases,shown} from './dates.js'
 import {citation} from './notebook.js'
 
 const el=id=>document.getElementById(id)
@@ -11,7 +11,7 @@ const types={personal:'Your hypothesis',hypothesis:'Alternative date',reference:
 export function setupHistory(sites,fold,closePanels,selected){
   const dock=el('historyDock'),tracks=el('tracks'),axis=el('axis'),info=el('phaseInfo')
   const sea=el('sea'),compare=el('compareSite'),results=el('compareResults')
-  let pinned=[],expanded,end=0,span=24000,focus
+  let pinned=[],expanded,all,end=0,span=24000,focus
   const x=age=>100*(end+span-age)/span
   const date=age=>num(age)+' BP'
   const range=p=>p.old==null?'Undated':'≈ '+(p.old===p.young?'':num(p.old)+'–')+date(p.young)
@@ -63,7 +63,7 @@ export function setupHistory(sites,fold,closePanels,selected){
       name.setAttribute('aria-expanded',expanded===site)
       name.textContent=site.name
       name.title=site.name+' · Show individual phases'
-      name.onclick=()=>{expanded=expanded===site?null:site;drawTracks()}
+      name.onclick=()=>{expanded=expanded===site?null:site;all=null;drawTracks()}
       const rails=document.createElement('div')
       const meta=document.createElement('div')
       meta.className='trackMeta'
@@ -81,9 +81,11 @@ export function setupHistory(sites,fold,closePanels,selected){
       // Collapse only overlapping marks at this scale. The source intervals stay intact.
       const marks=[]
       const pixel=100/Math.max(1,axis.clientWidth)
-      for(const p of records){
+      let more=0
+      for(const [i,p] of records.entries()){
         const title=p.subject+' · '+(p.old==null?'':p.old===p.young?'Point · ':'Period · ')+range(p)
-        if(expanded===site){
+        if(expanded===site&&all!==site&&!shown(p,i))more++
+        else if(expanded===site){
           const caption=document.createElement('button')
           caption.className='trackText'
           caption.title=caption.textContent=title
@@ -98,6 +100,13 @@ export function setupHistory(sites,fold,closePanels,selected){
           last.phases.push(p)
           last.titles.push(title)
         }else marks.push({start,stop,phases:[p],titles:[title]})
+      }
+      if(more){
+        const button=document.createElement('button')
+        button.className='trackText trackMore'
+        button.textContent='Show '+more+' more phases'
+        button.onclick=()=>{all=site;drawTracks()}
+        tracks.append(button)
       }
       if(!marks.length){rails.textContent=dated.length?'Outside view':'—';continue}
       rails.className='phaseTrack'
@@ -147,6 +156,45 @@ export function setupHistory(sites,fold,closePanels,selected){
     sea.value=cursor.value
     sea.dispatchEvent(new Event('input'))
   }
+  // The range covers only the visible dates. Carry the window along at either edge.
+  const rail=el('earthRail')
+  cursor.onpointerdown=e=>{
+    if(e.button!==0||!e.isPrimary||rail.onpointermove)return
+    e.preventDefault()
+    cursor.focus({preventScroll:true})
+    rail.setPointerCapture(e.pointerId)
+    let frame,last=performance.now(),carry=0,clientX=e.clientX
+    function scrub(now){
+      if(dock.hidden||!rail.hasPointerCapture(e.pointerId))return
+      const rect=rail.getBoundingClientRect()
+      const fraction=(clientX-rect.left)/rect.width
+      const direction=fraction<=0?1:fraction>=1?-1:0
+      const speed=Math.max(500,Math.min(span,24000))*(.25+Math.min(1,Math.abs(fraction-clamp(fraction,0,1))*5))
+      carry=direction?carry+direction*speed*Math.min(80,now-last)/1000:0
+      last=now
+      const shift=Math.trunc(carry/50)*50
+      if(shift){
+        carry-=shift
+        const next=clamp(end+shift,0,Math.max(end,24000-span))
+        if(next!==end)view(next,span)
+      }
+      const age=clamp(Math.round((end+span*(1-fraction))/50)*50,+cursor.min,+cursor.max)
+      if(age!==+sea.value){cursor.value=age;cursor.oninput()}
+      if(direction)frame=requestAnimationFrame(scrub)
+    }
+    rail.onpointermove=ev=>{
+      if(ev.pointerId!==e.pointerId)return
+      clientX=ev.clientX
+      cancelAnimationFrame(frame)
+      scrub(performance.now())
+    }
+    rail.onlostpointercapture=ev=>{
+      if(ev.pointerId!==e.pointerId)return
+      cancelAnimationFrame(frame)
+      rail.onpointermove=rail.onlostpointercapture=null
+    }
+    scrub(last)
+  }
   function draw(){
     if(dock.hidden)return
     drawTracks()
@@ -181,7 +229,7 @@ export function setupHistory(sites,fold,closePanels,selected){
     results.replaceChildren()
   }
   function pin(s){
-    expanded=null
+    expanded=all=null
     if(s&&!pinned.includes(s))pinned.unshift(s)
     clearSearch();fit()
     tracks.scrollTop=0
@@ -242,8 +290,6 @@ export function setupHistory(sites,fold,closePanels,selected){
     const size=clamp(span*factor,100,max)
     view(end+(span-size)*(1-anchor),size)
   }
-  el('zoomHistoryOut').onclick=()=>zoom(1.5)
-  el('zoomHistoryIn').onclick=()=>zoom(1/1.5)
   el('fitHistory').onclick=fit
   el('sharedRuler').onwheel=e=>{
     e.preventDefault()

@@ -1,0 +1,99 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cad-r-hoyuk-164027c6",
+      "kind": "observation",
+      "note": "Çadır Höyük was first excavated in a salvage excavation ahead of expected flooding by the Gelingüllü Dam.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Çadır Höyük",
+      "quote": "It was first worked in a salvage excavation ahead of expected inundation by the Gelingüllü Dam .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Çadır Höyük",
+        "url": "https://en.wikipedia.org/wiki/%C3%87ad%C4%B1r_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cad-r-hoyuk-4aa57d5a",
+      "kind": "observation",
+      "note": "Excavations at Çadır Höyük began as a salvage campaign ahead of the Gelingüllü Dam construction.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Çadır Höyük",
+      "quote": "Excavations at Çadır Höyük began as a salvage campaign in advance of the construction of the Gelingüllü Dam—a modern infrastructural project.",
+      "source": {
+        "class": "curated",
+        "credit": "Anthony J. Lauricella, Stephanie Offutt, Tevfik Emre Şerifoğlu · 2019",
+        "title": "Landscape Heritage at Çadir Höyük: From Cartography to Digital Imagery",
+        "url": "https://doi.org/10.5325/jeasmedarcherstu.7.3.0368"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "cad-r-hoyuk-4bee610f",
+      "kind": "phase",
+      "note": "Çadır Höyük, a mounded site on the north central Anatolian plateau, was occupied almost continuously from the Middle Chalcolithic through the Byzantine periods (5200 BCE–1300 CE).",
+      "old": 7200,
+      "part": "construction sequence and reuse",
+      "place": "Çadır Höyük",
+      "quote": "Çadır Höyük, a mounded site on the north central Anatolian plateau occupied almost continuously from the Middle Chalcolithic through the Byzantine periods (5200 B.C.E.–1300 C.E.) yielded over 460 m2 of excavated LC remains.",
+      "source": {
+        "class": "curated",
+        "credit": "Madelynn von Baeyer · 2018",
+        "title": "Seeds of Complexity: An Archaeobotanical Study of Incipient Social Complexity at Late Chalcolithic Çadır Höyük, Turkey",
+        "url": "https://opencommons.uconn.edu/dissertations/1888"
+      },
+      "young": 700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cad-r-hoyuk-90f2ffe8",
+      "kind": "observation",
+      "note": "Ritual deposits at Çadır Höyük consistently use ritually charged materials such as ochre, copper, human and animal bone, and certain kinds of ceramics.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Çadır Höyük",
+      "quote": "These deposits are recognizable in the archaeological record by their consistent use of ritually-charged material, such as ochre, copper, human and animal bone, and certain kinds of ceramics.",
+      "source": {
+        "class": "curated",
+        "credit": "Laurel Darcy Hackley, Burcu Yıldırım, Sharon R. Steadman · 2021",
+        "title": "Not Seeing Is Believing: Ritual Practice and Architecture at Chalcolithic Çadır Höyük in Anatolia",
+        "url": "https://doi.org/10.3390/rel12080665"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "cad-r-hoyuk-fb6705cd",
+      "kind": "phase",
+      "note": "Çadır Höyük, a mounded site on the north central Anatolian plateau, was occupied almost continuously from the Middle Chalcolithic through the Byzantine periods (5200 BCE to 1300 CE) and yielded over 460 square metres of Late Chalcolithic remains.",
+      "old": 7200,
+      "part": "construction sequence and reuse",
+      "place": "Çadır Höyük",
+      "quote": "Çadır Höyük, a mounded site on the north central Anatolian plateau occupied almost continuously from the Middle Chalcolithic through the Byzantine periods (5200 B.C.E.–1300 C.E.) yielded over 460 m2 of excavated LC remains.",
+      "source": {
+        "class": "curated",
+        "credit": "Madelynn von Baeyer · 2018",
+        "title": "Seeds of Complexity: An Archaeobotanical Study of Incipient Social Complexity at Late Chalcolithic Çadır Höyük, Turkey",
+        "url": "https://opencommons.uconn.edu/dissertations/1888"
+      },
+      "young": 700
+    }
+  ],
+  "site": "Çadır Höyük"
+}

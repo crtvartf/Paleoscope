@@ -1,0 +1,978 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-0017d53d",
+      "kind": "observation",
+      "note": "A second 20-ton trapdoor in the roof of the empty passage opened onto a second empty passage, also at a right angle to the first.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "There was a second 20-ton trapdoor in the roof of the empty passage, giving onto a second empty passage, also at a right angle to the first.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-0a74e546",
+      "kind": "interpretation",
+      "note": "Amenemhat III is chiefly known for the huge funerary complex at Hawara, which the Greeks later called the Labyrinth.",
+      "old": -1,
+      "part": "funerary complex",
+      "place": "Labyrinth mortuary temple complex",
+      "quote": "Amenemhat III is mainly known for his huge funerary complex at Hawara, later called the “Labyrinth” by the ancient Greeks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wolfram Grajetzki · 2013",
+        "title": "Late Middle Kingdom",
+        "url": "https://openalex.org/W258047814"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "hawara-0d408aaa",
+      "kind": "observation",
+      "note": "Like the Middle Kingdom pyramids built after Amenemhat II, the Hawara pyramid was built of mudbrick round a core of limestone passages and burial chambers, and faced with limestone.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Hawara",
+      "quote": "In common with the Middle Kingdom pyramids constructed after Amenemhat II , it was built of mudbrick round a core of limestone passages and burial chambers, and faced with limestone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-0f39ed4c",
+      "kind": "observation",
+      "note": "Phase 2, a survey of the \"Site of the Labyrinth\", was cut short after Petrie and his team made only limited discoveries.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Hawara",
+      "quote": "Phase 2, a survey of the \"Site of the Labyrinth ,\" was cut short after Petrie and his team made only limited discoveries.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "hawara-1602de7c",
+      "kind": "interpretation",
+      "note": "The study links 12th Dynasty pyramid planning to astronomical alignments and to Snefru's earlier double projects at Dahshur and Meidum-Seila.",
+      "old": -1,
+      "part": "astronomical alignments in pyramid planning",
+      "place": "",
+      "quote": "This connection involved geometry, perspective and astronomical alignments in the progressive planning of the pyramidal complexes.",
+      "source": {
+        "class": "curated",
+        "credit": "Giulio Magli · 2010",
+        "title": "A cognitive approach to the topography of the 12th dynasty pyramids",
+        "url": "https://doi.org/10.48550/arxiv.1011.2122"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-1f264ea7",
+      "kind": "interpretation",
+      "note": "A robber would assume the blocking concealed the entrance and waste time removing it, increasing the likelihood of detection by the pyramid guardians.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "He would assume that the blocking concealed the entrance and waste time removing it (thereby increasing the likelihood of detection by the pyramid guardians).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "hawara-212e7bde",
+      "kind": "observation",
+      "note": "The site is described as the location of a pyramid built by Amenemhat III, dated between the 19th and 18th centuries BC.",
+      "old": -1,
+      "part": "Pyramid of Amenemhat III",
+      "place": "Hawara",
+      "quote": "It is the site of a pyramid built by King Amenemhat III of the 12th dynasty , between the 19th and 18th centuries BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "hawara-2b1f6c35",
+      "kind": "interpretation",
+      "note": "Petrie's cursory examination of the Seila structure led him to read it as a mastaba, likely a 12th Dynasty tomb, and to estimate its height at about 25 feet.",
+      "old": -1,
+      "part": "Petrie's assessment",
+      "place": "",
+      "quote": "Petrie estimated the height to be about 25 feet, which is less than a third of what it originally was. He also thought it was most likely a 12th dynasty tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Kerry Muhlestein · 2019",
+        "title": "Excavations at the Seila Pyramid and Ritual Ramifications",
+        "url": "https://doi.org/10.1163/9789004416383_005"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "hawara-2d58f175",
+      "kind": "interpretation",
+      "note": "Magnetic survey works in the Hawara area because Nile mud used for sun-dried brick is magnetic, revealing buried structures invisible on the surface.",
+      "old": -1,
+      "part": "magnetic response of Nile-mud brick",
+      "place": "",
+      "quote": "The method’s effectiveness is based on the fact that Nile mud has magnetic properties, and it was used for the production of sun-dried bricks",
+      "source": {
+        "class": "curated",
+        "credit": "Tomasz Herbich · 2022",
+        "title": "Geophysical Research in the Pyramids Area: an Overview of the Application of the Magnetic Method",
+        "url": "https://doi.org/10.1515/9783110761665-023"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "hawara-31297f9a",
+      "kind": "observation",
+      "note": "Petrie's phase 4 entailed excavation of the Crocodile Tomb-Chapels north-east of the pyramid.",
+      "old": -1,
+      "part": "Crocodile Tomb-Chapels",
+      "place": "Hawara",
+      "quote": "Phase 4 entailed the excavation of the \"very promising\" \"Crocodile Tomb-Chapels\", north-east of the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "hawara-342ea245",
+      "kind": "observation",
+      "note": "ERT and TEM survey indicate rising groundwater attributed to flooding irrigation in surrounding cultivated land.",
+      "old": -1,
+      "part": "Rising groundwater",
+      "place": "Hawara",
+      "quote": "It also indicates that the site suffers from a rising groundwater level that may impact it seriously. This threat has been attributed to the increasing agricultural activities where the flooding irrigation system dominates",
+      "source": {
+        "class": "curated",
+        "credit": "Mona Fathy Elshazly, Usama Massoud, Abdelaziz L. Abdeldayem, Shadia T. Elkhodary et al. · 2024",
+        "title": "ARCHAEOLOGICAL PROSPECTION AND GROUND WATER HAZARD ASSESSMENT OF THE HAWARA PYRAMID, FAYOUM, EGYPT",
+        "url": "https://doi.org/10.21608/djs.2024.326216.1197"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "hawara-39d296dc",
+      "kind": "interpretation",
+      "note": "Amenemhat III belongs to the late Middle Kingdom, from Senusret III in the mid 12th Dynasty onward.",
+      "old": -1,
+      "part": "reign of Amenemhat III",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "In the Egyptian late Middle Kingdom (from Senusret III in the mid 12th to the 13th Dynasty)",
+      "source": {
+        "class": "curated",
+        "credit": "Wolfram Grajetzki · 2013",
+        "title": "Late Middle Kingdom",
+        "url": "https://openalex.org/W258047814"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "hawara-4103701d",
+      "kind": "observation",
+      "note": "Most of the limestone facing stone was later removed for reuse in other buildings.",
+      "old": -1,
+      "part": "Limestone facing",
+      "place": "Hawara",
+      "quote": "Most of the facing stone was later pillaged for use in other buildings",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "hawara-45507172",
+      "kind": "observation",
+      "note": "The pyramid entrance is flooded to a depth of 6 metres by water from the Abdul Wahbi canal.",
+      "old": -1,
+      "part": "Flooded pyramid entrance",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "The entrance to the pyramid is today flooded to a depth of 6 metres as a result of the waters from the Abdul Wahbi canal",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "hawara-5c417185",
+      "kind": "observation",
+      "note": "Petrie initially wanted to tunnel into the pyramid's center, but once the excavation teams realized the enormity of the task, the work was postponed until 1889.",
+      "old": 111,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Petrie initially wanted to tunnel into the pyramid's center, but once the excavation teams realized the enormity of this task, this work was ultimately postponed until 1889.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": 111
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "hawara-61708f36",
+      "kind": "observation",
+      "note": "Petrie excavated at Hawara in 1888, finding papyri of the 1st and 2nd centuries AD and 146 portraits on coffins in a necropolis north of the pyramid.",
+      "old": -1,
+      "part": "Northern necropolis",
+      "place": "Hawara",
+      "quote": "William Petrie excavated at Hawara, in 1888, finding papyri of the 1st and 2nd centuries AD, and, north of the pyramid, a vast necropolis where he found 146 portraits on coffins dating to the Roman period",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "hawara-6248ac40",
+      "kind": "interpretation",
+      "note": "The Abdul Wahbi canal cut through ground south of the pyramid and exposed remains attributed to the Labyrinth, though its cutting date is not stated.",
+      "old": -1,
+      "part": "Abdul Wahbi canal",
+      "place": "Labyrinth mortuary temple complex",
+      "quote": "which was uncovered when the canal was built",
+      "source": {
+        "class": "curated",
+        "credit": "Mark J. Carlotto · 2025",
+        "title": "Space-Based Ground Penetrating Radar Imaging of a Possible Underground Structure at Hawara",
+        "url": "https://doi.org/10.31275/20253579"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead"
+      ],
+      "id": "hawara-69e7f1d5",
+      "kind": "observation",
+      "note": "Petrie found a lapis lazuli inlay bead, burned bone, burned wood and charcoal in the burial chamber.",
+      "old": -1,
+      "part": "Burial chamber contents",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "he found a bead of lapis lazuli for inlaying, burned bone fragments, burned wood, and charcoal",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "hawara-6f52c866",
+      "kind": "observation",
+      "note": "A second 20-ton trapdoor gave onto a passage at a right angle to the first, so the interior of the pyramid was circled by these passages.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "This too had a 20-ton trapdoor giving onto a passage at a right angle to its predecessor (thus the interior of the pyramid was circled by these passages).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-6fbb0ce2",
+      "kind": "interpretation",
+      "note": "A robber who found and opened the trapdoor would face an empty passage at a right angle to the passage below, closed by wooden doors, or a parallel passage carefully filled with mud and stone blocking.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "If this was found and opened, a robber would find himself confronted by an empty passage at a right angle to the passage below, closed by wooden doors, or by a passage parallel to the passage below, carefully filled with mud and stone blocking.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "hawara-77737e6c",
+      "kind": "observation",
+      "note": "One passage ended in a large area of mud and stone blocking that presumably concealed the burial chamber.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "However this passage ended in a large area of mud and stone blocking that presumably concealed the burial chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-77d43020",
+      "kind": "observation",
+      "note": "Geophysical evidence indicates that the site suffers from a rising groundwater level that may seriously damage it.",
+      "old": -1,
+      "part": "water management",
+      "place": "Hawara",
+      "quote": "It also indicates that the site suffers from a rising groundwater level that may impact it seriously.",
+      "source": {
+        "class": "curated",
+        "credit": "Mona Fathy Elshazly, Usama Massoud, Abdelaziz L. Abdeldayem, Shadia T. Elkhodary et al. · 2024",
+        "title": "ARCHAEOLOGICAL PROSPECTION AND GROUND WATER HAZARD ASSESSMENT OF THE HAWARA PYRAMID, FAYOUM, EGYPT",
+        "url": "https://doi.org/10.21608/djs.2024.326216.1197"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "hawara-7b6eea99",
+      "kind": "observation",
+      "note": "The former mortuary temple precinct is reduced to a foundation bed of compacted sand, chips and limestone shards.",
+      "old": -1,
+      "part": "Mortuary temple foundation bed",
+      "place": "Hawara",
+      "quote": "there is little left beyond the foundation bed of compacted sand and chips and shards of limestone",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "hawara-80ce4b9e",
+      "kind": "observation",
+      "note": "Petrie found two sarcophagi in the quartzite monolith, with room for at least two more.",
+      "old": -1,
+      "part": "Sarcophagi in burial chamber",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "when found there were two sarcophagi in the quartzite monolith described below and room for at least two more",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "hawara-8396c5bb",
+      "kind": "observation",
+      "note": "The pyramid is described as built of mudbrick around a limestone core and faced with limestone.",
+      "old": -1,
+      "part": "Pyramid core and facing",
+      "place": "Hawara",
+      "quote": "it was built of mudbrick round a core of limestone passages and burial chambers, and faced with limestone",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-88083e4a",
+      "kind": "interpretation",
+      "note": "Uncorrelated radar returns flanking the Abdul Wahbi canal south of the pyramid may represent settlement remains built from and over the Labyrinth.",
+      "old": -1,
+      "part": "SAR returns on both sides of the Abdul Wahbi canal",
+      "place": "Labyrinth mortuary temple complex",
+      "quote": "uncorrelated SAR returns on both sides of the Abdul Wahbi canal south of the Pyramid of Amenemhet III that could be the remains of an ancient settlement built from and over the Labyrinth, which was uncovered when the canal was built, as well as evidence of the Labyrinth itself.",
+      "source": {
+        "class": "curated",
+        "credit": "Mark J. Carlotto · 2025",
+        "title": "Space-Based Ground Penetrating Radar Imaging of a Possible Underground Structure at Hawara",
+        "url": "https://doi.org/10.31275/20253579"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-99685ab6",
+      "kind": "interpretation",
+      "note": "The authors present the buried anomaly only as a possibility, not a confirmed identification with the Labyrinth.",
+      "old": -1,
+      "part": "identification of the radar anomaly",
+      "place": "Labyrinth mortuary temple complex",
+      "quote": "what could be an enormous underground structure at Hawara, possibly the below-ground portion of the Labyrinth",
+      "source": {
+        "class": "curated",
+        "credit": "Mark J. Carlotto · 2025",
+        "title": "Space-Based Ground Penetrating Radar Imaging of a Possible Underground Structure at Hawara",
+        "url": "https://doi.org/10.31275/20253579"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "hawara-9bc58184",
+      "kind": "interpretation",
+      "note": "The threat at the Hawara pyramid site has been attributed to increasing agricultural activities, where the flooding irrigation system dominates in the planted areas surrounding the pyramid site, eventually leading to continuous surface water infiltration and a rise of the subsurface water level.",
+      "old": -1,
+      "part": "water management",
+      "place": "",
+      "quote": "This threat has been attributed to the increasing agricultural activities where the flooding irrigation system dominates in the planted areas surrounding the pyramid site, eventually leading to continuous surface water infiltration and a rise of the subsurface water level.",
+      "source": {
+        "class": "curated",
+        "credit": "Mona Fathy Elshazly, Usama Massoud, Abdelaziz L. Abdeldayem, Shadia T. Elkhodary et al. · 2024",
+        "title": "ARCHAEOLOGICAL PROSPECTION AND GROUND WATER HAZARD ASSESSMENT OF THE HAWARA PYRAMID, FAYOUM, EGYPT",
+        "url": "https://doi.org/10.21608/djs.2024.326216.1197"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-a03a3acc",
+      "kind": "observation",
+      "note": "Increasing agriculture, with flood irrigation in the planted areas around the pyramid site, is blamed for continuous surface-water infiltration and a rising subsurface water level.",
+      "old": -1,
+      "part": "water management",
+      "place": "",
+      "quote": "This threat has been attributed to the increasing agricultural activities where the flooding irrigation system dominates in the planted areas surrounding the pyramid site, eventually leading to continuous surface water infiltration and a rise of the subsurface water level.",
+      "source": {
+        "class": "curated",
+        "credit": "Mona Fathy Elshazly, Usama Massoud, Abdelaziz L. Abdeldayem, Shadia T. Elkhodary et al. · 2024",
+        "title": "ARCHAEOLOGICAL PROSPECTION AND GROUND WATER HAZARD ASSESSMENT OF THE HAWARA PYRAMID, FAYOUM, EGYPT",
+        "url": "https://doi.org/10.21608/djs.2024.326216.1197"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-a967099a",
+      "kind": "phase",
+      "note": "Herodotus described the Labyrinth in the fifth century BCE, giving a textual terminus for the structure's existence.",
+      "old": 2400,
+      "part": "Herodotus' description",
+      "place": "Labyrinth mortuary temple complex",
+      "quote": "the Labyrinth first described by Herodotus in the fifth century BCE",
+      "source": {
+        "class": "curated",
+        "credit": "Mark J. Carlotto · 2025",
+        "title": "Space-Based Ground Penetrating Radar Imaging of a Possible Underground Structure at Hawara",
+        "url": "https://doi.org/10.31275/20253579"
+      },
+      "young": 2400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-abbcf016",
+      "kind": "observation",
+      "note": "The entrance to the pyramid is today flooded to a depth of 6 metres as a result of the waters from the Abdul Wahbi canal (an offshoot of the Bahr Yussef canal), which flows around two sides of the site and passes within 30m of the pyramid.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The entrance to the pyramid is today flooded to a depth of 6 metres as a result of the waters from the Abdul Wahbi canal (an offshoot of the Bahr Yussef canal), which flows around two sides of the site and passes within 30m of the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "hawara-af45c2b2",
+      "kind": "interpretation",
+      "note": "Space-based radar imaging suggests an enormous buried structure at Hawara, possibly the underground portion of the Labyrinth described by Herodotus.",
+      "old": -1,
+      "part": "possible underground structure",
+      "place": "Labyrinth mortuary temple complex",
+      "quote": "Space-based ground penetrating synthetic aperture radar (SAR) imaging of what could be an enormous underground structure at Hawara, possibly the below-ground portion of the Labyrinth first described by Herodotus in the fifth century BCE is presented.",
+      "source": {
+        "class": "curated",
+        "credit": "Mark J. Carlotto · 2025",
+        "title": "Space-Based Ground Penetrating Radar Imaging of a Possible Underground Structure at Hawara",
+        "url": "https://doi.org/10.31275/20253579"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "hawara-bbb62bdc",
+      "kind": "observation",
+      "note": "Above the burial chamber were two relieving chambers, topped by 50-ton limestone slabs forming a pointed roof.",
+      "old": -1,
+      "part": "Relieving chambers and pointed roof",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "Above the burial chamber were 2 relieving chambers. This was topped with 50 ton limestone slabs forming a pointed roof.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "hawara-c24c3055",
+      "kind": "observation",
+      "note": "VLF-EM survey revealed elongated and square subsurface anomalies at shallow depths, partly connected and partly separated.",
+      "old": -1,
+      "part": "Subsurface anomalies",
+      "place": "Labyrinth mortuary temple complex",
+      "quote": "Results show a large group of elongated and square subsurface anomalies at shallow depths, connected in some parts and separated in others.",
+      "source": {
+        "class": "curated",
+        "credit": "Mohamed Ahmed Khalil, Abbas Mohamed Abbas, Fernando A. Monteiro Santos, Hany S. A. Mesbah et al. · 2010",
+        "title": "VLF‐EM study for archaeological investigation of the labyrinth mortuary temple complex at Hawara area, Egypt",
+        "url": "https://doi.org/10.3997/1873-0604.2010004"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "hawara-c7463860",
+      "kind": "observation",
+      "note": "An intact pyramid tomb of Neferuptah, daughter of Amenemhat III, was found about 2 km south of the king's pyramid.",
+      "old": -1,
+      "part": "Tomb of Neferuptah",
+      "place": "Hawara",
+      "quote": "At Hawara there was also the intact (pyramid) tomb of Neferuptah , daughter of Amenemhat III. This tomb was found around 2 km south of the king's pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "hawara-ce844039",
+      "kind": "phase",
+      "note": "Construction of the pyramid by Amenemhat III is placed between the 19th and 18th centuries BC.",
+      "old": 1900,
+      "part": "Construction of pyramid",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "It is the site of a pyramid built by King Amenemhat III of the 12th dynasty , between the 19th and 18th centuries BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": 1800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "hawara-d141dd09",
+      "kind": "observation",
+      "note": "Two blind shafts in the floor, carefully filled with cut stone blocks, further wasted the robbers' time, for the real entrance to the burial chamber was even more carefully concealed and lay between the blind shafts and opposite the alcove.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Two blind shafts in the floor, carefully filled with cut stone blocks, further wasted the robbers' time, for the real entrance to the burial chamber was even more carefully concealed and lay between the blind shafts and opposite the alcove.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor",
+        "under"
+      ],
+      "id": "hawara-d265dd9f",
+      "kind": "observation",
+      "note": "A concealed sliding trapdoor weighing 20 tons was set in the roof of the horizontal passage.",
+      "old": -1,
+      "part": "Concealed sliding trapdoor",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "In the roof of this horizontal passage there was a concealed sliding trapdoor weighing 20 tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "under"
+      ],
+      "id": "hawara-dffdb05b",
+      "kind": "observation",
+      "note": "From the pyramid entrance a sloping passageway with steps leads down to a small room and a further short horizontal passage.",
+      "old": -1,
+      "part": "Entrance passageway",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "From the pyramid entrance a sloping passageway with steps runs down to a small room and a further short horizontal passage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "hawara-e35ec14a",
+      "kind": "interpretation",
+      "note": "Amenemhat III built two pyramids, one at Dahshur and the other at Hawara, a choice attributed mainly to symbolic rather than practical reasons.",
+      "old": -1,
+      "part": "second royal pyramid",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "Amenemhet III - who built two pyramids, one at Dahshur and the other at Hawara - appear to be due mostly to symbolic, as opposed to practical, reasons.",
+      "source": {
+        "class": "curated",
+        "credit": "Giulio Magli · 2010",
+        "title": "A cognitive approach to the topography of the 12th dynasty pyramids",
+        "url": "https://doi.org/10.48550/arxiv.1011.2122"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "hawara-eaa26c7d",
+      "kind": "interpretation",
+      "note": "Magnetic research at Hawara registered hundreds of subsurface structures, aiding reconstruction of layouts and planning of future excavation.",
+      "old": -1,
+      "part": "magnetic survey results",
+      "place": "",
+      "quote": "By registering hundreds of structures located beneath the surface, magnetic research not only allows to reconstruct the original layout",
+      "source": {
+        "class": "curated",
+        "credit": "Tomasz Herbich · 2022",
+        "title": "Geophysical Research in the Pyramids Area: an Overview of the Application of the Magnetic Method",
+        "url": "https://doi.org/10.1515/9783110761665-023"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "hawara-eb590bf3",
+      "kind": "observation",
+      "note": "A Ptolemaic building program at Arsinoë has been suggested as the destination of Middle Kingdom limestone columns and blocks removed from Hawara.",
+      "old": -1,
+      "part": "Limestone columns and blocks",
+      "place": "Hawara",
+      "quote": "a massive Ptolemaic building program at Arsinoë has been suggested as the ultimate destination of Middle Kingdom limestone columns and blocks removed from Hawara, and now lost",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "hawara-fa25ae56",
+      "kind": "observation",
+      "note": "An enormous brick arch three feet thick was built over the pointed roof to support the pyramid core.",
+      "old": -1,
+      "part": "Brick arch over pointed roof",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "Then an enormous arch of brick 3 feet thick was built over the pointed roof to support the core of the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "hawara-fa906366",
+      "kind": "observation",
+      "note": "A layer on the west side of the Seila structure had been removed, making it appear more rectangular and mastaba-like than it really was.",
+      "old": -1,
+      "part": "removed west-side layer",
+      "place": "",
+      "quote": "A layer on the west side had been removed at some point, though Petrie could not tell this at the time. Its removal made the pyramid seem more rectangular than it really was",
+      "source": {
+        "class": "curated",
+        "credit": "Kerry Muhlestein · 2019",
+        "title": "Excavations at the Seila Pyramid and Ritual Ramifications",
+        "url": "https://doi.org/10.1163/9789004416383_005"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "hawara-fe8c0fc1",
+      "kind": "observation",
+      "note": "Two blind shafts in the floor were filled with cut stone blocks to mislead robbers.",
+      "old": -1,
+      "part": "Blind shafts",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "Two blind shafts in the floor, carefully filled with cut stone blocks, further wasted the robbers' time",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "hawara-feb0596d",
+      "kind": "observation",
+      "note": "The Seila Pyramid could be seen from Hawara on clear days, though it lies six miles west of the Meidum Pyramid.",
+      "old": -1,
+      "part": "intervisibility with Hawara",
+      "place": "",
+      "quote": "Even before excavation it could be easily seen as far away as Hawara when the air was clear.",
+      "source": {
+        "class": "curated",
+        "credit": "Kerry Muhlestein · 2019",
+        "title": "Excavations at the Seila Pyramid and Ritual Ramifications",
+        "url": "https://doi.org/10.1163/9789004416383_005"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "hawara-fed20ec3",
+      "kind": "observation",
+      "note": "The burial chamber was cut from a single quartzite monolith estimated at 110 tons and lowered into a limestone-lined chamber.",
+      "old": -1,
+      "part": "Quartzite monolith burial chamber",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "The burial chamber was made out of a single quartzite monolith which was lowered into a larger chamber lined with limestone . This monolithic slab weighed an estimated 110 tons according to Petrie.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Osama Shukir Muhammed Amin",
+      "credit": "Osama Shukir Muhammed Amin · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat III · Limestone pyramidion from the Hawara pyramid, thought by Petrie to be a model, 12th Dynasty, Petrie Museum, London.",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Amenemhat III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Limestone_pyramid._Mr._F._Petrie_thought_that_this_represented_a_model_for_Hawara_pyramid._12th_Dynasty._From_Hawara%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg/500px-Limestone_pyramid._Mr._F._Petrie_thought_that_this_represented_a_model_for_Hawara_pyramid._12th_Dynasty._From_Hawara%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Limestone_pyramid._Mr._F._Petrie_thought_that_this_represented_a_model_for_Hawara_pyramid._12th_Dynasty._From_Hawara%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg"
+    },
+    {
+      "author": "Osama Shukir Muhammed Amin",
+      "credit": "Osama Shukir Muhammed Amin · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Labyrinth mortuary temple complex · Limestone frieze fragment with model of lamps on a stand, labelled Labyrinth fire altar, 12th Dynasty, Petrie Museum, London.",
+      "license": "CC BY-SA 4.0",
+      "place": "Labyrinth mortuary temple complex",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Labyrinth%2C_fire_altar._Part_of_a_limestone_frieze%2C_model_of_lamps_on_a_stand._12th_Dynasty._From_Hawara%2C_Fayum%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg/500px-Labyrinth%2C_fire_altar._Part_of_a_limestone_frieze%2C_model_of_lamps_on_a_stand._12th_Dynasty._From_Hawara%2C_Fayum%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Labyrinth%2C_fire_altar._Part_of_a_limestone_frieze%2C_model_of_lamps_on_a_stand._12th_Dynasty._From_Hawara%2C_Fayum%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg"
+    },
+    {
+      "author": "Osama Shukir Muhammed Amin",
+      "credit": "Osama Shukir Muhammed Amin · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Hawara · Greek uncial tombstone in limestone, four fragments, Petrie Museum, London.",
+      "license": "CC BY-SA 4.0",
+      "place": "Hawara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Tombstone_inscribed_in_Greek_Uncial_script_._Limestone%2C_4_fragments._From_Hawara%2C_Fayum%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg/500px-Tombstone_inscribed_in_Greek_Uncial_script_._Limestone%2C_4_fragments._From_Hawara%2C_Fayum%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tombstone_inscribed_in_Greek_Uncial_script_._Limestone%2C_4_fragments._From_Hawara%2C_Fayum%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg"
+    },
+    {
+      "author": "Osama Shukir Muhammed Amin",
+      "credit": "Osama Shukir Muhammed Amin · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Hawara · Wooden mummy label inscribed in black ink with original cord in situ, Roman Period, Petrie Museum, London.",
+      "license": "CC BY-SA 4.0",
+      "place": "Hawara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/This_wooden_mummy_label_was_inscribed_in_black_ink._The_original_cord_is_still_in_situ._Roman_Period._From_Hawara%2C_Fayum%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg/500px-This_wooden_mummy_label_was_inscribed_in_black_ink._The_original_cord_is_still_in_situ._Roman_Period._From_Hawara%2C_Fayum%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:This_wooden_mummy_label_was_inscribed_in_black_ink._The_original_cord_is_still_in_situ._Roman_Period._From_Hawara%2C_Fayum%2C_Egypt._The_Petrie_Museum_of_Egyptian_Archaeology%2C_London.jpg"
+    },
+    {
+      "author": "R.F.Morgan",
+      "credit": "R.F.Morgan · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat III · Annotated model of the interior of Amenemhat III's pyramid.",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Amenemhat III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Amenemhet_III_Hawara.jpg/500px-Amenemhet_III_Hawara.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Amenemhet_III_Hawara.jpg"
+    }
+  ],
+  "site": "Hawara"
+}

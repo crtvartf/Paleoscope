@@ -1,0 +1,155 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cerro-sechin-15137c4a",
+      "kind": "observation",
+      "note": "The temple's entrance is on the north side.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "",
+      "quote": "its entrance is on the north side",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cerro Sechín",
+        "url": "https://en.wikipedia.org/wiki/Cerro_Sech%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "cerro-sechin-2d59c8c9",
+      "kind": "observation",
+      "note": "The temple, rectangular with rounded corners, was built of conical adobes.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Cerro Sechín",
+      "quote": "The temple, rectangular in design with rounded corners, was constructed of conical adobes",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cerro Sechín",
+        "url": "https://en.wikipedia.org/wiki/Cerro_Sech%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cerro-sechin-3fa972e6",
+      "kind": "observation",
+      "note": "A double staircase about 1.2 m high leads to the top.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Cerro Sechín",
+      "quote": "A double staircase, about 4 feet (1.2 m) high, leads to the top.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cerro Sechín",
+        "url": "https://en.wikipedia.org/wiki/Cerro_Sech%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cerro-sechin-4cf0799a",
+      "kind": "interpretation",
+      "note": "The site is often interpreted as depicting human sacrifices made as offerings to deities, a common and well documented practice across many early Andean cultures.",
+      "old": -1,
+      "part": "general",
+      "place": "Cerro Sechín",
+      "quote": "The site is often interpreted as depicting human sacrifices, made as offerings to their deities, which is a common and well documented practice across many early Andean cultures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cerro Sechín",
+        "url": "https://en.wikipedia.org/wiki/Cerro_Sech%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cerro-sechin-a4440539",
+      "kind": "observation",
+      "note": "About 200 of the 300 carved monoliths remain in their original positions.",
+      "old": -1,
+      "part": "general",
+      "place": "Cerro Sechín",
+      "quote": "About 200 of the 300 carved monoliths remained in their original positions (Salt, 2017).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cerro Sechín",
+        "url": "https://en.wikipedia.org/wiki/Cerro_Sech%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "cerro-sechin-b0fd5b6e",
+      "kind": "observation",
+      "note": "The temple, rectangular with rounded corners, was built of conical adobes and has its entrance on the north side.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The temple, rectangular in design with rounded corners, was constructed of conical adobes; its entrance is on the north side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cerro Sechín",
+        "url": "https://en.wikipedia.org/wiki/Cerro_Sech%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "cerro-sechin-d49e0b2b",
+      "kind": "observation",
+      "note": "Notable features include megalithic architecture with carved bas-relief figures that graphically depict human sacrifices.",
+      "old": -1,
+      "part": "general",
+      "place": "Cerro Sechín",
+      "quote": "Notable features include megalithic architecture with carved figures in bas-relief , which graphically dramatize human sacrifices.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cerro Sechín",
+        "url": "https://en.wikipedia.org/wiki/Cerro_Sech%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cerro-sechin-fffd487a",
+      "kind": "observation",
+      "note": "The site covers roughly 50,000 square metres and consists of a quadrangular three-tiered stepped platform flanked on each side by two smaller buildings.",
+      "old": -1,
+      "part": "general",
+      "place": "Cerro Sechín",
+      "quote": "It covers roughly 50,000 meters squared and consists of a quadrangular three-tiered stepped platform flanked on each side by two smaller buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Cerro Sechín",
+        "title": "Cerro Sechín - The Metropolitan Museum of Art",
+        "url": "https://www.metmuseum.org/ja/essays/cerro-sechin"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Cerro Sechín"
+}

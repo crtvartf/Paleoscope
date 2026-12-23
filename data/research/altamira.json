@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "altamira-8363ec38",
+      "kind": "observation",
+      "note": "The cave is about 270 m (890 ft) long and consists of a series of twisting passages and chambers.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Altamira",
+      "quote": "The cave is approximately 270 m (890 ft) long and consists of a series of twisting passages and chambers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cave of Altamira",
+        "url": "https://en.wikipedia.org/wiki/Cave_of_Altamira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "altamira-ca06977d",
+      "kind": "observation",
+      "note": "Altamira was completely closed to the public in 1977 and reopened to limited access in 1982.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Altamira",
+      "quote": "Altamira was completely closed to the public in 1977, and reopened to limited access in 1982.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cave of Altamira",
+        "url": "https://en.wikipedia.org/wiki/Cave_of_Altamira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "altamira-d20c3ea2",
+      "kind": "observation",
+      "note": "Reproductions of Altamira stand beside the cave in the National Museum and Research Center of Altamira, in the National Archaeological Museum of Spain in Madrid, in the Deutsches Museum in Munich (1964) and in Japan (1993).",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Shafts",
+      "quote": "As well as the adjacent National Museum and Research Center of Altamira there are reproductions in the National Archaeological Museum of Spain ( Madrid ), in the Deutsches Museum in Munich (completed 1964) and in Japan (completed 1993).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cave of Altamira",
+        "url": "https://en.wikipedia.org/wiki/Cave_of_Altamira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "altamira-da133343",
+      "kind": "phase",
+      "note": "About 13,000 years ago a rockfall sealed the cave entrance, preserving its contents until a fallen nearby tree disturbed the rocks and the cave was discovered.",
+      "old": 13000,
+      "part": "unexcavated extent, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Around 13,000 years ago a rockfall sealed the cave's entrance, preserving its contents until its eventual discovery, which occurred after a nearby tree fell and disturbed the fallen rocks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cave of Altamira",
+        "url": "https://en.wikipedia.org/wiki/Cave_of_Altamira"
+      },
+      "young": 13000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "altamira-dcadd5f9",
+      "kind": "observation",
+      "note": "Green mould began to appear on some paintings in 2002, after which the cave was closed to public access.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Altamira",
+      "quote": "After green mould began to appear on some paintings in 2002, the caves were closed to public access.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cave of Altamira",
+        "url": "https://en.wikipedia.org/wiki/Cave_of_Altamira"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Altamira"
+}

@@ -1,0 +1,1381 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-008754dc",
+      "kind": "interpretation",
+      "note": "Training at Angkor is described as ongoing, with conservators simultaneously working on structures and developing Cambodian successors.",
+      "old": -1,
+      "part": "Concurrent conservation and training",
+      "place": "Angkor",
+      "quote": "While conservators are actively at work on the structures they are also developing a new generation of Cambodian conservators.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Garland Thomson · 2007",
+        "title": "On-site Conservation Training in Cambodia: A Critical Survey of Activities at Angkor",
+        "url": "https://doi.org/10.2148/benv.33.3.371"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "angkor-03c966d0",
+      "kind": "interpretation",
+      "note": "Combining lidar, excavation, radiocarbon dates and machine learning, the study estimates 700,000 to 900,000 inhabitants at Angkor's 13th-century apogee.",
+      "old": -1,
+      "part": "population estimate at apogee",
+      "place": "Angkor",
+      "quote": "We conclude that the Greater Angkor Region was home to approximately 700,000 to 900,000 inhabitants at its apogee in the 13th century CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Sarah Klassen, Alison Kyra Carter, Damian H. Evans, Scott G. Ortman et al. · 2021",
+        "title": "Diachronic modeling of the population within the medieval Greater Angkor Region settlement complex",
+        "url": "https://doi.org/10.1126/sciadv.abf8441"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "angkor-0b87cd32",
+      "kind": "observation",
+      "note": "A quarry located near Kulen Mountain using lidar supplied some of the stone used in constructing buildings at Angkor.",
+      "old": -1,
+      "part": "quarry near Kulen Mountain",
+      "place": "Angkor",
+      "quote": "Some of the stone used in the construction of the Angkor came from a quarry that they located using lidar. The quarry that they found was located near Kulen Mountain",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "angkor-0bcecc88",
+      "kind": "observation",
+      "note": "Iron slag was found in proximity to Preah Khan, the only temple complex with remains of iron development at the site.",
+      "old": -1,
+      "part": "iron slag",
+      "place": "Preah Khan",
+      "quote": "The Preah Khan is the only temple complex that had remains of iron development at this site, where they found iron slag in proximity to this temple complex.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-0def2af0",
+      "kind": "phase",
+      "note": "The medieval city of Angkor dates to 802-1431 CE and lies in the floodplains of the Tonle Sap Lake.",
+      "old": 1198,
+      "part": "host rock and sediment",
+      "place": "Angkor",
+      "quote": "The development of the medieval city of Angkor (802-1431 CE) in the floodplains of the Tonle Sap Lake has lead researchers to believe that Angkor made use of its extensive river network; however, little attention has been given to Angkor's relationship with its watery environment.",
+      "source": {
+        "class": "curated",
+        "credit": "Verónica Walker Vadillo · 2016",
+        "title": "The fluvial cultural landscape of Angkor",
+        "url": "https://doi.org/10.5287/ora-rvaaevrmd"
+      },
+      "young": 569
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-1039f7b0",
+      "kind": "observation",
+      "note": "The ruins of Angkor lie amid forests and farmland north of the Tonle Sap and south of the Kulen Hills, near Siem Reap in Siem Reap Province.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Angkor",
+      "quote": "The ruins of Angkor are located amid forests and farmland north of the Great Lake ( Tonlé Sap ) and south of the Kulen Hills , near modern-day Siem Reap city (13°24′N, 103°51′E), in Siem Reap Province .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-10a4fb97",
+      "kind": "interpretation",
+      "note": "The article presents itself as a survey of training history and current landscape rather than the needed evaluation.",
+      "old": -1,
+      "part": "Survey of training landscape",
+      "place": "Angkor",
+      "quote": "This article places a spotlight on this highly problematic situation, while also surveying the history and current landscape of training efforts at Angkor.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Garland Thomson · 2007",
+        "title": "On-site Conservation Training in Cambodia: A Critical Survey of Activities at Angkor",
+        "url": "https://doi.org/10.2148/benv.33.3.371"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-12e7c78b",
+      "kind": "observation",
+      "note": "Heavy demand on the water table could undermine the sandy soils under the monuments at Angkor, leading to cracks, fissures and collapses.",
+      "old": -1,
+      "part": "water management",
+      "place": "Angkor",
+      "quote": "This demand on the water table could undermine the stability of the sandy soils under the monuments at Angkor, leading to cracks, fissures and collapses.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "angkor-15555f89",
+      "kind": "interpretation",
+      "note": "Angkor was long understood as a hydraulic city defined, sustained and ultimately overwhelmed by a complex water management network, a view disputed since the 1980s.",
+      "old": -1,
+      "part": "hydraulic city model",
+      "place": "Angkor",
+      "quote": "has for many years been understood as a \"hydraulic city,\" an urban complex defined, sustained, and ultimately overwhelmed by a complex water management network. Since the 1980s that view has been disputed",
+      "source": {
+        "class": "curated",
+        "credit": "Damian H. Evans, Christophe Pottier, Roland J. Fletcher, Scott Hensley et al. · 2007",
+        "title": "A comprehensive archaeological map of the world's largest preindustrial settlement complex at Angkor, Cambodia",
+        "url": "https://doi.org/10.1073/pnas.0702525104"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-165433fc",
+      "kind": "phase",
+      "note": "The medieval city of Angkor developed in the floodplains of Tonle Sap Lake between 802 and 1431 CE.",
+      "old": 1198,
+      "part": "medieval city in Tonle Sap floodplains",
+      "place": "Angkor",
+      "quote": "The development of the medieval city of Angkor (802-1431 CE) in the floodplains of the Tonle Sap Lake",
+      "source": {
+        "class": "curated",
+        "credit": "Verónica Walker Vadillo · 2016",
+        "title": "The fluvial cultural landscape of Angkor",
+        "url": "https://doi.org/10.5287/ora-rvaaevrmd"
+      },
+      "young": 569
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "angkor-16f9c42e",
+      "kind": "interpretation",
+      "note": "Sediment accumulated at the West Mebon preserved traces of aquatic plants and their evolution according to water levels in the Mebon and Baray.",
+      "old": -1,
+      "part": "sediment at West Mebon",
+      "place": "Angkor",
+      "quote": "le sédiment accumulé au Mebon a gardé la trace des plantes aquatiques qui s'y sont développées et de leur évolution en fonction des niveaux d'eau présents dans le Mebon, et donc dans le Baray",
+      "source": {
+        "class": "curated",
+        "credit": "Dan Penny, Christophe Pottier, Matti Kummu, Roland J. Fletcher et al. · 2005",
+        "title": "Hydrological History of the West Baray, Angkor, revealed through Palynological Analysis of Sediments from the West Mebon",
+        "url": "https://doi.org/10.3406/befeo.2005.5994"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "angkor-23978088",
+      "kind": "interpretation",
+      "note": "Modern scholars debate whether the barays irrigated rice fields or served as religiously charged symbols of the mythological oceans around Mount Meru.",
+      "old": -1,
+      "part": "debate on baray significance",
+      "place": "Angkor",
+      "quote": "The significance of such reservoirs has been debated by modern scholars, some believing the use was the irrigation of rice fields, others have regarded them as religiously charged symbols of the great mythological oceans surrounding Mount Meru",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "angkor-27b00649",
+      "kind": "interpretation",
+      "note": "The moat of Angkor Thom was no longer being maintained by the end of the 14th century, indicating protracted rather than abrupt decline.",
+      "old": -1,
+      "part": "moat of Angkor Thom",
+      "place": "Angkor",
+      "quote": "the moat of Angkor Thom was no longer being maintained by the end of the 14th century",
+      "source": {
+        "class": "curated",
+        "credit": "Dan Penny, Tegan L. Hall, Damian H. Evans, Martin Polkinghorne · 2019",
+        "title": "Geoarchaeological evidence from Angkor, Cambodia, reveals a gradual decline rather than a catastrophic 15th-century collapse",
+        "url": "https://doi.org/10.1073/pnas.1821460116"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "angkor-299efd16",
+      "kind": "interpretation",
+      "note": "Radiometrically dated sediment cores from Angkor Thom show burning, forest disturbance and soil erosion declining from the first decades of the 14th century.",
+      "old": -1,
+      "part": "sediment cores from walled city",
+      "place": "Angkor",
+      "quote": "indicia for burning, forest disturbance, and soil erosion all decline as early as the first decades of the 14th century CE",
+      "source": {
+        "class": "curated",
+        "credit": "Dan Penny, Tegan L. Hall, Damian H. Evans, Martin Polkinghorne · 2019",
+        "title": "Geoarchaeological evidence from Angkor, Cambodia, reveals a gradual decline rather than a catastrophic 15th-century collapse",
+        "url": "https://doi.org/10.1073/pnas.1821460116"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "angkor-2aa80f28",
+      "kind": "observation",
+      "note": "Zhou Daguan, visiting in AD 1296, recorded gilded plaster Buddha images and described Shaivite worship of a stone block.",
+      "old": -1,
+      "part": "gilded plaster Buddha images",
+      "place": "Angkor",
+      "quote": "He noted that the images of Buddha were made of gilded plaster.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-2ace26f4",
+      "kind": "interpretation",
+      "note": "Core data indicate a protracted decline in occupation in the economic and administrative core of Angkor rather than an abrupt collapse, with the focus of power shifting to urban centres outside the capital during the 14th century.",
+      "old": 700,
+      "part": "unexcavated extent",
+      "place": "Angkor",
+      "quote": "These data indicate a protracted decline in occupation within the economic and administrative core of the city, rather than an abrupt demographic collapse, suggesting the focus of power began to shift to urban centers outside of the capital during the 14th century.",
+      "source": {
+        "class": "curated",
+        "credit": "Dan Penny, Tegan L. Hall, Damian H. Evans, Martin Polkinghorne · 2019",
+        "title": "Geoarchaeological evidence from Angkor, Cambodia, reveals a gradual decline rather than a catastrophic 15th-century collapse",
+        "url": "https://doi.org/10.1073/pnas.1821460116"
+      },
+      "young": 601
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "angkor-2ccb90ff",
+      "kind": "phase",
+      "note": "Yasovarman ascended the throne in 889 AD and constructed the new city of Yasodharapura centred on Phnom Bakheng.",
+      "old": 1111,
+      "part": "Yasodharapura foundation",
+      "place": "Yasodharapura",
+      "quote": "In 889 AD, Yasovarman ascended to the throne.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": 1111
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-2d8db125",
+      "kind": "interpretation",
+      "note": "Anthropogenic landscape changes were extensive and substantial enough to create grave challenges to the long-term viability of the settlement.",
+      "old": -1,
+      "part": "anthropogenic landscape change",
+      "place": "Angkor",
+      "quote": "anthropogenic changes to the landscape were both extensive and substantial enough to have created grave challenges to the long-term viability of the settlement",
+      "source": {
+        "class": "curated",
+        "credit": "Damian H. Evans, Christophe Pottier, Roland J. Fletcher, Scott Hensley et al. · 2007",
+        "title": "A comprehensive archaeological map of the world's largest preindustrial settlement complex at Angkor, Cambodia",
+        "url": "https://doi.org/10.1073/pnas.0702525104"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "angkor-31e87768",
+      "kind": "observation",
+      "note": "The map reveals a vast, low-density settlement landscape integrated by an elaborate water management network covering more than 1,000 km2, the most extensive urban complex of the preindustrial world.",
+      "old": -1,
+      "part": "water management",
+      "place": "Angkor",
+      "quote": "The map reveals a vast, low-density settlement landscape integrated by an elaborate water management network covering>1,000 km2, the most extensive urban complex of the preindustrial world.",
+      "source": {
+        "class": "curated",
+        "credit": "Damian H. Evans, Christophe Pottier, Roland J. Fletcher, Scott Hensley et al. · 2007",
+        "title": "A comprehensive archaeological map of the world's largest preindustrial settlement complex at Angkor, Cambodia",
+        "url": "https://doi.org/10.1073/pnas.0702525104"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "angkor-31f1fec8",
+      "kind": "observation",
+      "note": "The well-documented state temples and water management features formed the core of an extended settlement complex of many thousands of ponds, habitation mounds and community temples.",
+      "old": -1,
+      "part": "water management",
+      "place": "Shafts",
+      "quote": "Archaeological evidence now shows that the well-documented state temples and water management features formed the core of an extended settlement complex consisting of many thousands of ponds, habitation mounds, and community temples.",
+      "source": {
+        "class": "curated",
+        "credit": "Sarah Klassen, Damian H. Evans · 2020",
+        "title": "Top-down and bottom-up water management: A diachronic model of changing water management strategies at Angkor, Cambodia",
+        "url": "https://doi.org/10.1016/j.jaa.2020.101166"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-3c9fc90a",
+      "kind": "observation",
+      "note": "From 1907 to 1970 the Ecole francaise d'Extreme-Orient cleared the forest, repaired foundations and installed drains to protect the buildings from water damage.",
+      "old": -1,
+      "part": "water management",
+      "place": "Angkor",
+      "quote": "From 1907 to 1970, work was under the direction of the École française d'Extrême-Orient , which cleared away the forest, repaired foundations, and installed drains to protect the buildings from water damage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "angkor-3f046ec4",
+      "kind": "interpretation",
+      "note": "The text states that all non-religious Angkorian buildings, including the king's residence, were built of perishable wood, so stone survives mainly for religious foundations.",
+      "old": -1,
+      "part": "non-religious buildings",
+      "place": "Angkor",
+      "quote": "In Angkorian times, all non-religious buildings, including the residence of the king himself, were constructed with perishable materials, such as wood",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-3f926d62",
+      "kind": "observation",
+      "note": "LiDAR data transformed understanding of the Angkor Wat complex by mapping terrain obscured by dense protected vegetation and revealed a massive unknown structure.",
+      "old": -1,
+      "part": "LiDAR survey of the complex",
+      "place": "Angkor Wat",
+      "quote": "Recently obtained LiDAR data have transformed understanding of the Angkor Wat complex, enabling archaeologists to map terrain usually obscured by dense and protected vegetation.",
+      "source": {
+        "class": "curated",
+        "credit": "Damian H. Evans, Roland J. Fletcher · 2015",
+        "title": "The landscape of Angkor Wat redefined",
+        "url": "https://doi.org/10.15184/aqy.2015.157"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-45e9be32",
+      "kind": "phase",
+      "note": "The inscription of Ukondafu Kazufusa records his celebration of the Khmer New Year at Angkor in 1632.",
+      "old": 368,
+      "part": "Inscription of Ukondafu Kazufusa",
+      "place": "Angkor",
+      "quote": "The best-known inscription tells of Ukondafu Kazufusa , who celebrated the Khmer New Year there in 1632.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": 368
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-47117e36",
+      "kind": "observation",
+      "note": "A stone carving at Ta Prohm states that 12,640 people serviced that single temple complex.",
+      "old": -1,
+      "part": "Ta Prohm service inscription",
+      "place": "Ta Prohm",
+      "quote": "at Ta Prohm , a stone carving states that 12,640 people serviced that single temple complex.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "angkor-4de15e9f",
+      "kind": "interpretation",
+      "note": "The World Monuments Fund aided a 49-metre-long bas-relief frieze, the Churning of the Sea of Milk, in Angkor Wat.",
+      "old": -1,
+      "part": "Churning of the Sea of Milk frieze",
+      "place": "Angkor Wat",
+      "quote": "The World Monuments Fund has aided Preah Khan , the Churning of the Sea of Milk (a 49-meter-long bas-relief frieze in Angkor Wat)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "angkor-4f286c1b",
+      "kind": "observation",
+      "note": "Yasovarman constructed a massive reservoir called a baray near the old capital of Hariharalaya.",
+      "old": -1,
+      "part": "baray reservoir",
+      "place": "Yasodharapura",
+      "quote": "Near the old capital of Hariharalaya , Yasovarman constructed a new city, Yasodharapura , centered on the hill and temple of Phnom Bakheng . In the tradition of his predecessors, he also constructed a massive reservoir called baray .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "angkor-53cc63c3",
+      "kind": "interpretation",
+      "note": "The map reveals a vast low-density settlement landscape integrated by an elaborate water management network covering more than 1,000 square kilometres.",
+      "old": -1,
+      "part": "water management network",
+      "place": "Angkor",
+      "quote": "The map reveals a vast, low-density settlement landscape integrated by an elaborate water management network covering>1,000 km2, the most extensive urban complex of the preindustrial world.",
+      "source": {
+        "class": "curated",
+        "credit": "Damian H. Evans, Christophe Pottier, Roland J. Fletcher, Scott Hensley et al. · 2007",
+        "title": "A comprehensive archaeological map of the world's largest preindustrial settlement complex at Angkor, Cambodia",
+        "url": "https://doi.org/10.1073/pnas.0702525104"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "angkor-54af624a",
+      "kind": "interpretation",
+      "note": "Angkor has long been understood as a \"hydraulic city\", an urban complex defined, sustained and ultimately overwhelmed by a complex water management network.",
+      "old": -1,
+      "part": "water management",
+      "place": "Angkor",
+      "quote": "The great medieval settlement of Angkor in Cambodia [9th-16th centuries Common Era (CE)] has for many years been understood as a \"hydraulic city,\" an urban complex defined, sustained, and ultimately overwhelmed by a complex water management network.",
+      "source": {
+        "class": "curated",
+        "credit": "Damian H. Evans, Christophe Pottier, Roland J. Fletcher, Scott Hensley et al. · 2007",
+        "title": "A comprehensive archaeological map of the world's largest preindustrial settlement complex at Angkor, Cambodia",
+        "url": "https://doi.org/10.1073/pnas.0702525104"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "angkor-55d3adf8",
+      "kind": "interpretation",
+      "note": "The settlement complex beyond the state temples comprised many thousands of ponds, habitation mounds and community temples.",
+      "old": -1,
+      "part": "habitation mounds and community temples",
+      "place": "Angkor",
+      "quote": "the well-documented state temples and water management features formed the core of an extended settlement complex consisting of many thousands of ponds, habitation mounds, and community temples",
+      "source": {
+        "class": "curated",
+        "credit": "Sarah Klassen, Damian H. Evans · 2020",
+        "title": "Top-down and bottom-up water management: A diachronic model of changing water management strategies at Angkor, Cambodia",
+        "url": "https://doi.org/10.1016/j.jaa.2020.101166"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "angkor-5d37289f",
+      "kind": "observation",
+      "note": "Sediment cores from the 12th-century walled city of Angkor Thom show burning, forest disturbance and soil erosion declining from the first decades of the 14th century CE.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Angkor",
+      "quote": "Using paleobotanical and stratigraphic data derived from radiometrically dated sediment cores extracted from the 12th-century walled city of Angkor Thom, we show that indicia for burning, forest disturbance, and soil erosion all decline as early as the first decades of the 14th century CE, and that",
+      "source": {
+        "class": "curated",
+        "credit": "Dan Penny, Tegan L. Hall, Damian H. Evans, Martin Polkinghorne · 2019",
+        "title": "Geoarchaeological evidence from Angkor, Cambodia, reveals a gradual decline rather than a catastrophic 15th-century collapse",
+        "url": "https://doi.org/10.1073/pnas.1821460116"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-5f6d7a14",
+      "kind": "observation",
+      "note": "French, Australian and Cambodian teams from the 1990s used ground survey with NASA/JPL radar remote sensing to address the empirical deficit.",
+      "old": -1,
+      "part": "ground survey and radar remote sensing",
+      "place": "Angkor",
+      "quote": "Since the 1990s, French, Australian, and Cambodian teams have sought to address this empirical deficit through archaeological mapping projects by using traditional methods such as ground survey in conjunction with advanced radar remote-sensing applications in partnership with the National",
+      "source": {
+        "class": "curated",
+        "credit": "Damian H. Evans, Christophe Pottier, Roland J. Fletcher, Scott Hensley et al. · 2007",
+        "title": "A comprehensive archaeological map of the world's largest preindustrial settlement complex at Angkor, Cambodia",
+        "url": "https://doi.org/10.1073/pnas.0702525104"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "angkor-66006b7f",
+      "kind": "interpretation",
+      "note": "Under Jayavarman II, single-chambered sanctuaries were replaced by temples of raised platforms carrying multiple towers, a shift in religious architecture.",
+      "old": -1,
+      "part": "raised platforms bearing multiple towers",
+      "place": "Angkor",
+      "quote": "the single-chambered sanctuaries typical of Chenla gave way to temples constructed as a series of raised platforms bearing multiple towers",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "angkor-6b32829a",
+      "kind": "observation",
+      "note": "During the Hindu restoration the Bayon became a temple to Shiva and its central 3.6-meter-tall Buddha statue was thrown down a nearby well.",
+      "old": -1,
+      "part": "central 3.6-meter-tall Buddha statue",
+      "place": "Angkor",
+      "quote": "the Bayon was made a temple to Shiva, and its central 3.6-meter-tall (12 ft) statue of the Buddha was cast to the bottom of a nearby well",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "angkor-6d1e320f",
+      "kind": "interpretation",
+      "note": "LiDAR survey and excavation revealed low-density residential occupation inside the Angkor Wat enclosure, challenging the idea of an exclusively elite sacred precinct.",
+      "old": -1,
+      "part": "low-density residential occupation in enclosure",
+      "place": "Angkor Wat",
+      "quote": "The results of LiDAR survey and excavation have now revealed evidence for low-density residential occupation in these areas, possibly for those servicing the temple.",
+      "source": {
+        "class": "curated",
+        "credit": "Miriam T. Stark, Damian H. Evans, Rachna Chhay, Piphal Heng et al. · 2015",
+        "title": "Residential patterning at Angkor Wat",
+        "url": "https://doi.org/10.15184/aqy.2015.159"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "angkor-6e6868d3",
+      "kind": "observation",
+      "note": "Suryavarman had the walls of Angkor Wat decorated with bas reliefs of mythological scenes and episodes from his own imperial court.",
+      "old": -1,
+      "part": "bas reliefs on temple walls",
+      "place": "Angkor Wat",
+      "quote": "Suryavarman had the walls of the temple decorated with bas reliefs depicting not only scenes from mythology, but also from the life of his own imperial court.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "angkor-78a3a8ae",
+      "kind": "interpretation",
+      "note": "AMS radiocarbon dating of 15 wood samples from eight monuments found most wood original, except a Baksei Chamkrong door head frame and certain Angkor Wat ceiling boards and pivot-hole crossbeam.",
+      "old": -1,
+      "part": "wood samples from doorways and ceilings",
+      "place": "Angkor",
+      "quote": "most of the wood samples are original, except for the head frame of a doorway in Baksei Chamkrong, the ceiling boards in the northwest tower, and a crossbeam with pivot hole in the southwest tower of the Inner Gallery of Angkor Wat",
+      "source": {
+        "class": "curated",
+        "credit": "Etsuo Uchida, Olivier Cunin, Ichita Shimoda, Yutaka Takubo et al. · 2008",
+        "title": "AMS Radiocarbon Dating of Wood Samples from the Angkor Monuments, Cambodia",
+        "url": "https://doi.org/10.1017/s0033822200053534"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "angkor-7ac97d35",
+      "kind": "interpretation",
+      "note": "A radiocarbon age for the door head frame in the inner wall under the North Khleang central tower supports the hypothesis that the inner walls are later additions.",
+      "old": -1,
+      "part": "head frame of doorway in inner wall",
+      "place": "Angkor",
+      "quote": "The 14C age for the head frame of a doorway in the inner wall under the central tower of North Khleang supports the hypothesis that the inner walls are additions from a later period.",
+      "source": {
+        "class": "curated",
+        "credit": "Etsuo Uchida, Olivier Cunin, Ichita Shimoda, Yutaka Takubo et al. · 2008",
+        "title": "AMS Radiocarbon Dating of Wood Samples from the Angkor Monuments, Cambodia",
+        "url": "https://doi.org/10.1017/s0033822200053534"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-82a04464",
+      "kind": "interpretation",
+      "note": "A cross-disciplinary approach integrating archaeology, iconography, history, ethnography and environmental studies examined Angkor's fluvial cultural landscape.",
+      "old": -1,
+      "part": "cross-disciplinary fluvial landscape study",
+      "place": "Angkor",
+      "quote": "examining the environment, nautical technology, and the cultural biography of boats within the theoretical framework of the maritime cultural landscape and using a cross-disciplinary approach that integrates data from archaeology, iconography, history, ethnography, and environmental studies",
+      "source": {
+        "class": "curated",
+        "credit": "Verónica Walker Vadillo · 2016",
+        "title": "The fluvial cultural landscape of Angkor",
+        "url": "https://doi.org/10.5287/ora-rvaaevrmd"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-8395b955",
+      "kind": "observation",
+      "note": "The Greater Angkor Project prepared a comprehensive archaeological map of greater Angkor covering nearly 3,000 square kilometres.",
+      "old": -1,
+      "part": "comprehensive archaeological map",
+      "place": "Angkor",
+      "quote": "a comprehensive archaeological map of greater Angkor, covering nearly 3,000 km2, prepared by the Greater Angkor Project (GAP)",
+      "source": {
+        "class": "curated",
+        "credit": "Damian H. Evans, Christophe Pottier, Roland J. Fletcher, Scott Hensley et al. · 2007",
+        "title": "A comprehensive archaeological map of the world's largest preindustrial settlement complex at Angkor, Cambodia",
+        "url": "https://doi.org/10.1073/pnas.0702525104"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "angkor-848bbcb3",
+      "kind": "interpretation",
+      "note": "Tree-ring chronologies indicate severe early 15th-century droughts, raising the possibility that Angkor's canals and reservoirs ran dry.",
+      "old": -1,
+      "part": "Early 15th-century drought",
+      "place": "Angkor",
+      "quote": "LDEO dendrochronological research has established tree-ring chronologies indicating severe periods of drought across mainland Southeast Asia in the early 15th century, raising the possibility that Angkor's canals and reservoirs ran dry",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-8ec74d95",
+      "kind": "phase",
+      "note": "The great medieval settlement of Angkor is dated to the ninth to sixteenth centuries CE.",
+      "old": 1100,
+      "part": "medieval settlement",
+      "place": "Angkor",
+      "quote": "The great medieval settlement of Angkor in Cambodia [9th-16th centuries Common Era (CE)]",
+      "source": {
+        "class": "curated",
+        "credit": "Damian H. Evans, Christophe Pottier, Roland J. Fletcher, Scott Hensley et al. · 2007",
+        "title": "A comprehensive archaeological map of the world's largest preindustrial settlement complex at Angkor, Cambodia",
+        "url": "https://doi.org/10.1073/pnas.0702525104"
+      },
+      "young": 400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "angkor-92e1e65b",
+      "kind": "interpretation",
+      "note": "Excavation at Ta Prohm, guided by LiDAR, produced evidence of residential occupation within the temple enclosure from before the 11th century until the 14th.",
+      "old": -1,
+      "part": "residential occupation within temple enclosure",
+      "place": "Angkor",
+      "quote": "we offer evidence for residential occupation within the temple enclosure from before the 11th century a.d. until the 14th century",
+      "source": {
+        "class": "curated",
+        "credit": "Alison K. Carter, Piphal Heng, Miriam T. Stark, Rachna Chhay et al. · 2018",
+        "title": "Urbanism and Residential Patterning in Angkor",
+        "url": "https://doi.org/10.1080/00934690.2018.1503034"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "angkor-946ac215",
+      "kind": "observation",
+      "note": "Roads at Angkor were mostly elevated above the land with ditches alongside that filled during heavy rain, possibly used for water transport.",
+      "old": -1,
+      "part": "ditches alongside elevated roads",
+      "place": "Angkor",
+      "quote": "Various roads were mostly elevated above the land with ditches alongside the roads. These trenches would fill up during heavy rain, which could have possibly been used for water transport between communities.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-94a1adf2",
+      "kind": "observation",
+      "note": "The APSARA authority for protection and management of Angkor and the Siem Reap region was created in 1995.",
+      "old": -1,
+      "part": "Creation of APSARA",
+      "place": "Angkor",
+      "quote": "Cambodian work is carried out by the Authority for the Protection and Management of Angkor and the Region of Siem Reap ( APSARA ) created in 1995.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "angkor-986b28a2",
+      "kind": "interpretation",
+      "note": "Temple pyramids were understood to represent Mount Meru, with surrounding moats standing for the mythological oceans.",
+      "old": -1,
+      "part": "temple pyramids and moats",
+      "place": "Angkor",
+      "quote": "Temple pyramids came to represent Mount Meru , the home of the Hindu gods, with the moats surrounding the temples representing the mythological oceans.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "angkor-9dd80c15",
+      "kind": "observation",
+      "note": "Angkor was declared a UNESCO World Heritage Site in 1992.",
+      "old": -1,
+      "part": "UNESCO World Heritage listing",
+      "place": "Angkor",
+      "quote": "Angkor was declared a UNESCO World Heritage Site in 1992.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-a2d1e161",
+      "kind": "interpretation",
+      "note": "Training is placed within the tradition of conservation pedagogy and credited with promoting survival of the site and Cambodian professional community.",
+      "old": -1,
+      "part": "Conservation pedagogy tradition",
+      "place": "Angkor",
+      "quote": "The effort fits firmly within the tradition of conservation pedagogy, and greatly promotes the survival of the site and the professional community in Cambodia.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Garland Thomson · 2007",
+        "title": "On-site Conservation Training in Cambodia: A Critical Survey of Activities at Angkor",
+        "url": "https://doi.org/10.2148/benv.33.3.371"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-a67ac56d",
+      "kind": "phase",
+      "note": "Jayavarman II, whose rise to power around 800 AD marks the start of the Angkorian period, made Hariharalaya (today Roluos) his capital, at the northern end of the Tonle Sap.",
+      "old": 1200,
+      "part": "host rock and sediment",
+      "place": "Angkor",
+      "quote": "The Khmer king Jayavarman II , whose assumption of power around 800 AD marks the beginning of the Angkorian period, established his capital at a place called Hariharalaya (today known as Roluos ), at the northern end of the great lake, Tonlé Sap .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": 1200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "angkor-aa75ddec",
+      "kind": "phase",
+      "note": "The Angkorian period began in AD 802 when Jayavarman II declared himself universal monarch and god-king.",
+      "old": 1198,
+      "part": "Angkorian period beginning",
+      "place": "Angkor",
+      "quote": "The Angkorian period began in AD 802, when the Khmer Hindu monarch Jayavarman II declared himself a \"universal monarch\" and \" god-king \"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": 1198
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "angkor-ac128337",
+      "kind": "interpretation",
+      "note": "Bas-reliefs at the Bayon depict the king's battles with the Cham and scenes of Khmer village and court life.",
+      "old": -1,
+      "part": "Bayon bas-reliefs",
+      "place": "Bayon",
+      "quote": "Bas-reliefs at the Bayon depict not only the king's battles with the Cham, but also scenes from the life of Khmer villagers and courtiers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "angkor-b1fbf066",
+      "kind": "observation",
+      "note": "The roads were constructed using many layers of dirt and soil compacted together.",
+      "old": -1,
+      "part": "compacted road layers",
+      "place": "Angkor",
+      "quote": "The roads were constructed using many layers of dirt and soil that were compacted together.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-bc81d9bb",
+      "kind": "interpretation",
+      "note": "The article ties the site's survival to successful, measurable training results, given prior investment.",
+      "old": -1,
+      "part": "Stakes of training outcomes",
+      "place": "Angkor",
+      "quote": "With so much already invested in training at Angkor, the site and indeed the profession at large depends upon successful, measurable results in this essential effort.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Garland Thomson · 2007",
+        "title": "On-site Conservation Training in Cambodia: A Critical Survey of Activities at Angkor",
+        "url": "https://doi.org/10.2148/benv.33.3.371"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-c143c3a5",
+      "kind": "interpretation",
+      "note": "Over time autonomous temple communities were replaced by large state-sponsored agricultural units in an attempt by the state to centralize production.",
+      "old": -1,
+      "part": "replacement of temple communities",
+      "place": "Angkor",
+      "quote": "over time, autonomous temple communities are replaced by large, state-sponsored agricultural units in an attempt by the state to centralize production",
+      "source": {
+        "class": "curated",
+        "credit": "Sarah Klassen, Damian H. Evans · 2020",
+        "title": "Top-down and bottom-up water management: A diachronic model of changing water management strategies at Angkor, Cambodia",
+        "url": "https://doi.org/10.1016/j.jaa.2020.101166"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "angkor-c77f08f9",
+      "kind": "observation",
+      "note": "The earliest Iron Age artefacts found at the site were iron and bronze spearheads, iron-bladed knives, hoes and bangles.",
+      "old": -1,
+      "part": "earliest Iron Age artefacts",
+      "place": "Angkor",
+      "quote": "The earliest Iron Age artefacts they found at this site were iron and bronze spearheads, tool kits with iron-bladed knives, hoes for tilling land, and bangles (bracelets).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "angkor-cd575aed",
+      "kind": "interpretation",
+      "note": "Angkor was called a hydraulic city for its water management network used for stabilizing, storing and dispersing water, though its irrigation purpose is only believed.",
+      "old": -1,
+      "part": "water management network",
+      "place": "Angkor",
+      "quote": "Angkor was considered to be a \"hydraulic city\" because it had a complicated water management network, which was used for systematically stabilizing, storing, and dispersing water throughout the area. This network is believed to have been used for irrigation",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "angkor-db25082d",
+      "kind": "interpretation",
+      "note": "Excavation at Prasat Hin Phimai recovered late prehistoric ceramics and remains of an early brick structure reused in the sandstone temple's foundation.",
+      "old": -1,
+      "part": "early brick structure foundation",
+      "place": "Angkor",
+      "quote": "The excavation recovered late prehistoric ceramics and remains of an early brick structure, probably religious in nature, which had been re-used as part of the foundation of the sandstone Angkorian temple.",
+      "source": {
+        "class": "curated",
+        "credit": "Sarah Talbot, Janthed Chutima · 2001",
+        "title": "Northeast Thailand before Angkor: Evidence from an Archaeological Excavation at the Prasat Hin Phimai",
+        "url": "https://doi.org/10.1353/asi.2001.0027"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "angkor-dcc46bae",
+      "kind": "interpretation",
+      "note": "Palynological analysis of sediments at the West Mebon indicates a clear reduction in water stored in the West Baray from the late 12th century.",
+      "old": -1,
+      "part": "West Baray stored water",
+      "place": "Angkor",
+      "quote": "L'analyse palynologique indique une nette réduction du volume d'eau stocké dans le Baray occidental à partir de la fin du XIIe siècle",
+      "source": {
+        "class": "curated",
+        "credit": "Dan Penny, Christophe Pottier, Matti Kummu, Roland J. Fletcher et al. · 2005",
+        "title": "Hydrological History of the West Baray, Angkor, revealed through Palynological Analysis of Sediments from the West Mebon",
+        "url": "https://doi.org/10.3406/befeo.2005.5994"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-ded8d12e",
+      "kind": "phase",
+      "note": "The Greater Angkor region was home to several successive capitals of the Khmer Empire between the ninth and fifteenth centuries CE.",
+      "old": 1100,
+      "part": "successive Khmer capitals",
+      "place": "Angkor",
+      "quote": "The Greater Angkor region, in northwestern Cambodia, was home to several successive capitals of the Khmer Empire (9th to 15th centuries CE).",
+      "source": {
+        "class": "curated",
+        "credit": "Sarah Klassen, Damian H. Evans · 2020",
+        "title": "Top-down and bottom-up water management: A diachronic model of changing water management strategies at Angkor, Cambodia",
+        "url": "https://doi.org/10.1016/j.jaa.2020.101166"
+      },
+      "young": 500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "angkor-defc926a",
+      "kind": "phase",
+      "note": "Radiocarbon dating of bivalve shells in graves places the Late Bronze to Early Iron Age transition at Angkor at 420 BC.",
+      "old": 2420,
+      "part": "Late Bronze Age to Early Iron Age transition",
+      "place": "Angkor",
+      "quote": "Archaeologists dated this shift to 420 BC, using radiocarbon dating of bivalve shells found in graves with the dead.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": 2420
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "angkor-df139603",
+      "kind": "observation",
+      "note": "In 2007 an international team using satellite photographs concluded Angkor had been the largest pre-industrial city by surface area.",
+      "old": -1,
+      "part": "satellite-based extent study",
+      "place": "Angkor",
+      "quote": "In 2007, an international team of researchers using satellite photographs and other modern techniques concluded that Angkor had been the largest pre-industrial city in the world by surface area",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "angkor-df75807f",
+      "kind": "interpretation",
+      "note": "Radiometrically carbon-dated core samples indicated the moat of Angkor Thom was not in use around 1431.",
+      "old": -1,
+      "part": "Dated core samples from Angkor Thom moat",
+      "place": "Angkor Thom",
+      "quote": "some archaeologists used paleobotanical and stratigraphic data from core samples that were radiometrically carbon dated. They used this information to determine that the moat of Angkor Tom was not being used around this time",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-e14bc0bf",
+      "kind": "phase",
+      "note": "The Portuguese friar António da Madalena was the first recorded European visitor to Angkor Wat, in 1586.",
+      "old": 414,
+      "part": "Visit of António da Madalena",
+      "place": "Angkor Wat",
+      "quote": "A 16th century Portuguese friar , António da Madalena , was the first recorded European visitor to visit Angkor Wat in 1586.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": 414
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-e29fa6bd",
+      "kind": "interpretation",
+      "note": "No standards or best practices are said to exist defining effective training at Angkor.",
+      "old": -1,
+      "part": "Absence of training standards",
+      "place": "Angkor",
+      "quote": "Nor do standards or best practices exist to define exactly what constitutes effective training.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Garland Thomson · 2007",
+        "title": "On-site Conservation Training in Cambodia: A Critical Survey of Activities at Angkor",
+        "url": "https://doi.org/10.2148/benv.33.3.371"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "angkor-ee485bf0",
+      "kind": "observation",
+      "note": "Many buildings at Angkor were built using grey and brown sandstone whose magnetic ability allows construction to be split into separate stages.",
+      "old": -1,
+      "part": "grey and brown sandstone",
+      "place": "Angkor",
+      "quote": "Many of the buildings were built using grey and brown sandstone. This sandstone has magnetic ability which makes it possible to split the construction of these buildings into separate stages of development.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Angkor",
+        "url": "https://en.wikipedia.org/wiki/Angkor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-f06c1a46",
+      "kind": "interpretation",
+      "note": "The article frames international conservation training at Angkor as beginning after the Cambodian civil war, without giving a calendar date.",
+      "old": -1,
+      "part": "Post-civil-war conservation training",
+      "place": "Angkor",
+      "quote": "Since the close of the Cambodian civil war, the international architectural conservation community has worked to create a vibrant on-site training venue among the temples at Angkor.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Garland Thomson · 2007",
+        "title": "On-site Conservation Training in Cambodia: A Critical Survey of Activities at Angkor",
+        "url": "https://doi.org/10.2148/benv.33.3.371"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-f649112a",
+      "kind": "interpretation",
+      "note": "The author positions the survey as a stepping stone toward a larger evaluation of training at Angkor.",
+      "old": -1,
+      "part": "Stepping stone to evaluation",
+      "place": "Angkor",
+      "quote": "While the article does not constitute the much-needed evaluation of training at Angkor, it does provide a stepping stone to accomplishing that much larger goal.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Garland Thomson · 2007",
+        "title": "On-site Conservation Training in Cambodia: A Critical Survey of Activities at Angkor",
+        "url": "https://doi.org/10.2148/benv.33.3.371"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "angkor-fc9cb201",
+      "kind": "interpretation",
+      "note": "The article states that no comprehensive survey or assessment of training efforts at Angkor yet exists.",
+      "old": -1,
+      "part": "Absence of training assessment",
+      "place": "Angkor",
+      "quote": "But for all the courses taught and money spent, no comprehensive survey or assessment of training efforts at Angkor yet exists.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Garland Thomson · 2007",
+        "title": "On-site Conservation Training in Cambodia: A Critical Survey of Activities at Angkor",
+        "url": "https://doi.org/10.2148/benv.33.3.371"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Dalbéra Annie",
+      "credit": "Dalbéra Annie · CC BY 2.0",
+      "kind": "Images",
+      "label": "Bayon · Bas-reliefs of the Bayon",
+      "license": "CC BY 2.0",
+      "place": "Bayon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Bas-reliefs_du_Bayon_%28Angkor%29_%286912571567%29.jpg/500px-Bas-reliefs_du_Bayon_%28Angkor%29_%286912571567%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bas-reliefs_du_Bayon_%28Angkor%29_%286912571567%29.jpg"
+    },
+    {
+      "author": "Manfred Werner - User:Tsui",
+      "credit": "Manfred Werner - User:Tsui · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Bayon · Bayon relief carving",
+      "license": "CC BY-SA 3.0",
+      "place": "Bayon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Bayon_Angkor_Relief1.jpg/500px-Bayon_Angkor_Relief1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bayon_Angkor_Relief1.jpg"
+    },
+    {
+      "author": "Dalbéra Annie",
+      "credit": "Dalbéra Annie · CC BY 2.0",
+      "kind": "Images",
+      "label": "Bayon · Bas-reliefs of the Bayon",
+      "license": "CC BY 2.0",
+      "place": "Bayon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Bas-reliefs_du_Bayon_%28Angkor%29_%286912582597%29.jpg/500px-Bas-reliefs_du_Bayon_%28Angkor%29_%286912582597%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bas-reliefs_du_Bayon_%28Angkor%29_%286912582597%29.jpg"
+    },
+    {
+      "author": "Photo Dharma from Penang, Malaysia",
+      "credit": "Photo Dharma from Penang, Malaysia · CC BY 2.0",
+      "kind": "Images",
+      "label": "Angkor Wat · Angkor Wat frieze",
+      "license": "CC BY 2.0",
+      "place": "Angkor Wat",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Angkor_Wat_-_055_Frieze_%288581698432%29.jpg/500px-Angkor_Wat_-_055_Frieze_%288581698432%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Angkor_Wat_-_055_Frieze_%288581698432%29.jpg"
+    },
+    {
+      "author": "Allie Caulfield",
+      "credit": "Allie Caulfield · CC BY 2.0",
+      "kind": "Images",
+      "label": "Preah Khan · Preah Khan temple",
+      "license": "CC BY 2.0",
+      "place": "Preah Khan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Preah_Khan_temple_ruins_%282009%29.jpg/500px-Preah_Khan_temple_ruins_%282009%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Preah_Khan_temple_ruins_%282009%29.jpg"
+    },
+    {
+      "author": "Baldiri",
+      "credit": "Baldiri · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Baksei Chamkrong · Baksei Chamkrong temple-pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Baksei Chamkrong",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Baksei_Chamkrong_3.jpg/500px-Baksei_Chamkrong_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Baksei_Chamkrong_3.jpg"
+    }
+  ],
+  "record": {
+    "area": true,
+    "country": "Cambodia",
+    "lat": 13.4125,
+    "lon": 103.86667,
+    "summary": "The earliest Iron Age artefacts found at the site were iron and bronze spearheads, iron-bladed knives, hoes and bangles. Iron slag was found in proximity to Preah Khan, the only temple complex with remains of iron development at the site.",
+    "wikipedia": "Angkor"
+  },
+  "site": "Angkor"
+}

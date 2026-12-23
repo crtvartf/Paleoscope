@@ -1,0 +1,123 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers",
+        "midden"
+      ],
+      "id": "natsushima-shell-mound-08b5b833",
+      "kind": "observation",
+      "note": "Meiji University excavations in 1950 and 1955 found the mound clearly stratified into three layers, with a soil deposit between each layer.",
+      "old": -1,
+      "part": "general",
+      "place": "Natsushima Shell Mound",
+      "quote": "During archaeological excavations by Meiji University in 1950 and 1955 it was found to be clearly stratified into three layers, with a deposit of soil in between each layer.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Natsushima Shell Mound",
+        "url": "https://en.wikipedia.org/wiki/Natsushima_Shell_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "midden"
+      ],
+      "id": "natsushima-shell-mound-26ee993b",
+      "kind": "observation",
+      "note": "Each stratum contained shards of Jōmon pottery, which greatly helped to date the mound.",
+      "old": -1,
+      "part": "general",
+      "place": "Natsushima Shell Mound",
+      "quote": "Each of the strata had shards of Jōmon pottery , which greatly assisted in dating the mound",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Natsushima Shell Mound",
+        "url": "https://en.wikipedia.org/wiki/Natsushima_Shell_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "natsushima-shell-mound-5209bdba",
+      "kind": "observation",
+      "note": "The artifacts are stored and exhibited at the Meiji University Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "These artifacts are stored and exhibited at the Meiji University Museum.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Natsushima Shell Mound",
+        "url": "https://en.wikipedia.org/wiki/Natsushima_Shell_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "natsushima-shell-mound-55dec3e7",
+      "kind": "observation",
+      "note": "Natsushima-style pottery, a type-fossil pointed-bottom ware, was found at the site.",
+      "old": -1,
+      "part": "general",
+      "place": "Natsushima Shell Mound",
+      "quote": "a type-fossil pottery called 'pointed-bottom pottery' known as Natsushima-style pottery was discovered",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Natsushima Shell Mound",
+        "title": "Meiji University's Archaeological Research That Rewrote Ancient Japanese History: Hearing the Voices of 'Prayer' from Our Ancestors Who Had No Writing @ Meiji University Museum [Essay]｜タキカワスエヒト",
+        "url": "https://note.com/tacmystery/n/n7e2877f473ee?hl=en"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "natsushima-shell-mound-72113bde",
+      "kind": "observation",
+      "note": "The midden lies at the eastern end of the former island, 50 m above present sea level.",
+      "old": -1,
+      "part": "general",
+      "place": "Natsushima Shell Mound",
+      "quote": "The midden is located at the eastern end of the former island, at an elevation of 50 meters above the present sea level.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Natsushima Shell Mound",
+        "url": "https://en.wikipedia.org/wiki/Natsushima_Shell_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "natsushima-shell-mound-deaf5c34",
+      "kind": "observation",
+      "note": "During the early to middle Jōmon period, about 4000 to 2500 BC, sea level was five to six metres higher than at present and the temperature 2 degrees C higher.",
+      "old": 6000,
+      "part": "general",
+      "place": "Natsushima Shell Mound",
+      "quote": "During the early to middle Jōmon period (approximately 4000 to 2500 BC), sea levels were five to six meters higher than at present, and the ambient temperature was also 2 deg C higher.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Natsushima Shell Mound",
+        "url": "https://en.wikipedia.org/wiki/Natsushima_Shell_Mound"
+      },
+      "young": 4500
+    }
+  ],
+  "site": "Natsushima Shell Mound"
+}

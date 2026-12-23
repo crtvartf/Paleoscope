@@ -1,0 +1,44 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "sky"
+      ],
+      "id": "yaz-l-kaya-69ad5b77",
+      "kind": "interpretation",
+      "note": "A study argues that the rock-cut reliefs of 64 deities in the main chamber can be grouped to mark days, synodic months and solar years.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "",
+      "quote": "The rock-cut reliefs of 64 deities in the main chamber of Yazilikaya, a Hittite rock sanctuary associated with Hattusa, the Hittite capital in central Anatolia, can be broken into groups marking days, synodic months and solar years.",
+      "source": {
+        "class": "curated",
+        "credit": "Eberhard Zangger, E. C. Krupp, Serkan Demirel, Rita Gautschy · 2021",
+        "title": "Celestial Aspects of Hittite Religion, Part 2: Cosmic Symbolism at Yazilikaya",
+        "url": "https://doi.org/10.1558/jsa.17829"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yaz-l-kaya-d82e1ec8",
+      "kind": "observation",
+      "note": "A major 2011-2019 project by the German Archaeological Institute and Çorum Museum installed a protective shelter over Chamber A to limit weathering.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Yazılıkaya",
+      "quote": "A major 2011-2019 project by the German Archaeological Institute and Çorum Museum installed a protective shelter over Chamber A to mitigate weathering.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Yazılıkaya",
+        "title": "Yazilikaya: Ancient Türkiye | Atlas Anatolia",
+        "url": "https://atlasanatolia.com/site/yazilikaya"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Yazılıkaya"
+}

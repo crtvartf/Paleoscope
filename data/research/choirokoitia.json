@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "choirokoitia-10694371",
+      "kind": "observation",
+      "note": "The site's domestic structures are characterized by multi-room houses with central courtyards.",
+      "old": -1,
+      "part": "general",
+      "place": "Choirokoitia",
+      "quote": "multi-room houses with central courtyards",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Choirokoitia",
+        "title": "Choirokoitia | World Heritage Explorer",
+        "url": "https://worldheritageexplorer.org/sites/choirokoitia.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "choirokoitia-1234d858",
+      "kind": "observation",
+      "note": "The site shows a complete, undisturbed stratigraphic sequence spanning 3,000 years.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Choirokoitia",
+      "quote": "The site is particularly significant because it shows a complete, undisturbed stratigraphic sequence spanning 3,000 years",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Choirokoitia",
+        "title": "Choirokoitia, Nicosia",
+        "url": "https://culturalheritageonline.com/places/khirokitia-choirokoitia-insediamento-neolitico-cipro-7000-ac-tholoi-case-circolari-pre-ceramico-patrimonio-unesco-1998"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "choirokoitia-1eca97df",
+      "kind": "observation",
+      "note": "Houses are clustered so densely, some sharing walls and others stacked on terraces cut into the hillside, that the settlement resembles a densely packed urban environment despite its Stone Age date.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Choirokoitia",
+      "quote": "The houses are clustered so densely — some share walls, others are stacked on terraces cut into the hillside — that the settlement resembles a densely packed urban environment despite its Stone Age date.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Choirokoitia",
+        "title": "Choirokoitia, Nicosia",
+        "url": "https://culturalheritageonline.com/places/khirokitia-choirokoitia-insediamento-neolitico-cipro-7000-ac-tholoi-case-circolari-pre-ceramico-patrimonio-unesco-1998"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "choirokoitia-306c7f63",
+      "kind": "observation",
+      "note": "The Neolithic settlement of Choirokoitia lies on a hill partly enclosed in a loop of the Maroni River.",
+      "old": -1,
+      "part": "general",
+      "place": "Choirokoitia",
+      "quote": "the Neolithic settlement of Choirokoitia lies on a hill partly enclosed in a loop of the Maroni River",
+      "source": {
+        "class": "curated",
+        "credit": "Andrea Valagussa, Paolo Frattini, Giovanni Battista Crosta, Kyriacos Themistocleous et al. · 2018",
+        "title": "3D rockfall modelling in the Choirokoitia UNESCO World Heritage site",
+        "url": "https://openalex.org/W2910463875"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "choirokoitia-bd97ea82",
+      "kind": "observation",
+      "note": "UNESCO inscribed Choirokoitia in 1998 as an outstanding example of prehistoric settlement, with exceptional evidence of the development of human society in Cyprus during the Neolithic.",
+      "old": -1,
+      "part": "general",
+      "place": "Choirokoitia",
+      "quote": "Inscribed in 1998, Choirokoitia was recognised by UNESCO as an outstanding example of prehistoric settlement that provides exceptional evidence of the development of human society in Cyprus during the Neolithic period.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Choirokoitia",
+        "title": "Choirokoitia, Nicosia",
+        "url": "https://culturalheritageonline.com/places/khirokitia-choirokoitia-insediamento-neolitico-cipro-7000-ac-tholoi-case-circolari-pre-ceramico-patrimonio-unesco-1998"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Choirokoitia"
+}

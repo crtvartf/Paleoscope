@@ -1,0 +1,61 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cayonu-tepesi-7a458573",
+      "kind": "phase",
+      "note": "Human remains sampled from Pre-Pottery Neolithic Çayönü date to 8500-7500 cal BCE.",
+      "old": 10500,
+      "part": "host rock and sediment",
+      "place": "Çayönü Tepesi",
+      "quote": "8500 to 7500 cal BCE) from Pre-Pottery Neolithic Çayönü",
+      "source": {
+        "class": "curated",
+        "credit": "N. Ezgi Altınışık, Duygu Deniz Kazancı, Ayça Aydoğan, Hasan Can Gemici et al. · 2022",
+        "title": "A genomic snapshot of demographic and cultural dynamism in Upper Mesopotamia during the Neolithic Transition",
+        "url": "https://doi.org/10.1126/sciadv.abo3609"
+      },
+      "young": 9500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "cayonu-tepesi-c99d712b",
+      "kind": "observation",
+      "note": "Two stelae resembling the T-shaped stelae of Göbekli Tepe and Karahan Tepe were found in the 'terrazzo floor' (layer II).",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Çayönü Tepesi",
+      "quote": "Two stelae similar to the T-shapes stelae of Gobekli Tepe and Karahan Tepe were discovered in the \"terrazzo floor\" (layer II) at Çayönü Tepe.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Çayönü",
+        "url": "https://en.wikipedia.org/wiki/%C3%87ay%C3%B6n%C3%BC"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cayonu-tepesi-d2ddf876",
+      "kind": "observation",
+      "note": "The inhabitants at Çayönü Tepesi buried their dead in two different ways at different times during the occupation: beneath house floors and inside a public mortuary building called the Skull Building.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Çayönü Tepesi",
+      "quote": "The inhabitants at this site chose to bury their dead in two different ways at different times during its occupation: beneath the floors of their houses, but also inside a public mortuary building known as the Skull Building.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica A. Pearson, M. La Grove, Metin Özbek, Hitomi Hongo · 2013",
+        "title": "Food and social complexity at Çayönü Tepesi, southeastern Anatolia: Stable isotope evidence of differentiation in diet according to burial practice and sex in the early Neolithic",
+        "url": "https://doi.org/10.1016/j.jaa.2013.01.002"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Çayönü Tepesi"
+}

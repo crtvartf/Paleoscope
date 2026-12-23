@@ -1,0 +1,227 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "outcrop"
+      ],
+      "id": "bryn-celli-ddu-0ffce2fc",
+      "kind": "observation",
+      "note": "Two further cairns lie just south of the tomb; in the field to the west are a standing stone and a rock outcrop carved with cupmarks.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Geology",
+      "quote": "Two further cairns have been identified just to the south of Bryn Celli Ddu, while in the field immediately to the west is a standing stone , and a rock outcrop with cupmarks carved into it.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bryn Celli Ddu",
+        "url": "https://en.wikipedia.org/wiki/Bryn_Celli_Ddu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky",
+        "tumulus"
+      ],
+      "id": "bryn-celli-ddu-1d65d587",
+      "kind": "observation",
+      "note": "The passage is roughly aligned with the summer solstice sunrise, so that for some weeks around the solstice sunlight reaches the back wall of the burial chamber.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The passage is roughly aligned with the Summer Solstice sunrise, such that for some weeks around the summer solstice, sunlight can find its way through to the back wall of the burial chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bryn Celli Ddu",
+        "url": "https://en.wikipedia.org/wiki/Bryn_Celli_Ddu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "bryn-celli-ddu-37ee9a06",
+      "kind": "observation",
+      "note": "Excavated in 1929, Bryn Celli Ddu is a heavily reconstructed passage tomb with at least two phases of construction.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Excavated in 1929 (Hemp 1930), Bryn Celli Ddu comprises the heavily reconstructed remains of a passage tomb with at least two phases of construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Bryn Celli Ddu",
+        "title": "Bryn Celli Ddu passage tomb revisited | Antiquity Journal",
+        "url": "https://www.antiquity.ac.uk/projgall/griffiths349"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "bryn-celli-ddu-49806ae4",
+      "kind": "observation",
+      "note": "After the 1929 excavation the Pillar was set back upright and the mound over the passage and chamber was reinstated, using much less material than the original.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The Pillar was set back upright, and the earth and stone mound covering the passage and chamber was reinstated, but clearly there was much less material available than had been used originally.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bryn Celli Ddu",
+        "url": "https://en.wikipedia.org/wiki/Bryn_Celli_Ddu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "bryn-celli-ddu-5202636e",
+      "kind": "observation",
+      "note": "At the end of its use the tomb was 'closed' by a large stone set across the entrance between the two portal stones.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "At the end of its period of use the tomb was 'closed' by means of a large stone set across the entrance, between the two portal stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bryn Celli Ddu",
+        "url": "https://en.wikipedia.org/wiki/Bryn_Celli_Ddu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bryn-celli-ddu-9812e6e1",
+      "kind": "observation",
+      "note": "A survey detected probable stone elements around the entrance (anomaly I) and the artificial southern opening (anomaly J).",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The survey detected probable stone elements around the entrance (anomaly I) and the artificial southern opening (anomaly J).",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Bryn Celli Ddu",
+        "title": "Bryn Celli Ddu passage tomb revisited | Antiquity Project Gallery, 2002-2016 | Cambridge Core",
+        "url": "https://www.cambridge.org/core/product/identifier/S2978855200900234/type/journal_article"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "tumulus"
+      ],
+      "id": "bryn-celli-ddu-a16e4feb",
+      "kind": "interpretation",
+      "note": "Burnt and unburnt human bones found in the chamber and passage suggest varied funeral practices, always reusing the tomb and clearing aside the older remains.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Individual human bones, both burnt and unburnt, were found within the chamber and passage, suggesting a variety of funeral practices, but in all cases re-using the tomb, and clearing aside the old remains.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bryn Celli Ddu",
+        "url": "https://en.wikipedia.org/wiki/Bryn_Celli_Ddu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "carbon"
+      ],
+      "id": "bryn-celli-ddu-cc491897",
+      "kind": "phase",
+      "note": "A 2019 excavation revealed a large circular burial cairn, radiocarbon dated to 1900 BC, over a thousand years after the earlier passage grave was built. A second burial chamber 50 m south of the surviving one had been levelled.",
+      "old": 3900,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A second burial chamber, 50 meters to the south of the extant one, had been leveled, but as part of the project a 2019 excavation has revealed a large circular burial cairn which radio-carbon dating has placed at 1900 BC, which is over a thousand years after the earlier passage grave was built.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bryn Celli Ddu",
+        "url": "https://en.wikipedia.org/wiki/Bryn_Celli_Ddu"
+      },
+      "young": 3900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "bryn-celli-ddu-cc55c07c",
+      "kind": "observation",
+      "note": "The main passage has walls of vertical rock slabs and is roofed by a series of stone lintels.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The main passage has walls of vertical rock slabs, roofed by a series of stone lintels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bryn Celli Ddu",
+        "url": "https://en.wikipedia.org/wiki/Bryn_Celli_Ddu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "bryn-celli-ddu-cd39650e",
+      "kind": "phase",
+      "note": "Bryn Celli Ddu, the 'Mound in the Dark Grove', is a Late Neolithic passage tomb on Anglesey, north-west Wales, dating to around 5,000 years ago.",
+      "old": 5000,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Bryn Celli Ddu, or the ‘Mound in the Dark Grove’, is a Late Neolithic passage tomb dating to around 5,000 years ago, located in north west Wales, on the island of Anglesey.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Bryn Celli Ddu",
+        "title": "University archaeologist helps discover new Bronze Age cairn complex around Bryn Celli Ddu | Manchester Metropolitan University",
+        "url": "https://www.mmu.ac.uk/news-and-events/news/story/university-archaeologist-helps-discover-new-bronze-age-cairn-complex"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "bryn-celli-ddu-edc6e5b2",
+      "kind": "observation",
+      "note": "As it now stands the passage is 8.4 m long, and its first 3.4 m are unroofed, with a pair of portal stones.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "As it now stands, the passage is 8.4 m (28 ft) long, the first 3.4 m (11 ft) being unroofed with a pair of portal stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bryn Celli Ddu",
+        "url": "https://en.wikipedia.org/wiki/Bryn_Celli_Ddu"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Bryn Celli Ddu"
+}

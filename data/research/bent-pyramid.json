@@ -1,0 +1,229 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bent-pyramid-0517330d",
+      "kind": "observation",
+      "note": "Two chambers about 4,600 years old can be reached through a 79 m narrow tunnel from the pyramid's northern entrance.",
+      "old": 4600,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Tourists are able to reach two 4,600-year-old chambers through a 79-metre (259 ft) narrow tunnel built from the northern entrance of the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": 4600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bent-pyramid-0f5b9a0f",
+      "kind": "observation",
+      "note": "The burial chamber is reached by a descending corridor whose entrance lies 1.10 m above the ground in the middle of the north face.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The burial chamber is accessible from a descending corridor with its entrance located 1.10 metres (3 ft 7 in) above the ground in the middle of the north face.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bent-pyramid-5e0bd888",
+      "kind": "interpretation",
+      "note": "The corridor leads up to the burial chamber, which is called this although it most probably never contained a sarcophagus.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "The corridor leads up to the burial chamber (called this despite that it most probably never contained any sarcophagus).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bent-pyramid-84548cd8",
+      "kind": "observation",
+      "note": "A hole in the roof of the northern chamber leads via a rough connecting passage to the passage from the western entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "A hole in the roof of the northern chamber (accessed today by a high and rickety ladder 15 m (50 ft) long) leads via a rough connecting passage to the passage from the western entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "bent-pyramid-86c6da5c",
+      "kind": "observation",
+      "note": "The central chamber has a corbel vault ceiling and a four-metre-deep shaft in its southeast part, probably dug by treasure hunters.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "The chamber, located in the center of the pyramid, has a corbel vault ceiling and contains a four metres deep shaft, probably dug by treasure hunters, in the southeast part of the chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bent-pyramid-8a7cf418",
+      "kind": "observation",
+      "note": "A 67.66 m descending passage ends in a horizontal section blocked by two stone blocks that slid down 45-degree ramps rather than being lowered vertically as in other pyramids.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "A passage of 67.66 m leads down ending in a horizontal section blocked by two stone blocks which were not lowered vertically, as in other pyramids, but slid down 45° ramps to block the passage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bent-pyramid-98993053",
+      "kind": "interpretation",
+      "note": "The garden enclosure and water basins are counterparts of funeral rites, which indicates a regular practice of rituals at Dahshur.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Bent Pyramid",
+      "quote": "Based on available evidence, the garden enclosure and water basins are both counterparts of funeral rites, which indicates a regular practice of rituals at Dahshur.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "bent-pyramid-a1b8857f",
+      "kind": "observation",
+      "note": "The Bent Pyramid has two entrances connected with two separate chamber systems.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "The Bent Pyramid has two entrances connected with two separate chamber systems.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bent-pyramid-ba167207",
+      "kind": "observation",
+      "note": "A short corridor leads to a burial chamber of 4.96 by 4.30 m, covered by a corbelled roof 17.20 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "a short corridor leads to the burial chamber of 4.96 by 4.30 m, covered by a corbelled roof of 17.20",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bent-pyramid-c736b4ec",
+      "kind": "observation",
+      "note": "A 74 m passage sloping at 25 degrees, 1.05 m high and 1.10 m wide, leads downward to a partly subterranean antechamber 12.60 m high and 5.40 m long, as wide as the corridor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A 74 m long passage with a slope of 25°, 1.05 m high and 1.10 m wide, is leading downward to a partly subterranean antechamber of 12.60 m height and 5.40 length, with the width of the corridor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "bent-pyramid-e59de4b3",
+      "kind": "observation",
+      "note": "Drill sondages in the valley east of the Bent Pyramid confirmed the existence of an eastern harbor wall.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Bent Pyramid",
+      "quote": "Drill sondages in the valley to the east of the Bent Pyramid confirmed the existence of an eastern harbor wall.",
+      "source": {
+        "class": "curated",
+        "credit": "Nicole Alexanian, Félix Arnold, Tomasz Herbich, Müller, Sandra · 2017",
+        "title": "Dahschur, Ägypten: Die Arbeiten der Jahre 2014 und 2015",
+        "url": "https://doi.org/10.34780/7alp-78ai"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "bent-pyramid-ef183fb7",
+      "kind": "observation",
+      "note": "A short corridor leads to a shaft, mostly called the chimney, on the pyramid's axis; both corridor and shaft are covered by another corbelled roof.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Shafts",
+      "quote": "A short corridor leads to a shaft, mostly called \"chimney\", right at the pyramid axis; both corridor and shaft are covered by another corbelled roof.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Bent Pyramid"
+}

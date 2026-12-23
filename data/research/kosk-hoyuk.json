@@ -1,0 +1,123 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kosk-hoyuk-108f8841",
+      "kind": "observation",
+      "note": "The finds are displayed in the Niğde Archaeological Museum, with a reconstruction of a room from a Köşk Höyük house.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Köşk Höyük",
+      "quote": "The finds from the site are on display in the Niğde Archaeological Museum , along with a reconstruction of a room from a house at Köşk Höyük.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Köşk Höyük",
+        "url": "https://en.wikipedia.org/wiki/K%C3%B6%C5%9Fk_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "house"
+      ],
+      "id": "kosk-hoyuk-13b96190",
+      "kind": "observation",
+      "note": "Children and babies were buried under house floors, while adults were buried outside the settlement.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Köşk Höyük",
+      "quote": "Children and babies were buried in the houses under the floor, while adults were interred outside the settlement.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Köşk Höyük",
+        "url": "https://en.wikipedia.org/wiki/K%C3%B6%C5%9Fk_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "kosk-hoyuk-30f93103",
+      "kind": "observation",
+      "note": "The plastered earth floor of an Early Chalcolithic building at Köşk Höyük lay under 40-60 cm of burnt-wood deposit and had collapsed in places.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Köşk Höyük",
+      "quote": "The plastered earth floor lying under 40-60 cm of the deposit of burnt woods had collapsed in places.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Köşk Höyük",
+        "title": "An Early Chalcolithic Building From Köşk Höyük | April 2003, Volume 67 - Issue 248 | Belleten",
+        "url": "https://belleten.gov.tr/eng/full-text/3576/eng"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "kosk-hoyuk-ca025a85",
+      "kind": "observation",
+      "note": "A building sharing a wall with its neighbour (phase 1) was destroyed by fire, and another was built on it within the same period (phase 2).",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Köşk Höyük",
+      "quote": "The building which shares a wall with its neighbor building (phase 1) was destroyed by fire after a while, and another one was built on it within the same period (phase 2).",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Köşk Höyük",
+        "title": "An Early Chalcolithic Building From Köşk Höyük | April 2003, Volume 67 - Issue 248 | Belleten",
+        "url": "https://belleten.gov.tr/eng/full-text/3576/eng"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "layers"
+      ],
+      "id": "kosk-hoyuk-df0a763b",
+      "kind": "observation",
+      "note": "In all the Neolithic layers the houses have a trapezoidal or quadrilateral floor plan with two to four rooms.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Köşk Höyük",
+      "quote": "In all the Neolithic layers, the houses have a trapezoidal or quadrilateral floor plan with between two and four rooms.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Köşk Höyük",
+        "url": "https://en.wikipedia.org/wiki/K%C3%B6%C5%9Fk_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kosk-hoyuk-e07dbcef",
+      "kind": "observation",
+      "note": "Excavations at Köşk Höyük were resumed in the name of the Niğde Museum in 1995.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Köşk Höyük",
+      "quote": "have been re-initiated in the name of Niğde Museum in 1995",
+      "source": {
+        "class": "curated",
+        "credit": "Aliye Öztan, Erol Faydalı · 2003",
+        "title": "An Early Chalcolithic Building From Köşk Höyük",
+        "url": "https://doi.org/10.37879/belleten.2003.45"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Köşk Höyük"
+}

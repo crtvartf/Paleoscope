@@ -1,0 +1,63 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "daisen-kofun-14bc0abd",
+      "kind": "observation",
+      "note": "In the Osaka Plain and Nara Basin, the cultural centre of the Kofun period, keyhole-shaped tombs were built to very large sizes; the Mozu-Furuichi Kofun Group is the most prominent.",
+      "old": -1,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Geology",
+      "quote": "In the Osaka Plain and Nara Basin , which were the cultural centre of the Kofun Period, the rounded keyhole-shaped tombs were built extending to very large lengths, out of which the Mozu-Furuichi Kofun Group is the most prominent.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Daisen Kofun",
+        "url": "https://en.wikipedia.org/wiki/Daisen_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "daisen-kofun-4b37facb",
+      "kind": "observation",
+      "note": "An excavation survey beginning in October 2018 was to take place in one of the dikes around the tomb in Sakai, Osaka Prefecture, as part of preservation work with the municipal government.",
+      "old": -1,
+      "part": "general",
+      "place": "",
+      "quote": "The excavation survey starting later this month in one of the dikes surrounding the massive tomb in Sakai, Osaka Prefecture, will be part of the tomb’s preservation efforts conducted with the municipal government.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Daisen Kofun",
+        "title": "First joint survey planned for Daisen Kofun, Japan's largest ancient tomb | The Japan Times",
+        "url": "https://web.archive.org/web/20181017203059/https://www.japantimes.co.jp/news/2018/10/16/national/history/first-joint-survey-planned-daisen-kofun-japans-largest-ancient-tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "daisen-kofun-81f094f5",
+      "kind": "observation",
+      "note": "Mound erosion by water in the surrounding moats has increased calls among academics for a joint survey.",
+      "old": -1,
+      "part": "general",
+      "place": "Daisen Kofun",
+      "quote": "Calls for the joint survey had been increasing among academics and others as the mound has been gradually eroded by water in the surrounding moats.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Daisen Kofun",
+        "title": "First joint survey planned for Daisen Kofun, Japan's largest ancient tomb | The Japan Times",
+        "url": "https://web.archive.org/web/20181017203059/https://www.japantimes.co.jp/news/2018/10/16/national/history/first-joint-survey-planned-daisen-kofun-japans-largest-ancient-tomb"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Daisen Kofun"
+}

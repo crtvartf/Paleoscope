@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "barnhouse-settlement-732afb53",
+      "kind": "observation",
+      "note": "A piece of pitchstone thought to have come from the Isle of Arran was found at the site.",
+      "old": -1,
+      "part": "general",
+      "place": "Barnhouse Settlement",
+      "quote": "as well as a piece of pitchstone thought to have come from the Isle of Arran",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Barnhouse Settlement",
+        "url": "https://en.wikipedia.org/wiki/Barnhouse_Settlement"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "barnhouse-settlement-980a3c6c",
+      "kind": "observation",
+      "note": "Flint and stone tools were found at the site.",
+      "old": -1,
+      "part": "general",
+      "place": "Barnhouse Settlement",
+      "quote": "Flint and stone tools were found",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Barnhouse Settlement",
+        "url": "https://en.wikipedia.org/wiki/Barnhouse_Settlement"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "barnhouse-settlement-d2a536b3",
+      "kind": "observation",
+      "note": "The Neolithic Barnhouse Settlement lies by the shore of Loch of Harray on Orkney Mainland, Scotland, not far from the Standing Stones of Stenness.",
+      "old": -1,
+      "part": "general",
+      "place": "Barnhouse Settlement",
+      "quote": "The Neolithic Barnhouse Settlement is sited by the shore of Loch of Harray , Orkney Mainland , Scotland , not far from the Standing Stones of Stenness , about 5 miles north-east of Stromness .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Barnhouse Settlement",
+        "url": "https://en.wikipedia.org/wiki/Barnhouse_Settlement"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "barnhouse-settlement-f90c1450",
+      "kind": "observation",
+      "note": "Structure 8 had a room about 7 m (23 ft) square with walls 3 m (10 ft) thick and an entrance facing north-west, so that the midsummer sunset shines along the passageway, with similarities to some chambered cairns.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Known as Structure 8 , this building had a room about 7 m (23 ft) square with walls 3 m (10 ft) thick and an entrance facing towards the north west so that the midsummer sunset shines along the passageway, with similarities to some chambered cairns .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Barnhouse Settlement",
+        "url": "https://en.wikipedia.org/wiki/Barnhouse_Settlement"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "barnhouse-settlement-ff0d1452",
+      "kind": "observation",
+      "note": "The houses resemble those of the early phase of Skara Brae, with central hearths, beds built against the walls, stone dressers and internal drains, but seem to have been free-standing.",
+      "old": -1,
+      "part": "water management, construction sequence and reuse",
+      "place": "Barnhouse Settlement",
+      "quote": "The houses have similarities to those of the early phase of the better-known settlement at Skara Brae in that they have central hearths, beds built against the walls and stone dressers, and internal drains, but differ in that the houses seem to have been free-standing.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Barnhouse Settlement",
+        "url": "https://en.wikipedia.org/wiki/Barnhouse_Settlement"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Barnhouse Settlement"
+}

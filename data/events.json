@@ -1,0 +1,791 @@
+{
+  "events": [
+    {
+      "bp": 14600,
+      "claims": [
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-7f5841dc",
+          "note": "mwp-1a did not coincide with the sharp Bølling warming but instead with the abrupt cooling of the Older Dryas",
+          "quote": "mwp‐1a did not coincide with the sharp Bølling warming but instead with the abrupt cooling of the Older Dryas",
+          "source": {
+            "class": "curated",
+            "credit": "Jennifer D. Stanford, Eelco J. Rohling, Sally E. Hunter, Andrew P. Roberts et al. · 2006",
+            "title": "Timing of meltwater pulse 1a and climate responses to meltwater injections",
+            "url": "https://doi.org/10.1029/2006pa001340"
+          },
+          "stance": "disputes",
+          "topic": "date"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-2e948f0b",
+          "note": "Reassessments of local MWP-1A amplitudes at Barbados and Sunda Shelf, based on timing derived from the Tahiti sea-level record, mean that sea-level data from Barbados, Sunda Shelf and Tahiti do not constrain the Antarctic contribution as tightly as previously thought.",
+          "quote": "after reassessments of local MWP-1A amplitudes at Barbados and Sunda Shelf based on the well-constrained timing derived from the Tahiti sea-level record (Deschamps et al, 2012), the sea-level data from Barbados, Sunda Shelf, and Tahiti do not provide as tight of a constraint on the Antarctic",
+          "source": {
+            "class": "curated",
+            "credit": "Jean Liu · 2013",
+            "title": "Constraining the Source Distribution of Meltwater Pulse 1A Using Near- and Far-Field Sea-level Data",
+            "url": "https://doi.org/10.20381/ruor-3412"
+          },
+          "stance": "disputes",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-8beae50a",
+          "note": "During Heinrich event 1 and the Younger Dryas there were no discernible sea level rises, and yet these periods were characterized by intense NADW slowdowns/shutdowns.",
+          "quote": "during Heinrich event 1 and the Younger Dryas there were no discernible sea level rises, and yet these periods were characterized by intense NADW slowdowns/shutdowns",
+          "source": {
+            "class": "curated",
+            "credit": "Jennifer D. Stanford, Eelco J. Rohling, Sally E. Hunter, Andrew P. Roberts et al. · 2006",
+            "title": "Timing of meltwater pulse 1a and climate responses to meltwater injections",
+            "url": "https://doi.org/10.1029/2006pa001340"
+          },
+          "stance": "disputes",
+          "topic": "effect"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-2c45f10f",
+          "note": "Ice modeling of North America and Greenland suggests that the collapse of an ice saddle between the Laurentide and Cordilleran ice sheets, equal to about 10 m of sea level, may have been the dominant contributor to MWP-1A.",
+          "quote": "A recent ice modeling study of North America and Greenland has suggested that the collapse of an ice saddle between the Laurentide and Cordilleran ice sheets, with a eustatic sea level equivalent (ESLE) of ~10 m, may have been the dominant contributor to MWP‐1A.",
+          "source": {
+            "class": "curated",
+            "credit": "Natalya Gomez, Lauren J. Gregoire, Jerry X. Mitrovica, Anthony J. Payne · 2015",
+            "title": "Laurentide‐Cordilleran Ice Sheet saddle collapse as a contribution to meltwater pulse 1A",
+            "url": "https://doi.org/10.1002/2015gl063960"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-c9314be4",
+          "note": "A combination of the Laurentide-Cordilleran ice sheet saddle collapse scenario and melting outside North America and Greenland with a eustatic sea level equivalent of ~3 m yields sea level changes across MWP-1A that are consistent with far-field sea level records at Barbados, Tahiti, and Sunda Shelf.",
+          "quote": "We find that a combination of the saddle collapse scenario and melting outside North America and Greenland with an ESLE of ~3 m yields sea level changes across MWP‐1A that are consistent with far‐field sea level records at Barbados, Tahiti, and Sunda Shelf.",
+          "source": {
+            "class": "curated",
+            "credit": "Natalya Gomez, Lauren J. Gregoire, Jerry X. Mitrovica, Anthony J. Payne · 2015",
+            "title": "Laurentide‐Cordilleran Ice Sheet saddle collapse as a contribution to meltwater pulse 1A",
+            "url": "https://doi.org/10.1002/2015gl063960"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-a659d823",
+          "note": "No cooling event has been found so far in paleoclimate records responding to Meltwater Pulse 1A.",
+          "quote": "However, so far no cooling event has been found in paleoclimate records responding to Meltwater Pulse 1A.",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Meltwater pulse 1A",
+            "title": "Meltwater Pulse1A Triggered an Extreme Cooling Event: Evidence From Southern China - Wang - 2022 - Paleoceanography and Paleoclimatology - Wiley Online Library",
+            "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022PA004426"
+          },
+          "stance": "disputes",
+          "topic": "effect"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-5fac5554",
+          "note": "The onset of MWP-1A was first dated at 14 ± 0.02 ka BP in the Barbados coral reef record, an age that was later corrected to 14.65 ± 0.02 ka BP in the Tahiti corals (Deschamps et al., 2012).",
+          "quote": "The onset of MWP-1A was first dated at 14 ± 0.02 ka BP in the Barbados coral reef record, an age that was later corrected to 14.65 ± 0.02 ka BP in the Tahiti corals (Deschamps et al., 2012).",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Meltwater pulse 1A",
+            "title": "Meltwater Pulse1A Triggered an Extreme Cooling Event: Evidence From Southern China - Wang - 2022 - Paleoceanography and Paleoclimatology - Wiley Online Library",
+            "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022PA004426"
+          },
+          "stance": "supports",
+          "topic": "date"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-21e465a2",
+          "note": "So far no cooling event has been found in paleoclimate records responding to Meltwater Pulse 1A.",
+          "quote": "However, so far no cooling event has been found in paleoclimate records responding to Meltwater Pulse 1A.",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Meltwater pulse 1A",
+            "title": "Meltwater Pulse1A Triggered an Extreme Cooling Event: Evidence From Southern China - Wang - 2022 - Paleoceanography and Paleoclimatology - Wiley Online Library",
+            "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022PA004426"
+          },
+          "stance": "disputes",
+          "topic": "effect"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-e37656dc",
+          "note": "During Heinrich event 1 and the Younger Dryas there were no discernible sea level rises, even though these periods were characterized by intense NADW slowdowns/shutdowns.",
+          "quote": "Our compilation of records also indicates that during Heinrich event 1 and the Younger Dryas there were no discernible sea level rises, and yet these periods were characterized by intense NADW slowdowns/shutdowns.",
+          "source": {
+            "class": "curated",
+            "credit": "Jennifer D. Stanford, Eelco J. Rohling, Sally E. Hunter, Andrew P. Roberts et al. · 2006",
+            "title": "Timing of meltwater pulse 1a and climate responses to meltwater injections",
+            "url": "https://doi.org/10.1029/2006pa001340"
+          },
+          "stance": "disputes",
+          "topic": "effect"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-0f78f3aa",
+          "note": "The North American ice sheet produced 3-4 m global mean sea level rise in 340 years due to the abrupt Bølling warming.",
+          "quote": "the North American ice sheet produced 3-4 m global mean sea level rise in 340 years due to the abrupt Bølling warming",
+          "source": {
+            "class": "curated",
+            "credit": "Lauren J. Gregoire, Bette L. Otto‐Bliesner, Paul J. Valdes, Ruza F. Ivanovic · 2016",
+            "title": "Abrupt Bølling warming and ice saddle collapse contributions to the Meltwater Pulse 1a rapid sea level rise",
+            "url": "https://doi.org/10.1002/2016gl070356"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1a-a334f712",
+          "note": "The sea-level response to the Bølling warming is amplified to 5-6 m when it triggers the ice sheet saddle collapse.",
+          "quote": "this response is amplified to 5-6 m when it triggers the ice sheet saddle collapse",
+          "source": {
+            "class": "curated",
+            "credit": "Lauren J. Gregoire, Bette L. Otto‐Bliesner, Paul J. Valdes, Ruza F. Ivanovic · 2016",
+            "title": "Abrupt Bølling warming and ice saddle collapse contributions to the Meltwater Pulse 1a rapid sea level rise",
+            "url": "https://doi.org/10.1002/2016gl070356"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        }
+      ],
+      "evidence": [
+        [
+          -17.55,
+          -149.5,
+          "Tahiti · coral cores record rising sea level",
+          "https://www.nature.com/articles/nature10902"
+        ]
+      ],
+      "glyph": "melt",
+      "id": "meltwater-pulse-1a",
+      "map": {
+        "view": [
+          -17.55,
+          -149.5,
+          5
+        ]
+      },
+      "scope": "global",
+      "source": "https://www.nature.com/articles/nature10902",
+      "summary": "Corals from Tahiti record rapid sea-level rise during deglaciation. The global curve smooths over this short pulse.",
+      "title": "Meltwater pulse 1A"
+    },
+    {
+      "bp": 12900,
+      "claims": [
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-1f77e50a",
+          "note": "Preliminary findings imply the ice sheet margin retreated about 1000 years later than previously thought, which would have blocked key meltwater corridors at the start of the Younger Dryas.",
+          "quote": "All preliminary findings imply a retreating ice sheet margin approximately 1000 years younger than previously thought, which would have blocked key meltwater corridors at the start of the Younger Dryas.",
+          "source": {
+            "class": "curated",
+            "credit": "Thomas V. Lowell, Nicholas Waterson, Timothy G. Fisher, Henry Munro Loope et al. · 2005",
+            "title": "Testing the Lake Agassiz meltwater trigger for the Younger Dryas",
+            "url": "https://doi.org/10.1029/2005eo400001"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-24c16a87",
+          "note": "Researchers propose that the Younger Dryas cold episode was forced by extremely thick sea ice driven from the Arctic Ocean, dampening or shutting off the thermohaline circulation.",
+          "quote": "We propose that the forcing responsible for the Younger Dryas cold episode was thus the result of extremely thick sea-ice being driven from the Arctic Ocean, dampening or shutting off the thermohaline circulation",
+          "source": {
+            "class": "curated",
+            "credit": "Raymond S. Bradley, John England · 2008",
+            "title": "The Younger Dryas and the Sea of Ancient Ice",
+            "url": "https://doi.org/10.1016/j.yqres.2008.03.002"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-bca2df73",
+          "note": "Pollen analysis and 18O/16O results on lake marl show that the Younger Dryas, between about 11,000 and 10,300 bp, was the last vigorous cold phase of the Würm Glacial.",
+          "quote": "Pollen analysis as well as18O/16O results on lake marl show that the Younger Dryas climatic period, between about 11,000 and 10,300 bp, was the last vigorous cold phase of the Würm Glacial.",
+          "source": {
+            "class": "curated",
+            "credit": "Hans Oeschger, Max Welten, Ulrich Eicher, Markus Möll et al. · 1980",
+            "title": "14C and Other Parameters During the Younger Dryas Cold Phase",
+            "url": "https://doi.org/10.1017/s0033822200009590"
+          },
+          "stance": "supports",
+          "topic": "date"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-c082d171",
+          "note": "Extremely thick sea ice driven from the Arctic Ocean into the Greenland Sea shut down deepwater formation and created conditions for extensive sea ice to persist as far south as 60°N.",
+          "quote": "Collectively, these forces drove large volumes of thick paleocrystic ice and relatively fresh water from the Arctic Ocean into the Greenland Sea, shutting down deepwater formation and creating conditions conducive for extensive sea-ice to form and persist as far south as 60°N.",
+          "source": {
+            "class": "curated",
+            "credit": "Raymond S. Bradley, John England · 2008",
+            "title": "The Younger Dryas and the Sea of Ancient Ice",
+            "url": "https://doi.org/10.1016/j.yqres.2008.03.002"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-aed71824",
+          "note": "Meltwater from Lake Agassiz formed a low-salinity surface cap over the North Atlantic and Arctic oceans, strongly reducing thermohaline circulation and causing abrupt cooling of adjacent continents.",
+          "quote": "the volume of meltwater exiting Lake Agassiz produced a cap of low salinity surface water over the North Atlantic and Arctic oceans, strongly reducing thermohaline circulation",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Younger Dryas impact hypothesis",
+            "title": "Premature rejection in science: The case of the Younger Dryas Impact Hypothesis - James Lawrence Powell, 2022",
+            "url": "https://journals.sagepub.com/doi/10.1177/00368504211064272"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-dd1ea64b",
+          "note": "Nanometer to submicron-sized diamonds in Younger Dryas boundary sediments, including the rare hexagonal polytype lonsdaleite, have been presented as strong evidence for shock processing of crustal materials.",
+          "quote": "Reports of nanometer to submicron‐sized diamonds in YDB sediments, in particular the rare 2H hexagonal polytype of diamond, lonsdaleite, have been presented as strong evidence for shock processing of crustal materials.",
+          "source": {
+            "class": "curated",
+            "credit": "Tyrone L. Daulton, Sachiko Amari, Andrew C. Scott, Mark Hardiman et al. · 2016",
+            "title": "Comprehensive analysis of nanodiamond evidence relating to the Younger Dryas Impact Hypothesis",
+            "url": "https://doi.org/10.1002/jqs.2892"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-24d790c9",
+          "note": "The airburst or impact of a comet ∼12,850 years ago caused the ensuing ∼1200-year-long Younger Dryas (YD) cool period.",
+          "quote": "The hypothesis proposes that the airburst or impact of a comet ∼12,850 years ago caused the ensuing ∼1200-year-long Younger Dryas (YD) cool period",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Younger Dryas impact hypothesis",
+            "title": "Premature rejection in science: The case of the Younger Dryas Impact Hypothesis",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10450282"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-b42eb393",
+          "note": "The airburst or impact of a comet ∼12,850 years ago contributed to the extinction of the Pleistocene megafauna in the Western Hemisphere.",
+          "quote": "and contributed to the extinction of the Pleistocene megafauna in the Western Hemisphere",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Younger Dryas impact hypothesis",
+            "title": "Premature rejection in science: The case of the Younger Dryas Impact Hypothesis",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10450282"
+          },
+          "stance": "alternative",
+          "topic": "effect"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-5909b1dd",
+          "note": "A spike of platinum in a Greenland ice core drilled in 2013, dated to around 13,000 years ago, is cited as support for the Younger Dryas impact hypothesis.",
+          "quote": "a spike of platinum in an ice core drilled out of Greenland in 2013 dated to around 13,000 years ago",
+          "source": {
+            "class": "curated",
+            "credit": "Wikipedia contributors · CC BY-SA 4.0",
+            "title": "Younger Dryas impact hypothesis",
+            "url": "https://en.wikipedia.org/wiki/Younger_Dryas_impact_hypothesis"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-81a44491",
+          "note": "The 2015 discovery of the Hiawatha impact structure is cited as support for the Younger Dryas impact hypothesis.",
+          "quote": "the 2015 discovery of the Hiawatha impact structure",
+          "source": {
+            "class": "curated",
+            "credit": "Wikipedia contributors · CC BY-SA 4.0",
+            "title": "Younger Dryas impact hypothesis",
+            "url": "https://en.wikipedia.org/wiki/Younger_Dryas_impact_hypothesis"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-7f2447d1",
+          "note": "An abrupt rerouting of Lake Agassiz overflow through the Great Lakes and St. Lawrence Valley inhibited deep water formation in the subpolar North Atlantic and weakened the strength of the Atlantic Meridional Overturning Circulation (AMOC).",
+          "quote": "suggests that an abrupt rerouting of Lake Agassiz overflow through the Great Lakes and St. Lawrence Valley inhibited deep water formation in the subpolar North Atlantic and weakened the strength of the Atlantic Meridional Overturning Circulation (AMOC)",
+          "source": {
+            "class": "curated",
+            "credit": "Alan Condron, Peter R. Winsor · 2012",
+            "title": "Meltwater routing and the Younger Dryas",
+            "url": "https://doi.org/10.1073/pnas.1207381109"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-5af1d320",
+          "note": "The ice was independent of continental (glacier) ice and formed a massive floating body trapped within the almost closed Arctic Basin, when sea-level was lower during the last glacial maximum.",
+          "quote": "The ice was independent of continental (glacier) ice and formed a massive floating body trapped within the almost closed Arctic Basin, when sea-level was lower during the last glacial maximum.",
+          "source": {
+            "class": "curated",
+            "credit": "Raymond S. Bradley, John England · 2008",
+            "title": "The Younger Dryas and the Sea of Ancient Ice",
+            "url": "https://doi.org/10.1016/j.yqres.2008.03.002"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        }
+      ],
+      "evidence": [
+        [
+          72.58,
+          -38.47,
+          "Greenland · GISP2 ice core records rapid cooling",
+          "https://www.icecoredata.org/GISP2/contribseries/full/06.html"
+        ]
+      ],
+      "glyph": "cold",
+      "id": "younger-dryas-onset",
+      "map": {
+        "view": [
+          72.58,
+          -38.47,
+          2
+        ]
+      },
+      "scope": "global",
+      "source": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=noaa-lake-9717",
+      "summary": "A sharp return to colder conditions affected much of the Northern Hemisphere. This marks the approximate onset of cooling.",
+      "title": "Younger Dryas onset"
+    },
+    {
+      "bp": 8150,
+      "claims": [
+        {
+          "author": "researcher",
+          "id": "storegga-tsunami-fabf23d2",
+          "note": "The Storegga Slide, the largest known submarine landslide in the Holocene, occurred off the coast of Norway approximately 8,200 cal yr BP.",
+          "quote": "The largest known submarine landslide in the Holocene, the Storegga Slide, occurred off the coast of Norway approximately 8,200 cal yr BP.",
+          "source": {
+            "class": "curated",
+            "credit": "Karlee K. Prince, Jason P. Briner · 2026",
+            "title": "New evidence for a Storegga Slide Tsunami deposit in Northeast Greenland",
+            "url": "https://doi.org/10.1130/abs/2026ne-13305"
+          },
+          "stance": "supports",
+          "topic": "date"
+        },
+        {
+          "author": "researcher",
+          "id": "storegga-tsunami-8ec377ec",
+          "note": "The age of the Storegga Slide glide plane (R8) is not well constrained for lack of datable sediment beneath R7, but it likely corresponds to the last interglacial (MIS 5e), about 120,000 years BP.",
+          "quote": "However, due to a lack of datable sediment samples beneath R7, the age of the Storegga Slide glide plane (R8) is not well constrained, but it likely corresponds to the last interglacial (MIS 5e) ~120,000 years BP13.",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Storegga Slide",
+            "title": "Revised Storegga Slide reconstruction reveals two major submarine landslides 12,000 years apart | Communications Earth & Environment",
+            "url": "https://www.nature.com/articles/s43247-023-00710-y?error=cookies_not_supported&code=70c947ea-7ab2-4568-8712-dc7b304c9a19"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "storegga-tsunami-5f20c1b2",
+          "note": "Around 8200 calBP, large parts of the now submerged North Sea continental shelf ('Doggerland') were catastrophically flooded by the Storegga Slide tsunami.",
+          "quote": "Around 8200 calBP, large parts of the now submerged North Sea continental shelf (‘Doggerland’) were catastrophically flooded by the Storegga Slide tsunami",
+          "source": {
+            "class": "curated",
+            "credit": "Bernhard Weninger, Rick Schulting, Marcel Bradtmöller, Lee Clare et al. · 2008",
+            "title": "The catastrophic final flooding of Doggerland by the Storegga Slide tsunami",
+            "url": "https://doi.org/10.4312/dp.35.1"
+          },
+          "stance": "supports",
+          "topic": "effect"
+        },
+        {
+          "author": "researcher",
+          "id": "storegga-tsunami-ed42092d",
+          "note": "The Storegga Slide tsunami was one of the largest tsunamis known for the Holocene.",
+          "quote": "one of the largest tsunamis known for the Holocene",
+          "source": {
+            "class": "curated",
+            "credit": "Bernhard Weninger, Rick Schulting, Marcel Bradtmöller, Lee Clare et al. · 2008",
+            "title": "The catastrophic final flooding of Doggerland by the Storegga Slide tsunami",
+            "url": "https://doi.org/10.4312/dp.35.1"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "storegga-tsunami-6071e39c",
+          "note": "The Storegga Slide tsunami was generated on the Norwegian coastal margin by a submarine landslide.",
+          "quote": "which was generated on the Norwegian coastal margin by a submarine landslide",
+          "source": {
+            "class": "curated",
+            "credit": "Bernhard Weninger, Rick Schulting, Marcel Bradtmöller, Lee Clare et al. · 2008",
+            "title": "The catastrophic final flooding of Doggerland by the Storegga Slide tsunami",
+            "url": "https://doi.org/10.4312/dp.35.1"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "storegga-tsunami-355dae52",
+          "note": "The Holocene Storegga slide was a multiphase retrogressive event.",
+          "quote": "the Holocene Storegga slide was a multiphase retrogressive event",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Storegga Slide",
+            "title": "A technique for the morphological characterization of submarine landscapes as exemplified by debris flows of the Storegga Slide - Micallef - 2007 - Journal of Geophysical Research: Earth Surface - Wiley Online Library",
+            "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006JF000505"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "storegga-tsunami-0cd2cad3",
+          "note": "The Holocene Storegga slide had an estimated volume of 2400–3200 km3.",
+          "quote": "with an estimated volume of 2400–3200 km3",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Storegga Slide",
+            "title": "A technique for the morphological characterization of submarine landscapes as exemplified by debris flows of the Storegga Slide - Micallef - 2007 - Journal of Geophysical Research: Earth Surface - Wiley Online Library",
+            "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006JF000505"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "storegga-tsunami-e5ef3c30",
+          "note": "The Storegga Slide tsunami struck around 8200 calBP.",
+          "quote": "Around 8200 calBP, large parts of the now submerged North Sea continental shelf (‘Doggerland’) were catastrophically flooded by the Storegga Slide tsunami",
+          "source": {
+            "class": "curated",
+            "credit": "Bernhard Weninger, Rick Schulting, Marcel Bradtmöller, Lee Clare et al. · 2008",
+            "title": "The catastrophic final flooding of Doggerland by the Storegga Slide tsunami",
+            "url": "https://doi.org/10.4312/dp.35.1"
+          },
+          "stance": "supports",
+          "topic": "date"
+        }
+      ],
+      "evidence": [
+        [
+          60.45,
+          -1.3,
+          "Sullom Voe · tsunami sand in peat",
+          "https://nora.nerc.ac.uk/id/eprint/513298/1/IR_15_043%20%20BGS%20Tsunami%20catalogue%20update.pdf#page=16"
+        ],
+        [
+          56.05,
+          -3.2,
+          "Firth of Forth · coastal deposits",
+          "https://nora.nerc.ac.uk/id/eprint/513298/1/IR_15_043%20%20BGS%20Tsunami%20catalogue%20update.pdf#page=16"
+        ]
+      ],
+      "glyph": "wave",
+      "id": "storegga-tsunami",
+      "map": {
+        "caption": "Stripes show part of the wave path, not the flood boundary.",
+        "credit": "NGI · wave modelling",
+        "origin": [
+          64,
+          4
+        ],
+        "url": "https://www.ngi.no/globalassets/dokumenter/prosjekter/initiator/stg_ngi_numerical_modelling_storegga.pdf#page=15",
+        "view": [
+          60,
+          1,
+          2.4
+        ],
+        "zone": [
+          [
+            64.7,
+            3
+          ],
+          [
+            64,
+            6
+          ],
+          [
+            62,
+            5
+          ],
+          [
+            59,
+            5.5
+          ],
+          [
+            57,
+            6
+          ],
+          [
+            55,
+            4
+          ],
+          [
+            55,
+            -1.5
+          ],
+          [
+            56,
+            -3.3
+          ],
+          [
+            57.6,
+            -2
+          ],
+          [
+            58.5,
+            -3.7
+          ],
+          [
+            59.7,
+            -3.8
+          ],
+          [
+            61.5,
+            -2.5
+          ],
+          [
+            63,
+            0
+          ]
+        ]
+      },
+      "scope": "regional",
+      "source": "https://www.cambridge.org/core/journals/antiquity/article/great-wave-the-storegga-tsunami-and-the-end-of-doggerland/CB2E132445086D868BF508041CC1B827",
+      "summary": "A submarine landslide off Norway sent a tsunami across the North Atlantic. Low ground flooded, but some Doggerland islands may have survived until around 5500 BCE. The global shoreline estimate cannot resolve their extent.",
+      "title": "Storegga tsunami"
+    },
+    {
+      "bp": 7700,
+      "claims": [
+        {
+          "author": "researcher",
+          "id": "mount-mazama-eruption-792c06c6",
+          "note": "During MIS 2, a large volume of eruptible silicic magma accumulated in the climactic chamber, probably because of heating associated with mantle input to the roots of the system.",
+          "quote": "Subsequently, and perhaps not coincidentally, during MIS 2, a large volume of eruptible silicic magma accumulated in the climactic chamber, probably because of heating associated with mantle input to the roots of the system",
+          "source": {
+            "class": "curated",
+            "credit": "Charles R. Bacon, Marvin A. Lanphere · 2006",
+            "title": "Eruptive history and geochronology of Mount Mazama and the Crater Lake region, Oregon",
+            "url": "https://doi.org/10.1130/b25906.1"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "mount-mazama-eruption-42443fd3",
+          "note": "Tephra from the Mount Mazama caldera-forming eruption, dated to about 7.6 ka, is widely used as a stratigraphic marker in northwestern North America and in Greenland ice cores.",
+          "quote": "Tephra from the ca. 7.6 ka Mount Mazama caldera-forming (climactic) eruption has been widely identified and applied as stratigraphic isochron sediments of northwestern North America, as well as in the Greenland ice core records.",
+          "source": {
+            "class": "curated",
+            "credit": "N.G. Spano, Christine S. Lane, Sarah W. Francis, Thomas C. Johnson · 2017",
+            "title": "Discovery of Mount Mazama cryptotephra in Lake Superior (North America): Implications and potential applications",
+            "url": "https://doi.org/10.1130/g39394.1"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "mount-mazama-eruption-b81db852",
+          "note": "Crater Lake partly fills one of the most spectacular calderas of the world—an 8 by 10 kilometer (km) basin more than 1 km deep formed by collapse of the Mount Mazama volcano during a rapid series of explosive eruptions ~7,700 years ago.",
+          "quote": "Crater Lake partly fills one of the most spectacular calderas of the world—an 8 by 10 kilometer (km) basin more than 1 km deep formed by collapse of the Mount Mazama volcano during a rapid series of explosive eruptions ~7,700 years ago.",
+          "source": {
+            "class": "curated",
+            "credit": "Charles R. Bacon, Heather M. N. Wright · 2017",
+            "title": "Geologic field trip guide to Mount Mazama and Crater Lake Caldera, Oregon",
+            "url": "https://doi.org/10.3133/sir20175022j1"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "mount-mazama-eruption-b21e08ac",
+          "note": "Eruption of unusually primitive magnesian basaltic andesite and tholeiite west of Mazama suggests mantle input to the roots of the system.",
+          "quote": "as suggested by eruption of unusually primitive magnesian basaltic andesite and tholeiite west of Mazama",
+          "source": {
+            "class": "curated",
+            "credit": "Charles R. Bacon, Marvin A. Lanphere · 2006",
+            "title": "Eruptive history and geochronology of Mount Mazama and the Crater Lake region, Oregon",
+            "url": "https://doi.org/10.1130/b25906.1"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "mount-mazama-eruption-f021f976",
+          "note": "The Mount Mazama climactic eruption occurred at 6900 BP.",
+          "quote": "The Mount Mazama climactic eruption (6900 BP)",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Mount Mazama",
+            "title": "The Mount Mazama climactic eruption (6900 BP) and resulting convulsive sedimentation on the continent, ocean basin, and Crater Lake caldera floor | U.S. Geological Survey",
+            "url": "https://www.usgs.gov/publications/mount-mazama-climactic-eruption-6900-bp-and-resulting-convulsive-sedimentation"
+          },
+          "stance": "supports",
+          "topic": "date"
+        },
+        {
+          "author": "researcher",
+          "id": "mount-mazama-eruption-e089c0ed",
+          "note": "A collapse caldera 1,200 m deep and 10 km in diameter was formed in Mount Mazama, and its floor was covered by hundreds of meters of wall-collapse debris.",
+          "quote": "A collapse caldera 1,200 m deep and 10 km in diameter was formed in Mount Mazama, and its floor was covered by hundreds of meters of wall-collapse debris.",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Mount Mazama",
+            "title": "The Mount Mazama climactic eruption (6900 BP) and resulting convulsive sedimentation on the continent, ocean basin, and Crater Lake caldera floor | U.S. Geological Survey",
+            "url": "https://www.usgs.gov/publications/mount-mazama-climactic-eruption-6900-bp-and-resulting-convulsive-sedimentation"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "mount-mazama-eruption-7bd21b1a",
+          "note": "Mazama ash was transported westward 600 to 700 km along deep-sea channels on the Pacific Ocean floor by turbidity currents.",
+          "quote": "On the Pacific Ocean floor, Mazama ash was transported westward 600 to 700 km along deep-sea channels by turbidity currents.",
+          "source": {
+            "class": "curated",
+            "credit": "Tavily lead · Mount Mazama",
+            "title": "The Mount Mazama climactic eruption (6900 BP) and resulting convulsive sedimentation on the continent, ocean basin, and Crater Lake caldera floor | U.S. Geological Survey",
+            "url": "https://www.usgs.gov/publications/mount-mazama-climactic-eruption-6900-bp-and-resulting-convulsive-sedimentation"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        }
+      ],
+      "evidence": [
+        [
+          48.62,
+          -113.75,
+          "Sperry Glacier · ash in moraine soils",
+          "https://pubs.usgs.gov/bul/1902/report.pdf#page=50"
+        ],
+        [
+          48.8,
+          -121.4,
+          "Upper Skagit · lake sediment",
+          "https://www.usgs.gov/publications/deposition-mount-mazama-tephra-a-landslide-dammed-lake-upper-skagit-river-state"
+        ]
+      ],
+      "glyph": "eruption",
+      "id": "mount-mazama-eruption",
+      "map": {
+        "caption": "Stripes show the approximate minimum extent of ashfall.",
+        "credit": "USGS · distribution map",
+        "evidence_view": [
+          46,
+          -117,
+          2.25
+        ],
+        "origin": [
+          42.94,
+          -122.1
+        ],
+        "url": "https://pubs.usgs.gov/of/1986/0342/report.pdf#page=4",
+        "view": [
+          45,
+          -117,
+          1.65
+        ],
+        "zone": [
+          [
+            42,
+            -122.6
+          ],
+          [
+            45,
+            -123.3
+          ],
+          [
+            48,
+            -123.5
+          ],
+          [
+            50,
+            -122.4
+          ],
+          [
+            52,
+            -119.5
+          ],
+          [
+            53,
+            -116
+          ],
+          [
+            53,
+            -113
+          ],
+          [
+            51,
+            -110
+          ],
+          [
+            48,
+            -108
+          ],
+          [
+            44,
+            -107
+          ],
+          [
+            41,
+            -107.5
+          ],
+          [
+            39,
+            -109
+          ],
+          [
+            37,
+            -112
+          ],
+          [
+            36,
+            -116
+          ],
+          [
+            36.5,
+            -120
+          ],
+          [
+            39,
+            -121.7
+          ]
+        ]
+      },
+      "scope": "regional",
+      "source": "https://www.usgs.gov/volcanoes/crater-lake/science/eruption-history-mount-mazama-and-crater-lake-caldera",
+      "summary": "A major eruption in present-day Oregon left the caldera that now holds Crater Lake. Ash spread across much of western North America.",
+      "title": "Mount Mazama eruption"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-0210e71d",
+      "kind": "observation",
+      "note": "The houses of the village are built around nearly one hundred tunnels of the underground city.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kaymaklı",
+      "quote": "The houses in the village are constructed around the nearly one hundred tunnels of the underground city.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "shaft"
+      ],
+      "id": "kaymakl-04c2418c",
+      "kind": "observation",
+      "note": "On the four floors open to tourists, each space is organized around ventilation shafts.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Kaymaklı",
+      "quote": "Of the four floors open to tourists, each space is organized around ventilation shafts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-35c844ae",
+      "kind": "phase",
+      "note": "The city was greatly expanded and deepened in the Byzantine era, when the Christian community used it for protection from Muslim Arab raids during the Arab-Byzantine wars (780-1180 CE).",
+      "old": 1220,
+      "part": "construction sequence and reuse",
+      "place": "Kaymaklı",
+      "quote": "The city was greatly expanded and deepened in the Eastern Roman (Byzantine) era, when it was used by the Christian community for protection from Muslim Arab raids during the four centuries of Arab–Byzantine wars (780–1180).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": 820
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-3a635702",
+      "kind": "interpretation",
+      "note": "According to the Turkish Department of Culture, the caves may first have been dug in the soft volcanic rock by the Phrygians in the 8th-7th centuries BC.",
+      "old": 2800,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Caves may have first been built in the soft volcanic rock by the Phrygians , an Indo-European people, in the 8th–7th centuries BC, according to the Turkish Department of Culture .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": 2600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-3dad59dd",
+      "kind": "observation",
+      "note": "The third floor holds the most important areas: storage places, wine or oil presses, and kitchens.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kaymaklı",
+      "quote": "The third floor contains the most important areas of the underground compound: storage places, wine or oil presses, and kitchens.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-4fb516c0",
+      "kind": "phase",
+      "note": "The tunnels were abandoned in 1923, when the Christian (Rum) inhabitants were expelled in the Greece-Turkey population exchange.",
+      "old": 77,
+      "part": "tunnels and passages",
+      "place": "Kaymaklı",
+      "quote": "When the Christian ( Rûm ) inhabitants of the region were expelled in 1923 in the population exchange between Greece and Turkey , the tunnels were abandoned.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": 77
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-856e0116",
+      "kind": "observation",
+      "note": "A passage to the left of the stable has a millstone door.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "To the left of the stable is a passage with a millstone door.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-8e1d30cf",
+      "kind": "observation",
+      "note": "A church with a nave and two apses lies on the second floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "Located on the second floor is a church with a nave and two apses .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-a323708d",
+      "kind": "observation",
+      "note": "After the region fell to the Seljuk Turks, the cities served as refuges from the Turkish Muslim rulers, and into the 20th century the Rum inhabitants were still using them.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kaymaklı",
+      "quote": "After the region fell to the Seljuk Turks of Persia, the cities were used as refuges ( Greek : καταφύγια , romanized : kataphúgia ) from the Turkish Muslim rulers, and as late as the 20th century the inhabitants, now called Rûm ('Eastern Romans') by their Ottoman Turkish rulers, were still using the",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-acd0710c",
+      "kind": "observation",
+      "note": "The tunnels are still used today as storage areas, stables and cellars.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kaymaklı",
+      "quote": "The tunnels are still used today as storage areas, stables, and cellars.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-adac77c6",
+      "kind": "observation",
+      "note": "The city was connected with the Derinkuyu underground city by 8-9 km of tunnels.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kaymaklı",
+      "quote": "The city was connected with the Derinkuyu underground city through 8–9 km (5.0–5.6 mi) of tunnels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "kaymakl-d87ba2aa",
+      "kind": "interpretation",
+      "note": "The many storage rooms and areas for earthenware jars on the fourth floor suggest some economic stability.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kaymaklı",
+      "quote": "The high number of storage rooms and areas for earthenware jars on the fourth floor indicates some economic stability.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kaymakli underground city",
+        "url": "https://en.wikipedia.org/wiki/Kaymakli_underground_city"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Kaymaklı"
+}

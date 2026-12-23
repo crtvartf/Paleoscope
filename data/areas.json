@@ -1,0 +1,6 @@
+[
+  {"key": "doggerland", "name": "Doggerland", "lat": 54.5, "lon": 3, "zoom": 9, "radius": 300, "layer": "survey"},
+  {"key": "sundaland", "name": "Sundaland", "lat": 2, "lon": 109, "zoom": 1.8, "radius": 500},
+  {"key": "azores", "name": "Azores", "lat": 38.5, "lon": -28, "zoom": 6, "radius": 300},
+  {"key": "rapanui", "name": "Rapa Nui · East Pacific", "lat": -27.12, "lon": -109.35, "zoom": 3, "radius": 500}
+]

@@ -1,0 +1,105 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huaca-prieta-5b6d0aaf",
+      "kind": "observation",
+      "note": "The remains include many complex twined textiles with intricate designs of mythological humans, condors, snakes and crabs.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Huaca Prieta",
+      "quote": "include many examples of complex textiles made with twining techniques which incorporated intricate designs of mythological humans, condors, snakes and crabs",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Prieta",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Prieta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "huaca-prieta-7004abfd",
+      "kind": "observation",
+      "note": "Excavations in deep pre-mound levels at Huaca Prieta have yielded new evidence of late Pleistocene cultural deposits.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "",
+      "quote": "Archaeological excavations in deep pre-mound levels at Huaca Prieta in northern Peru have yielded new evidence of late Pleistocene cultural deposits",
+      "source": {
+        "class": "curated",
+        "credit": "Tom D. Dillehay, Duccio Bonavía, Steven L. Goodbred Jr., Mario Pino Q. et al. · 2012",
+        "title": "A late pleistocene human presence at Huaca Prieta, Peru, and early Pacific Coastal adaptations",
+        "url": "https://doi.org/10.1016/j.yqres.2012.02.003"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "huaca-prieta-78308f9e",
+      "kind": "observation",
+      "note": "Cultural evidence at Huaca Prieta shares basic technological and subsistence traits, including maritime resources and simple flake tools, with late Pleistocene sites along the Pacific coast of Peru and Chile.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Huaca Prieta",
+      "quote": "The cultural evidence shares certain basic technological and subsistence traits, including maritime resources and simple flake tools, with previously discovered late Pleistocene sites along the Pacific coast of Peru and Chile.",
+      "source": {
+        "class": "curated",
+        "credit": "Tom D. Dillehay, Duccio Bonavía, Steven L. Goodbred Jr., Mario Pino Q. et al. · 2012",
+        "title": "A late pleistocene human presence at Huaca Prieta, Peru, and early Pacific Coastal adaptations",
+        "url": "https://doi.org/10.1016/j.yqres.2012.02.003"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "huaca-prieta-923c6da5",
+      "kind": "observation",
+      "note": "Excavations in deep pre-mound levels at Huaca Prieta yielded new evidence of late Pleistocene cultural deposits, bearing on the early human occupation of the Pacific coast of South America.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Huaca Prieta",
+      "quote": "Archaeological excavations in deep pre-mound levels at Huaca Prieta in northern Peru have yielded new evidence of late Pleistocene cultural deposits that shed insights into the early human occupation of the Pacific coast of South America.",
+      "source": {
+        "class": "curated",
+        "credit": "Tom D. Dillehay, Duccio Bonavía, Steven L. Goodbred Jr., Mario Pino Q. et al. · 2012",
+        "title": "A late pleistocene human presence at Huaca Prieta, Peru, and early Pacific Coastal adaptations",
+        "url": "https://doi.org/10.1016/j.yqres.2012.02.003"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "layers",
+        "midden"
+      ],
+      "id": "huaca-prieta-dcdd3900",
+      "kind": "observation",
+      "note": "Simple pebble tools, ephemeral cultural features and remains of maritime and terrestrial foods lie in undisturbed Late Pleistocene and Early Holocene deposits beneath the large human-made mound.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Huaca Prieta",
+      "quote": "Simple pebble tools, ephemeral cultural features, and the remains of maritime and terrestrial foods are present in undisturbed Late Pleistocene and Early Holocene deposits underneath a large human-made mound at Huaca Prieta and nearby sites on the Pacific coast of northern Peru.",
+      "source": {
+        "class": "curated",
+        "credit": "Tom D. Dillehay, Steven L. Goodbred Jr., Mario Pino Q., Víctor F. Vásquez Sánchez et al. · 2017",
+        "title": "Simple technologies and diverse food strategies of the Late Pleistocene and Early Holocene at Huaca Prieta, Coastal Peru",
+        "url": "https://doi.org/10.1126/sciadv.1602778"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Huaca Prieta"
+}

@@ -1,0 +1,157 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "tell-el-farkha-2f5e6ca6",
+      "kind": "interpretation",
+      "note": "In the north-western part, a building with a 6.6 by 8.1 m main chamber and a descending shaft is interpreted by the excavators as an early mastaba tomb.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "The building, in the north-western part, had a 6.6 meter by 8.1 meter main chamber with a descending shaft and is interpreted by the excavators as an early form of mastaba tomb, better known from the later First Dynasty as are several smaller tombs at the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell el-Farkha",
+        "url": "https://en.wikipedia.org/wiki/Tell_el-Farkha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tell-el-farkha-513609e4",
+      "kind": "observation",
+      "note": "The administrative-cultic centre contained two chapels in which many votive objects were found.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tell el-Farkha",
+      "quote": "The administrative-cultic center contained two chapels where many votive objects were found.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell el-Farkha",
+        "url": "https://en.wikipedia.org/wiki/Tell_el-Farkha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tell-el-farkha-88697d23",
+      "kind": "observation",
+      "note": "A test trench on the Eastern Kom uncovered a rectangular room, 2.5 m by 6 m, with regular entrances to the north and south.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tell el-Farkha",
+      "quote": "In a test trench on the Eastern Kom, a rectangular room (2.50 m by 6 m) with two regular entrances from north and south was unearthed.",
+      "source": {
+        "class": "curated",
+        "credit": "Marek Chłodnicki, Krzysztof M. Ciałowicz · 2016",
+        "title": "Tell el-Farkha. Excavations, 2012–2013",
+        "url": "https://doi.org/10.5604/01.3001.0009.9717"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "tell-el-farkha-a278712e",
+      "kind": "phase",
+      "note": "The site was occupied from about 3700 BC to about 2600 BC, spanning the Lower Egyptian and Early Naqada cultures and the Protodynastic period.",
+      "old": 5700,
+      "part": "construction sequence and reuse",
+      "place": "Tell el-Farkha",
+      "quote": "It was occupied from about 3700 BC until about 2600 BC encompassing the Lower Egyptian and Early Naqada cultures and the Protodynastic period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell el-Farkha",
+        "url": "https://en.wikipedia.org/wiki/Tell_el-Farkha"
+      },
+      "young": 4600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "tell-el-farkha-bf1e5a5b",
+      "kind": "observation",
+      "note": "The second chapel held libation jugs and stands and figurines of people and animals, many made of hippopotamus ivory.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "The second chapel included libation jugs and stands and figurines of people and animals, many made of hippopotamus ivory.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell el-Farkha",
+        "url": "https://en.wikipedia.org/wiki/Tell_el-Farkha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "tell-el-farkha-ce1c9a9b",
+      "kind": "observation",
+      "note": "In one chapel the votive objects included figurines of baboons and one figurine of a naked prostrating man.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "In one chapel these included figurines of baboons and one figurine of a naked prostrating man.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell el-Farkha",
+        "url": "https://en.wikipedia.org/wiki/Tell_el-Farkha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tell-el-farkha-e3e9c881",
+      "kind": "observation",
+      "note": "The necropolis had a monument of 16.9 by 18.1 m, over 300 square metres, with walls 1.5 to 2 m thick, built in Phase 4 (Naqada IIIA2/B1).",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Tell el-Farkha",
+      "quote": "The necropolis featured a 16.9 x 18.1 meters mmonument, over 300 square meters with 1.50-2 meters thick walls, building built in Phase 4 (Naqada IIIA2/B1).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tell el-Farkha",
+        "url": "https://en.wikipedia.org/wiki/Tell_el-Farkha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tell-el-farkha-eb310a11",
+      "kind": "interpretation",
+      "note": "A large building with inclined outer walls, niched facades, a compact plan without passages between rooms, filled chambers and an area of at least 300 square metres is proposed as the oldest Egyptian mastaba.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tell el-Farkha",
+      "quote": "The inclination of the outer walls, the niches in the facades (at least in the eastern one), a regular and very concentrated plan without any passages between rooms, compact fill inside the chambers and, last but not least, the dimensions (at least 300 m2 ) give rise to the assumption that it is the",
+      "source": {
+        "class": "curated",
+        "credit": "Krzysztof M. Ciałowicz · 2011",
+        "title": "Enigmatic building from Tell el-Farkha : preliminary study",
+        "url": "https://ruj.uj.edu.pl/xmlui/handle/item/68128"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Tell el-Farkha"
+}

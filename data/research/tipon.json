@@ -1,0 +1,337 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "tipon-27c479f3",
+      "kind": "observation",
+      "note": "The main canal enters Intiwatana and leaves it after passing underground, supplying water to the residents.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "The main canal enters Intiwatana and leaves it after passing underground and making a water supply available to the residents.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "tipon-303f05a3",
+      "kind": "observation",
+      "note": "Before Intiwatana the canal runs on top of an aqueduct, then crosses the Intiwatana compound through a tunnel.",
+      "old": -1,
+      "part": "water management, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Before Intiwatana the canal flows on top of an aqueduct and crosses the Intiwatana compound through a tunnel.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "tipon-41a80d09",
+      "kind": "observation",
+      "note": "The groundwater collection system consists of seven underground conduits extending outwards in different directions.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "The ground water collection system is made of seven underground conduits extending outwards in different directions.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tipon-47b90589",
+      "kind": "interpretation",
+      "note": "Researchers suggest the site may also have served as a laboratory for agricultural products, given its varied micro-climates, year-round water supply and fertile soil.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "The site may have also been used as a laboratory for agricultural products because of the various micro-climates found within the complex, a reliable round-the-year water supply and the fertile soil.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tipon-6067035e",
+      "kind": "interpretation",
+      "note": "The historian Víctor Angles Vargas, interpreting Garcilaso de la Vega's Comentarios Reales, proposes that Viracocha Inca built Tipón as a residence and refuge for his father Yawar Waqaq, who was overthrown after fleeing during a Chanka rebellion.",
+      "old": -1,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "According to the historian Víctor Angles Vargas interpreting a passage from the chronicle of the Comentarios Reales de los Incas by Garcilaso de la Vega , Tipón was built by Viracocha Inca as a residence and refuge for his father Yawar Waqaq , who was overthrown for escaping during a rebellion of",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "tipon-69c12012",
+      "kind": "observation",
+      "note": "The irrigation system is based on canals, fountains and stonework with water drop structures.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "The irrigation system based on canals, fountains and stonework with water drop structures",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "tipon-7300a2ec",
+      "kind": "observation",
+      "note": "The terraces cover about 100 hectares, and some 50 hectares lie below one or more surface irrigation canals diverted from the Pukara river.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "The terraces represent about 100 hectares (250 acres) and some 50 hectares (120 acres) lie below one or more of the surface water irrigation canals that divert from the Pukara river.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tipon-739b56c2",
+      "kind": "interpretation",
+      "note": "The historian Víctor Angles Vargas, interpreting Garcilaso de la Vega's Comentarios Reales de los Incas, holds that Tipón was built by Viracocha Inca as a residence and refuge for his father Yawar Waqaq, who was overthrown for escaping during a rebellion of the Chankas.",
+      "old": -1,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "According to the historian Víctor Angles Vargas interpreting a passage from the chronicle of the Comentarios Reales de los Incas by Garcilaso de la Vega , Tipón was built by Viracocha Inca as a residence and refuge for his father Yawar Waqaq , who was overthrown for escaping during a rebellion of",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tipon-b51fc9a8",
+      "kind": "observation",
+      "note": "Tipón is located in a volcanic area.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Tipón",
+      "quote": "Tipón is located in a volcanic area.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "tipon-bb23486d",
+      "kind": "observation",
+      "note": "Three irrigation canals collect water from the Pukara river at the northern tip of the Archaeological Park, at about 3,790 m elevation, and divert it to the lower land and dwellings.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "Three irrigation canals collect water from the Pukara river on the northmost tip of the Archaeological Park at an elevation of about 3,790 metres (12,430 ft) and divert it to the lower lying land and dwellings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "tipon-cac967ae",
+      "kind": "interpretation",
+      "note": "The irrigation system of canals, fountains and stonework with water-drop structures shows that the Incas had advanced water technology and were experienced hydraulic engineers.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "The irrigation system based on canals, fountains and stonework with water drop structures shows that the Incas had an advanced water related technology and were experienced hydraulic engineers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "tipon-e564c26f",
+      "kind": "observation",
+      "note": "Three Inca canals cross the upper part of the complex, diverting the Pukara river to feed its cultivation; one runs on top of an intact stone aqueduct.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "The upper part of the Tipón complex is crossed by three Inca canals that divert the waters of the Pukara river and feed it for the cultivation of the entire complex; one of them flows on top of an intact stone aqueduct.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "outcrop"
+      ],
+      "id": "tipon-e8712851",
+      "kind": "observation",
+      "note": "An aqueduct just north of Intiwatana was built on a rocky outcrop, using the rocky promontories to carry the channel up to a level that lets water flow to Intiwatana.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "Just north of intiwatana an aqueduct was built on the rocky outcrop , taking advantage of the rocky promontories for the design and projection of the channel, in this case a large structure was built, until reaching such a level as to allow the water to flow to Intiwatana.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "tipon-e9405730",
+      "kind": "observation",
+      "note": "The U-shaped ceremonial plaza lies just south-west of the aqueduct, with its opening towards the south.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "The U-shaped Ceremonial plaza is found just south-west of the aqueduct with its opening towards the south.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "tipon-eaeeab60",
+      "kind": "observation",
+      "note": "The northern wall of the plaza includes big trapezoidal niches, and two water distribution canals from the aqueduct feed water to the plaza.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "In its northern side the wall includes big trapezoidal niches Two water distribution canals that come from the aqueduct, feed water to the plaza.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tipon-ecd0c66e",
+      "kind": "interpretation",
+      "note": "The site may also have been used as a laboratory for agricultural products, given its various micro-climates, reliable year-round water supply and fertile soil.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "The site may have also been used as a laboratory for agricultural products because of the various micro-climates found within the complex, a reliable round-the-year water supply and the fertile soil.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "tipon-f1441036",
+      "kind": "observation",
+      "note": "Tipón is hydrologically remarkable for its balanced combined use of surface water and groundwater, even by modern engineering standards.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "Tipon is hydrologically remarkable because of the combined use of both surface water and groundwater in a balanced, logical manner, even when measured by modern engineering standards.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Tipón"
+}

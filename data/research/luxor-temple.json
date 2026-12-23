@@ -1,0 +1,171 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "luxor-temple-346ff908",
+      "kind": "observation",
+      "note": "Maspero's team removed layers of silt, mudbrick village houses and later debris, uncovering the entrance pylon, first court and parts of the hypostyle hall; villagers were compensated and buildings on the ruins relocated.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Maspero's team systematically removed layers of silt, mudbrick village houses, and later debris, uncovering the temple's entrance pylon, first court, and parts of the hypostyle hall; this process involved compensating displaced villagers and relocating structures built atop the ruins.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Luxor Temple",
+        "title": "Luxor Temple - Thebes, Egypt",
+        "url": "https://www.megalithicbuilders.com/africa/egypt/upper-egypt/thebes-luxor-temple/luxor-temple-thebes-egypt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "luxor-temple-352d1463",
+      "kind": "observation",
+      "note": "The colossal seated figures of the deified Ramesses II before the pylon and at the entrance to the Grand Colonnade are Ka-statues, cult statues of the king as embodiment of the royal Ka.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Examples of the cult of the Royal Ka can be seen with the colossal seated figures of the deified Ramesses II before the Pylon and at the entrance to the Grand colonnade are clearly Ka-statues, cult statues of the king as embodiment of the royal Ka.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Luxor Temple",
+        "url": "https://en.wikipedia.org/wiki/Luxor_Temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "luxor-temple-4cab3ecc",
+      "kind": "observation",
+      "note": "Chapels at the rear of the temple were built by Amenhotep III of the 18th Dynasty and by Alexander.",
+      "old": -1,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Luxor Temple",
+      "quote": "To the rear of the temple are chapels built by Amenhotep III of the 18th Dynasty , and Alexander.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Luxor Temple",
+        "url": "https://en.wikipedia.org/wiki/Luxor_Temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "luxor-temple-684bd04d",
+      "kind": "observation",
+      "note": "The two obelisks flanking the entrance were not the same height, but created the illusion that they were.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Luxor Temple",
+      "quote": "the two obelisks (the smaller one closer to the west is now at the Place de la Concorde in Paris ) flanking the entrance were not the same height, but they created the illusion that they were",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Luxor Temple",
+        "url": "https://en.wikipedia.org/wiki/Luxor_Temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "luxor-temple-7f94c9a6",
+      "kind": "observation",
+      "note": "Excavators had to stabilize the temple's friable sandstone against wind and salt erosion.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Luxor Temple",
+      "quote": "Excavators confronted persistent challenges, such as stabilizing the temple's friable sandstone against wind and salt erosion",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Luxor Temple",
+        "title": "Luxor Temple - Thebes, Egypt",
+        "url": "https://www.megalithicbuilders.com/africa/egypt/upper-egypt/thebes-luxor-temple/luxor-temple-thebes-egypt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "luxor-temple-9628e0d9",
+      "kind": "phase",
+      "note": "The still-active Abu al-Haggag Mosque stands over the temple's peristyle court, built from the 7th century CE and expanded in the 14th century.",
+      "old": 1399,
+      "part": "host rock and sediment",
+      "place": "Luxor Temple",
+      "quote": "the still-active Abu al-Haggag Mosque—erected over the temple's peristyle court since the 7th century CE and expanded in the 14th century",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Luxor Temple",
+        "title": "Luxor Temple - Thebes, Egypt",
+        "url": "https://www.megalithicbuilders.com/africa/egypt/upper-egypt/thebes-luxor-temple/luxor-temple-thebes-egypt"
+      },
+      "young": 1300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "luxor-temple-e2594114",
+      "kind": "observation",
+      "note": "Excavations revealed the temple's core layout and its reuse over millennia, including Roman modifications.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Luxor Temple",
+      "quote": "These excavations revealed the temple's core layout while highlighting its reuse over millennia, including Roman modifications.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Luxor Temple",
+        "title": "Luxor Temple - Thebes, Egypt",
+        "url": "https://www.megalithicbuilders.com/africa/egypt/upper-egypt/thebes-luxor-temple/luxor-temple-thebes-egypt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "luxor-temple-ee4c620d",
+      "kind": "phase",
+      "note": "During the Roman period a chapel inside the temple, originally dedicated to the goddess Mut, became a Tetrarchy cult chapel and later a church.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "During the Roman period a chapel inside the Luxor Temple originally dedicated to the goddess Mut was transformed into a Tetrarchy cult chapel and later into a church.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Luxor Temple",
+        "url": "https://en.wikipedia.org/wiki/Luxor_Temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "luxor-temple-f4446058",
+      "kind": "observation",
+      "note": "Rising groundwater, worsened by the 1902 Aswan Dam, threatened the temple's structural integrity.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Luxor Temple",
+      "quote": "mitigating rising groundwater levels exacerbated by the 1902 Aswan Dam that threatened structural integrity",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Luxor Temple",
+        "title": "Luxor Temple - Thebes, Egypt",
+        "url": "https://www.megalithicbuilders.com/africa/egypt/upper-egypt/thebes-luxor-temple/luxor-temple-thebes-egypt"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Luxor Temple"
+}

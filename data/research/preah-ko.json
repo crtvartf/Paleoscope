@@ -1,0 +1,172 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-ko-0fd4d944",
+      "kind": "observation",
+      "note": "The doorjamb of the north false door at Preah Ko bears inscription K. 314, 11 lines of Khmer.",
+      "old": -1,
+      "part": "general",
+      "place": "Preah Ko",
+      "quote": "K. 314 – doorjamb of north false door – 11 lines of Khmer",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Preah Ko",
+        "title": "Preah Ko Temple – Highlights & History | Hello Angkor",
+        "url": "https://helloangkor.com/attractions/preah-ko-pr-2"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-ko-28bf8abb",
+      "kind": "observation",
+      "note": "In the 19th century Vietnamese forces briefly occupied the site, which received some minor additions.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Preah Ko",
+      "quote": "In the 19th century, the site was also occupied by Vietnamese forces for a short period receiving some other seemingly minor additions.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Preah Ko",
+        "title": "Preah Ko Temple – Highlights & History | Hello Angkor",
+        "url": "https://helloangkor.com/attractions/preah-ko-pr-2"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-ko-2daeaf23",
+      "kind": "observation",
+      "note": "French explorer Henri Mouhot rediscovered Preah Ko in the mid-19th century during his 1858-1861 expeditions through Cambodia.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Preah Ko",
+      "quote": "Preah Ko was rediscovered in the mid-19th century by French explorer Henri Mouhot during his expeditions through Cambodia from 1858 to 1861, whose vivid descriptions and illustrations in his posthumously published journal Travels in Siam, Cambodia, Laos, and the Western Parts of Cochin China (1864)",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Preah Ko",
+        "title": "Preah Ko Temple - Prasat Bakong, Cambodia ancient Khmer ruins | Megalithic Builders",
+        "url": "https://www.megalithicbuilders.com/asia/cambodia/prasat-bakong-preah-ko-temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "preah-ko-4888091b",
+      "kind": "phase",
+      "note": "Preah Ko was the first temple built in the now-vanished city of Hariharalaya, in today’s Roluos area about 15 km south-east of the main Angkor temples.",
+      "old": -1,
+      "part": "general",
+      "place": "Preah Ko",
+      "quote": "Preah Ko ( Khmer : ប្រាសាទព្រះគោ , \"The Sacred Bull\") was the first temple to be built in the ancient and now defunct city of Hariharalaya (in the area that today is called Roluos ), some 15 kilometers south-east of the main group of temples at Angkor , Cambodia .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Preah Ko",
+        "url": "https://en.wikipedia.org/wiki/Preah_Ko"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-ko-49c3bbc5",
+      "kind": "observation",
+      "note": "The doorjamb of the south false door at Preah Ko bears inscription K. 312, 26 + 67 lines of Khmer.",
+      "old": -1,
+      "part": "general",
+      "place": "Preah Ko",
+      "quote": "K. 312 – doorjamb of false south door – 26 + 67 lines of Khmer",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Preah Ko",
+        "title": "Preah Ko Temple – Highlights & History | Hello Angkor",
+        "url": "https://helloangkor.com/attractions/preah-ko-pr-2"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-ko-5b1e4b5f",
+      "kind": "observation",
+      "note": "A doorjamb of the west false door at Preah Ko bears inscription K. 313, 63 + 25 lines of Khmer.",
+      "old": -1,
+      "part": "general",
+      "place": "Preah Ko",
+      "quote": "K. 313 – doorjamb of west false door – 63 + 25 lines of Khmer",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Preah Ko",
+        "title": "Preah Ko Temple – Highlights & History | Hello Angkor",
+        "url": "https://helloangkor.com/attractions/preah-ko-pr-2"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "tower"
+      ],
+      "id": "preah-ko-8f362953",
+      "kind": "observation",
+      "note": "Preah Ko, meaning Sacred Bull, takes its name from three sandstone bull statues standing in front of and facing the central towers.",
+      "old": -1,
+      "part": "general",
+      "place": "Preah Ko",
+      "quote": "Preah Ko (Sacred Bull) derives its name from the three statues of sandstone located in the front of and facing the temple's central towers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Preah Ko",
+        "url": "https://en.wikipedia.org/wiki/Preah_Ko"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-ko-cc0d8c77",
+      "kind": "observation",
+      "note": "After Jayavarman II founded the Khmer Empire in 802 CE, he established his capital at Hariharalaya, where he died.",
+      "old": -1,
+      "part": "general",
+      "place": "",
+      "quote": "After the Khmer king Jayavarman II founded the Khmer Empire in 802 CE, he finally established his capital at Hariharalaya , where he died.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Preah Ko",
+        "url": "https://en.wikipedia.org/wiki/Preah_Ko"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "preah-ko-d741d530",
+      "kind": "observation",
+      "note": "The doorjamb of the west false door at Preah Ko bears inscription K. 321, 22 + 15 lines of Khmer.",
+      "old": -1,
+      "part": "general",
+      "place": "Preah Ko",
+      "quote": "K. 321 – doorjamb of west false door – 22 + 15 lines of Khmer",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Preah Ko",
+        "title": "Preah Ko Temple – Highlights & History | Hello Angkor",
+        "url": "https://helloangkor.com/attractions/preah-ko-pr-2"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Preah Ko"
+}

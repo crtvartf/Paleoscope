@@ -1,0 +1,119 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sam-al-3c229bf3",
+      "kind": "phase",
+      "note": "The site was thought to have been abandoned in Hittite and Mitanni times, but excavations in 2021 showed occupation during the Late Bronze Age, in Hittite times (about 1600–1180 BC).",
+      "old": 3600,
+      "part": "construction sequence and reuse",
+      "place": "Sam'al",
+      "quote": "The site was thought to have been abandoned during the Hittite and Mitanni periods, but excavations in 2021 season showed evidence of occupation during the Late Bronze Age in Hittite times (ca. 1600–1180 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sam'al",
+        "url": "https://en.wikipedia.org/wiki/Sam%27al"
+      },
+      "young": 3180
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "sam-al-6e72912e",
+      "kind": "observation",
+      "note": "A double fortification wall 2.5 kilometres long surrounded the city, with three gates, most notably the southern city gate, and 100 bastions.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Sam'al",
+      "quote": "a further enormous 2.5 kilometer long double fortification wall with three gates (most notably the southern city gate) and 100 bastions",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sam'al",
+        "url": "https://en.wikipedia.org/wiki/Sam%27al"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sam-al-9996b5c6",
+      "kind": "observation",
+      "note": "A Phoenician-language inscription of 840–810 BC, in an Old Aramaic form of the Phoenician alphabet, was found at the entrance to Building J.",
+      "old": 2840,
+      "part": "tunnels and passages",
+      "place": "Sam'al",
+      "quote": "840–810 BC) in Phoenician language was found at the entrance to Building J. It is written in an Old Aramaic form of the Phoenician alphabet.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sam'al",
+        "url": "https://en.wikipedia.org/wiki/Sam%27al"
+      },
+      "young": 2810
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sam-al-a5ec561b",
+      "kind": "observation",
+      "note": "The citadel was surrounded by a town that is still unexcavated.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Sam'al",
+      "quote": "which was surrounded by the as yet unexcavated town",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sam'al",
+        "url": "https://en.wikipedia.org/wiki/Sam%27al"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "sam-al-cffd23a4",
+      "kind": "observation",
+      "note": "The citadel had several palaces of Bit-hilani type, with an entrance decorated with wooden columns and a transverse main room.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "On the citadel of Samal there were several palaces of Bit-hilani type, i.e. with an entrance decorated with wooden columns and a transverse main room.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sam'al",
+        "url": "https://en.wikipedia.org/wiki/Sam%27al"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "sam-al-d6329665",
+      "kind": "phase",
+      "note": "The 8-hectare upper mound in the middle of the 40-hectare Iron Age mound was settled by 2500 BC, if not earlier, and was occupied in later periods with occasional phases of abandonment.",
+      "old": 4500,
+      "part": "construction sequence and reuse",
+      "place": "Sam'al",
+      "quote": "In the middle of the 40-hectare Iron Age mound is an 8-hectare upper mound that was settled by 2500 b.c., if not earlier, and was also occupied in subsequent periods, with occasional phases of abandonment.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sam'al",
+        "title": "Zincirli is the site of Sam’al, a 40-hectare walled city of the Iron Age, which was ruled by an Aramaic-speaking dynasty for roughly 200 years, from the late tenth/early ninth cent",
+        "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/ar/01-10/06-07/06-07_Zincirli.pdf"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Sam'al"
+}

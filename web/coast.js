@@ -209,20 +209,16 @@ export function paintIce(ctx,x,y,w,h){
   ctx.restore()
 }
 
-const events=[
-  [14600,'Meltwater pulse 1A','Corals from Tahiti record rapid sea-level rise during deglaciation. The global curve smooths over this short pulse.','https://www.nature.com/articles/nature10902','melt'],
-  [12900,'Younger Dryas onset','A sharp return to colder conditions affected much of the Northern Hemisphere. This marks the approximate onset of cooling.','https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=noaa-lake-9717','cold'],
-  [8150,'Storegga tsunami','A submarine landslide off Norway sent a tsunami across the North Atlantic. Low ground flooded, but some Doggerland islands may have survived until around 5500 BCE. The global shoreline estimate cannot resolve their extent.','https://www.cambridge.org/core/journals/antiquity/article/great-wave-the-storegga-tsunami-and-the-end-of-doggerland/CB2E132445086D868BF508041CC1B827','wave'],
-  [7700,'Mount Mazama eruption','A major eruption in present-day Oregon left the caldera that now holds Crater Lake. Ash spread across much of western North America.','https://www.usgs.gov/volcanoes/crater-lake/science/eruption-history-mount-mazama-and-crater-lake-caldera','eruption']
-]
 const $=id=>document.getElementById(id)
 export function depth(age){
   const k=Math.max(0,age/1000-5),i=Math.floor(k)
   return Math.round(depths[i]+(k-i)*((depths[i+1]??depths[i])-depths[i]))
 }
 
-export function coastlines(redraw){
+export function coastlines(redraw,all=[]){
   refresh=redraw
+  // Oldest first, so crowded marks pool in chronological order; ages outside the timeline are not drawn.
+  const events=all.filter(e=>e.bp>=0&&e.bp<=24000).sort((a,b)=>b.bp-a.bp)
   const points=Array.from({length:25},(_,i)=>[i*20,4+depth(24000-i*1000)*.30]).join(' ')
   $('curve').innerHTML='<polygon points="0,48 '+points+' 480,48" fill="#58cfc633"/><polyline points="'+points+'" fill="none" stroke="#6bdece" stroke-width="2" vector-effect="non-scaling-stroke"/>'
   const card=$('eventCard')
@@ -233,27 +229,28 @@ export function coastlines(redraw){
     card.hidden=true
     selectImpact(null)
   }
-  function show(t){
-    if(!t){close();return}
-    const [,title,text,url]=events.find(e=>e[0]===t)
+  function show(event){
+    if(!event){close();return}
+    const t=event.bp,marker=markers[events.indexOf(event)]
     control.value=t
     control.dispatchEvent(new Event('input'))
-    markers[events.findIndex(e=>e[0]===t)].setAttribute('aria-pressed','true')
+    marker.setAttribute('aria-pressed','true')
     card.hidden=false
-    card.querySelector('h2').textContent=title
-    $('eventSummary').textContent='About '+t.toLocaleString('en-US')+' BP. '+text
-    $('eventSource').href=url
-    selectImpact(t,markers[events.findIndex(e=>e[0]===t)])
+    card.querySelector('h2').textContent=event.title
+    $('eventSummary').textContent='About '+t.toLocaleString('en-US')+' BP. '+event.summary
+    $('eventSource').href=event.source
+    selectImpact(event,marker)
   }
-  for(const [t,title] of events){
+  for(const event of events){
+    const t=event.bp
     const button=document.createElement('button')
     const caption=document.createElement('span')
-    caption.textContent=title+' · '+t.toLocaleString('en-US')+' BP'
+    caption.textContent=event.title+' · '+t.toLocaleString('en-US')+' BP'
     button.setAttribute('aria-label',caption.textContent)
     button.setAttribute('aria-controls','eventCard')
     button.append(caption)
     button.dataset.bp=String(t)
-    button.onclick=()=>show(t)
+    button.onclick=()=>show(event)
     strip.append(button)
     markers.push(button)
   }
@@ -264,7 +261,7 @@ export function coastlines(redraw){
     if(!width)return
     const size=Math.min(26,width/events.length)
     const blocks=[]
-    for(const [i,[age]] of events.entries()){
+    for(const [i,{bp:age}] of events.entries()){
       const point=width*(1-age/24000)-i*size
       blocks.push({count:1,center:point})
       while(blocks.length>1&&blocks.at(-2).center>blocks.at(-1).center){
@@ -281,7 +278,7 @@ export function coastlines(redraw){
         const button=markers[i]
         button.style.width=size+'px'
         button.style.left=left+'px'
-        const shift=width*(1-events[i][0]/24000)-left
+        const shift=width*(1-events[i].bp/24000)-left
         button.style.setProperty('--shift',shift+'px')
         // A 17px visual gap keeps adjacent symbols distinct inside 26px hit targets.
         const inset=Math.max(0,(size-17)/2)

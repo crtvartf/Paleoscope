@@ -1,0 +1,135 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sambor-prei-kuk-5a7cb701",
+      "kind": "observation",
+      "note": "Sambor Prei Kuk lies on the eastern bank of the Tonle Sap lake, close to the Steung Saen River, and its central part is divided into three main groups.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Sambor Prei Kuk",
+      "quote": "Located on the Eastern bank of the Tonle Sap lake, close to the Steung Saen River , the central part of Sambor Prei Kuk is divided into three main groups.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sambor Prei Kuk",
+        "url": "https://en.wikipedia.org/wiki/Sambor_Prei_Kuk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sambor-prei-kuk-6c138631",
+      "kind": "observation",
+      "note": "The central part of Sambor Prei Kuk is divided into three main groups.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "",
+      "quote": "the central part of Sambor Prei Kuk is divided into three main groups",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sambor Prei Kuk",
+        "url": "https://en.wikipedia.org/wiki/Sambor_Prei_Kuk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sambor-prei-kuk-9d7d8356",
+      "kind": "observation",
+      "note": "Excavations in the precinct of Prasat Sambor point to an initial stage of the temple and several later reconstructions.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Sambor Prei Kuk",
+      "quote": "In particular, archaeological excavation surveys in the precinct area of Prasat Sambor provided the evidence to surmise the initial stage of this temple and several reconstruction processes.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Sambor Prei Kuk",
+        "title": "Estimated Construction Order of the Major Shrines of Sambor Prei Kuk Based on an Analysis of Bricks",
+        "url": "https://www.mdpi.com/2571-9408/2/3/118"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower",
+        "waterworks",
+        "statue"
+      ],
+      "id": "sambor-prei-kuk-a870e3c9",
+      "kind": "observation",
+      "note": "Architectural features include numerous prasats, octagonal towers, shiva lingams and yonis, ponds and reservoirs, and lion sculptures.",
+      "old": -1,
+      "part": "water management",
+      "place": "Sambor Prei Kuk",
+      "quote": "Architectural features include numerous prasats, octagonal towers, shiva lingams and yonis, ponds and reservoirs, and lion sculptures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sambor Prei Kuk",
+        "url": "https://en.wikipedia.org/wiki/Sambor_Prei_Kuk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sambor-prei-kuk-d8f174e0",
+      "kind": "observation",
+      "note": "Sambor Prei Kuk lies on the eastern bank of the Tonle Sap lake, close to the Steung Saen River.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "",
+      "quote": "Located on the Eastern bank of the Tonle Sap lake, close to the Steung Saen River",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sambor Prei Kuk",
+        "url": "https://en.wikipedia.org/wiki/Sambor_Prei_Kuk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sambor-prei-kuk-eb9551fe",
+      "kind": "phase",
+      "note": "Isanavarman I, who built Sambor Prei Kuk and reigned approximately 616-637 CE, was the first Zhenla king to use the Sanskrit royal title Varman.",
+      "old": 1384,
+      "part": "construction sequence and reuse",
+      "place": "Sambor Prei Kuk",
+      "quote": "The Isanavarman I who built Sambor Prei Kuk (approximately 616–637 CE) was specifically the first Zhenla king to use the Sanskrit royal title “Varman”",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sambor Prei Kuk",
+        "title": "Sambor Prei Kuk Ancient Ishanapura: Travel Guide",
+        "url": "https://culturalheritageonline.com/magazine/proximity-sambor-prei-kuk-cambodia"
+      },
+      "young": 1363
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sambor-prei-kuk-ec41e870",
+      "kind": "observation",
+      "note": "The thickness of the bricks in the temples of Mahendraparvata lies between that of the pre-Angkorian Sambor Prei Kuk monument bricks and that of the temples of Hariharalaya, the next capital after Mahendraparvata.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Sambor Prei Kuk",
+      "quote": "The thickness of the bricks used in the temples of Mahendraparvata is between the thickness of bricks used in the Sambor Prei Kuk monument from the pre-Angkorian period and those of the temples of Hariharalaya, the next capital after Mahendraparvata.",
+      "source": {
+        "class": "curated",
+        "credit": "Etsuo Uchida, Aoi Mizumori, Kaito Kuriyama, Keishiro Azami · 2025",
+        "title": "A study on the possible construction order of the temples in Mahendraparvata on the summit of Kulen Mountain, Cambodia, based on brick and sandstone materials",
+        "url": "https://doi.org/10.1038/s40494-025-01576-3"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Sambor Prei Kuk"
+}

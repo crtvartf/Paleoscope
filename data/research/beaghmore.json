@@ -1,0 +1,119 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "beaghmore-15ad37f8",
+      "kind": "observation",
+      "note": "Academics at Queen's University, Belfast, have described the Beaghmore Stone Circles as the \"most extensive concentration of stone circles\" in Ireland.",
+      "old": -1,
+      "part": "general",
+      "place": "Beaghmore",
+      "quote": "Academics at Queen's University, Belfast, have described the Beaghmore Stone Circles, not far south of Park and Draperstown, as the \"most extensive concentration of stone circles\" in Ireland.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Beaghmore",
+        "title": "Winter solstice: Beaghmore, the Newgrange of the Sperrins just south of the Derry/Strabane district",
+        "url": "https://www.derryjournal.com/heritage-and-retro/heritage/winter-solstice-beaghmore-the-newgrange-of-the-sperrins-just-south-of-the-derrystrabane-district-3502752"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beaghmore-a0f0cf64",
+      "kind": "observation",
+      "note": "Beaghmore was discovered during peat cutting in the 1940s.",
+      "old": -1,
+      "part": "general",
+      "place": "Beaghmore",
+      "quote": "Beaghmore, discovered during peat cutting in the 1940s",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Beaghmore",
+        "title": "Prehistoric Sites in Ireland: A Complete Heritage Guide",
+        "url": "https://www.connollycove.com/prehistoric-sites-in-ireland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "beaghmore-aa24a753",
+      "kind": "observation",
+      "note": "After excavation, drainage channels had to be laid to stop the stones being reclaimed by the bog.",
+      "old": -1,
+      "part": "water management",
+      "place": "Beaghmore",
+      "quote": "Following excavation a system of drainage channels had to be laid to prevent the stones from being reclaimed once again by the bog.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Beaghmore",
+        "title": "Beaghmore - Wikishire",
+        "url": "https://wikishire.co.uk/wiki/Beaghmore"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "beaghmore-c84cd3bd",
+      "kind": "observation",
+      "note": "Beaghmore comprises seven stone circles, twelve stone rows and numerous cairns.",
+      "old": -1,
+      "part": "general",
+      "place": "Beaghmore",
+      "quote": "comprises seven stone circles, twelve stone rows, and numerous cairns",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Beaghmore",
+        "title": "Prehistoric Sites in Ireland: A Complete Heritage Guide",
+        "url": "https://www.connollycove.com/prehistoric-sites-in-ireland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beaghmore-d1555d71",
+      "kind": "interpretation",
+      "note": "Excavation showed that the site overlies a Neolithic cultivation site; the stones may have been erected in response to deteriorating soil fertility and the encroachment of peat.",
+      "old": -1,
+      "part": "water management",
+      "place": "Beaghmore",
+      "quote": "Excavation has revealed that the site overlays a Neolithic cultivation site, and it is thought that the stones may have been erected in response to deteriorating soil fertility and the encroachment of peat.[\\[7\\]](#cite_note-7) Following excavation a system of drainage channels had to be laid to",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Beaghmore",
+        "title": "Beaghmore - Wikishire",
+        "url": "https://wikishire.co.uk/wiki/Beaghmore"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beaghmore-de317419",
+      "kind": "observation",
+      "note": "The ancient site was excavated between the 1940s and 1960s.",
+      "old": -1,
+      "part": "general",
+      "place": "Beaghmore",
+      "quote": "The ancient site, which was excavated between the 1940s and 1960s, consists of seven stone circles of different sizes and ten stone rows.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Beaghmore",
+        "title": "Winter solstice: Beaghmore, the Newgrange of the Sperrins just south of the Derry/Strabane district",
+        "url": "https://www.derryjournal.com/heritage-and-retro/heritage/winter-solstice-beaghmore-the-newgrange-of-the-sperrins-just-south-of-the-derrystrabane-district-3502752"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Beaghmore"
+}

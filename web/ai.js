@@ -1,6 +1,4 @@
-import {advice} from './claims.js'
 import {mapCenter,coords,surveyArea} from './globe.js?v=2'
-import {draftLead} from './sites.js'
 import {citation} from './notebook.js'
 
 const el=id=>document.getElementById(id)
@@ -60,13 +58,16 @@ async function choose(many){
     for(const [title,rows] of [['Catalogue',data.sites],['New leads',data.leads]]){
       const section=append(host,'section')
       append(section,'h3',title+' · '+(title==='New leads'&&rows.length===40?'nearest 40':rows.length))
-      if(rows.length&&title==='New leads')append(section,'p','Approximate sample locations for review.')
+      if(rows.length&&title==='New leads')append(section,'p','Approximate sample locations. Leads are shown for context; research runs on catalogue sites.')
       if(!rows.length)append(section,'p',title==='New leads'&&!data.indexed?'Local sample index unavailable.':'None within this radius. Try a wider search or pick another centre.')
       for(const row of rows){
-        const label=append(section,'label'),box=append(label,'input')
-        box.type='checkbox'
-        box.targetRecord=row.lead?{lead:row.lead}:{site:row.site}
-        box.onchange=update
+        const label=append(section,'label')
+        if(!row.lead){
+          const box=append(label,'input')
+          box.type='checkbox'
+          box.targetRecord={site:row.site}
+          box.onchange=update
+        }
         const caption=append(label,'span',row.site)
         if(row.lead)append(caption,'em',row.samples+(row.samples===1?' sample · ':' samples · ')+row.lab)
         append(label,'b',Math.round(row.km)+' km')
@@ -87,46 +88,23 @@ function setup(){
   el('aiPrevious').hidden=!last?.items
   choose(area)
 }
-function label(f){
-  const prefix={interpretation:'Source interpretation · ',hypothesis:'Hypothesis · '}[f.category]||''
-  return prefix+f.claim
-}
 function card(section,item){
   const box=append(section,'article')
   append(box,'strong',item.site)
   append(box,'div',item.status,'aiStatus')
-  for(const f of item.findings){
-    const p=append(box,'p',label(f))
-    append(p,'sup',' ['+(f.source+1)+']')
-  }
-  if(item.flagged?.length){
-    const group=append(box,'details','','coverageRows')
-    append(group,'summary','Needs review · '+item.flagged.length)
-    for(const f of item.flagged){
-      append(group,'small',advice[f.screen]+' · Claim '+f.id+' ['+(f.source+1)+']')
-      append(group,'p',label(f))
-      if(f.context)append(group,'p',f.context,'aiHint')
-      append(group,'blockquote',f.quote)
-    }
+  if(item.claims!==undefined){
+    const parts=[item.claims+(item.claims===1?' claim':' claims')]
+    if(typeof item.seconds==='number')parts.push(Math.round(item.seconds)+' s')
+    if(typeof item.cost==='number')parts.push('$'+item.cost.toFixed(4))
+    append(box,'p',parts.join(' · '))
   }
   item.sources.forEach((s,i)=>{
     const href=citation(s.url)
     if(!href)return
-    const a=append(box,'a','['+(i+1)+'] '+s.title+' ↗')
+    const a=append(box,'a','['+(i+1)+'] '+s.url.replace(/^https?:\/\//,'')+' ↗')
     a.href=href;a.rel='noopener';a.target='_blank'
-    if(s.credit)append(box,'em',s.credit)
   })
-  if(item.lead){
-    append(box,'em','p3k14c · '+item.lab+' · '+item.oldest+' ¹⁴C BP, uncalibrated · location approximate')
-    const finding=item.findings.find(f=>f.category==='observation')
-    const link=finding&&citation(item.sources[finding.source].url)
-    if(link)append(box,'button','Review as personal site ↗').onclick=()=>{
-      desk.close()
-      draftLead(item,finding.claim,link.href)
-    }
-  }else if(item.findings.length){
-    append(box,'em','Review in CLI · claim IDs '+item.findings.map(f=>f.id).join(', '))
-  }
+  if(item.path)append(box,'em','Saved privately · '+item.path)
 }
 function show(data){
   clearTimeout(poll)
@@ -136,18 +114,14 @@ function show(data){
   el('aiReview').hidden=false
   const cards=el('aiCards')
   cards.replaceChildren()
-  const n=items.reduce((sum,s)=>sum+s.sources.length,0)
-  const count=items.reduce((sum,s)=>sum+s.findings.length,0)
-  el('aiProgress').textContent=({searching:'Searching literature…',ready:'Source preview',running:'Checking evidence…',
-    done:count+' candidate findings',cancelled:'Research stopped',empty:'No sources ready',stopping:'Stopping…'})[phase]
-  for(const [title,leads] of [['Catalogue',false],['New leads',true]]){
-    const group=items.filter(s=>!!s.lead===leads)
-    if(!group.length)continue
-    append(cards,'h3',title+' · '+group.length)
-    for(const item of group)card(cards,item)
-  }
-  el('aiLimit').textContent=ready?'Up to '+n+(n===1?' passage':' passages')+' · '+(n*2)+' billable calls. Site details and public passages go to Venice and OpenRouter.':
-    busy(phase)?'You can close this panel while research continues.':'Private review only. Check citations before adding anything to the atlas.'
+  const n=items.reduce((sum,s)=>sum+(s.planned_calls||0),0)
+  const count=items.reduce((sum,s)=>sum+(s.claims||0),0)
+  el('aiProgress').textContent=({searching:'Finding sources…',ready:'Source preview',running:'Researching…',
+    done:count+(count===1?' claim':' claims')+' added',cancelled:'Research stopped',empty:'No sources ready',stopping:'Stopping…'})[phase]
+  append(cards,'h3','Sites · '+items.length)
+  for(const item of items)card(cards,item)
+  el('aiLimit').textContent=ready?'Up to '+n+' billable model '+(n===1?'call':'calls')+'. Site details and public passages go to Venice and OpenRouter.':
+    busy(phase)?'You can close this panel while research continues.':'Saved privately on this computer. Check citations before sharing anything.'
   el('aiRun').hidden=!ready
   el('aiReset').hidden=busy(phase)
   el('aiCancel').hidden=!busy(phase)||phase==='stopping'
@@ -225,8 +199,7 @@ export function setupAI(sites,selected){
   window.addEventListener('keydown',e=>{
     if(e.key==='Escape'&&!el('aiPicking').hidden){e.stopImmediatePropagation();pick()}
   },true)
-  el('aiPreview').onclick=()=>act('preview',{targets:targets(),topic:el('aiFocus').value,
-    depth:Number(desk.querySelector('[name=aiDepth]:checked').value)})
+  el('aiPreview').onclick=()=>act('preview',{targets:targets()})
   el('aiRun').onclick=()=>act('run',{id:last.id})
   el('aiCancel').onclick=()=>act('cancel',{id:last.id})
   el('aiReset').onclick=setup

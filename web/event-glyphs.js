@@ -44,7 +44,8 @@ export function eventPicker(events,markers){
   try{saved=JSON.parse(localStorage.getItem(key))||{}}catch{}
   function apply(){
     setWreck(designs.shipwreck[saved.shipwreck]?.[1]||designs.shipwreck[0][1])
-    for(const [i,[,,,,type]] of events.entries()){
+    for(const [i,{glyph:type}] of events.entries()){
+      if(!designs[type])continue
       const index=[0,1,2].includes(saved[type])?saved[type]:0
       markers[i].querySelector('svg')?.remove()
       markers[i].insertAdjacentHTML('afterbegin',icon(designs[type][index][1]))
@@ -63,7 +64,9 @@ export function eventPicker(events,markers){
     if(dialog.open)return
     draft={}
     host.replaceChildren()
-    for(const [age,title,,,type] of [...events,[null,'Shipwreck · Water',,,'shipwreck'],[null,'Comet impact',,,'comet']]){
+    const rows=[...events.map(e=>[e.bp,e.title,e.glyph]),[null,'Shipwreck · Water','shipwreck'],[null,'Comet impact','comet']]
+    for(const [age,title,type] of rows){
+      if(!designs[type])continue
       draft[type]=[0,1,2].includes(saved[type])?saved[type]:0
       const row=document.createElement('fieldset')
       row.dataset.type=type

@@ -1,0 +1,102 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "arslantepe-29267307",
+      "kind": "observation",
+      "note": "High-precision radiocarbon dating (AMS), correlated with archaeobotanical and stratigraphic data, was used to build an absolute chronology of the Iron Age at Arslantepe.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Arslantepe",
+      "quote": "High precision14C dating by accelerator mass spectrometry (AMS) and its correlation with archaeobotanical analysis and stratigraphic data are presented here with the purpose of improving our knowledge of the site’s history and to build a reliable absolute chronology of the Iron Age.",
+      "source": {
+        "class": "curated",
+        "credit": "Federico Manuelli, Cristiano Vignola, Fabio Marzaioli, Isabella Passariello et al. · 2021",
+        "title": "THE BEGINNING OF THE IRON AGE AT ARSLANTEPE: A14C PERSPECTIVE",
+        "url": "https://doi.org/10.1017/rdc.2021.19"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell",
+        "layers"
+      ],
+      "id": "arslantepe-4c63197d",
+      "kind": "observation",
+      "note": "From 1946 to 1951 Claude Schaeffer concentrated on the site's stratigraphy, cutting deep trenches across the top of the mound.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Arslantepe",
+      "quote": "From 1946 to 1951 Claude F.A. Schaeffer focused on site stratigraphy cutting deep trenches across the top of the mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Arslantepe",
+        "url": "https://en.wikipedia.org/wiki/Arslantepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "arslantepe-700d1ee8",
+      "kind": "observation",
+      "note": "Preliminary results tie the archaeological sequence to the historical events running from the collapse of the Late Bronze Age empires to the formation of the new Iron Age kingdoms.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Arslantepe",
+      "quote": "Preliminary results allowed the combination of the archaeological sequence with the historical events that extended from the collapse of the Late Bronze Age empires to the formation and development of the new Iron Age kingdoms.",
+      "source": {
+        "class": "curated",
+        "credit": "Federico Manuelli, Cristiano Vignola, Fabio Marzaioli, Isabella Passariello et al. · 2021",
+        "title": "THE BEGINNING OF THE IRON AGE AT ARSLANTEPE: A14C PERSPECTIVE",
+        "url": "https://doi.org/10.1017/rdc.2021.19"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "arslantepe-7f702301",
+      "kind": "observation",
+      "note": "The whole area recently became an open-air museum that protects the archaeological structures from climatic stress and lets visitors glimpse the monumental complex as it was.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Arslantepe",
+      "quote": "Recently, the whole area became an open-air museum protecting the archaeological structures from climatic stress and enabling visitors to have a glimpse of the monumental complex as it was.",
+      "source": {
+        "class": "curated",
+        "credit": "Giovanna Liberotti, Corrado Alvaro · 2017",
+        "title": "Using laser scanner technology to analyse mud-brick architecture in the ancient Near East: the Palatial Complex of Arslantepe (Malatya, Turkey)",
+        "url": "https://doi.org/10.19282/ac.28.2.2017.36"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "arslantepe-df7d7477",
+      "kind": "phase",
+      "note": "Archaeologists have found evidence of continuous occupation at Arslantepe from the sixth millennium BCE until the medieval period, in the very early second millennium CE.",
+      "old": 8000,
+      "part": "host rock and sediment",
+      "place": "Arslantepe",
+      "quote": "Since the early twentieth century, archaeologists have uncovered evidence of continuous occupation from the sixth millennium BCE until the medieval period (very early second millennia CE)",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Arslantepe",
+        "title": "RUSLE erosion modelling reveals good preservation status of the archaeological site of Arslantepe (Malatya, Republic of Türkiye) | Antiquity | Cambridge Core",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/rusle-erosion-modelling-reveals-good-preservation-status-of-the-archaeological-site-of-arslantepe-malatya-republic-of-turkiye/FBB703FFECE7F3546F45355DE19A10CD"
+      },
+      "young": 1000
+    }
+  ],
+  "site": "Arslantepe"
+}

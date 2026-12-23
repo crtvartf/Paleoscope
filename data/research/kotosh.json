@@ -1,0 +1,151 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "kotosh-512cbe03",
+      "kind": "observation",
+      "note": "The main 1960 campaign, led by Izumi and Toshihiko Sono, used stratigraphic trenches to expose multi-layered temple structures.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Kotosh",
+      "quote": "This laid the groundwork for the primary 1960 campaign, led by Izumi and Toshihiko Sono alongside Peruvian team members, which employed stratigraphic trenches to expose multi-layered temple structures and associated features.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Kotosh",
+        "title": "Kotosh — Grokipedia",
+        "url": "https://grokipedia.com/page/kotosh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kotosh-5fb086d1",
+      "kind": "phase",
+      "note": "The site was reoccupied during Phase III of the Wairajirca chronology (1400-1500 BC).",
+      "old": 3500,
+      "part": "construction sequence and reuse",
+      "place": "Kotosh",
+      "quote": "But they were reoccupied again during the Phase III of Wairajirca chronology (1400-1500 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kotosh",
+        "url": "https://en.wikipedia.org/wiki/Kotosh"
+      },
+      "young": 3400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kotosh-6207aa71",
+      "kind": "observation",
+      "note": "The University of Tokyo's Japanese-Peruvian expeditions began major organised campaigns at Kotosh in the late 1950s, moving from surface collection to systematic stratigraphic investigation.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Kotosh",
+      "quote": "The major organized archaeological campaigns at Kotosh commenced in the late 1950s under the auspices of the University of Tokyo's Japanese-Peruvian expeditions, marking the transition from initial surface collections to systematic stratigraphic investigations.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Kotosh",
+        "title": "Kotosh — Grokipedia",
+        "url": "https://grokipedia.com/page/kotosh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kotosh-9234aca1",
+      "kind": "phase",
+      "note": "According to Kanezaki, Kotosh and Shillacoto were no longer occupied at the end of their preceramic phase, before the Wairajirca ceramic phase began.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "",
+      "quote": "According to Kanezaki, the Kotosh and Shillacoto sites were no longer occupied at the end of their preceramic phase before their Wairajirca ceramic phase started.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kotosh",
+        "url": "https://en.wikipedia.org/wiki/Kotosh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kotosh-b1a777c0",
+      "kind": "observation",
+      "note": "Donald Collier of the Field Museum of Natural History visited Kotosh in 1937 but did no extensive investigation.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Kotosh",
+      "quote": "Two years later, in 1937, the site was then visited by Donald Collier of the Field Museum of Natural History, although he again undertook no extensive investigation.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Kotosh",
+        "title": "Kotosh Religious Tradition",
+        "url": "https://en.wikipedia.org/wiki/Kotosh_Religious_Tradition"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kotosh-c1c748d4",
+      "kind": "observation",
+      "note": "The Temple of the Crossed Hands was first built at this stage of the site's history.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kotosh",
+      "quote": "During this period, The Temple of the Crossed Hands was first built.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kotosh",
+        "url": "https://en.wikipedia.org/wiki/Kotosh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kotosh-cbc50590",
+      "kind": "phase",
+      "note": "The Wairajirca period lasted from the late 18th to the late 12th century cal BC (1750-1150 BC).",
+      "old": 3750,
+      "part": "general",
+      "place": "Kotosh",
+      "quote": "The Wairajirca period continued from the late eighteenth to late twelfth century cal BC (1750-1150 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kotosh",
+        "url": "https://en.wikipedia.org/wiki/Kotosh"
+      },
+      "young": 3150
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kotosh-f9fd9dae",
+      "kind": "observation",
+      "note": "Julio C. Tello, the first archaeologist to investigate Kotosh, visited it in 1935 during a wider survey of the Huallaga basin.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Kotosh",
+      "quote": "The first archaeologist to investigate the site at Kotosh was Julio C. Tello, the \"father of Peruvian archaeology\", who visited it in 1935 as a part of his wider general survey of the Huallaga basin.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Kotosh",
+        "title": "Kotosh Religious Tradition",
+        "url": "https://en.wikipedia.org/wiki/Kotosh_Religious_Tradition"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Kotosh"
+}

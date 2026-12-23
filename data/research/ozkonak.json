@@ -1,0 +1,135 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ozkonak-1031f44e",
+      "kind": "observation",
+      "note": "Acar noticed unusual holes in the ground that seemed to swallow water, probed further, and found an entrance to an underground room.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Acar noticed unusual holes in the ground that appeared to swallow the water, prompting him to probe further and uncover an entrance leading to an underground room.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Özkonak",
+        "title": "Özkonak underground city — Grokipedia",
+        "url": "https://grokipedia.com/page/%C3%96zkonak_Underground_City"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ozkonak-527e4cd3",
+      "kind": "observation",
+      "note": "Further piping ventilated each carved room when the city was sealed during sieges.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Özkonak",
+      "quote": "Each carved room had ventilation provided by further piping when the city was sealed during sieges.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Özkonak underground city",
+        "url": "https://en.wikipedia.org/wiki/%C3%96zkonak_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ozkonak-64bf3d40",
+      "kind": "observation",
+      "note": "Its larger areas are linked by tunnels, and a pipe communication system reaches each level.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Özkonak",
+      "quote": "Its larger areas are connected to each other by tunnels, and it contains a pipe communication system reaching each of its levels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Özkonak underground city",
+        "url": "https://en.wikipedia.org/wiki/%C3%96zkonak_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ozkonak-70f683eb",
+      "kind": "observation",
+      "note": "Unlike the other underground cities in the area, Özkonak has holes above the tunnels that were used to dump hot sand on attackers.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Özkonak",
+      "quote": "Unlike the other underground cities in this area, there were holes above the tunnels used for dumping hot sand on the enemy.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Özkonak underground city",
+        "url": "https://en.wikipedia.org/wiki/%C3%96zkonak_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ozkonak-d6d0f8e2",
+      "kind": "observation",
+      "note": "The underground city is carved into the northern slopes of Mount Idiş, 14 km from Avanos, where the tuff layers are particularly dense.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Özkonak",
+      "quote": "The underground city, situated 14 km from Avanos, is carved on the northern slopes of Mount Idiş, where the volcanic granite structure tuff layers are particularly dense.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Özkonak",
+        "title": "Tam Bilet # ÖZKONAK UNDERGROUND CITY Purchase ## What Is ÖZKONAK UNDERGROUND CITY ? The Cappadocia region is home to approximately 150-200 underground settlements of varying sizes,",
+        "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-OZK01-01-009"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ozkonak-d6e4855e",
+      "kind": "observation",
+      "note": "Only four floors are now open, but the complex has ten floors reaching a depth of 40 m.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Özkonak",
+      "quote": "Although only four floors are now open, the complex contains a total of ten floors, to a depth of 40 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Özkonak underground city",
+        "url": "https://en.wikipedia.org/wiki/%C3%96zkonak_underground_city"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ozkonak-dae6f605",
+      "kind": "observation",
+      "note": "Unlike Kaymaklı and Derinkuyu, Özkonak has narrow, elongated openings that connect the floors.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Özkonak",
+      "quote": "In contrast to the subterranean cities of Kaymaklı and Derinkuyu, the underground city of Özkonak features narrow and elongated openings that facilitate communication between the floors.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Özkonak",
+        "title": "Tam Bilet # ÖZKONAK UNDERGROUND CITY Purchase ## What Is ÖZKONAK UNDERGROUND CITY ? The Cappadocia region is home to approximately 150-200 underground settlements of varying sizes,",
+        "url": "https://muze.gov.tr/urun-detay?CatalogNo=WEB-OZK01-01-009"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Özkonak"
+}

@@ -1,0 +1,142 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "banteay-chhmar-035aca6f",
+      "kind": "observation",
+      "note": "Banteay Chhmar developed a series of moats, channels, catchments and a baray.",
+      "old": -1,
+      "part": "water management",
+      "place": "Banteay Chhmar",
+      "quote": "developed a series of moats, channels, cannels, catchments and baray",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Chhmar",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Chhmar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "banteay-chhmar-03b51d7e",
+      "kind": "observation",
+      "note": "Banteay Chhmar continued to be used by the Cambodian people long after the Angkorian period.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Banteay Chhmar",
+      "quote": "continuing to be used by the Cambodian people long after the Angkorian period",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Chhmar",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Chhmar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "banteay-chhmar-4c07e3df",
+      "kind": "observation",
+      "note": "Banteay Chhmar bears on ongoing debates in Cambodian archaeology about urban systems, water management and the decline of Angkor.",
+      "old": -1,
+      "part": "water management",
+      "place": "Banteay Chhmar",
+      "quote": "This bares importance for a number of on-going debates within Cambodian archaeology, including urban systems, water management and the decline of Angkor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Chhmar",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Chhmar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "banteay-chhmar-5ba27d04",
+      "kind": "observation",
+      "note": "UNESCO World Heritage listing of the Banteay Chhmar archaeological complex praises its water management system, temple complex and Buddhist motifs.",
+      "old": -1,
+      "part": "water management",
+      "place": "Banteay Chhmar",
+      "quote": "The archaeological complex of Banteay Chhmar is recognised by the UNESCO World Heritage Convention , praised for the water management system, temple complex and Buddhist motifs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Chhmar",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Chhmar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "banteay-chhmar-75e1ae75",
+      "kind": "observation",
+      "note": "Banteay Chhmar is significant to the local community, which kept using it long after the Angkorian period.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Banteay Chhmar",
+      "quote": "Banteay Chhmar is also a place of significance to the local community, continuing to be used by the Cambodian people long after the Angkorian period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Chhmar",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Chhmar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "banteay-chhmar-87ebf98c",
+      "kind": "observation",
+      "note": "Water management was important at Banteay Chhmar, which developed a series of moats, channels, catchments and barays.",
+      "old": -1,
+      "part": "water management",
+      "place": "Banteay Chhmar",
+      "quote": "As a result, water management was important to Banteay Chhmar, which developed a series of moats, channels, cannels, catchments and baray.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Chhmar",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Chhmar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "banteay-chhmar-9989d8f2",
+      "kind": "observation",
+      "note": "Reliefs at Banteay Chhmar show chariots, horses, elephants and foot soldiers, illustrating systems of military power and transport.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Banteay Chhmar",
+      "quote": "In addition, reliefs record chariots, horses, elephants and foot soldiers, describing systems of military power and transport.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Chhmar",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Chhmar"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Banteay Chhmar"
+}

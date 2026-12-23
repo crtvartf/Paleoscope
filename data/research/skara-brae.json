@@ -1,0 +1,217 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "skara-brae-01fd807f",
+      "kind": "observation",
+      "note": "Enigmatic carved stone balls have been found at the site and some are on display in the museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Skara Brae",
+      "quote": "Enigmatic carved stone balls have been found at the site and some are on display in the museum.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Skara Brae",
+        "url": "https://en.wikipedia.org/wiki/Skara_Brae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "channel"
+      ],
+      "id": "skara-brae-4caebaba",
+      "kind": "observation",
+      "note": "Excavation south and west of the 'Market Place' examined middens, drains and huts, some of which had been deliberately abandoned.",
+      "old": -1,
+      "part": "water management",
+      "place": "Skara Brae",
+      "quote": "Work focussed on areas south and west of the 'Market Place', middens, drains and huts, some of which had been deliberately abandoned.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Skara Brae",
+        "title": "Final Report on the Operations at Skara Brae: With a Report on Selected Animal Bones and a Report on Human Remains | Proceedings of the Society of Antiquaries of Scotland",
+        "url": "https://journals.socantscot.org/index.php/psas/article/view/7810"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "skara-brae-5f76d32e",
+      "kind": "observation",
+      "note": "Settlement waste was used as anthropic sediment in construction, a practice first recognised during early excavations at Skara Brae (V.G. Childe, 1931).",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Skara Brae",
+      "quote": "The creation of anthropic sediments, traditionally referred to under the blanket term midden, through the utilization of settlement waste materials in domestic settlement construction was first recognized during early excavations at the Orcadian Neolithic site of Skara Brae (V.G. Childe, 1931a;",
+      "source": {
+        "class": "curated",
+        "credit": "Ian A. Simpson, Erika B. Guttmann, Jonathan Cluett, Alexandra N Shepherd · 2006",
+        "title": "Characterizing anthropic sediments in north European Neolithic settlements: An assessment from Skara Brae, Orkney",
+        "url": "https://doi.org/10.1002/gea.20101"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "skara-brae-7f3479f8",
+      "kind": "observation",
+      "note": "House 8 stands alone, not surrounded by midden: it is above ground, with walls over 2 m thick and a porch protecting the entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Skara Brae",
+      "quote": "House 8 is distinctive in other ways as well: it is a stand-alone structure not surrounded by midden; instead it is above ground with walls over 2 metres (6.6 ft) thick and has a \"porch\" protecting the entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Skara Brae",
+        "url": "https://en.wikipedia.org/wiki/Skara_Brae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "skara-brae-83ad2cdd",
+      "kind": "interpretation",
+      "note": "Pins from Skara Brae resemble examples from Boyne Valley passage graves, which is taken as evidence of a link between the two cultures.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "These pins are similar to examples found in passage graves in the Boyne Valley, another piece of evidence suggesting a linkage between the two cultures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Skara Brae",
+        "url": "https://en.wikipedia.org/wiki/Skara_Brae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "skara-brae-95c72c9b",
+      "kind": "observation",
+      "note": "The stone boxes were formed from thin slabs with joints carefully sealed with clay to make them waterproof.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Skara Brae",
+      "quote": "The boxes were formed from thin slabs with joints carefully sealed with clay to render them waterproof.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Skara Brae",
+        "url": "https://en.wikipedia.org/wiki/Skara_Brae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "skara-brae-b50ccd7d",
+      "kind": "observation",
+      "note": "A carved whalebone figurine nicknamed 'Skara Brae Buddo' was rediscovered in a box at Stromness Museum in 2016.",
+      "old": -1,
+      "part": "unexcavated extent, reports and local archives",
+      "place": "Skara Brae",
+      "quote": "In 2016, a carved whalebone figurine dubbed 'Skara Brae Buddo' was rediscovered in a box at Stromness Museum .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Skara Brae",
+        "url": "https://en.wikipedia.org/wiki/Skara_Brae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "trapdoor"
+      ],
+      "id": "skara-brae-cc350311",
+      "kind": "observation",
+      "note": "Each dwelling was entered through a low doorway with a stone slab door that could be barred shut with a bone bar sliding in holes cut in the door jambs.",
+      "old": -1,
+      "part": "water management",
+      "place": "Skara Brae",
+      "quote": "Each dwelling was entered through a low doorway with a stone slab door which could be shut \"by a bar made of bone that slid in bar-holes cut in the stone door jambs.\" A series of drains have been built underneath at least five of the houses, although the extent of this system has not been fully",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Skara Brae",
+        "url": "https://en.wikipedia.org/wiki/Skara_Brae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "skara-brae-d1358066",
+      "kind": "observation",
+      "note": "Drains run beneath at least five of the houses, though the system has not been fully mapped.",
+      "old": -1,
+      "part": "water management",
+      "place": "Skara Brae",
+      "quote": "A series of drains have been built underneath at least five of the houses, although the extent of this system has not been fully mapped.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Skara Brae",
+        "url": "https://en.wikipedia.org/wiki/Skara_Brae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "skara-brae-dc8a1fe5",
+      "kind": "phase",
+      "note": "Skara Brae was likely occupied between about 3100 and 2500 BC.",
+      "old": 5100,
+      "part": "host rock and sediment",
+      "place": "Skara Brae",
+      "quote": "Prior to the present study there has been no systematic attempt to identify the nature of these sediments at Skara Brae, whose likely occupation dates between ˜3100 and 2500 B.C., or to assess whether different materials were incorporated into construction or varied with different phases of site",
+      "source": {
+        "class": "curated",
+        "credit": "Ian A. Simpson, Erika B. Guttmann, Jonathan Cluett, Alexandra N Shepherd · 2006",
+        "title": "Characterizing anthropic sediments in north European Neolithic settlements: An assessment from Skara Brae, Orkney",
+        "url": "https://doi.org/10.1002/gea.20101"
+      },
+      "young": 4500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "skara-brae-e5e1d98d",
+      "kind": "observation",
+      "note": "The houses share a layout: a central hearth, beds on either side of it, and a dresser opposite the entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The buildings follow a similar layout with a central hearth , beds on either side of the hearth, and a dresser opposite the entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Skara Brae",
+        "url": "https://en.wikipedia.org/wiki/Skara_Brae"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Skara Brae"
+}

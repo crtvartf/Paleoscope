@@ -1,81 +1,95 @@
 # Paleoscope
 
-Explore megalithic and prehistoric sites on a globe that follows the last 24,000 years of changing coastlines and ice cover. The public catalogue contains **200+ sites** and **977 radiocarbon measurements**. Each site connects observations with their sources, competing dates and places you can explore in detail.
+Paleoscope is an open atlas of ancient sites and the catastrophes that shaped their world. A globe follows the last 24,000 years of changing coastlines and ice cover. Each site links what has been observed there to its sources: dates, features, monuments, photographs and cited research claims. Disputed ideas stay visible next to the evidence, each with its own citation. The app runs on the Python standard library and plain JavaScript, with no build step and no account.
 
 ![Paleoscope at 12,900 years before present, showing northern European ice cover, exposed continental shelves and Mediterranean sites](docs/screenshots/ice-age.png)
 
-*At 12,900 years before present, the timeline puts global sea level about ~65 metres below today. Teal shows the exposed shelf and pale blue shows modeled ice. Site markers stay visible across time unless you select Hide younger sites. A Younger Dryas catastrophe is selected on the planetary timeline*
+*At 12,900 years before present, global sea level was about 65 metres below today. Teal shows the exposed shelf and pale blue shows modelled ice. The Younger Dryas onset is selected on the planetary timeline.*
 
-## Run locally
+## What's in the dataset
 
-Use Python 3.10 or later and a modern browser. From the repository root, run
+Counted by hand when this was written:
+
+- **207 sites.** 200 catalogue rows in `data/sites.psv` and 7 research-only sites in `data/research/`.
+- **2,555 research claims** on 200 sites in `data/research/`. Each claim cites a source URL. Claims written by the researcher also carry a short verbatim quote from that source.
+- **977 radiocarbon measurements** from p3k14c, linked to 30 sites.
+- **4 catastrophes** on the timeline in `data/events.json`: meltwater pulse 1A, the Younger Dryas onset, the Storegga tsunami and the Mount Mazama eruption, with 38 cited claims on their dates, extent, effects and debated causes.
+
+The app does not rank or approve claims. It shows each claim with its source and keeps dissenting claims. Read the source before you rely on a claim. The static website built from this repository and a fresh checkout show the same data. The formats are described in [Data files](docs/data.md).
+
+## Run it locally
+
+You need Python 3.11 or later and a modern browser. The offline test suite passes on Python 3.11 and 3.12. No other packages are needed.
 
 ```sh
+git clone https://github.com/crtvartf/Paleoscope.git paleoscope
+cd paleoscope
 python3 atlas.py
 ```
 
-Open [127.0.0.1:8765](http://127.0.0.1:8765) and stop the server with Ctrl+C. The first launch builds a private SQLite atlas and a separate database for reviewed imports. The globe, catalogue, ice and shoreline layers work offline with the Python standard library. No API key or frontend build is required.
+Open [http://127.0.0.1:8765](http://127.0.0.1:8765). Press Ctrl+C to stop the server. To use another port, run `python3 atlas.py --port 8800` or set `PORT=8800`; the server prints the address it serves. The first launch creates two private SQLite files in the checkout, `paleoscope.sqlite` and `paleoscope.core.sqlite`. Git ignores both. The globe, catalogue, ice and coastline layers work offline. Satellite imagery, close-up elevation tiles and photo previews load from external services. [Security and privacy](SECURITY.md) lists those services and what they can see.
 
-Satellite imagery, close-up elevation tiles and some photo previews use external services. Install Pillow if you add local images. Keep the server on loopback and read [Security and privacy](SECURITY.md) before importing private material.
+## Research with your own keys
 
-## Explore the atlas
+Research is optional and uses paid model APIs with your own keys. The researcher reads Wikipedia and OpenAlex and asks a model for claims. It keeps a claim only if its quote occurs verbatim in the source. Put your keys in a `.env` file in the checkout root. Git ignores this file. Make it readable only by you (`chmod 600 .env`).
 
-**Follow a vanished coastline.** Move the timeline to 21,000 years ago and look between Britain and continental Europe. Scrub toward today to see the North Sea return. The map uses modern depths and a global sea-level curve. Local shorelines can differ substantially.
+```dotenv
+VENICE_API_KEY=
+OPENROUTER_API_KEY=
+TAVILY_API_KEY=
+OPENALEX_API_KEY=
+SEMANTIC_SCHOLAR_API_KEY=
+CORE_API_KEY=
+```
 
-**Explore Doggerland.** Choose **Countries & areas → Areas → Doggerland** to locate the North Sea survey. Select a channel or core to inspect the evidence. The shoreline changes with the date. The [survey overlay](docs/doggerland.md) spans several periods.
+Venice extracts the claims. OpenRouter inspects site photographs. You can skip that step with `--no-vision`. Tavily web search is optional. OpenAlex works without a key, but without one it allows only a few sites' paper searches a day. A free OpenAlex key raises that limit. When its daily allowance runs out, the paper search falls back to Europe PMC, Crossref and arXiv, which need no key, and to Semantic Scholar and CORE if you add their free keys. Variables set in your shell take precedence over the file.
 
-**Open a site.** Choose Egypt, then Giza. Click the date to compare evidence, open a glyph to inspect its citations or use **Monuments → Show all 7 on map** to find individual pyramids, temples and the Osiris Shaft. **Finds** links to 3D scans. **Notebook** keeps personal notes and sources in your browser.
+Every command is a dry run until you add `--send`. A dry run lists the sources it would read and the number of model calls it plans. It makes no paid calls.
 
-![Egypt in satellite view with Giza selected and its photographs, evidence glyphs, date and site tabs open](docs/screenshots/giza.png)
+```sh
+python3 -m paleoscope.explore "Göbekli Tepe"            # dry run
+python3 -m paleoscope.explore "Göbekli Tepe" --send     # research and write local/research/gobekli-tepe.json
+python3 -m paleoscope.explore --event "Younger Dryas" --topic impact   # a catastrophe, argued from every side
+```
 
-**Study a video.** Open **Hawara → Sources & media → Videos → Study video**, or paste a YouTube link into **+ Add source**. Online study requires public, embeddable footage. For other sources use a permitted local video or supply your own screenshot. Search the transcript, mark a moment with **M** or a shot with **I** and **O**, then save observations to [My moments](docs/research.md#video-study). Your stills appear in teal alongside the gold catalogue stills. Revisit the footage from the site's claims board.
+The app offers the same research in a panel. Choose **Countries & areas → Areas → Research near map centre**, then **Preview sources**. Model calls start only when you choose **Run research**. Results go to your private local layer in `local/research/`. They appear in the site's claims marked **My research**. See the [research guide](docs/research.md) for details.
 
-**Compare site histories.** Open Yumuktepe and choose [Chronology](docs/atlas.md#comparing-ages). Search for another site to compare its dates with the two recorded phases at Yumuktepe. Bars show periods and diamonds show single estimates. Use **−** and **+** to adjust the time span, drag the scale to pan and choose **Fit** to frame the compared sites. Open the [Claims board](docs/atlas.md#claims-board) to drag claims onto the canvas, attach sources, write notes and connect competing interpretations. Keyboard users can focus a claim and press Enter. Open **Sources** to check its status and original passage.
+## Contribute
 
-**Search by observation.** Open **Features** and select several glyphs. Try **Notable chemicals** and **Human remains**. Switch from **Match any** to **Match all** to narrow the results, then open **Sources** to compare citations.
+1. Research a site with `explore` or the app, or add personal sites and claims in the browser.
+2. Open **Private workspace → Export my research**. The app downloads a plain JSON file in the `paleoscope-research/1` format.
+3. In your fork, run `python3 -m paleoscope.dataset merge FILE`. The command adds the new claims to `data/research/` and updates `public-seeds.json`. If any part of the file is invalid, it writes nothing. Open a pull request with the resulting diff.
 
-![Filter through features to see only ones you are interested](docs/screenshots/glyphs.png)
+[CONTRIBUTING.md](CONTRIBUTING.md) explains the claim rules, the data files and the tests.
 
-**Add a personal site.** Choose **+ Add site**, pick a point or enter coordinates, and record an observation and HTTPS citation. Dates and features are optional. [Personal sites](docs/atlas.md#personal-sites) stay in the current browser.
+## Licence
 
-**Explore countries and areas.** Search for `Turkey` or `Türkiye` to see 48 sites, including the [20 researched additions](docs/turkiye-research.md#site-by-site-review). Select a glyph to read the cited observation.
+Copyright (C) 2026 Paleoscope contributors.
 
-**Correct a video moment.** In Video study, open Moments and choose **Replace screenshot** to supply a new image while keeping the note and time. A matching local video gives the most precise capture. Online frames can be approximate.
+- **Code** is licensed under the GNU Affero General Public License, version 3. See [LICENSE](LICENSE).
+- **Data** in `data/` is licensed under CC BY-SA 4.0. This includes the research dataset in `data/research/` and the events in `data/events.json`. See [LICENSE-DATA](LICENSE-DATA).
+- **Quotes.** The verbatim quotes inside research claims are short quotations cited from their sources so that readers can check each claim. They are not covered by CC BY-SA 4.0. Their copyright stays with their authors.
 
-**Enrich the local atlas.** The [private shortlist worker](docs/research.md#private-shortlist-worker) uses Venice for 16 sites and areas. It checks excerpts and assembles local records for the map, chronology, feature glyphs, monuments and photo galleries. These records are provisional. A fresh checkout contains the public catalogue and the worker code. Research packets and private annotations stay on the original device.
+Third-party material keeps its own terms:
 
-## Guides
+| Material | Files | Terms |
+| --- | --- | --- |
+| [p3k14c](https://www.p3k14c.org/download/) radiocarbon dates, Bird et al. 2022 | `data/samples.psv`, `data/density.json` | CC0 1.0 |
+| [Unpath’d Waters](https://doi.org/10.5284/1126107) Doggerland survey layer, University of Bradford | `data/doggerland.json` | CC BY 4.0 |
+| [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) identifiers and coordinates | `data/gazetteer.psv` | CC0 1.0 |
+| Cormorant Garamond, Inter, IBM Plex Mono and Space Grotesk fonts | `web/assets/` | SIL Open Font License 1.1, see `web/assets/OFL-*.txt` |
+| Wikimedia Commons photographs | linked from `data/media.psv` and `data/research/` | Each photo keeps the licence and author in its own credit |
+
+The map layers use Natural Earth, NOAA ETOPO1, the PaleoMIST ice reconstruction (CC BY 4.0) and the Spratt–Lisiecki sea-level stack. Satellite imagery comes from EOX and elevation tiles from Mapzen on AWS when you zoom in. See the [landscape sources](docs/atlas.md#glaciers-and-past-coastlines) and the [terrain credits](web/assets/terrain-credits.txt). Credits for the screenshots are in [Using the atlas](docs/atlas.md#screenshot-credits).
+
+## Documentation
 
 | Guide | What it covers |
 | --- | --- |
-| [Using the atlas](docs/atlas.md) | Map controls, countries, date ranges, disputed proposals and landscape uncertainty |
-| [Catalogue and map assets](docs/data.md) | Seed records, data provenance, credits and optional rebuilds |
-| [Site research handoff](docs/site-intake.md) | Required fields, evidence checks and the six-country expansion |
-| [Dataset downloads](docs/downloads.md) | Transfer sizes, storage limits and integration priorities |
-| [Research and sources](docs/research.md) | Paper discovery, Venice and OpenRouter, claim review, source libraries and video references |
-| [Türkiye research comparison](docs/turkiye-research.md) | 20 new sites, source-by-source comparisons, costs and failures of the live research agent |
-
-## Verification
-
-Run the offline suite with `python3 -m unittest`. The optional browser checks use a running preview, Pillow, Playwright for Python and a Chromium-based browser. Set `PALEOSCOPE_BROWSER` to the browser executable if it differs from `/usr/bin/brave-browser`. The checks default to the local preview above. Set `PALEOSCOPE_URL` to test another local instance. Some tests require network access for tiles and photographs.
-
-```sh
-python3 -m venv .venv
-. .venv/bin/activate
-python -m pip install Pillow playwright
-for check in check_*.py; do python "$check" || break; done
-```
-
-## Credits
-
-The maps use Natural Earth, NOAA ETOPO1, PaleoMIST and the Spratt–Lisiecki sea-level stack. See the [landscape sources](docs/atlas.md#glaciers-and-past-coastlines) and [terrain credits](web/assets/terrain-credits.txt).
-
-The Giza screenshot shows clipped [EOxCloudless imagery](https://cloudless.eox.at/) by EOX IT Services GmbH with modified Copernicus Sentinel data from 2016 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The cropped gallery previews show [the pyramids by KennyOMG](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and public-domain photographs by [Auguste Léon](https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg) and [Maison Bonfils](https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg). Font licenses are included in [web/assets](web/assets/).
-
-## Share and transfer research
-
-Open a catalogue site and use the share icon beside its bookmark to copy a view with the current camera, date, layers, filters, selected catalogue site and chronology comparisons. Anyone with the link can see the included map position. Sharing is unavailable for personal sites. Shared links exclude search text, notes, boards and files. A loopback link requires a running local preview. To reopen a research-only site, the recipient also needs that record in their local catalogue. The link carries its name and map position, without its research files.
-
-Open **Private workspace** in the top right and choose **Save backup** to download an encrypted `.paleo` file. Keep its passphrase separately. To move browsers, close other Paleoscope tabs, back up the destination first and choose **Restore backup**. Restoration replaces this browser's Paleoscope workspace, including saved stills. Only restore trusted files you created. Original videos, the server database, API keys and queued research remain separate. See [static beta publishing](HOSTING.md#static-beta-candidate).
-
-Use **Report an issue** in the top right to save feedback locally. Only the text and creation time go into the browser’s `paleoscope.feedback` IndexedDB database. The dialog shows the latest 20 entries. No feedback is sent or included in workspace backups. Clearing site data removes these reports.
+| [Using the atlas](docs/atlas.md) | Map controls, sites, claims board, chronology, catastrophes, sharing and backups |
+| [Research](docs/research.md) | `explore` for sites and catastrophes, the local layer, export and merge, video study |
+| [Data files](docs/data.md) | The dataset and event formats, catalogue files, map assets and their provenance |
+| [Doggerland survey layer](docs/doggerland.md) | The North Sea survey overlay, its credit and how to rebuild it |
+| [Hosting](docs/hosting.md) | Building the static website and serving it from any static host |
+| [Contributing](CONTRIBUTING.md) | Adding sites and claims, claim rules, tests and browser checks |
+| [Security and privacy](SECURITY.md) | What stays private, external requests and keys |

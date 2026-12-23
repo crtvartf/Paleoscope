@@ -1,0 +1,700 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-09906a26",
+      "kind": "interpretation",
+      "note": "Schoch and Nunn note that the Sanninudai formations are purely natural.",
+      "old": -1,
+      "part": "formation origin",
+      "place": "Sanninudai",
+      "quote": "Robert Schoch, as well as Patrick D. Nunn, Professor of Oceanic Geoscience at the University of the South Pacific , note that the formations are purely natural.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-0b67d2a0",
+      "kind": "interpretation",
+      "note": "Ogata and colleagues concluded the monument, though it may look artificial, is natural, formed by weathering and erosion acting on bedding and linear joints in sandstone.",
+      "old": -1,
+      "part": "Weathering and erosion interpretation",
+      "place": "Yonaguni Monument",
+      "quote": "they noted that although Yonaguni Monument may look like an artificial construction, it is a natural feature formed by the weathering and erosional processes acting on bedding and linear joints in sandstone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "yonaguni-110fd756",
+      "kind": "observation",
+      "note": "The site is a submerged rock formation off Yonaguni, the southernmost Ryukyu island, about 100 km east of Taiwan.",
+      "old": -1,
+      "part": "Discovery and location",
+      "place": "Yonaguni Monument",
+      "quote": "is a submerged rock formation off the coast of Yonaguni , the southernmost of the Ryukyu Islands , in Japan . It lies approximately 100 kilometres",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "yonaguni-1ba06517",
+      "kind": "interpretation",
+      "note": "Schoch considers the drawings identified by Kimura to be natural scratches on the rocks.",
+      "old": -1,
+      "part": "Scratches identified as drawings",
+      "place": "Yonaguni Monument",
+      "quote": "Schoch also believes that the \"drawings\" identified by Kimura are natural scratches on the rocks",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-1e2e6fa8",
+      "kind": "interpretation",
+      "note": "Schoch suggests the walls are natural horizontal platforms that fell vertical when rock below eroded, and the alleged roads are channels in the rock.",
+      "old": -1,
+      "part": "Platforms and channels",
+      "place": "Yonaguni Monument",
+      "quote": "suggests that the \"walls\" are simply natural horizontal platforms which fell into a vertical position when rock below them eroded, and the alleged roads are simply channels in the rock.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-3eac5a9f",
+      "kind": "observation",
+      "note": "Ogata and colleagues note similar features at Sanninudai geosite and commonly on the south coast of Yonaguni.",
+      "old": -1,
+      "part": "similar features",
+      "place": "Sanninudai",
+      "quote": "They noted that similar features can be found at Sanninudai geosite and commonly observed on the south coast of Yonaguni Island.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "yonaguni-558ea038",
+      "kind": "observation",
+      "note": "Schoch describes numerous sets of parallel vertical joints, natural fractures by which the rectangular formations likely formed.",
+      "old": -1,
+      "part": "Vertical joint sets",
+      "place": "Yonaguni Monument",
+      "quote": "The rocks of this group are also criss-crossed by numerous sets of parallel, vertically oriented joints in the rock. These joints are natural, parallel fractures by which the rectangular formations seen in the area likely formed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "yonaguni-59334ba0",
+      "kind": "observation",
+      "note": "Kihachiro Aratake of the Yonaguni-Cho Tourism Association noticed seabed formations resembling architectural structures in 1986 while seeking hammerhead sharks.",
+      "old": -1,
+      "part": "Discovery by Kihachiro Aratake",
+      "place": "Yonaguni Monument",
+      "quote": "In 1986, while seeking to observe the sharks, Kihachiro Aratake, a director of the Yonaguni-Cho Tourism Association, noticed some seabed formations resembling architectural structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "yonaguni-5daded81",
+      "kind": "interpretation",
+      "note": "Schoch considers the drawings Kimura identified to be natural scratches on the rocks.",
+      "old": -1,
+      "part": "drawings",
+      "place": "Yonaguni Monument",
+      "quote": "Schoch also believes that the \"drawings\" identified by Kimura are natural scratches on the rocks",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "yonaguni-6455e839",
+      "kind": "observation",
+      "note": "The formations lie below the Arakawabana cliff at the southern tip of Yonaguni, with the main face oriented south-southeast.",
+      "old": -1,
+      "part": "Arakawabana cliff setting",
+      "place": "Yonaguni Monument",
+      "quote": "The formations are located below Arakawabana (新川鼻; Yonaguni : Araga-bana ) cliff, which is the southern tip of Yonaguni island, with its main face oriented south-southeast.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yonaguni-650fce6e",
+      "kind": "observation",
+      "note": "The history and culture of Yonaguni have been explored through records of 15th-century shipwrecked sailors, ethnic origin myths, extant secret ceremonies, archaeological materials and oral traditions.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Yonaguni",
+      "quote": "records of 15^ century shipwrecked sailors",
+      "source": {
+        "class": "curated",
+        "credit": "智恵 黄 · 2011",
+        "title": "Ethno‐cultural connections among the Islands around Yonaguni‐jima : The network of the “East Taiwan Sea”",
+        "url": "https://tokyo-metro-u.repo.nii.ac.jp/records/2337"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-65a5d7e7",
+      "kind": "interpretation",
+      "note": "Wichmann, who studied the formations in 1999 and 2001, concluded they could have formed by natural processes.",
+      "old": -1,
+      "part": "formation origin",
+      "place": "Yonaguni Monument",
+      "quote": "German geologist Wolf Wichmann, who studied the formations in 1999 during an expedition organized by Spiegel TV, and in 2001 by invitation of Graham Hancock , concluded that they could have been formed by natural processes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-6fdc3284",
+      "kind": "interpretation",
+      "note": "Schoch, though favouring geological formation, noted that the rocks are swept by strong currents.",
+      "old": -1,
+      "part": "Strong currents",
+      "place": "Yonaguni Monument",
+      "quote": "Robert Schoch, who believes the formation was formed geologically, has noted that the rocks are swept by strong currents.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yonaguni-71c1947a",
+      "kind": "interpretation",
+      "note": "A proponent's inventory of the site reads like an archaeological survey: a stepped pyramid, castle ruins, a triumphal arch, temples, a stadium, roads and carved monuments.",
+      "old": -1,
+      "part": "general",
+      "place": "Yonaguni",
+      "quote": "His inventory reads like an archaeological survey: a stepped pyramid, castle ruins, a triumphal arch, temples, a stadium, roads, and carved monuments.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Yonaguni",
+        "title": "Yonaguni Monument: Japan's Underwater Structure | Fringe Archive",
+        "url": "https://myfringearchive.com/docs/archaeology/yonaguni-monument-japan-s-underwater-structure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-759b62e6",
+      "kind": "observation",
+      "note": "Schoch reports similar formations on the northeast coast of Yonaguni.",
+      "old": -1,
+      "part": "northeast coast formations",
+      "place": "Yonaguni Monument",
+      "quote": "He also observes that there are similar formations on the northeast coast of Yonaguni.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-81d2c3de",
+      "kind": "interpretation",
+      "note": "John Anthony West visited with Schoch and agreed the formation was natural, saying Kimura had not looked carefully enough at natural processes.",
+      "old": -1,
+      "part": "Schoch and West assessment",
+      "place": "Yonaguni Monument",
+      "quote": "John Anthony West visited the formation with Schoch and agreed that it was a natural formation and that Kimura \"had not looked carefully enough at the natural processes at work.\"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-85e09696",
+      "kind": "observation",
+      "note": "At Sanninudai there are onshore step-like sandstone formations similar to those at Yonaguni, which Schoch and Nunn note are purely natural.",
+      "old": -1,
+      "part": "Sanninudai comparison",
+      "place": "Sanninudai",
+      "quote": "At Sanninudai, there are onshore step-like sandstone formations similar to those of the Yonaguni. Robert Schoch, as well as Patrick D. Nunn",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "yonaguni-8aeb8f02",
+      "kind": "observation",
+      "note": "The rock is medium to very fine sandstone and mudstone of the Early Miocene Yaeyama Group, believed deposited about 20 million years ago.",
+      "old": -1,
+      "part": "Yaeyama Group sandstone and mudstone",
+      "place": "Yonaguni Monument",
+      "quote": "It is composed of medium to very fine sandstones and mudstones of the Early Miocene Yaeyama Group , believed to have been deposited about 20 million years ago.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "yonaguni-a0ba0c91",
+      "kind": "observation",
+      "note": "Ogata and other researchers in 2019 used a digital elevation model and field investigation of strata, rocks and microtopography at Tindabana, Kube Ryofurishi and Sanninudai.",
+      "old": -1,
+      "part": "2019 topographic and outcrop study",
+      "place": "Yonaguni Monument",
+      "quote": "In 2019, Takayuki Ogata and other researchers conducted a topographical analysis of Yonaguni Island using a digital elevation model and geological field investigations of the strata, rocks, and microtopography of outcrops at three locations",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-a13d97f3",
+      "kind": "observation",
+      "note": "At Sanninudai, onshore step-like sandstone formations similar to those of Yonaguni occur.",
+      "old": -1,
+      "part": "step-like sandstone formations",
+      "place": "Sanninudai",
+      "quote": "At Sanninudai, there are onshore step-like sandstone formations similar to those of the Yonaguni.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "yonaguni-a5523b41",
+      "kind": "interpretation",
+      "note": "Kimura believes he can identify a pyramid, castles, roads, monuments and a stadium, and considers the structures remnants of Yamatai culture.",
+      "old": -1,
+      "part": "Kimura identified structures",
+      "place": "Yonaguni Monument",
+      "quote": "Kimura believes he can identify a pyramid, castles, roads, monuments and a stadium. He further stated that he believes the structures to be remnants of Yamatai culture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "yonaguni-ab07c10c",
+      "kind": "interpretation",
+      "note": "Kimura first estimated the formation at least 10,000 years old, dating it to when it would have been above water, and linked it to the mythical lost continent of Mu.",
+      "old": -1,
+      "part": "initial age estimate",
+      "place": "Yonaguni Monument",
+      "quote": "Kimura first estimated that the formation must be at least 10,000 years old, dating it to a period when it would have been above water, and therefore surmised that the site may be a remnant of the mythical lost continent of Mu .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-b9b2ef91",
+      "kind": "interpretation",
+      "note": "Kimura first estimated the formation at least 10,000 years old, dating it to a period when it would have been above water.",
+      "old": -1,
+      "part": "Kimura first age estimate",
+      "place": "Yonaguni Monument",
+      "quote": "Kimura first estimated that the formation must be at least 10,000 years old, dating it to a period when it would have been above water",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-ba4f1797",
+      "kind": "phase",
+      "note": "In a 2007 report to the 21st Pacific Science Congress Kimura revised his estimate to 2,000 to 3,000 years ago because sea level then was close to current levels.",
+      "old": 3000,
+      "part": "Kimura revised age estimate",
+      "place": "Yonaguni Monument",
+      "quote": "In a report given to the 21st Pacific Science Congress in 2007, he revised this estimate and dated it to 2,000 to 3,000 years ago because the sea level then was close to current levels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": 2000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-c87b0e40",
+      "kind": "observation",
+      "note": "Most rocks in the formations remain connected to the underlying rock mass rather than being assembled from freestanding blocks.",
+      "old": -1,
+      "part": "Bedrock connection",
+      "place": "Yonaguni Monument",
+      "quote": "Most of the rocks in the formations are connected to the underlying rock mass (as opposed to being assembled out of freestanding rocks).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-cb3719b6",
+      "kind": "interpretation",
+      "note": "Kimura suggested tectonic activity after construction caused submergence below sea level, an interpretation archaeologist Richard J. Pearson believes unlikely.",
+      "old": -1,
+      "part": "Tectonic submergence claim",
+      "place": "Yonaguni Monument",
+      "quote": "He suggested that after construction, tectonic activity caused it to be submerged below sea level. Archaeologist Richard J. Pearson believes this to be unlikely.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "yonaguni-ccf08fb0",
+      "kind": "observation",
+      "note": "Schoch observed well-defined parallel bedding planes along which the sandstone layers easily separate.",
+      "old": -1,
+      "part": "Parallel bedding planes",
+      "place": "Yonaguni Monument",
+      "quote": "Schoch observed the sandstones that make up the Yonaguni formation to \"contain numerous well-defined, parallel bedding planes along which the layers easily separate.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "yonaguni-d8a2982f",
+      "kind": "interpretation",
+      "note": "A proponent identifies a straight row of small holes at the site as quarry marks resembling the wedge-and-feather technique used in ancient stone splitting.",
+      "old": -1,
+      "part": "tool marks and cutting",
+      "place": "Yonaguni",
+      "quote": "He points to what he identifies as quarry marks — a straight row of small holes resembling the wedge-and-feather technique used in ancient stone splitting.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Yonaguni",
+        "title": "Yonaguni Monument: Japan's Underwater Structure | Fringe Archive",
+        "url": "https://myfringearchive.com/docs/archaeology/yonaguni-monument-japan-s-underwater-structure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-e016928d",
+      "kind": "observation",
+      "note": "Ogata and colleagues in 2019 used a digital elevation model and field investigation of strata, rocks and microtopography at Tindabana, Kube Ryofurishi and Sanninudai.",
+      "old": -1,
+      "part": "topographical analysis",
+      "place": "Yonaguni Monument",
+      "quote": "In 2019, Takayuki Ogata and other researchers conducted a topographical analysis of Yonaguni Island using a digital elevation model and geological field investigations of the strata, rocks, and microtopography of outcrops at three locations, known as \"geosites\", Tindabana, Kube Ryofurishi, and",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "yonaguni-e0c33f4b",
+      "kind": "observation",
+      "note": "Neither the Japanese Agency for Cultural Affairs nor the Okinawa Prefecture government recognises the features as important cultural artifacts or has carried out research or preservation there.",
+      "old": -1,
+      "part": "Official recognition status",
+      "place": "Yonaguni Monument",
+      "quote": "Neither the Japanese Agency for Cultural Affairs nor the government of Okinawa Prefecture recognise the features as important cultural artifacts and neither government agency has carried out research or preservation work on the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-edbe1d1c",
+      "kind": "interpretation",
+      "note": "Wolf Wichmann studied the formations in 1999 during a Spiegel TV expedition and in 2001 at Graham Hancock's invitation, concluding natural processes could have formed them.",
+      "old": -1,
+      "part": "Wichmann field visits",
+      "place": "Yonaguni Monument",
+      "quote": "German geologist Wolf Wichmann, who studied the formations in 1999 during an expedition organized by Spiegel TV, and in 2001 by invitation of Graham Hancock , concluded that they could have been formed by natural processes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "yonaguni-f04e4e75",
+      "kind": "interpretation",
+      "note": "Kimura claims the formations are man-made stepped monoliths and says he can identify a pyramid, castles, roads, monuments and a stadium.",
+      "old": -1,
+      "part": "pyramid, castles, roads, monuments, stadium",
+      "place": "Yonaguni Monument",
+      "quote": "Kimura believes he can identify a pyramid, castles, roads, monuments and a stadium.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "yonaguni-fce10f7b",
+      "kind": "observation",
+      "note": "Schoch attributes regular fracturing to earthquakes in this earthquake-prone region and notes similar formations on the northeast coast of Yonaguni.",
+      "old": -1,
+      "part": "Earthquake fracturing",
+      "place": "Yonaguni Monument",
+      "quote": "Yonaguni lies in an earthquake-prone region; such earthquakes tend to fracture the rocks in a regular manner.\" He also observes that there are similar formations on the northeast coast of Yonaguni.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "yonaguni-fe75a63d",
+      "kind": "interpretation",
+      "note": "Supporters of artificial origin point to the relative absence of loose blocks on the flat areas, which they say natural erosion and fracturing would be expected to leave.",
+      "old": -1,
+      "part": "Absence of loose blocks",
+      "place": "Yonaguni Monument",
+      "quote": "They also point to the relative absence of loose blocks on the flat areas of the formation, which would be expected if they were formed solely by natural erosion and fracturing.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yonaguni Monument",
+        "url": "https://en.wikipedia.org/wiki/Yonaguni_Monument"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Melkov",
+      "credit": "Melkov · CC0",
+      "kind": "Images",
+      "label": "Yonaguni Monument · Terraces of the midpart of the Yonaguni Monument, viewed from the northwest",
+      "license": "CC0",
+      "place": "Yonaguni Monument",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Yonaguni_Monument_Terraces_midpart_NWW.jpg/500px-Yonaguni_Monument_Terraces_midpart_NWW.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yonaguni_Monument_Terraces_midpart_NWW.jpg"
+    }
+  ],
+  "record": {
+    "country": "Japan",
+    "lat": 24.435833,
+    "lon": 123.011389,
+    "summary": "The site is a submerged rock formation off Yonaguni, the southernmost Ryukyu island, about 100 km east of Taiwan. The formations lie below the Arakawabana cliff at the southern tip of Yonaguni, with the main face oriented south-southeast.",
+    "wikipedia": "Yonaguni_Monument"
+  },
+  "site": "Yonaguni"
+}

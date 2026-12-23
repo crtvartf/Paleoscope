@@ -1,0 +1,265 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse",
+        "relief"
+      ],
+      "id": "pyramid-of-unas-00465614",
+      "kind": "interpretation",
+      "note": "The walls appear to contain blocks reused from a Khufu construction, possibly at Giza, since an earlier scene of Khufu fishing with a harpoon lies beneath the carvings for Unas.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Pyramid of Unas",
+      "quote": "The walls appear to contain blocks reused from one of Khufu 's constructions, possibly his pyramid complex at Giza, as an earlier scene of the king (identified by his Horus name Medjedu ) fishing with a harpoon was discovered beneath those carved for Unas.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "chisel"
+      ],
+      "id": "pyramid-of-unas-0375c4b7",
+      "kind": "observation",
+      "note": "The burial chamber, antechamber and parts of the corridor are inscribed with vertical texts chiselled in bas-relief and painted blue.",
+      "old": -1,
+      "part": "tool marks and cutting, tunnels and passages",
+      "place": "Pyramid of Unas",
+      "quote": "The remaining walls of the burial chamber, antechamber, and parts of the corridor were inscribed with a series of vertically written texts, chiselled in bas-relief and painted blue.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-unas-0a34c0ca",
+      "kind": "interpretation",
+      "note": "Dieter Arnold suggests these chapels, with a false door and decoration like the offering hall, were \"miniature offering chapels\".",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "These chapels had a false door and a decoration scheme similar to the offering hall, which Dieter Arnold suggests indicates that the chapel was a \"miniature offering chapel\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "pyramid-of-unas-185066ad",
+      "kind": "observation",
+      "note": "The passage ends at the antechamber, 3.75 m by 3.08 m, under the central axis of the pyramid.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The passage ends at the antechamber, a room measuring 3.75 m (12.3 ft) by 3.08 m (10.1 ft) , located under the central axis of the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "pyramid-of-unas-19d73851",
+      "kind": "observation",
+      "note": "A 14.10 m horizontal passage leads to the antechamber and is guarded by three granite slab portcullises.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Unas",
+      "quote": "Then, a 14.10 m (46.3 ft) long horizontal passage follows a level path to the antechamber and is guarded by three successive granite slab portcullises.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-unas-56586a25",
+      "kind": "observation",
+      "note": "The rooms were used for burials in the Late Period, as the large shaft tombs show.",
+      "old": -1,
+      "part": "shafts and ventilation, construction sequence and reuse",
+      "place": "Shafts",
+      "quote": "The rooms were used for burials in the Late Period, as noted by the presence of large shaft tombs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "relief"
+      ],
+      "id": "pyramid-of-unas-6245c375",
+      "kind": "observation",
+      "note": "It is the smallest Old Kingdom pyramid, but notable for the Pyramid Texts, spells for the king's afterlife, incised in the walls of its subterranean chambers.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Unas",
+      "quote": "It is the smallest Old Kingdom pyramid, but significant due to the discovery of Pyramid Texts – spells for the king's afterlife – incised into the walls of its subterranean chambers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "pyramid-of-unas-63a4279c",
+      "kind": "observation",
+      "note": "The stars in the antechamber and burial chamber point north, while those in the corridor point to the zenith.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Unas",
+      "quote": "Whereas the stars in the antechamber and the burial chamber pointed northward, the stars in the corridor pointed towards the zenith.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "pyramid-of-unas-75c03645",
+      "kind": "observation",
+      "note": "The chamber walls were lined with Tura limestone, and those around the sarcophagus were sheathed in white alabaster incised and painted as the doors of a royal palace facade.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The walls of the chambers were lined with Tura limestone, while those surrounding Unas's sarcophagus were sheathed in white alabaster incised and painted to represent the doors of the royal palace facade, complementing the eastern passage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "pyramid-of-unas-820bbca3",
+      "kind": "observation",
+      "note": "In the Nineteenth Dynasty, Khaemweset, High Priest of Memphis and son of Ramesses II, had an inscription carved on a block of the south side to commemorate his restoration of the pyramid.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Pyramid of Unas",
+      "quote": "In the Nineteenth Dynasty , Khaemweset , High Priest of Memphis and son of Ramesses II , had an inscription carved onto a block on the pyramid's south side commemorating his restoration work.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "remains"
+      ],
+      "id": "pyramid-of-unas-8fc27da8",
+      "kind": "observation",
+      "note": "Ahmed Moussa found the rock-cut tombs of the court singers Nefer and Ka-hay south of the causeway, with nine burials and a well preserved mummy in a coffin in a shaft under the chapel's east wall.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Church",
+      "quote": "Ahmed Moussa discovered the rock-cut tombs of Nefer and Ka-hay – court singers during Menkauhor 's reign – south of Unas's causeway, containing nine burials along with an extremely well preserved mummy found in a coffin in a shaft under the east wall of the chapel.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-unas-c34e005d",
+      "kind": "observation",
+      "note": "Several monumental Late Period shaft tombs lie south and east of the pyramid of Unas.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Pyramid of Unas",
+      "quote": "2 A number of monumental Late Period shaft tombs are situated to the south and east of the pyramid of Unas.",
+      "source": {
+        "class": "curated",
+        "credit": "Nico Staring · 2022",
+        "title": "The Unas South Cemetery",
+        "url": "https://doi.org/10.1163/9789004467149_005"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-unas-ddd370f0",
+      "kind": "observation",
+      "note": "The entrance hall had a vaulted ceiling and a floor paved with alabaster.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The entrance hall had a vaulted ceiling, and a floor paved with alabaster.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Unas",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Unas"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pyramid of Unas"
+}

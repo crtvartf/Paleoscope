@@ -1,0 +1,68 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "menhir",
+        "bead",
+        "ceramic"
+      ],
+      "id": "carnac-049562a4",
+      "kind": "observation",
+      "note": "One Carnac passage grave, previously ringed by small menhirs 4 m out, has a 6.5 m main passage leading to a large chamber where axes, arrowheads, teeth, beads, potsherds and 26 beads of a bluish nephrite were found.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Previously surrounded by a circle of small menhirs 4 m (13 ft) out, the main passage is 6.5 m (21 ft) long and leads to a large chamber where numerous artifacts were found, including axes, arrowheads, some animal and human teeth, some beads and sherds (fragments of pottery), and 26 beads of a unique",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Carnac stones",
+        "url": "https://en.wikipedia.org/wiki/Carnac_stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "carnac-b09cb70c",
+      "kind": "observation",
+      "note": "After James Miln’s death his excavation results passed to the town of Carnac, and his brother Robert founded the James Miln Museum there to house the artifacts.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Carnac",
+      "quote": "After Miln's death, he left the results of his excavations to the town of Carnac, and the James Miln Museum was established there by his brother Robert to house the artifacts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Carnac stones",
+        "url": "https://en.wikipedia.org/wiki/Carnac_stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "jewel",
+        "ceramic"
+      ],
+      "id": "carnac-fbf46933",
+      "kind": "observation",
+      "note": "A tomb at Carnac contained funerary objects including 15 stone chests, large jade axes, pottery and callaïs jewellery, most now held by the Museum of Prehistory of Carnac.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Carnac",
+      "quote": "It contained various funerary objects, such as 15 stone chests, large jade axes, pottery, and callaïs jewellery, most of which are currently held by the Museum of Prehistory of Carnac .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Carnac stones",
+        "url": "https://en.wikipedia.org/wiki/Carnac_stones"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Carnac"
+}

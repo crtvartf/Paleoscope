@@ -41,10 +41,7 @@ main:has(#historyDock:not([hidden])) #time,main.placing #historyDock,.researchPi
 .timeKey{font-size:10px;color:var(--dim)}
 .timeKey span:before{content:'';display:inline-block;width:12px;height:5px;margin-right:5px;background:#82d8d27a;border:1px solid var(--hot);border-radius:3px}
 .timeKey span+span:before{width:5px;transform:rotate(45deg);border-radius:0;background:var(--hot)}
-.timeKey button{color:var(--hot);min-width:21px;height:23px;padding:1px;font-size:14px}
-#fitHistory{font-size:11px}
-.timeKey span:before{margin-right:2px}
-@media(max-width:740px),(min-width:951px) and (max-width:1080px){.timeKey{font-size:9px}.timeKey span:before{width:7px}}
+#fitHistory{font-size:11px;color:var(--hot);padding:3px}
 #compareBox{display:flex;align-items:center;gap:6px;color:var(--dim);padding:7px;background:var(--inset);border-radius:7px;border:1px solid #695846}
 #compareBox svg{width:14px;height:14px}
 #compareSite{width:100%;min-width:0;background:none;color:#ffd69e;border:none;padding:0;outline:none}
@@ -55,8 +52,8 @@ main:has(#historyDock:not([hidden])) #time,main.placing #historyDock,.researchPi
 #earthRail{position:relative;height:16px;display:flex;align-items:center}
 #earthRail:before{content:'';width:100%;height:5px;border:1px solid #948779;border-radius:5px;background:#423e37}
 #earthRail.noEarth:after{content:'Outside Earth coverage';position:absolute;bottom:16px;left:50%;transform:translateX(-50%);color:var(--dim);white-space:nowrap;font-size:10px}
-#earthCursor{position:absolute;accent-color:#70ddd2;height:14px;cursor:ew-resize;margin:0}
-#earthCursor.outside{opacity:0}
+#earthCursor{touch-action:none;position:absolute;accent-color:#70ddd2;height:14px;cursor:ew-resize;margin:0}
+#earthCursor.outside{opacity:.45}
 #earthCursor.outside:is(:hover,:focus-visible){opacity:.6}
 #axis{height:20px;position:relative;cursor:grab;touch-action:none;user-select:none;overflow:hidden}
 #axis:active{cursor:grabbing}
@@ -72,6 +69,7 @@ main:has(#historyDock:not([hidden])) #time,main.placing #historyDock,.researchPi
 .trackMeta button{text-align:left;line-height:1.55}
 .trackMeta button:last-child{font-size:16px;width:20px;min-height:22px}
 .trackText{display:block;color:#e0d1bf;font-size:11px;padding:4px 0 7px;text-align:left}
+.trackText.trackMore{color:var(--hot)}
 .phaseTrack{position:relative;height:21px;background:linear-gradient(#8ddfde40,#8ddfde40) center / 100% 1px no-repeat}
 .phaseTrack:before{height:100%;border-left-style:dashed;opacity:.5}
 .phaseBar{height:21px;position:absolute;min-width:12px;transform:translateX(-50%)}

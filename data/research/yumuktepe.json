@@ -1,0 +1,63 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "yumuktepe-4dec2c19",
+      "kind": "observation",
+      "note": "Pottery from the Late and Final Chalcolithic (4500–3000 BC) and the Iron Age (900–350 BC) was examined archaeometrically to evaluate artisanal skills and tell local from imported wares.",
+      "old": -1,
+      "part": "general",
+      "place": "Yumuktepe",
+      "quote": "This study presents the archaeometric investigation of pottery from the Late and Final Chalcolithic (4500–3000 BC) and the Iron Age (900–350 BC), aimed at evaluating artisanal skills and distinguishing local from imported wares.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Yumuktepe",
+        "title": "Chalcolithic and Iron-Age pottery production and imports at Yumuktepe addressed by a multi-scale archaeometric approach | npj Heritage Science",
+        "url": "https://www.nature.com/articles/s40494-026-02578-5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "yumuktepe-6470d755",
+      "kind": "observation",
+      "note": "The tell of Yumuktepe in Mersin, Turkey, shows continuous settlement over 8000 years.",
+      "old": -1,
+      "part": "general",
+      "place": "",
+      "quote": "showing continuous settlement over 8000 years",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Yumuktepe",
+        "title": "Chalcolithic and Iron-Age pottery production and imports at Yumuktepe addressed by a multi-scale archaeometric approach | npj Heritage Science",
+        "url": "https://www.nature.com/articles/s40494-026-02578-5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yumuktepe-b42dfceb",
+      "kind": "observation",
+      "note": "New excavations have been under way at Yumuktepe again since 1993.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Yumuktepe",
+      "quote": "where new excavations have been undertaken once again since 1993",
+      "source": {
+        "class": "curated",
+        "credit": "Kazim Serdar Girginer, Orkun Kaycı · 2020",
+        "title": "Tatarlı Höyük?de Neolitik Dönem: Ön Değerlendirme",
+        "url": "https://hdl.handle.net/20.500.12605/37345"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Yumuktepe"
+}

@@ -1,0 +1,100 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "tucume-05ca5878",
+      "kind": "observation",
+      "note": "The so-called Pyramids of Túcume are a unique example of adobe architecture built during different periods of pre-Hispanic cultures.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Túcume",
+      "quote": "the so-called “Pyramids of Túcume” represent a unique example of adobe architecture built during different periods of pre-hispanic cultures",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Túcume",
+        "title": "FOREWORD",
+        "url": "https://www.isprs.org/proceedings/xxxvi/5-w1/papers/23.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "tucume-80a61bbd",
+      "kind": "observation",
+      "note": "A study sample of 161 crania, male and female, comes from five distinct burial locations within Túcume.",
+      "old": -1,
+      "part": "general",
+      "place": "Túcume",
+      "quote": "The sample examined (n=161) includes male and female crania from five distinct burial locations within Túcume.",
+      "source": {
+        "class": "curated",
+        "credit": "Wesley Garrett · 2015",
+        "title": "Community Identity and the Archaeological Complex of Túcume, Perú: A Synthesis of Cranial and Dental Nonmetric Variation",
+        "url": "https://stars.library.ucf.edu/etd/5022"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tucume-b47383ca",
+      "kind": "observation",
+      "note": "A site museum next to Huaca 1, a result of the Heyerdahl research project, houses the most important remains found in the ruins.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "which has culminated in the creation of a site museum, next to Huaca 1, which houses the most important remains found in the ruins",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Túcume",
+        "title": "Travel Guide to the Valley of the Pyramids in Tucume",
+        "url": "https://www.incatrailmachu.com/en/travel-blog/tucume-peru-pyramids"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tucume-c8ba3dcf",
+      "kind": "phase",
+      "note": "Túcume was a regional center of political and religious importance on the north coast of Peru, about AD 1000-1532.",
+      "old": 1000,
+      "part": "general",
+      "place": "Túcume",
+      "quote": "The archaeological complex of Túcume was once a regional center of political and religious importance on the north coast of Perú (ca. AD 1000-1532).",
+      "source": {
+        "class": "curated",
+        "credit": "Wesley Garrett · 2015",
+        "title": "Community Identity and the Archaeological Complex of Túcume, Perú: A Synthesis of Cranial and Dental Nonmetric Variation",
+        "url": "https://stars.library.ucf.edu/etd/5022"
+      },
+      "young": 468
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tucume-faf6d97e",
+      "kind": "observation",
+      "note": "In the 1990s Thor Heyerdahl began a research project at Túcume, in which archaeologists Daniel Sandweiss and Alfredo Narváez took part.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Túcume",
+      "quote": "In the 1990s, the famous explorer Thor Heyerdahl, after visiting the town of Túcume, began a research project (in which archaeologists Daniel Sandweiss and Alfredo Narváez participated)",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Túcume",
+        "title": "Travel Guide to the Valley of the Pyramids in Tucume",
+        "url": "https://www.incatrailmachu.com/en/travel-blog/tucume-peru-pyramids"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Túcume"
+}

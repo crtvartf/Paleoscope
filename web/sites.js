@@ -48,14 +48,6 @@ export function editSite(site){
   }else place(true)
 }
 
-export function draftLead({site,country,lat,lon},summary,source){
-  editSite()
-  place(false)
-  const values={name:site,country,lat,lon,summary,source}
-  for(const [name,value] of Object.entries(values))fields.namedItem(name).value=value
-  dialog.showModal()
-}
-
 export function setupSites(sites,fold,changed){
   const read=()=>JSON.parse(localStorage.getItem(storage)||'[]')
   const duplicate=name=>sites.some(s=>fold(s.name)===fold(name)||s.places?.some(p=>fold(s.name+'/'+p.name)===fold(name)))

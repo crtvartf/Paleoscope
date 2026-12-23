@@ -1,0 +1,195 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "boncuklu-tarla-082279d5",
+      "kind": "observation",
+      "note": "Archaeological strata at Boncuklu Tarla run from the Epipaleolithic to the end of the late Pre-Pottery Neolithic B (PPNB).",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Boncuklu Tarla",
+      "quote": "archaeological strata dating from the Epipaleolithic to the end of the late Pre-Pottery Neolithic B (PPNB)",
+      "source": {
+        "class": "curated",
+        "credit": "Ergül Kodaş · 2021",
+        "title": "Communal Architecture at Boncuklu Tarla, Mardin Province, Turkey",
+        "url": "https://doi.org/10.1086/714072"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "boncuklu-tarla-0acaebed",
+      "kind": "observation",
+      "note": "The circular structures share the beaten floors and buttresses of the sub-rectangular buildings, and some parts also have pebbled flooring.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Boncuklu Tarla",
+      "quote": "These structures also share the beaten floor and buttress features that the sub rectangular buildings have; however, some parts also contain pebbled flooring.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Boncuklu Tarla",
+        "url": "https://en.wikipedia.org/wiki/Boncuklu_Tarla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "boncuklu-tarla-1399f8cb",
+      "kind": "observation",
+      "note": "The three structures have buttresses at the front of their entrances, near the angle of the wall course.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Boncuklu Tarla",
+      "quote": "The excavation has uncovered that the three structures also have buttresses at the front of their entrances, near the angle of the wall course.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Boncuklu Tarla",
+        "url": "https://en.wikipedia.org/wiki/Boncuklu_Tarla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "boncuklu-tarla-3d1b7527",
+      "kind": "phase",
+      "note": "Excavation in 2019 showed that this part of the site was occupied in three phases during the 10th millennium BC.",
+      "old": 11999,
+      "part": "construction sequence and reuse",
+      "place": "Boncuklu Tarla",
+      "quote": "In 2019, this excavation revealed that this section of the site was occupied over three different phases during the 10th millennium BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Boncuklu Tarla",
+        "url": "https://en.wikipedia.org/wiki/Boncuklu_Tarla"
+      },
+      "young": 10999
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "boncuklu-tarla-4dacb5b8",
+      "kind": "observation",
+      "note": "The floors of the three buildings are made of beaten, smoothed earth.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Boncuklu Tarla",
+      "quote": "Beaten and smoothed over earth makes up the floor of the three buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Boncuklu Tarla",
+        "url": "https://en.wikipedia.org/wiki/Boncuklu_Tarla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "boncuklu-tarla-5d16ba10",
+      "kind": "observation",
+      "note": "Both circular structures have extensions off their entrances, one rectangular and the other circular.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Boncuklu Tarla",
+      "quote": "Both the circular structures have extensions off their entrances, one rectangular and the other circular.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Boncuklu Tarla",
+        "url": "https://en.wikipedia.org/wiki/Boncuklu_Tarla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "boncuklu-tarla-6bafd20a",
+      "kind": "interpretation",
+      "note": "Researchers think that during the Middle PPNB the village layout centred on public buildings was abandoned at Boncuklu Tarla.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "",
+      "quote": "Especially within the Middle PPNB period, it is thought that the village spatial organization model of being centered around public buildings was abandoned at Boncuklu Tarla.",
+      "source": {
+        "class": "curated",
+        "credit": "Ergül Kodaş, Yunus Çiftçi, Charlotte Labedan-Kodaş, Rüstem Cin · 2025",
+        "title": "The Architecture and Village-Spatial Organization of the Middle PPNB Period at Boncuklu Tarla: Some Observations on the Domestic and Public Areas",
+        "url": "https://doi.org/10.26650/anar.32.1650092"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "boncuklu-tarla-9762a1d5",
+      "kind": "observation",
+      "note": "The site was first excavated in 2012 under the Mardin Museum, followed by a second excavation in 2017 led by Dr. Ergül Kodaş of Mardin Artuklu University.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Boncuklu Tarla",
+      "quote": "The site underwent its first excavation in 2012 under the auspices of the Mardin Museum which was followed by a second excavation by Dr. Ergül Kodaş of the University of Mardin Artuklu in 2017.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Boncuklu Tarla",
+        "url": "https://en.wikipedia.org/wiki/Boncuklu_Tarla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "boncuklu-tarla-b4d92fb2",
+      "kind": "observation",
+      "note": "Boncuklu Tarla is the remains of a settlement occupied from the Late Epipalaeolithic to the Pre-Pottery Neolithic B, starting around 9000 BC.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Boncuklu Tarla",
+      "quote": "It is the remains of a settlement occupied from the Late Epipalaeolithic to Pre-Pottery Neolithic B periods, starting around 9000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Boncuklu Tarla",
+        "url": "https://en.wikipedia.org/wiki/Boncuklu_Tarla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "boncuklu-tarla-fcc6e66a",
+      "kind": "observation",
+      "note": "Boncuklu Tarla was discovered in 2008 during an archaeological survey ahead of the Ilısu Dam and has been excavated by a Mardin Museum team since 2012.",
+      "old": -1,
+      "part": "host rock and sediment, reports and local archives",
+      "place": "Boncuklu Tarla",
+      "quote": "It was discovered in 2008 during an archaeological survey in advance of the construction of the Ilısu Dam and has been excavated by a team from Mardin Museum since 2012.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Boncuklu Tarla",
+        "url": "https://en.wikipedia.org/wiki/Boncuklu_Tarla"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Boncuklu Tarla"
+}

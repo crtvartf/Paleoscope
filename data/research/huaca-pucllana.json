@@ -1,0 +1,202 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "waterworks"
+      ],
+      "id": "huaca-pucllana-132f74ae",
+      "kind": "observation",
+      "note": "Remains estimated at about 1,400 years old were recovered from an underground channel associated with a ceremonial well.",
+      "old": 1400,
+      "part": "general",
+      "place": "Huaca Pucllana",
+      "quote": "The remains, estimated to be approximately 1,400 years old, were recovered from an underground channel associated with a ceremonial well.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Pucllana",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Pucllana"
+      },
+      "young": 1400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huaca-pucllana-1391ce15",
+      "kind": "observation",
+      "note": "The site museum opened in 1984.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Huaca Pucllana",
+      "quote": "The site's museum was opened in 1984.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Pucllana",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Pucllana"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "remains"
+      ],
+      "id": "huaca-pucllana-375c18c7",
+      "kind": "interpretation",
+      "note": "Gladys Paz, who led the excavation, described the remains as a possible human offering associated with the decommissioning of the ceremonial water system.",
+      "old": -1,
+      "part": "water management",
+      "place": "Huaca Pucllana",
+      "quote": "The excavation was led by archaeologist Gladys Paz, who described the remains as a possible human offering associated with the decommissioning of the ceremonial water system.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Pucllana",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Pucllana"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "huaca-pucllana-38110d6c",
+      "kind": "observation",
+      "note": "The enclosure area holds small clay structures and adobe huts, some with walls still standing, that seem to have served as courtyards and patios; the enclosure is over 500 m long, 100 m wide and 22 m high.",
+      "old": -1,
+      "part": "general",
+      "place": "Huaca Pucllana",
+      "quote": "This area contains various small clay structures and huts made of adobe—with some walls still standing—whose function seemed to be to act as the courtyards and patios of the enclosure which is over 500 meters in length, 100 in width and 22 in height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Pucllana",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Pucllana"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "remains"
+      ],
+      "id": "huaca-pucllana-4e8cfca4",
+      "kind": "interpretation",
+      "note": "The excavation was led by archaeologist Gladys Paz, who described the remains as a possible human offering associated with the decommissioning of the ceremonial water system.",
+      "old": -1,
+      "part": "water management",
+      "place": "Huaca Pucllana",
+      "quote": "The excavation was led by archaeologist Gladys Paz, who described the remains as a possible human offering associated with the decommissioning of the ceremonial water system.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Pucllana",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Pucllana"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "huaca-pucllana-6742899a",
+      "kind": "interpretation",
+      "note": "A Great Pyramid was built in the huaca so that elite clergy, who politically governed several valleys, could express their religious power and control over the natural water resources, saltwater and freshwater, of the zone.",
+      "old": -1,
+      "part": "general",
+      "place": "Huaca Pucllana",
+      "quote": "With the intended purpose of having the elite clergymen (who politically governed several valleys in the area) express their complete religious power and ability to control the use of all the natural water resources (saltwater and freshwater) of the zone, a Great Pyramid was constructed in the",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Pucllana",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Pucllana"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huaca-pucllana-7c9b491d",
+      "kind": "phase",
+      "note": "The huaca served as an important ceremonial and administrative centre for the Lima Culture, which developed on the Peruvian central coast between AD 200 and 700.",
+      "old": 1800,
+      "part": "general",
+      "place": "",
+      "quote": "It served as an important ceremonial and administrative center for the advancement of the Lima Culture , a society which developed in the Peruvian Central Coast between the years of 200 AD and 700 AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Pucllana",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Pucllana"
+      },
+      "young": 1300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "huaca-pucllana-8ee53354",
+      "kind": "observation",
+      "note": "A Great Pyramid was constructed in the huaca.",
+      "old": -1,
+      "part": "general",
+      "place": "Huaca Pucllana",
+      "quote": "a Great Pyramid was constructed in the Huaca",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Pucllana",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Pucllana"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "huaca-pucllana-cb69749d",
+      "kind": "observation",
+      "note": "The area contains various small clay structures and adobe huts, some with walls still standing, that seem to have served as courtyards and patios of the enclosure.",
+      "old": -1,
+      "part": "general",
+      "place": "Huaca Pucllana",
+      "quote": "This area contains various small clay structures and huts made of adobe—with some walls still standing—whose function seemed to be to act as the courtyards and patios of the enclosure",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Pucllana",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Pucllana"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huaca-pucllana-e33ceae5",
+      "kind": "observation",
+      "note": "The enclosure is over 500 m long, 100 m wide and 22 m high.",
+      "old": -1,
+      "part": "general",
+      "place": "Huaca Pucllana",
+      "quote": "which is over 500 meters in length, 100 in width and 22 in height",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Huaca Pucllana",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Pucllana"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Huaca Pucllana"
+}

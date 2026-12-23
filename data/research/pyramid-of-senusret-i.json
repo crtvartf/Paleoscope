@@ -1,0 +1,43 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-senusret-i-1b5f3f10",
+      "kind": "observation",
+      "note": "The pyramid was built in Egypt's Twelfth Dynasty at el-Lisht, near the pyramid of Senusret's father, Amenemhat I.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "",
+      "quote": "The pyramid was built during the Twelfth Dynasty of Egypt at el-Lisht , near the pyramid of his father, Amenemhat I .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-senusret-i-d590ae8e",
+      "kind": "observation",
+      "note": "A Metropolitan Museum of Art team, headed initially by Albert Lythgoe, Arthur Mace and Ambrose Lansing, excavated the pyramid from 1906 to 1943.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Pyramid of Senusret I",
+      "quote": "From 1906 to 1943, the pyramid was excavated by a team from the Metropolitan Museum of Art headed initially by Albert Lythgoe, Arthur Mace and Ambrose Lansing.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Pyramid of Senusret I",
+        "title": "Pyramid of Senusret I - Wikipedia",
+        "url": "https://en.wikivoyage.org/wiki/w:Pyramid_of_Senusret_I"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pyramid of Senusret I"
+}

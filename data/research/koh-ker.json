@@ -1,0 +1,324 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "koh-ker-0925294a",
+      "kind": "observation",
+      "note": "While most Khmer temple complexes were built with cardinal or near cardinal direction orientations, Koh Ker has a section that is instead oriented to sunrise on the day of zenith passage.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "While most Khmer temple complexes were built with cardinal or near cardinal direction orientations, Koh Ker has a section that is instead oriented to sunrise on the day of zenith passage.",
+      "source": {
+        "class": "curated",
+        "credit": "Edwin L. Barnhart · 2026",
+        "title": "Zenith Passage Alignments at Koh Ker",
+        "url": "https://doi.org/10.5070/ac3.63828"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "koh-ker-0a1ebbd4",
+      "kind": "observation",
+      "note": "A basin dug into the earth, 40 m long, lies 200 m south of the double-sanctuary Prasat Thom/Prang.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "200 m (219 yd) south of the double-sanctuary Prasat Thom/Prang is a basin dug into the earth with a length of 40 m (44 yd) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Koh Ker",
+        "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "koh-ker-0b6db1bb",
+      "kind": "observation",
+      "note": "The original stairs are in a very bad condition as is the bamboo-ladder which was constructed in the 20th century, so it is forbidden to climb to the top of the pyramid via this route.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Koh Ker",
+      "quote": "The original stairs are in a very bad condition as is the bamboo-ladder which was constructed in the 20th century, so it is forbidden to climb to the top of the pyramid via this route.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Koh Ker",
+        "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "tower"
+      ],
+      "id": "koh-ker-1bb2803e",
+      "kind": "observation",
+      "note": "East to west, the main group has an entrance pavilion, two towers, the red-brick entrance tower Prasat Krahom, and a walled enclosure with two courts: Prasat Thom with a moat in the east, and the seven-tiered Prang pyramid in the west.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "They are standing behind the restaurants and are from east to west: an immense entrance pavilion, two towers, a red brick entrance-tower ( Prasat Krahom ), a surrounding wall with two courts (in the eastern court is the temple-complex Prasat Thom with a moat, in the western court stands the seven",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Koh Ker",
+        "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "koh-ker-34aded43",
+      "kind": "interpretation",
+      "note": "Zenith passage related architectural features also occur in Java, Sri Lanka and nearby Angkor, so Koh Ker's alignments are not an enigma.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "It ends by providing evidence that Koh Ker’s alignments are not an enigma by citing zenith passage related architectural features in Java, Sri Lanka, and the nearby Khmer city of Angkor.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Koh Ker",
+        "title": "It ends by providing evidence that Koh Ker’s alignments are not an enigma by citing zenith passage related architectural features in Java, Sri Lanka, and the nearby Khmer city of A",
+        "url": "https://escholarship.org/content/qt5wg4v5dn/qt5wg4v5dn.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "koh-ker-42c32c15",
+      "kind": "observation",
+      "note": "Prasat Andong Kuk, a so-called hospital chapel, was built under Jayavarman VII, one of more than 100 hospital sanctuaries built under this ruler.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "Under Jayavarman VII , the Prasat Andong Kuk, a so-called hospital-chapel, was built, one of more than 100 of hospital-sanctuaries built under this ruler.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Koh Ker",
+        "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "waterworks",
+        "channel"
+      ],
+      "id": "koh-ker-438643ce",
+      "kind": "observation",
+      "note": "About 40 temples, a unique seven-tiered pyramid and a huge baray (water reservoir) were built at Koh Ker.",
+      "old": -1,
+      "part": "water management",
+      "place": "Koh Ker",
+      "quote": "About 40 temples, the unique seven-tiered pyramid and a huge baray (water-reservoir) were built.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Koh Ker",
+        "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "koh-ker-7145cb82",
+      "kind": "phase",
+      "note": "Numerous water-tanks and canals were built during the 9th and 10th centuries CE to ensure the water supply.",
+      "old": 1200,
+      "part": "water management",
+      "place": "Koh Ker",
+      "quote": "Numerous water-tanks and canals were built during the 9th and the 10th century to ensure the water supply.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Koh Ker",
+        "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+      },
+      "young": 1001
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "koh-ker-8724c856",
+      "kind": "observation",
+      "note": "The Rahal reservoir is oriented North 15° West, unlike the east-west orientation of the huge reservoirs at Angkor.",
+      "old": -1,
+      "part": "water management",
+      "place": "Koh Ker",
+      "quote": "The orientation of the Rahal is not from east to west like the huge water-reservoirs in Angkor; it follows an orientation of North 15° West.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Koh Ker",
+        "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "koh-ker-986144dc",
+      "kind": "observation",
+      "note": "Ground penetrating radar, probing and excavation mapped the topography of a buried laterite pavement that formed the spillway of a large abandoned reservoir at Koh Ker.",
+      "old": -1,
+      "part": "water management, construction sequence and reuse",
+      "place": "Koh Ker",
+      "quote": "Ground penetrating radar, probing, and excavation were used to create a contour map of the topography of a buried laterite pavement forming the spillway of a large abandoned reservoir at the Angkorian‐period city of Koh Ker in Cambodia.",
+      "source": {
+        "class": "curated",
+        "credit": "Ian Moffat, Sarah Klassen, Tiago Attorre, Damian H. Evans et al. · 2019",
+        "title": "Using ground penetrating radar to understand the failure of the Koh Ker Reservoir, Northern Cambodia",
+        "url": "https://doi.org/10.1002/gea.21757"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "koh-ker-9b60831a",
+      "kind": "observation",
+      "note": "More temples were built at Koh Ker even after 944, when the Khmer capital moved back to the plains north of the Tonle Sap lake.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Koh Ker",
+      "quote": "Even after 944, as the capital of the Khmer Empire had changed back to the plains north of the Tonle Sap-lake, more temples were built at the site of Koh Ker.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Koh Ker",
+        "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky",
+        "pyramid"
+      ],
+      "id": "koh-ker-a290073c",
+      "kind": "observation",
+      "note": "A project photo-documented the zenith passage sunrise alignment from the top of the Prang Pyramid.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Koh Ker",
+      "quote": "This report presents the results of a project to photo document the zenith passage sunrise alignment from the top of the Prang Pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Edwin L. Barnhart · 2026",
+        "title": "Zenith Passage Alignments at Koh Ker",
+        "url": "https://doi.org/10.5070/ac3.63828"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "koh-ker-b93e4b16",
+      "kind": "observation",
+      "note": "Along that same 14-degree axis are zenith passage tubes in roofs and linga statues acting as gnomons to capture the exact moment of zenith passage at noon.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Along that same 14-degree axis are zenith passage tubes in roofs and linga statues acting as gnomons to capture the exact moment of zenith passage at noon.",
+      "source": {
+        "class": "curated",
+        "credit": "Edwin L. Barnhart · 2026",
+        "title": "Zenith Passage Alignments at Koh Ker",
+        "url": "https://doi.org/10.5070/ac3.63828"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "koh-ker-ccf1d8ac",
+      "kind": "observation",
+      "note": "The Prang pyramid at the western end of Prasat Thom overlooks the whole alignment, out to a flat horizon where the sun rises on the day of zenith passage.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The Prang Pyramid at Prasat Thom’s western end overlooks the entire alignment to a flat horizon where the zenith passage sun rises.",
+      "source": {
+        "class": "curated",
+        "credit": "Edwin L. Barnhart · 2026",
+        "title": "Zenith Passage Alignments at Koh Ker",
+        "url": "https://doi.org/10.5070/ac3.63828"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "koh-ker-e56128e3",
+      "kind": "observation",
+      "note": "Prasat Kra Chap has a well-preserved entrance gate and the ruins of five towers arranged in a quincunx.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "Sometimes written Prasat Kra Chap, today the site has well preserved entrance gate and the ruins of 5 towers arranged in a quincunx.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Koh Ker",
+        "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "koh-ker-e8d1be83",
+      "kind": "phase",
+      "note": "Numerous water tanks and canals were built in the 9th and 10th centuries to secure the water supply.",
+      "old": 1200,
+      "part": "water management",
+      "place": "Koh Ker",
+      "quote": "Numerous water-tanks and canals were built during the 9th and the 10th century to ensure the water supply.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Koh Ker",
+        "url": "https://en.wikipedia.org/wiki/Koh_Ker"
+      },
+      "young": 1000
+    }
+  ],
+  "site": "Koh Ker"
+}

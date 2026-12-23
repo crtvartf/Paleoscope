@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pedra-furada-1d003688",
+      "kind": "interpretation",
+      "note": "The Pleistocene deposits at Pedra Furada have been interpreted as containing clear evidence of human occupation.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Pedra Furada",
+      "quote": "whose Pleistocene deposits have been interpreted as containing clear evidence of human occupation",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Meltzer, James M. Adovasio, Tom D. Dillehay · 1994",
+        "title": "On a Pleistocene human occupation at Pedra Furada, Brazil",
+        "url": "https://doi.org/10.1017/s0003598x00047414"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "pedra-furada-2691b50b",
+      "kind": "phase",
+      "note": "Guidon established 15 distinct levels in three cultural phases, including Pedra Furada, which holds the oldest remains, and Serra Talhada, from 12,000 to 7,000 BP, with knives, scrapers and flakes, and lithic cores made of quartz.",
+      "old": 12000,
+      "part": "construction sequence and reuse",
+      "place": "Pedra Furada",
+      "quote": "Guidon established 15 distinct levels, classified in three cultural phases, called Pedra Furada , that includes the oldest remains; and Serra Talhada , from 12,000 to 7,000 BP, with tools such as knives , scrapers , flakes used \"as is\" or with some retouch and lithic cores , all made of quartz or",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pedra Furada",
+        "url": "https://en.wikipedia.org/wiki/Pedra_Furada"
+      },
+      "young": 7000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "pedra-furada-38130328",
+      "kind": "observation",
+      "note": "Pedra Furada is a large and remarkable rock-shelter in the thorn forest of northeastern Brazil.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Pedra Furada",
+      "quote": "Pedra Furada, in the thorn forest of northeastern Brazil, a large and remarkable rock-shelter",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Meltzer, James M. Adovasio, Tom D. Dillehay · 1994",
+        "title": "On a Pleistocene human occupation at Pedra Furada, Brazil",
+        "url": "https://doi.org/10.1017/s0003598x00047414"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "pedra-furada-bfacc5ea",
+      "kind": "phase",
+      "note": "The VPF site correlates with the youngest Pleistocene layer of BPF, Pedra Furada 3, dated 26 to 18 cal ky BP.",
+      "old": 26000,
+      "part": "host rock and sediment",
+      "place": "Pedra Furada",
+      "quote": "VPF correlates with the youngest Pleistocene layer of BPF, Pedra Furada 3 (26–18 cal ky BP)",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pedra Furada",
+        "title": "Old and new on the same site: Putting Vale da Pedra Furada into a wider context. A comment to Lahaye et al. 2015 - ScienceDirect",
+        "url": "https://www.sciencedirect.com/science/article/pii/S187110141530042X"
+      },
+      "young": 18000
+    }
+  ],
+  "site": "Pedra Furada"
+}

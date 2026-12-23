@@ -1,0 +1,81 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "stanton-drew-stone-circles-456092aa",
+      "kind": "observation",
+      "note": "Geophysical survey by English Heritage in the late 1990s showed that the visible stonework is only a fraction of what once existed here.",
+      "old": -1,
+      "part": "general",
+      "place": "Stanton Drew stone circles",
+      "quote": "Geophysical survey work carried out by English Heritage in the late 1990s revealed that the visible stonework represents only a fraction of what once existed here.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Stanton Drew stone circles",
+        "title": "Stanton Drew Stone Circles, Chew Valley",
+        "url": "https://museumsuk.com/museums/chew-valley/stanton-drew-chew-valley.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stanton-drew-stone-circles-5db023ba",
+      "kind": "observation",
+      "note": "Magnetometer, resistance pseudosection and photographic surveys showed a new henge entrance and further detail of post holes.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "This involved high data density magnetometer, resistance pseudosection profiles and photographic surveys showed a new henge entrance and further detail of post holes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stanton Drew stone circles",
+        "url": "https://en.wikipedia.org/wiki/Stanton_Drew_stone_circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stanton-drew-stone-circles-5fbd6b67",
+      "kind": "observation",
+      "note": "A 40 m wide entrance was visible on the north-east side.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A 40 metres (130 ft) wide entrance was visible on the north east side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stanton Drew stone circles",
+        "url": "https://en.wikipedia.org/wiki/Stanton_Drew_stone_circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "stanton-drew-stone-circles-8f52e8bc",
+      "kind": "observation",
+      "note": "The flints were given to Taunton Museum in 1920-21, but only a single petit-tranchet derivative arrowhead seems to survive.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Stanton Drew stone circles",
+      "quote": "The flints were given to Taunton Museum in 1920-21, but only a single petit-tranchet derivative arrowhead seems to survive from the collection.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Stanton Drew stone circles",
+        "title": "Stanton Drew stone circles in Pensford",
+        "url": "https://en.advisor.travel/poi/Stanton-Drew-stone-circles-13378"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Stanton Drew stone circles"
+}

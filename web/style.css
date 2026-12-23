@@ -98,6 +98,7 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 .phase p,.editor p{font-size:13px;margin:9px 0}
 .phase a,.editor label{font-size:12px}
 .editor summary,.editor button{color:var(--hot)}
+#chronology .showMore{color:var(--hot);font-size:12px;padding:10px 0;border-top:1px solid var(--line);width:100%;text-align:left}
 .editor label{display:block;margin-top:12px;color:#cdcfd3;flex:1}
 .editor input,.editor textarea,.editor select{width:100%;margin-top:5px;font:14px Space}
 .editor textarea{min-height:84px;resize:vertical}
@@ -235,28 +236,23 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 #options summary{display:list-item;cursor:pointer;font-size:13px;font-weight:500;padding:6px 0}
 #time{gap:14px}
 @media(min-width:951px){
- main:has(#credits[hidden]) #time:has(#eventCard:not([hidden])) ~ #position{bottom:4px}
  main:has(#credits:not([hidden])) #time{bottom:37px}
- #time::before,#time::after{
-  content:"";position:absolute;inset:0 auto 0 0;width:125px;pointer-events:none;
-  border-radius:inherit;
-  background:repeating-radial-gradient(ellipse 75px 36px at -8px -12px,transparent 0 12px,#e6c18d40 13px,transparent 14px 18px);
-  mask-image:linear-gradient(to bottom,#000,transparent 35%,transparent 65%,#000)
- }
- #time::after{left:auto;right:0;transform:scaleX(-1)}
 }
-#time #timelineTools{display:grid;min-width:122px;font-size:12px}
+#time #timelineTools{display:grid;min-width:122px;font-size:12px;order:-1}
 #timelineTools label{display:flex;align-items:center;gap:5px}
 #timelineTools input{margin:0;accent-color:var(--hot)}
 #timelineTools .iceKey{color:#bce6fb}
 #glaciers:checked{accent-color:#bce6fb}
-#time #eventCard{position:absolute;bottom:calc(100% + 9px);right:0;width:min(310px,100%);max-height:55dvh;overflow:auto;padding:14px;display:grid;font-size:12px;line-height:1.55;z-index:2}
+#time #eventCard{position:absolute;bottom:calc(100% + 9px);left:0;width:min(310px,100%);max-height:55dvh;overflow:auto;padding:14px;display:grid;font-size:12px;line-height:1.55;z-index:2}
 @media(min-width:1151px){
- #time #eventCard{bottom:-1px;left:calc(100% + 10px);right:auto;width:clamp(220px,calc(21vw - 27px),310px)}
+ #time #eventCard{bottom:-1px;right:calc(100% + 10px);left:auto;width:clamp(220px,calc(21vw - 27px),310px)}
 }
 @media(min-width:951px) and (max-width:2160px){
- main:has(#detail:not([hidden]),#results:not([hidden])) #time #eventCard{bottom:-1px;left:calc(100% + 12px);right:auto;width:310px;max-height:230px}
- main:has(#time:not([hidden]) #eventCard:not([hidden])):not(:has(#historyDock:not([hidden]))) :is(#detail,#results){max-height:calc(100% - 298px)}
+ main:has(#detail:not([hidden]),#results:not([hidden])) #time #eventCard{bottom:-1px;right:calc(100% + 12px);left:auto;width:310px;max-height:230px}
+}
+/* The panel pushes the dock right; below this width the card no longer fits beside it. */
+@media(min-width:951px) and (max-width:1455px){
+ main:has(#detail:not([hidden]),#results:not([hidden])) #time #eventCard{bottom:calc(100% + 9px);right:auto;left:0}
 }
 #eventCard .close{position:absolute;right:9px;top:9px}
 #eventCard h2{color:#ffd295;font-size:22px;margin:0 20px 0 0}
@@ -311,7 +307,7 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 .siteGlyphs button{position:relative;width:35px;height:35px;cursor:help}
 .siteGlyphs svg{width:21px;height:21px}
 .siteGlyphs [role=tooltip]{position:fixed;inset:auto;margin:0;border:0;padding:5px 8px;white-space:nowrap;background:#181411;color:#fff4db;font-size:12px;border-radius:5px;pointer-events:none}
-#openLibrary,#explorePlaces{width:100%;margin:12px 0 5px;padding:11px 12px;color:#ffe1b3;border:1px solid #e8bc804d;border-radius:7px;background:#d9a25f14}
+#openLibrary,#explorePlaces{width:100%;margin:12px 0 5px;padding:11px 12px;font-size:14px;color:#ffe1b3;border:1px solid #e8bc804d;border-radius:7px;background:#d9a25f14}
 #openLibrary svg:last-child,#explorePlaces svg:last-child{margin-left:auto;transform:rotate(-90deg)}
 #openLibrary:hover,#explorePlaces:hover{background:#d9a25f26}
 #library{width:min(720px,94vw);height:min(680px,90dvh);padding:22px;overflow:auto}
@@ -366,16 +362,22 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 #eventViews button{flex:auto;font-size:11px;padding:5px 2px;color:var(--dim);border-radius:5px;background:#1f1b18}
 #eventViews [aria-pressed=true]{color:var(--hot);background:#335051}
 #eventSummary:not([hidden]) + #eventData{margin-top:6px;color:var(--dim)}
-#eventBody{min-height:0;overflow:auto;scrollbar-width:thin}
+#eventBody{min-height:0;overflow:auto;scrollbar-width:thin;align-self:stretch}
 #eventData{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
 #eventData button{color:var(--gold);text-align:left;justify-content:start;flex:1 0 75%;line-height:1.55}
 #eventData a{font-size:11px}
-#eventData p{width:100%}
+#eventData p,#eventData h3{width:100%}
+#eventData h3{margin:6px 0 0;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+#eventData .claim{width:100%}
+#eventData .claim b{color:var(--hot);font-weight:600;margin-right:2px}
+#eventData .claim b::after{content:' ·'}
+#eventData .claim blockquote{margin:6px 0 4px;padding-left:10px;border-left:2px solid var(--hot);color:var(--dim)}
+#eventData .claim small{display:block;color:var(--dim);font:12px Space;letter-spacing:0;text-transform:none}
 
 #backup,#feedback,#share{color:var(--hot);flex:none;padding:3px}
 :is(#sharing,#workspace,#issues) h2{margin:0;color:#ffe1ac;font:25px Lithic,serif}
 :is(#sharing,#workspace,#issues) p{font-size:13px;color:var(--dim);line-height:1.55}
-:is(#sharing,#workspace,#issues) div{display:flex;gap:8px}
+:is(#sharing,#workspace,#issues) div{display:flex;flex-wrap:wrap;gap:8px}
 :is(#sharing,#workspace,#issues) hr{margin:22px 0;border:none;border-top:1px solid var(--line)}
 :is(#sharing,#workspace,#issues) input{width:100%;min-width:0;background:var(--inset);padding:10px;border:1px solid var(--line);border-radius:6px}
 :is(#sharing,#workspace,#issues) div button{white-space:nowrap;flex:auto;background:#37595b;padding:10px;border-radius:6px;font-size:13px}

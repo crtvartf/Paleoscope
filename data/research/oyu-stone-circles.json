@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "oyu-stone-circles-0c7a66ab",
+      "kind": "observation",
+      "note": "The stones would have been carried from rivers up to 4 km away using only simple implements.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "They would have been transported from rivers up to 4 kilometers away using only simple implements.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Oyu Stone Circles",
+        "url": "https://www.mlit.go.jp/tagengo-db/common/001564043.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "oyu-stone-circles-4231b4b8",
+      "kind": "observation",
+      "note": "The Nonakado Stone Circle is 44 m in diameter and comprises about 2,000 stones in more than 60 arrangements.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "Approximately 2000 stones and more than 60 arrangements comprise the Nonakado Stone Circle, which measures 44 meters in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Oyu Stone Circles",
+        "url": "https://www.mlit.go.jp/tagengo-db/common/001564043.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "oyu-stone-circles-7fc423d7",
+      "kind": "observation",
+      "note": "Archaeologists estimate that building the stone circles took more than 200 years.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "Archaeologists estimate construction of the stone circles took more than 200 years.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Oyu Stone Circles",
+        "url": "https://www.mlit.go.jp/tagengo-db/common/001564043.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "oyu-stone-circles-d859c6e2",
+      "kind": "observation",
+      "note": "Construction used about 6,500 stones, and more than 100 arrangements have been identified.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "Approximately 6500 stones were used in its construction, and more than 100 arrangements have been identified.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Oyu Stone Circles",
+        "url": "https://www.mlit.go.jp/tagengo-db/common/001564043.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "oyu-stone-circles-ebec9f5f",
+      "kind": "observation",
+      "note": "The Manza Stone Circle, the larger of the two circles, is 52 m in diameter.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "At 52 meters in diameter, the Manza Stone Circle is the larger of the circles.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Oyu Stone Circles",
+        "url": "https://www.mlit.go.jp/tagengo-db/common/001564043.pdf"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ōyu Stone Circles"
+}

@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "phum-snay-386543dc",
+      "kind": "observation",
+      "note": "The Phum Snay Iron Age site has been in danger since 2000 because it was looted and its artefacts sold.",
+      "old": -1,
+      "part": "general",
+      "place": "Phum Snay",
+      "quote": "which is in danger since 2000 because it was looted the site and sold out its artifacts",
+      "source": {
+        "class": "curated",
+        "credit": "Sophy Song · 2013",
+        "title": "A study of glass beads from Phum Snay Iron Age archaeological site and settlement, Cambodia. Data from excavation in 2001 and 2003",
+        "url": "https://doi.org/10.15160/1824-2707/411"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "phum-snay-5d130d07",
+      "kind": "observation",
+      "note": "The skeletal sample lacks many subadults and older adults and is skewed 2:1 toward females, probably because of poor preservation and sample size rather than any real bias in cemetery organization.",
+      "old": -1,
+      "part": "general",
+      "place": "Phum Snay",
+      "quote": "Demographically, the skeletal sample lacks many subadults and older adults and is skewed 2 : 1 toward females, but this is probably a result of poor preservation and sample size rather than any true bias in cemetery organization.",
+      "source": {
+        "class": "curated",
+        "credit": "Kate Domett, Dougald J. W. O’Reilly · 2009",
+        "title": "Health in Pre-Angkorian Cambodia: A Bioarchaeological Analysis of the Skeletal Remains from Phum Snay",
+        "url": "https://doi.org/10.1353/asi.0.0016"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "phum-snay-7896d43b",
+      "kind": "interpretation",
+      "note": "Injuries among the individuals at the site were probably far more common than the remains show, since most assaults would have caused soft-tissue injuries that do not survive.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Phum Snay",
+      "quote": "Estimations suggest that injuries acquired by the individuals at the site were much higher than the remains can represent because a majority of assaults probably caused soft-tissue injuries, which would not be preserved in the archaeological record.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Phum Snay",
+        "url": "https://en.wikipedia.org/wiki/Phum_Snay"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "phum-snay-99a96574",
+      "kind": "observation",
+      "note": "The dates were not obtained from stratigraphy because many artifacts and burials had been disturbed by looting.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Phum Snay",
+      "quote": "These dates were not obtained from stratigraphy as many of the artifacts and burials were disturbed by looting .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Phum Snay",
+        "url": "https://en.wikipedia.org/wiki/Phum_Snay"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "phum-snay-c0fc0b61",
+      "kind": "interpretation",
+      "note": "Cranial and dental measurements and dental nonmetric traits show affinities intermediate between early Holocene Hoabinhian groups, akin to Australo-Melanesians, and present-day mainland Southeast Asians.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Shafts",
+      "quote": "Multivariate comparisons using cranial and dental metrics, as well as dental nonmetric traits, demonstrate that the characteristic affinities intermediate between the early Holocene Hoabinhian groups akin to Australo-Melanesians and the present-day people in the mainland Southeast Asia.",
+      "source": {
+        "class": "curated",
+        "credit": "Hirofumi Matsumura, Kate Domett, Dougald J. W. O’Reilly · 2010",
+        "title": "On the origin of pre-Angkorian peoples: perspectives from cranial and dental affinity of the human remains from Iron Age Phum Snay, Cambodia",
+        "url": "https://doi.org/10.1537/ase.100511"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Phum Snay"
+}
