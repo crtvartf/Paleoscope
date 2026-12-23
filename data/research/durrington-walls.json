@@ -1,0 +1,179 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "durrington-walls-01247364",
+      "kind": "observation",
+      "note": "Fieldwork shows that some of the large Late Neolithic features near Durrington Walls were massive circular pits at least 20 m across at the surface and at least 5 m deep.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Durrington Walls",
+      "quote": "The results of fieldwork demonstrate that some of these features, at least, were massive, circular pits with a surface diameter of 20m or more and a depth of at least 5m.",
+      "source": {
+        "class": "curated",
+        "credit": "Vincent L. Gaffney, Eamonn Baldwin, Martin R. Bates, Richard Bates et al. · 2020",
+        "title": "A Massive, Late Neolithic Pit Structure associated with Durrington Walls Henge",
+        "url": "https://doi.org/10.11141/ia.55.4"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "durrington-walls-1672fed9",
+      "kind": "interpretation",
+      "note": "The density of some houses suggests many more house floors lie under the field east of the henge, along the River Avon.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Durrington Walls",
+      "quote": "The density of some of the houses suggests that there are many more house floors under the field east of the henge, along the banks of the River Avon.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Durrington Walls",
+        "url": "https://en.wikipedia.org/wiki/Durrington_Walls"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "durrington-walls-176f1c7d",
+      "kind": "interpretation",
+      "note": "Some house floors lie underneath the henge bank, suggesting that settlement came first.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Durrington Walls",
+      "quote": "Some of these floors were located underneath the henge bank, suggesting that settlement came first.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Durrington Walls",
+        "url": "https://en.wikipedia.org/wiki/Durrington_Walls"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "durrington-walls-4cffc275",
+      "kind": "observation",
+      "note": "A large drainage ditch was dug above the north-eastern entrance, possibly to complement the field system.",
+      "old": -1,
+      "part": "water management, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A large drainage ditch was also dug above the north eastern entrance, possibly to complement the field system.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Durrington Walls",
+        "url": "https://en.wikipedia.org/wiki/Durrington_Walls"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "durrington-walls-52ac4613",
+      "kind": "observation",
+      "note": "The most artefact-rich part of the site lies just outside the eastern entrance of the henge, where five houses were found flanking the Durrington Avenue.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The most artefact-rich part of the site lies just outside the eastern entrance to the henge where a series of five houses was discovered flanking the Durrington Avenue.",
+      "source": {
+        "class": "curated",
+        "credit": "Ben Chan · 2009",
+        "title": "Life Amongst the Rubbish: Middening and Conspicuous Consumption at Durrington Walls",
+        "url": "https://doi.org/10.11141/ia.26.2"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "durrington-walls-940432f8",
+      "kind": "observation",
+      "note": "Two entrances cut through the bank and ditch, at the north-western and south-eastern ends.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Durrington Walls",
+      "quote": "There were two entrances through the bank and ditch – at the north western and south eastern ends.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Durrington Walls",
+        "url": "https://en.wikipedia.org/wiki/Durrington_Walls"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "durrington-walls-bd3d3098",
+      "kind": "observation",
+      "note": "Strontium and oxygen isotope analysis of livestock tooth enamel traces where the animals found at the Late Neolithic site of Durrington Walls came from.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Durrington Walls",
+      "quote": "The geographic origins of livestock found at the Late Neolithic site of Durrington Walls (Wiltshire, UK) is explored using strontium ( 87 Sr/ 86 Sr) and oxygen (δ 18 O carbVSMOW ) isotope analysis of tooth enamel as an archive of lifetime movement.",
+      "source": {
+        "class": "curated",
+        "credit": "Jane Alison Evans, Mike Parker Pearson, Richard Madgwick, Hilary J. Sloane et al. · 2019",
+        "title": "Strontium and oxygen isotope evidence for the origin and movement of cattle at Late Neolithic Durrington Walls, UK",
+        "url": "https://doi.org/10.1007/s12520-019-00849-w"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "durrington-walls-c59e8060",
+      "kind": "interpretation",
+      "note": "Two groups of pits, including at least seven that look entirely natural, were interpreted as part of a circuit of large \"shafts\" 1.9 km across.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Durrington Walls",
+      "quote": "Two groups of pits, including at least seven that appear entirely natural, were interpreted as belonging to a 1.2-mile (1.9 km) -diameter circle or circuit of large \"shafts\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Durrington Walls",
+        "url": "https://en.wikipedia.org/wiki/Durrington_Walls"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "durrington-walls-da2e10e7",
+      "kind": "observation",
+      "note": "Excavations revealed seven Neolithic house floors on the eastern side of the henge bank.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Durrington Walls",
+      "quote": "Excavations have revealed seven Neolithic house floors on the eastern side of the bank.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Durrington Walls",
+        "url": "https://en.wikipedia.org/wiki/Durrington_Walls"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Durrington Walls"
+}

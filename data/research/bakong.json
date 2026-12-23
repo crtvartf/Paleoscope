@@ -1,0 +1,153 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bakong-1dea9b04",
+      "kind": "interpretation",
+      "note": "The close similarity of Bakong and Borobudur in Java, including gateways and stairs to the upper terraces, strongly suggests that Borobudur served as the prototype of Bakong.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bakong",
+      "quote": "The striking similarity of the Bakong and Borobudur temple in Java , including architectural details such as the gateways and stairs to the upper terraces, strongly suggests that Borobudur served as the prototype of Bakong.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bakong",
+        "url": "https://en.wikipedia.org/wiki/Bakong"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bakong-556097cf",
+      "kind": "observation",
+      "note": "The inner moat enclosed a space of 400 by 300 metres.",
+      "old": -1,
+      "part": "general",
+      "place": "Bakong",
+      "quote": "The inner moat, enclosing a space of 400 by 300 metres",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bakong",
+        "url": "https://en.wikipedia.org/wiki/Bakong"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bakong-6ef568f6",
+      "kind": "observation",
+      "note": "The APSARA National Authority conducted an archaeological excavation to study the structure of Bakong Temple's west causeway prior to restoration.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "APSARA National Authority Conducts Archaeological Excavation to Study Structure of Bakong Temple’s West Causeway Prior to Restoration",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Bakong",
+        "title": "News & Events – Ministry of Culture and Fine Arts",
+        "url": "https://mcfa.gov.kh/news-and-events?query-10-page=18&cst="
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "bakong-8bb7f0a9",
+      "kind": "interpretation",
+      "note": "The five terraces of Bakong embodied a cosmic hierarchy, from the human world at the lowest level up to the divine summit, where the sanctum enshrined a lingam of Shiva.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bakong",
+      "quote": "The five terraces of Bakong embodied a cosmic hierarchy: the lower levels representing the human world, ascending through successive realms to the divine summit, where the sanctum enshrined a lingam of Hindu god Shiva .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bakong",
+        "url": "https://en.wikipedia.org/wiki/Bakong"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "bakong-96e80ad8",
+      "kind": "observation",
+      "note": "The entrance causeway is flanked by two free-standing Naga sculptures whose tails bear the marks of Garuda claws.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The entrance causeway of the temple is flanked by two stand-alone Naga sculptures where the tails bear the marks of Garuda claws.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Bakong",
+        "title": "Bakong - APSARA National Authority",
+        "url": "https://apsaraauthority.gov.kh/2021/08/03/bakong"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bakong-a7887341",
+      "kind": "observation",
+      "note": "The site measures about 900 by 700 metres and has three concentric enclosures separated by two moats and aligned east-west.",
+      "old": -1,
+      "part": "general",
+      "place": "Bakong",
+      "quote": "The site measures approximately 900 by 700 metres and consists of three concentric enclosures separated by two moats and aligned along an east–west axis.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bakong",
+        "url": "https://en.wikipedia.org/wiki/Bakong"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bakong-cad746d8",
+      "kind": "observation",
+      "note": "Architectural details such as the corbelled arched gateways and stair arrangements closely parallel features of Borobudur in Central Java, built under the Sailendra dynasty.",
+      "old": -1,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Bakong",
+      "quote": "Architectural details such as the corbelled arched gateways and stair arrangements closely parallel features of Borobudur in Central Java, built under the Sailendra dynasty.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bakong",
+        "url": "https://en.wikipedia.org/wiki/Bakong"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bakong-e1f7de45",
+      "kind": "observation",
+      "note": "A causeway flanked by seven-headed naga balustrades, the earliest of its kind in Khmer architecture, crosses the moats, symbolising passage into the divine realm.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A causeway flanked by seven-headed naga balustrades, the earliest of its kind in Khmer architecture, crosses the moats, symbolising passage into the divine realm.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bakong",
+        "url": "https://en.wikipedia.org/wiki/Bakong"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Bakong"
+}

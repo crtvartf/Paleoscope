@@ -1,0 +1,133 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "kaman-kalehoyuk-0e6e4457",
+      "kind": "interpretation",
+      "note": "Researchers are building a new Iron Age chronology at Kaman-Kalehoyuk, independent of the dating at Gordion, by combining stratigraphic analysis with AMS 14C dating.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Kaman-Kalehöyük",
+      "quote": "To cast new light on this problem, we are attempting to construct a new Iron Age Chronology, that is independent from the dating at Gordion, at Kaman-Kalehöyük by combination of stratigraphic analysis and the AMS (Accelerator Mass Spectrometry) 14 C dating method.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Kaman-Kalehöyük",
+        "title": "(PDF) THE IRON AGE CHRONOLOGY IN ANATOLIA RECONSIDERED: THE RESULTS OF THE EXCAVATIONS AT KAMAN-KALEHÖYÜK, Proceedings of the 6th International Congress on the Archaeology of the Ancient Near East | Academia",
+        "url": "https://www.academia.edu/23552286/THE_IRON_AGE_CHRONOLOGY_IN_ANATOLIA_RECONSIDERED_THE_RESULTS_OF_THE_EXCAVATIONS_AT_KAMAN_KALEHÖYÜK_Proceedings_of_the_6th_International_Congress_on_the_Archaeology_of_the_Ancient_Near_East"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kaman-kalehoyuk-36a053e1",
+      "kind": "interpretation",
+      "note": "Excavation of an Ottoman tandir (ventilated earth-oven) revealed a concentration of charred henbane seeds, suggesting the hearth was used for medicinal fumigation.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kaman-Kalehöyük",
+      "quote": "Excavations of an Ottoman tandır or ventilated earth-oven have revealed a concentration of charred henbane seeds that suggest the hearth had been used for medicinal fumigation.",
+      "source": {
+        "class": "curated",
+        "credit": "Rhona S. H. Fenwick, Sachihiro Omura · 2015",
+        "title": "Smoke in the eyes? Archaeological evidence for medicinal henbane fumigation at Ottoman Kaman-Kalehöyük, Kırşehir Province, Turkey",
+        "url": "https://doi.org/10.15184/aqy.2015.56"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kaman-kalehoyuk-435a957f",
+      "kind": "interpretation",
+      "note": "Excavation of an Ottoman tandır, a ventilated earth oven, found a concentration of charred henbane seeds that suggests the hearth was used for medicinal fumigation.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kaman-Kalehöyük",
+      "quote": "Excavations of an Ottoman tandır or ventilated earth-oven have revealed a concentration of charred henbane seeds that suggest the hearth had been used for medicinal fumigation.",
+      "source": {
+        "class": "curated",
+        "credit": "Rhona S. H. Fenwick, Sachihiro Omura · 2015",
+        "title": "Smoke in the eyes? Archaeological evidence for medicinal henbane fumigation at Ottoman Kaman-Kalehöyük, Kırşehir Province, Turkey",
+        "url": "https://doi.org/10.15184/aqy.2015.56"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kaman-kalehoyuk-5797cd5c",
+      "kind": "observation",
+      "note": "A group of iron artefacts was excavated from stratigraphic layers at Kaman-Kalehöyük in Central Anatolia that were dated to the Middle and Early Bronze Ages.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Kaman-Kalehöyük",
+      "quote": "A group of iron artefacts were excavated from the stratigraphic layers at Kaman-Kalehöyük in Central Anatolia, which were dated to the Middle and Early Bronze Ages.",
+      "source": {
+        "class": "curated",
+        "credit": "N. Kucukarslan, Tsutomu Ota, Katsura Kobayashi, E. Nakamura et al. · 2023",
+        "title": "Early Efforts to Smelt Iron in Central Anatolia: Analysis of Iron Artefacts from the Bronze Age in Kaman-Kalehöyük",
+        "url": "https://doi.org/10.1007/s13632-023-00935-5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kaman-kalehoyuk-6aade25e",
+      "kind": "observation",
+      "note": "Excavation of Stratum IId, from the early part of the \"Dark Age\" period, revealed a series of occupied levels and material culture.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kaman-Kalehöyük",
+      "quote": "excavation of Kaman-Kalehöyük Stratum IId, belonging to the early part of that \"Dark Age \" period, has revealed a series of occupied levels and material culture",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Kaman-Kalehöyük",
+        "title": "Excavation and General Survey > Kaman-Kalehöyük",
+        "url": "https://old.jiaa-kaman.org/en/excavation_kalehoyuk.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kaman-kalehoyuk-c4fc9232",
+      "kind": "observation",
+      "note": "The LIA 2 phase at Kaman-Kalehoyuk is represented by monumental buildings.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Kaman-Kalehöyük",
+      "quote": "Another aim of the thesis to propose a possible date for the LIA 2 phase which is represented by monumental buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Zeynep Akkuzu · 2018",
+        "title": "The Late Iron Age pottery from Kaman - Kalehöyük",
+        "url": "https://openalex.org/W2968260877"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kaman-kalehoyuk-de5d5422",
+      "kind": "observation",
+      "note": "Artifacts excavated at Kaman-Kalehoyuk are housed and exhibited at the Kaman-Kalehoyuk Archaeological Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Kaman-Kalehöyük",
+      "quote": "All the artifacts excavated from these sites are housed and/or exhibited at the Kaman-Kalehöyük Archaeological Museum.",
+      "source": {
+        "class": "curated",
+        "credit": "Gonca Dardeniz Arıkan · 2014",
+        "title": "The preliminary archaeological and scientific evidence for glass making at Tell Atchana/Alalakh, Hatay (Turkey)",
+        "url": "https://avesis.istanbul.edu.tr/publication/details/b12a87c7-8ff8-4f51-8567-25ca8f2f479f/oai"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Kaman-Kalehöyük"
+}

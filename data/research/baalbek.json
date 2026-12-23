@@ -1,0 +1,2054 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-004826b0",
+      "kind": "interpretation",
+      "note": "Temple of Jupiter constructed during the mid-1st century and probably completed around AD 60.",
+      "old": -1,
+      "part": "Temple of Jupiter construction",
+      "place": "Temple of Jupiter",
+      "quote": "it was constructed during the mid- 1st century and probably completed around AD 60",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "baalbek-059fa56e",
+      "kind": "interpretation",
+      "note": "A flood on 10 May 1318 breached walls 4 m thick with holes 30 m wide and ruined four aqueducts along with the mosque and other buildings.",
+      "old": -1,
+      "part": "Flood damage to walls and aqueducts",
+      "place": "",
+      "quote": "The revived settlement was again destroyed by a flood on 10 May 1318, when water from the east and northeast made holes 30 m (98 ft) wide in walls 4 m (13 ft) thick.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-0bb692ce",
+      "kind": "observation",
+      "note": "From around 1300 the fortifications received only repairs, such as Sultan Barkuk's restoration of the moat before Timur's arrival.",
+      "old": -1,
+      "part": "Moat restoration",
+      "place": "Fortifications of Heliopolis",
+      "quote": "From around 1300, no alterations were made to the fortifications apart from repairs such as Sultan Barkuk 's restoration of the moat in preparation for Timur's arrival.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-0be9100a",
+      "kind": "interpretation",
+      "note": "The author states that the why of such precision is often reduced to generalized ritual or status explanations.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The “why” is often relegated to generalized notions of ritual or status, which do not fully account for the specific engineering constraints that dictated form",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-0cde8983",
+      "kind": "observation",
+      "note": "The Hellenistic archaeological record from the Bekaa is sketchy, but historical sources describe Seleucid and Ptolemaic competition for the region before the rise of the Ituraeans.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Baalbek",
+      "quote": "The archaeological record from the Bekaa in the Hellenistic period is sketchy, but historical sources describe Seleucid and Ptolemaic competition for the region before the rise of the Ituraeans.",
+      "source": {
+        "class": "curated",
+        "credit": "Simone Eid Paturel · 2025",
+        "title": "Hellenistic and Roman Baalbek and the Bekaa",
+        "url": "https://doi.org/10.1093/oxfordhb/9780190858155.013.89"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-0dc86f67",
+      "kind": "interpretation",
+      "note": "The framework is anchored in cognitive archaeology and the chaîne opératoire tradition.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "we anchor it in existing theory and then extend it. Two fields are especially relevant: Cognitive Archaeology and the Chaîne opératoire tradition",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-10d97269",
+      "kind": "observation",
+      "note": "UNESCO inscribed Baalbek as a World Heritage Site in 1984, calling its colossal structures among the finest examples of Imperial Roman architecture at its apogee.",
+      "old": -1,
+      "part": "World Heritage inscription",
+      "place": "",
+      "quote": "\"Baalbek, with its colossal structures, is one of the finest examples of Imperial Roman architecture at its apogee\", UNESCO reported in making Baalbek a World Heritage Site in 1984.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "baalbek-10ff3746",
+      "kind": "interpretation",
+      "note": "The Persian-period sherd is the only pre-Roman find reported from the sealed deposit, and it carries cuneiform letters.",
+      "old": -1,
+      "part": "Cuneiform sherd from below the Great Court",
+      "place": "Tell Baalbek",
+      "quote": "a fragment of Persian pottery dated to the 6th–4th centuries BC. The sherd featured cuneiform letters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-11f8aecd",
+      "kind": "interpretation",
+      "note": "A hexagonal forecourt behind the Propylaeum was reportedly added in the mid-3rd century by Philip the Arab; traces of two encircling column series remain and its function is uncertain.",
+      "old": -1,
+      "part": "Hexagonal forecourt with traces of two column series",
+      "place": "Hexagonal forecourt",
+      "quote": "a hexagonal forecourt reached through a threefold entrance which was reportedly added in the mid-3rd century by the emperor Philip the Arab . The hexagonal forecourt is considered to be a unique feature",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-145bdf9b",
+      "kind": "observation",
+      "note": "Constantine demolished the goddess's temple and raised a basilica in its place.",
+      "old": -1,
+      "part": "basilica over goddess temple",
+      "place": "",
+      "quote": "Constantine , though not yet a Christian, demolished the goddess' temple, raised a basilica in its place",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-14908cf0",
+      "kind": "observation",
+      "note": "Around the year 400, Rabbula, the future bishop of Edessa, tried to have himself martyred by disrupting the pagans of Baalbek but was only thrown down the temple stairs with his companion.",
+      "old": 1600,
+      "part": "tunnels and passages",
+      "place": "Baalbek",
+      "quote": "Around the year 400, Rabbula , the future bishop of Edessa , attempted to have himself martyred by disrupting the pagans of Baalbek but was only thrown down the temple stairs along with his companion.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": 1600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "baalbek-162e3e39",
+      "kind": "interpretation",
+      "note": "Jean-Pierre Adam's 1977 study suggested most of the large blocks could have been moved on rollers with capstans and pulley blocks, theorising 512 workers for a 557-tonne block.",
+      "old": -1,
+      "part": "Proposed roller and capstan method for moving large blocks",
+      "place": "Temple of Jupiter",
+      "quote": "In 1977, Jean-Pierre Adam made a brief study suggesting most of the large blocks could have been moved on rollers with machines using capstans and pulley blocks, a process which he theorised could use 512 workers to move a 557 tonnes (614 tons) block.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "baalbek-18b9f147",
+      "kind": "interpretation",
+      "note": "The Hamzeh Model attributes the movement of Baalbek's Trilithons to acoustic resonance rather than mechanical force.",
+      "old": -1,
+      "part": "Trilithon displacement",
+      "place": "Baalbek",
+      "quote": "Validate the movement of \"Trilithons\" using sound resonance rather than mechanical force",
+      "source": {
+        "class": "curated",
+        "credit": "SEYED RASOUL JALALI · 2026",
+        "title": "The Earth Source Code: Deciphering Atlantis and the Egyptian Pyramids, from Stonehenge to Newgrange, within the Twelve-Node Power Network",
+        "url": "https://doi.org/10.5281/zenodo.18509591"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-19310ab5",
+      "kind": "interpretation",
+      "note": "The stated validation ground for the framework is Puma Punku, not Baalbek.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The case study of Puma Punku serves as the primary validation ground for this framework",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-19dab7c7",
+      "kind": "interpretation",
+      "note": "The jointed columns were once banded with iron; many were gouged open or toppled by the emirs of Damascus to get at the metal.",
+      "old": -1,
+      "part": "Iron bands gouged from jointed columns",
+      "place": "Tell Baalbek",
+      "quote": "the jointed columns were once banded together with iron; many were gouged open or toppled by the emirs of Damascus to get at the metal",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-1c14df3e",
+      "kind": "interpretation",
+      "note": "The paper frames Baalbek as one of the major sites where material analysis explains shaping and moving but not the design intent.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Across major archaeological sites—Puma Punku, Göbekli Tepe, Baalbek, the Egyptian Old Kingdom",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "baalbek-1ef73190",
+      "kind": "interpretation",
+      "note": "The deep trench at the Temple of Jupiter's edge pushed back the date of Tell Baalbek's settlement to the PPNB Neolithic.",
+      "old": -1,
+      "part": "PPNB Neolithic settlement",
+      "place": "Tell Baalbek",
+      "quote": "discovered the deep trench at its edge, whose study pushed back the date of Tell Baalbek's settlement to the PPNB Neolithic",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-1f42b68c",
+      "kind": "interpretation",
+      "note": "Baalbek is grouped with Puma Punku, Göbekli Tepe and the Egyptian Old Kingdom as a site of extreme precision and modular discipline.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "current frameworks fail to reconstruct why these structures were produced with such extreme precision, interchangeable modularity, and rigid pattern discipline",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-20860b18",
+      "kind": "interpretation",
+      "note": "The paper calls for explanations that are comparably specific, mechanically plausible and empirically constrained.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "comparably specific, mechanically plausible, and empirically constrained",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "baalbek-23818047",
+      "kind": "observation",
+      "note": "The site was well watered by a stream from the Rās al-ʿAyn spring southwest of the citadel and by spring meltwater rills.",
+      "old": -1,
+      "part": "Rās al-ʿAyn stream",
+      "place": "Tell Baalbek",
+      "quote": "It was well-watered both from a stream running from the Rās al-ʿAyn spring southwest of the citadel",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "baalbek-245d1b53",
+      "kind": "observation",
+      "note": "Three human skeletons were found in the same deposit beneath the Roman paving of the Great Court, sealed below the later floor.",
+      "old": -1,
+      "part": "Three skeletons below the Great Court flagstones",
+      "place": "Tell Baalbek",
+      "quote": "Later excavations under the Roman flagstones in the Great Court unearthed three skeletons and a fragment of Persian pottery dated to the 6th–4th centuries BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "baalbek-259414fa",
+      "kind": "interpretation",
+      "note": "The 2014 block measures about 19.6 by 6 by 5.5 metres and is estimated at 1,650 tonnes, suggested to be the world's largest ancient block.",
+      "old": -1,
+      "part": "Sixth block, about 19.6 x 6 x 5.5 m, estimated 1,650 tonnes",
+      "place": "Stone of the Pregnant Woman",
+      "quote": "measures around 19.6 m × 6 m × 5.5 m (64 ft × 20 ft × 18 ft) . It is estimated to weigh 1,650 tonnes (1,820 tons)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-25a5b77b",
+      "kind": "observation",
+      "note": "An inscription dates the barbican-like strengthening of the southern entrance to around 1240.",
+      "old": -1,
+      "part": "Southern entrance barbican",
+      "place": "Fortifications of Heliopolis",
+      "quote": "An inscription dates the barbican -like strengthening of the southern entrance to around 1240.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-26286bdb",
+      "kind": "observation",
+      "note": "Inscriptions honouring Julia Domna and Caracalla at the site may date from their AD 215 tour.",
+      "old": -1,
+      "part": "imperial inscriptions",
+      "place": "",
+      "quote": "inscriptions in their honour at the site may date from that occasion",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "baalbek-26a74034",
+      "kind": "observation",
+      "note": "Finds from the Tell Baalbek trench included pottery sherds, among them a spout dated to the early Bronze Age.",
+      "old": -1,
+      "part": "Early Bronze Age pottery including a spout",
+      "place": "Tell Baalbek",
+      "quote": "Finds included pottery sherds including a spout dating to the early Bronze Age",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-295ef9e0",
+      "kind": "interpretation",
+      "note": "Nābulusī interpreted Baalbek not as a temple but as a palace built by jinns for Solomon.",
+      "old": -1,
+      "part": "Nābulusī's interpretation of Baalbek",
+      "place": "Baalbek",
+      "quote": "He interpreted the site, however, not as a temple but as a palace built by jinns for Solomon",
+      "source": {
+        "class": "curated",
+        "credit": "Nir Shafir · 2022",
+        "title": "Nābulusī Explores the Ruins of Baalbek: Antiquarianism in the Ottoman Empire during the Seventeenth Century",
+        "url": "https://doi.org/10.1017/rqx.2021.332"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-2c4917f6",
+      "kind": "interpretation",
+      "note": "The proposed Intent Layer is described as a rigorous analytical step rather than metaphysical speculation.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The concept is not metaphysical speculation; it is a rigorous analytical step",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "baalbek-32eaa63e",
+      "kind": "interpretation",
+      "note": "A fifth, still larger stone weighing about 1,200 tonnes lies in the same quarry, which was slightly higher than the temple complex so no lifting was required.",
+      "old": -1,
+      "part": "Fifth block, estimated 1,200 tonnes",
+      "place": "Stone of the Pregnant Woman",
+      "quote": "A fifth, still larger stone weighing approximately 1,200 tonnes (1,300 tons) lies in the same quarry. This quarry was slightly higher than the temple complex, so no lifting was required",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "baalbek-337c8ec3",
+      "kind": "observation",
+      "note": "The hilltop of Tell Baalbek shows signs of almost continual habitation over the last 8–9000 years.",
+      "old": -1,
+      "part": "Tell Baalbek hilltop",
+      "place": "Tell Baalbek",
+      "quote": "The hilltop of Tell Baalbek, part of a valley to the east of the northern Beqaa Valley",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "baalbek-34c942b9",
+      "kind": "interpretation",
+      "note": "Most Propylaea columns were toppled and the stairs entirely dismantled for use in the nearby later wall.",
+      "old": -1,
+      "part": "Dismantled staircase reused in the later wall",
+      "place": "Propylaea",
+      "quote": "Most of the columns have been toppled and the stairs were entirely dismantled for use in the nearby later wall",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-35d011e3",
+      "kind": "interpretation",
+      "note": "Baalbek is listed among sites where quarrying practices, stoneworking techniques and construction logistics have been documented.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "quarrying practices, stoneworking techniques, and construction logistics across many early civilizations",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-37989ce2",
+      "kind": "observation",
+      "note": "The great southeast tower belongs to the 13th-century Mamluk refortification by Qalawun after Mongol devastation of earlier defenses.",
+      "old": -1,
+      "part": "Great southeast tower",
+      "place": "Fortifications of Heliopolis",
+      "quote": "Much of the extant fortifications around the complex date to the 13th century reconstruction undertaken by the Mamluk sultan Qalawun following the devastation of the earlier defenses by the Mongol army under Kitbuqa . This includes the great southeast tower.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "baalbek-3d53c298",
+      "kind": "interpretation",
+      "note": "A Latin inscription on several column bases records Longinus, a lifeguard of the 1st Parthian Legion, and the freedman Septimius gilding their capitals with bronze.",
+      "old": -1,
+      "part": "Latin inscription on column bases",
+      "place": "Propylaea",
+      "quote": "a Latin inscription remains on several of their bases stating that Longinus, a lifeguard of the 1st Parthian Legion , and Septimius, a freedman, gilded their capitals with bronze",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-4002f971",
+      "kind": "interpretation",
+      "note": "The Hamzeh Model applies acoustic frequencies to simulate 1000-tonne stone displacements, described as acoustic levitation.",
+      "old": -1,
+      "part": "acoustic levitation hypothesis",
+      "place": "Baalbek",
+      "quote": "Apply acoustic frequencies to simulate the 1000-tonne stone displacements (Acoustic Levitation)",
+      "source": {
+        "class": "curated",
+        "credit": "SEYED RASOUL JALALI · 2026",
+        "title": "The Earth Source Code: Deciphering Atlantis and the Egyptian Pyramids, from Stonehenge to Newgrange, within the Twelve-Node Power Network",
+        "url": "https://doi.org/10.5281/zenodo.18509591"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "baalbek-41519307",
+      "kind": "observation",
+      "note": "In summer 2014 a German Archaeological Institute team led by Jeanine Abdul Massih found a sixth, much larger block under and beside the Stone of the Pregnant Woman.",
+      "old": -1,
+      "part": "Sixth block found beneath and beside the Stone of the Pregnant Woman",
+      "place": "Stone of the Pregnant Woman",
+      "quote": "In the summer of 2014, a team from the German Archaeological Institute led by Jeanine Abdul Massih of the Lebanese University discovered a sixth, much larger stone",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-45280bec",
+      "kind": "observation",
+      "note": "Excavations in the Bustan Nassif area south of the citadel by DAI-Berlin, BTU-Cottbus and DGA-Lebanon revealed a Middle Islamic urban sector with a mosque, a hammam, a khan and private houses.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Baalbek",
+      "quote": "Recent archaeological excavations in the area of Bustan Nassif, south of the citadel of Baalbek, by the DAI-Berlin, BTU-Cottbus and DGA-Lebanon, have brought to light an important urban sector occupied during the Middle Islamic period with public buildings (mosque, hamm?m, kh?n) and private houses,",
+      "source": {
+        "class": "curated",
+        "credit": "Valentina Vezzoli · 2017",
+        "title": "Sphero-conical Vessels from Baalbek: A Diverse and Challenging Collection",
+        "url": "https://doi.org/10.1558/jia.v3i2.32828"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-4685ea96",
+      "kind": "interpretation",
+      "note": "The Roman temple complex grew from the early part of Augustus's reign until the rise of Christianity in the 4th century.",
+      "old": -1,
+      "part": "temple complex growth",
+      "place": "",
+      "quote": "The Roman temple complex grew up from the early part of the reign of Augustus in the late 1st century BC until the rise of Christianity in the 4th century",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-471b3b57",
+      "kind": "observation",
+      "note": "Two spiral staircases inside columns flank the Bacchus entrance and lead to the roof.",
+      "old": -1,
+      "part": "Spiral staircases in entrance columns",
+      "place": "Temple of Bacchus",
+      "quote": "Two spiral staircases in columns on either side of the entrance lead to the roof.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-47d89d78",
+      "kind": "interpretation",
+      "note": "The framework is ordered as four layers: Material, Pattern, Intent and Collapse.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "We propose a complete four-layer model—Material → Pattern → Intent → Collapse",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-47fbd800",
+      "kind": "interpretation",
+      "note": "A unified model of operational purpose, termed systemic intent, is said to be absent from current research.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "There is no unified model that describes the operational purpose—the systemic intent—behind the architecture",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "baalbek-48aee393",
+      "kind": "interpretation",
+      "note": "The lowest level of the foundation walls was built from about 24 monoliths weighing approximately 300 tonnes each.",
+      "old": -1,
+      "part": "Lowest course of about 24 monoliths, approximately 300 tonnes each",
+      "place": "Temple of Jupiter",
+      "quote": "These walls were built from about 24 monoliths , at their lowest level weighing approximately 300 tonnes (330 tons) each",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-4d5ca429",
+      "kind": "interpretation",
+      "note": "The paper attributes the persistence of fringe narratives to the interpretive gap around intent.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The interpretive gap around intent has been fertile ground for fringe theories",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "baalbek-52edced8",
+      "kind": "interpretation",
+      "note": "The complex sits on a raised plaza erected 5 m over an earlier T-shaped base of podium, staircase and foundation walls.",
+      "old": -1,
+      "part": "Raised plaza 5 m above an earlier T-shaped base",
+      "place": "Temple of Jupiter",
+      "quote": "The complex is located on a raised plaza erected 5 m (16 ft) over an earlier T-shaped base consisting of a podium, staircase, and foundation walls",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-5566c2e5",
+      "kind": "interpretation",
+      "note": "Marwan II sacked the fortified complex in 748, when it was dismantled and largely depopulated.",
+      "old": -1,
+      "part": "Sack and dismantling under Marwan II",
+      "place": "Temple of Jupiter",
+      "quote": "was sacked with great violence by the Damascene caliph Marwan II in 748, at which time it was dismantled and largely depopulated",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-5d6f1326",
+      "kind": "interpretation",
+      "note": "As late as the 16th century the Temple of Jupiter still held 27 standing columns of an original 58; nine remained before the 1759 earthquakes and six today.",
+      "old": -1,
+      "part": "Standing columns reduced from 27 to nine to six",
+      "place": "Temple of Jupiter",
+      "quote": "As late as the 16th century, the Temple of Jupiter still held 27 standing columns out of an original 58; there were only nine before the 1759 earthquakes and six today",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "baalbek-5f40b99d",
+      "kind": "observation",
+      "note": "An archaeoastronomical analysis found orientations at Baalbek's temple of Bacchus and Jupiter Heliopolitanus agreeing with results from other Mediterranean monuments.",
+      "old": -1,
+      "part": "temple orientations",
+      "place": "Temple of Jupiter",
+      "quote": "these results agree with orientations previously found in ancient monuments in the Mediterranean and other Roman temples in the Lebanese Bekaa valley, such as the temple of Bacchus and Jupiter Heliopolitanus in Baalbek",
+      "source": {
+        "class": "curated",
+        "credit": "Andrea Rodríguez‐Antón · 2024",
+        "title": "Astronomy and religion in the Roman temples of Qsar Naous (Ain Akrine, Lebanon)",
+        "url": "https://doi.org/10.24215/26840162e010"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-61d6418b",
+      "kind": "observation",
+      "note": "The idol of the Heliopolitan god was a beardless golden figure in charioteer pose with whip, thunderbolt and grain.",
+      "old": -1,
+      "part": "cult idol",
+      "place": "",
+      "quote": "His idol was a beardless golden god in the pose of a charioteer , with a whip raised in his right hand and a thunderbolt and stalks of grain in his left",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-62a70ea4",
+      "kind": "observation",
+      "note": "The Roman colony was Colonia Julia Augusta Felix Heliopolitana, probably settled by veterans of the 5th and 8th Legions under Augustus.",
+      "old": -1,
+      "part": "colony",
+      "place": "",
+      "quote": "The settlers of the Roman colony Colonia Julia Augusta Felix Heliopolitana may have arrived as early as the time of Caesar but were more probably the veterans of the 5th and 8th Legions under Augustus",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-641de557",
+      "kind": "phase",
+      "note": "The Damascene scholar ʿAbd al-Ghanī al-Nābulusī visited and described the Roman ruins of Baalbek twice, in 1689 and 1700.",
+      "old": 311,
+      "part": "Nābulusī's visits to Baalbek",
+      "place": "Baalbek",
+      "quote": "the Damascene scholar ʿAbd al-Ghanī al-Nābulusī visited and described the Roman ruins of Baalbek twice, in 1689 and 1700",
+      "source": {
+        "class": "curated",
+        "credit": "Nir Shafir · 2022",
+        "title": "Nābulusī Explores the Ruins of Baalbek: Antiquarianism in the Ottoman Empire during the Seventeenth Century",
+        "url": "https://doi.org/10.1017/rqx.2021.332"
+      },
+      "young": 300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "baalbek-6c0f979b",
+      "kind": "observation",
+      "note": "The temple platform, reached by a wide staircase, stood 7 m above the Great Court and measured 47.7 by 87.75 m.",
+      "old": -1,
+      "part": "Raised temple platform",
+      "place": "Temple of Jupiter",
+      "quote": "raised another 7 m (23 ft) on a 47.7 m × 87.75 m (156.5 ft × 287.9 ft) platform reached by a wide staircase",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-77df61a5",
+      "kind": "observation",
+      "note": "The present Temple of Jupiter presumably replaced an earlier temple on the same foundation.",
+      "old": -1,
+      "part": "foundation",
+      "place": "Temple of Jupiter",
+      "quote": "The present Temple of Jupiter presumably replaced an earlier one using the same foundation",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-7a9ad16a",
+      "kind": "observation",
+      "note": "Systematic excavations began in 1898 under a German mission led by Theodor Wiegand and Otto Puchstein and produced the definitive record of the temple complex.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Baalbek",
+      "quote": "Systematic excavations commenced in 1898 under a German mission led by Theodor Wiegand and Otto Puchstein, which produced the definitive record of the temple complex.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Baalbek",
+        "title": "Baalbek: Roman Temples, Lebanon | Atlas Anatolia",
+        "url": "https://atlasanatolia.com/site/baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-7cf2d340",
+      "kind": "observation",
+      "note": "The six surviving Jupiter columns are monoliths of polished red Egyptian granite 7.08 m high, with limestone bases and capitals.",
+      "old": -1,
+      "part": "Granite column shafts",
+      "place": "Temple of Jupiter",
+      "quote": "The columns' bases and capitals were of limestone; the shafts were monoliths of highly polished red Egyptian granite 7.08 m (23.2 ft) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "baalbek-7d35414e",
+      "kind": "observation",
+      "note": "The Bacchus interior had a 30 m nave and an 11 m adytum raised 2 m on a platform fronted by 13 steps.",
+      "old": -1,
+      "part": "Nave and raised adytum",
+      "place": "Temple of Bacchus",
+      "quote": "The interior of the temple is divided into a 98 ft (30 m) nave and a 36 ft (11 m) adytum or sanctuary on a platform raised 5 ft (2 m) above it and fronted by 13 steps.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-7f185ac5",
+      "kind": "observation",
+      "note": "Local cults revered Baetylia, black conical stones considered sacred to Baʿal.",
+      "old": -1,
+      "part": "Baetylia",
+      "place": "",
+      "quote": "Local cults also revered the Baetylia , black conical stones considered sacred to Baʿal",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-84257de4",
+      "kind": "phase",
+      "note": "The 1170 earthquake ruined Baalbek's walls, which Nur ad-Din then repaired.",
+      "old": 830,
+      "part": "Earthquake damage to the walls and repair by Nur ad-Din",
+      "place": "",
+      "quote": "The one in 1170 ruined Baalbek's walls and, though Nur ad-Din repaired them",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": 830
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-8497e78e",
+      "kind": "interpretation",
+      "note": "Eight Corinthian columns of the complex were taken down and shipped to Constantinople for the rebuilt Hagia Sophia between 532 and 537.",
+      "old": -1,
+      "part": "Eight Corinthian columns removed to Constantinople",
+      "place": "Temple of Jupiter",
+      "quote": "Under the reign of Justinian , eight of the complex's Corinthian columns were disassembled and shipped to Constantinople for incorporation in the rebuilt Hagia Sophia sometime between 532 and 537.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-87700470",
+      "kind": "observation",
+      "note": "Eight columns were taken to Constantinople under Justinian for the Hagia Sophia, and three more fell in the late 18th century.",
+      "old": -1,
+      "part": "Columns removed and collapsed",
+      "place": "Temple of Jupiter",
+      "quote": "8 columns were taken to Constantinople ( Istanbul ) under Justinian for incorporation into the Hagia Sophia . Three fell during the late 18th century.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "baalbek-8dfa7f45",
+      "kind": "interpretation",
+      "note": "The Great Court, covering around 3 or 4 acres, included the main altar for burnt offering with mosaic-floored lustration basins to its north and south.",
+      "old": -1,
+      "part": "Main altar with mosaic-floored lustration basins north and south",
+      "place": "Great Court",
+      "quote": "The rectangular Great Court to its west covers around 3 or 4 acres (1.2 or 1.6 ha) and included the main altar for burnt offering , with mosaic -floored lustration basins to its north and south",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "baalbek-8f26d03c",
+      "kind": "interpretation",
+      "note": "A Persian-period pottery fragment with cuneiform letters came from below the Roman flagstones of the Great Court, giving the earliest dated occupation evidence at the site.",
+      "old": -1,
+      "part": "Persian-period occupation below the Great Court flagstones",
+      "place": "Tell Baalbek",
+      "quote": "Later excavations under the Roman flagstones in the Great Court unearthed three skeletons and a fragment of Persian pottery dated to the 6th–4th centuries BC. The sherd featured cuneiform letters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-90a712bb",
+      "kind": "interpretation",
+      "note": "In 1260 the Mongol general Kitbuqa took Baalbek and dismantled its fortifications.",
+      "old": -1,
+      "part": "Dismantling of the fortifications by Kitbuqa",
+      "place": "",
+      "quote": "The Mongolian general Kitbuqa took Baalbek in 1260 and dismantled its fortifications.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "baalbek-91142499",
+      "kind": "interpretation",
+      "note": "Excavations in 2012 at the pre-Roman settlement produced the first detailed Middle Bronze Age pottery sequences and more exact datings for the northern Beqaa.",
+      "old": -1,
+      "part": "Middle Bronze Age pottery sequence",
+      "place": "Tell Baalbek",
+      "quote": "In the year 2012 additional excavations were undertaken at the pre-Roman settlement. For the first time, detailed pottery sequences of the Middle Bronze Age and more exact datings are developed for the Northern Beqaa valley.",
+      "source": {
+        "class": "curated",
+        "credit": "Margarete van Ess · 2014",
+        "title": "Baalbek, Libanon. Die Entwicklung der Stadt vom 8. Jahrtausend v. Chr. bis in die Gegenwart",
+        "url": "https://doi.org/10.34780/c3r8-s696"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "baalbek-92783698",
+      "kind": "observation",
+      "note": "Architrave and frieze blocks weigh up to 60 tonnes and one corner block over 100 tonnes, all raised 19 m above ground.",
+      "old": -1,
+      "part": "Architrave and frieze blocks",
+      "place": "Temple of Jupiter",
+      "quote": "The architrave and frieze blocks weigh up to 60 tonnes (66 tons) each, and one corner block over 100 tonnes (110 tons) , all of them raised to a height of 19 m (62.34 ft) above the ground.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-94a8731d",
+      "kind": "observation",
+      "note": "The 6th-century chronicles of John Malalas credited most of the complex to Antoninus Pius, with uncertain reliability.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "credited most of the complex to the 2nd-century Antoninus Pius , but it is uncertain how reliable his account is on the point",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-94d83166",
+      "kind": "observation",
+      "note": "The site lies in a fertile valley, at a major watershed and along the Tyre to Palmyra route.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Its enviable position in a fertile valley, major watershed, and along the route from Tyre to Palmyra",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "baalbek-98c2c8e8",
+      "kind": "interpretation",
+      "note": "The temple complex suffered from earthquakes, iconoclasm and reuse of the temples' stone for fortification and other construction.",
+      "old": -1,
+      "part": "Stone reused for fortification and construction",
+      "place": "Tell Baalbek",
+      "quote": "it has suffered from the region's numerous earthquakes, the iconoclasm of Christian and Muslim lords, and the reuse of the temples' stone for fortification and other construction",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-98e14e41",
+      "kind": "observation",
+      "note": "Qalawun relocated the two western curtains nearer the western tower, which was rebuilt with great blocks of stone.",
+      "old": -1,
+      "part": "Western curtains and tower",
+      "place": "Fortifications of Heliopolis",
+      "quote": "Qalawun relocated the two western curtains nearer to the western tower, which was rebuilt with great blocks of stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-99d24ab1",
+      "kind": "interpretation",
+      "note": "The Intent Layer is explicitly designed as the missing methodological step between pattern and collapse.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The Intent Layer is designed as that missing methodological step",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "baalbek-9d56aef5",
+      "kind": "interpretation",
+      "note": "Under Theodosius in 379 the earthquake-damaged Temple of Jupiter was demolished and replaced by a basilica built of stones scavenged from the pagan complex.",
+      "old": -1,
+      "part": "Demolition of the Temple of Jupiter and reuse of its stones",
+      "place": "Temple of Jupiter",
+      "quote": "The Temple of Jupiter, already greatly damaged by earthquakes, was demolished under Theodosius in 379 and replaced by another basilica (now lost), using stones scavenged from the pagan complex.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-a0c3a079",
+      "kind": "observation",
+      "note": "Three temples stood on Tell Baalbek, to Jupiter Heliopolitanus, Venus Heliopolitana and Bacchus.",
+      "old": -1,
+      "part": "three temples",
+      "place": "Tell Baalbek",
+      "quote": "the complex housed three temples on Tell Baalbek: one to Jupiter Heliopolitanus (Baʿal), one to Venus Heliopolitana (Ashtart), and a third to Bacchus",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "baalbek-a0c4c30e",
+      "kind": "interpretation",
+      "note": "The Great Court included a subterranean chamber and three underground passageways 17 ft wide by 30 ft high, two running east-west and a third connecting them north.",
+      "old": -1,
+      "part": "Subterranean chamber and three underground passageways",
+      "place": "Great Court",
+      "quote": "a subterranean chamber , and three underground passageways 17 ft (5.2 m) wide by 30 ft (9.1 m) high, two of which run east and west and the third connecting them north",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-a2f6f75d",
+      "kind": "observation",
+      "note": "The site was inscribed as a UNESCO World Heritage site in 1984.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "was inscribed in 1984 as a UNESCO World Heritage site",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-a5ee32ee",
+      "kind": "interpretation",
+      "note": "The paper claims that even after extensive study and modern metrology major sites retain an air of unresolved design logic.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Yet even after extensive study and modern metrology, major sites retain an air of unresolved design logic",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-a668f135",
+      "kind": "interpretation",
+      "note": "The ruined temple complex was fortified as al-Qala' after the Muslim conquest, converting the sanctuary into a fortress.",
+      "old": -1,
+      "part": "Fortification of the ruined temple complex as al-Qala'",
+      "place": "Temple of Jupiter",
+      "quote": "The ruined temple complex was fortified under the name al-Qala ' ( lit. \" The Fortress \")",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-a83eef82",
+      "kind": "observation",
+      "note": "The Temple of Jupiter's peristyle originally had 54 unfluted Corinthian columns, of which only six remain standing on the south side.",
+      "old": -1,
+      "part": "Peristyle of 54 unfluted Corinthian columns",
+      "place": "Temple of Jupiter",
+      "quote": "The Temple of Jupiter proper was circled by a peristyle of 54 unfluted Corinthian columns",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-ac741d75",
+      "kind": "observation",
+      "note": "Baalbek's religious, commercial and strategic importance was minor enough that it appears in no known Assyrian or Egyptian record, unless under another name.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Baalbek",
+      "quote": "The settlement's religious, commercial, and strategic importance was minor enough, however, that it is never mentioned in any known Assyrian or Egyptian record, unless under another name.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-b328d403",
+      "kind": "observation",
+      "note": "A fourth temple on a nearby hill was dedicated to Mercury (Adon or Seimios).",
+      "old": -1,
+      "part": "temple of Mercury",
+      "place": "",
+      "quote": "On a nearby hill, a fourth temple was dedicated to the third figure of the Heliopolitan Triad , Mercury (Adon or Seimios )",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-b64c8f1d",
+      "kind": "observation",
+      "note": "The deacon Cyril defaced many idols in Heliopolis in the early 4th century.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "In the early 4th century, the deacon Cyril defaced many of the idols in Heliopolis",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pound"
+      ],
+      "id": "baalbek-bd2a6025",
+      "kind": "observation",
+      "note": "Rock-cut pressing installations in the hinterlands of Heliopolis-Baalbek were discovered during the survey project and date mostly to the Roman period.",
+      "old": -1,
+      "part": "rock-cut pressing installations",
+      "place": "",
+      "quote": "there are a number of rock-cut pressing installations associated with rural settlements and farmsteads. These were discovered during the survey project described here and date mostly to the Roman period",
+      "source": {
+        "class": "curated",
+        "credit": "Bettina Fischer‐Genz · 2016",
+        "title": "Ancient Wine and Oil Presses from the Bekaa Valley",
+        "url": "https://doi.org/10.5325/jeasmedarcherstu.4.1.0057"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "baalbek-bdac12a4",
+      "kind": "interpretation",
+      "note": "The Stone of the Pregnant Woman lies unused in a quarry 800 m from the town, estimated at 1,000 tonnes.",
+      "old": -1,
+      "part": "Unused Stone of the Pregnant Woman, estimated 1,000 tonnes",
+      "place": "Stone of the Pregnant Woman",
+      "quote": "it lies unused in a nearby quarry 800 m (2,600 ft) from the town. Its weight is estimated at 1,000 tonnes",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "baalbek-bdafda0f",
+      "kind": "observation",
+      "note": "The screen between nave and adytum once held reliefs of Neptune, Triton, Arion and his dolphin, and other marine figures, now lost.",
+      "old": -1,
+      "part": "Screen reliefs",
+      "place": "Temple of Bacchus",
+      "quote": "The screen between the two sections once held reliefs of Neptune , Triton , Arion and his dolphin, and other marine figures but these have been lost.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-be78a69a",
+      "kind": "phase",
+      "note": "Robert Wood's 1757 Ruins of Balbec published carefully measured engravings of the ruins that influenced Neoclassical architects.",
+      "old": 243,
+      "part": "Measured engravings of the ruins",
+      "place": "",
+      "quote": "The Englishman Robert Wood 's 1757 Ruins of Balbec included carefully measured engravings that proved influential on British and Continental Neoclassical architects .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": 243
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-bffe54ab",
+      "kind": "observation",
+      "note": "Macrobius credited the site's foundation to a colony of Egyptian or Assyrian priests.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Macrobius later credited the site's foundation to a colony of Egyptian or Assyrian priests",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "baalbek-c4f042f7",
+      "kind": "observation",
+      "note": "A 2013 excavation in the southern quarry unexpectedly exposed an even larger block, considered the largest ever cut in antiquity.",
+      "old": -1,
+      "part": "Monumental quarry block",
+      "place": "Stone of the Pregnant Woman",
+      "quote": "Unexpectedly, an even larger block came to light that has to be considered the largest block ever cut in antiquity.",
+      "source": {
+        "class": "curated",
+        "credit": "Margarete van Ess · 2017",
+        "title": "Baalbek, Libanon: Forschungen im Steinbruch und die Aufarbeitung der Forschungen von 2001–2012",
+        "url": "https://doi.org/10.34780/23a9-k1j6"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-c5627b16",
+      "kind": "interpretation",
+      "note": "The author holds that fringe explanations are wrong but at least functionally specific, unlike ritual prestige.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "A fringe explanation—“it was a power plant”—is wrong, but at least it is functionally specific",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-ca9597c9",
+      "kind": "observation",
+      "note": "Bahramshah replaced the southwest tower in 1213 and built another in the northwest in 1224.",
+      "old": -1,
+      "part": "Southwest and northwest towers",
+      "place": "Fortifications of Heliopolis",
+      "quote": "Bahramshah replaced that era's southwest tower with one of his own in 1213 and built another in the northwest in 1224",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "baalbek-cacfeb72",
+      "kind": "observation",
+      "note": "The Trilithon name derives from three massive foundation stones, and the temple was destroyed and pillaged for stone under Theodosius.",
+      "old": -1,
+      "part": "Trilithon foundation stones",
+      "place": "Temple of Jupiter",
+      "quote": "it was also known as the \" Trilithon \" from the three massive stones in its foundation",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "baalbek-cb81f5ff",
+      "kind": "interpretation",
+      "note": "The west retaining wall's second course holds the Three Stones, each over 19 m long, 4.3 m high and 3.6 m broad, cut from limestone and about 800 tonnes each.",
+      "old": -1,
+      "part": "Three Stones in the second course of the west retaining wall",
+      "place": "Temple of Jupiter",
+      "quote": "a second course of monoliths containing the famous \" Three Stones \" ( Ancient Greek : Τρίλιθον , Trílithon ): a row of three stones, each over 19 m (62 ft) long, 4.3 m (14 ft) high, and 3.6 m (12 ft) broad, cut from limestone . They weigh approximately 800 tonnes",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-cee2aaf7",
+      "kind": "interpretation",
+      "note": "Most of the city's still-extant fine mosque and fortress architecture dates to the reign of Qalawun in the 1280s.",
+      "old": -1,
+      "part": "Fortress and mosque architecture of the Qalawun period",
+      "place": "Temple of Jupiter",
+      "quote": "Most of the city's still-extant fine mosque and fortress architecture dates to the reign of the sultan Qalawun in the 1280s.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-cf884db0",
+      "kind": "observation",
+      "note": "The settlement is never mentioned in any known Assyrian or Egyptian record unless under another name.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "it is never mentioned in any known Assyrian or Egyptian record, unless under another name",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-d7527201",
+      "kind": "phase",
+      "note": "The 1318 flood killed 194 people and ruined 1500 houses, 131 shops, 44 orchards, 17 ovens, 11 mills and 4 aqueducts, besides the mosque and 13 other religious and educational buildings.",
+      "old": 682,
+      "part": "Buildings destroyed by the 1318 flood",
+      "place": "",
+      "quote": "194 people were killed and 1500 houses, 131 shops, 44 orchards, 17 ovens, 11 mills, and 4 aqueducts were ruined, along with the town's mosque and 13 other religious and educational buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": 682
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-d947daaa",
+      "kind": "observation",
+      "note": "The site vied with Praeneste as one of the two largest sanctuaries in the Western world.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "the site vied with Praeneste in Italy as the two largest sanctuaries in the Western world",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-d9d717da",
+      "kind": "interpretation",
+      "note": "The author argues that interpretations of anomalous features currently operate in separate functional, symbolic, environmental and sociopolitical silos.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Archaeology traditionally interprets such anomalous features through functional, symbolic, environmental, or sociopolitical lenses",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-dda9be48",
+      "kind": "interpretation",
+      "note": "Over-engineering, precision far exceeding apparent structural requirements, is presented as a recurring feature of such sites.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "These artifacts display a level of over-engineering—precision far exceeding apparent structural requirements",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-dff5a3ec",
+      "kind": "interpretation",
+      "note": "Zengi strengthened the fortifications of Baalbek after taking the citadel in 1139, and the walls were later repaired by Nur ad-Din after the 1170 earthquake.",
+      "old": -1,
+      "part": "Fortification works of Zengi and repairs of Nur ad-Din",
+      "place": "Temple of Jupiter",
+      "quote": "Zengi strengthened its fortifications and bestowed the territory on his lieutenant Ayyub",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "baalbek-e03a637a",
+      "kind": "observation",
+      "note": "The Baalbek assemblage of sphero-conical vessels, recovered from good stratigraphic contexts, offers new clues to the function of these vessels.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Baalbek",
+      "quote": "The rich variety of the Baalbek assemblage recovered from good stratigraphic contexts provides new clues for understanding the function(s) of sphero-conical vessels.",
+      "source": {
+        "class": "curated",
+        "credit": "Valentina Vezzoli · 2017",
+        "title": "Sphero-conical Vessels from Baalbek: A Diverse and Challenging Collection",
+        "url": "https://doi.org/10.1558/jia.v3i2.32828"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-e396dbc4",
+      "kind": "interpretation",
+      "note": "Nābulusī's interpretation of Baalbek reveals an antiquarian project in the Ottoman Empire constructed along lines parallel to Renaissance Europe.",
+      "old": -1,
+      "part": "Ottoman antiquarianism",
+      "place": "Baalbek",
+      "quote": "His interpretation of Baalbek reveals an antiquarian project in the Ottoman Empire that was constructed along variant but parallel lines to the better known one in Renaissance Europe",
+      "source": {
+        "class": "curated",
+        "credit": "Nir Shafir · 2022",
+        "title": "Nābulusī Explores the Ruins of Baalbek: Antiquarianism in the Ottoman Empire during the Seventeenth Century",
+        "url": "https://doi.org/10.1017/rqx.2021.332"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-eb6793a7",
+      "kind": "interpretation",
+      "note": "Nābulusī was very likely aware of the site's Roman past but purposefully played with its historicity to highlight Syria's innate sanctity.",
+      "old": -1,
+      "part": "Nābulusī's historiographical approach",
+      "place": "Baalbek",
+      "quote": "Nābulusī was very likely aware of the site's Roman past but purposefully played with its historicity to highlight Syria's innate sanctity",
+      "source": {
+        "class": "curated",
+        "credit": "Nir Shafir · 2022",
+        "title": "Nābulusī Explores the Ruins of Baalbek: Antiquarianism in the Ottoman Empire during the Seventeenth Century",
+        "url": "https://doi.org/10.1017/rqx.2021.332"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-eed2b3e0",
+      "kind": "observation",
+      "note": "The altar of the Temple of Jupiter stood at the hill's precise summit, with the sanctuary raised to its level.",
+      "old": -1,
+      "part": "altar at hill summit",
+      "place": "Temple of Jupiter",
+      "quote": "as its altar was located at the hill's precise summit and the rest of the sanctuary raised to its level",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-f200ddba",
+      "kind": "observation",
+      "note": "The 1759 earthquakes shifted the lintel keystone 2 ft, and a rough masonry column was built in the 1860s or '70s to support it.",
+      "old": -1,
+      "part": "Lintel keystone and supporting column",
+      "place": "Temple of Bacchus",
+      "quote": "the keystone of the lintel had slid 2 ft (1 m) following the 1759 earthquakes ; a column of rough masonry was erected in the 1860s or '70s to support it.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "baalbek-f3d6f05e",
+      "kind": "observation",
+      "note": "The Temple of Bacchus was ringed by forty-two columns nearly 20 m tall, probably erected rough and then rounded and polished in position.",
+      "old": -1,
+      "part": "Forty-two surrounding columns",
+      "place": "Temple of Bacchus",
+      "quote": "The temple is surrounded by forty-two columns—8 along each end and 15 along each side —nearly 20 m (66 ft) in height. These were probably erected in a rough state and then rounded, polished, and decorated in position.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "baalbek-f6fa9012",
+      "kind": "phase",
+      "note": "The 1759 earthquakes badly damaged the town, which was afterwards held by the Metawali.",
+      "old": 241,
+      "part": "Earthquake damage to the town",
+      "place": "",
+      "quote": "the town itself suffered badly during the 1759 earthquakes , after which it was held by the Metawali",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baalbek",
+        "url": "https://en.wikipedia.org/wiki/Baalbek"
+      },
+      "young": 241
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baalbek-fbad186b",
+      "kind": "interpretation",
+      "note": "The method aims to reverse-engineer the problem-solving matrix of ancient architects by treating a site as a system.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "By treating an archaeological site not just as a “place” but as a system, we can begin to decode the cognitive and environmental drivers",
+      "source": {
+        "class": "curated",
+        "credit": "Brewer, Mark Anthony · 2025",
+        "title": "THE INTENT LAYER: A MISSING FRAMEWORK FOR DECODING ANCIENT ENGINEERING SYSTEMS",
+        "url": "https://doi.org/10.5281/zenodo.17624859"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Lodo from Moscow, Russia",
+      "credit": "Lodo from Moscow, Russia · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Temple of Bacchus · Temple of Bacchus, Baalbek, Lebanon",
+      "license": "CC BY-SA 2.0",
+      "place": "Temple of Bacchus",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Temple_of_Bacchus%2C_Baalbek%2C_Lebanon_%2849890013476%29.jpg/500px-Temple_of_Bacchus%2C_Baalbek%2C_Lebanon_%2849890013476%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Bacchus%2C_Baalbek%2C_Lebanon_%2849890013476%29.jpg"
+    },
+    {
+      "author": "Marsupium",
+      "credit": "Marsupium · CC BY 4.0",
+      "kind": "Images",
+      "label": "Great Umayyad Mosque · Umayyad Mosque of Baalbek",
+      "license": "CC BY 4.0",
+      "place": "Great Umayyad Mosque",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Umayyad_Mosque_of_Baalbek_01.jpg/500px-Umayyad_Mosque_of_Baalbek_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque_of_Baalbek_01.jpg"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Temple of Jupiter · Temple of Jupiter, Baalbek",
+      "license": "CC BY 4.0",
+      "place": "Temple of Jupiter",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Lebanon%2C_Baalbek%2C_Temple_of_Jupiter.jpg/500px-Lebanon%2C_Baalbek%2C_Temple_of_Jupiter.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lebanon%2C_Baalbek%2C_Temple_of_Jupiter.jpg"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Temple of Bacchus · Corinthian capitals ornamenting the columns of the Temple of Bacchus",
+      "license": "CC BY 4.0",
+      "place": "Temple of Bacchus",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Lebanon%2C_Baalbek%2C_Ancient_temple_complex_of_Roman_Heliopolis%2C_Roman_columns.jpg/500px-Lebanon%2C_Baalbek%2C_Ancient_temple_complex_of_Roman_Heliopolis%2C_Roman_columns.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lebanon%2C_Baalbek%2C_Ancient_temple_complex_of_Roman_Heliopolis%2C_Roman_columns.jpg"
+    },
+    {
+      "author": "Heretiq",
+      "credit": "Heretiq · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "medieval mosque · Probable remains of a medieval mosque in front of Mamluk fortifications",
+      "license": "CC BY-SA 2.5",
+      "place": "medieval mosque",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/BaalbekMosquePillars.jpg/500px-BaalbekMosquePillars.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:BaalbekMosquePillars.jpg"
+    },
+    {
+      "author": "Ralph Ellis",
+      "credit": "Ralph Ellis · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Hajar al-Hibla · The largest stone at Baalbek, uncovered in 2014",
+      "license": "CC BY-SA 4.0",
+      "place": "Hajar al-Hibla",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Baalbek-stoneofpregnantwoman.jpg/500px-Baalbek-stoneofpregnantwoman.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Baalbek-stoneofpregnantwoman.jpg"
+    },
+    {
+      "author": "Eusebius",
+      "credit": "Eusebius · CC BY 3.0",
+      "kind": "Images",
+      "label": "Great Court · The Great Court of ancient Heliopolis's temple complex",
+      "license": "CC BY 3.0",
+      "place": "Great Court",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Pano_Baalbek_1.jpg/500px-Pano_Baalbek_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pano_Baalbek_1.jpg"
+    }
+  ],
+  "record": {
+    "country": "Lebanon",
+    "lat": 34.0063361,
+    "lon": 36.2073222,
+    "summary": "The hilltop of Tell Baalbek shows signs of almost continual habitation over the last 8–9000 years. The site was well watered by a stream from the Rās al-ʿAyn spring southwest of the citadel and by spring meltwater rills.",
+    "wikipedia": "Baalbek"
+  },
+  "site": "Baalbek"
+}

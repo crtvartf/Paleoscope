@@ -1,0 +1,974 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-0395b6c6",
+      "kind": "interpretation",
+      "note": "Vince Lee's attributed theory proposes pre-carving blocks and lowering them onto prepared pockets by removing logs one at a time, tested only at small scale.",
+      "old": -1,
+      "part": "Lee's lowering hypothesis",
+      "place": "Sacsayhuamán",
+      "quote": "He theorized that the blocks were put into place by carving them first and then lowering them into place. This would have involved doing precise carving ahead of time to create the tight joints that are made to fit into prepared pockets existing in the wall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-048a3fe7",
+      "kind": "observation",
+      "note": "An early account praises the principal entrance for its fine construction and for walls arranged so that each commanded the next.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "The principal entrance was a thing worthy of contemplation, to see how well it was built, and how the walls were arranged so that one commanded the other.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "sacsayhuaman-069fbb2e",
+      "kind": "observation",
+      "note": "Labourers' dwelling huts were built each lineage apart near the works, and most of their walls were still visible in Cieza de León's day.",
+      "old": -1,
+      "part": "Labourers' dwelling huts",
+      "place": "Sacsayhuamán",
+      "quote": "these labourers made their dwelling-huts, each lineage apart, near the place where the works were progressing. To this day most of the walls of these lodgings may be seen.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-0b49110f",
+      "kind": "observation",
+      "note": "An early account describes two blocks of buildings, one larger than the other, with stones laid and worked so finely that the writer cannot exaggerate the art, and says the subterranean buildings are better still.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "They made two blocks of buildings, one larger than the other, wide and so well-built, that I know not how I can exaggerate the art with which the stones are laid and worked; and they say that the subterranean edifices are even better.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-15ebc0ff",
+      "kind": "interpretation",
+      "note": "Rougher upper retaining walls were added in modern times for erosion control, absent from early 1900s photographs and sometimes bearing modern dates.",
+      "old": -1,
+      "part": "Modern upper retaining walls",
+      "place": "Sacsayhuamán",
+      "quote": "In modern times, upper retaining walls were added to some sections as erosion control as the site became a popular tourist destination. These rougher-fitting upper walls are missing in photos from the early 1900s, and some of them have modern dates etched on them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-1b5ca667",
+      "kind": "phase",
+      "note": "Surface pottery suggests the hilltop was first occupied around 900 CE, long before the imperial walls.",
+      "old": 1100,
+      "part": "Earliest occupation of the hilltop",
+      "place": "Sacsayhuamán",
+      "quote": "Archeological studies of surface collections of pottery at Sacsayhuamán indicate that the earliest occupation of the hilltop dates to about 900 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": 1100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-37f8ad0f",
+      "kind": "observation",
+      "note": "At Cruz Moqo, a partially dismantled sector, 138 dispersed stones were analysed by their façades, with computational matching inconclusive.",
+      "old": -1,
+      "part": "Dispersed stones of Cruz Moqo",
+      "place": "Cruz Moqo",
+      "quote": "A total of 138 dispersed stones were analyzed through the study of their façades using a combined manual and computational methodology.",
+      "source": {
+        "class": "curated",
+        "credit": "Nancy Reyes Sevilla, Felipe Barrantes Reynolds, Alexei Vranich · 2026",
+        "title": "Decoding Cruz Moqo: geometric analysis of dispersed stones from early Inca construction at Sacsayhuaman, Perú",
+        "url": "https://doi.org/10.1038/s40494-026-02605-5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-3a112efa",
+      "kind": "interpretation",
+      "note": "The research frames Inka civilization as passing through rise, peak and decline, with key historical events detailed.",
+      "old": -1,
+      "part": "rise, peak and decline",
+      "place": "",
+      "quote": "examining the rise, peak, and decline of the Inca civilization, detailing key historical events and developments",
+      "source": {
+        "class": "curated",
+        "credit": "Winda Purwanti · 2024",
+        "title": "Unveiling the Secrets of the Inca Kingdom: Insights from Archaeological Findings in Peruvian History",
+        "url": "https://journals.ristek.or.id/index.php/jiph/article/view/99"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "sacsayhuaman-3f14c17e",
+      "kind": "phase",
+      "note": "In the 15th century the Imperial Inca expanded the settlement, building dry stone walls of huge stones.",
+      "old": 600,
+      "part": "construction sequence and reuse",
+      "place": "Sacsayhuamán",
+      "quote": "During the 15th century, the Imperial Inca expanded on this settlement, building dry stone walls constructed of huge stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": 500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry",
+        "megablock"
+      ],
+      "id": "sacsayhuaman-40573546",
+      "kind": "observation",
+      "note": "The zigzagging terrace walls are built of massive limestone and andesite blocks, some over 100 tonnes, fitted without mortar in ashlar polygonal masonry so precisely that a knife blade cannot pass between them.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Sacsayhuamán",
+      "quote": "the site’s zigzagging terrace walls are composed of massive limestone and andesite blocks, some weighing over 100 tonnes, shaped and fitted together without mortar using a technique known as ashlar polygonal masonry — each irregular stone cut and dressed so precisely that a knife blade cannot pass",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sacsayhuamán",
+        "title": "Sacsayhuaman: The Inca Fortress Spain Couldn't Destroy",
+        "url": "https://thearchitecturearchives.com/2026/05/22/sacsayhuaman-inca-fortress-cusco-architecture"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-43506fd4",
+      "kind": "interpretation",
+      "note": "Inca oral history places the fortress's construction under Pachacuti and his successors, with the imperial expansion dated to the 15th century.",
+      "old": -1,
+      "part": "Imperial Inca expansion and dry stone walls",
+      "place": "Sacsayhuamán",
+      "quote": "During the 15th century, the Imperial Inca expanded on this settlement, building dry stone walls constructed of huge stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "sacsayhuaman-4c0a33b0",
+      "kind": "interpretation",
+      "note": "A GIS study used excavated potsherd assemblages from Sacsayhuamán to infer sectional use of the Muyuqmarka area.",
+      "old": -1,
+      "part": "Muyuqmarka potsherd assemblages",
+      "place": "Sacsayhuamán",
+      "quote": "By using archaeological excavation data of the potsherd assemblages collected from Sacsayhuaman, this GIS analysis demonstrates where sectional use of the site is being seen",
+      "source": {
+        "class": "curated",
+        "credit": "Logan Hudson · 2026",
+        "title": "Where mountaintops are found below the Earth: An archaeological and GIS analysis of the Andean megalithic fortress Sacsayhuaman, Cusco, Peru",
+        "url": "https://hdl.handle.net/1828/24040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-55fc0c12",
+      "kind": "interpretation",
+      "note": "The reviewer argues that European categories such as fortress mislead interpretation of Sacsayhuamán because native society did not separate religious from political spheres.",
+      "old": -1,
+      "part": "critique of fortress label",
+      "place": "Sacsayhuamán",
+      "quote": "The use of European categories to describe a non-Western culture and civilization explains some problems with his interpretation.",
+      "source": {
+        "class": "curated",
+        "credit": "Susan Elizabeth Ramírez · 2006",
+        "title": "Ancient Cuzco: Heartland of the Inca",
+        "url": "https://doi.org/10.1215/00182168-86-1-139"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-58a42eee",
+      "kind": "interpretation",
+      "note": "Occupation of Sacsayhuamán by the Inka is the period addressed by the GIS study of Muyuqmarka.",
+      "old": -1,
+      "part": "Inka occupation",
+      "place": "Sacsayhuamán",
+      "quote": "during its time of occupation by the Inka",
+      "source": {
+        "class": "curated",
+        "credit": "Logan Hudson · 2026",
+        "title": "Where mountaintops are found below the Earth: An archaeological and GIS analysis of the Andean megalithic fortress Sacsayhuaman, Cusco, Peru",
+        "url": "https://hdl.handle.net/1828/24040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-5911bdfc",
+      "kind": "observation",
+      "note": "Pedro Pizarro describes two very high round towers and a wall whose huge stones were so tightly fitted a pin point could not enter the joints.",
+      "old": -1,
+      "part": "Round towers and lower wall",
+      "place": "Sacsayhuamán",
+      "quote": "they [the Inca] had a very strong fort surrounded with masonry walls of stones and having two very high round towers. And in the lower part of this wall there were stones so large and thick",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-5c5ec12a",
+      "kind": "observation",
+      "note": "Heavy January 2010 rainfall damaged parts of the site, a modern episode distinct from the original construction.",
+      "old": -1,
+      "part": "Rainfall damage",
+      "place": "Sacsayhuamán",
+      "quote": "In January 2010, parts of the site were damaged during periods of heavy rainfall in the region.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "sacsayhuaman-5e53e58f",
+      "kind": "observation",
+      "note": "Cieza de León reports 4,000 labourers quarrying stone and 6,000 hauling it on leather and cabuya cables, with the living rock excavated for foundations.",
+      "old": -1,
+      "part": "Quarrying and foundation preparation",
+      "place": "Sacsayhuamán",
+      "quote": "There were 4,000 labourers whose duty it was to quarry and get out the stones; 6,000 conveyed them by means of great cables of leather and of cabuya[202] to the works.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "sacsayhuaman-628ba729",
+      "kind": "interpretation",
+      "note": "The study lists carbon dating among the scientific methods contributing to understanding the Inka Kingdom.",
+      "old": -1,
+      "part": "carbon dating method",
+      "place": "",
+      "quote": "from excavation techniques to scientific analyses like carbon dating, geospatial analysis, and ethnographic studies",
+      "source": {
+        "class": "curated",
+        "credit": "Winda Purwanti · 2024",
+        "title": "Unveiling the Secrets of the Inca Kingdom: Insights from Archaeological Findings in Peruvian History",
+        "url": "https://journals.ristek.or.id/index.php/jiph/article/view/99"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-67f07dc3",
+      "kind": "phase",
+      "note": "Sacsayhuaman was built primarily during the reign of Sapa Inca Pachacuti and his successors in the 15th century.",
+      "old": 600,
+      "part": "construction sequence and reuse",
+      "place": "Sacsayhuamán",
+      "quote": "Built primarily during the reign of Sapa Inca Pachacuti and his successors in the 15th century",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sacsayhuamán",
+        "title": "Sacsayhuaman: The Inca Fortress Spain Couldn't Destroy",
+        "url": "https://thearchitecturearchives.com/2026/05/22/sacsayhuaman-inca-fortress-cusco-architecture"
+      },
+      "young": 501
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-6a2f11bf",
+      "kind": "observation",
+      "note": "LiDAR revealed structures known from archives but now invisible under vegetation in the south-southeast sector.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "structures known from archival sources but now invisible under vegetation, in the S-SE sector",
+      "source": {
+        "class": "curated",
+        "credit": "Nicodemo Abate · 2026",
+        "title": "LiDAR survey of the Sacsayhuamán archaeological site (Cuzco, Peru)",
+        "url": "https://doi.org/10.5281/zenodo.23135918"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-7269ee3c",
+      "kind": "interpretation",
+      "note": "Bauer's synthesis covers the Cuzco region from 10,000 BC to the 1530s, providing the regional chronological frame for Sacsayhuamán.",
+      "old": -1,
+      "part": "regional sequence",
+      "place": "",
+      "quote": "The 13 chapters cover an immense temporal range, from 10,000 BC to the 1530s",
+      "source": {
+        "class": "curated",
+        "credit": "Susan Elizabeth Ramírez · 2006",
+        "title": "Ancient Cuzco: Heartland of the Inca",
+        "url": "https://doi.org/10.1215/00182168-86-1-139"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "sacsayhuaman-7ea5c49b",
+      "kind": "observation",
+      "note": "LiDAR revealed previously unknown structures and probable quarry faces in the west-northwest sector.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "previously unknown structures and probable quarry faces in the W-NW sector",
+      "source": {
+        "class": "curated",
+        "credit": "Nicodemo Abate · 2026",
+        "title": "LiDAR survey of the Sacsayhuamán archaeological site (Cuzco, Peru)",
+        "url": "https://doi.org/10.5281/zenodo.23135918"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-864fdf01",
+      "kind": "interpretation",
+      "note": "The FNIZ model is described as recently validated and based on global distance fractions encoding Earth's spherical harmonic structure.",
+      "old": -1,
+      "part": "FNIZ model",
+      "place": "",
+      "quote": "Recent validation of the Fraction-Network Interface-Zone (FNIZ) model demonstrates that a small set of global distance fractions (lambda/3, lambda/5, lambda/20) encode Earth's spherical harmonic structure",
+      "source": {
+        "class": "curated",
+        "credit": "Dylan Schofield · 2026",
+        "title": "Predictable Earth, Survivable Places: The Monumentalization of Aquifer-Cave Nodes After Environmental Cataclysm",
+        "url": "https://doi.org/10.5281/zenodo.18421974"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-8ec0f40b",
+      "kind": "observation",
+      "note": "Blocks are cut and fitted so tightly that a sheet of paper will not pass between many of them, with rounded corners and inward-leaning walls.",
+      "old": -1,
+      "part": "Joints and block shaping of the terrace walls",
+      "place": "Sacsayhuamán",
+      "quote": "The stones are so closely spaced that a single piece of paper will not fit between many of the stones. This precision, combined with the rounded corners of the blocks, the variety of their interlocking shapes, and the way the walls lean inward",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-97797333",
+      "kind": "interpretation",
+      "note": "After the siege of Cusco the Spaniards quarried the complex block by block for colonial buildings, leaving mainly stones too large to move.",
+      "old": -1,
+      "part": "Spanish dismantling for colonial Cusco",
+      "place": "Sacsayhuamán",
+      "quote": "Following the siege of Cusco , the Spaniards began to use Sacsayhuamán as a source of stones for building Spanish Cuzco; within a few years, they had taken apart and demolished much of the complex.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-99b829e9",
+      "kind": "observation",
+      "note": "Pedro Pizarro records storerooms within the complex filled with arms, lances, arrows, darts, clubs, shields and litters.",
+      "old": -1,
+      "part": "Storage rooms with military equipment",
+      "place": "Sacsayhuamán",
+      "quote": "Pedro Pizarro described in detail storage rooms that were within the complex and filled with military equipment.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-9d01e343",
+      "kind": "interpretation",
+      "note": "FNIZ nodes are proposed as predictable Earth-behavior zones where groundwater, bedrock stability and subsurface voids respond repeatably to environmental stress.",
+      "old": -1,
+      "part": "FNIZ node behavior",
+      "place": "",
+      "quote": "FNIZ nodes correspond to predictable Earth behavior zones, where groundwater, bedrock stability, and subsurface voids respond to environmental stress in repeatable ways",
+      "source": {
+        "class": "curated",
+        "credit": "Dylan Schofield · 2026",
+        "title": "Predictable Earth, Survivable Places: The Monumentalization of Aquifer-Cave Nodes After Environmental Cataclysm",
+        "url": "https://doi.org/10.5281/zenodo.18421974"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-ab053671",
+      "kind": "interpretation",
+      "note": "The GIS analysis is presented as evidence for possible ritual and ceremonial use of parts of Muyuqmarka, including ceremonies involving natural entities and the deceased.",
+      "old": -1,
+      "part": "Muyuqmarka",
+      "place": "Sacsayhuamán",
+      "quote": "insight into potential uses of these areas including places of ritual, and ceremonies involving both natural entities and the deceased",
+      "source": {
+        "class": "curated",
+        "credit": "Logan Hudson · 2026",
+        "title": "Where mountaintops are found below the Earth: An archaeological and GIS analysis of the Andean megalithic fortress Sacsayhuaman, Cusco, Peru",
+        "url": "https://hdl.handle.net/1828/24040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-b0314704",
+      "kind": "observation",
+      "note": "LiDAR revealed structures, roads and terraces descending the mountainside under dense vegetation.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "structures, roads and terraces descending the mountainside under dense vegetation",
+      "source": {
+        "class": "curated",
+        "credit": "Nicodemo Abate · 2026",
+        "title": "LiDAR survey of the Sacsayhuamán archaeological site (Cuzco, Peru)",
+        "url": "https://doi.org/10.5281/zenodo.23135918"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-b2deeefa",
+      "kind": "interpretation",
+      "note": "Sacsayhuamán is described as a megalithic stone fortress built by the Inka and destroyed in the colonial period.",
+      "old": -1,
+      "part": "megalithic stone construction",
+      "place": "Sacsayhuamán",
+      "quote": "Sacsayhuaman is a megalithic fortress built in stone by the Inka that was destroyed during Peru’s colonial period.",
+      "source": {
+        "class": "curated",
+        "credit": "Logan Hudson · 2026",
+        "title": "Where mountaintops are found below the Earth: An archaeological and GIS analysis of the Andean megalithic fortress Sacsayhuaman, Cusco, Peru",
+        "url": "https://hdl.handle.net/1828/24040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-b3460a92",
+      "kind": "observation",
+      "note": "The Chinkana Grande beneath Sacsayhuaman is estimated to comprise more than 8,000 metres of galleries and corridors.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Sacsayhuamán",
+      "quote": "| Estimated length | 8,000+ meters of galleries and corridors |",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sacsayhuamán",
+        "title": "Inside the Inca Chinkana in Cusco (2025): Breakthrough Excavations Beneath Sacsayhuamán",
+        "url": "https://view-peru.com/blog/inca-chinkana-in-cusco-2025"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-b6764783",
+      "kind": "observation",
+      "note": "The large plaza could hold thousands and is described as designed for communal ceremonial activities, with some large structures possibly used in rituals.",
+      "old": -1,
+      "part": "Great plaza",
+      "place": "Sacsayhuamán",
+      "quote": "The large plaza, capable of holding thousands of people, was designed for communal ceremonial activities. Several of the large structures at the site may also have been used during rituals.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-b93e7908",
+      "kind": "interpretation",
+      "note": "Archaeological discoveries at Sacsayhuamán are cited as shedding light on Inka architectural achievement and urban planning sophistication.",
+      "old": -1,
+      "part": "architecture and urban planning",
+      "place": "Sacsayhuamán",
+      "quote": "Archaeological discoveries at significant sites such as Machu Picchu, Sacsayhuaman, and Ollantaytambo shed light on the architectural achievements and urban planning sophistication of the Inca.",
+      "source": {
+        "class": "curated",
+        "credit": "Winda Purwanti · 2024",
+        "title": "Unveiling the Secrets of the Inca Kingdom: Insights from Archaeological Findings in Peruvian History",
+        "url": "https://journals.ristek.or.id/index.php/jiph/article/view/99"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "sacsayhuaman-bafb7b57",
+      "kind": "observation",
+      "note": "Sacsayhuamán is a megalithic fortress built in stone by the Inka and destroyed during the colonial period.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Sacsayhuamán",
+      "quote": "Sacsayhuaman is a megalithic fortress built in stone by the Inka that was destroyed during Peru’s colonial period.",
+      "source": {
+        "class": "curated",
+        "credit": "Logan Hudson · 2026",
+        "title": "Where mountaintops are found below the Earth: An archaeological and GIS analysis of the Andean megalithic fortress Sacsayhuaman, Cusco, Peru",
+        "url": "https://hdl.handle.net/1828/24040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "sacsayhuaman-bd447b78",
+      "kind": "observation",
+      "note": "Cieza de León saw a hewn stone near the fortress measuring 260 of his palmos in circuit, said by locals to have been abandoned in transit.",
+      "old": -1,
+      "part": "Abandoned hewn stone near the fortress",
+      "place": "Sacsayhuamán",
+      "quote": "I beheld, near the fortress, a stone which measured 260 of my palmos in circuit, and so high that it looked as if it was in its original position. All the Indians say that the stone got tired at this point",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-d141260d",
+      "kind": "interpretation",
+      "note": "Sacsayhuamán was destroyed during Peru's colonial period.",
+      "old": -1,
+      "part": "colonial destruction",
+      "place": "Sacsayhuamán",
+      "quote": "was destroyed during Peru’s colonial period",
+      "source": {
+        "class": "curated",
+        "credit": "Logan Hudson · 2026",
+        "title": "Where mountaintops are found below the Earth: An archaeological and GIS analysis of the Andean megalithic fortress Sacsayhuaman, Cusco, Peru",
+        "url": "https://hdl.handle.net/1828/24040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "sacsayhuaman-d6dff13c",
+      "kind": "observation",
+      "note": "Part of the entrance to the Chinkana is sculpted like a serpent's head, a symbol of Ukhu Pacha, the underworld.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "| Shape | Part of the entrance is sculpted like a serpent’s head, symbol of Ukhu Pacha (underworld) |",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sacsayhuamán",
+        "title": "Inside the Inca Chinkana in Cusco (2025): Breakthrough Excavations Beneath Sacsayhuamán",
+        "url": "https://view-peru.com/blog/inca-chinkana-in-cusco-2025"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-db0a1950",
+      "kind": "interpretation",
+      "note": "Bauer and peers call Sacsayhuamán a fortress while also acknowledging its role as a ceremonial center and storage site.",
+      "old": -1,
+      "part": "fortress versus ceremonial center and storage site",
+      "place": "Sacsayhuamán",
+      "quote": "this mindset leads him and many of his peers to describe Sacsayhuaman as a “fortress,” at the same time that he acknowledges its role as a ceremonial center and as a storage site",
+      "source": {
+        "class": "curated",
+        "credit": "Susan Elizabeth Ramírez · 2006",
+        "title": "Ancient Cuzco: Heartland of the Inca",
+        "url": "https://doi.org/10.1215/00182168-86-1-139"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "sacsayhuaman-e080f1e3",
+      "kind": "interpretation",
+      "note": "The model proposes that populations moved toward caves, shafts and aquifer-connected subsurface spaces during environmental disruption and later monumentalized them.",
+      "old": -1,
+      "part": "caves, shafts and aquifer-connected spaces",
+      "place": "",
+      "quote": "human populations preferentially moved toward caves, shafts, and aquifer-connected subsurface spaces",
+      "source": {
+        "class": "curated",
+        "credit": "Dylan Schofield · 2026",
+        "title": "Predictable Earth, Survivable Places: The Monumentalization of Aquifer-Cave Nodes After Environmental Cataclysm",
+        "url": "https://doi.org/10.5281/zenodo.18421974"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "sacsayhuaman-e0903fc0",
+      "kind": "observation",
+      "note": "The terrace walls contain limestone blocks estimated between 128 and almost 200 tonnes, among the largest used in pre-Hispanic America.",
+      "old": -1,
+      "part": "Largest limestone block in the terrace walls",
+      "place": "Sacsayhuamán",
+      "quote": "Estimates for the weight of the largest Limestone block vary from 128 tonnes to almost 200 tonnes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "sacsayhuaman-e7145389",
+      "kind": "interpretation",
+      "note": "The FNIZ framework treats Sacsayhuamán as a case study of megalithic architecture marking a long-lived aquifer-cave node.",
+      "old": -1,
+      "part": "aquifer-cave node",
+      "place": "Sacsayhuamán",
+      "quote": "Using case studies including Giza Plateau, Sacsayhuaman, and Chavin de Huantar, we argue that megalithic architecture often marks long-lived aquifer-cave nodes",
+      "source": {
+        "class": "curated",
+        "credit": "Dylan Schofield · 2026",
+        "title": "Predictable Earth, Survivable Places: The Monumentalization of Aquifer-Cave Nodes After Environmental Cataclysm",
+        "url": "https://doi.org/10.5281/zenodo.18421974"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-edc2df2c",
+      "kind": "interpretation",
+      "note": "Bauer's synthesis draws on excavations and analyses of pottery, ice cores and lake sediment cores for the Cuzco region.",
+      "old": -1,
+      "part": "excavation and environmental analyses",
+      "place": "",
+      "quote": "based on both archaeological data (including excavations and analyses of pottery, ice cores, and lake sediment cores) and published historical documents",
+      "source": {
+        "class": "curated",
+        "credit": "Susan Elizabeth Ramírez · 2006",
+        "title": "Ancient Cuzco: Heartland of the Inca",
+        "url": "https://doi.org/10.1215/00182168-86-1-139"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "sacsayhuaman-ee1a69d4",
+      "kind": "interpretation",
+      "note": "A 2024 UAV LiDAR survey covering about 69 ha revealed probable quarry faces and previously unknown structures in the W-NW sector.",
+      "old": -1,
+      "part": "W-NW probable quarry faces and structures",
+      "place": "Sacsayhuamán",
+      "quote": "previously unknown structures and probable quarry faces in the W-NW sector",
+      "source": {
+        "class": "curated",
+        "credit": "Nicodemo Abate · 2026",
+        "title": "LiDAR survey of the Sacsayhuamán archaeological site (Cuzco, Peru)",
+        "url": "https://doi.org/10.5281/zenodo.23135918"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-f123d819",
+      "kind": "observation",
+      "note": "The longest of the three terrace walls runs about 400 m and stands about 6 m tall, with an estimated stone volume over 6,000 cubic meters.",
+      "old": -1,
+      "part": "Three massive terrace walls",
+      "place": "Sacsayhuamán",
+      "quote": "The longest of the three walls is about 400 meters. They are about 6 meters tall. The estimated volume of stone is over 6,000 cubic meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "sacsayhuaman-f2a2f025",
+      "kind": "interpretation",
+      "note": "GIS analysis of potsherd assemblages excavated at Sacsayhuaman shows sectional use of the site and suggests places of ritual and ceremonies involving natural entities and the deceased.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Sacsayhuamán",
+      "quote": "By using archaeological excavation data of the potsherd assemblages collected from Sacsayhuaman, this GIS analysis demonstrates where sectional use of the site is being seen alongside insight into potential uses of these areas including places of ritual, and ceremonies involving both natural",
+      "source": {
+        "class": "curated",
+        "credit": "Logan Hudson · 2026",
+        "title": "Where mountaintops are found below the Earth: An archaeological and GIS analysis of the Andean megalithic fortress Sacsayhuaman, Cusco, Peru",
+        "url": "https://hdl.handle.net/1828/24040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-f9f116d8",
+      "kind": "observation",
+      "note": "The stones were reportedly moved an estimated 35 km from Rumicolca, a transport distance rather than a construction date.",
+      "old": -1,
+      "part": "Stone transport from Rumicolca",
+      "place": "Sacsayhuamán",
+      "quote": "These stones were moved an estimated 35 km (22 miles) from Rumicolca .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "sacsayhuaman-fedd0b60",
+      "kind": "interpretation",
+      "note": "An attributed interpretation holds that the precision, rounded corners, interlocking shapes and inward lean helped the walls survive Cuzco's earthquakes.",
+      "old": -1,
+      "part": "Earthquake resistance of the terrace walls",
+      "place": "Sacsayhuamán",
+      "quote": "This precision, combined with the rounded corners of the blocks, the variety of their interlocking shapes, and the way the walls lean inward, is thought to have helped the ruins survive devastating earthquakes in Cuzco.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sacsayhuamán",
+        "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sacsayhuamán · Sideways view of the walls of Sacsayhuamán showing the details of the stonework and the angle of the walls.",
+      "license": "CC BY-SA 4.0",
+      "place": "Sacsayhuamán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_05.JPG/500px-Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_05.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_05.JPG"
+    },
+    {
+      "author": "Sharonkuei",
+      "credit": "Sharonkuei · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sacsayhuamán · Close up of stone wall at Sacsayhuamán.",
+      "license": "CC BY-SA 4.0",
+      "place": "Sacsayhuamán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Sacsayhuaman-Inca_stone.jpg/500px-Sacsayhuaman-Inca_stone.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuaman-Inca_stone.jpg"
+    },
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Muyuq Marka · Muyuq Marka at Sacsayhuamán.",
+      "license": "CC BY-SA 4.0",
+      "place": "Muyuq Marka",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_21.JPG/500px-Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_21.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_21.JPG"
+    },
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sacsayhuamán · Sacsayhuamán, Cusco, Perú, 2015-07-31, DD 27.",
+      "license": "CC BY-SA 4.0",
+      "place": "Sacsayhuamán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_27.JPG/500px-Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_27.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_27.JPG"
+    },
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sacsayhuamán · Sacsayhuamán, Cusco, Perú, 2015-07-31, DD 28-30 PAN.",
+      "license": "CC BY-SA 4.0",
+      "place": "Sacsayhuamán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_28-30_PAN.JPG/500px-Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_28-30_PAN.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_28-30_PAN.JPG"
+    },
+    {
+      "author": "Tydence Davis from Las Vegas",
+      "credit": "Tydence Davis from Las Vegas · CC BY 2.0",
+      "kind": "Images",
+      "label": "Sacsayhuamán · Sacsayhuaman Panorama.",
+      "license": "CC BY 2.0",
+      "place": "Sacsayhuamán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Sacsayhuaman_Panorama.jpg/500px-Sacsayhuaman_Panorama.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuaman_Panorama.jpg"
+    }
+  ],
+  "site": "Sacsayhuamán"
+}

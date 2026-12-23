@@ -1,0 +1,181 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "creswell-crags-0910a2c1",
+      "kind": "observation",
+      "note": "The first official excavations at Creswell Crags were carried out from 1875 to 1878, uncovering the remains of Late Pleistocene mammals and evidence of Middle and Upper Palaeolithic people (Mello, 1875; Dawkins, 1876, 1877; Dawkins and Mello, 1879).",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Creswell Crags",
+      "quote": "The first official excavations at Creswell Crags were carried out from 1875 to 1878, uncovering the remains of Late Pleistocene mammals and evidence of Middle and Upper Palaeolithic people (Mello, 1875; Dawkins, 1876, 1877; Dawkins and Mello, 1879).",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Creswell Crags",
+        "title": "The first official excavations at Creswell Crags were carried out from 1875 to 1878, uncovering the remains of Late Pleistocene mammals and evidence of Middle and Upper Palaeolithi",
+        "url": "https://eprints.whiterose.ac.uk/id/eprint/231492/1/KUYKENDALL%20et%20al_qn-165_2_creswell-crags.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "creswell-crags-1a8f718d",
+      "kind": "observation",
+      "note": "Church Hole cave may be named only for its resemblance, seen from the entrance grille, to looking down the nave of a church.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "Looking into the cave from the entrance grille is very like looking down the nave of a church and there may be no more to the name than this resemblance.",
+      "source": {
+        "class": "curated",
+        "credit": "Roger M. Jacobi · 2007",
+        "title": "The Stone Age Archaeology of Church Hole, Creswell Crags, Nottinghamshire",
+        "url": "https://doi.org/10.1093/oso/9780199299171.003.0012"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "creswell-crags-1b01ed40",
+      "kind": "observation",
+      "note": "Excavations in Pin Hole Cave began in September 1924 at a point 23 feet from the entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Excavations on behalf of the Research Committee for the Archæological Excavation of Derbyshire Caves (British Association and Royal Anthropological Institute) were commenced by the writer in the Pin Hole Cave, Creswell Crags, in September, 1924, at a point 23 feet from the entrance, where the",
+      "source": {
+        "class": "curated",
+        "credit": "A. Leslie Armstrong · 1929",
+        "title": "Pin Hole Cave Excavations, Creswell Crags, Derbyshire. Discovery of an Engraved Drawing of a Masked Human Figure",
+        "url": "https://doi.org/10.1017/s0958841800025710"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "creswell-crags-7df8db27",
+      "kind": "observation",
+      "note": "Small chambers lie on either side of the Church Hole entrance; the better defined is chamber B, on the western side.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "On either side of the entrance are small chambers of which the more clearly defined is that on the western (right-hand) side—‘chamber B’.",
+      "source": {
+        "class": "curated",
+        "credit": "Roger M. Jacobi · 2007",
+        "title": "The Stone Age Archaeology of Church Hole, Creswell Crags, Nottinghamshire",
+        "url": "https://doi.org/10.1093/oso/9780199299171.003.0012"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "creswell-crags-a0843c27",
+      "kind": "observation",
+      "note": "Church Hole rises steeply at its inner end to a blocked crevice near the top of the Permian Lower Magnesian Limestone outcrop.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Creswell Crags",
+      "quote": "It rises steeply at its inner end to terminate in a blocked crevice near the top of the Permian Lower Magnesian Limestone outcrop.",
+      "source": {
+        "class": "curated",
+        "credit": "Roger M. Jacobi · 2007",
+        "title": "The Stone Age Archaeology of Church Hole, Creswell Crags, Nottinghamshire",
+        "url": "https://doi.org/10.1093/oso/9780199299171.003.0012"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "creswell-crags-c15a046d",
+      "kind": "observation",
+      "note": "Church Hole consists of a narrow passage, variously called chamber A, the long passage or the main passage (A), which is horizontal for much of its length.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church Hole",
+      "quote": "The cave (Fig. 7.1) consists of a narrow passage, variously termed ‘chamber A’, ‘long passage’, or ‘main passage (A)’, which is horizontal for much of its length.",
+      "source": {
+        "class": "curated",
+        "credit": "Roger M. Jacobi · 2007",
+        "title": "The Stone Age Archaeology of Church Hole, Creswell Crags, Nottinghamshire",
+        "url": "https://doi.org/10.1093/oso/9780199299171.003.0012"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "creswell-crags-d26c312f",
+      "kind": "observation",
+      "note": "Creswellian stone tools have also been found in temporally equivalent sediments elsewhere in Britain, as distant as Kents Cavern in Devon.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Creswell Crags",
+      "quote": "Creswellian stone tools have also been found in temporally equivalent sediments elsewhere in Britain, as distant as Kents Cavern in Devon.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Creswell Crags",
+        "url": "https://en.wikipedia.org/wiki/Creswell_Crags"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave",
+        "layers"
+      ],
+      "id": "creswell-crags-d85873f1",
+      "kind": "observation",
+      "note": "Pin Hole Cave has a lower cave-earth 10 to 11 feet thick containing three lower Palaeolithic cultural zones, the lowest 13 feet beneath the cave floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Creswell Crags",
+      "quote": "The lower cave-earth, 10 to 11 feet in thickness, contains three lower Palæolithic cultural zones, the lowest of which is 13 feet beneath the floor of the cave.",
+      "source": {
+        "class": "curated",
+        "credit": "A. Leslie Armstrong · 1929",
+        "title": "Pin Hole Cave Excavations, Creswell Crags, Derbyshire. Discovery of an Engraved Drawing of a Masked Human Figure",
+        "url": "https://doi.org/10.1017/s0958841800025710"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave",
+        "layers"
+      ],
+      "id": "creswell-crags-dd4c0af3",
+      "kind": "observation",
+      "note": "Pin Hole Cave has an upper cave-earth 6 to 7 feet thick, mostly sealed beneath stalagmite or breccia, with artifacts ranging from Upper Mousterian at the base to Magdalenian at the top.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Creswell Crags",
+      "quote": "The section embraces an upper cave-earth from 6 to 7 feet in thickness, mostly sealed beneath stalagmite, or breccia, and containing artifacts ranging in time from Upper Mousterian at its base to Magdalenian at the top.",
+      "source": {
+        "class": "curated",
+        "credit": "A. Leslie Armstrong · 1929",
+        "title": "Pin Hole Cave Excavations, Creswell Crags, Derbyshire. Discovery of an Engraved Drawing of a Masked Human Figure",
+        "url": "https://doi.org/10.1017/s0958841800025710"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Creswell Crags"
+}

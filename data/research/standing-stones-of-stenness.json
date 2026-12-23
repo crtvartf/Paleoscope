@@ -1,0 +1,120 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "standing-stones-of-stenness-24958891",
+      "kind": "observation",
+      "note": "The entrance faces the Neolithic Barnhouse Settlement, found beside the Loch of Harray.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The entrance faces towards the Neolithic Barnhouse Settlement which has been found adjacent to the Loch of Harray .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Standing Stones of Stenness",
+        "url": "https://en.wikipedia.org/wiki/Standing_Stones_of_Stenness"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "standing-stones-of-stenness-24a6a3bd",
+      "kind": "observation",
+      "note": "The ditch is cut into rock by as much as 2 m, is 7 m wide and is surrounded by an earth bank, with a single entrance causeway on the north side.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The ditch is cut into rock by as much as 2 m (6.6 ft) and is 7 m (23 ft) wide, surrounded by an earth bank, with a single entrance causeway on the north side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Standing Stones of Stenness",
+        "url": "https://en.wikipedia.org/wiki/Standing_Stones_of_Stenness"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "standing-stones-of-stenness-599e10e6",
+      "kind": "observation",
+      "note": "The Ring of Brodgar lies about 1.2 km north-west of the Standing Stones of Stenness, across the stream and near the tip of the isthmus between the two lochs.",
+      "old": -1,
+      "part": "general",
+      "place": "",
+      "quote": "the Ring of Brodgar lies about 1.2 km (0.75 mi) away to the north-west, across the stream and near the tip of the isthmus formed between the two lochs",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Standing Stones of Stenness",
+        "url": "https://en.wikipedia.org/wiki/Standing_Stones_of_Stenness"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "menhir"
+      ],
+      "id": "standing-stones-of-stenness-807f28f7",
+      "kind": "observation",
+      "note": "Four stones up to about 5 m high are the remains of a stone circle of up to 12 stones, laid out as an ellipse about 32 m across on a levelled platform 44 m across, surrounded by a ditch.",
+      "old": -1,
+      "part": "general",
+      "place": "Standing Stones of Stenness",
+      "quote": "Four, up to about 5 m (16 ft) high, were originally elements of a stone circle of up to 12 stones, laid out in an ellipse about 32 m (105 ft) diameter on a levelled platform of 44 m (144 ft) diameter surrounded by a ditch.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Standing Stones of Stenness",
+        "url": "https://en.wikipedia.org/wiki/Standing_Stones_of_Stenness"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "standing-stones-of-stenness-b6569f1f",
+      "kind": "observation",
+      "note": "The stream beside the stones is now bridged but was once crossed by a stepping-stone causeway.",
+      "old": -1,
+      "part": "general",
+      "place": "Standing Stones of Stenness",
+      "quote": "The stream is now bridged, but at one time was crossed by a stepping stone causeway",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Standing Stones of Stenness",
+        "url": "https://en.wikipedia.org/wiki/Standing_Stones_of_Stenness"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "standing-stones-of-stenness-ea0d72ac",
+      "kind": "observation",
+      "note": "Maeshowe chambered cairn lies about 1.2 km east of the Standing Stones of Stenness.",
+      "old": -1,
+      "part": "general",
+      "place": "Standing Stones of Stenness",
+      "quote": "Maeshowe chambered cairn is about 1.2 km (0.75 mi) to the east of the Standing Stones of Stenness",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Standing Stones of Stenness",
+        "url": "https://en.wikipedia.org/wiki/Standing_Stones_of_Stenness"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Standing Stones of Stenness"
+}

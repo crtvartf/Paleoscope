@@ -1,0 +1,64 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "yesilova-hoyuk-6bc957d3",
+      "kind": "observation",
+      "note": "Industrial items from the Neolithic, Early Bronze and Late Roman periods include awls, spatulas, tool handles and drills, weaving tools such as shuttles, carpet combs and perforated needles, and weapons such as arrows, spearheads and daggers.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Shafts",
+      "quote": "Among the industrial items, there are tools for daily work such as awls, spatulas, tool handles, drills from the Neolithic Age, Early Bronze and Late Roman periods, as well as weaving tools such as shuttles, carpet combs, perforated needles, and weapons such as arrows, spearheads and daggers.",
+      "source": {
+        "class": "curated",
+        "credit": "H.Taner Bulut, Zafer Derin · 2021",
+        "title": "İZMİR YEŞİLOVA HÖYÜK KEMİK ENDÜSTRİSİ ÜZERİNE TEKNO-TİPOLOJİ",
+        "url": "https://doi.org/10.22520/tubaar2021.29.007"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core",
+        "layers"
+      ],
+      "id": "yesilova-hoyuk-b53fe9d4",
+      "kind": "observation",
+      "note": "A drilled sample section revealed a first cultural layer of the late Roman-early Byzantine period and the outlines of two further layers dating to the Chalcolithic and Neolithic.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Yeşilova Höyük",
+      "quote": "A drilled sample section disclosed a first cultural layer associated with the late Roman –early Byzantine period, and still more importantly, allowed the outlines of two additional layers, which date from the Calcolithic and Neolithic Ages, to be made out.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Yeşilova Höyük",
+        "url": "https://en.wikipedia.org/wiki/Ye%C5%9Filova_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yesilova-hoyuk-f4fadb31",
+      "kind": "observation",
+      "note": "Yeşilova Höyük, the oldest settlement in İzmir, is important for understanding the Neolithic transition in Northwestern Anatolia and the Carpathian Basin.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Yeşilova Höyük",
+      "quote": "This research explores the archaeological significance of Yeşilova Höyük, the oldest settlement in İzmir, and its role in understanding the Neolithic transition in Northwestern Anatolia and the Carpathian Basin.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Yeşilova Höyük",
+        "title": "Yeşilova Höyük, Beginnings - New Research in the Appearance of the Neolithic between Northwestern Anatolia and the Carpathian Basin\", Papers of the International Workshop 8th-9th April 2009, Istanbul, Editor Raiko Krauß, Foschungscluster 1, Leidorf 2011, 95-106",
+        "url": "https://www.academia.edu/9371028/Ye%C5%9Filova_H%C3%B6y%C3%BCk_Beginnings_New_Research_in_the_Appearance_of_the_Neolithic_between_Northwestern_Anatolia_and_the_Carpathian_Basin_Papers_of_the_International_Workshop_8th_9th_April_2009_Istanbul_Editor_Raiko_Krau%C3%9F_Foschungscluster_1_Leidorf_2011_95_106"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Yeşilova Höyük"
+}

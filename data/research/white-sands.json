@@ -1,0 +1,122 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "track"
+      ],
+      "id": "white-sands-0ceb5a64",
+      "kind": "observation",
+      "note": "The 61 footprints lie at the shore of the dried ice-age Lake Otero in the Tularosa Basin.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "The 61 footprints are located at the shore of a dried up ice age era lake, Lake Otero in the Tularosa Basin .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "White Sands footprints",
+        "url": "https://en.wikipedia.org/wiki/White_Sands_footprints"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "track"
+      ],
+      "id": "white-sands-20ee54a0",
+      "kind": "observation",
+      "note": "The prints were laid on the shore of the now-dry lake when the regional climate was less arid.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "White Sands",
+      "quote": "The prints were laid on the shores of the now-dry lake at a time when the climate in the region was less arid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "White Sands footprints",
+        "url": "https://en.wikipedia.org/wiki/White_Sands_footprints"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "white-sands-4d7501e7",
+      "kind": "observation",
+      "note": "The barchans and crescentic ridges of the main dune body developed in the Early Holocene, driven by salty groundwater and extensive gypsum exposures available for deflation, likely due to aridity.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "White Sands",
+      "quote": "Barchans and crescentic ridges comprising the main dune body developed in the Early Holocene in response to elevated salinity in local ground water and extensive exposures of gypsum available for deflation, likely due to aridity.",
+      "source": {
+        "class": "curated",
+        "credit": "Vance T. Holliday, Matthew T. Cuba, Wayne Lee, Jason D. Windingstad et al. · 2023",
+        "title": "Onset of dune construction based on archaeological evidence, White Sands, New Mexico",
+        "url": "https://doi.org/10.1017/qua.2023.22"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "track"
+      ],
+      "id": "white-sands-a4c24335",
+      "kind": "interpretation",
+      "note": "One explanation of the footprint pattern is that teenagers and children were given tasks such as fetching and carrying near the lake bed, while adults were engaged elsewhere in more skilled activities.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "White Sands",
+      "quote": "One explanation of this finding is that the teenagers and children were assigned tasks such as 'fetching and carrying' near the lake bed, whereas the adults were engaged elsewhere in more skilled activities.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "White Sands footprints",
+        "url": "https://en.wikipedia.org/wiki/White_Sands_footprints"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "track",
+        "carbon"
+      ],
+      "id": "white-sands-b89d74e0",
+      "kind": "observation",
+      "note": "Radiocarbon dating in 2021 of seeds in the sediment layers placed the footprints between 21,000 and 23,000 years ago.",
+      "old": 23000,
+      "part": "host rock and sediment",
+      "place": "White Sands",
+      "quote": "In 2021 they were radiocarbon dated , based on seeds found in the sediment layers, to between 21,000 and 23,000 years ago.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "White Sands footprints",
+        "url": "https://en.wikipedia.org/wiki/White_Sands_footprints"
+      },
+      "young": 21000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "white-sands-eed6eabe",
+      "kind": "observation",
+      "note": "White Sands, a National Monument and adjoining Missile Range in southern New Mexico, occupies the dry bed of an ice-age lake where an active gypsum dunefield meets erodible playa sediments.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "White Sands",
+      "quote": "The White Sands complex, a National Monument and adjoining Missile Range in southern New Mexico, occupies the dry bed of an ice-age lake where an active gypsum dunefield abuts erodible playa sediments.",
+      "source": {
+        "class": "curated",
+        "credit": "Warren H. White, Nicole Pauly Hyslop, Krystyna Trzepla, Sinan Yatkin et al. · 2014",
+        "title": "Regional transport of a chemically distinctive dust: Gypsum from White Sands, New Mexico (USA)",
+        "url": "https://doi.org/10.1016/j.aeolia.2014.10.001"
+      },
+      "young": -1
+    }
+  ],
+  "site": "White Sands"
+}

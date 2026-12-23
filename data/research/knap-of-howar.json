@@ -1,0 +1,45 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "knap-of-howar-1e34d722",
+      "kind": "phase",
+      "note": "Anna Ritchie concluded that the site represents the remains of a small Neolithic farmstead belonging to people who used Unstan Ware pottery during the period approximately 3500-3100 BC.",
+      "old": 5500,
+      "part": "construction sequence and reuse",
+      "place": "Knap of Howar",
+      "quote": "the site represents the remains of a small Neolithic farmstead belonging to people who used Unstan Ware [pottery] during the period approximately 3500-3100 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Knap of Howar",
+        "title": "# The Knap of Howar, Papa Westray ## Re-excavation Two seasons of excavation took place – in 1973 and 1975 – with archaeologist Anna Ritchie at the helm. As well as re-excavating t",
+        "url": "https://www.nessofbrodgar.co.uk/knap-of-howar"
+      },
+      "young": 5100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "knap-of-howar-8c963ebc",
+      "kind": "observation",
+      "note": "New radiocarbon dating and stratigraphy attest activity in the area from possibly the Mesolithic through successive phases of Neolithic farming and settlement, ending with the building of the stone buildings in the later 4th millennium BC.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Knap of Howar",
+      "quote": "Supported by new radiocarbon dating and stratigraphic information, activity in this area is attested potentially from the Mesolithic period through successive phases of Neolithic farming and settlement, culminating in the construction of the stone buildings in the latter part of the 4th millennium",
+      "source": {
+        "class": "curated",
+        "credit": "Hazel Moore, Graeme Wilson, Seren Griffiths · 2025",
+        "title": "Revisiting Knap of Howar, Papa Westray, Orkney",
+        "url": "https://doi.org/10.9750/psas.154.1422"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Knap of Howar"
+}

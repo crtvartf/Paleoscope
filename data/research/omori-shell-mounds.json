@@ -1,0 +1,122 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "house"
+      ],
+      "id": "omori-shell-mounds-12ddf323",
+      "kind": "observation",
+      "note": "Morse's excavation report noted a shell layer and dwellings from the latter half of the Jomon period near where the Omori Shell Mounds Monument stands today.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ōmori Shell Mounds",
+      "quote": "The excavation report also noted that a shell layer and dwellings from the latter half of the Jomon period were discovered near the location where the Omori Shell Mounds Monument rests today.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ōmori Shell Mounds",
+        "title": "Morse’s excavation, naturalist Minakata Kumagusu collected earthenware and bones from the Omori Shell Mounds in 1885. Later in 1908, author Emi Suiin performed an unsanctioned exca",
+        "url": "https://www.city.shinagawa.tokyo.jp/jigyo/06/historyhp/en/midokoro/otona/kaisetsu/documents/cs02_eng.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "omori-shell-mounds-3920782d",
+      "kind": "observation",
+      "note": "Morse's report \"The Shell Mounds of Omori\" was a standout survey report for its time, with a large catalogue of discoveries.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ōmori Shell Mounds",
+      "quote": "“The Shell Mounds of Omori” was a standout survey report at the time, featuring a large catalogue of discoveries.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ōmori Shell Mounds",
+        "title": "The Birthplace of Japanese Archaeology The Omori Shell Mounds are considered the birthplace of Japanese archaeology as they are the first place a scientific archeological survey wa",
+        "url": "https://www.city.shinagawa.tokyo.jp/jigyo/06/historyhp/en/pdf/tagengo_commentary_sheet/tagengo_commentary_sheet_eng/PDF_eng/eng02.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "tool",
+        "remains"
+      ],
+      "id": "omori-shell-mounds-4195be84",
+      "kind": "observation",
+      "note": "The artefacts found were mainly Jomon pottery, stone tools, bone tools, and animal and human bones, displayed at the university museum in 1879.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ōmori Shell Mounds",
+      "quote": "The artifacts found were mainly Jōmon pottery , stone tools , bone tools, and animal and human bones, which were displayed at the university's museum in 1879.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ōmori Shell Mounds",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Cmori_Shell_Mounds"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "omori-shell-mounds-502118ae",
+      "kind": "observation",
+      "note": "Using his position at the newly established Tokyo Imperial University, Edward Morse excavated the shell midden several times between September and November 1877.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ōmori Shell Mounds",
+      "quote": "Using his position and influence at the newly established Tokyo Imperial University , he conducted an archaeological excavation of the shell midden several times from September to November 1877.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ōmori Shell Mounds",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Cmori_Shell_Mounds"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "omori-shell-mounds-7b38853d",
+      "kind": "observation",
+      "note": "Morse kept no records of the details of the excavation itself, and over the years the exact location of the site became uncertain.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ōmori Shell Mounds",
+      "quote": "However, Morse kept no records of the details of the excavation itself, and over the years, the exact location of the site became uncertain.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ōmori Shell Mounds",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Cmori_Shell_Mounds"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "omori-shell-mounds-9afd3bb3",
+      "kind": "observation",
+      "note": "The shells, pottery and other items Morse excavated are mostly held at the University Museum of the University of Tokyo and were designated National Important Cultural Properties in 1975.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ōmori Shell Mounds",
+      "quote": "The shells, pottery, and other items that Dr. Morse excavated are mostly stored at the University Museum of the University of Tokyo and were designated as National Important Cultural Properties in 1975.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ōmori Shell Mounds",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Cmori_Shell_Mounds"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ōmori Shell Mounds"
+}

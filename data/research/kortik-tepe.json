@@ -1,0 +1,197 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "kortik-tepe-01c11d96",
+      "kind": "observation",
+      "note": "All houses are round, with dirt floors and single-leaf walls of unworked stones.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Körtik Tepe",
+      "quote": "All houses are round in plan with dirt floors surrounded by single-leaf walls of unworked stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Körtik Tepe",
+        "title": "All data indicate that Körtik Tepe is a permanent settlement (Özkaya and San 2007). Excavations during 2005-2009 showed that there are at least six separate architectural layers. I",
+        "url": "https://www.exoriente.org/repository/NEO-LITHICS/NEO-LITHICS_2009_2.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kortik-tepe-267955b4",
+      "kind": "observation",
+      "note": "Together with Tell Qaramel and Tell Mureybet, Körtik Tepe played a pivotal role in the origins and early development of the Neolithic in Upper Mesopotamia.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Together with Tell Qaramel and Tell Mureybet in the Middle Euphrates Basin, it played a pivotal role in the origins and early development of the Neolithic in Upper Mesopotamia.",
+      "source": {
+        "class": "curated",
+        "credit": "Vecihi Özkaya, Abu Bakar SIDDIQ · 2025",
+        "title": "Körtiktepe and the Early Neolithization in Upper Mesopotamia",
+        "url": "https://doi.org/10.37879/hoyuk.2025.2.027"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kortik-tepe-3963cb5d",
+      "kind": "observation",
+      "note": "The site's 1,300 years of pre-agrarian settlement, with abundant plant remains and hundreds of thousands of animal bones, allow study of human responses to environmental change across the Younger Dryas-Early Holocene transition.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Körtik Tepe",
+      "quote": "Its 1,300 years of pre-agrarian settlement history, coupled with abundant plant remains and hundreds of thousands of animal bones, provide a unique opportunity to examine human responses to environmental change during the Younger Dryas-Early Holocene transition.",
+      "source": {
+        "class": "curated",
+        "credit": "Vecihi Özkaya, Abu Bakar SIDDIQ · 2025",
+        "title": "Körtiktepe and the Early Neolithization in Upper Mesopotamia",
+        "url": "https://doi.org/10.37879/hoyuk.2025.2.027"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kortik-tepe-43805f0d",
+      "kind": "interpretation",
+      "note": "A possible minor flood at the Younger Dryas to Early Holocene transition did not cause evident abandonment, at least not for long.",
+      "old": -1,
+      "part": "host rock and sediment, water management",
+      "place": "Körtik Tepe",
+      "quote": "Although a potential minor flooding event transpired during the transition from the Younger Dryas to the Early Holocene, the site endured without evident abandonment, at least not for a prolonged interval.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Körtik Tepe",
+        "url": "https://en.wikipedia.org/wiki/K%C3%B6rtik_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kortik-tepe-5d9f4414",
+      "kind": "interpretation",
+      "note": "Early sedentism here is attributed to the site's position between two ecological regimes: the riverine environment and the steppe and tree-steppe mountain ranges of the hinterland.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Körtik Tepe",
+      "quote": "conditions favouring early sedentism at the intersection of two ecological regimes: the riverine environments and the steppe/tree-steppe mountain ranges of the hinterland",
+      "source": {
+        "class": "curated",
+        "credit": "Marion Benz, Corinna Rössner, Katleen Deckers, Simone Riehl et al. · 2025",
+        "title": "Evidence for early sedentism at Körtik Tepe, southeastern Turkey, during the Younger Dryas",
+        "url": "https://doi.org/10.22012/baf.2016.01"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "house"
+      ],
+      "id": "kortik-tepe-667f8df7",
+      "kind": "observation",
+      "note": "Several tombs lie under the house floors, with differences in the quality and quantity of grave goods that suggest social stratification.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Körtik Tepe",
+      "quote": "Several tombs were also found under the floors, with some differentiation in the quality and quantity of graves goods, suggesting social stratification.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Körtik Tepe",
+        "url": "https://en.wikipedia.org/wiki/K%C3%B6rtik_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "kortik-tepe-6f3a3d96",
+      "kind": "phase",
+      "note": "Sedentary hunter-gatherer-fishers occupied the site from about 10,700 to 9,300 BC, leaving a continuous sequence from the Younger Dryas to the Early Holocene.",
+      "old": 12700,
+      "part": "host rock and sediment",
+      "place": "Körtik Tepe",
+      "quote": "Occupied by sedentary hunter-gatherer-fishers from ca. 10,700 to 9,300 BC, the site preserves a continuous sequence spanning the Younger Dryas to the Early Holocene.",
+      "source": {
+        "class": "curated",
+        "credit": "Vecihi Özkaya, Abu Bakar SIDDIQ · 2025",
+        "title": "Körtiktepe and the Early Neolithization in Upper Mesopotamia",
+        "url": "https://doi.org/10.37879/hoyuk.2025.2.027"
+      },
+      "young": 11300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kortik-tepe-7d7122e0",
+      "kind": "phase",
+      "note": "The site was abandoned around 9250 BC for unexplained reasons, possibly because of flooding linked to Holocene warming.",
+      "old": 11250,
+      "part": "host rock and sediment, water management",
+      "place": "Körtik Tepe",
+      "quote": "Subsequently, it experienced an unexplained abandonment around 9250 BC, possibly attributed to natural disturbances such as flooding induced by the warming of the Holocene climate changes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Körtik Tepe",
+        "url": "https://en.wikipedia.org/wiki/K%C3%B6rtik_Tepe"
+      },
+      "young": 11250
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "layers"
+      ],
+      "id": "kortik-tepe-e4170685",
+      "kind": "observation",
+      "note": "The stratigraphy of Körtik Tepe allows, for the first time, study of an extended series of radiocarbon ages from the earliest Holocene.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Körtik Tepe",
+      "quote": "The stratigraphy of Körtik Tepe allows us for the first time to study an extended series of14C ages of the earliest Holocene.",
+      "source": {
+        "class": "curated",
+        "credit": "Marion Benz, Aytaç Coşkun, Irka Hajdas, Katleen Deckers et al. · 2012",
+        "title": "Methodological Implications of New Radiocarbon Dates from the Early Holocene Site of Körtik Tepe, Southeast Anatolia",
+        "url": "https://doi.org/10.1017/s0033822200047081"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kortik-tepe-f0fa94d3",
+      "kind": "observation",
+      "note": "The site was fully excavated from 2000 to 2018 as salvage work before flooding by the Ilısu Dam.",
+      "old": -1,
+      "part": "host rock and sediment, water management",
+      "place": "Körtik Tepe",
+      "quote": "The site was fully excavated from 2000 to 2018, in the context of salvage operations before flooding by the Ilısu Dam .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Körtik Tepe",
+        "url": "https://en.wikipedia.org/wiki/K%C3%B6rtik_Tepe"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Körtik Tepe"
+}

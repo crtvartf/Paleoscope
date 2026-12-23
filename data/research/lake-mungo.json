@@ -1,0 +1,193 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lake-mungo-11c1be9e",
+      "kind": "observation",
+      "note": "Ages beyond 40,000 years from the upper Lower Mungo unit and equivalent sands on the Outer Arumpo lunette set upper limits for the age of burials Mungo I and III.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Lake Mungo",
+      "quote": "Ages beyond 40 ka from the upper levels of the Lower Mungo unit at Lake Mungo and from the equivalent sands on the Outer Arumpo lunette provide upper limits to ages of burials inserted into the Lower Mungo sands (Mungo I and III).",
+      "source": {
+        "class": "curated",
+        "credit": "James M. Bowler, David M. Price · 1998",
+        "title": "Luminescence dates and stratigraphic analyses at Lake Mungo: review and new perspectives",
+        "url": "https://doi.org/10.1002/j.1834-4453.1998.tb00415.x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lake-mungo-230cb75f",
+      "kind": "observation",
+      "note": "Evidence at Lake Mungo shows a previously unrecognised, short-lived, very high lake-filling phase at 24,000 years ago, just before the Last Glacial Maximum.",
+      "old": 24000,
+      "part": "host rock and sediment",
+      "place": "Lake Mungo",
+      "quote": "Here we identify evidence at Lake Mungo for a previously unrecognised short-lived, very high lake filling phase at 24 ka, just prior to the Last Glacial Maximum.",
+      "source": {
+        "class": "curated",
+        "credit": "Kathryn Elizabeth Fitzsimmons, Nicola Stern, Colin V. Murray‐Wallace, William Truscott et al. · 2015",
+        "title": "The Mungo Mega-Lake Event, Semi-Arid Australia: Non-Linear Descent into the Last Ice Age, Implications for Human Behaviour",
+        "url": "https://doi.org/10.1371/journal.pone.0127008"
+      },
+      "young": 24000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "lake-mungo-42d99700",
+      "kind": "observation",
+      "note": "The first archaeological discovery at Lake Mungo was human bones that had been crushed, burned, crushed again, burned again and finally buried.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Lake Mungo",
+      "quote": "The first archaeological discovery at Lake Mungo was of human bones that had been crushed, burned, crushed again, burned again and finally buried.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Lake Mungo",
+        "title": "Deep time history of Australia | Lake Mungo archaeology dig | Australia’s Defining Moments Digital Classroom | National Museum of Australia",
+        "url": "https://digital-classroom.nma.gov.au/learning-modules/lake-mungo-archaeology-dig"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "lake-mungo-4b82f411",
+      "kind": "observation",
+      "note": "Lake Mungo 2 (LM2) was recovered with LM1 and consists of about thirty small fragments, mostly of cranium and vertebrae.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Lake Mungo",
+      "quote": "The remains known as Lake Mungo 2 (LM2) were recovered at the same time as LM1, and consist \"...of approximately thirty small fragments, mostly of the cranium and vertebrae\".",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Lake Mungo",
+        "title": "Lake Mungo remains",
+        "url": "https://en.wikipedia.org/wiki/Lake_Mungo_remains"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "lake-mungo-977ad3d9",
+      "kind": "observation",
+      "note": "Mungo Man and Mungo Lady, burials recovered from the lakeshore sediments, are central to debates about the timing and nature of early human settlement in Australia.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Lake Mungo",
+      "quote": "Two of the most publicized finds are “Mungo Man” and “Mungo Lady,” burials that were recovered from the lakeshore sediments and have been central to debates about the timing and nature of early human settlement in Australia.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Lake Mungo",
+        "title": "Lake Mungo — dry lake, archaeological site and World Heritage landscape",
+        "url": "https://en.alegsaonline.com/art/55533"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lake-mungo-9dcc4cef",
+      "kind": "observation",
+      "note": "Thermoluminescence dating has sampled three sites on the shores of Lake Mungo: the burial sites Mungo I and Mungo III, and the site of earlier palaeomagnetic studies.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Lake Mungo",
+      "quote": "A thermoluminescence dating program has sampled 3 sites on the shores of Lake Mungo, the burial sites Mungo I and Mungo III and the site of earlier palaeomagnetic studies.",
+      "source": {
+        "class": "curated",
+        "credit": "James M. Bowler, David M. Price · 1998",
+        "title": "Luminescence dates and stratigraphic analyses at Lake Mungo: review and new perspectives",
+        "url": "https://doi.org/10.1002/j.1834-4453.1998.tb00415.x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lake-mungo-b2664654",
+      "kind": "observation",
+      "note": "The Lake Mungo lunette preserves the world's oldest known ritual burials and dense archaeological traces of human adaptation to changing environments over the last 45,000 years.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Lake Mungo",
+      "quote": "Within the Willandra system, the Lake Mungo lunette is best known for its preservation of the world's oldest known ritual burials, and high densities of archeological traces documenting human adaptation to changing environmental conditions over the last 45 ka.",
+      "source": {
+        "class": "curated",
+        "credit": "Kathryn Elizabeth Fitzsimmons, Nicola Stern, Colin V. Murray‐Wallace, William Truscott et al. · 2015",
+        "title": "The Mungo Mega-Lake Event, Semi-Arid Australia: Non-Linear Descent into the Last Ice Age, Implications for Human Behaviour",
+        "url": "https://doi.org/10.1371/journal.pone.0127008"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lake-mungo-cfd0b7d9",
+      "kind": "observation",
+      "note": "During the last ice age the water level in the lake fell and it became a salt lake.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Lake Mungo",
+      "quote": "During the last ice age period, the water level in the lake fell, and it became a salt lake.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Lake Mungo",
+        "title": "Lake Mungo remains",
+        "url": "https://en.wikipedia.org/wiki/Lake_Mungo_remains"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "lake-mungo-e47b7810",
+      "kind": "observation",
+      "note": "Grinding stones and fragments are often found at Lake Mungo sites; their function has mostly been inferred from morphology.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Lake Mungo",
+      "quote": "Grinding stones and fragments have often been found in archaeological sites at Lake Mungo, south‐western New South Wales, and their function has mostly been inferred on the basis of grindstone morphology.",
+      "source": {
+        "class": "curated",
+        "credit": "Richard L.K. Fullagar, Elspeth H. Hayes, Birgitta Stephenson, Judith H. Field et al. · 2015",
+        "title": "Evidence for Pleistocene seed grinding at Lake Mungo, south‐eastern Australia",
+        "url": "https://doi.org/10.1002/arco.5053"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lake-mungo-f427e4ab",
+      "kind": "observation",
+      "note": "Lake Mungo became a National Park in 1979, and the Willandra Lakes region was listed as World Heritage in 1981.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Lake Mungo",
+      "quote": "Lake Mungo was considered sufficiently important to become a National Park in 1979, followed in 1981 with the whole Willandra Lakes region being listed as World Heritage – indeed, one of Australia’s first three UNESCO recognised World Heritage Areas – and one recognised for not only the uniqueness",
+      "source": {
+        "class": "curated",
+        "credit": "Malcolm Allbrook, Ann McGrath · 2015",
+        "title": "Collaborative Histories of the Willandra Lakes",
+        "url": "https://doi.org/10.22459/lhdt.05.2015.14"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Lake Mungo"
+}

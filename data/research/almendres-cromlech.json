@@ -1,0 +1,63 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "almendres-cromlech-1ebe7f88",
+      "kind": "interpretation",
+      "note": "Monolith number 8 might have served for finer astronomical observation, especially of the spring equinox, with small stones placed on the dimples.",
+      "old": -1,
+      "part": "general",
+      "place": "Almendres Cromlech",
+      "quote": "might have served for finer astronomical observation, specially spring equinox observation, by putting small stones on the dimples",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Almendres Cromlech",
+        "url": "https://en.wikipedia.org/wiki/Almendres_Cromlech"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "almendres-cromlech-87510a84",
+      "kind": "observation",
+      "note": "The stones were rediscovered in 1966 by Henrique Leonor Pina, who was doing field work for the country's geological charts.",
+      "old": -1,
+      "part": "unexcavated extent, reports and local archives",
+      "place": "Almendres Cromlech",
+      "quote": "They were rediscovered in 1966 by Henrique Leonor Pina, who was carrying out field work relating to the country's geological charts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Almendres Cromlech",
+        "url": "https://en.wikipedia.org/wiki/Almendres_Cromlech"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "almendres-cromlech-aa41ae53",
+      "kind": "observation",
+      "note": "Monolith number 8 has a cut flat top at about breast level and shows several dimples.",
+      "old": -1,
+      "part": "general",
+      "place": "Almendres Cromlech",
+      "quote": "Monolith number 8, with a cut flat top at about breast level and showing several dimples",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Almendres Cromlech",
+        "url": "https://en.wikipedia.org/wiki/Almendres_Cromlech"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Almendres Cromlech"
+}

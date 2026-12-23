@@ -1,0 +1,173 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ness-of-brodgar-0c8b588b",
+      "kind": "interpretation",
+      "note": "Both neighbouring lochs would have had lower water levels in the Neolithic, leading to theories that further buried Neolithic buildings lie beneath them today.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Ness of Brodgar",
+      "quote": "Both lakes would have had lower water levels, leading to theories that there may be additional buried Neolithic buildings beneath the lakes today.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ness of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ness_of_Brodgar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ness-of-brodgar-1e71c237",
+      "kind": "observation",
+      "note": "Structure 12 was remodelled several times: its southern wall was rebuilt, the original south and northwest entrances were filled in, and eastern and northern entrances were added.",
+      "old": -1,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Ness of Brodgar",
+      "quote": "Structure 12 was then remodelled several times, including rebuilding the southern wall, filling the original south and northwest entrances, and adding eastern and northern entrances.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ness of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ness_of_Brodgar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "midden",
+        "tool"
+      ],
+      "id": "ness-of-brodgar-2977af42",
+      "kind": "observation",
+      "note": "An axehead of gneiss and a polished igneous stone lay beneath the floor of Structure 14, and a carinated bowl sherd came from midden deposits and structural remains dating to around 3300 BC, before Structure 14 was built.",
+      "old": 5300,
+      "part": "tunnels and passages",
+      "place": "Ness of Brodgar",
+      "quote": "An axehead made of gneiss and a polished igneous stone were found beneath the floor of structure 14, and a carinated bowl shard was found among midden deposits and structural remains dating back to around 3300 BC, before structure 14 was built.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ness of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ness_of_Brodgar"
+      },
+      "young": 5300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ness-of-brodgar-5ccb19ef",
+      "kind": "observation",
+      "note": "Structure 16 had a central hearth and one clay floor deposit; its eastern side was unexcavated as of 2021.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ness of Brodgar",
+      "quote": "Structure 16 had a central hearth and one clay floor deposit, though the eastern side has not been excavated as of 2021.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ness of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ness_of_Brodgar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ness-of-brodgar-5e92a877",
+      "kind": "interpretation",
+      "note": "Some of the stone found on site is too thin for floor tiles or wall building and is understood as the earliest evidence ever found of roofs.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ness of Brodgar",
+      "quote": "Some of the stone found on site is too thin for floor tiles or wall building, and is understood as the earliest evidence ever found of roofs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ness of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ness_of_Brodgar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ness-of-brodgar-6c0183fb",
+      "kind": "observation",
+      "note": "Structure 17 likely had a stone roof, while Structure 18 uniquely included yellow clay in its walls as well as its floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ness of Brodgar",
+      "quote": "Structure 17 likely had a stone roof, while structure 18 uniquely included yellow clay in its walls and not just the floor like all the other structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ness of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ness_of_Brodgar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ness-of-brodgar-6facb764",
+      "kind": "observation",
+      "note": "Rubble from Structure 28 is visible in parts of the floor of Structure 12 and in the lower parts of its walls.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "Rubble from structure 28 is visible in some parts of the floor of structure 12, as well as in the lower parts of the walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ness of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ness_of_Brodgar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ness-of-brodgar-89c75252",
+      "kind": "observation",
+      "note": "Structure 10, discovered in 2008, was built on rubble from the collapsed wall of Structure 8 and on the remains of Structures 20 and 33.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Shafts",
+      "quote": "Structure 10 was discovered in 2008, and is built on top of the rubble from Structure 8's collapsed wall, as well as the remains of Structure 20 and 33.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ness of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ness_of_Brodgar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "ness-of-brodgar-b6f0fba2",
+      "kind": "observation",
+      "note": "All of the main structures have stone slabs carved with geometric designs, typical of other nearby Neolithic sites such as Skara Brae.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ness of Brodgar",
+      "quote": "All of the main structures have stone slabs with geometric designs carved into them typical of other nearby Neolithic sites like Skara Brae.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ness of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ness_of_Brodgar"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ness of Brodgar"
+}

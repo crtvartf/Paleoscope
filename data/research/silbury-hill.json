@@ -1,0 +1,121 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "silbury-hill-0fa193c2",
+      "kind": "observation",
+      "note": "After heavy rains in May 2002, the 1776 excavation shaft collapsed and a hole formed in the top of the hill.",
+      "old": -1,
+      "part": "shafts and ventilation, unexcavated extent",
+      "place": "Shafts",
+      "quote": "After heavy rains in May 2002, a collapse of the 1776 excavation shaft caused a hole to form in the top of the hill.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Silbury Hill",
+        "url": "https://en.wikipedia.org/wiki/Silbury_Hill"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "silbury-hill-28f45137",
+      "kind": "observation",
+      "note": "In May 2007 contractors under the direction of English Heritage began stabilising the mound, filling the tunnels and shafts from previous investigations with hundreds of tonnes of chalk.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Silbury Hill",
+      "quote": "In May 2007, contractors Skanska , under the overall direction of English Heritage, began a major programme of stabilisation, filling the tunnels and shafts from previous investigations with hundreds of tonnes of chalk.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Silbury Hill",
+        "url": "https://en.wikipedia.org/wiki/Silbury_Hill"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "silbury-hill-3386d35b",
+      "kind": "observation",
+      "note": "In 1849 a tunnel was dug horizontally from the edge of the mound into its centre.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "In 1849, a tunnel was dug horizontally from the edge into the centre.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Silbury Hill",
+        "url": "https://en.wikipedia.org/wiki/Silbury_Hill"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "silbury-hill-5250e559",
+      "kind": "observation",
+      "note": "A smaller mound was constructed first and later much enlarged.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Silbury Hill",
+      "quote": "A smaller mound was constructed first, and in a later phase much enlarged.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Silbury Hill",
+        "url": "https://en.wikipedia.org/wiki/Silbury_Hill"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "silbury-hill-6116df70",
+      "kind": "observation",
+      "note": "In October 1776 a team of Cornish miners overseen by the Duke of Northumberland and Colonel Edward Drax sank a vertical shaft from the top of the mound.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "In October 1776, a team of Cornish miners overseen by the Duke of Northumberland and Colonel Edward Drax sank a vertical shaft from the top.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Silbury Hill",
+        "url": "https://en.wikipedia.org/wiki/Silbury_Hill"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "silbury-hill-a8187626",
+      "kind": "observation",
+      "note": "Atkinson dug numerous trenches and reopened the 1849 tunnel, where he found material suggesting a Neolithic date, although none of his radiocarbon dates are considered reliable by modern standards.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Atkinson dug numerous trenches at the site and reopened the 1849 tunnel, where he found material suggesting a Neolithic date, although none of his radiocarbon dates are considered reliable by modern standards.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Silbury Hill",
+        "url": "https://en.wikipedia.org/wiki/Silbury_Hill"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Silbury Hill"
+}

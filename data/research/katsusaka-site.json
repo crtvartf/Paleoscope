@@ -1,0 +1,77 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "katsusaka-site-6f2b7682",
+      "kind": "observation",
+      "note": "The Katsusaka Site lies on a river terrace on the eastern bank of the Sagami River, 70 meters above sea level.",
+      "old": -1,
+      "part": "general",
+      "place": "Katsusaka Site",
+      "quote": "The Katsusaka Site is located on a river terrace on the eastern bank of the Sagami River at an elevation of 70 meters above sea level.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Katsusaka Site",
+        "url": "https://en.wikipedia.org/wiki/Katsusaka_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "katsusaka-site-804ea6f3",
+      "kind": "observation",
+      "note": "The site was designated a National Historic Site of Japan in 1974.",
+      "old": -1,
+      "part": "general",
+      "place": "Katsusaka Site",
+      "quote": "The site was designated a National Historic Site of Japan in 1974",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Katsusaka Site",
+        "url": "https://en.wikipedia.org/wiki/Katsusaka_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "katsusaka-site-8e32cc52",
+      "kind": "observation",
+      "note": "The designated area of the site was expanded in 1980, 1984, 2006 and 2019.",
+      "old": -1,
+      "part": "general",
+      "place": "Katsusaka Site",
+      "quote": "with the area designated expanded in 1980, 1984, 2006 and 2019",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Katsusaka Site",
+        "url": "https://en.wikipedia.org/wiki/Katsusaka_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "katsusaka-site-96ac486c",
+      "kind": "observation",
+      "note": "Kashiwa Oyama first excavated the Katsusaka Site in 1926.",
+      "old": -1,
+      "part": "general",
+      "place": "Katsusaka Site",
+      "quote": "first excavated by Kashiwa Oyama in 1926",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Katsusaka Site",
+        "title": "[Sagamihara] Commemorative Symposium for the 100th Anniversary of the Katsusaka Site Excavation; Pottery Designated as a National Important Cultural Property Also Featured｜相模経済新聞",
+        "url": "https://note.com/sagamikeizai/n/n2375c11cf443?hl=en"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Katsusaka Site"
+}

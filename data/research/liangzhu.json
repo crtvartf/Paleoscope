@@ -1,0 +1,257 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "liangzhu-11c92289",
+      "kind": "observation",
+      "note": "The Liangzhu culture was mainly distributed in the Taihu Lake basin and was one of China's important civilizations of the Neolithic Age.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "The Liangzhu culture was mainly distributed in the Taihu Lake basin and was one of China's important civilizations of the Neolithic Age.",
+      "source": {
+        "class": "curated",
+        "credit": "Hongting Chen · 2025",
+        "title": "The Analysis of the Liangzhu Culture Based on Jade Artifacts and Architecture",
+        "url": "https://doi.org/10.54254/2753-7064/2025.22402"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "liangzhu-1f0590fd",
+      "kind": "observation",
+      "note": "The Low-dam on the Plain and the Causeway in Front of the Mountains, built simultaneously with the city, form a cohesive water management system spanning approximately 349.24 hectares (863.0 acres) .",
+      "old": -1,
+      "part": "host rock and sediment, water management",
+      "place": "Liangzhu",
+      "quote": "The Low-dam on the Plain and the Causeway in Front of the Mountains, built simultaneously with the city, form a cohesive water management system spanning approximately 349.24 hectares (863.0 acres) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Archaeological ruins of Liangzhu City",
+        "url": "https://en.wikipedia.org/wiki/Archaeological_ruins_of_Liangzhu_City"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "liangzhu-2699813a",
+      "kind": "phase",
+      "note": "The Liangzhu culture collapsed suddenly around 2300 BCE, perhaps because of persistent floods caused by rising sea levels in a warming climate.",
+      "old": 4300,
+      "part": "unexcavated extent",
+      "place": "Liangzhu",
+      "quote": "The Liangzhu culture collapsed suddenly around 2300 BCE, perhaps because of persistent floods caused by rising sea levels at a time of a warming climate.",
+      "source": {
+        "class": "curated",
+        "credit": "Elizabeth Childs-Johnson, John S. Major · 2023",
+        "title": "Metamorphic Images and the Beginning of Royal Ancestor Worship in the Liangzhu Culture",
+        "url": "https://doi.org/10.4324/9781003341246-3"
+      },
+      "young": 4300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "liangzhu-2b601399",
+      "kind": "observation",
+      "note": "Both within and around the city, natural rivers were enhanced by a 30 kilometres (19 mi) long network of moats, ditches, and canals, managed by eight water gates that controlled the city's water system.",
+      "old": -1,
+      "part": "water management",
+      "place": "Liangzhu",
+      "quote": "Both within and around the city, natural rivers were enhanced by a 30 kilometres (19 mi) long network of moats, ditches, and canals, managed by eight water gates that controlled the city's water system.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Archaeological ruins of Liangzhu City",
+        "url": "https://en.wikipedia.org/wiki/Archaeological_ruins_of_Liangzhu_City"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "liangzhu-4709ec23",
+      "kind": "observation",
+      "note": "Flood accumulation layers, buried ancient trees, buried archaeological sites and a cultural interruption show that ancient floods struck the area.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Liangzhu",
+      "quote": "The flood accumulation layers,the buried ancient trees,the buried archaeological sites and cultural interruption,etc.prove the existence of the ancient floods",
+      "source": {
+        "class": "curated",
+        "credit": "Shijie Li · 2008",
+        "title": "Analysis of stratigraphy on multi-profiles in the Taihu Lake region and paleoenvironmental events in the Liangzhu culture epoch",
+        "url": "https://doi.org/10.11821/yj2008050016"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "liangzhu-64fa416b",
+      "kind": "observation",
+      "note": "Smaller groups built most of the clay-blocked structures and stone beddings, handling preparation, transport and construction.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Liangzhu",
+      "quote": "The clay-blocked structures and stone beddings were mostly built by smaller groups, who were responsible for the preparation, transportation and construction tasks.",
+      "source": {
+        "class": "curated",
+        "credit": "Yijie Zhuang, Junping Yuan, Shuaiwei Liang, Minghui Chen et al. · 2024",
+        "title": "Architectural technology and labour organisation at the late Neolithic Liangzhu City, Yangtze Delta region, China",
+        "url": "https://doi.org/10.1016/j.jas.2024.105999"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "liangzhu-7835c131",
+      "kind": "observation",
+      "note": "The Ganggongling dam helped regulate mountain torrents and stored water for production and domestic needs, such as rice planting.",
+      "old": -1,
+      "part": "water management",
+      "place": "Liangzhu",
+      "quote": "Through comprehensive analysis of the sedimentary environment before and after the dam’s completion, it can be found that the Ganggongling dam has played a positive role in regulating mountain torrents and met the needs of production and domestic water, such as rice planting through water storage.",
+      "source": {
+        "class": "curated",
+        "credit": "Chunhui Zou, Longjiang Mao, Siwei Shan, Shuangping Zhaocheng et al. · 2022",
+        "title": "Holocene Environmental Evolution Response to the Human Activities and East Asian Summer Monsoon Variation in the Liangzhu Ancient City Complex, Eastern China",
+        "url": "https://doi.org/10.3389/fmars.2022.910125"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "liangzhu-94eb56ac",
+      "kind": "observation",
+      "note": "Liangzhu culture developed while sea level in the Taihu Lake region was slowly falling, freshwater lakes and marshes shrank and the land became more exposed, under a climate slightly better than today.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Liangzhu",
+      "quote": "The background of Liangzhu cultural development was that the sea-level in the Taihu Lake region was slowly falling,the area of fresh-water lakes and marshes were increasingly decreasing,which made the land increasingly exposed;in the meantime,the climate was slightly better than that of today.",
+      "source": {
+        "class": "curated",
+        "credit": "Shijie Li · 2008",
+        "title": "Analysis of stratigraphy on multi-profiles in the Taihu Lake region and paleoenvironmental events in the Liangzhu culture epoch",
+        "url": "https://doi.org/10.11821/yj2008050016"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "liangzhu-c0fa3c4e",
+      "kind": "observation",
+      "note": "Renowned jade objects in Liangzhu elite burials show a link between ritual order and social power, beyond water management and rice farming.",
+      "old": -1,
+      "part": "water management",
+      "place": "Liangzhu",
+      "quote": "Concurrent with the evidence of technological achievements and economic success, a unique relationship between ritual order and social power is seen in the renowned jade objects in Liangzhu elite burials, thus expanding our view beyond the practicalities of water management and rice farming.",
+      "source": {
+        "class": "curated",
+        "credit": "Bin Liu, Ningyuan Wang, Minghui Chen, Xiaohong Wu et al. · 2017",
+        "title": "Earliest hydraulic enterprise in China, 5,100 years ago",
+        "url": "https://doi.org/10.1073/pnas.1710516114"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "liangzhu-d444cb79",
+      "kind": "interpretation",
+      "note": "Excavations reveal a rich culture with large cities, possibly organised as city-states, and extensive water management works indicating an ability to mobilise large groups of labourers.",
+      "old": -1,
+      "part": "water management",
+      "place": "Liangzhu",
+      "quote": "Ongoing archaeological excavations reveal a rich and sophisticated culture with large cities (possibly organized as city-states) and extensive water management works indicating an ability to mobilize large groups of laborers.",
+      "source": {
+        "class": "curated",
+        "credit": "Elizabeth Childs-Johnson, John S. Major · 2023",
+        "title": "Metamorphic Images and the Beginning of Royal Ancestor Worship in the Liangzhu Culture",
+        "url": "https://doi.org/10.4324/9781003341246-3"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "liangzhu-f0913aac",
+      "kind": "observation",
+      "note": "This system, considered the earliest known large-scale water management project in the world, controlled an area of nearly 100 square kilometres (39 sq mi) , encompassing the city and its surroundings.",
+      "old": -1,
+      "part": "water management",
+      "place": "Liangzhu",
+      "quote": "This system, considered the earliest known large-scale water management project in the world, controlled an area of nearly 100 square kilometres (39 sq mi) , encompassing the city and its surroundings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Archaeological ruins of Liangzhu City",
+        "url": "https://en.wikipedia.org/wiki/Archaeological_ruins_of_Liangzhu_City"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "liangzhu-f81b7e2a",
+      "kind": "observation",
+      "note": "Standard-sized clay blocks had a better grass-to-earth ratio, which improved drainage and resistance to weathering in wet conditions.",
+      "old": -1,
+      "part": "water management, unexcavated extent",
+      "place": "Liangzhu",
+      "quote": "Our results also show that standard-sized clay blocks had a more optimal grass-earth ratio which increased the drainage efficiency of the built clay-blocked structures and their resistance to weathering in wet conditions.",
+      "source": {
+        "class": "curated",
+        "credit": "Yijie Zhuang, Junping Yuan, Shuaiwei Liang, Minghui Chen et al. · 2024",
+        "title": "Architectural technology and labour organisation at the late Neolithic Liangzhu City, Yangtze Delta region, China",
+        "url": "https://doi.org/10.1016/j.jas.2024.105999"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "liangzhu-fc85d62c",
+      "kind": "observation",
+      "note": "Between 8.0 and 5.3 ka BP the Liangzhu area was characterised by fluvial sediment and broad-leaved forest under a warm, humid climate.",
+      "old": 8000,
+      "part": "host rock and sediment",
+      "place": "Liangzhu",
+      "quote": "Our findings indicate that between 8.0 and 5.3 ka BP, the Liangzhu area was characterised by fluvial sediment and predominantly comprised of evergreen/deciduous broad-leaved forest vegetation with a warm and humid climate.",
+      "source": {
+        "class": "curated",
+        "credit": "Dan Feng, Haiyan Li, Chunmei Ma, Jinyan Mu et al. · 2024",
+        "title": "Environmental change and human activity response to the rise and fall of Liangzhu hydraulic enterprise",
+        "url": "https://doi.org/10.1360/tb-2024-0429"
+      },
+      "young": 5300
+    }
+  ],
+  "site": "Liangzhu"
+}

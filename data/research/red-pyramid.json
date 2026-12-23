@@ -1,0 +1,104 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "red-pyramid-11f5da61",
+      "kind": "observation",
+      "note": "Two ancient giant dams were built across Wadi Dahshur, along with a water diversion channel west of the Red Pyramid.",
+      "old": -1,
+      "part": "general",
+      "place": "",
+      "quote": "evidence of two ancient, giant dams built across Wadi Dahshur, Egypt, along with a water diversion channel west of the Red Pyramid",
+      "source": {
+        "class": "curated",
+        "credit": "Xavier Landreau, Guillaume Piton, Sayed Hemeda · 2026",
+        "title": "Two possible ancient dams near the Red Pyramid on the Dahshur Plateau, Egypt",
+        "url": "https://doi.org/10.1038/s40494-026-02833-9"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-28a6a175",
+      "kind": "interpretation",
+      "note": "The dam's closeness to the Red Pyramid and the nearby diversion canal point to a possible use of water resources during construction.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Red Pyramid",
+      "quote": "The dam’s proximity to the Red Pyramid and the nearby diversion canal point to a possible use of water resources during its construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Xavier Landreau, Guillaume Piton, Sayed Hemeda · 2026",
+        "title": "Two possible ancient dams near the Red Pyramid on the Dahshur Plateau, Egypt",
+        "url": "https://doi.org/10.1038/s40494-026-02833-9"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "red-pyramid-3a041f8e",
+      "kind": "interpretation",
+      "note": "The eastern structure likely served as the main water-retention dam, while the western one, with a duckbill weir, may have acted as a check dam, trapping sediment and regulating flow into the diversion channel.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Red Pyramid",
+      "quote": "The eastern structure likely served as the main water-retention dam, whereas the western structure, equipped with a duckbill weir, may have acted as a check dam, trapping sediment and regulating flow into the diversion channel.",
+      "source": {
+        "class": "curated",
+        "credit": "Xavier Landreau, Guillaume Piton, Sayed Hemeda · 2026",
+        "title": "Two possible ancient dams near the Red Pyramid on the Dahshur Plateau, Egypt",
+        "url": "https://doi.org/10.1038/s40494-026-02833-9"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "red-pyramid-70fb5a99",
+      "kind": "interpretation",
+      "note": "Rainer Stadelmann estimates from quarry marks at various phases of construction that the pyramid took about 17 years to complete.",
+      "old": -1,
+      "part": "tool marks and cutting",
+      "place": "Red Pyramid",
+      "quote": "Based on quarry marks found at various phases of construction, Rainer Stadelmann estimates the time of completion to be approximately 17 years",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Red Pyramid",
+        "title": "Red Pyramid - Wikipedia",
+        "url": "https://he.wikivoyage.org/wiki/en:w:Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "red-pyramid-fe477daf",
+      "kind": "observation",
+      "note": "Satellite imagery and watershed mapping show that two long structures, previously read as stone transport ramps, have the technical signature of dams, each 600-700 m long and anchored to the valley flanks.",
+      "old": -1,
+      "part": "general",
+      "place": "Red Pyramid",
+      "quote": "Satellite imagery and watershed mapping show that the two long structures, previously interpreted as stone transport ramps, exhibit the technical signature of dams, each extending 600–700 m and anchored to the valley flanks.",
+      "source": {
+        "class": "curated",
+        "credit": "Xavier Landreau, Guillaume Piton, Sayed Hemeda · 2026",
+        "title": "Two possible ancient dams near the Red Pyramid on the Dahshur Plateau, Egypt",
+        "url": "https://doi.org/10.1038/s40494-026-02833-9"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Red Pyramid"
+}

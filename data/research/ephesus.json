@@ -1,0 +1,211 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ephesus-1b12beb8",
+      "kind": "observation",
+      "note": "The Ephesus excavations of 1863-1874 were led by John Turtle Wood on behalf of the British Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ephesus",
+      "quote": "the Ephesus excavations of 1863–1874, led by John Turtle Wood on behalf of the British Museum",
+      "source": {
+        "class": "curated",
+        "credit": "Izabella Donkow · 2004",
+        "title": "The Ephesus excavations 1863–1874, in the light of the Ottoman legislation on antiquities",
+        "url": "https://doi.org/10.1017/s0066154600000594"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ephesus-214dcd45",
+      "kind": "observation",
+      "note": "Extensive excavations near modern Selçuk were carried out first by the British Museum and especially by the Austrian Archaeological Institute since 1893.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ephesus",
+      "quote": "By virtue of the extensive excavations carried out near modern Selçuk by the British Museum first and especially the Austrian Archaeological Institute since 1893",
+      "source": {
+        "class": "curated",
+        "credit": "Aitor Blanco-Pérez · 2026",
+        "title": "Ephesus: Lumen Asiae",
+        "url": "https://doi.org/10.1093/9780197917503.003.0002"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ephesus-220ab736",
+      "kind": "observation",
+      "note": "Pliny says the magnificent structure took 120 years to build; it is now represented by one inconspicuous column, revealed by British Museum excavation in the 1870s.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ephesus",
+      "quote": "Pliny tells us that the magnificent structure took 120 years to build, but it is now represented only by one inconspicuous column, revealed during an archaeological excavation by the British Museum in the 1870s.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ephesus",
+        "url": "https://en.wikipedia.org/wiki/Ephesus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "ephesus-251d4d8f",
+      "kind": "observation",
+      "note": "The harbours of Ephesus show the typical Mediterranean port stratigraphy: pre-harbour deposits at the base, harbour layers from a protected artificial basin with higher sedimentation rates, and harbour abandonment layers on top.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Shafts",
+      "quote": "The harbours of Ephesus reveal the typical stratigraphy of a port in the Mediterranean: pre-harbour deposits at the base (i), overlain by harbour layers which were accumulated in a protected artificial basin and are characterised by increased sedimentation rates as well as a change in the",
+      "source": {
+        "class": "curated",
+        "credit": "Friederike Stock · 2015",
+        "title": "Ephesus and the Ephesia – palaeogeographical and geoarchaeological research about a famous city in Western Anatolia",
+        "url": "https://kups.ub.uni-koeln.de/6368/1/Stock_Doktorarbeit_FINAL.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "ephesus-71239f99",
+      "kind": "observation",
+      "note": "The Terrace Houses, or \"Houses of the Rich\", opposite the Hadrian Temple include six luxury Roman residences with floor mosaics and wall frescos.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ephesus",
+      "quote": "On a slope opposite the Hadrian Temple, the Terrace Houses also called as \"The Houses of the Rich\" includes six luxury Roman residences, featuring mosaics on the floor and frescos on the wall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ephesus",
+        "url": "https://en.wikipedia.org/wiki/Ephesus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ephesus-b5d27556",
+      "kind": "observation",
+      "note": "Harbour sediments at Ephesus were probably deposited in turbid water, so there was too little sunlight to reset their OSL signal.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Ephesus",
+      "quote": "At the study location of Ephesus, harbour sediments were probably formed in turbid water and there was not enough sunlight for resetting the OSL signal.",
+      "source": {
+        "class": "curated",
+        "credit": "Prakrit Noppradit · 2018",
+        "title": "OSL dating of coastal sediments revealing coastal evolutions : case studies in Songkhla (Thailand), Trassenheide (Germany), and Ephesus (Turkey)",
+        "url": "https://epub.uni-bayreuth.de/4059/1/Noppradit%20Dissertation%20without%20signature.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "ephesus-b7b2e341",
+      "kind": "phase",
+      "note": "A harbour that preceded the hexagonal Roman-Byzantine harbour basin was in intensive use from the 1st century BC to the 6th/7th centuries AD.",
+      "old": 2100,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Geology",
+      "quote": "This harbour was the predecessor of the hexagonal Roman–Byzantine harbour basin; it was intensively used from the 1st century BC to the 6th/7th centuries AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Friederike Stock · 2015",
+        "title": "Ephesus and the Ephesia – palaeogeographical and geoarchaeological research about a famous city in Western Anatolia",
+        "url": "https://kups.ub.uni-koeln.de/6368/1/Stock_Doktorarbeit_FINAL.pdf"
+      },
+      "young": 1300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ephesus-b865dba1",
+      "kind": "observation",
+      "note": "The theatre had 22 stairs.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ephesus",
+      "quote": "There were 22 stairs in the theatre.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ephesus",
+        "url": "https://en.wikipedia.org/wiki/Ephesus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "ephesus-d7368bfb",
+      "kind": "observation",
+      "note": "OSL dating of coastal sediments at Ephesus gave ages from about 160 ka to 0.6 ka, with errors under 10%.",
+      "old": 160000,
+      "part": "host rock and sediment",
+      "place": "Ephesus",
+      "quote": "OSL ages ranging between ca.160-0.6 ka showed less than 10% errors",
+      "source": {
+        "class": "curated",
+        "credit": "Prakrit Noppradit · 2018",
+        "title": "OSL dating of coastal sediments revealing coastal evolutions : case studies in Songkhla (Thailand), Trassenheide (Germany), and Ephesus (Turkey)",
+        "url": "https://epub.uni-bayreuth.de/4059/1/Noppradit%20Dissertation%20without%20signature.pdf"
+      },
+      "young": 600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ephesus-eac53759",
+      "kind": "observation",
+      "note": "The Ephesus excavations of 1863–1874, led by John Turtle Wood for the British Museum, took place as Ottoman legislation on antiquities was introduced.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ephesus",
+      "quote": "The article discusses the introduction of Ottoman legislation on antiquities and its implication for the Ephesus excavations of 1863–1874, led by John Turtle Wood on behalf of the British Museum.",
+      "source": {
+        "class": "curated",
+        "credit": "Izabella Donkow · 2004",
+        "title": "The Ephesus excavations 1863–1874, in the light of the Ottoman legislation on antiquities",
+        "url": "https://doi.org/10.1017/s0066154600000594"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ephesus-f0bd85a3",
+      "kind": "phase",
+      "note": "The harbour that preceded the hexagonal Roman–Byzantine harbour basin was in intensive use from the 1st century BC to the 6th/7th centuries AD.",
+      "old": 2100,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Geology",
+      "quote": "This harbour was the predecessor of the hexagonal Roman–Byzantine harbour basin; it was intensively used from the 1st century BC to the 6th/7th centuries AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Friederike Stock · 2015",
+        "title": "Ephesus and the Ephesia – palaeogeographical and geoarchaeological research about a famous city in Western Anatolia",
+        "url": "https://kups.ub.uni-koeln.de/6368/1/Stock_Doktorarbeit_FINAL.pdf"
+      },
+      "young": 1300
+    }
+  ],
+  "site": "Ephesus"
+}

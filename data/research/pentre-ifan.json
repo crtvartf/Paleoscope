@@ -1,0 +1,81 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "pentre-ifan-410b9fc0",
+      "kind": "phase",
+      "note": "Pentre Ifan is a Neolithic portal dolmen dating from around 3500 BC.",
+      "old": 5500,
+      "part": "general",
+      "place": "Pentre Ifan",
+      "quote": "a Neolithic portal dolmen dating from around 3500 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pentre Ifan",
+        "title": "Pentre Ifan, Newport | History & Archaeology",
+        "url": "https://museumsuk.com/museums/newport/pentre-ifan-newport.html"
+      },
+      "young": 5500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pentre-ifan-6e7d7a6b",
+      "kind": "observation",
+      "note": "An elaborate entrance façade of carefully built dry stone walling surrounds the portal and may have been a later addition.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "An elaborate entrance façade surrounding the portal, which may have been a later addition, was built with carefully constructed dry stone walling .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pentre Ifan",
+        "url": "https://en.wikipedia.org/wiki/Pentre_Ifan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pentre-ifan-700be2c5",
+      "kind": "observation",
+      "note": "The bluestones transported to Stonehenge, a journey of over 200 miles, were quarried from the Carn Menyn outcrop just a few miles from Pentre Ifan.",
+      "old": -1,
+      "part": "general",
+      "place": "Pentre Ifan",
+      "quote": "the distinctive bluestones that were transported to Stonehenge in Wiltshire — a journey of over 200 miles — were quarried from the Carn Menyn outcrop just a few miles from Pentre Ifan",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pentre Ifan",
+        "title": "Pentre Ifan, Newport | History & Archaeology",
+        "url": "https://museumsuk.com/museums/newport/pentre-ifan-newport.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "pentre-ifan-fc14d0e1",
+      "kind": "observation",
+      "note": "Two portal stones form an entrance, and a third, set at an angle, appears to block the doorway.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pentre Ifan",
+      "quote": "Of the remaining three, two portal stones form an entrance and the third, at an angle, appears to block the doorway.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pentre Ifan",
+        "url": "https://en.wikipedia.org/wiki/Pentre_Ifan"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pentre Ifan"
+}

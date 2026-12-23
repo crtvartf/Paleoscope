@@ -1,0 +1,179 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "samrong-sen-131d028c",
+      "kind": "interpretation",
+      "note": "Comparing the site with Mekong delta sediment deposits, Fuch inferred that it existed a few centuries before the Christian era.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Samrong Sen",
+      "quote": "Comparing it with the Mekong delta sediment deposits, Fuch inferred that the site existed a few centuries prior to the advent of Christian Epoch .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Samrong Sen",
+        "url": "https://en.wikipedia.org/wiki/Samrong_Sen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "samrong-sen-185e215b",
+      "kind": "interpretation",
+      "note": "Fuchs compared the site with Mekong delta sediment deposits and inferred that it existed a few centuries before the Christian era.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Samrong Sen",
+      "quote": "Comparing it with the Mekong delta sediment deposits, Fuch inferred that the site existed a few centuries prior to the advent of Christian Epoch .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Samrong Sen",
+        "url": "https://en.wikipedia.org/wiki/Samrong_Sen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "tool",
+        "remains"
+      ],
+      "id": "samrong-sen-2c09a2b3",
+      "kind": "observation",
+      "note": "Other finds include ceramics, stone adzes, a decorated bronze bell 19.7 cm high, a bone spear, harpoon shafts and human remains.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Samrong Sen",
+      "quote": "Other antiquaries included ceramics, stone tools ( adzes ), a decorated bronze bell (19.7 cm in height), bone spear, harpoon shafts and human remains.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Samrong Sen",
+        "url": "https://en.wikipedia.org/wiki/Samrong_Sen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "samrong-sen-5aef110b",
+      "kind": "observation",
+      "note": "Samrong Sen lies southeast of Tonle Sap lake on the banks of the Stung Chinit river and has been excavated and studied from the late 19th century to the present, first by French colonial authorities.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Samrong Sen",
+      "quote": "Located southeast of the Tonle Sap lake, on the banks of the Stung Chinit river, Samrong Sen has a lengthy history of excavation and study, from the late 19th century to the present, first excavated by French colonial authorities.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Samrong Sen",
+        "title": "Samrong Sen: A Case Study – Never Gonna Dig You Up…",
+        "url": "https://nevergonnadigyouup.wordpress.com/2019/11/19/samrong-sen-a-case-study"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "samrong-sen-674272e0",
+      "kind": "observation",
+      "note": "The polished stone tools fall into eight categories: adzes, axes, shouldered adzes, shouldered axes, gouges, chisels, a burnisher and a tool used as a hammer.",
+      "old": -1,
+      "part": "tool marks and cutting",
+      "place": "Samrong Sen",
+      "quote": "The adzes, axes, shouldered adzes, shouldered axes, gouges, chisels, a burnisher, a tool used as a hammer are the eight identified categories.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Samrong Sen",
+        "url": "https://en.wikipedia.org/wiki/Samrong_Sen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "samrong-sen-c9b1c5df",
+      "kind": "observation",
+      "note": "The polished stone tools from Samrong Sen have been studied for their lithology, morpho-typology, technology, microwear, residues and ethnographic comparisons.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Samrong Sen",
+      "quote": "They have been studied under different aspects like the lithology, the morpho-typology, the technology, the microwear observation, the residue analysis and the ethnographic comparisons.",
+      "source": {
+        "class": "curated",
+        "credit": "Heng Sophady · 2013",
+        "title": "A study of polished stone tools from Samrong Sen, Cambodia: the French Museum collections",
+        "url": "https://doi.org/10.15160/1824-2707/485"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "samrong-sen-e324ad8e",
+      "kind": "observation",
+      "note": "Adzes are the most common tools found, followed by chisels and gouges.",
+      "old": -1,
+      "part": "tool marks and cutting",
+      "place": "Samrong Sen",
+      "quote": "The most common tools found were adzes, followed by chisels and gouges.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Samrong Sen",
+        "url": "https://en.wikipedia.org/wiki/Samrong_Sen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "samrong-sen-f26d48c9",
+      "kind": "observation",
+      "note": "Systematic excavations with stratigraphic control began in 1902 and were repeated by Mansuy in 1923.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Samrong Sen",
+      "quote": "Systematic excavations with stratigraphic control started in 1902, and again in 1923 by Mansuy.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Samrong Sen",
+        "url": "https://en.wikipedia.org/wiki/Samrong_Sen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "samrong-sen-fa46bc52",
+      "kind": "observation",
+      "note": "Samrong Sen village lies in the lacustrine flood plains of Kampong Leaeng District, which flood from June to September when the Tonlé Sap lake and the Mekong back up.",
+      "old": -1,
+      "part": "host rock and sediment, water management",
+      "place": "Samrong Sen",
+      "quote": "The Samrong Sen village, where the archaeological site is situated, is in the Kampong Leaeng District in the lacustrine flood plains, an area which is subject to backwater flooding from the Tonlé Sap lake and the Mekong River flows during the months of June to September (rainy season).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Samrong Sen",
+        "url": "https://en.wikipedia.org/wiki/Samrong_Sen"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Samrong Sen"
+}

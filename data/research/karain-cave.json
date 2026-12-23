@@ -1,0 +1,97 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karain-cave-2ca64496",
+      "kind": "observation",
+      "note": "Excavations at Karain Cave began in 1946, when the cave was discovered, and continue today.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Karain Cave",
+      "quote": "As a result of excavations carried out from 1946 - the time when the cave was discovered - to the present, limited stratigraphic studies have been conducted here.",
+      "source": {
+        "class": "curated",
+        "credit": "İrfan Deniz Yaman · 2015",
+        "title": "Orta Paleolitik Dönem’de Karain Mağarası E ve B Gözleri Arasındaki Bağlantı",
+        "url": "https://dergipark.org.tr/en/pub/adalya/article/743545"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karain-cave-32123223",
+      "kind": "observation",
+      "note": "Karain Cave has very rich stratigraphy and a rich lithic industry from the Palaeolithic.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Karain Cave",
+      "quote": "As is known, the Karain Cave provides very rich stratigraphy and lithic industry from the perspective of the Paleolithic Age.",
+      "source": {
+        "class": "curated",
+        "credit": "İrfan Deniz Yaman · 2015",
+        "title": "Orta Paleolitik Dönem’de Karain Mağarası E ve B Gözleri Arasındaki Bağlantı",
+        "url": "https://dergipark.org.tr/en/pub/adalya/article/743545"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karain-cave-836edd48",
+      "kind": "observation",
+      "note": "Chamber B has Pleistocene and Holocene stratigraphy and a rich repertory of finds related to the bone industry.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Chamber B",
+      "quote": "Chamber B, with its Pleistocene and Holocene stratigraphy, has a repertory of rich finds repertory related to the bone industry.",
+      "source": {
+        "class": "curated",
+        "credit": "Hande Bulut · 2016",
+        "title": "Karain Mağarası Örnekleri Işığında Bark Extractor Ağaç Kabuğu Soyucu : Yeni Bir Öneri",
+        "url": "https://dergipark.org.tr/tr/pub/adalya/issue/54568/743802"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karain-cave-aab844ee",
+      "kind": "interpretation",
+      "note": "Votive inscriptions on the outer walls from the Roman period suggest the cave was used to worship a mountain goddess.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Karain Cave",
+      "quote": "The votive inscriptions on the outer walls during the Roman Period suggest that the cave was used for worshipping a mountain goddess.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Karain Cave",
+        "title": "KARAİN CAVE",
+        "url": "https://muze.gov.tr/Language/Index/EN?url=%2Fmuze-detay%3FsectionId%3DKRM01%26distId%3DMRK"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "karain-cave-dfda69bd",
+      "kind": "observation",
+      "note": "The cave consists of three main chambers connected by narrow passages.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Karain Cave",
+      "quote": "It consists of three main chambers connected by narrow passages.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Karain Cave",
+        "title": "Karain Cave | KÜRE Encyclopedia",
+        "url": "https://kureansiklopedi.com/en/detay/karain-cave-ab096"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Karain Cave"
+}

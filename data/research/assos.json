@@ -1,0 +1,169 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "assos-0a63995e",
+      "kind": "observation",
+      "note": "The Gymnasion lies along the northern edge of the main street running from the West Gate toward the agora.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Assos",
+      "quote": "Identified in the early 1880s by researchers working on behalf of the Archaeological Institute of America, the Gymnasion of Assos is located along the northern edge of the main street that extends from the city’s main entrance, the West Gate, toward the agora.",
+      "source": {
+        "class": "curated",
+        "credit": "Mehmet Fatih Ayaz · 2025",
+        "title": "The Use of the Assos Gymnasion in the Early Byzantine Period: Evidence from the 2021 and 2022 excavation season",
+        "url": "https://dergipark.org.tr/en/pub/assos/article/1817310"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "assos-1ba39ba5",
+      "kind": "observation",
+      "note": "Two massive Hellenic columns to the northwest still mark the entrance to the city.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "To the northwest, two massive Hellenic columns still mark the entrance to the city.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Assos",
+        "url": "https://en.wikipedia.org/wiki/Assos"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "assos-1d5fcc5d",
+      "kind": "observation",
+      "note": "The early excavations cleared the Doric temple and established its plan.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Assos",
+      "quote": "the clearance of the remarkable Doric temple and the establishment of its plan",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Assos",
+        "title": "Assos and Early AIA Excavations - Archaeology Magazine Archive",
+        "url": "https://archive.archaeology.org/online/features/assos/return.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "assos-2286ebba",
+      "kind": "observation",
+      "note": "A coin of Justin I lay beneath the collapsed roof in one excavated space, and two Gaza amphorae were found in another.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Assos",
+      "quote": "A coin of Justin I found beneath the collapsed roof in one of the excavated spaces, along with two Gaza amphorae discovered in another",
+      "source": {
+        "class": "curated",
+        "credit": "Mehmet Fatih Ayaz · 2025",
+        "title": "The Use of the Assos Gymnasion in the Early Byzantine Period: Evidence from the 2021 and 2022 excavation season",
+        "url": "https://dergipark.org.tr/en/pub/assos/article/1817310"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "assos-46ddde8d",
+      "kind": "observation",
+      "note": "The early excavations at Assos recovered noteworthy art treasures, some of them now in the Boston Museum of Fine Arts.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Assos",
+      "quote": "the discovery of noteworthy art treasures, some of them now in the Boston Museum of Fine Arts",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Assos",
+        "title": "Assos and Early AIA Excavations - Archaeology Magazine Archive",
+        "url": "https://archive.archaeology.org/online/features/assos/return.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "assos-53f7843a",
+      "kind": "observation",
+      "note": "The gymnasion was transformed in the Early Byzantine Period, with a church and residential buildings constructed over it.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Church",
+      "quote": "Built in the 2nd century BCE, the structure was transformed in line with the political and religious changes of the Early Byzantine Period, forming a complex architectural ensemble together with the church and residential buildings constructed over it.",
+      "source": {
+        "class": "curated",
+        "credit": "Mehmet Fatih Ayaz · 2025",
+        "title": "The Use of the Assos Gymnasion in the Early Byzantine Period: Evidence from the 2021 and 2022 excavation season",
+        "url": "https://dergipark.org.tr/en/pub/assos/article/1817310"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "assos-643c6120",
+      "kind": "phase",
+      "note": "The gymnasion was built in the 2nd century BCE.",
+      "old": 2200,
+      "part": "construction sequence and reuse",
+      "place": "Assos",
+      "quote": "Built in the 2nd century BCE, the structure was transformed in line with the political and religious changes of the Early Byzantine Period, forming a complex architectural ensemble together with the church and residential buildings constructed over it.",
+      "source": {
+        "class": "curated",
+        "credit": "Mehmet Fatih Ayaz · 2025",
+        "title": "The Use of the Assos Gymnasion in the Early Byzantine Period: Evidence from the 2021 and 2022 excavation season",
+        "url": "https://dergipark.org.tr/en/pub/assos/article/1817310"
+      },
+      "young": 2101
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "assos-c4031374",
+      "kind": "phase",
+      "note": "The coin and amphorae suggest the buildings were still in use between 518 and 527 CE.",
+      "old": 1482,
+      "part": "unexcavated extent",
+      "place": "Assos",
+      "quote": "suggests that the buildings were still in use between 518 and 527 CE",
+      "source": {
+        "class": "curated",
+        "credit": "Mehmet Fatih Ayaz · 2025",
+        "title": "The Use of the Assos Gymnasion in the Early Byzantine Period: Evidence from the 2021 and 2022 excavation season",
+        "url": "https://dergipark.org.tr/en/pub/assos/article/1817310"
+      },
+      "young": 1473
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "assos-fae2cc4c",
+      "kind": "observation",
+      "note": "The Assos Expedition worked under Clarke and Francis H. Bacon, and field work began in November 1880.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Assos",
+      "quote": "Its second report described the organization of the Assos Expedition under the direction of Clarke and Francis H. Bacon, and the beginning of field work in November of 1880.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Assos",
+        "title": "Assos and Early AIA Excavations - Archaeology Magazine Archive",
+        "url": "https://archive.archaeology.org/online/features/assos/return.html"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Assos"
+}

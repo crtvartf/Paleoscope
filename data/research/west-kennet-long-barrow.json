@@ -1,0 +1,122 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "west-kennet-long-barrow-0bc7a504",
+      "kind": "observation",
+      "note": "The chamber roof is set between 1.7 and 2.2 metres above the floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "West Kennet Long Barrow",
+      "quote": "The roof is set between 1.7 metres and 2.2 metres above the chamber floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "West Kennet Long Barrow",
+        "url": "https://en.wikipedia.org/wiki/West_Kennet_Long_Barrow"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "megablock"
+      ],
+      "id": "west-kennet-long-barrow-115383eb",
+      "kind": "phase",
+      "note": "In the late third millennium BC a façade of three large sarsen stones was erected across the forecourt, blocking any further entrance to the chamber.",
+      "old": 4333,
+      "part": "tunnels and passages",
+      "place": "",
+      "quote": "In the late third millennium BC, a façade of three large sarsen stones was erected across the forecourt, blocking any further entrance to the chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "West Kennet Long Barrow",
+        "url": "https://en.wikipedia.org/wiki/West_Kennet_Long_Barrow"
+      },
+      "young": 4000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "west-kennet-long-barrow-51034662",
+      "kind": "observation",
+      "note": "Romano-British ritual activity is known from the wider area; several shafts dug near the Shallow Head Springs by Silbury Hill in that period were filled with a range of items.",
+      "old": -1,
+      "part": "shafts and ventilation, construction sequence and reuse",
+      "place": "West Kennet Long Barrow",
+      "quote": "Romano-British ritual activity is known from the broader area around the long barrow; several shafts were dug around the Shallow Head Springs near Silbury Hill in this period, into which a range of items were placed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "West Kennet Long Barrow",
+        "url": "https://en.wikipedia.org/wiki/West_Kennet_Long_Barrow"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic",
+        "tool"
+      ],
+      "id": "west-kennet-long-barrow-82fcfd85",
+      "kind": "observation",
+      "note": "Finds from the 1859 and 1955-56 excavations, including human remains, Neolithic pottery, flint tools and animal bones, are held in the Alexander Keiller Museum in Avebury and the Wiltshire Museum in Devizes.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "West Kennet Long Barrow",
+      "quote": "Archaeological finds from the 1859 and 1955–56 excavations, including human remains, Neolithic pottery, flint tools, and animal bones, are held in the collections of the Alexander Keiller Museum in Avebury and the Wiltshire Museum in Devizes.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · West Kennet Long Barrow",
+        "title": "West Kennet Long Barrow, Avebury | History & Archaeology",
+        "url": "https://museumsuk.com/museums/avebury/west-kennet-long-barrow-avebury.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "west-kennet-long-barrow-c5062c5b",
+      "kind": "observation",
+      "note": "Antiquarians took an interest in the ruin in the 17th century; it was excavated in 1859 and again in 1955-1956, then reconstructed.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "West Kennet Long Barrow",
+      "quote": "The ruin attracted the interest of antiquarians in the 17th century, while archaeological excavation took place in 1859 and again in 1955-1956, after which it underwent reconstruction.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "West Kennet Long Barrow",
+        "url": "https://en.wikipedia.org/wiki/West_Kennet_Long_Barrow"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "west-kennet-long-barrow-ed23400c",
+      "kind": "observation",
+      "note": "In a later conservation project the three top lights in the roof were replaced, a membrane was added to the internal floor to improve drainage, and the eastern end was re-profiled to replace material lost to erosion.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "West Kennet Long Barrow",
+      "quote": "the three top lights in the roof of the barrow were replaced, a membrane was added to the internal floor to improve drainage, and the eastern end of the barrow was re-profiled to add material lost to erosion",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "West Kennet Long Barrow",
+        "url": "https://en.wikipedia.org/wiki/West_Kennet_Long_Barrow"
+      },
+      "young": -1
+    }
+  ],
+  "site": "West Kennet Long Barrow"
+}

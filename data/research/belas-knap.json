@@ -1,0 +1,143 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "belas-knap-2d15a5a3",
+      "kind": "observation",
+      "note": "The long barrow mound, its false entrance, burial chambers and restored drystone kerb walls are the principal heritage assets.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The long barrow mound, its false entrance, burial chambers, and restored drystone kerb walls constitute the principal heritage assets.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Belas Knap",
+        "title": "Belas Knap, Cheltenham | History & Archaeology",
+        "url": "https://museumsuk.com/museums/cheltenham/belas-knap-cheltenham.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "belas-knap-313a844b",
+      "kind": "interpretation",
+      "note": "The chambers were used for collective burial over a period of time, with new bodies added to the existing dead, in a practice of communal ancestor veneration.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Belas Knap",
+      "quote": "The chambers were clearly used for collective burial over a period of time, with new bodies added to the existing dead in a practice of communal ancestor veneration.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Belas Knap",
+        "title": "Belas Knap, Cheltenham | History & Archaeology",
+        "url": "https://museumsuk.com/museums/cheltenham/belas-knap-cheltenham.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "belas-knap-6c907e9f",
+      "kind": "observation",
+      "note": "Finds from the 19th-century excavations, including human skeletal remains and artefacts, are held by the Corinium Museum in Cirencester.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Belas Knap",
+      "quote": "Finds from the 19th-century excavations, including human skeletal remains and artefacts, are held by the Corinium Museum in Cirencester.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Belas Knap",
+        "title": "Belas Knap, Cheltenham | History & Archaeology",
+        "url": "https://museumsuk.com/museums/cheltenham/belas-knap-cheltenham.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "belas-knap-b6514dd9",
+      "kind": "observation",
+      "note": "What appears to be the main entrance to the barrow, with intricate dry-stone walling and large limestone jambs and lintels, is in fact a false one.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "What appears to be the main entrance to the barrow, with intricate dry-stone walling and large limestone jambs and lintels is, in fact, a false one.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Belas Knap",
+        "url": "https://en.wikipedia.org/wiki/Belas_Knap"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic",
+        "tool"
+      ],
+      "id": "belas-knap-f653ea6d",
+      "kind": "observation",
+      "note": "The 1863-1865 excavations found in the rubble blocking the false entrance the skeletal remains of five children aged 6 months to 8 years, the skull of a young adult male, horse and pig bones, and fragments of pottery and a serrated flint blade.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "In the 1863-1865 excavations, the skeletal remains of five children, aged between 6 months and 8 years, the skull of a young adult male, horse and pig bones and fragments of pottery and serrated flint blade were found among the rubble blocking the 'false entrance'.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Belas Knap",
+        "url": "https://en.wikipedia.org/wiki/Belas_Knap"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "belas-knap-f882fe38",
+      "kind": "phase",
+      "note": "Belas Knap was built around 3000 BC, with successive burials over a period of years before the burial chambers were deliberately blocked.",
+      "old": 5000,
+      "part": "unexcavated extent",
+      "place": "Belas Knap",
+      "quote": "Construction is estimated to have taken place around 3000 BC, with following successive burials over a period of years and then the burial chambers were deliberately blocked.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Belas Knap",
+        "url": "https://en.wikipedia.org/wiki/Belas_Knap"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "belas-knap-fa8ebf56",
+      "kind": "observation",
+      "note": "The passages leading to the chambers were roughly blocked with stones and clay.",
+      "old": -1,
+      "part": "unexcavated extent, tunnels and passages",
+      "place": "Belas Knap",
+      "quote": "The passages leading to the chambers were roughly blocked with stones and clay.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Belas Knap",
+        "url": "https://en.wikipedia.org/wiki/Belas_Knap"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Belas Knap"
+}

@@ -1,0 +1,360 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dholavira-04eef84d",
+      "kind": "interpretation",
+      "note": "The ten-sign Dholavira inscription is inferred to have been mounted above the 3.5 m passage of the gate.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Dholavira",
+      "quote": "2500–2100 BCE) and inferred that it was mounted above the gate's 3.5 m passage.",
+      "source": {
+        "class": "curated",
+        "credit": "Yogesh Puranik · 2026",
+        "title": "Reading a Gate: Structure, Reading Order and Function of the Dholavira Ten-Sign Inscription",
+        "url": "https://doi.org/10.5281/zenodo.24934533"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dholavira-07209ea1",
+      "kind": "observation",
+      "note": "A large well with a stone-cut trough connects to a drain that carried water to a storage tank.",
+      "old": -1,
+      "part": "water management",
+      "place": "Shafts",
+      "quote": "There is also a large well with a stone-cut trough connecting it to a drain meant for conducting water to a storage tank.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "dholavira-21902845",
+      "kind": "observation",
+      "note": "The reservoirs are cut vertically through stone, about 7 m deep and 79 m long.",
+      "old": -1,
+      "part": "water management",
+      "place": "Dholavira",
+      "quote": "The reservoirs are cut through stone vertically, and are about 7 m (23 ft) deep and 79 m (259 ft) long.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dholavira-461b82f6",
+      "kind": "interpretation",
+      "note": "Researchers propose that the gate inscription named the authority holding the Castle entrance, and that this authority used the gate both for display and to control what entered, including goods from the open ground.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "We therefore propose a combined model: the inscription named the authority that held the Castle's formal entrance, and that authority used the gate both for display and for controlling what entered the Castle, including goods from the open ground.",
+      "source": {
+        "class": "curated",
+        "credit": "Yogesh Puranik · 2026",
+        "title": "Reading a Gate: Structure, Reading Order and Function of the Dholavira Ten-Sign Inscription",
+        "url": "https://doi.org/10.5281/zenodo.24934533"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "dholavira-54b8b950",
+      "kind": "observation",
+      "note": "Of 1,212 drill bits analysed, 99.17 percent were made of ernestite.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Dholavira",
+      "quote": "Analyses of a representative sample of 1,212 drill bits show that 99.17 percent were crafted from ernestite.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead",
+        "core"
+      ],
+      "id": "dholavira-66e7a8e5",
+      "kind": "observation",
+      "note": "Bead production relied on drill bits of a hard rock called ernestite, which let craftspeople drill through hard gemstones.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Geology",
+      "quote": "Bead production relied on stone drill bits made of a hard rock called ernestite, which allowed craftspeople to drill through hard gemstones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "dholavira-688e13fb",
+      "kind": "observation",
+      "note": "The strength of ernestite let artisans drill agate-carnelian, jasper, chalcedony and bloodstone.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Dholavira",
+      "quote": "The strength of ernestite enabled artisans to drill through hard stones such as agate-carnelian, jasper, chalcedony, and bloodstone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead"
+      ],
+      "id": "dholavira-9f0fddf1",
+      "kind": "observation",
+      "note": "The excavation report presents Dholavira as a significant site of lapidary and metal work, second only to Chanhu-daro.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Dholavira",
+      "quote": "The Excavation Report embedded herein is a remarkable announcement of Dholavira as a significant site of lapidary- and metal-work next only to Chanhu-daro which was proclaimed as 'Sheffield of the East' in an Illustrated London News pictorial essay based on Ernest Mackay's excavation reports.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Dholavira",
+        "title": "time. Report validates Indus script cipher as layered rebus-metonymy.",
+        "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/IndOc-Gulf/Dholavira-Bisht2015.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry",
+        "waterworks",
+        "channel"
+      ],
+      "id": "dholavira-aaae7345",
+      "kind": "observation",
+      "note": "Plastered bounding walls and elevated inlet channels fed covered stone-masonry feeders into an extensive system of reservoirs, while the city fortifications doubled as bunds and overflow was directed away.",
+      "old": -1,
+      "part": "host rock and sediment, water management",
+      "place": "Dholavira",
+      "quote": "The retained water was managed through plastered bounding walls and elevated inlet channels that funneled the supply via covered stone-masonry feeder networks into an extensive system of reservoirs, while city fortifications simultaneously doubled as supportive bunds and excess overflow was directed",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "dholavira-ad9955df",
+      "kind": "interpretation",
+      "note": "Advanced water management structures at Dholavira indicate organized labor mobilization and long-term planning.",
+      "old": -1,
+      "part": "water management",
+      "place": "Dholavira",
+      "quote": "Advanced water management structures, particularly at Dholavira, indicate organized labor mobilization and long-term planning.",
+      "source": {
+        "class": "curated",
+        "credit": "Aziz Hasan · 2026",
+        "title": "URBAN GOVERNANCE AND WATER MANAGEMENT IN THE INDUS VALLEY: RETHINKING EARLY STATE FORMATION IN SOUTH ASIA",
+        "url": "https://doi.org/10.5281/zenodo.19234317"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dholavira-b7126d53",
+      "kind": "phase",
+      "note": "Excavations between 1989 and 2005 revealed a continuous occupation of nearly 1500 years, c. 3000-1500 BCE, recording the rise, peak and fall of the Harappan Civilization.",
+      "old": 5000,
+      "part": "reports and local archives",
+      "place": "Dholavira",
+      "quote": "Excavations at this site between 1989 and 2005 brought to light a long and continuous occupation of nearly 1500 years (c.3000-1500 BCE), which records the rise, culmination and fall of the Harappan Civilization.",
+      "source": {
+        "class": "curated",
+        "credit": "Ravi Kant Prasad, V. N. Prabhakar · 2022",
+        "title": "Mineralogical characterization of raw materials from Dholavira, Gujarat, India and its geological and archaeological significance",
+        "url": "https://doi.org/10.18520/cs/v123/i11/1341-1351"
+      },
+      "young": 3500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dholavira-be095572",
+      "kind": "interpretation",
+      "note": "The large size of these features suggests a series of water structures that may have partly collapsed in floods.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Dholavira",
+      "quote": "Unlike residential structures, the large dimensions of these features indicate the likely existence of a series of water structures that may have partly collapsed due to floods at some point.",
+      "source": {
+        "class": "curated",
+        "credit": "Silky Agrawal, Mantu Majumder, Ravindra Singh Bisht, Amit Prashant · 2018",
+        "title": "Archaeological Studies at Dholavira Using GPR",
+        "url": "https://doi.org/10.18520/cs/v114/i04/879-887"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "dholavira-c06866f2",
+      "kind": "observation",
+      "note": "Complete drill bits from the site range from 6.33 to 30.89 mm in length, with an average width of 2.79 mm.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Dholavira",
+      "quote": "Complete drill bits vary from 6.33 to 30.89 millimeters in length, with an average width of 2.79 millimeters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "dholavira-c365f0a9",
+      "kind": "phase",
+      "note": "In Stage III, around 2700-2600 BCE, the city walls, reservoirs and organised urban divisions were developed.",
+      "old": 4700,
+      "part": "water management",
+      "place": "Dholavira",
+      "quote": "| Stage III | 2700–2600 BCE | Development of city walls, reservoirs and organised urban divisions.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Dholavira",
+        "title": "Dholavira History, ​Discovered Year, Founded By & Architectural Features",
+        "url": "https://testbook.com/prep/ugc-net/dholavira-gujarat-history"
+      },
+      "young": 4600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "dholavira-cbf39d17",
+      "kind": "observation",
+      "note": "Dholavira is flanked by two storm water channels, the Mansar to the north and the Manhar to the south.",
+      "old": -1,
+      "part": "water management",
+      "place": "Dholavira",
+      "quote": "Dholavira is flanked by two storm water channels; the Mansar in the north, and the Manhar in the south.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "dholavira-cf32ad91",
+      "kind": "observation",
+      "note": "The most intricate storm water network lies within the Castle, with underground drains ranging from small feeder channels to arterial passages large enough for a person to walk through.",
+      "old": -1,
+      "part": "water management",
+      "place": "Dholavira",
+      "quote": "The most intricate storm water network was discovered within the Castle, featuring underground drains that ranged from small feeder channels to arterial passageways large enough for a person to walk through.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "dholavira-e3d6e005",
+      "kind": "observation",
+      "note": "The drainage system managed storm water and monsoon runoff while keeping it strictly separate from domestic sewage.",
+      "old": -1,
+      "part": "water management",
+      "place": "Dholavira",
+      "quote": "The drainage system of Dholavira demonstrates a sophisticated achievement in civil and hydraulic engineering, characterized by an elaborate infrastructure designed to manage storm water and monsoon runoff while maintaining strict separation from domestic sewage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "dholavira-efa208bb",
+      "kind": "observation",
+      "note": "Other reservoirs were excavated, some into living rock.",
+      "old": -1,
+      "part": "water management",
+      "place": "Geology",
+      "quote": "Other reservoirs were excavated, some into living rock .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dholavira",
+        "url": "https://en.wikipedia.org/wiki/Dholavira"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Dholavira"
+}

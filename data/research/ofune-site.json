@@ -1,0 +1,77 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ofune-site-121b0a97",
+      "kind": "observation",
+      "note": "The Ofune Site was a settlement that thrived for 1,500 years.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōfune Site",
+      "quote": "The Ofune Site: A Settlement That Thrived for 1,500 Years",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ōfune Site",
+        "title": "Step into History at the Ofune World Heritage Site: Explore Hokkaido's Jomon Culture Print view of this article | LIVE JAPAN travel guide",
+        "url": "https://livejapan.com/en/in-hokkaido/in-pref-hokkaido/in-hakodate/article-a1000582/print.html?sc_lid=lj_pc_article_print01"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ofune-site-19df6fef",
+      "kind": "observation",
+      "note": "On 29 December 2002 a fire in an exhibition room damaged or destroyed 70,000 excavated artifacts from the site.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōfune Site",
+      "quote": "On 29 December 2002, 70,000 excavated artifacts from the site were damaged or destroyed when a fire broke out in an exhibition room.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ōfune Site",
+        "title": "Ōfune Site - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ōfune_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ofune-site-75c1959c",
+      "kind": "observation",
+      "note": "The Ōfune Site is one of the Jōmon Prehistoric Sites in Northern Japan, recommended by Japan in 2020 for UNESCO World Heritage listing under criteria iii and iv.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōfune Site",
+      "quote": "The Ōfune Site is one of the Jōmon Prehistoric Sites in Northern Japan, a group of Jōmon period archaeological sites in Hokkaido and northern Tōhoku that was recommended by Japan in 2020 for inclusion to the UNESCO World Heritage List, under criteria iii and iv.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ōfune Site",
+        "title": "Ōfune Site - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ōfune_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ofune-site-aaa53db3",
+      "kind": "observation",
+      "note": "The site was placed under central government protection as a Historic Site on 13 August 2001.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōfune Site",
+      "quote": "The site was placed under the protection of the central government as a Historic Site on 13 August 2001.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ōfune Site",
+        "title": "Ōfune Site - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ōfune_Site"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ōfune Site"
+}

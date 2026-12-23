@@ -1,0 +1,135 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kakadu-01048748",
+      "kind": "observation",
+      "note": "Rock art along the escarpment and excavations in rockshelters document the economic shifts that accompanied the formation of the vast wetlands in the mid to late Holocene.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Examination of the rock art which can be found along the escarpment (for example Chaloupka 1984), and excavations in rockshelters (for example Schrire 1982; Allen and Barton 1989; Jones 1985) have documented the economic shifts which accompanied the formation of the vast wetlands during the mid to",
+      "source": {
+        "class": "curated",
+        "credit": "Peter Dixon Hiscock, Fiona Anne Mowat, Daryl Wesley · 1992",
+        "title": "Settlement patterns in the Kakadu wetlands: Initial data on site size and shape",
+        "url": "https://openalex.org/W2263722716"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kakadu-3e44d10b",
+      "kind": "interpretation",
+      "note": "Archaeologists propose that people permanently occupied the plains west and northwest of the escarpment, and so study the settlement system of the Kakadu wetlands in the mid to late Holocene.",
+      "old": -1,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Kakadu",
+      "quote": "The view that humans permanently occupied the rich and ecologically varied plains country west and northwest of the escarpment has brought archaeological investigators to a consideration of the settlement system that was in place within the Kakadu wetlands during the mid to late Holocene period.",
+      "source": {
+        "class": "curated",
+        "credit": "Peter Dixon Hiscock, Fiona Anne Mowat, Daryl Wesley · 1992",
+        "title": "Settlement patterns in the Kakadu wetlands: Initial data on site size and shape",
+        "url": "https://openalex.org/W2263722716"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kakadu-6342d7ca",
+      "kind": "observation",
+      "note": "Rocks exposed beneath the retreating Arnhem escarpment are of volcanic origin and extremely old (2500 million years).",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Kakadu",
+      "quote": "Rocks here have been exposed from beneath the retreating Arnhem escarpment; they are of volcanic origin and are extremely old (2500 million years).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kakadu National Park",
+        "url": "https://en.wikipedia.org/wiki/Kakadu_National_Park"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kakadu-b0616d8a",
+      "kind": "observation",
+      "note": "Aboriginal Traditional Owner David Canari helped archaeologists obtain the first early OSL dates from Nauwalabila in Deaf Adder Gorge, argued to be one of Australia's oldest sites.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Kakadu",
+      "quote": "David also assisted many others with research, including archaeologists Rhys Jones and Mike Smith, along with geomorphologist and OSL dating expert Richard (Bert) Roberts, to obtain the first early OSL dates from what is argued to be one of Australia's oldest sites, Nauwalabila, in Deaf Adder Gorge.",
+      "source": {
+        "class": "curated",
+        "credit": "PSC Taçon · 2026",
+        "title": "THE LAST ROCK PAINTERS OF KAKADU REVISITED: THE WORK OF DAVID CANARI",
+        "url": "https://rockartresearch.com/index.php/rock/article/view/790"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kakadu-e00aa1b0",
+      "kind": "observation",
+      "note": "There are six main landforms in Kakadu National Park: the Arnhem Land plateau and escarpment complex, known as the stone country; the outliers; the lowlands; the southern hills and basins; the floodplains; and the tidal flats.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Kakadu",
+      "quote": "There are six main landforms in Kakadu National Park: the Arnhem Land plateau and escarpment complex, known as the stone country; the outliers; the lowlands; the southern hills and basins; the floodplains; and the tidal flats.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kakadu National Park",
+        "url": "https://en.wikipedia.org/wiki/Kakadu_National_Park"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "kakadu-f6a498c5",
+      "kind": "observation",
+      "note": "In 1985 Aboriginal Traditional Owner David Canari was recorded painting a black bream fish in a small rock shelter in central Kakadu National Park.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Geology",
+      "quote": "In 1985, I recorded Aboriginal Traditional Owner David Canari making a rock painting of a black bream fish in a small rock shelter in central Kakadu National Park, Northern Territory, Australia that became the focus of a paper published in The Australian Museum's science magazine Australian Natural",
+      "source": {
+        "class": "curated",
+        "credit": "PSC Taçon · 2026",
+        "title": "THE LAST ROCK PAINTERS OF KAKADU REVISITED: THE WORK OF DAVID CANARI",
+        "url": "https://rockartresearch.com/index.php/rock/article/view/790"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "kakadu-f9861292",
+      "kind": "observation",
+      "note": "Excavations at Bindjarran rockshelter reveal human settlement on the East Alligator River floodplain from the terminal Pleistocene to the twentieth century.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Kakadu",
+      "quote": "Archaeological excavations at Bindjarran rockshelter in Kakadu National Park, Northern Territory, have revealed evidence of human settlement on the East Alligator River floodplain from the terminal Pleistocene through to the twentieth century.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Kakadu",
+        "title": "Science Map - First Nations Research",
+        "url": "https://map.ansto.gov.au/research.php?r=SFTCIM"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Kakadu"
+}

@@ -1,0 +1,147 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry",
+        "relief",
+        "waterworks"
+      ],
+      "id": "alaca-hoyuk-1112eaf1",
+      "kind": "observation",
+      "note": "Among the most valuable discoveries were tombs, polygonal walls, ornamental gates, a Hittite-era dam, relief carvings and a vaulted underground tunnel.",
+      "old": -1,
+      "part": "host rock and sediment, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Among the most valuable discoveries were a series of tombs, polygonal walls, ornamental gates, a Hittite-era dam, relief carvings, and a vaulted underground tunnel.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Alaca Höyük",
+        "title": "Alaca Höyük (archaeological site) | Anthropology | Research Starters | EBSCOhost",
+        "url": "https://www.ebsco.com/research-starters/anthropology/alaca-hoyuk-archaeological-site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "alaca-hoyuk-5dc89065",
+      "kind": "observation",
+      "note": "A sphinx gate surrounded by stone reliefs marked the entrance to the site.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The impressive sphinx gate surrounded by stone reliefs marked its entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Alaca Höyük",
+        "url": "https://en.wikipedia.org/wiki/Alaca_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "alaca-hoyuk-8a406e1c",
+      "kind": "observation",
+      "note": "The reservoir has been excavated since 2002 and was made usable again in 2006, because the water source lay inside it.",
+      "old": -1,
+      "part": "water management",
+      "place": "Alaca Höyük",
+      "quote": "It has been excavated since 2002 and made usable again in 2006 because the water source was located inside the reservoir.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Alaca Höyük",
+        "url": "https://en.wikipedia.org/wiki/Alaca_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "alaca-hoyuk-a0075a4d",
+      "kind": "phase",
+      "note": "Fourteen shaft-grave Royal Tombs, dated 2850–2450 BC, belong to the same period as the Royal Tombs of Ur and Troy level II.",
+      "old": 4850,
+      "part": "shafts and ventilation",
+      "place": "Alaca Höyük",
+      "quote": "Fourteen shaft-grave \"Royal Tombs\" (2850–2450 BC) date to the same period as the Royal Tombs of Ur and the Troy excavation level II.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Alaca Höyük",
+        "url": "https://en.wikipedia.org/wiki/Alaca_H%C3%B6y%C3%BCk"
+      },
+      "young": 4450
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "alaca-hoyuk-bfd517ce",
+      "kind": "observation",
+      "note": "The tombs are of typical shaft design, about 1.5 m deep and sealed with wooden beams; the dead lay with folded legs facing west.",
+      "old": -1,
+      "part": "shafts and ventilation, unexcavated extent",
+      "place": "Shafts",
+      "quote": "The tombs of typical shaft design, about 1.5 meters in depth, sealed by wooden beams, They contained the dead with folded legs facing west.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Alaca Höyük",
+        "url": "https://en.wikipedia.org/wiki/Alaca_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "alaca-hoyuk-ea10d644",
+      "kind": "observation",
+      "note": "The Gölpınar dam, 1.5 km south of Alaca Höyük, was dedicated to the goddess Hebat.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Alaca Höyük",
+      "quote": "The Gölpınar dam , located 1.5 kilometers to the south of Alaca Höyük, was dedicated to the goddess Hebat .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Alaca Höyük",
+        "url": "https://en.wikipedia.org/wiki/Alaca_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "alaca-hoyuk-f5c551e3",
+      "kind": "observation",
+      "note": "Toward the end of the Early Bronze Age and in the transitional period, house complexes became multifunctional and were built to an overall plan.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Alaca Höyük",
+      "quote": "Trends of change are documented toward the end of the EBA and during the transitional period when the house complexes become multifunctional and are built according to an overall plan.",
+      "source": {
+        "class": "curated",
+        "credit": "Ayşe Gürsan-Salzmann · 1992",
+        "title": "Alaca H\"oy\"uk: A reassessment of the excavation and sequence of the Early Bronze Age settlement",
+        "url": "https://repository.upenn.edu/dissertations/AAI9227671"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Alaca Höyük"
+}

@@ -1,0 +1,119 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "korekawa-site-491fe1f4",
+      "kind": "observation",
+      "note": "The Korekawa Site was designated as a Historic Site on July 1, 1957.",
+      "old": -1,
+      "part": "general",
+      "place": "Korekawa Site",
+      "quote": "Designated as a Historic Site on July 1, 1957",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Korekawa Site",
+        "title": "Korekawa Site – 【official website】World Heritage Jomon Prehistoric Sites in Northern Japan",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/korekawa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "midden"
+      ],
+      "id": "korekawa-site-6c1770e1",
+      "kind": "observation",
+      "note": "Dumping grounds in a boggy lowland yielded many artifacts, including pots of sophisticated design, clay figurines, wooden artifacts such as bows and fish spears, and lacquerware such as lacquered bows, combs, bracelets and containers.",
+      "old": -1,
+      "part": "general",
+      "place": "Korekawa Site",
+      "quote": "From the dumping grounds in a boggy lowland, large numbers of artifacts have been unearthed, including pots of sophisticated design, and clay figurines, wooden artifacts (bows, fish spears, etc.), and lacquerware (lacquered bows, combs, bracelets, containers, etc.).",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Korekawa Site",
+        "title": "Korekawa Site – 【official website】World Heritage Jomon Prehistoric Sites in Northern Japan",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/korekawa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "korekawa-site-83fc39bc",
+      "kind": "observation",
+      "note": "The Korekawa Site is located in Hachinohe City in eastern Aomori Prefecture, on a terrace between streams to the north and south at an elevation of 10 to 15 meters along the Niida River.",
+      "old": -1,
+      "part": "general",
+      "place": "Korekawa Site",
+      "quote": "This site is located in Hachinohe City in eastern Aomori Prefecture, on a terrace between streams to the north and south at an elevation of 10 to 15 meters along the Niida River.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Korekawa Site",
+        "title": "Korekawa Site – 【official website】World Heritage Jomon Prehistoric Sites in Northern Japan",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/korekawa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "korekawa-site-8ac7644a",
+      "kind": "phase",
+      "note": "Stage IIIb at the Korekawa Site is dated to about 1,000-400 BCE.",
+      "old": 3000,
+      "part": "general",
+      "place": "Korekawa Site",
+      "quote": "Stage IIIb (ca.1,000 BCE – 400 BCE)",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Korekawa Site",
+        "title": "Korekawa Site – 【official website】World Heritage Jomon Prehistoric Sites in Northern Japan",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/korekawa"
+      },
+      "young": 2400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "midden"
+      ],
+      "id": "korekawa-site-a0f75b62",
+      "kind": "observation",
+      "note": "The Nakai Site, from the Final Jomon period, is a relatively small settlement with a residential area, a burial area, dumping grounds, stone arrangements and artificial earthen mounds.",
+      "old": -1,
+      "part": "general",
+      "place": "",
+      "quote": "The Nakai Site, which dates from the Final Jomon period, has a relatively small settlement, where myriad archaeological remains have been found, including a residential area, a burial area, dumping grounds, stone arrangements and artificial earthen mounds.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Korekawa Site",
+        "title": "Korekawa Site – 【official website】World Heritage Jomon Prehistoric Sites in Northern Japan",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/korekawa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "korekawa-site-eaf1a603",
+      "kind": "phase",
+      "note": "The Historic Site is dated to about 4,000-400 BCE.",
+      "old": 6000,
+      "part": "general",
+      "place": "Korekawa Site",
+      "quote": "(Historic Site: ca.4,000 BCE – 400 BCE)",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Korekawa Site",
+        "title": "Korekawa Site – 【official website】World Heritage Jomon Prehistoric Sites in Northern Japan",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/korekawa"
+      },
+      "young": 2400
+    }
+  ],
+  "site": "Korekawa Site"
+}

@@ -1,0 +1,103 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "hashihaka-kofun-19153210",
+      "kind": "observation",
+      "note": "It is the main tumulus of the alluvial fan zone at the northwestern foot of Miwa in the southeastern Nara Basin.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Hashihaka Kofun",
+      "quote": "It is the main tumulus of the Alluvial fan zone at the northwestern foot of Miwa in the southeastern Nara Basin",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hashihaka Kofun",
+        "url": "https://en.wikipedia.org/wiki/Hashihaka_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "hashihaka-kofun-3a8bee87",
+      "kind": "observation",
+      "note": "Excavation found a 10 m wide shelter at the foot of the mound and part of an outer bank more than 15 m wide beyond it.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Hashihaka Kofun",
+      "quote": "The discovery of a 10 m (33 ft) wide shelter at the foot of the mound and a part of an outer bank more than 15 m (49 ft) wide on the outer side of the shelter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hashihaka Kofun",
+        "url": "https://en.wikipedia.org/wiki/Hashihaka_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "hashihaka-kofun-3bfc5081",
+      "kind": "observation",
+      "note": "Excavation in 1994-1995 confirmed a large depression, the \"outer moat-like structure\", about 2 m deep and 50 m wide outside the outer moat around the mound.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Hashihaka Kofun",
+      "quote": "Archaeological excavation conducted from 1994 to 1995 confirmed the existence of a large depression, called the \"outer moat-like structure,\" about 2 m (6 ft 7 in) deep and 50 m (160 ft) wide, on the outer side of the outer moat, surrounding the mound, moat, and outer moat.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hashihaka Kofun",
+        "url": "https://en.wikipedia.org/wiki/Hashihaka_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hashihaka-kofun-a0cab10c",
+      "kind": "observation",
+      "note": "The moat around the site is designated a historic site by the government.",
+      "old": -1,
+      "part": "water management",
+      "place": "Hashihaka Kofun",
+      "quote": "The moat around the site has been designated as a historic site by the government",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hashihaka Kofun",
+        "url": "https://en.wikipedia.org/wiki/Hashihaka_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "hashihaka-kofun-e321aa4c",
+      "kind": "phase",
+      "note": "The National Museum of Japanese History (Rekihaku) published the view that the Furu-0 phase, when Hashihaka Kofun was built, dates to 240-260 AD.",
+      "old": 1760,
+      "part": "reports and local archives",
+      "place": "Hashihaka Kofun",
+      "quote": "the view published by the National Museum of Japanese History (Rekihaku) that the Furu-0 phase, when the Hashihaka Kofun was built, dates to '240–260 AD'",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Hashihaka Kofun",
+        "title": "Reading Takehiko Matsuki's 'History of the Kofun Period' (Part 1): The Basis for Dating the Hashihaka Kofun to the Mid-3rd Century is Precarious｜浦野文孝",
+        "url": "https://note.com/fumitaka_urano/n/n7e8aea874adb?hl=en"
+      },
+      "young": 1740
+    }
+  ],
+  "site": "Hashihaka Kofun"
+}

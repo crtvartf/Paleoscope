@@ -1,0 +1,298 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lascaux-0baeeb53",
+      "kind": "observation",
+      "note": "Around the village of Les Eyzies there are at least 37 decorated caves and shelters, plus even more Upper Paleolithic habitation sites in the open, under overhangs or at cave entrances.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "In the environs of the village of Eyzies-de-Tayac Sireuil, there are no fewer than 37 decorated caves and shelters, as well as an even greater number of habitation sites from the Upper Paleolithic, located in the open, beneath a sheltering overhang, or at the entrance to one of the area's karst",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "lascaux-14937438",
+      "kind": "observation",
+      "note": "The entrance to Lascaux Cave was discovered on 12 September 1940 by 18-year-old Marcel Ravidat when his dog investigated a hole left by an uprooted tree.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "On 12 September 1940, the entrance to the Lascaux Cave was discovered on the La Rochefoucauld-Montbel lands by 18-year-old Marcel Ravidat when his dog, Robot , investigated a hole left by an uprooted tree (Ravidat would embellish the story in later retellings, saying the dog had fallen into the",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lascaux-1c68bebd",
+      "kind": "observation",
+      "note": "The cave complex opened to the public on 14 July 1948.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Lascaux",
+      "quote": "The cave complex was opened to the public on 14 July 1948",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lascaux-212f9119",
+      "kind": "observation",
+      "note": "The Lascaux museum, built by Snøhetta, integrates digital technology, workshops and films into adjacent display rooms.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Lascaux",
+      "quote": "The museum, built by Snøhetta , integrates digital technology, workshops and films into adjacent display rooms.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lascaux-353cdbbc",
+      "kind": "observation",
+      "note": "Lascaux III is a set of five exact reproductions of the Nave and Shaft cave art, exhibited in various countries since 2012.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Lascaux",
+      "quote": "Lascaux III is a series of five exact reproductions of the cave art (the Nave and Shaft) that, since 2012, have been exhibited in various countries",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "lascaux-41cbf4b5",
+      "kind": "interpretation",
+      "note": "The Apse ceiling, 1.6 to 2.7 m above the original floor, is so completely covered in engravings that the artists probably built a scaffold to reach it.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Lascaux",
+      "quote": "The ceiling of the Apse, which ranges from 1.6 to 2.7 metres (5 to 9 ft) as measured from the original floor height, is so completely decorated with such engravings that it indicates that the prehistoric people who executed them first constructed a scaffold to do so.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "lascaux-452336d9",
+      "kind": "observation",
+      "note": "The cave complex opened to the public on 14 July 1948, and archaeological investigations began a year later, focusing on the Shaft.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "The cave complex was opened to the public on 14 July 1948, and initial archaeological investigations began a year later, focusing on the Shaft.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "cave"
+      ],
+      "id": "lascaux-4d6ab5e3",
+      "kind": "observation",
+      "note": "The first explorers entered the cave through a 15 m deep shaft that they believed might be a legendary secret passage to the nearby Lascaux Manor.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Shafts",
+      "quote": "They entered the cave through a 15-metre-deep (50-foot) shaft that they believed might be a legendary secret passage to the nearby Lascaux Manor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting",
+        "shaft"
+      ],
+      "id": "lascaux-a62776ae",
+      "kind": "observation",
+      "note": "The cave's decorated areas include the Hall of the Bulls, the Passageway, the Shaft, the Nave, the Apse and the Chamber of Felines.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "Those include the Hall of the Bulls , the Passageway , the Shaft , the Nave , the Apse , and the Chamber of Felines .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "lascaux-b6145092",
+      "kind": "observation",
+      "note": "The cave was closed to the public in 1963, the paintings were restored to their original state, and daily monitoring was introduced.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Lascaux",
+      "quote": "Consequently, the cave was closed to the public in 1963, the paintings were restored to their original state, and a monitoring system on a daily basis was introduced.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "lascaux-d4fa36a1",
+      "kind": "observation",
+      "note": "Five reindeer remains from the Axial Gallery, Passageway, Nave and Shaft, some showing clear evidence of human exploitation, were selected for radiocarbon dating.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Lascaux",
+      "quote": "Five reindeer remains taken from the cave’s main areas (Axial Gallery, Passageway, Nave, Shaft), some showing clear evidence of anthropic exploitation, were therefore selected to be dated",
+      "source": {
+        "class": "curated",
+        "credit": "Sylvain Ducasse, Mathieu Langlais · 2019",
+        "title": "Twenty years on, a new date with Lascaux. Reassessing the chronology of the cave’s Paleolithic occupations through new 14C AMS dating",
+        "url": "https://doi.org/10.4000/paleo.4558"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting",
+        "cave"
+      ],
+      "id": "lascaux-dbbf9250",
+      "kind": "observation",
+      "note": "The decoration of the Passage is highly degraded, notably by air circulation.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The Passage has a highly degraded decoration, notably through air circulation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "lascaux-f5c428e8",
+      "kind": "interpretation",
+      "note": "The ceiling of the Apse, 1.6 to 2.7 m above the original floor, is so completely engraved that the artists must first have built a scaffold.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Lascaux",
+      "quote": "The ceiling of the Apse, which ranges from 1.6 to 2.7 metres (5 to 9 ft) as measured from the original floor height, is so completely decorated with such engravings that it indicates that the prehistoric people who executed them first constructed a scaffold to do so.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lascaux-f67358bd",
+      "kind": "observation",
+      "note": "The original cave has been closed to the public since 1963 because its condition was deteriorating quickly; replicas now exist.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Lascaux",
+      "quote": "The original caves have been closed to the public since 1963, as their condition was quickly deteriorating, but there are now a number of replicas.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "lascaux-ff14e8e6",
+      "kind": "observation",
+      "note": "Lascaux III is a series of five exact reproductions of the cave art of the Nave and Shaft, exhibited in various countries since 2012.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "Lascaux III is a series of five exact reproductions of the cave art (the Nave and Shaft) that, since 2012, have been exhibited in various countries, allowing knowledge of Lascaux to be shared widely, far away from the original.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lascaux",
+        "url": "https://en.wikipedia.org/wiki/Lascaux"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Lascaux"
+}

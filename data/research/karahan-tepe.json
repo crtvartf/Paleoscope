@@ -1,0 +1,693 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-094cdce2",
+      "kind": "observation",
+      "note": "Discovery in 1997 by Bahattin Celik of Harran University; the passage also credits researchers near the Kargalı neighborhood.",
+      "old": -1,
+      "part": "modern discovery",
+      "place": "Karahan Tepe",
+      "quote": "The site, discovered in 1997 by Bahattin Celik ( Harran University )",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "karahan-tepe-14a98064",
+      "kind": "observation",
+      "note": "Karahan Tepe is grouped with Sefer Tepe, Nevali Çori and Göbekli Tepe as a Pre-Pottery Neolithic settlement containing T-shaped pillars.",
+      "old": -1,
+      "part": "T-shaped pillars",
+      "place": "Karahan Tepe",
+      "quote": "Sefer Tepe settlement, which is already discovered and possessing identical properties with the Pre-Pottery Neolithic Period settlements, such as Nevali Çori, Göbekli Tepe and Karahan Tepe, containing “T” shaped pillars",
+      "source": {
+        "class": "curated",
+        "credit": "GÜLER Mustafa; ÇELİK · 2012",
+        "title": "Viranşehir ilçesinden Yeni Çanak Çömleksiz Neolitik dönem yerleşimleri",
+        "url": "https://doi.org/10.1501/andl_0000000398"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-1a9f12f1",
+      "kind": "observation",
+      "note": "Intentional backfilling reported at Taş Tepeler sites including Karahan Tepe; the fill is described as limestone rubble without pillar defacement.",
+      "old": -1,
+      "part": "intentional backfill of enclosures",
+      "place": "Karahan Tepe",
+      "quote": "The monumental enclosures of the Taş Tepeler region (notably Göbekli Tepe and Karahan Tepe) exhibit widespread intentional backfilling",
+      "source": {
+        "class": "curated",
+        "credit": "Britt · 2026",
+        "title": "Reverential Termination: Intentional Backfilling as Ritual Closure at Taş Tepeler Sites",
+        "url": "https://doi.org/10.5281/zenodo.18210040"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar",
+        "outcrop"
+      ],
+      "id": "karahan-tepe-1c725c1d",
+      "kind": "observation",
+      "note": "T-topped columns are described as carved into bedrock and preserved by fill; the fill is not dated in the passage.",
+      "old": -1,
+      "part": "T-topped columns carved into bedrock",
+      "place": "Karahan Tepe",
+      "quote": "The site was filled with dirt and rubble at some point, preserving T-topped columns carved into bedrock.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-1c83b23d",
+      "kind": "observation",
+      "note": "The site has several temple-like enclosures adorned with many intricately carved symbols.",
+      "old": -1,
+      "part": "general",
+      "place": "Karahan Tepe",
+      "quote": "features several temple-like enclosures adorned with many intricately carved symbols",
+      "source": {
+        "class": "curated",
+        "credit": "Martin B. Sweatman · 2024",
+        "title": "Representations of calendars and time at Göbekli Tepe and Karahan Tepe support an astronomical interpretation of their symbolism",
+        "url": "https://doi.org/10.1080/1751696x.2024.2373876"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "karahan-tepe-21f8beeb",
+      "kind": "observation",
+      "note": "Vulture statue found in the same 2023 campaign as the anthropomorphic statue; material not stated.",
+      "old": -1,
+      "part": "vulture statue",
+      "place": "Karahan Tepe",
+      "quote": "Turkish and German experts discovered further sculptures from the so-called Tepeler cultures : a statue of a vulture",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-2cff84e5",
+      "kind": "observation",
+      "note": "Excavation restarted in the year before the 2019 statement, with special structures, obelisks, animal sculptures and symbolism encountered.",
+      "old": -1,
+      "part": "2018 restart of excavation",
+      "place": "Karahan Tepe",
+      "quote": "Last year, excavation work restarted in Karahan tepe [Kectepe]",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar",
+        "tool"
+      ],
+      "id": "karahan-tepe-360bf2ab",
+      "kind": "observation",
+      "note": "A survey records 617 small finds, mostly flint and obsidian tools, and 274 architectural finds, 266 of them T-shaped pillars still in place with only their top 50-60 cm showing.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Karahan Tepe",
+      "quote": "He records 617 small finds, mostly flint and obsidian tools, and 274 architectural finds, 266 of them T-shaped pillars still in place with only their top 50–60 cm showing \\.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Karahan Tepe",
+        "title": "Karahan Tepe | AnomalyDesk Case File 132",
+        "url": "https://anomalydesk.com/karahan-tepe.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-39595d0f",
+      "kind": "observation",
+      "note": "The site is one of about twelve investigated sites grouped as Taş Tepeler; the passage gives no count for Karahan Tepe itself.",
+      "old": -1,
+      "part": "membership of Taş Tepeler group",
+      "place": "Karahan Tepe",
+      "quote": "It is part of a group of about 12 similar sites being investigated, known as \" Taş Tepeler \".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "karahan-tepe-4a76a14a",
+      "kind": "phase",
+      "note": "The Taş Tepeler report places Karahan Tepe among sites where large planned stone structures with animal and human imagery were built between about 9600 and 8200 cal BC.",
+      "old": 11599,
+      "part": "Monumental building at Taş Tepeler sites",
+      "place": "Karahan Tepe",
+      "quote": "Between roughly 9600 and 8200 cal BC, communities in the Şanlıurfa region built large, carefully planned stone structures decorated with animal and human imagery.",
+      "source": {
+        "class": "curated",
+        "credit": "İlyas BAYRAK · 2026",
+        "title": "Year 0 in Upper Mesopotamia: Reading the Taş Tepeler Sites as One Landscape, with Notes on an 'Empty Maps' Approach to Site Visits",
+        "url": "https://doi.org/10.5281/zenodo.24421033"
+      },
+      "young": 10199
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-6077aaa3",
+      "kind": "interpretation",
+      "note": "The report's Year 0 shorthand denotes the threshold at which people began to fix shared beliefs in permanent architecture, a concept applied to the Taş Tepeler sites including Karahan Tepe.",
+      "old": -1,
+      "part": "Year 0 concept",
+      "place": "Karahan Tepe",
+      "quote": "The first, which I call Year 0, is a shorthand for the threshold the sites seem to record: the point at which people began to fix shared beliefs in permanent architecture.",
+      "source": {
+        "class": "curated",
+        "credit": "İlyas BAYRAK · 2026",
+        "title": "Year 0 in Upper Mesopotamia: Reading the Taş Tepeler Sites as One Landscape, with Notes on an 'Empty Maps' Approach to Site Visits",
+        "url": "https://doi.org/10.5281/zenodo.24421033"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "karahan-tepe-6e56c631",
+      "kind": "observation",
+      "note": "Count of observed pillars, given as of 2000; no dating attached.",
+      "old": -1,
+      "part": "observed T-shaped pillars",
+      "place": "Karahan Tepe",
+      "quote": "More than 266 pillars were observed as of 2000.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "karahan-tepe-72d60224",
+      "kind": "observation",
+      "note": "A human face is carved on a 1.3 m T-shaped pillar; the passage gives an age of 11,000 years without stating its basis.",
+      "old": -1,
+      "part": "carved human face on T-shaped pillar",
+      "place": "Karahan Tepe",
+      "quote": "researchers have unearthed a t-shaped stone pillar bearing a carved human face. The pillar is 1.3 meters high and is dating back 11,000 years",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "karahan-tepe-80048edc",
+      "kind": "interpretation",
+      "note": "An attributed interpretation treats Karahan Tepe and Göbekli Tepe as communal rock-cut cold-storage facilities whose T-shaped pillars supported heavy earth-insulated roofing.",
+      "old": -1,
+      "part": "Rock-cut cold storage interpretation",
+      "place": "Karahan Tepe",
+      "quote": "Göbekli Tepe & Karahan Tepe: These sites are analyzed as communal rock-cut cold storage facilities. The T-shaped pillars supported heavy roofing insulated with earth",
+      "source": {
+        "class": "curated",
+        "credit": "Orymbetov Yerzhan · 2026",
+        "title": "The Logistics of Survival",
+        "url": "https://doi.org/10.5281/zenodo.18260927"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "karahan-tepe-81daa0fb",
+      "kind": "observation",
+      "note": "Quarries for T-shaped columns lie within the site area and add five hectares to the ten-hectare site; the quarries are not individually located.",
+      "old": -1,
+      "part": "quarries for T-shaped columns",
+      "place": "Karahan Tepe",
+      "quote": "covers almost 10 hectares, which increases by another five hectares if the quarries for the T-shaped columns are included",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-8669df51",
+      "kind": "observation",
+      "note": "Karahan Tepe is listed among sites with bird representations in the PPNA; the category of the depiction is not specified in the passage.",
+      "old": -1,
+      "part": "bird representation",
+      "place": "Karahan Tepe",
+      "quote": "numerous bird representations occur at many sites across the region: Gilgal, Jerf el Ahmar, Mureybet, Nemrik 9, Tell ‘Abr 3, Körtik Tepe and Karahan Tepe",
+      "source": {
+        "class": "curated",
+        "credit": "Yosef Garfınkel, Sarah Krulwich · 2023",
+        "title": "Avian depiction in the earliest Neolithic communities of the Near East",
+        "url": "https://doi.org/10.1080/00758914.2023.2181498"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-895cf4d2",
+      "kind": "observation",
+      "note": "The site appears in the same journal at two published positions about 19 km apart; a positional-record problem, not a dating result.",
+      "old": -1,
+      "part": "conflicting published coordinates",
+      "place": "Karahan Tepe",
+      "quote": "Karahan Tepe appears in the same journal at two published positions about 19 km apart",
+      "source": {
+        "class": "curated",
+        "credit": "Ilpo Väätäinen · 2026",
+        "title": "A Pre-Registered Configuration Test for the Göbekli Tepe Pillar 43 \"Date Stamp\"",
+        "url": "https://doi.org/10.5281/zenodo.22139090"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "karahan-tepe-8acceccd",
+      "kind": "interpretation",
+      "note": "Excavations at Karahan Tepe and related Taş Tepeler sites are said to have undermined the old idea that monumental building only began after farming was established.",
+      "old": -1,
+      "part": "Monumental building before farming",
+      "place": "Karahan Tepe",
+      "quote": "Excavations at Göbekli Tepe, Karahan Tepe, Sayburç and related sites, now grouped under the Taş Tepeler project, have made it difficult to keep the old idea that monumental building only began after farming was established.",
+      "source": {
+        "class": "curated",
+        "credit": "İlyas BAYRAK · 2026",
+        "title": "Year 0 in Upper Mesopotamia: Reading the Taş Tepeler Sites as One Landscape, with Notes on an 'Empty Maps' Approach to Site Visits",
+        "url": "https://doi.org/10.5281/zenodo.24421033"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "karahan-tepe-8be0f2b5",
+      "kind": "observation",
+      "note": "A statue at the site displays a V-symbol necklace; the passage interprets such statues as time-controlling or creator deities.",
+      "old": -1,
+      "part": "statue with V-symbol necklace",
+      "place": "Karahan Tepe",
+      "quote": "a statue at Karahan Tepe that display V-symbol necklaces can be interpreted as time-controlling or creator deities",
+      "source": {
+        "class": "curated",
+        "credit": "Martin B. Sweatman · 2024",
+        "title": "Representations of calendars and time at Göbekli Tepe and Karahan Tepe support an astronomical interpretation of their symbolism",
+        "url": "https://doi.org/10.1080/1751696x.2024.2373876"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "karahan-tepe-92194a11",
+      "kind": "observation",
+      "note": "Snake-shaped relief on a T-shaped pillar, revealed by illegal excavation; the pillar is not otherwise located.",
+      "old": -1,
+      "part": "snake-shaped relief on T-shaped pillar",
+      "place": "Karahan Tepe",
+      "quote": "a new find, a snake-shaped relief carved on a T shaped pillar revealed by illegal excavations",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · 2011",
+        "title": "Karahan Tepe: a new cultural centre in the Urfa Area in Turkey",
+        "url": "https://doi.org/10.4312/dp.38.19"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-94efa966",
+      "kind": "observation",
+      "note": "Excavated proportion of the surface extent as of 2023; a statement of research coverage, not of phasing.",
+      "old": -1,
+      "part": "excavated surface proportion",
+      "place": "Karahan Tepe",
+      "quote": "As of 2023, around 5% of the surface extent of the site has been excavated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "karahan-tepe-b13fbfed",
+      "kind": "observation",
+      "note": "A megalithic pool structure with eleven pillars is reported at Karahan Tepe; the eleven-pillar count is used in an astronomical reading.",
+      "old": -1,
+      "part": "megalithic 11-pillar pool structure",
+      "place": "Karahan Tepe",
+      "quote": "a megalithic 11-pillar pool structure at nearby Karahan Tepe",
+      "source": {
+        "class": "curated",
+        "credit": "Martin B. Sweatman · 2024",
+        "title": "Representations of calendars and time at Göbekli Tepe and Karahan Tepe support an astronomical interpretation of their symbolism",
+        "url": "https://doi.org/10.1080/1751696x.2024.2373876"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "karahan-tepe-b2fa8c09",
+      "kind": "observation",
+      "note": "A male figurine from Karahan Tepe is named among comparative finds from Nevali Çori, Göbekli Tepe, Urfa-Yeni Mahalle, Kilisik and Gaziantep in a study of a phallus-bearing figurine from Harbetsuvan Tepesi.",
+      "old": -1,
+      "part": "Male figurine",
+      "place": "Karahan Tepe",
+      "quote": "Harbetsuvan Tepesi erkek heykelciği ile Nevali Çori, Göbekli Tepe, Urfa-Yeni Mahalle, Karahan Tepe, Kilisik ve Gaziantep’ten ele geçmiş erkek heykelcikleri karşılaştırılacaktır.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin ÇELİK, Celal Uludag · 2018",
+        "title": "HARBETSUVAN TEPESİ'NDEN BİR ERKEK HEYKELCİĞİ.",
+        "url": "https://doi.org/10.17498/kdeniz.423948"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-c77d23a6",
+      "kind": "observation",
+      "note": "The first buildings exposed, dated to the late Pre-Pottery Neolithic A and early Pre-Pottery Neolithic B, were cut into the bedrock and then deliberately filled in.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Karahan Tepe",
+      "quote": "The first buildings his team exposed, dated to the late Pre-Pottery Neolithic A and early Pre-Pottery Neolithic B, were cut into the bedrock and then deliberately filled in \\.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Karahan Tepe",
+        "title": "Karahan Tepe | AnomalyDesk Case File 132",
+        "url": "https://anomalydesk.com/karahan-tepe.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "karahan-tepe-c909f79f",
+      "kind": "observation",
+      "note": "2.3 m anthropomorphic statue, naked and probably seated, holding phallus with both hands; incised fingers and ribs and a V-shaped collar. Findspot within the site is not stated.",
+      "old": -1,
+      "part": "2.3 m anthropomorphic statue",
+      "place": "Karahan Tepe",
+      "quote": "a statue of a vulture and a 2.3 meter high anthropomorphic statue were found. The naked figure, which is probably depicted as sitting, holds his phallus with both hands.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "karahan-tepe-c9c7db8f",
+      "kind": "interpretation",
+      "note": "In the same attributed reading, north-facing entrances at Karahan Tepe and Göbekli Tepe are interpreted as natural air conditioners and zoomorphic reliefs as bay markers for carcass types.",
+      "old": -1,
+      "part": "North-facing entrances and zoomorphic reliefs",
+      "place": "Karahan Tepe",
+      "quote": "while north-facing entrances acted as natural air conditioners. Zoomorphic reliefs served as bay markers for specific types of carcasses.",
+      "source": {
+        "class": "curated",
+        "credit": "Orymbetov Yerzhan · 2026",
+        "title": "The Logistics of Survival",
+        "url": "https://doi.org/10.5281/zenodo.18260927"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-ca9413f5",
+      "kind": "observation",
+      "note": "Main diet given as gazelles and legumes; the passage does not state the evidential basis.",
+      "old": -1,
+      "part": "diet of gazelles and legumes",
+      "place": "Karahan Tepe",
+      "quote": "Main diet consisted of gazelles and legumes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-ccc2d8f1",
+      "kind": "observation",
+      "note": "Local name for the area; the site lies near Yağmurlu and about 46 km east of Göbekli Tepe.",
+      "old": -1,
+      "part": "local toponym Keçilitepe",
+      "place": "Karahan Tepe",
+      "quote": "The area is known as \"Keçilitepe\" by local people.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "karahan-tepe-de1ea63e",
+      "kind": "observation",
+      "note": "T-shaped stelae uncovered at the site; the same passage also reports T-topped columns carved into bedrock.",
+      "old": -1,
+      "part": "T-shaped stelae",
+      "place": "Karahan Tepe",
+      "quote": "archaeologists have also uncovered T-shaped stelae there",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karahan-tepe-ef59eb45",
+      "kind": "phase",
+      "note": "Attributed claim that the site may predate the construction of Göbekli Tepe by several centuries; the range is given in the source and its basis is not stated.",
+      "old": 12000,
+      "part": "claimed earliest occupation, predating Göbekli Tepe construction",
+      "place": "Karahan Tepe",
+      "quote": "may be the earliest known human village, predating the construction of Göbekli Tepe by several centuries, dating to between 10,000 and 9500 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karahan Tepe",
+        "url": "https://en.wikipedia.org/wiki/Karahan_Tepe"
+      },
+      "young": 11500
+    }
+  ],
+  "images": [
+    {
+      "author": "Marco Restano",
+      "credit": "Marco Restano · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahan Tepe anthropomorphic statue, 2.3 m, naked and holding phallus with both hands, V-shaped collar and incised fingers and ribs",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Karahan_Tepe_man.jpg/500px-Karahan_Tepe_man.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Karahan_Tepe_man.jpg"
+    },
+    {
+      "author": "Frantisek Trampota",
+      "credit": "Frantisek Trampota · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahan Tepe human face, close-up",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Karahan_Tepe_human_face_%28close_up%29.jpg/500px-Karahan_Tepe_human_face_%28close_up%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Karahan_Tepe_human_face_%28close_up%29.jpg"
+    },
+    {
+      "author": "Marco Restano",
+      "credit": "Marco Restano · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahan Tepe stela, Şanlıurfa Archeology Museum, July 2025",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Karahan_Tepe_stela._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg/500px-Karahan_Tepe_stela._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Karahan_Tepe_stela._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg"
+    },
+    {
+      "author": "Marco Restano",
+      "credit": "Marco Restano · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahan Tepe sculpted head, Şanlıurfa Archeology Museum, July 2025",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Karahan_Tepe_sculpted_head._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg/500px-Karahan_Tepe_sculpted_head._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Karahan_Tepe_sculpted_head._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg"
+    },
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahan Tepe head, de-shadowed",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Karahan_Tepe_head_%28de-shadowed%29.jpg/500px-Karahan_Tepe_head_%28de-shadowed%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Karahan_Tepe_head_%28de-shadowed%29.jpg"
+    },
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahantepe human statue with leopard on back, Neolithic, Urfa museum, cleaned up",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Urfa_museum_Karahantepe_Human_statue_with_leopard_on_back_Neolithic_Age_%28cleaned_up%29.jpg/500px-Urfa_museum_Karahantepe_Human_statue_with_leopard_on_back_Neolithic_Age_%28cleaned_up%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Urfa_museum_Karahantepe_Human_statue_with_leopard_on_back_Neolithic_Age_%28cleaned_up%29.jpg"
+    },
+    {
+      "author": "Marco Restano",
+      "credit": "Marco Restano · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahan Tepe vulture, Şanlıurfa Archeology Museum, July 2025",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Karahan_Tepe_vulture._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg/500px-Karahan_Tepe_vulture._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Karahan_Tepe_vulture._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg"
+    },
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahantepe totem, Neolithic, Urfa museum 2024, cleanup",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Urfa_museum_Karahantepe_Totem_Neolithic_Age_in_2024_%28cleanup%29.jpg/500px-Urfa_museum_Karahantepe_Totem_Neolithic_Age_in_2024_%28cleanup%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Urfa_museum_Karahantepe_Totem_Neolithic_Age_in_2024_%28cleanup%29.jpg"
+    },
+    {
+      "author": "Marco Restano",
+      "credit": "Marco Restano · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahan Tepe seated man, Şanlıurfa Archeology Museum, July 2025",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Karahan_Tepe_seated_man._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg/500px-Karahan_Tepe_seated_man._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Karahan_Tepe_seated_man._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg"
+    },
+    {
+      "author": "Vincent Vega",
+      "credit": "Vincent Vega · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahantepe human head",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/KarahantepeHumanHead.jpg/500px-KarahantepeHumanHead.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:KarahantepeHumanHead.jpg"
+    },
+    {
+      "author": "Vincent Vega",
+      "credit": "Vincent Vega · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Karahan Tepe · Karahantepe human statue",
+      "license": "CC BY-SA 4.0",
+      "place": "Karahan Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/KarahantepeHumanStatue.jpg/500px-KarahantepeHumanStatue.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:KarahantepeHumanStatue.jpg"
+    }
+  ],
+  "site": "Karahan Tepe"
+}

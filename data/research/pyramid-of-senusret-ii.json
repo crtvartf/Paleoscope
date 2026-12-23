@@ -1,0 +1,295 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-senusret-ii-0935f19f",
+      "kind": "observation",
+      "note": "The passage chamber is uneven, averaging 3.19 m north-south by 6.90 m east-west, and was found filled with debris rock from an unknown source.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The 'passage chamber' is uneven with an average length of 3.19 m (10 ft 6 in) north–south and 6.90 m (22 ft 8 in) east–west, and was found filled with debris rock from an unknown source.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "pyramid-of-senusret-ii-160bfe09",
+      "kind": "interpretation",
+      "note": "The exit passage points toward the circumpolar stars, which the pharaoh was believed to join in the afterlife.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "This served a religious function by pointing the exit passage towards the circumpolar stars, which the pharaoh joined in the afterlife.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-2de028d5",
+      "kind": "observation",
+      "note": "A shaft held a small pit containing an immaculately thrown red pottery bowl and probably the bones of a calf, found scattered on the floor.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Shafts",
+      "quote": "The shaft had a small pit containing an immaculately thrown red pottery bowl and probably also the bones of a calf that were found scattered around the floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-4923364b",
+      "kind": "observation",
+      "note": "The princess’s tomb was reached by a wide shaft 8.64 m deep.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "The princess's tomb was accessed from a wide shaft 8.64 m (28 ft 4 in) deep.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-5201b58d",
+      "kind": "observation",
+      "note": "Tomb 9 is the westernmost of four shaft tombs found on the pyramid’s south side.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "'Tomb 9' is the westernmost of the four shaft tombs discovered on the pyramid's south side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-senusret-ii-5e15bfc9",
+      "kind": "observation",
+      "note": "The pyramid stands in Egypt about 100 km southwest of Memphis, near the entrance to the Fayyum Oasis.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Egypt, approximately 100 km southwest of Memphis and near the entrance to the Fayyum Oasis.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Pyramid of Senusret II",
+        "title": "Pyramid of Senusret II — Grokipedia",
+        "url": "https://grokipedia.com/page/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-6b2eb5e1",
+      "kind": "observation",
+      "note": "The substructure has two entrances: a shaft 11.1 m deep directly above the tomb, and a long staircase 1.9 m wide that descends from the west to meet the shaft at its base.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Shafts",
+      "quote": "It has two entrances: a 11.1 m (36 ft 5 in) deep shaft seated directly above the tomb, and a long 1.9 m (6 ft 3 in) wide staircase that descends from the west to meet the shaft at its base before turning north towards the tombs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-95b6ffdc",
+      "kind": "observation",
+      "note": "A second, larger shaft further south, beneath the floor of a princess’s tomb, was used to bring the sarcophagus and building materials into the substructure.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Shafts",
+      "quote": "Instead, a second, larger shaft found further south beneath the floor of a princess's tomb was used for transporting the sarcophagus and building materials into the substructure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-9b97dbe3",
+      "kind": "observation",
+      "note": "In the antechamber of tomb 10, a pavement collapse revealed a secondary shaft joined to a long corridor that was originally closed with limestone blocks; robbers bypassed this by cutting away the corner wall between the rooms.",
+      "old": -1,
+      "part": "shafts and ventilation, unexcavated extent",
+      "place": "Shafts",
+      "quote": "In the antechamber of 'tomb 10', a collapse in the pavement revealed a secondary shaft that connected on its east to a long north–south oriented corridor which was originally closed off by limestone blocks, but that defence had been circumvented by robbers cutting away the corner wall between the",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-senusret-ii-a6561fde",
+      "kind": "observation",
+      "note": "A passage leads from the west end to the burial chamber; its final 0.48 m is lined with red granite rather than limestone.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "In the west end is a passage to the burial chamber, the final 0.48 m (1 ft 7 in) of which is lined with red granite, rather than limestone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-senusret-ii-c7affddf",
+      "kind": "observation",
+      "note": "The substructure was designed to protect the tomb from thieves, but Petrie, delayed by months in finding the passage, found it had been robbed millennia earlier.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "This was intended to protect the tomb from thieves, and while Petrie was delayed by months in discovering a passage to the substructure, he found that it had nevertheless been robbed millennia prior.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-dacc1d4c",
+      "kind": "observation",
+      "note": "The first shaft was used for the king’s burial rites but was too narrow for use in construction.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "This first shaft was used for the burial rites of the king, but was too narrow for use in construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-senusret-ii-e0dbfdfc",
+      "kind": "observation",
+      "note": "The entrance chamber lies about 16 m below ground level and measured 3.35 m north-south by 5.28 m east-west, up to a recessed room containing a deep well.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "The entrance chamber sits about 16 m (52 ft 6 in) below ground level, and measured 3.35 m (11.0 ft) north–south by 5.28 m (17 ft 4 in) east–west up to a recessed room containing a deep well.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-senusret-ii-ef242135",
+      "kind": "observation",
+      "note": "The completed pyramid was cased in fine Tura limestone, set into a bedrock trench to prevent collapse in rain; Ramesses II plundered the casing in the Nineteenth Dynasty, as Petrie learned from an inscription.",
+      "old": -1,
+      "part": "construction sequence and reuse, unexcavated extent",
+      "place": "Pyramid of Senusret II",
+      "quote": "The completed pyramid was encased in fine Tura limestone, which was set into a trench cut into the bedrock intended to prevent a collapse during rainfall, that was plundered in the Nineteenth Dynasty by Ramesses II for his own projects as Petrie discovered from an inscription.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-f7df6102",
+      "kind": "observation",
+      "note": "The second shaft descends a further 4 m before opening west into a rock-cut chamber, with a 12.2 m corridor leading to the lower tomb.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Shafts",
+      "quote": "The second shaft descends a further 4 m (13 ft) before opening on its west into a rock-cut chamber with a 12.2 m (40 ft) long corridor leading to the lower tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pyramid of Senusret II"
+}

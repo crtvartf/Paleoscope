@@ -1,0 +1,65 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "hiraide-ruins-75fc59aa",
+      "kind": "observation",
+      "note": "Findings include iron implements and large houses from the Kofun period.",
+      "old": -1,
+      "part": "general",
+      "place": "Hiraide ruins",
+      "quote": "iron implements and large houses from the Kofun period",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Hiraide ruins",
+        "title": "🏺 Echoes Through Time — Hiraide Heritage (Hiraide Ruins), Shiojiri, Japan | Trip.com Shiojiri",
+        "url": "https://my.trip.com/moments/detail/shiojiri-56548-137491202?locale=en_my"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "hiraide-ruins-927d67db",
+      "kind": "observation",
+      "note": "Findings include 116 pit-dwellings from the Jōmon era.",
+      "old": -1,
+      "part": "general",
+      "place": "Hiraide ruins",
+      "quote": "Findings include 116 pit-dwellings from the Jōmon era",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Hiraide ruins",
+        "title": "🏺 Echoes Through Time — Hiraide Heritage (Hiraide Ruins), Shiojiri, Japan | Trip.com Shiojiri",
+        "url": "https://my.trip.com/moments/detail/shiojiri-56548-137491202?locale=en_my"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "hiraide-ruins-955d4a6f",
+      "kind": "phase",
+      "note": "The site appears to have been continuously occupied by a large settlement from the early Jōmon period well into the Heian period.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Shafts",
+      "quote": "The site appears to have been continuously occupied by a large settlement from the early Jōmon period extending well into the Heian period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hiraide ruins",
+        "url": "https://en.wikipedia.org/wiki/Hiraide_ruins"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Hiraide ruins"
+}

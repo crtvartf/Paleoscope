@@ -1,0 +1,83 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "sefer-tepe-80780147",
+      "kind": "observation",
+      "note": "Two reliefs were found: one in high relief with detailed facial features, the other in low relief with more stylized features; both face north.",
+      "old": -1,
+      "part": "general",
+      "place": "Sefer Tepe",
+      "quote": "One relief is executed in high relief with detailed facial features, while the second is carved in low relief with more stylized characteristics; both are oriented northward.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sefer Tepe",
+        "url": "https://en.wikipedia.org/wiki/Sefer_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "sefer-tepe-ad7858fb",
+      "kind": "observation",
+      "note": "The Sefer Tepe settlement contains T-shaped pillars.",
+      "old": -1,
+      "part": "general",
+      "place": "Sefer Tepe",
+      "quote": "containing “T” shaped pillars",
+      "source": {
+        "class": "curated",
+        "credit": "GÜLER Mustafa; ÇELİK · 2012",
+        "title": "Viranşehir ilçesinden Yeni Çanak Çömleksiz Neolitik dönem yerleşimleri",
+        "url": "https://doi.org/10.1501/andl_0000000398"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sefer-tepe-b8433937",
+      "kind": "observation",
+      "note": "Sefer Tepe is a Pre-Pottery Neolithic A site in the Urfa region of Turkey.",
+      "old": -1,
+      "part": "general",
+      "place": "Sefer Tepe",
+      "quote": "Sefer Tepe is a Pre-Pottery Neolithic A archaeological site in the Urfa region of Turkey.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sefer Tepe",
+        "url": "https://en.wikipedia.org/wiki/Sefer_Tepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "sefer-tepe-e767ece5",
+      "kind": "observation",
+      "note": "Archaeologists uncovered two Neolithic human-face reliefs carved on limestone blocks of a platform structure.",
+      "old": -1,
+      "part": "general",
+      "place": "Sefer Tepe",
+      "quote": "archaeologists uncovered two Neolithic human-face reliefs carved on limestone blocks of a platform structure",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sefer Tepe",
+        "url": "https://en.wikipedia.org/wiki/Sefer_Tepe"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Sefer Tepe"
+}

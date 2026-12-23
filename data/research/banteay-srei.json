@@ -1,0 +1,139 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "banteay-srei-01c3f787",
+      "kind": "observation",
+      "note": "The inner enclosure contains the sanctuary, an entrance chamber with three towers, and two buildings conventionally called libraries.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "The inner enclosure contains the sanctuary , consisting of an entrance chamber and three towers, as well as two buildings conventionally referred to as libraries .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Srei",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Srei"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "banteay-srei-066ee66e",
+      "kind": "phase",
+      "note": "Inscription K 194 from Phnom Sandak, dated 14 July 1119 CE, records the temple being given to the priest Divakarapandita and rededicated to Shiva.",
+      "old": 881,
+      "part": "reports and local archives",
+      "place": "Banteay Srei",
+      "quote": "the inscription K 194 from Phnom Sandak, dated Monday, 14 July 1119 CE records (line B 13) the temple being given to the priest Divakarapandita and being rededicated to Shiva",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Srei",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Srei"
+      },
+      "young": 881
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "banteay-srei-070d7cfe",
+      "kind": "observation",
+      "note": "The inner enclosure wall has collapsed, leaving a gopura at the eastern end and a brick shrine at the western.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Banteay Srei",
+      "quote": "The inner enclosure wall has collapsed, leaving a gopura at the eastern end and a brick shrine at the western.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Srei",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Srei"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "banteay-srei-5611329e",
+      "kind": "observation",
+      "note": "Between the gopuras of the collapsed inner wall stand a library in the south-east corner, another in the north-east, and in the centre the sanctuary on a T-shaped platform 0.9 m high.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Banteay Srei",
+      "quote": "Between the gopuras on the collapsed inner wall are the buildings of the inner enclosure: a library in the south-east corner and another in the north-east corner, and in the centre the sanctuary set on a T-shaped platform 0.9 m high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Srei",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Srei"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "banteay-srei-734bd96e",
+      "kind": "observation",
+      "note": "Above the entrances through the first enclosure, pyramidal toranas curl into tight spirals, and tiny figures emerge from intricate vine-like designs.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Banteay Srei",
+      "quote": "Above the entrances that lead through the first enclosure, pyramidal toranas (framings) curlicue into tightly bound spirals, and tiny figures emerge from intricate, vine-like designs.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Banteay Srei",
+        "title": "Sacred Sites in Southeast Asia | Banteay Srei - Smithsonian's National Museum of Asian Art",
+        "url": "https://asia-archive.si.edu/collections-area/southeast-asian/sacred-sites-in-southeast-asia-banteay-srei"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "banteay-srei-a4d9ad6d",
+      "kind": "observation",
+      "note": "The joint Cambodian-Swiss Banteay Srei Conservation Project installed a drainage system between 2000 and 2003 to protect the site from water damage.",
+      "old": -1,
+      "part": "water management",
+      "place": "Banteay Srei",
+      "quote": "To prevent the site from water damage, the joint Cambodian- Swiss Banteay Srei Conservation Project installed a drainage system between 2000 and 2003.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Srei",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Srei"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "banteay-srei-e99e48fd",
+      "kind": "observation",
+      "note": "The sanctuary is entered from the east through a doorway only 1.08 m high, into an entrance chamber with a corbelled brick roof, then a short corridor to three towers to the west; the central tower is tallest at 9.8 m.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The sanctuary is entered from the east by a doorway only 1.08 m in height: inside is an entrance chamber (or mandapa ) with a corbelled brick roof, then a short corridor leading to three towers to the west: the central tower is the tallest, at 9.8 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Banteay Srei",
+        "url": "https://en.wikipedia.org/wiki/Banteay_Srei"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Banteay Srei"
+}

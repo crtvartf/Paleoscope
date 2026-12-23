@@ -1,0 +1,135 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "alalakh-10dd1226",
+      "kind": "observation",
+      "note": "Square 42.10 is the only excavated square that yielded a reliable stratigraphy.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Alalakh",
+      "quote": "square 42.10, the only square that yielded a reliable stratigraphy",
+      "source": {
+        "class": "curated",
+        "credit": "Mariacarmela Montesanto · 2023",
+        "title": "The Iron Age pottery from Alalakh/Tell Atchana: a morphological and functional analysis",
+        "url": "https://doi.org/10.17638/03022477"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "alalakh-3ede34b7",
+      "kind": "observation",
+      "note": "The site was long thought abandoned toward the end of the Late Bronze Age, but recent excavations found Iron Age levels, indicating a longer occupation.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Alalakh",
+      "quote": "While it was previously thought that the site was abandoned towards the end of the Late Bronze Age, recent excavations at the site have demonstrated the presence of Iron Age levels, suggesting a prolonged period of occupation.",
+      "source": {
+        "class": "curated",
+        "credit": "Mariacarmela Montesanto · 2023",
+        "title": "The Iron Age pottery from Alalakh/Tell Atchana: a morphological and functional analysis",
+        "url": "https://doi.org/10.17638/03022477"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "alalakh-5a1081f0",
+      "kind": "observation",
+      "note": "Survey data from the Amuq Valley, Alalakh's hinterland in southern Turkey, give a good picture of how settlement was organized and distributed when the Alalakh archives were written.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Alalakh",
+      "quote": "Analysis of regional archaeological survey data from the city's hinterland, the Amuq Valley of southern Turkey, now provides a good picture of the organization and distribution of settlement when the Alalakh archives were written.",
+      "source": {
+        "class": "curated",
+        "credit": "Jesse Casana · 2009",
+        "title": "Alalakh and the Archaeological Landscape of Mukish: The Political Geography and Population of a Late Bronze Age Kingdom",
+        "url": "https://doi.org/10.1086/basor27805145"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "alalakh-bd2e7e0c",
+      "kind": "observation",
+      "note": "Functional analysis of the pottery from square 42.10 identifies it as an open area used for processing and consuming food.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Alalakh",
+      "quote": "results in the identification of the square as an open area devoted to the processing and consumption of food",
+      "source": {
+        "class": "curated",
+        "credit": "Mariacarmela Montesanto · 2023",
+        "title": "The Iron Age pottery from Alalakh/Tell Atchana: a morphological and functional analysis",
+        "url": "https://doi.org/10.17638/03022477"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "alalakh-d3a38dae",
+      "kind": "observation",
+      "note": "Level VII at Alalakh yielded no Cypriot pottery, but its archives provide evidence for dating the start of level VI.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Alalakh",
+      "quote": "Although no Cypriot pottery was found in level VII, reconstructions of Alalakh’s history in the second millennium require consideration of the important archaeological remains found there, especially of level VII’s archives that provide evidence for dating the start of level VI.",
+      "source": {
+        "class": "curated",
+        "credit": "Celia J. Bergoffen · 2005",
+        "title": "The Cypriot Bronze Age Pottery from Sir Leonard Woolley´s Excavations at Alalakh (Teil Atchana)",
+        "url": "https://doi.org/10.1553/0x00071574"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "alalakh-df8203d1",
+      "kind": "observation",
+      "note": "The archives of Level VII provide evidence for dating the start of Level VI.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Alalakh",
+      "quote": "level VII’s archives that provide evidence for dating the start of level VI",
+      "source": {
+        "class": "curated",
+        "credit": "Celia J. Bergoffen · 2005",
+        "title": "The Cypriot Bronze Age Pottery from Sir Leonard Woolley´s Excavations at Alalakh (Teil Atchana)",
+        "url": "https://doi.org/10.1553/0x00071574"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "alalakh-efcdf05e",
+      "kind": "observation",
+      "note": "Excavations uncovered a later palace, an archive, temples, a city wall, a tripartite gate, households, workshops, and burials both inside and outside the walls.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Alalakh",
+      "quote": "There was a later palace, an archive, some temples, a city wall, a tripartite gate, households, workshops, extramural and intramural burials were excavated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Alalakh",
+        "url": "https://en.wikipedia.org/wiki/Alalakh"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Alalakh"
+}

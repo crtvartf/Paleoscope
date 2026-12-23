@@ -1,0 +1,155 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "agar-qim-3ee20c4a",
+      "kind": "observation",
+      "note": "The basic plan has a forecourt and facade, elongated oval chambers, semi-circular recesses and a central passage connecting the chambers.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The basic shape includes forecourt and façade, elongated oval chambers, semi-circular recesses and a central passage connecting the chambers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ħaġar Qim",
+        "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "agar-qim-467cb204",
+      "kind": "observation",
+      "note": "Heavy slabs form a niche to the left of the entrance, and to the right a cell holds an altar made from a single block of stone, deeply discolored by fire.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Heavy slabs form a niche to the left of the entrance, to the right a cell contains an altar constructed out of a single block of stone and deeply discolored by action of fire.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ħaġar Qim",
+        "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "agar-qim-548d672d",
+      "kind": "observation",
+      "note": "The enclosure entrance is well paved and flanked by slabs set on end.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "The entrance to the enclosure is well-paved and neatly flanked by slabs on end.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ħaġar Qim",
+        "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "agar-qim-6a01e275",
+      "kind": "observation",
+      "note": "The temple facade has a trilithon entrance, an outer bench and orthostats.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The temple's façade is characterized by a trilithon entrance, outer bench and orthostats .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ħaġar Qim",
+        "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "agar-qim-8c74e3c4",
+      "kind": "observation",
+      "note": "The temple has a wide forecourt with a retaining wall, and a passage runs through the middle of the building in a modified Maltese megalithic design.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "It has a wide forecourt with a retaining wall and a passage runs through the middle of the building, following a modified Maltese megalithic design .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ħaġar Qim",
+        "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "agar-qim-d2cab6dc",
+      "kind": "observation",
+      "note": "Beyond the temple entrance is an oval area 14.3 m long and 5.5 m wide, with large slab walls originally topped by courses of masonry.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Beyond the temple entrance is an oval area 14.3 m (47 ft) long and 5.5 m (18 ft) wide with large slab walls, originally topped by courses of masonry.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ħaġar Qim",
+        "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "agar-qim-ea7cc508",
+      "kind": "observation",
+      "note": "The entrance passage and first court follow the Maltese megalithic pattern, but the design was considerably modified as building progressed.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ħaġar Qim",
+      "quote": "This entrance passage and first court follow the Maltese megalithic pattern but as building progressed, this design was considerably modified.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ħaġar Qim",
+        "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "agar-qim-f44214f5",
+      "kind": "observation",
+      "note": "In 1910 members of the British School at Rome searched the surrounding fields and surveyed the ruins accurately, repairing some damaged structures and collecting potsherds, flint implements and stone and clay objects, now in the Valletta museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ħaġar Qim",
+      "quote": "In 1910, the surrounding fields were carefully searched and the ruins themselves accurately surveyed by members of the British School at Rome who repaired some of the damaged structures and made a rich collection of potsherds, flint implements, stone and clay objects, now deposited in the Valletta",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ħaġar Qim",
+        "url": "https://en.wikipedia.org/wiki/%C4%A6a%C4%A1ar_Qim"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ħaġar Qim"
+}

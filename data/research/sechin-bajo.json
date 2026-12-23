@@ -1,0 +1,149 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sechin-bajo-0f0d5e9a",
+      "kind": "observation",
+      "note": "The oldest of the three buildings defined so far is associated with a sunken circular plaza.",
+      "old": -1,
+      "part": "general",
+      "place": "Sechín Bajo",
+      "quote": "De los tres edificios definidos hasta el momento, el más antiguo está asociado a una plaza circular hundida",
+      "source": {
+        "class": "curated",
+        "credit": "Peter Fuchs, Renate Patzschke, Claudia Schmitz, Germán Yenque et al. · 2006",
+        "title": "Investigaciones arqueológicas en el sitio de Sechín Bajo, Casma",
+        "url": "https://doi.org/10.18800/boletindearqueologiapucp.200601.006"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sechin-bajo-134d26f6",
+      "kind": "observation",
+      "note": "Of the three buildings defined so far, the oldest is associated with a sunken circular plaza; the other two show remodelling and changes in design.",
+      "old": -1,
+      "part": "general",
+      "place": "Sechín Bajo",
+      "quote": "De los tres edificios definidos hasta el momento, el más antiguo está asociado a una plaza circular hundida, mientras que los otros dos presentan remodelaciones y cambios en sus diseños arquitectónicos.",
+      "source": {
+        "class": "curated",
+        "credit": "Peter Fuchs, Renate Patzschke, Claudia Schmitz, Germán Yenque et al. · 2006",
+        "title": "Investigaciones arqueológicas en el sitio de Sechín Bajo, Casma",
+        "url": "https://doi.org/10.18800/boletindearqueologiapucp.200601.006"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sechin-bajo-1705f4d9",
+      "kind": "observation",
+      "note": "The First Building was rebuilt five times, with plazas and staircases built, filled in and rebuilt repeatedly.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Sechín Bajo",
+      "quote": "The First Building was reconstructed on five occasions during that time period with plazas and staircases being constructed, filled in, and reconstructed on multiple occasions.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sechin Bajo",
+        "url": "https://en.wikipedia.org/wiki/Sechin_Bajo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sechin-bajo-34bc362f",
+      "kind": "observation",
+      "note": "Two of the three buildings show remodelling and changes in their architectural designs.",
+      "old": -1,
+      "part": "general",
+      "place": "Sechín Bajo",
+      "quote": "mientras que los otros dos presentan remodelaciones y cambios en sus diseños arquitectónicos",
+      "source": {
+        "class": "curated",
+        "credit": "Peter Fuchs, Renate Patzschke, Claudia Schmitz, Germán Yenque et al. · 2006",
+        "title": "Investigaciones arqueológicas en el sitio de Sechín Bajo, Casma",
+        "url": "https://doi.org/10.18800/boletindearqueologiapucp.200601.006"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sechin-bajo-788d61ec",
+      "kind": "observation",
+      "note": "The Second Building has graffiti on an exterior wall, including a motif of a complex mythological being of the Early Formative Period, recorded for the first time in an architectural context.",
+      "old": -1,
+      "part": "general",
+      "place": "Sechín Bajo",
+      "quote": "El denominado Segundo Edificio presenta grafitis en uno de sus muros exteriores, y destaca un motivo que representa a un ser mitológico complejo correspondiente al Periodo Formativo Temprano, registrado por primera vez en un contexto arquitectónico.",
+      "source": {
+        "class": "curated",
+        "credit": "Peter Fuchs, Renate Patzschke, Claudia Schmitz, Germán Yenque et al. · 2006",
+        "title": "Investigaciones arqueológicas en el sitio de Sechín Bajo, Casma",
+        "url": "https://doi.org/10.18800/boletindearqueologiapucp.200601.006"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sechin-bajo-ae4286d0",
+      "kind": "observation",
+      "note": "Sechin Bajo's decline in the Early Formative shows in the exterior wall of the Second Building, decorated with 130 graffiti in a very simple technique, in the destruction of the main staircases and in the sealing of the accesses.",
+      "old": -1,
+      "part": "general",
+      "place": "Sechín Bajo",
+      "quote": "El decaimiento de Sechín Bajo, durante el Formativo Temprano, se puede reconocer en una pared exterior del Segundo Edificio —decorada con 130 grafitis realizados con una técnica muy simple—, en la destrucción de las escaleras principales y el sello de los accesos.",
+      "source": {
+        "class": "curated",
+        "credit": "Peter Fuchs, Renate Patzschke, Germán Yenque, Jesús Briceño · 2009",
+        "title": "Del Arcaico Tardío al Formativo Temprano: las investigaciones en Sechín bajo, valle de Casma",
+        "url": "https://doi.org/10.18800/boletindearqueologiapucp.200901.002"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sechin-bajo-d0459700",
+      "kind": "observation",
+      "note": "Geophysical surveys and excavations have revealed monumental architecture and a construction history of roughly 2000 years.",
+      "old": -1,
+      "part": "general",
+      "place": "Sechín Bajo",
+      "quote": "Las prospecciones con métodos geofísicos y excavaciones arqueológicas realizadas hasta la fecha han puesto al descubierto evidencias arquitectónicas de carácter monumental, y una larga historia constructiva de, aproximadamente, 2000 años.",
+      "source": {
+        "class": "curated",
+        "credit": "Peter Fuchs, Renate Patzschke, Claudia Schmitz, Germán Yenque et al. · 2006",
+        "title": "Investigaciones arqueológicas en el sitio de Sechín Bajo, Casma",
+        "url": "https://doi.org/10.18800/boletindearqueologiapucp.200601.006"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sechin-bajo-d4e11972",
+      "kind": "phase",
+      "note": "Three successive buildings of the Late Archaic and Early Formative show a 2000-year construction history, from 3500 to 1500 BCE.",
+      "old": 5500,
+      "part": "general",
+      "place": "Sechín Bajo",
+      "quote": "se ha registrado una secuencia de tres edificios correspondientes al Arcaico Tardío y Formativo Temprano, lo que representa una historia constructiva de 2000 años (3500 a 1500 a.C.)",
+      "source": {
+        "class": "curated",
+        "credit": "Peter Fuchs, Renate Patzschke, Germán Yenque, Jesús Briceño · 2009",
+        "title": "Del Arcaico Tardío al Formativo Temprano: las investigaciones en Sechín bajo, valle de Casma",
+        "url": "https://doi.org/10.18800/boletindearqueologiapucp.200901.002"
+      },
+      "young": 3500
+    }
+  ],
+  "site": "Sechín Bajo"
+}

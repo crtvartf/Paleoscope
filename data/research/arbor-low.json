@@ -1,0 +1,80 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "arbor-low-14c1b5fd",
+      "kind": "observation",
+      "note": "Geophysical surveys showed that the avenue bank and ditch extend at least 100 m beyond previous assumptions.",
+      "old": -1,
+      "part": "general",
+      "place": "Arbor Low",
+      "quote": "Surveys revealed the avenue bank and ditch extend at least 100 meters beyond previous assumptions.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Arbor Low",
+        "title": "(PDF) Arbor Low Environs Project - geophysical survey report for English Heritage",
+        "url": "https://www.academia.edu/5124335/Arbor_Low_Environs_Project_geophysical_survey_report_for_English_Heritage"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic"
+      ],
+      "id": "arbor-low-1976e584",
+      "kind": "observation",
+      "note": "Excavated in 1845, the mound held a cremation burial, flint and bone artefacts and two pots similar to Late Neolithic Peterborough ware, now in Weston Park Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Arbor Low",
+      "quote": "It was excavated in 1845 and found to contain a cremation burial, flint and bone artefacts, and two pots similar to Late Neolithic Peterborough ware now in the care of Weston Park Museum .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Arbor Low",
+        "url": "https://en.wikipedia.org/wiki/Arbor_Low"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "arbor-low-2a695bd8",
+      "kind": "observation",
+      "note": "Two causeway entrances breach both the bank and ditch: a north-west entrance 9 m wide and a south-east entrance 6 m wide.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "There are two causeway entrances breaching both the bank and ditch; a north-west entrance 9 metres (30 ft) wide, and a south-east entrance 6 metres (20 ft) wide.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Arbor Low",
+        "url": "https://en.wikipedia.org/wiki/Arbor_Low"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "arbor-low-bb380c8d",
+      "kind": "observation",
+      "note": "The henge's bank, ditch and two entrances were probably established in the Late Neolithic, with the stones added later, sometime before 2000 BCE.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "The bank and ditch of the henge, as well as its two entrances, were probably established in the Late Neolithic period, with the stones added later, sometime before 2000 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Arbor Low",
+        "url": "https://en.wikipedia.org/wiki/Arbor_Low"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Arbor Low"
+}

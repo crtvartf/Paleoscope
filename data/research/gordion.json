@@ -1,0 +1,211 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gordion-1a2ee151",
+      "kind": "observation",
+      "note": "The settlement at Gordion during the Hellenistic period shows a distinctly residential character, with large houses built over the public buildings on the Citadel Mound and no evidence of habitation in the Lower or Outer Towns.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Gordion",
+      "quote": "The settlement at Gordion during the Hellenistic period shows a distinctly residential character, with large houses built over the public buildings on the Citadel Mound and no evidence of habitation in the Lower or Outer Towns.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gordion",
+        "url": "https://en.wikipedia.org/wiki/Gordion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gordion-4ae8efb0",
+      "kind": "observation",
+      "note": "According to ancient tradition, Alexander the Great cut or otherwise unfastened the Gordian Knot in 333 BCE; the knot joined the yoke to the pole of a Phrygian wagon standing on the city's acropolis.",
+      "old": 2333,
+      "part": "construction sequence and reuse",
+      "place": "Gordion",
+      "quote": "in 333 BCE Alexander the Great cut (or otherwise unfastened) the Gordian Knot",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gordion",
+        "url": "https://en.wikipedia.org/wiki/Gordion"
+      },
+      "young": 2333
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gordion-53df0ca5",
+      "kind": "observation",
+      "note": "The Megarons include several pebble-mosaic floors with elaborate geometric designs, among the earliest-known examples of their type.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Gordion",
+      "quote": "The Megarons include several pebble-mosaic floors with elaborate geometric designs, among the earliest-known examples of their type.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gordion",
+        "url": "https://en.wikipedia.org/wiki/Gordion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gordion-5ac4cfee",
+      "kind": "observation",
+      "note": "The site was excavated by Gustav Körte and Alfred Körte in 1900 and then by the University of Pennsylvania Museum of Archaeology and Anthropology , under the direction of Rodney S. Young , between 1950 and 1973.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Gordion",
+      "quote": "The site was excavated by Gustav Körte and Alfred Körte in 1900 and then by the University of Pennsylvania Museum of Archaeology and Anthropology , under the direction of Rodney S. Young , between 1950 and 1973.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gordion",
+        "url": "https://en.wikipedia.org/wiki/Gordion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "gordion-8b9ce51f",
+      "kind": "observation",
+      "note": "A conservation project consolidated cracked stones, reinstalled them in the wall faces with stainless-steel supports, and repaired the damaged masonry of the South Bastion, adding a new capping support system and addressing its drainage.",
+      "old": -1,
+      "part": "water management",
+      "place": "Gordion",
+      "quote": "This project consolidated cracked stones, reinstalled them in the wall faces with stainless-steel supports, and addressed the drainage of the South Bastion through the repair of damaged masonry and the installation of a new capping support system.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gordion",
+        "url": "https://en.wikipedia.org/wiki/Gordion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gordion-9fb1b9bd",
+      "kind": "phase",
+      "note": "Around 500 BCE a semi-subterranean structure, the Painted House, was added to the east side of the Citadel Mound.",
+      "old": 2500,
+      "part": "tunnels and passages",
+      "place": "Gordion",
+      "quote": "Around 500 BCE, a semi-subterranean structure, the Painted House, was added to the east side of the Citadel Mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gordion",
+        "url": "https://en.wikipedia.org/wiki/Gordion"
+      },
+      "young": 2500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gordion-ac33b9d0",
+      "kind": "observation",
+      "note": "The East Citadel Gate, the Terrace Complex and a large pebble mosaic at Gordion all date to the 9th century BCE.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "the conservation of the East Citadel Gate, the Terrace Complex, and a large pebble mosaic, all of which date to the 9th c.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Gordion",
+        "title": "(PDF) Excavating the Phrygian Capital of Gordion | Academia",
+        "url": "https://www.academia.edu/117609284/Excavating_the_Phrygian_Capital_of_Gordion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gordion-c372f162",
+      "kind": "observation",
+      "note": "Excavations continued under the University of Pennsylvania Museum with an international team directed by Keith DeVries (1977-1987), G. Kenneth Sams and Mary M. Voigt (1988-2006), G. Kenneth Sams and C. Brian Rose (2006-2012), and C. Brian Rose (2012 onward).",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Gordion",
+      "quote": "Excavations have continued at the site under the auspices of the University of Pennsylvania Museum with an international team, directed by Keith DeVries (1977–1987), G. Kenneth Sams and Mary M. Voigt (1988–2006), G. Kenneth Sams and C. Brian Rose (2006–2012), and C. Brian Rose (2012–present).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gordion",
+        "url": "https://en.wikipedia.org/wiki/Gordion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "gordion-c53f9f74",
+      "kind": "observation",
+      "note": "A sculpted stone lion was discovered at the entrance to the South Gate in 2017.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "In 2017 a sculpted stone lion was discovered at the entrance to the South Gate.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gordion",
+        "url": "https://en.wikipedia.org/wiki/Gordion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gordion-dc7117a9",
+      "kind": "observation",
+      "note": "A destruction event, followed by up to five metres of clay deposited above the burnt level, sealed and preserved many buildings and hundreds of objects from the Early Phrygian phase of the citadel's elite district.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Gordion",
+      "quote": "This event, and the subsequent deposition of up to five metres of clay above the burnt level, sealed and preserved many buildings and hundreds of objects from the Early Phrygian phase, providing an astonishing insight into the character of the elite district of an Iron Age citadel, unique in",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gordion",
+        "url": "https://en.wikipedia.org/wiki/Gordion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gordion-ecb99e30",
+      "kind": "observation",
+      "note": "Sediment samples from alluvial cores directly date environmental disruption in the Gordion watershed, which can be matched to period-specific settlement intensities from survey ceramics.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Gordion",
+      "quote": "Sediment samples from alluvial cores directly date the environmental disruption, which can be matched to period-specific settlement intensities in the watershed as constructed from archaeological survey ceramics.",
+      "source": {
+        "class": "curated",
+        "credit": "Ben Marsh, Lisa Kealhofer · 2014",
+        "title": "Scales of impact: Settlement history and landscape change in the Gordion Region, central Anatolia",
+        "url": "https://doi.org/10.1177/0959683614526937"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Gordion"
+}

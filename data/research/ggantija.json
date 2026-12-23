@@ -1,0 +1,59 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ggantija-0bc09338",
+      "kind": "observation",
+      "note": "Ġgantija has seen extensive excavation; its artifacts are housed in the National Archaeology Museum in Valletta and the Archaeology Museum in Victoria, Gozo.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ġgantija",
+      "quote": "The first, Ggantija, is a UNESCO Heritage Site, and has seen extensive excavation, the artifacts of which are housed in the National Archaeology Museum in Valletta, Malta and in the Archaeology Museum in Victoria (Rabat), Gozo.",
+      "source": {
+        "class": "curated",
+        "credit": "Sara A. Rich · 2007",
+        "title": "Ggantija and ta’ Marziena : preservation and presentation of Gozo’s neolithic heritage",
+        "url": "https://www.um.edu.mt/library/oar//handle/123456789/22340"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ggantija-f0b54302",
+      "kind": "interpretation",
+      "note": "A large stone block with a recess at the entrance led to the hypothesis that it was a ritual ablution station for purification before worshippers entered.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "At the entrance sits a large stone block with a recess, which led to the hypothesis that this was a ritual ablution station for purification before worshippers entered the complex.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ġgantija",
+        "url": "https://en.wikipedia.org/wiki/%C4%A0gantija"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ggantija-f18091f2",
+      "kind": "observation",
+      "note": "Lightweight walkways were installed in the temple in 2011 to protect the floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ġgantija",
+      "quote": "Lightweight walkways were installed in the temple in 2011, to protect the floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ġgantija",
+        "url": "https://en.wikipedia.org/wiki/%C4%A0gantija"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ġgantija"
+}

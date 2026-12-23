@@ -1,0 +1,119 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "rollright-stones-12ab073b",
+      "kind": "observation",
+      "note": "Fragments of stone used in the construction of the monument underwent a petrological examination at the British Museum in London, where it was established that they were a form of oolithic limestone that was local to the area around the Rollrights.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Rollright Stones",
+      "quote": "Fragments of stone used in the construction of the monument underwent a petrological examination at the British Museum in London, where it was established that they were a form of oolithic limestone that was local to the area around the Rollrights.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Rollright Stones",
+        "url": "https://en.wikipedia.org/wiki/Rollright_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "rollright-stones-2de4091d",
+      "kind": "observation",
+      "note": "Meanwhile, archaeological excavation revealed that there was \"no indication\" of there having been \"a substantial ditch\" either inside or outside the bank on which the stones were positioned.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Rollright Stones",
+      "quote": "Meanwhile, archaeological excavation revealed that there was \"no indication\" of there having been \"a substantial ditch\" either inside or outside the bank on which the stones were positioned.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Rollright Stones",
+        "url": "https://en.wikipedia.org/wiki/Rollright_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "rollright-stones-344f822b",
+      "kind": "observation",
+      "note": "In 2003, an archaeological excavation in the centre of the King's Men circle revealed two recently buried crystals, while in 2011, Doyle White observed flowers inserted into cracks and fissures in the megaliths.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Rollright Stones",
+      "quote": "In 2003, an archaeological excavation in the centre of the King's Men circle revealed two recently buried crystals, while in 2011, Doyle White observed flowers inserted into cracks and fissures in the megaliths.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Rollright Stones",
+        "url": "https://en.wikipedia.org/wiki/Rollright_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "rollright-stones-7a2974b7",
+      "kind": "observation",
+      "note": "The circle's 4-poster entrance, where two outward stones outside the circle form a portal, is found elsewhere only at Swinside and Long Meg and Her Daughters.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "Its 4-poster entrance - where two outward stones are found outside the circle, forming a portal outwards - is only found elsewhere at Swinside, as well as the larger Long Meg and Her Daughters .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Rollright Stones",
+        "url": "https://en.wikipedia.org/wiki/Rollright_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "rollright-stones-903ddcae",
+      "kind": "interpretation",
+      "note": "The King's Men stone circle was built in the Late Neolithic or Early Bronze Age and has parallels with circles in the Lake District, implying a trade-based or ritual connection.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Rollright Stones",
+      "quote": "This was followed by the King's Men, a stone circle that was constructed in the Late Neolithic or Early Bronze Age; unusually, it has parallels to other circles located further north, in the Lake District , implying a trade-based or ritual connection.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Rollright Stones",
+        "url": "https://en.wikipedia.org/wiki/Rollright_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "rollright-stones-d234f490",
+      "kind": "observation",
+      "note": "Four standing stones survive, forming a chamber of about two square metres around a fifth, recumbent stone that is probably the collapsed capstone.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Rollright Stones",
+      "quote": "Four standing stones survive, forming a chamber about two square metres in area around a fifth recumbent stone, probably the collapsed roof capstone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Rollright Stones",
+        "url": "https://en.wikipedia.org/wiki/Rollright_Stones"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Rollright Stones"
+}

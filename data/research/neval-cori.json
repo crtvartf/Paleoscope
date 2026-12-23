@@ -1,0 +1,117 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "neval-cori-3c493b80",
+      "kind": "observation",
+      "note": "Monumental anthropomorphic pillars were discovered at Nevalı Çori in the 1980s.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Nevalı Çori",
+      "quote": "the discovery of monumental anthropomorphic pillars at Nevalı Çori in the 1980s",
+      "source": {
+        "class": "curated",
+        "credit": "Marion Benz, Joachim Bauer · 2024",
+        "title": "Between Nature and Culture",
+        "url": "https://doi.org/10.4324/9781032712970-4"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "neval-cori-672b3cee",
+      "kind": "observation",
+      "note": "The site was examined from 1983 to 1991 in rescue excavations during construction of the Atatürk Dam.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Nevalı Çori",
+      "quote": "The site was examined from 1983 to 1991 in the context of rescue excavations during the erection of the Atatürk Dam below Samsat .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nevalı Çori",
+        "url": "https://en.wikipedia.org/wiki/Neval%C4%B1_%C3%87ori"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "neval-cori-859c6808",
+      "kind": "observation",
+      "note": "The site had three successive architectural phases, Stratum I (oldest), II and III (most recent). The two later phases had a terrazzo-style lime cement floor, which did not survive from the oldest phase.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Nevalı Çori",
+      "quote": "It had three subsequent architectural phases, the most recent belonging to Stratum III, the middle one to Stratum II and the oldest to Stratum I. The two more recent phases also possessed a terrazzo -style lime cement floor, which did not survive from the oldest phase.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nevalı Çori",
+        "url": "https://en.wikipedia.org/wiki/Neval%C4%B1_%C3%87ori"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "neval-cori-d8f4aa12",
+      "kind": "observation",
+      "note": "Nevalı Çori was submerged when the Atatürk Dam reservoir filled, so the site itself cannot be visited.",
+      "old": -1,
+      "part": "host rock and sediment, water management",
+      "place": "Nevalı Çori",
+      "quote": "The DAI account says Nevalı Çori was submerged when the Atatürk Dam reservoir filled; the site itself is not accessible as an archaeological visit.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Nevalı Çori",
+        "title": "Nevalı Çori: finds, dating, visiting | Göbekli Tepe Visit",
+        "url": "https://gobeklitepevisit.com/sites/nevali-cori"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "neval-cori-f0b56c22",
+      "kind": "observation",
+      "note": "Local limestone was carved into numerous statues and smaller sculptures, including a more than life-sized bare human head with a snake-like or sikha-like tuft.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Nevalı Çori",
+      "quote": "The local limestone was carved into numerous statues and smaller sculptures, including a more than life-sized bare human head with a snake or sikha -like tuft.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nevalı Çori",
+        "url": "https://en.wikipedia.org/wiki/Neval%C4%B1_%C3%87ori"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "neval-cori-fe18f97a",
+      "kind": "observation",
+      "note": "A cult complex was cut into the hillside at the site.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Nevalı Çori",
+      "quote": "Here, a cult complex had been cut into the hillside.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nevalı Çori",
+        "url": "https://en.wikipedia.org/wiki/Neval%C4%B1_%C3%87ori"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Nevalı Çori"
+}

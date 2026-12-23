@@ -1,0 +1,86 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "pachacamac-10a6ebaa",
+      "kind": "interpretation",
+      "note": "The pattern of decapitation at Pachacamac fits the reported retrieval of heads as material manifestations of ancestors, as known from other Pre-Hispanic Andean burials and ethnohistoric accounts.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Pachacamac",
+      "quote": "When considered within the abundant archaeological record of decapitation in the Pre-Hispanic Andes, as well as ethnohistoric accounts, this pattern is consistent with reported retrieval of heads as material manifestations of ancestors.",
+      "source": {
+        "class": "curated",
+        "credit": "Andrew J. Nelson, Joanna Motley, Lucía Watson, Jocelyn S. Williams et al. · 2024",
+        "title": "Headless Burials from Pachacamac, Peru: A Taphonomic Approach to Reconstructing Mortuary Ritual",
+        "url": "https://doi.org/10.5744/bi.2023.0020"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "pachacamac-86b48b9c",
+      "kind": "interpretation",
+      "note": "A pattern among headless burials, seen against the record of decapitation in the pre-Hispanic Andes and ethnohistoric accounts, is consistent with the reported retrieval of heads as material manifestations of ancestors.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Shafts",
+      "quote": "When considered within the abundant archaeological record of decapitation in the Pre-Hispanic Andes, as well as ethnohistoric accounts, this pattern is consistent with reported retrieval of heads as material manifestations of ancestors.",
+      "source": {
+        "class": "curated",
+        "credit": "Andrew J. Nelson, Joanna Motley, Lucía Watson, Jocelyn S. Williams et al. · 2024",
+        "title": "Headless Burials from Pachacamac, Peru: A Taphonomic Approach to Reconstructing Mortuary Ritual",
+        "url": "https://doi.org/10.5744/bi.2023.0020"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "pachacamac-892606ea",
+      "kind": "observation",
+      "note": "The sanctuary’s landscape included sea, valley and lomas (grassy seasonal knolls), and an elaborate system of springs and canals that seems to draw on both the natural water table and the nearby Lurín River.",
+      "old": -1,
+      "part": "water management",
+      "place": "Pachacamac",
+      "quote": "The sanctuary’s landscape included sea, valley and lomas (ecosystem of grassy, seasonal knolls), and a complex and elaborate system of springs and canals which seem to use both the natural water table and the waters of the nearby Lurin river.",
+      "source": {
+        "class": "curated",
+        "credit": "Denise Pozzi-Escot, Janet Oshiro, Gerardo Romano, Luigi Capozzoli et al. · 2018",
+        "title": "Traces in the desert: use of new technologies for the study and valorization of the Pachacamac sanctuary—Lima, Peru",
+        "url": "https://doi.org/10.1186/s40494-018-0230-1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "pachacamac-cb632e7f",
+      "kind": "observation",
+      "note": "Geophysical investigations were carried out to define the water management system in the sanctuary and its connection with the lagoon.",
+      "old": -1,
+      "part": "water management",
+      "place": "Pachacamac",
+      "quote": "In this paper we discussed the results obtained from the geophysical investigations performed to define the water management system in the sanctuary and their connection with the lagoon.",
+      "source": {
+        "class": "curated",
+        "credit": "Denise Pozzi-Escot, Janet Oshiro, Gerardo Romano, Luigi Capozzoli et al. · 2018",
+        "title": "Traces in the desert: use of new technologies for the study and valorization of the Pachacamac sanctuary—Lima, Peru",
+        "url": "https://doi.org/10.1186/s40494-018-0230-1"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pachacamac"
+}

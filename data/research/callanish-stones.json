@@ -1,0 +1,105 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers",
+        "house"
+      ],
+      "id": "callanish-stones-087d4f35",
+      "kind": "observation",
+      "note": "Excavations in 1999-2000 south of the stones found fragments of a prehistoric field system buried beneath blanket peat, with stone buildings, walls, clearance cairns and cobbled surfaces.",
+      "old": -1,
+      "part": "general",
+      "place": "Callanish Stones",
+      "quote": "Excavations in 1999–2000, to the south of the stones, found fragments of a prehistoric field system buried beneath blanket peat, as well as stone structures, including buildings, walls, clearance cairns and cobbled surfaces.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Callanish Stones",
+        "url": "https://en.wikipedia.org/wiki/Callanish_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "callanish-stones-2460893d",
+      "kind": "interpretation",
+      "note": "The tomb appears to have been rebuilt later, perhaps for domestic use, as there is no evidence of any later ritual use of the monument.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Callanish Stones",
+      "quote": "There appears to have been a later rebuilding of the tomb, but this may have been for domestic use as there is no evidence for any later ritual use of the monument.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Callanish Stones",
+        "url": "https://en.wikipedia.org/wiki/Callanish_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "callanish-stones-35db8e97",
+      "kind": "observation",
+      "note": "Callanish II and Callanish III lie just over a kilometre south-east of the main Calanais Stones and originally consisted of circles of at least eight stones.",
+      "old": -1,
+      "part": "general",
+      "place": "Callanish Stones",
+      "quote": "The most impressive – Callanish II and Callanish III – lie just over a kilometre (1000 yards) southeast of the main Calanais Stones, and originally consisted of circles of stones at least eight in number.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Callanish Stones",
+        "url": "https://en.wikipedia.org/wiki/Callanish_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "callanish-stones-52ad8d31",
+      "kind": "observation",
+      "note": "The Calanais Stones stand on a low ridge above Loch Roag, with the hills of Great Bernera as a backdrop.",
+      "old": -1,
+      "part": "general",
+      "place": "Callanish Stones",
+      "quote": "The Calanais Stones ( grid reference NB213330 ) are situated on a low ridge above the waters of Loch Roag with the hills of Great Bernera as a backdrop.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Callanish Stones",
+        "url": "https://en.wikipedia.org/wiki/Callanish_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "menhir"
+      ],
+      "id": "callanish-stones-81380e67",
+      "kind": "observation",
+      "note": "Three stone rows connect to the circle, in addition to the two stone rows of the avenue.",
+      "old": -1,
+      "part": "general",
+      "place": "Callanish Stones",
+      "quote": "As well as the two stone rows of the avenue, there are three stone rows connecting to the circle.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Callanish Stones",
+        "url": "https://en.wikipedia.org/wiki/Callanish_Stones"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Callanish Stones"
+}

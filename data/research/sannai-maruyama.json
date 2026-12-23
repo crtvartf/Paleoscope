@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "sannai-maruyama-07ef4e38",
+      "kind": "observation",
+      "note": "The travelogue Sumika no Yama by Masumi Sugae records, in its entry for 14 April 1796, the excavation of many roof tiles, jars and clay figurines at the site of a collapsed old dam in Sannai village.",
+      "old": 204,
+      "part": "host rock and sediment, unexcavated extent",
+      "place": "Sannai-Maruyama",
+      "quote": "The travelogue Sumika no Yama by Masumi Sugae [ ja ] , records the excavation of a large number of roof tiles, jars, and clay figurines at the site of the collapse of an old dam in the village of Sannai in the entry for April 14, 1796.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sannai-Maruyama Site",
+        "url": "https://en.wikipedia.org/wiki/Sannai-Maruyama_Site"
+      },
+      "young": 204
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "sannai-maruyama-2d36813a",
+      "kind": "observation",
+      "note": "A record of the Hirosaki Domain by Rikkoku Yamazaki records the excavation of clay figurines in its entry for 2 January 1623.",
+      "old": 377,
+      "part": "reports and local archives",
+      "place": "Sannai-Maruyama",
+      "quote": "A record of the Hirosaki Domain by Rikkoku Yamazaki records the excavation of clay figurines in the entry for January 2, 1623.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sannai-Maruyama Site",
+        "url": "https://en.wikipedia.org/wiki/Sannai-Maruyama_Site"
+      },
+      "young": 377
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "sannai-maruyama-3e78670e",
+      "kind": "phase",
+      "note": "The Sannai-Maruyama settlement started at early Bond event 4 and collapsed at late Bond event 3.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Sannai-Maruyama",
+      "quote": "started at early Bond event 4 and collapsed at late Bond event 3 (4.2 cal.",
+      "source": {
+        "class": "curated",
+        "credit": "Hodaka Kawahata · 2019",
+        "title": "Climatic reconstruction at the Sannai-Maruyama site between Bond events 4 and 3—implication for the collapse of the society at 4.2 ka event",
+        "url": "https://doi.org/10.1186/s40645-019-0308-8"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sannai-maruyama-75598f6f",
+      "kind": "observation",
+      "note": "The Sannai-Maruyama Site, southwest of central Aomori City in northern Japan, contains the ruins of a very large Jōmon settlement and a museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Sannai-Maruyama",
+      "quote": "The Sannai-Maruyama Site ( Japanese : 三内丸山遺跡 , Hepburn : Sannai-Maruyama iseki ) is an archaeological site and museum located in the Maruyama and Yasuda neighborhoods to the southwest of central Aomori City in Aomori Prefecture in northern Japan , containing the ruins of a very large Jōmon period",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sannai-Maruyama Site",
+        "url": "https://en.wikipedia.org/wiki/Sannai-Maruyama_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sannai-maruyama-c7855317",
+      "kind": "phase",
+      "note": "The settlement was occupied from the middle of the Early Jōmon period to the late Middle Jōmon period, 3900–2200 BCE.",
+      "old": 5900,
+      "part": "construction sequence and reuse",
+      "place": "Sannai-Maruyama",
+      "quote": "The Sannai-Maruyama settlement was occupied from the middle of the Early Jōmon period to the late Middle Jōmon period (3900 – 2200 BCE)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sannai-Maruyama Site",
+        "url": "https://en.wikipedia.org/wiki/Sannai-Maruyama_Site"
+      },
+      "young": 4200
+    }
+  ],
+  "site": "Sannai-Maruyama"
+}

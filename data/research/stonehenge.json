@@ -1,0 +1,2568 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-02244eeb",
+      "kind": "phase",
+      "note": "Re-examination of century-old excavation records shows the earlier dating of the trilithons used samples from the wrong context; they are now dated to 2600-2400 cal BC.",
+      "old": 4600,
+      "part": "reports and local archives",
+      "place": "Stonehenge",
+      "quote": "Revisiting records of 100 years ago the authors demonstrate that the ambiguous dating of the trilithons, the grand centrepiece of Stonehenge, was based on samples taken from the wrong context, and can now be settled at 2600-2400 cal BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Mike Parker Pearson, Ros Cleal, Peter Marshall, Stuart P. Needham et al. · 2007",
+        "title": "The age of Stonehenge",
+        "url": "https://doi.org/10.1017/s0003598x00095624"
+      },
+      "young": 4400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "stonehenge-06883118",
+      "kind": "observation",
+      "note": "John Aubrey recorded the pits now bearing his name, the Aubrey holes, in his 1666 plan of the monument.",
+      "old": -1,
+      "part": "Aubrey holes",
+      "place": "Stonehenge",
+      "quote": "In his plan of the monument, he recorded the pits that now bear his name, the Aubrey holes .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "stonehenge-0744424d",
+      "kind": "observation",
+      "note": "Automated mineralogy measured 7.2 to 9.2 area percent porosity as a moderately connected intergranular network in the sarsen.",
+      "old": -1,
+      "part": "Stone 58",
+      "place": "Stonehenge",
+      "quote": "the sarsen preserves 7.2 to 9.2 area % porosity as a moderately-connected intergranular network",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Nash, T. Jake R. Ciborowski, Timothy Darvill, Mike Parker Pearson et al. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge",
+        "url": "https://doi.org/10.1371/journal.pone.0254760"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "stonehenge-0824b72c",
+      "kind": "interpretation",
+      "note": "The sandstone Altar Stone may have originated in east Wales, stated as a possibility rather than a certainty.",
+      "old": -1,
+      "part": "Altar Stone",
+      "place": "Stonehenge",
+      "quote": "The sandstone Altar Stone may have originated in east Wales.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "stonehenge-0cf8d978",
+      "kind": "observation",
+      "note": "Excavation in 2009 found a smaller dismantled stone circle on the banks of the River Avon, linked to Stonehenge by the Avenue and labelled Bluestonehenge.",
+      "old": -1,
+      "part": "Bluestonehenge",
+      "place": "Bluestonehenge",
+      "quote": "Excavation in 2009 added a new and unexpected feature: a smaller, dismantled stone circle on the banks of the River Avon, connected to Stonehenge itself by the Avenue.",
+      "source": {
+        "class": "curated",
+        "credit": "Michael J. Allen, Benjamin Chan, Ros Cleal, Charles A. I. French et al. · 2016",
+        "title": "Stonehenge's Avenue and ‘Bluestonehenge’",
+        "url": "https://doi.org/10.15184/aqy.2016.98"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "stonehenge-113af15e",
+      "kind": "interpretation",
+      "note": "A 1958 core sample, recently returned, was destructively analysed in 2020 and matched West Woods sarsens for 50 of 52 megaliths, identifying the probable stone source 25 km north.",
+      "old": -1,
+      "part": "1958 sarsen core sample",
+      "place": "Stonehenge",
+      "quote": "A core sample, originally extracted in 1958, had recently been returned. First, the fifty-two sarsens were analysed using methods including x-ray fluorescence spectrometry",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-117216cf",
+      "kind": "phase",
+      "note": "Stone 22 fell during a storm on 31 December 1900.",
+      "old": 100,
+      "part": "Stone 22 collapse",
+      "place": "Stonehenge",
+      "quote": "Stone 22 fell during a fierce storm on 31 December 1900.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "stonehenge-14224f7f",
+      "kind": "observation",
+      "note": "Bluestones, some of dolerite, are generally accepted as brought from the Preseli Hills about 150 miles (240 km) away; a glacial erratic origin is an opposing theory with no glacial deposition evidence in southern central England.",
+      "old": -1,
+      "part": "Bluestone transport",
+      "place": "Stonehenge",
+      "quote": "Another theory is that they were brought much nearer to the site as glacial erratics by the Irish Sea Glacier although there is no evidence of glacial deposition within southern central England.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-14798950",
+      "kind": "interpretation",
+      "note": "The north-eastern entrance was widened to match midsummer sunrise and midwinter sunset, and the Q and R holes were purposefully backfilled.",
+      "old": -1,
+      "part": "north-eastern entrance and Q and R holes",
+      "place": "Stonehenge",
+      "quote": "The north-eastern entrance was widened during this period, so that it precisely matched the direction of the midsummer sunrise and midwinter sunset for the period",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-15926aa7",
+      "kind": "observation",
+      "note": "Non-invasive survey in the Stonehenge triangle recorded periglacial and natural topographical structures, including a chalk mound possibly influencing site development.",
+      "old": -1,
+      "part": "",
+      "place": "Stonehenge",
+      "quote": "periglacial and natural topographical structures, including a chalk mound that may have influenced site development",
+      "source": {
+        "class": "curated",
+        "credit": "David B. Field, Neil T. Linford, Martyn Barber, Hugo Anderson-Whymark et al. · 2014",
+        "title": "Analytical Surveys of Stonehenge and its Immediate Environs, 2009–2013: Part 1 – the Landscape and Earthworks",
+        "url": "https://doi.org/10.1017/ppr.2014.6"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-1673bde2",
+      "kind": "phase",
+      "note": "Around 2600 BC the builders abandoned timber in favour of stone and dug two concentric arrays of holes, the Q and R Holes, in the centre of the site.",
+      "old": 4600,
+      "part": "reports and local archives",
+      "place": "Stonehenge",
+      "quote": "Archaeological excavation has indicated that around 2600 BC, the builders abandoned timber in favour of stone and dug two concentric arrays of holes (the Q and R Holes ) in the centre of the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 4600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "stonehenge-184ac77f",
+      "kind": "observation",
+      "note": "At least 25 Aubrey holes held later intrusive cremation burials of the two centuries after inception; 30 further cremations lay in the ditch and elsewhere, mostly in the eastern half.",
+      "old": -1,
+      "part": "Intrusive cremations",
+      "place": "Stonehenge",
+      "quote": "At least twenty-five of the Aubrey Holes are known to have contained later, intrusive, cremation burials dating to the two centuries after the monument's inception.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "stonehenge-1ad5bbe1",
+      "kind": "observation",
+      "note": "The 1978 excavation in the outer ditch uncovered the cremated Stonehenge Archer, a direct burial find from the monument's ditch.",
+      "old": -1,
+      "part": "Stonehenge Archer burial, outer ditch",
+      "place": "Stonehenge",
+      "quote": "Excavations were once again carried out in 1978 by Atkinson and John Evans, during which they discovered the remains of the Stonehenge Archer in the outer ditch.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-1bb0da94",
+      "kind": "observation",
+      "note": "The first monument consisted of a circular bank and ditch enclosure made of Late Cretaceous ( Santonian Age) Seaford chalk , measuring about 360 feet (110 m) in diameter, with a large entrance to the north east and a smaller one to the south.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The first monument consisted of a circular bank and ditch enclosure made of Late Cretaceous ( Santonian Age) Seaford chalk , measuring about 360 feet (110 m) in diameter, with a large entrance to the north east and a smaller one to the south.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "stonehenge-1cf61565",
+      "kind": "interpretation",
+      "note": "The chemistry of Stone 58 has been identified as representative of 50 of the 52 remaining sarsens at the monument.",
+      "old": -1,
+      "part": "Stone 58",
+      "place": "Stonehenge",
+      "quote": "The chemistry of Stone 58 has been identified recently as representative of 50 of the 52 remaining sarsens at Stonehenge",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Nash, T. Jake R. Ciborowski, Timothy Darvill, Mike Parker Pearson et al. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge",
+        "url": "https://doi.org/10.1371/journal.pone.0254760"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-1d67b987",
+      "kind": "observation",
+      "note": "Bile acid and sterol analyses of the five parasite-egg-bearing coprolites indicate one is likely of human origin and the other four likely derive from dogs; the coprolites came from Durrington Walls, a Neolithic settlement dated around 2500 BCE near Stonehenge.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Analyses of bile acid and sterol from these 5 coprolites show 1 to be of likely human origin and the other 4 to likely derive from dogs.",
+      "source": {
+        "class": "curated",
+        "credit": "Mitchell PD, Anastasiou E, Whelton HL, Bull ID, Parker Pearson M, Shillito LM. · 2022",
+        "title": "Intestinal parasites in the Neolithic population who built Stonehenge (Durrington Walls, 2500 BCE).",
+        "url": "https://europepmc.org/article/MED/35592918"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-1ec2d427",
+      "kind": "observation",
+      "note": "Geochemical data show that 50 of the 52 sarsens at Stonehenge share a consistent chemistry, inferred to indicate a common source area.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Here, we use geochemical data to show that 50 of the 52 sarsens at the monument share a consistent chemistry and, by inference, originated from a common source area.",
+      "source": {
+        "class": "curated",
+        "credit": "Nash DJ, Ciborowski TJR, Ullyott JS, Pearson MP, Darvill T, Greaney S, Maniatis G, Whitaker KA. · 2020",
+        "title": "Origins of the sarsen megaliths at Stonehenge.",
+        "url": "https://europepmc.org/article/MED/32832694"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "stonehenge-1f3ead1e",
+      "kind": "observation",
+      "note": "Dating evidence for the phase with intrusive cremations is provided by late Neolithic grooved ware pottery found with the features.",
+      "old": -1,
+      "part": "Grooved ware association",
+      "place": "Stonehenge",
+      "quote": "Dating evidence is provided by the late Neolithic grooved ware pottery found in association with the features of this phase.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-22967bfb",
+      "kind": "observation",
+      "note": "Stones 22 and its lintel 122 of the outer circle fell on the last day of the century, prompting a conservation committee of the Society of Antiquaries, Wiltshire Archaeological Society and SPAB.",
+      "old": -1,
+      "part": "Outer circle stones 22 and lintel 122",
+      "place": "Stonehenge",
+      "quote": "The fall of two of the stones of the outer circle of Stonehenge, No. 22 and its lintel No. 122, on the last day of the century",
+      "source": {
+        "class": "curated",
+        "credit": "William Gowland, John Wesley Judd · 1902",
+        "title": "III.—Recent Excavations at Stonehenge",
+        "url": "https://doi.org/10.1017/s0261340900008882"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-23724f5f",
+      "kind": "observation",
+      "note": "The bluestones are composed of dolerite, tuff, rhyolite, or sandstone.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "The bluestones are composed of dolerite, tuff, rhyolite, or sandstone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "stonehenge-24357a33",
+      "kind": "observation",
+      "note": "William Hawley located the concentric circular holes outside the Sarsen Circle called the Y and Z Holes during the 1920 restoration.",
+      "old": -1,
+      "part": "Y and Z Holes",
+      "place": "Stonehenge",
+      "quote": "helped to rediscover Aubrey's pits inside the bank, and located the concentric circular holes outside the Sarsen Circle called the Y and Z Holes .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-24b6c8d5",
+      "kind": "observation",
+      "note": "Gowland's 1901 restoration straightened and concrete-set sarsen stone 56, moving it about half a metre.",
+      "old": -1,
+      "part": "sarsen stone 56 straightening",
+      "place": "Stonehenge",
+      "quote": "That involved straightening and concrete-setting of sarsen stone number 56, which was in danger of falling. In straightening the stone, he moved it about half a metre from its original position.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-262d1a6c",
+      "kind": "observation",
+      "note": "This phase of the monument was abandoned unfinished: the small standing stones were removed and the Q and R holes were deliberately backfilled.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Stonehenge",
+      "quote": "This phase of the monument was abandoned unfinished; however, the small standing stones were apparently removed, and the Q and R holes were purposefully backfilled.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-262e6d09",
+      "kind": "interpretation",
+      "note": "Soil variations detected by the survey are interpreted as indicating a previously unknown palaeotopographical variation.",
+      "old": -1,
+      "part": "",
+      "place": "Stonehenge",
+      "quote": "soil variations were detected that indicate a previously unknown palaeotopographical variation",
+      "source": {
+        "class": "curated",
+        "credit": "Philippe De Smedt, Ellen Van De Vijver, Timothy Saey, Marc Van Meirvenne · 2014",
+        "title": "RECONSTRUCTING THE PREHISTORIC LANDSCAPE OF STONEHENGE (UK) THROUGH MULTI-RECEIVER EMI SURVEY",
+        "url": "https://doi.org/10.4133/sageep.27-024"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "stonehenge-26b8e197",
+      "kind": "observation",
+      "note": "Analysis published in 2020 indicates the sarsens came from West Woods, about 16 miles from the monument.",
+      "old": -1,
+      "part": "sarsen source",
+      "place": "Stonehenge",
+      "quote": "Analysis published in 2020 indicates the sarsens came from West Woods , about 16 miles (26 km) from the monument.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-2b6fa00a",
+      "kind": "observation",
+      "note": "The survey highlighted a difference between the eastern and western parts of the enclosure ditch and internal banks mirroring the Y and Z Hole circuits.",
+      "old": -1,
+      "part": "enclosure ditch",
+      "place": "Stonehenge",
+      "quote": "the difference between the eastern and western parts of the enclosure ditch highlighted, while new data relating to the Y and Z Holes and to the presence of internal banks that mirror their respective circuits is also outlined",
+      "source": {
+        "class": "curated",
+        "credit": "David B. Field, Neil T. Linford, Martyn Barber, Hugo Anderson-Whymark et al. · 2014",
+        "title": "Analytical Surveys of Stonehenge and its Immediate Environs, 2009–2013: Part 1 – the Landscape and Earthworks",
+        "url": "https://doi.org/10.1017/ppr.2014.6"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "stonehenge-2cf6d53c",
+      "kind": "observation",
+      "note": "The north-eastern entrance was widened so that it matched the direction of the midsummer sunrise and midwinter sunset.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The north-eastern entrance was widened during this period, so that it precisely matched the direction of the midsummer sunrise and midwinter sunset for the period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-2ea08cd3",
+      "kind": "observation",
+      "note": "Combined analysis of multi-layered conductivity and susceptibility data reduced metallic topsoil scatter and clarified underlying archaeology.",
+      "old": -1,
+      "part": "",
+      "place": "Stonehenge",
+      "quote": "the combined analyses of the multi-layered ECa and MSa data allows reducing the influence of metallic topsoil scatter, rendering a clearer visualization of the underlying archaeology",
+      "source": {
+        "class": "curated",
+        "credit": "Philippe De Smedt, Ellen Van De Vijver, Timothy Saey, Marc Van Meirvenne · 2014",
+        "title": "RECONSTRUCTING THE PREHISTORIC LANDSCAPE OF STONEHENGE (UK) THROUGH MULTI-RECEIVER EMI SURVEY",
+        "url": "https://doi.org/10.4133/sageep.27-024"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-31eb09ef",
+      "kind": "phase",
+      "note": "The southwest trilithon collapsed in 1797 and was restored in 1958.",
+      "old": 203,
+      "part": "southwest trilithon collapse and restoration",
+      "place": "Stonehenge",
+      "quote": "Wood's plan was made before the collapse of the southwest trilithon, which fell in 1797 and was restored in 1958.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 42
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "stonehenge-349131e2",
+      "kind": "interpretation",
+      "note": "The northeastern part of the bluestone circle was removed to create a horseshoe mirroring the trilithon arrangement.",
+      "old": -1,
+      "part": "Stonehenge 3 V Bluestone Horseshoe",
+      "place": "Stonehenge",
+      "quote": "the northeastern section of the Phase 3 IV bluestone circle was removed, creating a horseshoe-shaped setting (the Bluestone Horseshoe)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "stonehenge-37263eeb",
+      "kind": "observation",
+      "note": "Cathodoluminescence revealed an initial non-luminescing quartz zone followed by about 16 separate cement growth zones.",
+      "old": -1,
+      "part": "Stone 58",
+      "place": "Stonehenge",
+      "quote": "the quartz cement developed as an initial <10 μm thick zone of non-luminescing quartz followed by ~16 separate quartz cement growth zones",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Nash, T. Jake R. Ciborowski, Timothy Darvill, Mike Parker Pearson et al. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge",
+        "url": "https://doi.org/10.1371/journal.pone.0254760"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-3b1436da",
+      "kind": "observation",
+      "note": "The A344, which had passed within three metres of the Heel Stone, was closed in June 2013 and replaced with grass.",
+      "old": -1,
+      "part": "Closure of the A344",
+      "place": "Stonehenge",
+      "quote": "In June 2013, the A344 was closed to begin the work of removing the section of road and replacing it with grass.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-40948100",
+      "kind": "interpretation",
+      "note": "The fallen Slaughter Stone, 4.9 m long, is the sole surviving one of two or possibly three portal stones set inside the northeastern entrance.",
+      "old": -1,
+      "part": "Slaughter Stone portal stones",
+      "place": "Stonehenge",
+      "quote": "Two, or possibly three, large portal stones were set up just inside the north-eastern entrance, of which only one, the fallen Slaughter Stone, 16 feet (4.9 m) long, now remains",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "stonehenge-42cb02c9",
+      "kind": "interpretation",
+      "note": "The megalithic bluestone quarry at Craig Rhos-y-felin was discovered in 2011, and later excavation gave direct dating evidence for extraction of monoliths there.",
+      "old": -1,
+      "part": "Craig Rhos-y-felin quarry",
+      "place": "Craig Rhos-y-felin",
+      "quote": "The discovery of a megalithic bluestone quarry at Craig Rhos-y-felin in 2011 marked a turning point in this research.",
+      "source": {
+        "class": "curated",
+        "credit": "Mike Parker Pearson, Richard E. Bevins, Rob A. Ixer, Joshua Pollard et al. · 2015",
+        "title": "Craig Rhos-y-felin: a Welsh bluestone megalith quarry for Stonehenge",
+        "url": "https://doi.org/10.15184/aqy.2015.177"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-42fe4f4f",
+      "kind": "observation",
+      "note": "Stonehenge 3 IV was shabbily built compared with its predecessors: the reinstalled bluestones were poorly founded and began to fall over.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Stonehenge",
+      "quote": "Although this would seem the most impressive phase of work, Stonehenge 3 IV was rather shabbily built compared to its immediate predecessors, as the newly reinstalled bluestones were not well-founded and began to fall over.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-43dce73a",
+      "kind": "phase",
+      "note": "Darvill and Wainwright's 2008 dig inside the stone circle retrieved datable bluestone fragments and dated erection of some bluestones to 2300 BC.",
+      "old": 4300,
+      "part": "bluestone erection dated 2300 BC",
+      "place": "Stonehenge",
+      "quote": "They were able to date the erection of some bluestones to 2300 BC, although this may not reflect the earliest erection of stones at Stonehenge.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 4300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-47cf9645",
+      "kind": "observation",
+      "note": "Dating the phases of activity is hard because of periglacial disturbance of the chalk, animal burrowing, poor early excavation records and a lack of verified dates.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Stonehenge",
+      "quote": "Dating and understanding the various phases of activity are complicated by disturbance of the natural chalk by periglacial effects and animal burrowing, poor quality early excavation records, and a lack of accurate, scientifically verified dates.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-4998ea63",
+      "kind": "phase",
+      "note": "The monument's megalithic construction phase is explicitly dated to 2600–2400 BC in the supplied text.",
+      "old": 4600,
+      "part": "megalithic Stonehenge III construction",
+      "place": "Stonehenge",
+      "quote": "During the construction phase of the megalithic Stonehenge III (2600–2400 BC)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 4400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-4d5b8d01",
+      "kind": "interpretation",
+      "note": "The Altar Stone may have been moved within the central oval and re-erected vertically during phase 3 IV.",
+      "old": -1,
+      "part": "Altar Stone",
+      "place": "Stonehenge",
+      "quote": "The Altar Stone may have been moved within the oval at this time and re-erected vertically",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-4ee64fd7",
+      "kind": "phase",
+      "note": "A 1927 subscription fund to save the monument's skyline raised £8,000 by October, enough to buy Plot A and begin demolishing the aerodrome.",
+      "old": 73,
+      "part": "Skyline subscription fund",
+      "place": "Stonehenge",
+      "quote": "by October 1927 £8,000 had been raised, which was enough to purchase Plot A and start the demolition of the aerodrome",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 73
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "stonehenge-5056088a",
+      "kind": "phase",
+      "note": "Organic material from the 2008 dig dated to 7000 BC, which with the Mesolithic postholes supports use of the site 4,000 years before Stonehenge began.",
+      "old": 9000,
+      "part": "organic material dated 7000 BC",
+      "place": "Stonehenge",
+      "quote": "They also discovered organic material dating to 7000 BC, which, along with the Mesolithic postholes, supports the site having been in use at least 4,000 years before Stonehenge was started.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 9000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-50ef91bd",
+      "kind": "observation",
+      "note": "After stone 23 of the Sarsen Circle fell, the 1963 restoration re-erected it and concreted three more stones.",
+      "old": -1,
+      "part": "1963 re-erection of stone 23",
+      "place": "Stonehenge",
+      "quote": "The last restoration was carried out in 1963 after stone 23 of the Sarsen Circle fell over. It was again re-erected, and the opportunity was taken to concrete three more stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "stonehenge-53e7a2fc",
+      "kind": "observation",
+      "note": "A 2019 publication reported megalithic quarrying evidence at Welsh quarries identified as a bluestone source, indicating human quarrying rather than glacial transport.",
+      "old": -1,
+      "part": "Bluestone source quarries",
+      "place": "Stonehenge",
+      "quote": "A 2019 publication announced that evidence of Megalithic quarrying had been found at quarries in Wales identified as a source of Stonehenge's bluestone, indicating that the bluestone was quarried by human agency and not transported by glacial action.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-58a7fa48",
+      "kind": "interpretation",
+      "note": "A cable trench dug beside the Heel Stone in 1979 exposed a previously unknown stone hole next to it.",
+      "old": -1,
+      "part": "new stone hole beside the Heel Stone",
+      "place": "Heel Stone",
+      "quote": "rescue archaeology was needed alongside the Heel Stone after a cable-laying ditch was mistakenly dug on the roadside, revealing a new stone hole next to the Heel Stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-5b6a601a",
+      "kind": "interpretation",
+      "note": "The authors suggest the Altar Stone was transported by sea rather than overland, since long-distance overland movement of such massive cargo from Scotland would face topographic barriers.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The difficulty of long-distance overland transport of such massive cargo from Scotland, navigating topographic barriers, suggests that it was transported by sea.",
+      "source": {
+        "class": "curated",
+        "credit": "Clarke AJI, Kirkland CL, Bevins RE, Pearce NJG, Glorie S, Ixer RA. · 2024",
+        "title": "A Scottish provenance for the Altar Stone of Stonehenge.",
+        "url": "https://europepmc.org/article/MED/39143341"
+      },
+      "test": "A falsifying or distinguishing result would be evidence of a viable low-cost overland route, or of a closer source of matching detrital signature, that removes the need for long-distance sea transport.",
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "stonehenge-5d66942a",
+      "kind": "interpretation",
+      "note": "Stonehenge Avenue, a parallel pair of ditches and banks, runs two miles to the River Avon.",
+      "old": -1,
+      "part": "Stonehenge Avenue",
+      "place": "Stonehenge",
+      "quote": "Stonehenge Avenue , a parallel pair of ditches and banks leading two miles (3 km) to the River Avon , was also added",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "stonehenge-5e67603a",
+      "kind": "interpretation",
+      "note": "The igneous bluestones are composed of dolerite, tuff, rhyolite or sandstone and appear to originate in the Preseli hills of southwestern Wales, about 140 miles away.",
+      "old": -1,
+      "part": "igneous bluestones",
+      "place": "Stonehenge",
+      "quote": "The bluestones are composed of dolerite, tuff, rhyolite, or sandstone. The igneous bluestones appear to have originated in the Preseli hills of southwestern Wales, about 140 miles (230 km) from the monument.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "stonehenge-5f7b094e",
+      "kind": "phase",
+      "note": "The monument's main sarsen phase is dated by radiocarbon to a 200-year window in the third millennium BC.",
+      "old": 4600,
+      "part": "Stonehenge 3 II sarsen circle and trilithons",
+      "place": "Stonehenge",
+      "quote": "This ambitious phase has been radiocarbon dated to between 2600 and 2400 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 4400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-61b9bc82",
+      "kind": "observation",
+      "note": "Comparing the geochemical signature of a core from Stone 58 with sarsens across southern Britain identified West Woods, Wiltshire, about 25 km north of Stonehenge, as the most probable source area for most of the monument's sarsens.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "We then compare the geochemical signature of a core extracted from Stone 58 at Stonehenge with equivalent data for sarsens from across southern Britain. From this, we identify West Woods, Wiltshire, 25 km north of Stonehenge, as the most probable source area for the majority of sarsens at the",
+      "source": {
+        "class": "curated",
+        "credit": "Nash DJ, Ciborowski TJR, Ullyott JS, Pearson MP, Darvill T, Greaney S, Maniatis G, Whitaker KA. · 2020",
+        "title": "Origins of the sarsen megaliths at Stonehenge.",
+        "url": "https://europepmc.org/article/MED/32832694"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-6588eb55",
+      "kind": "interpretation",
+      "note": "A 2024 Orcadian Basin match for Altar Stone fragments was questioned in 2026, leaving its provenance unknown.",
+      "old": -1,
+      "part": "Altar Stone",
+      "place": "Stonehenge",
+      "quote": "In 2026, a reexamination by the Geological Society of London of the dataset considered in the 2024 paper questioned this conclusion, and the provenance of the stone remains unknown",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-6a621b75",
+      "kind": "interpretation",
+      "note": "The majority of Stonehenge's sarsens may have been quarried or collected from West Woods, Wiltshire, rather than from several separate local sources.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "we identify West Woods, Wiltshire, 25 km north of Stonehenge, as the most probable source area for the majority of sarsens at the monument",
+      "source": {
+        "class": "curated",
+        "credit": "Nash DJ, Ciborowski TJR, Ullyott JS, Pearson MP, Darvill T, Greaney S, Maniatis G, Whitaker KA. · 2020",
+        "title": "Origins of the sarsen megaliths at Stonehenge.",
+        "url": "https://europepmc.org/article/MED/32832694"
+      },
+      "test": "If geochemical signatures of sarsens at other southern British localities matched or exceeded the West Woods match for multiple Stonehenge sarsens, a single-source West Woods origin would be weakened.",
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "stonehenge-6a9dc039",
+      "kind": "observation",
+      "note": "Two concentric arrays of stone sockets, the Q and R Holes, were dug in the centre; only partly known and sometimes described as crescents, possibly a double ring, holding up to 80 stones of which 43 are traceable.",
+      "old": -1,
+      "part": "Q and R Holes",
+      "place": "Stonehenge",
+      "quote": "dug two concentric arrays of holes (the Q and R Holes ) in the centre of the site. These stone sockets are only partly known (hence, on present evidence, are sometimes described as forming 'crescents'); however, they could be the remains of a double ring.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-6b6e8dae",
+      "kind": "observation",
+      "note": "The Heel Stone, a Tertiary sandstone, may also have been erected outside the north-eastern entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The Heel Stone , a Tertiary sandstone, may also have been erected outside the north-eastern entrance during this period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "stonehenge-6e77c8b3",
+      "kind": "interpretation",
+      "note": "Five dressed sarsen trilithons form a 13.7 m horseshoe opening northeast, with uprights and lintels weighing up to 50 tons.",
+      "old": -1,
+      "part": "trilithon horseshoe",
+      "place": "Stonehenge",
+      "quote": "five trilithons of dressed sarsen stone arranged in a horseshoe shape 45 feet (13.7 m) across, with its open end facing northeast",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-6f3942c7",
+      "kind": "interpretation",
+      "note": "Four Station Stones, two on mounds called barrows though they hold no burials, are loosely dated to phase 3.",
+      "old": -1,
+      "part": "Station Stones",
+      "place": "Stonehenge",
+      "quote": "Other features, loosely dated to phase 3, include the four Station Stones , two of which stood atop mounds. The mounds are known as \" barrows \" although they do not contain burials",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "stonehenge-6f7baa7f",
+      "kind": "interpretation",
+      "note": "Excavations for the proposed road tunnel in 2021 produced Bronze Age graves, late Neolithic pottery, a C-shaped enclosure, a shale object, burnt flint and a baby burial.",
+      "old": -1,
+      "part": "tunnel-corridor graves, pottery and C-shaped enclosure",
+      "place": "Stonehenge",
+      "quote": "The find included Bronze Age graves, late Neolithic pottery, and a C-shaped enclosure on the intended site of the Stonehenge road tunnel . The remains also contained a shale object in one of the graves, burnt flint in a C-shaped enclosure, and the final resting place of a baby.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-6facb238",
+      "kind": "interpretation",
+      "note": "The 2003-2008 Riverside Project excavated where Stonehenge Avenue meets the river and found a circular area probably once holding four stones.",
+      "old": -1,
+      "part": "circular area with probable stone sockets at Avenue-river junction",
+      "place": "Stonehenge Avenue",
+      "quote": "The point where Stonehenge Avenue meets the river was also excavated, revealing a previously unknown circular area that probably housed four additional stones, most probably serving as a marker for the avenue's starting point.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "stonehenge-6fbdf5fe",
+      "kind": "observation",
+      "note": "Over 50,000 cremated bone fragments from 63 individuals, originally buried individually in Aubrey holes, were exhumed in 1920 and reburied together in Aubrey Hole 7 in 1935.",
+      "old": -1,
+      "part": "Aubrey Hole 7",
+      "place": "Stonehenge",
+      "quote": "excavated more than 50,000 cremated bone fragments, from 63 individuals, buried at Stonehenge. These remains were originally buried individually in the Aubrey holes, but were exhumed in 1920",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-753e3af9",
+      "kind": "observation",
+      "note": "A high-resolution survey of the Stonehenge Cursus recorded its form and structure in detail for the first time, including entrances in both long sides.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Stonehenge",
+      "quote": "The survey is important in providing, for the first time, abundant detail on the form and structure of the Stonehenge Cursus, including the recognition of entrances in both of the long sides.",
+      "source": {
+        "class": "curated",
+        "credit": "Timothy Darvill, Friedrich Lüth, Knut Rassmann, Andreas Fischer et al. · 2013",
+        "title": "Stonehenge, Wiltshire, UK: High Resolution Geophysical Surveys in the Surrounding Landscape, 2011",
+        "url": "https://doi.org/10.1179/1461957112y.0000000025"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-77be5484",
+      "kind": "observation",
+      "note": "Petrographic analysis shows Stone 58 is a groundwater silcrete: fine-to-medium quartz sand cemented by optically continuous quartz overgrowths.",
+      "old": -1,
+      "part": "water management",
+      "place": "Stonehenge",
+      "quote": "Petrographic analyses demonstrate that Stone 58 is a highly indurated, grain-supported, structureless and texturally mature groundwater silcrete, comprising fine-to-medium grained quartz sand cemented by optically-continuous syntaxial quartz overgrowths.",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Nash, T. Jake R. Ciborowski, Timothy Darvill, Mike Parker Pearson et al. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge",
+        "url": "https://doi.org/10.1371/journal.pone.0254760"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "stonehenge-7c2927b0",
+      "kind": "phase",
+      "note": "A decapitated male aged 28–32 was excavated by William Hawley in 1926 within the stone circles, close to Y-Hole 9 on the central axis.",
+      "old": 74,
+      "part": "decapitated male skeleton near Y-Hole 9",
+      "place": "Stonehenge",
+      "quote": "A decapitated skeleton of a male, aged 28–32, was excavated by William Hawley in 1926. It was found within the stone circles, close to Y-Hole 9 on the central axis.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 74
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "stonehenge-7d19d19d",
+      "kind": "observation",
+      "note": "Carved axes and daggers on the sarsen stones were discovered during 1940s and 1950s re-excavation by Atkinson, Piggott and Stone.",
+      "old": -1,
+      "part": "carved axes and daggers on sarsens",
+      "place": "Stonehenge",
+      "quote": "Richard J. C. Atkinson , Stuart Piggott and J. F. S. Stone re-excavated much of Hawley's work in the 1940s and 1950s, and discovered the carved axes and daggers on the sarsen stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-7d1c9055",
+      "kind": "observation",
+      "note": "A 2024 Curtin University team analysed the chemistry of rock fragments that had fallen off the Altar Stone and dated them; the best match was the Orcadian Basin, which includes Caithness, Orkney and the Moray Firth in north-eastern Scotland.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Work announced in 2024 by a team from Curtin University , who analysed the chemical composition of fragments of rock that had fallen off the Altar Stone, and dated them, found that the best match was with rocks in the Orcadian Basin (which includes Caithness , Orkney , and the Moray Firth regions of",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "stonehenge-807451a5",
+      "kind": "phase",
+      "note": "A decapitated seventh-century Saxon man was excavated at Stonehenge in 1923.",
+      "old": 1300,
+      "part": "Saxon burial",
+      "place": "Stonehenge",
+      "quote": "A decapitated seventh-century Saxon man was excavated from Stonehenge in 1923",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 1300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-80bad65d",
+      "kind": "interpretation",
+      "note": "The authors suggest the capillariid eggs in multiple coprolites indicate that Neolithic people and dogs at Durrington Walls consumed internal organs (liver, lung or intestines) of animals with capillariasis, with eggs passing through the gut without causing disease.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "When the eggs of capillariids are found in the feces of humans or dogs it normally indicates that the internal organs (liver, lung or intestines) of animals with capillariasis have been eaten, and eggs passed through the gut without causing disease. Their presence in multiple coprolites provides",
+      "source": {
+        "class": "curated",
+        "credit": "Mitchell PD, Anastasiou E, Whelton HL, Bull ID, Parker Pearson M, Shillito LM. · 2022",
+        "title": "Intestinal parasites in the Neolithic population who built Stonehenge (Durrington Walls, 2500 BCE).",
+        "url": "https://europepmc.org/article/MED/35592918"
+      },
+      "test": "Test whether capillariid egg morphometry and any aDNA from the eggs match species infecting the internal organs of animals plausibly eaten on site, rather than eggs of a species acquired from contaminated soil or water.",
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-832cf9c2",
+      "kind": "interpretation",
+      "note": "Re-examination of a century-old record showed the trilithon dating had used samples from the wrong context; the trilithons are now settled at 2600-2400 cal BC.",
+      "old": -1,
+      "part": "Trilithon dating",
+      "place": "Stonehenge",
+      "quote": "the ambiguous dating of the trilithons, the grand centrepiece of Stonehenge, was based on samples taken from the wrong context, and can now be settled at 2600-2400 cal BC",
+      "source": {
+        "class": "curated",
+        "credit": "Mike Parker Pearson, Ros Cleal, Peter Marshall, Stuart P. Needham et al. · 2007",
+        "title": "The age of Stonehenge",
+        "url": "https://doi.org/10.1017/s0003598x00095624"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "stonehenge-839f0f39",
+      "kind": "interpretation",
+      "note": "A later Bronze Age phase saw bluestones re-erected inside the sarsen circle, possibly trimmed and linked to lintels.",
+      "old": -1,
+      "part": "Stonehenge 3 III bluestone re-erection",
+      "place": "Stonehenge",
+      "quote": "the bluestones appear to have been re-erected. They were placed within the outer sarsen circle and may have been trimmed in some way",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "stonehenge-8630e3e8",
+      "kind": "observation",
+      "note": "Parker Pearson's team linked the bluestones to dismantled Waun Mawn circle of identical 110 m size; one reused stone was identified by unusual pentagonal shape, with luminescence soil dating of filled sockets.",
+      "old": -1,
+      "part": "Waun Mawn link",
+      "place": "Stonehenge",
+      "quote": "one of which showed evidence of having been reused in Stonehenge. The stone was identified by its unusual pentagonal shape and by luminescence soil dating from the filled-in sockets",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-8a0e7bf1",
+      "kind": "interpretation",
+      "note": "New data are presented suggesting the North Barrow may be earlier than its accepted place in the sequence.",
+      "old": -1,
+      "part": "North Barrow",
+      "place": "Stonehenge",
+      "quote": "Evidence that the ‘North Barrow’ may be earlier in the accepted sequence is presented",
+      "source": {
+        "class": "curated",
+        "credit": "David B. Field, Neil T. Linford, Martyn Barber, Hugo Anderson-Whymark et al. · 2014",
+        "title": "Analytical Surveys of Stonehenge and its Immediate Environs, 2009–2013: Part 1 – the Landscape and Earthworks",
+        "url": "https://doi.org/10.1017/ppr.2014.6"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-8b493c50",
+      "kind": "interpretation",
+      "note": "The Heel Stone may have been erected outside the northeastern entrance in phase 3 but cannot be accurately dated.",
+      "old": -1,
+      "part": "Heel Stone",
+      "place": "Stonehenge",
+      "quote": "The Heel Stone , a Tertiary sandstone, may also have been erected outside the north-eastern entrance during this period. It cannot be accurately dated",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "stonehenge-8b8c2968",
+      "kind": "observation",
+      "note": "Ditch was continuous but dug in sections, like earlier causewayed enclosure ditches; chalk spoil was piled to form the bank.",
+      "old": -1,
+      "part": "Ditch construction",
+      "place": "Stonehenge",
+      "quote": "The ditch was continuous but had been dug in sections, like the ditches of the earlier causewayed enclosures in the area. The chalk dug from the ditch was piled up to form the bank.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "stonehenge-8ef7b56f",
+      "kind": "interpretation",
+      "note": "Dagger and axehead carvings on stone 53 and axeheads on stones 3, 4 and 5 resemble late Bronze Age weapons but are hard to date.",
+      "old": -1,
+      "part": "carvings on stones 53, 3, 4 and 5",
+      "place": "Stonehenge",
+      "quote": "The images of a 'dagger' and 14 'axeheads' have been carved on stone 53, one of the sarsens; further axehead carvings have been seen on the outer faces of stones 3, 4, and 5",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-8f317b80",
+      "kind": "observation",
+      "note": "Petrographic analysis characterizes Stone 58 as a highly indurated, grain-supported, structureless, texturally mature groundwater silcrete of fine-to-medium grained quartz sand cemented by syntaxial quartz overgrowths, with trace silica-rich rock fragments and Fe-oxides/hydroxides; cathodoluminescence shows a <10 μm non-luminescing initial zone followed by about 16 cement growth zones, and automated mineralogy indicates 7.2–9.2 area % porosity.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Petrographic analyses demonstrate that Stone 58 is a highly indurated, grain-supported, structureless and texturally mature groundwater silcrete, comprising fine-to-medium grained quartz sand cemented by optically-continuous syntaxial quartz overgrowths. In addition to detrital quartz, trace",
+      "source": {
+        "class": "curated",
+        "credit": "Nash DJ, Ciborowski TJR, Darvill T, Parker Pearson M, Ullyott JS, Damaschke M, Evans JA, Goderis S, Greaney S, Huggett JM, Ixer RA, Pirrie D, Power MR, Salge T, Wilkinson N. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge.",
+        "url": "https://europepmc.org/article/MED/34347802"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "stonehenge-8f649637",
+      "kind": "observation",
+      "note": "The shallow grave required cramming the body in, breaking most ribs, with the head placed on top.",
+      "old": -1,
+      "part": "grave of decapitated male",
+      "place": "Stonehenge",
+      "quote": "The grave was shallow, and it had been necessary to cram the body into the space, breaking most of the ribs. The head was placed on top.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-9163a990",
+      "kind": "phase",
+      "note": "A radiocarbon date of 600–690 AD was assigned to the decapitated male skeleton near Y-Hole 9.",
+      "old": 1400,
+      "part": "decapitated male burial near Y-Hole 9",
+      "place": "Stonehenge",
+      "quote": "Radiocarbon analysis allocates a date of between 600 and 690 AD to the find.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 1310
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "stonehenge-93c9e73c",
+      "kind": "observation",
+      "note": "In 2008 Richards and Pitts excavated Aubrey Hole 7, removing cremated remains that Hawley had excavated in the 1920s and that were re-interred in 1935.",
+      "old": -1,
+      "part": "cremated remains in Aubrey Hole 7",
+      "place": "Aubrey Hole 7",
+      "quote": "Julian C. Richards and Mike Pitts excavated Aubrey Hole 7, removing the cremated remains from several Aubrey Holes that had been excavated by Hawley in the 1920s, and re-interred in 1935.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "stonehenge-97286a2c",
+      "kind": "interpretation",
+      "note": "Neodymium isotope analyses are read as indicating host sediments derived from eroded Mesozoic rocks incorporating older Mesoproterozoic material.",
+      "old": -1,
+      "part": "Stone 58",
+      "place": "Stonehenge",
+      "quote": "143Nd/144Nd isotope analyses suggest that these host sediments were likely derived from eroded Mesozoic rocks, and that these Mesozoic rocks incorporated much older Mesoproterozoic material",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Nash, T. Jake R. Ciborowski, Timothy Darvill, Mike Parker Pearson et al. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge",
+        "url": "https://doi.org/10.1371/journal.pone.0254760"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-99af3a74",
+      "kind": "phase",
+      "note": "OSL dating of sediments in Waun Mawn stoneholes suggested stones there were erected around 3400-3200 BC and removed 300-400 years later, consistent with transfer to Stonehenge.",
+      "old": 5400,
+      "part": "Waun Mawn stonehole sediments",
+      "place": "Waun Mawn",
+      "quote": "Soil dating of the sediments within the revealed stone holes, via optically stimulated luminescence (OSL), suggested the absent stones at Waun Mawn had been erected around 3400–3200 BC, and removed around 300–400 years later",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 5200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "stonehenge-9d495b07",
+      "kind": "observation",
+      "note": "Strontium content of bones indicates many individuals buried around construction time probably came from near the bluestone source in Wales and had not lived long near Stonehenge.",
+      "old": -1,
+      "part": "Cremation burials",
+      "place": "Stonehenge",
+      "quote": "A 2018 study of the strontium content of the bones found that many of the individuals buried there around the time of construction had probably come from near the source of the bluestone in Wales",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "stonehenge-9d77ab32",
+      "kind": "phase",
+      "note": "The Y and Z Holes are the last known construction at the site, built around 1600 BC.",
+      "old": 3600,
+      "part": "Y and Z Holes",
+      "place": "Stonehenge",
+      "quote": "The Y and Z Holes are the last known construction at Stonehenge, built about 1600 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 3600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-9e820f0b",
+      "kind": "phase",
+      "note": "The Ancient Order of Druids performed a mass initiation of 259 new members at the megalithic monument in August 1905.",
+      "old": 95,
+      "part": "Neo-druidic mass initiation",
+      "place": "Stonehenge",
+      "quote": "the Ancient Order of Druids , who performed a mass initiation ceremony there in August 1905, in which they admitted 259 new members into their organisation",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 95
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "stonehenge-9ff0eb2c",
+      "kind": "observation",
+      "note": "Petrography of the Stone 58 cores records a texturally mature groundwater silcrete with syntaxial quartz overgrowth cement.",
+      "old": -1,
+      "part": "Stone 58",
+      "place": "Stonehenge",
+      "quote": "Stone 58 is a highly indurated, grain-supported, structureless and texturally mature groundwater silcrete, comprising fine-to-medium grained quartz sand cemented by optically-continuous syntaxial quartz overgrowths",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Nash, T. Jake R. Ciborowski, Timothy Darvill, Mike Parker Pearson et al. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge",
+        "url": "https://doi.org/10.1371/journal.pone.0254760"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "stonehenge-a06666e2",
+      "kind": "observation",
+      "note": "Circle of 56 pits about 3.3 ft (1 m) across, the Aubrey holes, within the enclosure's outer edge; pits plus bank and ditch called the Palisade or Gate Ditch.",
+      "old": -1,
+      "part": "Aubrey holes",
+      "place": "Stonehenge",
+      "quote": "Within the outer edge of the enclosed area is a circle of 56 pits, each about 3.3 feet (1 m) in diameter, known as the Aubrey holes",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "stonehenge-a06d566a",
+      "kind": "observation",
+      "note": "Two cores were drilled from the stone during conservation work in 1958.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Stonehenge",
+      "quote": "We apply state-of-the-art petrographic, mineralogical and geochemical techniques to two cores drilled from the stone during conservation work in 1958.",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Nash, T. Jake R. Ciborowski, Timothy Darvill, Mike Parker Pearson et al. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge",
+        "url": "https://doi.org/10.1371/journal.pone.0254760"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "stonehenge-a3477774",
+      "kind": "observation",
+      "note": "Deer and ox bones and worked flint placed in the ditch bottom; the bones were much older than the antler picks used to dig it and had been curated before burial.",
+      "old": -1,
+      "part": "Ditch bottom deposits",
+      "place": "Stonehenge",
+      "quote": "The builders placed the bones of deer and oxen in the bottom of the ditch, as well as some worked flint tools. The bones were considerably older than the antler picks used to dig the ditch",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-a43c8e53",
+      "kind": "observation",
+      "note": "A square feature ringed by pits was detected east of Stonehenge Bottom, with a linear ditch on the same solstitial axis as the southern Avenue.",
+      "old": -1,
+      "part": "Stonehenge Bottom",
+      "place": "Stonehenge",
+      "quote": "a square-shaped feature surrounded by pits on the east side of Stonehenge Bottom, and a linear ditch on the same solstical axis, and parallel to, the southern section of the Stonehenge Avenue",
+      "source": {
+        "class": "curated",
+        "credit": "Timothy Darvill, Friedrich Lüth, Knut Rassmann, Andreas Fischer et al. · 2013",
+        "title": "Stonehenge, Wiltshire, UK: High Resolution Geophysical Surveys in the Surrounding Landscape, 2011",
+        "url": "https://doi.org/10.1179/1461957112y.0000000025"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-a510b13c",
+      "kind": "observation",
+      "note": "Nineteen coprolites recovered from a midden and associated pits at Durrington Walls were analysed for intestinal parasite eggs using digital light microscopy; five (26%) contained helminth eggs, one with fish tapeworm (likely Dibothriocephalus dendriticus) and four with capillariid nematode eggs.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Nineteen coprolites recovered from a midden and associated pits at Durrington Walls were analysed for intestinal parasite eggs using digital light microscopy. Five (26%) contained helminth eggs, 1 with those of fish tapeworm (likely Dibothriocephalus dendriticus ) and 4 with those of capillariid",
+      "source": {
+        "class": "curated",
+        "credit": "Mitchell PD, Anastasiou E, Whelton HL, Bull ID, Parker Pearson M, Shillito LM. · 2022",
+        "title": "Intestinal parasites in the Neolithic population who built Stonehenge (Durrington Walls, 2500 BCE).",
+        "url": "https://europepmc.org/article/MED/35592918"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-a9ebb363",
+      "kind": "observation",
+      "note": "Detrital zircon, apatite and rutile grains from fragments of the Stonehenge Altar Stone were analyzed for age and chemistry; the zircon load is largely Mesoproterozoic and Archaean, while rutile and apatite are dominated by a mid-Ordovician source.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Here we present the age and chemistry of detrital zircon, apatite and rutile grains from within fragments of the Altar Stone. The detrital zircon load largely comprises Mesoproterozoic and Archaean sources, whereas rutile and apatite are dominated by a mid-Ordovician source.",
+      "source": {
+        "class": "curated",
+        "credit": "Clarke AJI, Kirkland CL, Bevins RE, Pearce NJG, Glorie S, Ixer RA. · 2024",
+        "title": "A Scottish provenance for the Altar Stone of Stonehenge.",
+        "url": "https://europepmc.org/article/MED/39143341"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-ab9ccfd1",
+      "kind": "observation",
+      "note": "The number of postholes dating to the early third millennium BC suggests that some form of timber structure was built within the enclosure during this period.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Stonehenge",
+      "quote": "The number of postholes dating to the early third millennium BC suggests that some form of timber structure was built within the enclosure during this period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-af6a0da6",
+      "kind": "observation",
+      "note": "The passage reports a retrospective extension of the method to Woodhenge giving an optimum near 2609 BCE, where only one of 5,832 arithmetic targets met the stated criteria, and states that reference-radius calibration also selected Cygnus.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Reference-radius calibration also selects Cygnus. A retrospective Woodhenge extension gives an optimum near 2609 BCE: only one of 5,832 arithmetic targets combines error below 0.2° with a minimum in its published construction interval.",
+      "source": {
+        "class": "curated",
+        "credit": "Ribeiro LG, Simonssini MA. · 2026",
+        "title": "Stonehenge’s geometry and counts recover interior dimensions and select Cygnus near 3000 BCE",
+        "url": "https://europepmc.org/article/PPR/PPR1371699"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "stonehenge-b221c681",
+      "kind": "interpretation",
+      "note": "In 2011 Birmingham archaeologists reported two huge pits in the Stonehenge Cursus pathway aligned on midsummer sunrise and sunset as seen from the Heel Stone.",
+      "old": -1,
+      "part": "two pits in the Cursus pathway",
+      "place": "Stonehenge Cursus",
+      "quote": "archaeologists from the University of Birmingham announced the discovery of evidence of two huge pits positioned within the Stonehenge Cursus pathway, aligned in celestial position towards midsummer sunrise and sunset when viewed from the Heel Stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-b2f0e25c",
+      "kind": "observation",
+      "note": "Some geophysical anomalies resemble the car park post-holes of known Mesolithic date, while others beneath the western barrows may be contemporary with Stonehenge.",
+      "old": -1,
+      "part": "",
+      "place": "Stonehenge",
+      "quote": "Some geophysical anomalies are similar to the post-holes in the car park of known Mesolithic date, while others beneath the barrows to the west may point to activity contemporary with Stonehenge itself",
+      "source": {
+        "class": "curated",
+        "credit": "David B. Field, Neil T. Linford, Martyn Barber, Hugo Anderson-Whymark et al. · 2014",
+        "title": "Analytical Surveys of Stonehenge and its Immediate Environs, 2009–2013: Part 1 – the Landscape and Earthworks",
+        "url": "https://doi.org/10.1017/ppr.2014.6"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-b51e040b",
+      "kind": "observation",
+      "note": "Further standing timbers were placed at the north-east entrance, and a parallel line of posts ran inwards from the southern entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Further standing timbers were placed at the northeast entrance, and a parallel alignment of posts ran inwards from the southern entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "stonehenge-b5cb3df2",
+      "kind": "interpretation",
+      "note": "Craig Rhos-y-felin near Crymych is described as the most probable source of some bluestones, though transport to Salisbury Plain is uncertain.",
+      "old": -1,
+      "part": "Craig Rhos-y-felin bluestone source",
+      "place": "Stonehenge",
+      "quote": "a megalithic bluestone quarry at Craig Rhos-y-felin , near Crymych in Pembrokeshire, which is the most probable source of some of the stones",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-b8b1d41d",
+      "kind": "observation",
+      "note": "A petrographic, mineralogical and geochemical study analyzed two cores drilled in 1958 directly from Stonehenge megalith Stone 58, located in the central trilithon horseshoe. The authors state this is the first comprehensive analysis of sarsen samples taken directly from a Stonehenge megalith.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Here, we present the first comprehensive analysis of sarsen samples taken directly from a Stonehenge megalith (Stone 58, in the centrally placed trilithon horseshoe). We apply state-of-the-art petrographic, mineralogical and geochemical techniques to two cores drilled from the stone during",
+      "source": {
+        "class": "curated",
+        "credit": "Nash DJ, Ciborowski TJR, Darvill T, Parker Pearson M, Ullyott JS, Damaschke M, Evans JA, Goderis S, Greaney S, Huggett JM, Ixer RA, Pirrie D, Power MR, Salge T, Wilkinson N. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge.",
+        "url": "https://europepmc.org/article/MED/34347802"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-b91dddd0",
+      "kind": "phase",
+      "note": "Mesolithic postholes northwest of the stones were found to date between 7000 and 8000 BC.",
+      "old": 10000,
+      "part": "Mesolithic postholes",
+      "place": "Stonehenge",
+      "quote": "They discovered the Mesolithic postholes dating from between 7000 and 8000 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 9000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "stonehenge-be716b83",
+      "kind": "observation",
+      "note": "Cremated individuals were almost equally men and women and included some children; chalk beneath the graves was crushed by substantial weight, which the team read as bluestones used as grave markers.",
+      "old": -1,
+      "part": "Cremation graves",
+      "place": "Stonehenge",
+      "quote": "the cremated were almost equally men and women, and included some children. There is evidence that the underlying chalk beneath the graves was crushed by substantial weight, so the team concluded that the first bluestones brought from Wales may have been used as grave markers",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-bfff926d",
+      "kind": "phase",
+      "note": "Stonehenge was auctioned as Lot 15 with about 30 acres on 21 September 1915 and bought by Cecil Chubb for £6,600.",
+      "old": 85,
+      "part": "Auction sale of Lot 15",
+      "place": "Stonehenge",
+      "quote": "The auction by Knight Frank & Rutley estate agents in Salisbury was held on 21 September 1915 and included \"Lot 15. Stonehenge with about 30 acres, 2 rods, 37 perches [12.44 ha] of adjoining downland.\" Cecil Chubb bought the site for £6,600",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": 85
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "stonehenge-c03d943b",
+      "kind": "interpretation",
+      "note": "Thirty sarsens were dressed with mortise and tenon joints and set in a 30 m circle with a ring of 30 lintels joined by tongue and groove.",
+      "old": -1,
+      "part": "sarsen circle and lintel ring",
+      "place": "Stonehenge",
+      "quote": "30 sarsens were erected in a circle of standing stones approximately 98 feet (30 m) in diameter, with a ring of 30 lintel stones resting on top",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-c0d11a56",
+      "kind": "observation",
+      "note": "The passage reports that, at a fixed quarter degree per architectural count, Cygnus ranked first among 19,939 brightness-defined five-star fields near 2965 BCE, with the runner-up error 2.20 times larger, and that restricting the search to the later sarsen phase raised the minimum error 5.33-fold. These are model results, not independent archaeological dates.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "At a fixed quarter degree per count, Cygnus ranks first among 19,939 brightness-defined five-star fields near 2965 BCE, with a runner-up error 2.20 times larger. The search excludes archaeological dates; restricting it to the later sarsen phase raises the minimum error 5.33-fold.",
+      "source": {
+        "class": "curated",
+        "credit": "Ribeiro LG, Simonssini MA. · 2026",
+        "title": "Stonehenge’s geometry and counts recover interior dimensions and select Cygnus near 3000 BCE",
+        "url": "https://europepmc.org/article/PPR/PPR1371699"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "stonehenge-c31d7b8a",
+      "kind": "observation",
+      "note": "Radiocarbon dating of the cremated remains put the site about 500 years earlier than previously estimated, to around 3000 BC.",
+      "old": -1,
+      "part": "Cremation burials",
+      "place": "Stonehenge",
+      "quote": "Radiocarbon dating of the remains has put the date of the site 500 years earlier than previously estimated, to around 3000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-c6c36dcb",
+      "kind": "observation",
+      "note": "A previously unrecognized pit-arc or cove was identified below a barrow on the west side of King Barrow Ridge.",
+      "old": -1,
+      "part": "King Barrow Ridge",
+      "place": "Stonehenge",
+      "quote": "a pit-arc or cove below a barrow on the west side of King Barrow Ridge",
+      "source": {
+        "class": "curated",
+        "credit": "Timothy Darvill, Friedrich Lüth, Knut Rassmann, Andreas Fischer et al. · 2013",
+        "title": "Stonehenge, Wiltshire, UK: High Resolution Geophysical Surveys in the Surrounding Landscape, 2011",
+        "url": "https://doi.org/10.1179/1461957112y.0000000025"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-cdcbef1c",
+      "kind": "observation",
+      "note": "Smaller bluestone ring lies inside the sarsen ring; free-standing trilithons of two bulkier sarsens with one lintel stand inside the bluestones.",
+      "old": -1,
+      "part": "Bluestone ring and trilithons",
+      "place": "Stonehenge",
+      "quote": "Inside is a ring of smaller bluestones . Inside these are free-standing trilithons : two bulkier vertical sarsens joined by a single lintel.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-cf229587",
+      "kind": "interpretation",
+      "note": "A journey along the Avon to reach Stonehenge is interpreted as a ritual passage from life to death, honouring past ancestors and the recently deceased.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A journey along the Avon to reach Stonehenge was part of a ritual passage from life to death, to celebrate past ancestors and the recently deceased.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "stonehenge-d18fd9c4",
+      "kind": "interpretation",
+      "note": "The 2008 excavation inside the stone circle aimed to date the Double Bluestone Circle and produced a provisional working date of around 2300 BC for its construction.",
+      "old": -1,
+      "part": "Double Bluestone Circle",
+      "place": "Stonehenge",
+      "quote": "Evidence is presented for a provisional working date of around 2300 bc for the construction of the Double Bluestone Circle",
+      "source": {
+        "class": "curated",
+        "credit": "Timothy Darvill, Geoffrey Wainwright · 2009",
+        "title": "Stonehenge excavations 2008",
+        "url": "https://doi.org/10.1017/s000358150900002x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-d5a5299e",
+      "kind": "observation",
+      "note": "143Nd/144Nd isotope analyses suggest that these host sediments were likely derived from eroded Mesozoic rocks, and that these Mesozoic rocks incorporated much older Mesoproterozoic material.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Stonehenge",
+      "quote": "143Nd/144Nd isotope analyses suggest that these host sediments were likely derived from eroded Mesozoic rocks, and that these Mesozoic rocks incorporated much older Mesoproterozoic material.",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Nash, T. Jake R. Ciborowski, Timothy Darvill, Mike Parker Pearson et al. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge",
+        "url": "https://doi.org/10.1371/journal.pone.0254760"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-d6a24b32",
+      "kind": "observation",
+      "note": "High-resolution geophysical survey of 2 km2 north of Stonehenge recorded the form and structure of the Stonehenge Cursus, including entrances in both long sides.",
+      "old": -1,
+      "part": "Stonehenge Cursus",
+      "place": "Stonehenge",
+      "quote": "abundant detail on the form and structure of the Stonehenge Cursus, including the recognition of entrances in both of the long sides",
+      "source": {
+        "class": "curated",
+        "credit": "Timothy Darvill, Friedrich Lüth, Knut Rassmann, Andreas Fischer et al. · 2013",
+        "title": "Stonehenge, Wiltshire, UK: High Resolution Geophysical Surveys in the Surrounding Landscape, 2011",
+        "url": "https://doi.org/10.1179/1461957112y.0000000025"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-d73e97a8",
+      "kind": "observation",
+      "note": "Visitors were roped off from the stones in 1977 because of serious erosion, ending the earlier practice of walking among and climbing on them.",
+      "old": -1,
+      "part": "Roping off of the stones",
+      "place": "Stonehenge",
+      "quote": "they were roped off in 1977 due to serious erosion",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-d7a0c047",
+      "kind": "observation",
+      "note": "Two, or possibly three, large portal stones stood just inside the north-eastern entrance; only the fallen Slaughter Stone, 4.9 m long, remains.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Two, or possibly three, large portal stones were set up just inside the north-eastern entrance, of which only one, the fallen Slaughter Stone, 16 feet (4.9 m) long, now remains.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "stonehenge-dbe33856",
+      "kind": "interpretation",
+      "note": "Bluestones were rearranged into a circle between the sarsen rings and an oval at the centre, without linking lintels.",
+      "old": -1,
+      "part": "Stonehenge 3 IV bluestone circle and oval",
+      "place": "Stonehenge",
+      "quote": "They were arranged in a circle between the two rings of sarsens and in an oval at the centre of the inner ring",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "stonehenge-dc062cb9",
+      "kind": "observation",
+      "note": "Monument stated as aligned to summer solstice sunrise and winter solstice sunset.",
+      "old": -1,
+      "part": "Solstitial axis",
+      "place": "Stonehenge",
+      "quote": "The whole monument, now in ruins, is aligned towards the sunrise on the summer solstice and sunset on the winter solstice .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-dca0bbbc",
+      "kind": "observation",
+      "note": "Earliest monument was a circular bank and ditch of Seaford chalk about 360 ft (110 m) across, with a large northeast entrance and a smaller southern one, on open slightly sloping grassland.",
+      "old": -1,
+      "part": "Bank and ditch enclosure",
+      "place": "Stonehenge",
+      "quote": "a circular bank and ditch enclosure made of Late Cretaceous ( Santonian Age) Seaford chalk , measuring about 360 feet (110 m) in diameter, with a large entrance to the north east and a smaller one to the south",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-dcc9db87",
+      "kind": "observation",
+      "note": "More than two-thirds of the original bluestone volume has disappeared from the monument, according to the surviving stones and excavated material.",
+      "old": -1,
+      "part": "Lost bluestone volume",
+      "place": "Stonehenge",
+      "quote": "in excess of two-thirds of the original bluestone volume has now disappeared",
+      "source": {
+        "class": "curated",
+        "credit": "Timothy Darvill, Geoffrey Wainwright · 2009",
+        "title": "Stonehenge excavations 2008",
+        "url": "https://doi.org/10.1017/s000358150900002x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "point"
+      ],
+      "id": "stonehenge-de5a7863",
+      "kind": "interpretation",
+      "note": "A 2022 electromagnetic induction survey recorded thousands of prehistoric pits; six of nine large pits were judged humanly dug, the oldest about 10,000 years old and holding hunting tools.",
+      "old": -1,
+      "part": "large pit with hunting tools",
+      "place": "Stonehenge",
+      "quote": "One of the oldest was about 10000 years old and contained hunting tools.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-dede7886",
+      "kind": "observation",
+      "note": "In 1979 Richard Atkinson used stratigraphic techniques to reject the theory that the Roman army tried to demolish the monument; the stone fragments he had linked to fourth- or fifth-century levels belong instead to the original builders dressing the stones or to Middle Bronze Age quarrying.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Stonehenge",
+      "quote": "In 1979, Richard J. C. Atkinson applied newly developed stratigraphical techniques to dispose of the theory that the Roman army had attempted to demolish the monument as a centre for druidic resistance: the stone fragments he previously thought were incorporated into the fourth- or fifth-century AD",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "stonehenge-e137850e",
+      "kind": "observation",
+      "note": "Two 1958 drill cores from Stone 58 show the sarsen is a pure quartz silcrete with 99.7 wt. % SiO2.",
+      "old": -1,
+      "part": "Stone 58",
+      "place": "Stonehenge",
+      "quote": "we present the first comprehensive analysis of sarsen samples taken directly from a Stonehenge megalith (Stone 58, in the centrally placed trilithon horseshoe)",
+      "source": {
+        "class": "curated",
+        "credit": "David J. Nash, T. Jake R. Ciborowski, Timothy Darvill, Mike Parker Pearson et al. · 2021",
+        "title": "Petrological and geochemical characterisation of the sarsen stones at Stonehenge",
+        "url": "https://doi.org/10.1371/journal.pone.0254760"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-e5d57b24",
+      "kind": "observation",
+      "note": "The same survey traced the course of the Avenue and of the so-called Gate Ditch across the landscape.",
+      "old": -1,
+      "part": "Avenue",
+      "place": "Stonehenge",
+      "quote": "the course of the Avenue, the course of the so-called Gate Ditch, and numerous tracks and early roads crossing the landscape was recorded",
+      "source": {
+        "class": "curated",
+        "credit": "Timothy Darvill, Friedrich Lüth, Knut Rassmann, Andreas Fischer et al. · 2013",
+        "title": "Stonehenge, Wiltshire, UK: High Resolution Geophysical Surveys in the Surrounding Landscape, 2011",
+        "url": "https://doi.org/10.1179/1461957112y.0000000025"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-e902b106",
+      "kind": "observation",
+      "note": "The 2008 excavation recorded substantial late Roman, medieval and early modern activity within the stone circle, intercutting earlier features.",
+      "old": -1,
+      "part": "Late Roman to early modern activity",
+      "place": "Stonehenge",
+      "quote": "including substantial late Roman, medieval and early modern activity",
+      "source": {
+        "class": "curated",
+        "credit": "Timothy Darvill, Geoffrey Wainwright · 2009",
+        "title": "Stonehenge excavations 2008",
+        "url": "https://doi.org/10.1017/s000358150900002x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-ebd69486",
+      "kind": "interpretation",
+      "note": "Nature in August 2024 published Curtin University research sourcing the buried Altar Stone to the Orcadian Basin in northeast Scotland, some 700 km away.",
+      "old": -1,
+      "part": "Altar Stone provenance",
+      "place": "Altar Stone",
+      "quote": "identifying the origin of the Altar Stone, which is partially buried by a collapsed sarsen stone, as having come from the Orcadian Basin in northeast Scotland, some 700 km away.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "stonehenge-ebea8416",
+      "kind": "observation",
+      "note": "Three standing sarsens were re-erected and set in concrete bases during the 1958 restoration.",
+      "old": -1,
+      "part": "1958 re-erection of three sarsens",
+      "place": "Stonehenge",
+      "quote": "In 1958, the stones were restored again, when three of the standing sarsens were re-erected and set in concrete bases.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "stonehenge-efb385a2",
+      "kind": "interpretation",
+      "note": "The great trilithon, trilithon horseshoe, Heel Stone and embanked avenue align to winter solstice sunset and summer solstice sunrise.",
+      "old": -1,
+      "part": "solstitial alignment of trilithons, Heel Stone and avenue",
+      "place": "Stonehenge",
+      "quote": "the great trilithon, the encompassing horseshoe arrangement of the five central trilithons, the heel stone, and the embanked avenue, are aligned to the sunset of the winter solstice and the opposing sunrise of the summer solstice",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-f171c1d1",
+      "kind": "observation",
+      "note": "Multi-receiver electromagnetic induction survey mapped 50 ha at 1.2 m by 0.25 m resolution, recording conductivity and susceptibility to 3 m depth.",
+      "old": -1,
+      "part": "",
+      "place": "Stonehenge",
+      "quote": "50 ha have been mapped with this instrument at a 1.2 m by 0.25 m sampling resolution",
+      "source": {
+        "class": "curated",
+        "credit": "Philippe De Smedt, Ellen Van De Vijver, Timothy Saey, Marc Van Meirvenne · 2014",
+        "title": "RECONSTRUCTING THE PREHISTORIC LANDSCAPE OF STONEHENGE (UK) THROUGH MULTI-RECEIVER EMI SURVEY",
+        "url": "https://doi.org/10.4133/sageep.27-024"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-f587644d",
+      "kind": "observation",
+      "note": "The passage states that four interior dimensions of Stonehenge were recovered from exterior geometry using one calibration and four elementary operations, with a 2.02% root-mean-square error.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "We recover four interior dimensions of Stonehenge from exterior geometry using one calibration and four elementary operations, with 2.02% root-mean-square error.",
+      "source": {
+        "class": "curated",
+        "credit": "Ribeiro LG, Simonssini MA. · 2026",
+        "title": "Stonehenge’s geometry and counts recover interior dimensions and select Cygnus near 3000 BCE",
+        "url": "https://europepmc.org/article/PPR/PPR1371699"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "stonehenge-f5a36b20",
+      "kind": "observation",
+      "note": "The monument's megaliths comprise smaller bluestones and larger sarsens, the latter described as silicified sandstone boulders.",
+      "old": -1,
+      "part": "bluestones and sarsens",
+      "place": "Stonehenge",
+      "quote": "Stonehenge megaliths include smaller bluestones and larger sarsens (a term for silicified sandstone boulders found in the chalk downs of southern England).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "stonehenge-f7e03694",
+      "kind": "observation",
+      "note": "Outer ring described as vertical sarsen standing stones about 13 ft (4.0 m) high, 7 ft (2.1 m) wide, roughly 25 tons, with horizontal lintels fixed by mortise and tenon joints.",
+      "old": -1,
+      "part": "Outer sarsen ring",
+      "place": "Stonehenge",
+      "quote": "an outer ring of vertical sarsen standing stones , each around 13 feet (4.0 m) high, seven feet (2.1 m) wide, and weighing around 25 tons, topped by connecting horizontal lintel stones which are held in place with mortise and tenon joints",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "stonehenge-f81c0555",
+      "kind": "observation",
+      "note": "A scatter of small metallic anomalies marks camping grounds of the Stonehenge Free Festival of the late 1970s and early 1980s.",
+      "old": -1,
+      "part": "",
+      "place": "Stonehenge",
+      "quote": "An extensive scatter of small metallic anomalies marking the position of camping grounds associated with the Stonehenge Free Festival in the late 1970s and early 1980s",
+      "source": {
+        "class": "curated",
+        "credit": "Timothy Darvill, Friedrich Lüth, Knut Rassmann, Andreas Fischer et al. · 2013",
+        "title": "Stonehenge, Wiltshire, UK: High Resolution Geophysical Surveys in the Surrounding Landscape, 2011",
+        "url": "https://doi.org/10.1179/1461957112y.0000000025"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "stonehenge-f83cbe46",
+      "kind": "observation",
+      "note": "A replacement visitor centre 1.5 miles west, designed by Denton Corker Marshall, opened to the public in December 2013.",
+      "old": -1,
+      "part": "New visitor centre",
+      "place": "Stonehenge",
+      "quote": "The centre, designed by Denton Corker Marshall , opened to the public in December 2013.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "stonehenge-fa24bf58",
+      "kind": "observation",
+      "note": "Roman-era activity at the monument is evidenced by late fourth-century coins, large quantities of Roman pottery and pit-buried food animal bones.",
+      "old": -1,
+      "part": "Roman-era deposits",
+      "place": "Stonehenge",
+      "quote": "Coins from the late fourth century, a large quantity of Roman-era pottery, and pit-buried bones of food animals indicated that the location had importance as a ritual or ceremonial site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "stonehenge-fe6c865d",
+      "kind": "observation",
+      "note": "Early third-millennium postholes about 16 in (0.4 m) across, smaller and much less regularly spaced than Aubrey holes, suggest a timber structure; posts also at the northeast entrance and a parallel alignment inward from the southern entrance.",
+      "old": -1,
+      "part": "Phase 2 postholes",
+      "place": "Stonehenge",
+      "quote": "The postholes are smaller than the Aubrey Holes, being only around 16 inches (0.4 m) in diameter, and are much less regularly spaced.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Stonehenge",
+        "url": "https://en.wikipedia.org/wiki/Stonehenge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "stonehenge-ff14d721",
+      "kind": "observation",
+      "note": "In 2008 a small trench opened within the stone circle by Tim Darvill and Geoffrey Wainwright (SPACES project) revealed that the Romans had dug a large pit or shaft there.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "In the same year (2008), as part of the SPACES project (Strumble-Preseli Ancient Communities and Environmental Study), Professor Tim Darvill and the late Geoffrey Wainwright opened a small trench within the stone circle.[\\[22\\]](#footnote-22) This revealed surprising evidence for Roman activity at",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Stonehenge",
+        "title": "Research on Stonehenge | English Heritage",
+        "url": "https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/history/research"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Heikki Immonen",
+      "credit": "Heikki Immonen · CC BY 3.0",
+      "kind": "Images",
+      "label": "Heel Stone · The southwest face of the Heel Stone, May 2016.",
+      "license": "CC BY 3.0",
+      "place": "Heel Stone",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Stonehenge_Heel_Stone_-_panoramio_%282%29.jpg/500px-Stonehenge_Heel_Stone_-_panoramio_%282%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge_Heel_Stone_-_panoramio_%282%29.jpg"
+    },
+    {
+      "author": "Andrew Dunn",
+      "credit": "Andrew Dunn · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Heel Stone · The Sun behind the Heel Stone on the summer solstice shortly after sunrise.",
+      "license": "CC BY-SA 2.0",
+      "place": "Heel Stone",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Sun_behind_the_Heel_Stone.jpg/500px-Sun_behind_the_Heel_Stone.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sun_behind_the_Heel_Stone.jpg"
+    },
+    {
+      "author": "Jeffrey Pfau",
+      "credit": "Jeffrey Pfau · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Stonehenge · Stonehenge at sunset.",
+      "license": "CC BY-SA 3.0",
+      "place": "Stonehenge",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Stonehenge_cloudy_sunset.jpg/500px-Stonehenge_cloudy_sunset.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stonehenge_cloudy_sunset.jpg"
+    }
+  ],
+  "site": "Stonehenge"
+}

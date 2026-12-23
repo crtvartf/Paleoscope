@@ -1,0 +1,216 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "avebury-0d16aa1d",
+      "kind": "interpretation",
+      "note": "Aaron Watson argues from a phenomenological viewpoint that the Avenue carefully orchestrated passage through the landscape, linking Avebury, the Sanctuary, Silbury Hill and West Kennet Long Barrow.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Avebury",
+      "quote": "the Avenue carefully orchestrated passage through the landscape which influenced how people could move and what they could see, emphasising connections between places and maximising the spectacle of moving between these monuments",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Avebury",
+        "url": "https://en.wikipedia.org/wiki/Avebury"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "avebury-11b4ac1a",
+      "kind": "interpretation",
+      "note": "Excavations at Avebury found a lack of pottery and animal bone, suggesting that the entrance to the henge was prohibited.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A lack of pottery and animal bone from excavations at Avebury suggest that the entrance to the henge was prohibited.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Avebury",
+        "url": "https://en.wikipedia.org/wiki/Avebury"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "circle"
+      ],
+      "id": "avebury-1abe4eb4",
+      "kind": "observation",
+      "note": "The stones vary in height from 3.6 m to 4.2 m, as at the north and south entrances.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Avebury",
+      "quote": "The stones varied in height from 3.6 metres (12 ft) to 4.2 metres (14 ft) , as exemplified at the north and south entrances.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Avebury",
+        "url": "https://en.wikipedia.org/wiki/Avebury"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "avebury-2b5963ac",
+      "kind": "phase",
+      "note": "In the 6th century a grubenhaus, a timber hut with a sunken floor, was built just outside the monument’s west bank, a sign of early medieval settlement.",
+      "old": 1500,
+      "part": "tunnels and passages",
+      "place": "Avebury",
+      "quote": "During the Early Mediaeval period, there were signs of settlement at Avebury, with a grubenhaus , a type of timber hut with a sunken floor, being constructed just outside the monument's west bank in the 6th century.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Avebury",
+        "url": "https://en.wikipedia.org/wiki/Avebury"
+      },
+      "young": 1400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "avebury-3089da83",
+      "kind": "observation",
+      "note": "In 1894 Sir Henry Meux sponsored excavations that put a trench through the bank of the south-east sector, giving the first indication that the earthwork was built in two phases.",
+      "old": 106,
+      "part": "construction sequence and reuse",
+      "place": "Avebury",
+      "quote": "In 1894 Sir Henry Meux sponsored excavations which put a trench through the bank of the south-east sector, which gave the first indication that the earthwork was built in two phases.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Avebury",
+        "url": "https://en.wikipedia.org/wiki/Avebury"
+      },
+      "young": 106
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "avebury-7928e844",
+      "kind": "interpretation",
+      "note": "The two large stones at the southern entrance have an unusually smooth surface, likely from stone axes being polished on them.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The two large stones at the southern entrance had an unusually smooth surface, likely due to having stone axes polished on them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Avebury",
+        "url": "https://en.wikipedia.org/wiki/Avebury"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "avebury-9504222e",
+      "kind": "observation",
+      "note": "Between 3000 and 1000 bc, the sediment load of the river channel slowly increased as increasingly humic silty clays were deposited across the valley floor.",
+      "old": 5000,
+      "part": "tunnels and passages",
+      "place": "Avebury",
+      "quote": "3000–1000 bc, the sediment load within the channel slowly increased with alluvial deposition of increasingly humic silty clays across the valley floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Charles A. I. French, CHRIS CAREY, MICHAEL J. ALLEN, Phillip Toms et al. · 2024",
+        "title": "The Alluvial Geoarchaeology of the Upper River Kennet in the Avebury Landscape: a Monumental Transformation of a Stable Landscape",
+        "url": "https://doi.org/10.1017/ppr.2024.6"
+      },
+      "young": 3000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "avebury-c95c94e2",
+      "kind": "observation",
+      "note": "The West Kennet Avenue, an avenue of paired stones, leads from the southeastern entrance of the henge, and traces of a second, the Beckhampton Avenue, lead out from the western entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The West Kennet Avenue , an avenue of paired stones, leads from the southeastern entrance of the henge; and traces of a second, the Beckhampton Avenue , lead out from the western entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Avebury",
+        "url": "https://en.wikipedia.org/wiki/Avebury"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "avebury-d4b2c927",
+      "kind": "phase",
+      "note": "By the Iron Age the site had been effectively abandoned, with some evidence of activity in the Roman period.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Avebury",
+      "quote": "By the Iron Age , the site had been effectively abandoned, with some evidence of human activity on the site during the Roman period .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Avebury",
+        "url": "https://en.wikipedia.org/wiki/Avebury"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "avebury-d5f91162",
+      "kind": "observation",
+      "note": "A posthole near the monument's southern entrance would once have held a large wooden post.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "As evidence, they highlighted the existence of a posthole near the monument's southern entrance that would have once supported a large wooden post.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Avebury",
+        "url": "https://en.wikipedia.org/wiki/Avebury"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "avebury-de3896fd",
+      "kind": "observation",
+      "note": "In the 18th and 19th centuries villagers were still telling legends of a man crushed by a falling stone.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Avebury",
+      "quote": "The event appears to have left a significant influence on the minds of the local villagers, for records show that in the 18th and 19th centuries there were still legends being told in the community about a man being crushed by a falling stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Avebury",
+        "url": "https://en.wikipedia.org/wiki/Avebury"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Avebury"
+}

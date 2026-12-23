@@ -1,0 +1,63 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "tilmen-hoyuk-6d190f5d",
+      "kind": "observation",
+      "note": "The pottery falls into 15 groups by surface colour and clay temper, eight of them Middle Bronze Age and the other seven Late Bronze Age.",
+      "old": -1,
+      "part": "general",
+      "place": "Tilmen Höyük",
+      "quote": "The pottery is classified in 15 different groups based on surface colour and temper of clay, with eight groups belonging to the Middle Bronze Age and the remaining seven to the Late Bronze Age.",
+      "source": {
+        "class": "curated",
+        "credit": "Aslıhan Yurtsever Beyazit · 2019",
+        "title": "New Assessments of the Middle and Late Bronze Age Pottery Recovered in the First Excavation Period at Tilmen Höyük",
+        "url": "https://dergipark.org.tr/en/pub/adalya/article/681124"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tilmen-hoyuk-b5f0cf99",
+      "kind": "observation",
+      "note": "A joint Turco-Italian team directed by N. Marchetti excavated Tilmen Hoyuk between 2003 and 2008.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Tilmen Höyük",
+      "quote": "the excavations undertaken between 2003 and 2008 by the joint Turco-Italian team directed by N. Marchetti",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Tilmen Höyük",
+        "title": "Tilmen Höyük – The Excavations in the Lower Town | The Shelby White and Leon Levy",
+        "url": "https://whitelevy.fas.harvard.edu/tilmen-h%C3%B6y%C3%BCk-%E2%80%93-excavations-lower-town"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tilmen-hoyuk-e1252588",
+      "kind": "observation",
+      "note": "Two basalt gate lions were found beside the monumental gate on the east side of the city, which was the main entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Two basalt gate lions were found next to the monumental gate on the east side of the city, which was the main entrance gate.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tilmen Höyük",
+        "url": "https://en.wikipedia.org/wiki/Tilmen_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Tilmen Höyük"
+}

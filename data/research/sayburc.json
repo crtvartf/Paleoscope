@@ -1,0 +1,99 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sayburc-7203997d",
+      "kind": "observation",
+      "note": "Sayburç, dated to the middle of the ninth millennium BC, is a multilayered site occupied from the Neolithic through the Roman era and into modern times.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Sayburç",
+      "quote": "Sayburç, which dates to the middle of the ninth millennium B.C., is a multilayered archaeological site that was occupied from the Neolithic period through the Roman era and into modern times.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sayburç",
+        "title": "Türkiye to turn Neolithic Sayburç settlement into open-air museum | Daily Sabah",
+        "url": "https://www.dailysabah.com/life/turkiye-to-turn-neolithic-sayburc-settlement-into-open-air-museum/news/amp"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "sayburc-bbceeb2d",
+      "kind": "observation",
+      "note": "In the site's sixth excavation season, archaeologists uncovered about 70 well-preserved houses and other structures over 2,700 square metres.",
+      "old": -1,
+      "part": "general",
+      "place": "Sayburç",
+      "quote": "During the site's sixth excavation season, archaeologists uncovered about 70 well-preserved houses and other structures in an area covering 2,700 square meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sayburç",
+        "title": "Türkiye to turn Neolithic Sayburç settlement into open-air museum | Daily Sabah",
+        "url": "https://www.dailysabah.com/life/turkiye-to-turn-neolithic-sayburc-settlement-into-open-air-museum/news/amp"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "sayburc-c96001a5",
+      "kind": "observation",
+      "note": "The 2025 Sayburç statue is a carved stone head with incised eyes and a hatched, sewn-shut mouth.",
+      "old": -1,
+      "part": "general",
+      "place": "Sayburç",
+      "quote": "a carved stone head with incised eyes and a hatched, sewn-shut mouth, shown on site",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sayburç",
+        "title": "The Sayburç Statue: a Stitched-Mouth Figure of the Dead | Karahan Tepe Archive",
+        "url": "https://www.karahantepe.net/news/sayburc-human-statue"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sayburc-d7cd37dd",
+      "kind": "observation",
+      "note": "Sayburç was occupied continuously for nearly 300 years, giving archaeologists a detailed record of cultural change.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Sayburç",
+      "quote": "Sayburç stands out for its continuous occupation over nearly 300 years, offering archaeologists a detailed record of cultural change.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Sayburç",
+        "title": "Sayburç Excavations Reveal 12,600-Year-Old Neolithic Settlement with Over 50 Structures | Anatolian Archaeology",
+        "url": "https://www.anatolianarchaeology.net/sayburc-excavations-reveal-12600-year-old-neolithic-settlement-with-over-50-structures"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sayburc-e4d9603e",
+      "kind": "observation",
+      "note": "In 2021 five images were found on a stone bench in a communal room at Sayburç, in the Taş Tepeler region of southeastern Turkey.",
+      "old": -1,
+      "part": "general",
+      "place": "",
+      "quote": "In 2021 five enigmatic images were found on a stone bench in a communal room at Sayburç in the Taş Tepeler region of southeastern Turkey.",
+      "source": {
+        "class": "curated",
+        "credit": "Joel Sanet · 2026",
+        "title": "On a Bench at Sayburç: A Rational Interpretation of the Meaning of the Images",
+        "url": "https://doi.org/10.5281/zenodo.22149050"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Sayburç"
+}

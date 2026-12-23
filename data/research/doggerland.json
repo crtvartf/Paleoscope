@@ -1,0 +1,1224 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "doggerland-00cb07e9",
+      "kind": "observation",
+      "note": "A 3D seismic survey identified an extensive river system, named the Shotton River, draining the southeastern Dogger Bank area into the Outer Silver Pit lake.",
+      "old": -1,
+      "part": "Shotton River",
+      "place": "Dogger Bank",
+      "quote": "One extensive river system found by a 3D seismic survey undertaken by the Birmingham \"North Sea Palaeolandscapes Project\" drained the southeastern part of the Dogger Bank hill area into the east end of the Outer Silver Pit lake.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-08106aed",
+      "kind": "interpretation",
+      "note": "Numerical modelling suggests Doggerland was less severely affected by the tsunami than earlier studies implied.",
+      "old": -1,
+      "part": "tsunami inundation model",
+      "place": "Doggerland",
+      "quote": "Despite these uncertainties, these results suggest Doggerland was not as severely affected as previous studies implied.",
+      "source": {
+        "class": "curated",
+        "credit": "Jon Hill, Alexandros Avdis, Simon L. Mouradian, Gareth S. Collins et al. · 2017",
+        "title": "Was Doggerland catastrophically flooded by the Mesolithic Storegga tsunami?",
+        "url": "https://doi.org/10.48550/arxiv.1707.05593"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-1366ce9b",
+      "kind": "observation",
+      "note": "Dogger Bank formed from glaciolacustrine sediments between about 31,600 and 23,100 years ago, then was shaped into a thrust moraine by glacial-tectonic action from the adjacent proglacial lake.",
+      "old": 31600,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Doggerland",
+      "quote": "During this period, from around 31,600 to 23,100 years ago, Dogger Bank was formed from glaciolacustrine sediments and subsequently shaped into a thrust moraine as a result of glacial-tectonic action from the adjacent proglacial lake .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": 23100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "doggerland-15ef868b",
+      "kind": "observation",
+      "note": "A Neanderthal skull fragment over 40,000 years old was recovered from dredged material at the Middeldiep about 16 km off Zeeland and exhibited in Leiden in 2009.",
+      "old": -1,
+      "part": "skull fragment",
+      "place": "Middeldiep",
+      "quote": "A skull fragment of a Neanderthal , dated at over 40,000 years old, was recovered from material dredged from the Middeldiep, some 16 km (10 mi) off the coast of Zeeland , and exhibited in Leiden in 2009.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-16d0ad4c",
+      "kind": "phase",
+      "note": "The Colinda antler point is dated to between 10,000 and 4,000 BCE, when the area was tundra.",
+      "old": 12000,
+      "part": "Colinda antler point",
+      "place": "Ower Bank",
+      "quote": "which dated from between 10,000 and 4,000 BCE when the area was tundra",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": 6000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-256936e4",
+      "kind": "interpretation",
+      "note": "Kim Cohen and Marc Hijma date the final destruction of the Weald-Artois Anticline to the Saalian Glaciation, which peaked around 160,000 years ago and ended with a second meltwater lake around 130,000 years ago.",
+      "old": 160000,
+      "part": "host rock and sediment",
+      "place": "Doggerland",
+      "quote": "Kim Cohen and Marc Hijma date the final destruction of the Weald–Artois Anticline to the severe Saalian Glaciation , which reached its peak around 160,000 years ago, and ended with a second meltwater lake around 130,000 years ago.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": 130000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-2874cbb2",
+      "kind": "interpretation",
+      "note": "The name Doggerland was coined in 1998 by archaeologist Bryony Coles for the prehistoric landscapes now submerged beneath the North Sea.",
+      "old": -1,
+      "part": "Naming by Bryony Coles",
+      "place": "Doggerland",
+      "quote": "Coined in 1998 by archaeologist Bryony Coles, ‘Doggerland’ has become a widely recognised name for the prehistoric landscapes, now submerged beneath the North Sea.",
+      "source": {
+        "class": "curated",
+        "credit": "Hans Peeters · 2024",
+        "title": "De ontdekking van Doggerland: de wetenschappelijke waarde van strandvondsten",
+        "url": "https://doi.org/10.21827/pa.33.1-8"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-2be5526d",
+      "kind": "observation",
+      "note": "Secure sedaDNA signals are found in silty and fine sand deposits where 95 to 98% originates from local deposition, but coarse sands and gravels are insecure with 60 to 70% of the sedaDNA associated with mixed ecosystem signals from reworked and influxed sediments.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Doggerland",
+      "quote": "Secure sedaDNA signals are found in silty and fine sand deposits where 95 to 98% originates from local deposition, but coarse sands and gravels are insecure with 60 to 70% of the sedaDNA associated with mixed ecosystem signals from reworked and influxed sediments.",
+      "source": {
+        "class": "curated",
+        "credit": "Robin G. Allaby, Rosie Ware, Becky Cribdon, Teri Hansford et al. · 2026",
+        "title": "Early colonization before inundation consistent with northern glacial refugia in Southern Doggerland revealed by sedimentary ancient DNA",
+        "url": "https://doi.org/10.1073/pnas.2508402123"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-328066e0",
+      "kind": "observation",
+      "note": "Doggerland is described as a large area of land in Northern Europe now submerged beneath the southern North Sea.",
+      "old": -1,
+      "part": "",
+      "place": "Doggerland",
+      "quote": "Doggerland was a large area of land in Northern Europe , now submerged beneath the southern North Sea .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-32ae620b",
+      "kind": "observation",
+      "note": "The Storegga submarine landslide off Norway is dated to about 8150 years ago.",
+      "old": -1,
+      "part": "Storegga slide event",
+      "place": "Doggerland",
+      "quote": "The tsunami was generated by the Storegga submarine landslide off the Norwegian coast which failed around 8150 years ago.",
+      "source": {
+        "class": "curated",
+        "credit": "Jon Hill, Alexandros Avdis, Simon L. Mouradian, Gareth S. Collins et al. · 2017",
+        "title": "Was Doggerland catastrophically flooded by the Mesolithic Storegga tsunami?",
+        "url": "https://doi.org/10.48550/arxiv.1707.05593"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-3326fa69",
+      "kind": "interpretation",
+      "note": "The authors read the vegetation record as colonization from northern glacial refugia favouring a Mesolithic habitat.",
+      "old": -1,
+      "part": "northern refugia colonization",
+      "place": "Doggerland",
+      "quote": "These observations are consistent with colonization from nearby northern glacial refugia, suggesting a favorable environment in which the cultural Mesolithic could develop.",
+      "source": {
+        "class": "curated",
+        "credit": "Robin G. Allaby, Rosie Ware, Becky Cribdon, Teri Hansford et al. · 2026",
+        "title": "Early colonization before inundation consistent with northern glacial refugia in Southern Doggerland revealed by sedimentary ancient DNA",
+        "url": "https://doi.org/10.1073/pnas.2508402123"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-349dc130",
+      "kind": "interpretation",
+      "note": "Abandonment of Doggerland is attributed primarily to rapid sea-level rise before the tsunami rather than to the tsunami itself.",
+      "old": -1,
+      "part": "abandonment cause",
+      "place": "Doggerland",
+      "quote": "It is suggested therefore that the abandonment of Doggerland was primarily caused by rapid sea level rise prior to the tsunami event.",
+      "source": {
+        "class": "curated",
+        "credit": "Jon Hill, Alexandros Avdis, Simon L. Mouradian, Gareth S. Collins et al. · 2017",
+        "title": "Was Doggerland catastrophically flooded by the Mesolithic Storegga tsunami?",
+        "url": "https://doi.org/10.48550/arxiv.1707.05593"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "point",
+        "submerged"
+      ],
+      "id": "doggerland-3b35e6e8",
+      "kind": "observation",
+      "note": "Bone and antler barbed points, now nearing 1000 finds, come mostly from redeposited sediments of the offshore coastal zone.",
+      "old": -1,
+      "part": "barbed points",
+      "place": "",
+      "quote": "Bone and antler barbed points form one of the most common categories of finds from the submerged prehistoric landscape of the North sea, also known as 'Doggerland'.They are usually found in redeposited sediments from the off-shore coastal zone.",
+      "source": {
+        "class": "curated",
+        "credit": "Luc W. S. W. Amkreutz, Merel Spithoven · 2020",
+        "title": "Hunting beneath the waves. Bone and antler points from North Sea Doggerland off the Dutch coast",
+        "url": "https://doi.org/10.23797/9783529018619-16"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-3d64eae4",
+      "kind": "interpretation",
+      "note": "The land between Britain and the continent is treated as a habitable drowned landscape, not merely a landbridge.",
+      "old": -1,
+      "part": "Doggerland landmass",
+      "place": "Doggerland",
+      "quote": "It was, however, a landscape as habitable as neighbouring regions, and here called Doggerland to emphasise its availability for settlement by prehistoric peoples.",
+      "source": {
+        "class": "curated",
+        "credit": "Bryony Coles · 1998",
+        "title": "Doggerland: a Speculative Survey",
+        "url": "https://doi.org/10.1017/s0079497x00002176"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-41a82b23",
+      "kind": "observation",
+      "note": "Dogger Bank is described as formed from glaciolacustrine sediments and shaped into a thrust moraine by glacial-tectonic action from the adjacent proglacial lake.",
+      "old": -1,
+      "part": "glaciolacustrine sediments",
+      "place": "Dogger Bank",
+      "quote": "Dogger Bank was formed from glaciolacustrine sediments and subsequently shaped into a thrust moraine as a result of glacial-tectonic action from the adjacent proglacial lake",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "doggerland-50d2f425",
+      "kind": "observation",
+      "note": "In 1931 the trawler Colinda brought up a lump of peat near the Ower Bank containing a barbed antler point 220 mm long, possibly a harpoon or fish spear.",
+      "old": -1,
+      "part": "barbed antler point",
+      "place": "Ower Bank",
+      "quote": "In 1931, the trawler Colinda hauled up a lump of peat whilst fishing near the Ower Bank, 40 km (25 mi) east of Norfolk . The peat was found to contain a barbed antler point, possibly used as a harpoon or fish spear, 220 mm (8.5 in) long",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "doggerland-5dd2ba48",
+      "kind": "observation",
+      "note": "Three hundred forty-one Groningen radiocarbon dates on organic sediment and mammal bone are compiled as a biomass proxy.",
+      "old": -1,
+      "part": "Groningen radiocarbon dataset",
+      "place": "Doggerland",
+      "quote": "Three hundred forty‐one radiocarbon dates from the Groningen radiocarbon database are compiled in this study.",
+      "source": {
+        "class": "curated",
+        "credit": "Bas Van Geel, Johannes van der Plicht, C. Kasse, Dick Mol · 2023",
+        "title": "Radiocarbon dates from the Netherlands and Doggerland as a proxy for vegetation and faunal biomass between 55 and 5 ka cal bp",
+        "url": "https://doi.org/10.1002/jqs.3582"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-603c9109",
+      "kind": "observation",
+      "note": "Artefacts dredged 13 km offshore were spread on a Dutch beach in 2012 as a coastal protection measure and found by beachcombers.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "Ancient artefacts have been found by beachcombers in material dredged from the sea bottom 13 km (8.1 mi) offshore and spread on a Dutch beach in 2012 , as a coastal protection measure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-60ed6fae",
+      "kind": "observation",
+      "note": "About 450,000 years ago, during the Anglian stage (Marine Isotope Stage 12), an ice sheet filled much of the North Sea, with a large proglacial lake in the southern part fed by the Rhine, the Scheldt and the Thames.",
+      "old": 450000,
+      "part": "host rock and sediment",
+      "place": "Doggerland",
+      "quote": "During the Anglian stage ( Marine Isotope Stage 12 ), about 450,000 years ago, an ice sheet filled much of the North Sea , with a large proglacial lake in the southern part fed by the Rhine , the Scheldt and the Thames .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": 450000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "doggerland-6332b5ac",
+      "kind": "interpretation",
+      "note": "Legacy geophysical, geotechnical and geological data are being synthesised into a palaeolandscape model that reconstructs major palaeoriver systems, most prominently the Elbe Palaeo Valley and its tributaries, which structured the Doggerland landscape.",
+      "old": -1,
+      "part": "Elbe Palaeo Valley and tributaries",
+      "place": "Doggerland",
+      "quote": "The growing data foundation enables the reconstruction of major palaeoriver systems, most prominently the Elbe Palaeo Valley and its tributaries, which structured the Doggerland landscape.",
+      "source": {
+        "class": "curated",
+        "credit": "Stine Detjens, Katrine Juul Andresen · 2026",
+        "title": "Mapping the Drowned North – Legacy Data Perspectives on the Eastern Sector of Doggerland",
+        "url": "https://doi.org/10.13140/rg.2.2.23022.57924"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "doggerland-6a888d9e",
+      "kind": "interpretation",
+      "note": "The Resurfacing Doggerland results are expected to provide new insights into the relationship between climate-induced sea-level rise and socio-cultural processes.",
+      "old": -1,
+      "part": "Sea-level rise and socio-cultural processes",
+      "place": "Doggerland",
+      "quote": "The results will provide new insights into the relationship between climate-induced sea-level rise and socio-cultural processes.",
+      "source": {
+        "class": "curated",
+        "credit": "Hans Peeters · 2024",
+        "title": "De ontdekking van Doggerland: de wetenschappelijke waarde van strandvondsten",
+        "url": "https://doi.org/10.21827/pa.33.1-8"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-7969c5f2",
+      "kind": "interpretation",
+      "note": "Five subareas are rated for geo-archaeological potential by preservation, burial depth and setting relative to drainage and palaeocoastlines.",
+      "old": -1,
+      "part": "geo-archaeological potential subareas",
+      "place": "Dogger Bank",
+      "quote": "We find that five subareas show geo-archaeological potential in terms of (1) the preservation degree of terrestrial strata based on erosion estimates, (2) the accessibility of terrestrial strata based on burial depths",
+      "source": {
+        "class": "curated",
+        "credit": "Katrine Juul Andresen, Daniel A. Hepp, Hanno Keil, Volkhard Spiess · 2022",
+        "title": "Seismic morphologies of submerged late glacial to Early Holocene landscapes at the eastern Dogger Bank, central North Sea Basin – implications for geo-archaeological potential",
+        "url": "https://doi.org/10.1144/sp525-2021-155"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-797e2a9f",
+      "kind": "interpretation",
+      "note": "Present seabed relief is argued to be an unreliable guide to the former land surface and to the timing and character of submergence.",
+      "old": -1,
+      "part": "North Sea bed relief",
+      "place": "Doggerland",
+      "quote": "the present-day relief of the North Sea bed does not provide a sound guide to the relief of the former landscape, nor to the chronology and character of its submergence",
+      "source": {
+        "class": "curated",
+        "credit": "Bryony Coles · 1998",
+        "title": "Doggerland: a Speculative Survey",
+        "url": "https://doi.org/10.1017/s0079497x00002176"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "doggerland-79b0cd8b",
+      "kind": "interpretation",
+      "note": "Cold and vegetation scarcity are argued to have limited landscape carrying capacity and herbivore density during the Weichselian.",
+      "old": -1,
+      "part": "carrying capacity limiting factors",
+      "place": "Doggerland",
+      "quote": "cold climate, in particular during the younger part of the Weichselian Middle Pleniglacial and during the Late Pleniglacial, and related scarcity or even absence of vegetation, were limiting factors for the carrying capacity of the landscape",
+      "source": {
+        "class": "curated",
+        "credit": "Bas Van Geel, Johannes van der Plicht, C. Kasse, Dick Mol · 2023",
+        "title": "Radiocarbon dates from the Netherlands and Doggerland as a proxy for vegetation and faunal biomass between 55 and 5 ka cal bp",
+        "url": "https://doi.org/10.1002/jqs.3582"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-79e29b5f",
+      "kind": "observation",
+      "note": "Since 2015 the Bradford Europe's Lost Frontiers project has cored marine palaeochannels, yielding sedimentary DNA and environmental data for computational modelling.",
+      "old": -1,
+      "part": "marine palaeochannels",
+      "place": "",
+      "quote": "Since 2015, the University of Bradford 's Europe's Lost Frontiers project has continued mapping the prehistoric landscapes of Doggerland and has used this data to direct a programme of extensive coring of marine palaeochannels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-833e7e63",
+      "kind": "interpretation",
+      "note": "Some scientists argue that Britain's final break from the continent did not occur until a second ice-dammed lake overflowed during MIS 8 or MIS 6, around 340,000 or 240,000 years ago.",
+      "old": 340000,
+      "part": "host rock and sediment",
+      "place": "Doggerland",
+      "quote": "This probably created the potential for Great Britain to become isolated from the continent during periods of high sea level, although some scientists argue that the final break did not occur until a second ice-dammed lake overflowed during the MIS 8 or MIS 6 glaciations, around 340,000 or 240,000",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": 240000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-947922a7",
+      "kind": "interpretation",
+      "note": "One view holds that the Storegga tsunami devastated Doggerland, and that the later burst of Lake Agassiz in North America released so much fresh water that sea level rose over about two years, flooding much of Doggerland and making Great Britain an island.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Doggerland",
+      "quote": "Another view speculates that the Storegga tsunami devastated Doggerland, but then ebbed back into the sea, and that later Lake Agassiz (in North America) burst, releasing so much fresh water that sea levels rose over about two years to flood much of Doggerland and make Great Britain an island.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-954be1f2",
+      "kind": "interpretation",
+      "note": "The North Sea covers an extensive submerged prehistoric landscape, Doggerland, whose development and subsequent flooding are central to understanding the Late Pleistocene and Early Holocene geological and archaeological record of Northern Europe.",
+      "old": -1,
+      "part": "Submerged prehistoric landscape",
+      "place": "Doggerland",
+      "quote": "The North Sea covers an extensive submerged prehistoric landscape, Doggerland, whose development and subsequent flooding are central to understanding the Late Pleistocene and Early Holocene geological and archaeological record of Northern Europe.",
+      "source": {
+        "class": "curated",
+        "credit": "Stine Detjens, Katrine Juul Andresen · 2026",
+        "title": "Mapping the Drowned North – Legacy Data Perspectives on the Eastern Sector of Doggerland",
+        "url": "https://doi.org/10.13140/rg.2.2.23022.57924"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-9b806404",
+      "kind": "interpretation",
+      "note": "The article concludes that the Anthropocene Ocean transforms masculine endurance into a sustained condition of shipwreck.",
+      "old": -1,
+      "part": "Shipwreck condition",
+      "place": "Doggerland",
+      "quote": "The article concludes that the Anthropocene Ocean transforms masculine endurance into a sustained condition of shipwreck.",
+      "source": {
+        "class": "curated",
+        "credit": "Selçuk ŞENTÜRK, Nurgül Gürsoy · 2026",
+        "title": "Masculinity at Sea: Environmental Exposure and Vulnerability in Doggerland",
+        "url": "https://doi.org/10.4312/an.59.1-2.51-65"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-9ba82ae6",
+      "kind": "interpretation",
+      "note": "The eastern Dogger Bank sequence is compared with the western bank, with more evidence for an extended flooding period near the Elbe Paleo Valley.",
+      "old": -1,
+      "part": "extended flooding evidence",
+      "place": "Dogger Bank",
+      "quote": "we find more evidence for an extended flooding period because of the vicinity to the major drainage system and the Elbe Paleo Valley",
+      "source": {
+        "class": "curated",
+        "credit": "Katrine Juul Andresen, Daniel A. Hepp, Hanno Keil, Volkhard Spiess · 2022",
+        "title": "Seismic morphologies of submerged late glacial to Early Holocene landscapes at the eastern Dogger Bank, central North Sea Basin – implications for geo-archaeological potential",
+        "url": "https://doi.org/10.1144/sp525-2021-155"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-9c523cf7",
+      "kind": "phase",
+      "note": "Britain was cut off from the European mainland by around 6500 BCE, while Dogger Bank remained an island until at least 5000 BCE.",
+      "old": 8500,
+      "part": "separation of Britain",
+      "place": "Doggerland",
+      "quote": "Doggerland eventually became submerged, cutting off what was previously the British peninsula from the European mainland by around 6500 BCE. The Dogger Bank, an upland area of Doggerland, remained an island until at least 5000 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": 7000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-9ce03364",
+      "kind": "observation",
+      "note": "Secure sediments reveal the presence of several temperate tree genera such as Quercus, Ulmus, and Corylus over 16,000 y ago in the Late Pleniglacial, and thermal indicator genus Tilia several thousand years earlier than has been recorded for surrounding European areas.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Doggerland",
+      "quote": "Secure sediments reveal the presence of several temperate tree genera such as Quercus, Ulmus, and Corylus over 16,000 y ago in the Late Pleniglacial, and thermal indicator genus Tilia several thousand years earlier than has been recorded for surrounding European areas.",
+      "source": {
+        "class": "curated",
+        "credit": "Robin G. Allaby, Rosie Ware, Becky Cribdon, Teri Hansford et al. · 2026",
+        "title": "Early colonization before inundation consistent with northern glacial refugia in Southern Doggerland revealed by sedimentary ancient DNA",
+        "url": "https://doi.org/10.1073/pnas.2508402123"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "doggerland-9e363117",
+      "kind": "interpretation",
+      "note": "For more than 100 years scholars have suspected that remains of these landscapes and their inhabitants survived, but direct evidence such as bone and stone tools has long been relatively sparse.",
+      "old": -1,
+      "part": "Sparse direct evidence",
+      "place": "Doggerland",
+      "quote": "For more than 100 years, scholars have suspected remains of these landscapes and their inhabitants to have survived, but direct evidence such as bone and stone tools has long been relatively sparse.",
+      "source": {
+        "class": "curated",
+        "credit": "Hans Peeters · 2024",
+        "title": "De ontdekking van Doggerland: de wetenschappelijke waarde van strandvondsten",
+        "url": "https://doi.org/10.21827/pa.33.1-8"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-a48d4797",
+      "kind": "interpretation",
+      "note": "Ben Smith's 2019 novel Doggerland represents the North Sea as a dystopian maritime zone marked by ecological exhaustion and existential erosion.",
+      "old": -1,
+      "part": "Literary representation",
+      "place": "Doggerland",
+      "quote": "Ben Smith’s Doggerland (2019) represents the North Sea as a dystopian maritime zone marked by ecological exhaustion and existential erosion.",
+      "source": {
+        "class": "curated",
+        "credit": "Selçuk ŞENTÜRK, Nurgül Gürsoy · 2026",
+        "title": "Masculinity at Sea: Environmental Exposure and Vulnerability in Doggerland",
+        "url": "https://doi.org/10.4312/an.59.1-2.51-65"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "doggerland-a9a76b21",
+      "kind": "interpretation",
+      "note": "As part of the NWO-funded project Resurfacing Doggerland, thousands of finds collected on Dutch beaches and retrieved from fishing nets are now being studied in detail.",
+      "old": -1,
+      "part": "Beach and net finds",
+      "place": "Doggerland",
+      "quote": "As part of the NWO-funded project ‘Resurfacing Doggerland’, thousands of finds, collected on Dutch beaches and retrieved from fishing nets, are now being studied in detail.",
+      "source": {
+        "class": "curated",
+        "credit": "Hans Peeters · 2024",
+        "title": "De ontdekking van Doggerland: de wetenschappelijke waarde van strandvondsten",
+        "url": "https://doi.org/10.21827/pa.33.1-8"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-ac533f4d",
+      "kind": "observation",
+      "note": "A separate group of smaller points up to 88.5 mm long is distinguished within the western and northern European find spectrum.",
+      "old": -1,
+      "part": "smaller points",
+      "place": "",
+      "quote": "The smaller points, of a length of up to 88.5 mm, appear to form a separate group of points in the find spectrum of Western and Northern Europe.",
+      "source": {
+        "class": "curated",
+        "credit": "Luc W. S. W. Amkreutz, Merel Spithoven · 2020",
+        "title": "Hunting beneath the waves. Bone and antler points from North Sea Doggerland off the Dutch coast",
+        "url": "https://doi.org/10.23797/9783529018619-16"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "doggerland-af4fea94",
+      "kind": "phase",
+      "note": "A fossil gap of about 13,000 years is reported between roughly 28 and 15 ka cal BP.",
+      "old": 30000,
+      "part": "Late Pleniglacial fossil gap",
+      "place": "Doggerland",
+      "quote": "A ‘fossil gap’ during the Late Pleniglacial lasted ca. 13 000 years from ca. 28 to 15 ka cal bp.",
+      "source": {
+        "class": "curated",
+        "credit": "Bas Van Geel, Johannes van der Plicht, C. Kasse, Dick Mol · 2023",
+        "title": "Radiocarbon dates from the Netherlands and Doggerland as a proxy for vegetation and faunal biomass between 55 and 5 ka cal bp",
+        "url": "https://doi.org/10.1002/jqs.3582"
+      },
+      "young": 17000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "doggerland-b6562d4b",
+      "kind": "observation",
+      "note": "In 2019 a hammerstone flint was found on the seabed 40 km off Cromer, Norfolk, at a depth of 32 m, possibly indicating prehistoric settlement.",
+      "old": -1,
+      "part": "hammerstone flint",
+      "place": "",
+      "quote": "a team of scientists from the University of Bradford and Ghent University found a hammerstone flint on the seabed 40 km (25 mi) off the coast of Cromer , Norfolk, from a depth of 32 m (105 ft) , which could point to the existence of prehistoric settlements",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-bac25552",
+      "kind": "interpretation",
+      "note": "Erosion of the buried landscape is greatest to the south, attributed to combined terrestrial-fluvial and marine erosion.",
+      "old": -1,
+      "part": "southern erosion levels",
+      "place": "Dogger Bank",
+      "quote": "We detect various erosion levels of the terrestrial–fluvial landscape that are greatest towards the south where sediment has been removed, probably owing to combined terrestrial–fluvial and marine erosion.",
+      "source": {
+        "class": "curated",
+        "credit": "Katrine Juul Andresen, Daniel A. Hepp, Hanno Keil, Volkhard Spiess · 2022",
+        "title": "Seismic morphologies of submerged late glacial to Early Holocene landscapes at the eastern Dogger Bank, central North Sea Basin – implications for geo-archaeological potential",
+        "url": "https://doi.org/10.1144/sp525-2021-155"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-bd1b0b6e",
+      "kind": "interpretation",
+      "note": "The rivers acted as connective corridors and natural boundaries shaping human and animal mobility, while their associated wetlands represent zones of high archaeological and palaeoenvironmental preservation potential.",
+      "old": -1,
+      "part": "Associated wetlands",
+      "place": "Doggerland",
+      "quote": "These rivers acted both as connective corridors and natural boundaries, shaping human and animal mobility across a constantly changing environment, while their associated wetlands represent zones of high archaeological and palaeoenvironmental preservation potential.",
+      "source": {
+        "class": "curated",
+        "credit": "Stine Detjens, Katrine Juul Andresen · 2026",
+        "title": "Mapping the Drowned North – Legacy Data Perspectives on the Eastern Sector of Doggerland",
+        "url": "https://doi.org/10.13140/rg.2.2.23022.57924"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-bdd14323",
+      "kind": "observation",
+      "note": "Sedimentary ancient DNA was sampled from 252 sediments in 41 cores along the Southern River system and its headwaters.",
+      "old": -1,
+      "part": "Southern River sediment cores",
+      "place": "Doggerland",
+      "quote": "using sedimentary ancient DNA (sedaDNA) from 252 sediment samples from 41 cores spanning the length of the river system and headwater area",
+      "source": {
+        "class": "curated",
+        "credit": "Robin G. Allaby, Rosie Ware, Becky Cribdon, Teri Hansford et al. · 2026",
+        "title": "Early colonization before inundation consistent with northern glacial refugia in Southern Doggerland revealed by sedimentary ancient DNA",
+        "url": "https://doi.org/10.1073/pnas.2508402123"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-c2009879",
+      "kind": "observation",
+      "note": "Named features from the seismic mapping include The Spines, a dune system above the Shotton River, and the Outer Silver Pit basin between two sandbanks.",
+      "old": -1,
+      "part": "The Spines",
+      "place": "Doggerland",
+      "quote": "Names have been given to some of its features: \"The Spines\" to a system of dunes above the broad \"Shotton River\", the upland area of the \"Dogger Bank\", a basin between two huge sandbanks called \"The Outer Silver Pit\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "doggerland-c9b01e50",
+      "kind": "interpretation",
+      "note": "In the novel two characters, the Old Man and the Boy, maintain a wind farm installation long after its technological and economic purpose has expired.",
+      "old": -1,
+      "part": "Wind farm installation",
+      "place": "Doggerland",
+      "quote": "The narrative follows two characters, the Old Man and the Boy, who are assigned to maintain a wind farm installation long after its technological and economic purpose has expired.",
+      "source": {
+        "class": "curated",
+        "credit": "Selçuk ŞENTÜRK, Nurgül Gürsoy · 2026",
+        "title": "Masculinity at Sea: Environmental Exposure and Vulnerability in Doggerland",
+        "url": "https://doi.org/10.4312/an.59.1-2.51-65"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-d2352a7e",
+      "kind": "observation",
+      "note": "Storegga tsunami sediments imply run-up heights of up to 20 m in the Shetland Isles and several metres on mainland Scotland.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Doggerland",
+      "quote": "From these sediments, run-up heights of up to 20 metres have been estimated in the Shetland Isles and several metres on mainland Scotland.",
+      "source": {
+        "class": "curated",
+        "credit": "Jon Hill, Alexandros Avdis, Simon L. Mouradian, Gareth S. Collins et al. · 2017",
+        "title": "Was Doggerland catastrophically flooded by the Mesolithic Storegga tsunami?",
+        "url": "https://doi.org/10.48550/arxiv.1707.05593"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-d25caaa8",
+      "kind": "observation",
+      "note": "In about 10,000 BCE the north-facing coast of Doggerland had lagoons, saltmarshes, mudflats and beaches, with inland streams, rivers, marshes and lakes.",
+      "old": 12000,
+      "part": "host rock and sediment",
+      "place": "Doggerland",
+      "quote": "In about 10,000 BCE the north-facing coastal area of Doggerland had a coastline of lagoons , saltmarshes , mudflats and beaches as well as inland streams, rivers, marshes and lakes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": 12000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-d372519e",
+      "kind": "observation",
+      "note": "A 2014 study suggested only low-lying islands remained at the time of the Storegga Slide and supported abandonment around the tsunami.",
+      "old": -1,
+      "part": "",
+      "place": "Doggerland",
+      "quote": "A study published in 2014 suggested that the only remaining parts of Doggerland at the time of the Storegga Slide were low-lying islands, but supported the view that the area had been abandoned at about the same time as the tsunamis.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "doggerland-d5631d46",
+      "kind": "observation",
+      "note": "A flint flake partly covered in birch bark tar was dredged off the Netherlands in 2019, cited as insight into Neanderthal technology and cognition.",
+      "old": -1,
+      "part": "flint flake with birch bark tar",
+      "place": "",
+      "quote": "In 2019, a flint flake partially covered in birch bark tar dredged up off the coast of the Netherlands provided valuable insight into Neanderthal technology and cognitive evolution.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "doggerland-d6d60fea",
+      "kind": "observation",
+      "note": "Kitchen middens and fishing-related tools from later groups such as the Ertebølle culture are cited as evidence of the transition.",
+      "old": -1,
+      "part": "kitchen middens",
+      "place": "Doggerland",
+      "quote": "This transition is evidenced by the findings of kitchen middens and fishing related tools from latter groups like the Ertebølle culture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-def3dc6a",
+      "kind": "interpretation",
+      "note": "Temperate tree genera including oak, elm and hazel are reported from secure sediments dated over 16,000 years ago.",
+      "old": -1,
+      "part": "Late Pleniglacial woodland taxa",
+      "place": "Doggerland",
+      "quote": "Secure sediments reveal the presence of several temperate tree genera such as Quercus, Ulmus, and Corylus over 16,000 y ago in the Late Pleniglacial",
+      "source": {
+        "class": "curated",
+        "credit": "Robin G. Allaby, Rosie Ware, Becky Cribdon, Teri Hansford et al. · 2026",
+        "title": "Early colonization before inundation consistent with northern glacial refugia in Southern Doggerland revealed by sedimentary ancient DNA",
+        "url": "https://doi.org/10.1073/pnas.2508402123"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-e79f4095",
+      "kind": "observation",
+      "note": "Differences in distribution of broken shells between low-lying and high-lying parts are cited as suggesting land survived after the Storegga tsunami.",
+      "old": -1,
+      "part": "broken shells",
+      "place": "Doggerland",
+      "quote": "The difference in the distribution of broken shells between lower-lying and high-lying parts of the area also suggests the survival of land after the Storegga tsunami.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-e9ed2865",
+      "kind": "interpretation",
+      "note": "The survey assembles geological-survey evidence into speculative maps of topography, rivers, coastline, vegetation, fauna and occupation.",
+      "old": -1,
+      "part": "reconstruction maps",
+      "place": "Doggerland",
+      "quote": "A series of maps accompanies the text to provide a speculative reconstruction of the topography, river systems, coastline, vegetation, fauna, and human occupation of Doggerland",
+      "source": {
+        "class": "curated",
+        "credit": "Bryony Coles · 1998",
+        "title": "Doggerland: a Speculative Survey",
+        "url": "https://doi.org/10.1017/s0079497x00002176"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-eb6583e2",
+      "kind": "phase",
+      "note": "The Maglemosian culture is dated to between 9,000 and 6,000 BCE, preceding the Kongemose culture of 6,000 to 5,200 BCE.",
+      "old": 11000,
+      "part": "Maglemosian culture",
+      "place": "Doggerland",
+      "quote": "the northern Maglemosian culture first appearing between 9,000 and 6,000 BCE",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": 8000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "doggerland-ebe4a9bd",
+      "kind": "interpretation",
+      "note": "Much more is now known about the preservation of prehistoric landforms as well as the material remains of animals, humans and artefacts.",
+      "old": -1,
+      "part": "Preservation of landforms and remains",
+      "place": "Doggerland",
+      "quote": "Today, much more is known about the preservation of prehistoric landforms, as well as the material remains of animals, humans and artefacts.",
+      "source": {
+        "class": "curated",
+        "credit": "Hans Peeters · 2024",
+        "title": "De ontdekking van Doggerland: de wetenschappelijke waarde van strandvondsten",
+        "url": "https://doi.org/10.21827/pa.33.1-8"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-ee03a76d",
+      "kind": "observation",
+      "note": "Seismic facies of a buried terrestrial-fluvial landscape lie 0 to 22 metres below the seafloor near eastern Dogger Bank.",
+      "old": -1,
+      "part": "buried terrestrial-fluvial strata",
+      "place": "Dogger Bank",
+      "quote": "two facies can be associated with a terrestrial–fluvial landscape buried 0–22 m below the seafloor",
+      "source": {
+        "class": "curated",
+        "credit": "Katrine Juul Andresen, Daniel A. Hepp, Hanno Keil, Volkhard Spiess · 2022",
+        "title": "Seismic morphologies of submerged late glacial to Early Holocene landscapes at the eastern Dogger Bank, central North Sea Basin – implications for geo-archaeological potential",
+        "url": "https://doi.org/10.1144/sp525-2021-155"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-f219d18f",
+      "kind": "observation",
+      "note": "The catastrophic overflow of the lake carved a channel through the Weald-Artois Anticline, forming the Channel River, which carried the combined waters of the Rhine, the Scheldt and the Thames to the Atlantic.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Doggerland",
+      "quote": "The catastrophic overflow of this lake carved a channel through the anticline, leading to the formation of the Channel River , which carried the combined waters of the Rhine, the Scheldt, and the Thames to the Atlantic.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-f2212271",
+      "kind": "observation",
+      "note": "Secure signals come from silty and fine sand deposits, whereas coarse sands and gravels are classed as insecure.",
+      "old": -1,
+      "part": "fine-grained versus coarse deposits",
+      "place": "Doggerland",
+      "quote": "Secure sedaDNA signals are found in silty and fine sand deposits where 95 to 98% originates from local deposition, but coarse sands and gravels are insecure",
+      "source": {
+        "class": "curated",
+        "credit": "Robin G. Allaby, Rosie Ware, Becky Cribdon, Teri Hansford et al. · 2026",
+        "title": "Early colonization before inundation consistent with northern glacial refugia in Southern Doggerland revealed by sedimentary ancient DNA",
+        "url": "https://doi.org/10.1073/pnas.2508402123"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-f330f30e",
+      "kind": "observation",
+      "note": "The impact of the Storegga tsunami around 8,200 years ago on Doggerland is described as controversial.",
+      "old": -1,
+      "part": "Storegga tsunami",
+      "place": "Doggerland",
+      "quote": "The impact of the tsunami generated by the Storegga underwater landslide c. 8,200 years ago on Doggerland is controversial.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-f5a6f4c1",
+      "kind": "observation",
+      "note": "The authors present the first evidence of the Storegga tsunami from the southern North Sea and question notions of a catastrophically destructive event.",
+      "old": -1,
+      "part": "Storegga tsunami",
+      "place": "",
+      "quote": "Here, the authors present the first evidence of the tsunami from the southern North Sea, and suggest that traditional notions of a catastrophically destructive event may need rethinking.",
+      "source": {
+        "class": "curated",
+        "credit": "James Walker, Vincent L. Gaffney, Simon Fitch, Merle Muru et al. · 2020",
+        "title": "A great wave: the Storegga tsunami and the end of Doggerland?",
+        "url": "https://doi.org/10.15184/aqy.2020.49"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-f8fb279e",
+      "kind": "interpretation",
+      "note": "Lime is reported several thousand years earlier than in surrounding European areas, and a Pterocarya signal is called anomalous.",
+      "old": -1,
+      "part": "Tilia and Pterocarya signals",
+      "place": "Doggerland",
+      "quote": "thermal indicator genus Tilia several thousand years earlier than has been recorded for surrounding European areas. In this area, we also detect an anomalous signal of the genus Pterocarya",
+      "source": {
+        "class": "curated",
+        "credit": "Robin G. Allaby, Rosie Ware, Becky Cribdon, Teri Hansford et al. · 2026",
+        "title": "Early colonization before inundation consistent with northern glacial refugia in Southern Doggerland revealed by sedimentary ancient DNA",
+        "url": "https://doi.org/10.1073/pnas.2508402123"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-f928e4d7",
+      "kind": "interpretation",
+      "note": "A taphonomic model separates secure from insecure DNA signals according to sediment type and reworking.",
+      "old": -1,
+      "part": "sedaDNA taphonomic model",
+      "place": "Doggerland",
+      "quote": "We identify secure and insecure sedaDNA signals by integrating sedimentological and sedaDNA data into a taphonomic model.",
+      "source": {
+        "class": "curated",
+        "credit": "Robin G. Allaby, Rosie Ware, Becky Cribdon, Teri Hansford et al. · 2026",
+        "title": "Early colonization before inundation consistent with northern glacial refugia in Southern Doggerland revealed by sedimentary ancient DNA",
+        "url": "https://doi.org/10.1073/pnas.2508402123"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "doggerland-f9b63657",
+      "kind": "observation",
+      "note": "Organic sediment samples from the eastern Netherlands and mammal bones from Doggerland show shifts in vegetation and mammal biomass during the last ice age (Weichselian Stage, about 119,000 to 14,700 years cal BP).",
+      "old": 119000,
+      "part": "host rock and sediment",
+      "place": "Doggerland",
+      "quote": "They show for the first time that organic sediment samples from the eastern Netherlands and mammal bones from Doggerland reflect shifts in the presence and the density of vegetation (food for herbivores) and mammal biomass during the last ice age (Weichselian Stage, ~119–14.7 ka cal bp).",
+      "source": {
+        "class": "curated",
+        "credit": "Bas Van Geel, Johannes van der Plicht, C. Kasse, Dick Mol · 2023",
+        "title": "Radiocarbon dates from the Netherlands and Doggerland as a proxy for vegetation and faunal biomass between 55 and 5 ka cal bp",
+        "url": "https://doi.org/10.1002/jqs.3582"
+      },
+      "young": 14700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "doggerland-febf7721",
+      "kind": "observation",
+      "note": "The 2003-2007 Birmingham project mapped about 23,000 square kilometres of Early Holocene landscape using seismic data provided by Petroleum Geo-Services.",
+      "old": -1,
+      "part": "",
+      "place": "Doggerland",
+      "quote": "a team at the University of Birmingham led by Vince Gaffney and Ken Thomson mapped around 23,000 km (8,900 sq mi) of the Early Holocene landscape, using seismic data provided for research by Petroleum Geo-Services",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Doggerland",
+        "url": "https://en.wikipedia.org/wiki/Doggerland"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Ogmios",
+      "credit": "Ogmios · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "A Woolly mammoth skull discovered by fishermen in the North Sea , at the Celtic and Prehistoric Museum, Ireland",
+      "license": "CC BY-SA 3.0",
+      "place": "",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/200805231215_Wollhaarmammut_Millie_Sch%C3%A4del.jpeg/500px-200805231215_Wollhaarmammut_Millie_Sch%C3%A4del.jpeg",
+      "url": "https://commons.wikimedia.org/wiki/File:200805231215_Wollhaarmammut_Millie_Sch%C3%A4del.jpeg"
+    }
+  ],
+  "record": {
+    "area": true,
+    "country": "North Sea",
+    "lat": 52.0,
+    "lon": 3.0,
+    "summary": "Doggerland is described as a large area of land in Northern Europe now submerged beneath the southern North Sea. Dogger Bank is described as formed from glaciolacustrine sediments and shaped into a thrust moraine by glacial-tectonic action from the adjacent proglacial lake.",
+    "wikipedia": "Doggerland"
+  },
+  "site": "Doggerland"
+}

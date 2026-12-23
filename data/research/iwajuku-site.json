@@ -1,0 +1,100 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "iwajuku-site-0d69b6aa",
+      "kind": "observation",
+      "note": "Academic archaeologists from Meiji University in Tokyo then excavated the Iwajuku site.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "",
+      "quote": "followed by an excavation con-ducted by academic archaeologists from Meiji University in T okyo",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Iwajuku Site",
+        "title": "more than half a century, since the first recognition of a Pleistocene archaeological site — the Iwajuku site, about 90 km north of Tokyo — in 1949 by Tadahiro Aizawa, an amateur a",
+        "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/49084/nakazawa2010_AP.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "iwajuku-site-0f305b8e",
+      "kind": "observation",
+      "note": "The Iwajuku site, about 90 km north of Tokyo, was recognised in 1949 as a Pleistocene archaeological site when amateur archaeologist Tadahiro Aizawa found lithic artifacts in Pleistocene sediments in a road profile.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Iwajuku Site",
+      "quote": "more than half a century, since the first recognition of a Pleistocene archaeological site — the Iwajuku site, about 90 km north of Tokyo — in 1949 by Tadahiro Aizawa, an amateur archaeologist who found lithic artifacts from Pleistocene sediments in a road profile, followed by an excavation",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Iwajuku Site",
+        "title": "more than half a century, since the first recognition of a Pleistocene archaeological site — the Iwajuku site, about 90 km north of Tokyo — in 1949 by Tadahiro Aizawa, an amateur a",
+        "url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/49084/nakazawa2010_AP.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "iwajuku-site-1c2fdcfb",
+      "kind": "observation",
+      "note": "After the discovery of Iwajuku in Gunma Prefecture, evidence accumulated that people were present in Japan during the Pleistocene, long before the Jomon Age.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Iwajuku Site",
+      "quote": "Following the discovery of the Iwajuku site in Gunma Prefecture, one piece of evidence after another was turned up that man had been present in Japan during the Pleistocene long before the Jomon Age",
+      "source": {
+        "class": "curated",
+        "credit": "Chosuke Serizawa · 1978",
+        "title": "The Stone Age of Japan",
+        "url": "https://openalex.org/W2234368549"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers",
+        "tool"
+      ],
+      "id": "iwajuku-site-82c29051",
+      "kind": "observation",
+      "note": "Because the red soil strata are made of acidic volcanic ash, little other than stone implements has been found in the Iwajuku excavations.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Iwajuku Site",
+      "quote": "Due to the acidic nature of the volcanic ash from which the red soil strata is made, little other than stone implements has been discovered in the Iwajuku excavations.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Iwajuku Site",
+        "url": "https://en.wikipedia.org/wiki/Iwajuku_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "iwajuku-site-9805023c",
+      "kind": "observation",
+      "note": "The site is a cutting through the central saddle of two hills running from northeast to southwest.",
+      "old": -1,
+      "part": "general",
+      "place": "Iwajuku Site",
+      "quote": "is a cutting through the central saddle of two hills extending from northeast to southwest",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Iwajuku Site",
+        "url": "https://en.wikipedia.org/wiki/Iwajuku_Site"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Iwajuku Site"
+}
