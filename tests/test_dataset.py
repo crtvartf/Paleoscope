@@ -644,7 +644,7 @@ class Events(unittest.TestCase):
 
     def test_events_file_valid(self):
         events = dataset.read(Path(__file__).resolve().parents[1] / 'data/events.json')['events']
-        self.assertEqual([e['bp'] for e in events], [14600, 12900, 8150, 7700])
+        self.assertEqual([e['bp'] for e in events], [14600, 12900, 11300, 8150, 7700, 4750])
         for e in events:
             self.assertIsNone(dataset.validate_event(e), e['id'])
             ids = [c['id'] for c in e['claims']]
@@ -654,7 +654,7 @@ class Events(unittest.TestCase):
                 self.assertEqual(c['id'], dataset.claim_id(e['title'], c['source']['url'], c['note']))
         storegga = next(e for e in events if e['bp'] == 8150)
         self.assertTrue(storegga['map']['zone'])
-        self.assertEqual(len(storegga['evidence']), 2)
+        self.assertEqual(len(storegga['evidence']), 4)
 
     def test_validate_event_rejects(self):
         self.assertIsNone(dataset.validate_event(event()))

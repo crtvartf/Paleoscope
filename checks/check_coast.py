@@ -4,8 +4,10 @@ from browser_checks import URL, BROWSER, wait_until
 
 
 def check(page):
-    # Simulate one noisy channel in a zero-depth Caspian sample.
+    # Simulate one noisy channel in a zero-depth Caspian sample. Without OffscreenCanvas the grids are decoded on
+    # the main thread, where the noise can be injected; check_worker covers the worker path.
     page.add_init_script("""(()=>{
+      delete window.OffscreenCanvas
       const proto=CanvasRenderingContext2D.prototype,read=proto.getImageData
       proto.getImageData=function(...args){
         const result=read.apply(this,args)
@@ -20,7 +22,7 @@ def check(page):
     page.wait_for_selector('.pin:visible')
     count=page.inner_text('#counts')
     page.set_default_timeout(10000)
-    page.locator('#eventMarks button').nth(2).click()
+    page.locator('#eventMarks button',has_text='Storegga').click()
     assert 'Storegga' in page.inner_text('#eventCard')
     assert page.input_value('#sea')=='8150'
     assert page.inner_text('#counts')==count
@@ -157,10 +159,37 @@ def check(page):
     assert page.locator('.row').count()>=2
 
 
+def check_worker(page):
+    """The default path decodes the shelf in a worker; it must draw the same banks and seas."""
+    page.goto(URL)
+    page.wait_for_selector('.pin:visible')
+    assert page.evaluate("typeof OffscreenCanvas!=='undefined'")
+    page.locator('#sea').fill('23500')
+    page.wait_for_selector('#shelf:not([hidden])',timeout=10000)
+    page.locator('#sea').fill('24000')
+    # Tiles load on first paint, so paint until the Black Sea bank appears.
+    paint="""async ()=>{
+      const {paintShelf}=await import('./coast.js')
+      const canvas=document.createElement('canvas')
+      canvas.width=500;canvas.height=400
+      const ctx=canvas.getContext('2d')
+      paintShelf(ctx,250.5-2484,200.5-466,5400,2700)
+      const pixels=ctx.getImageData(250,200,2,1).data
+      return [pixels[3],pixels[7]]
+    }"""
+    try:
+        wait_until(page,f"async()=>{{const [bank,sea]=await ({paint})();return bank>200&&sea<120}}",timeout=10000)
+    except AssertionError:
+        raise AssertionError(page.evaluate(paint))
+    bank,sea=page.evaluate(paint)
+    assert bank>200 and sea<120,(bank,sea)
+
+
 if __name__=='__main__':
     with sync_playwright() as pw:
         for flag in ['--enable-unsafe-swiftshader','--disable-webgl']:
             browser=pw.chromium.launch(executable_path=BROWSER,args=[flag])
             check(browser.new_page(viewport={'width':1280,'height':800}))
+            check_worker(browser.new_page(viewport={'width':1280,'height':800}))
             browser.close()
             print(flag,'passed')

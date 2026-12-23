@@ -156,7 +156,7 @@ export function setupHistory(sites,fold,closePanels,selected){
     sea.value=cursor.value
     sea.dispatchEvent(new Event('input'))
   }
-  // The range covers only the visible dates. Carry the window along at either edge.
+  // The range covers only the visible dates. Holding past either edge widens the window on that side.
   const rail=el('earthRail')
   cursor.onpointerdown=e=>{
     if(e.button!==0||!e.isPrimary||rail.onpointermove)return
@@ -175,8 +175,11 @@ export function setupHistory(sites,fold,closePanels,selected){
       const shift=Math.trunc(carry/50)*50
       if(shift){
         carry-=shift
-        const next=clamp(end+shift,0,Math.max(end,24000-span))
-        if(next!==end)view(next,span)
+        // Widen the window toward the drag and keep the far edge fixed, so the compared sites stay on screen and shrink.
+        const top=end+span
+        const low=direction>0?end:Math.max(0,end+shift)
+        const size=direction>0?Math.min(Math.max(span,24000-end),span+shift):top-low
+        if(low!==end||size!==span)view(low,size)
       }
       const age=clamp(Math.round((end+span*(1-fraction))/50)*50,+cursor.min,+cursor.max)
       if(age!==+sea.value){cursor.value=age;cursor.oninput()}
