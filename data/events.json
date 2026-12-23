@@ -1211,14 +1211,35 @@
       "glyph": "comet",
       "id": "burckle-impact",
       "map": {
+        "caption": "Stripes sketch the proposed path from the crater to the Madagascar chevrons. They are not a modelled wave path, and the impact is unconfirmed.",
+        "credit": "Abbott et al. 2006 · proposed crater and chevrons",
         "origin": [
           -30.865,
           61.365
         ],
+        "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Chevrons_Megatsunami.html",
         "view": [
           -28,
           53,
           2.0
+        ],
+        "zone": [
+          [
+            -30.6,
+            61.6
+          ],
+          [
+            -24.4,
+            43.6
+          ],
+          [
+            -25.9,
+            45.4
+          ],
+          [
+            -31.1,
+            61.1
+          ]
         ]
       },
       "scope": "regional",
