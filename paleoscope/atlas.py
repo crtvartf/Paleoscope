@@ -297,6 +297,7 @@ def database(path=DB,*,seed=True):
 RETIRED=BASE/'data/retired.json'
 RETIRABLE=('finds','summary','note','form','scope')
 PHASE_FIELDS=('site','subject','evidence','status','young','old','basis','source','counter','response')
+RENAMED_TABLES=('phases','videos','research_sources','field_search','research_runs','library')
 
 
 def retire(db,path=None):
@@ -311,6 +312,14 @@ def retire(db,path=None):
     for row in data.get('phases',[]):
         db.execute('delete from phases where '+' and '.join(f'{f}=?' for f in PHASE_FIELDS),
                    tuple(row[f] for f in PHASE_FIELDS))
+    # A renamed site was already seeded under its new name: move what the old row gathered, then drop it.
+    # shortcut: local edits to the old row's text are not carried over; copy them if renames become common.
+    present={name for (name,) in db.execute("select name from sqlite_master where type='table'")}
+    for row in data.get('renamed',[]):
+        for table in present.intersection(RENAMED_TABLES):   # field_search exists only after a campaign
+            db.execute(f'update or ignore {table} set site=? where site=?',(row['new'],row['old']))
+            db.execute(f'delete from {table} where site=?',(row['old'],))
+        db.execute('delete from sites where name=?',(row['old'],))
 
 
 SAMPLE_SOURCE=core.SAMPLE_SOURCE

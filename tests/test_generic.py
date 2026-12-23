@@ -8,9 +8,9 @@ ROOT = Path(__file__).resolve().parent.parent
 # and a one-word site named by one of these words (a site called "Temple") is ignored too.
 # Words of three letters or fewer (el, la, ta, abu, red, ...) are ignored by length for the same reason.
 GENERIC = {
-    # English landscape and monument nouns and adjectives (Arbor Low, Bent Pyramid, Long Meg, ...).
+    # English landscape and monument nouns and adjectives (Arbor Low, Bent Pyramid, Long Meg, Aswan Quarry, ...).
     'arbor', 'barrow', 'bent', 'cave', 'chambered', 'circle', 'circles', 'giant', 'great', 'head',
-    'hill', 'lake', 'long', 'mound', 'mounds', 'mount', 'pyramid', 'ring', 'sands', 'shell', 'site',
+    'hill', 'lake', 'long', 'mound', 'mounds', 'mount', 'pyramid', 'quarry', 'ring', 'sands', 'shell', 'site',
     'standing', 'star', 'stone', 'stones', 'temple', 'tomb', 'west', 'white',
     # UI and research vocabulary: the relief map layer, settlement evidence, masonry walls
     # (İvriz relief, Barnhouse Settlement, Durrington Walls).
@@ -216,6 +216,34 @@ class Traits(unittest.TestCase):
             finally:
                 db.close()
 
+    def test_renamed_site_moves_its_records_on_rebuild(self):
+        import sqlite3, tempfile
+        from paleoscope import atlas
+        from paleoscope import campaign
+        rename = json.loads(atlas.RETIRED.read_text(encoding='utf-8'))['renamed'][0]
+        old, new = rename['old'], rename['new']
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'old.sqlite'
+            atlas.database(path).close()
+            db = sqlite3.connect(path)
+            campaign.setup(db)
+            db.execute("insert into sites(name,country,lat,lon,age,finds,summary,note,source,scope,form) "
+                       "select ?,country,lat,lon,age,finds,summary,note,source,scope,form from sites where name=?", (old, new))
+            db.execute("insert into phases(site,subject,evidence,status,young,old,basis,source,counter,response) "
+                       "select ?,subject,evidence,status,young,old,basis,source,counter,response from phases where site=?", (old, new))
+            db.execute("insert into field_search values(?,'quarry','granite',3,1)", (old,))
+            db.commit()
+            db.close()
+            db = atlas.database(path)
+            try:
+                for table in ('sites', 'phases', 'field_search'):
+                    column = 'name' if table == 'sites' else 'site'
+                    self.assertFalse(db.execute(f'select 1 from {table} where {column}=?', (old,)).fetchone(), table)
+                    self.assertTrue(db.execute(f'select 1 from {table} where {column}=?', (new,)).fetchone(), table)
+                self.assertEqual(db.execute('select count(*) from sites where name=?', (new,)).fetchone()[0], 1)
+            finally:
+                db.close()
+
     def test_retired_values_point_at_current_seed_values(self):
         from paleoscope import atlas
         with open(ROOT / 'data' / 'sites.psv', encoding='utf-8', newline='') as handle:
@@ -225,6 +253,9 @@ class Traits(unittest.TestCase):
             self.assertIn(row['column'], atlas.RETIRABLE)
             self.assertEqual(row['new'], seed[row['site']][row['column']], row['site'])
             self.assertNotEqual(row['old'], row['new'])
+        for row in retired.get('renamed', []):
+            self.assertIn(row['new'], seed)
+            self.assertNotIn(row['old'], seed)
 
     def test_phase_aliases_come_from_places_seed(self):
         from paleoscope import atlas
