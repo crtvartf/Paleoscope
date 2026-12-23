@@ -1,0 +1,291 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maz-underground-city-04c8bb98",
+      "kind": "interpretation",
+      "note": "Wikipedia, citing a travel page, places the city's presence as early as the Roman period, based on early Roman tombs; no excavation date for the cut rooms is given.",
+      "old": -1,
+      "part": "",
+      "place": "Mazı Underground City",
+      "quote": "The presence of the city dates back to as early as the Roman period. The city contains tombs dating back to the early Roman period and also contains aspects of the Byzantium period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mazı Underground City",
+        "url": "https://en.wikipedia.org/wiki/Maz%C4%B1_Underground_City"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maz-underground-city-06a9a0d5",
+      "kind": "observation",
+      "note": "The ministry reports collapses closed the site to visitors in 2003; a landscaping project reopened it in July 2015.",
+      "old": -1,
+      "part": "",
+      "place": "Mazı Underground City",
+      "quote": "Yer altı şehri, göçmeler nedeniyle ziyaretçilerin can güvenliği açısından 2003 yılından itibaren ziyarete kapatılmıştır.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Nevşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Nevşehir Müze Müdürlüğüne Bağlı Müze ve Örenyerleri (Mazı Yer Altı Şehri)",
+        "url": "https://nevsehir.ktb.gov.tr/TR-225524/nevsehir-muze-mudurlugune-bagli-muze-ve-oren-yerleri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "trapdoor",
+        "relief"
+      ],
+      "id": "maz-underground-city-1c1c2058",
+      "kind": "observation",
+      "note": "The church lies off the stables along a short corridor, its entrance can be closed with a bolt stone, and its apse is cut into the corner of the long side.",
+      "old": -1,
+      "part": "church",
+      "place": "Mazı Underground City",
+      "quote": "Bu mekanın girişi sürgü taşı ile kapatılabilmektedir. Kilise apsisi, Kaymaklı Yeraltı Şehri'ndeki kilisenin aksine uzun kenar köşesine oyulmuş, fasatı kabartmalarla süslenmiştir.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Nevşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Nevşehir Müze Müdürlüğüne Bağlı Müze ve Örenyerleri (Mazı Yer Altı Şehri)",
+        "url": "https://nevsehir.ktb.gov.tr/TR-225524/nevsehir-muze-mudurlugune-bagli-muze-ve-oren-yerleri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor",
+        "under"
+      ],
+      "id": "maz-underground-city-5db64048",
+      "kind": "observation",
+      "note": "The large bolt stone in the short corridor ensures the entrance and exit of the underground city under control.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Mazı Underground City",
+      "quote": "The large bolt stone in the short corridor ensures the entrance and exit of the underground city under control.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Mazı Underground City",
+        "title": "Nevşehir Mazı Underground City | Turkish Museums",
+        "url": "https://www.turkishmuseums.com/museum/detail/2208-nevsehir-mazi-underground-city/2208/4"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "maz-underground-city-6b849a82",
+      "kind": "observation",
+      "note": "Four entrances were identified in different places, the main entrance is through a corridor made of irregular stones.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Mazı Underground City",
+      "quote": "Four entrances were identified in different places, the main entrance is through a corridor made of irregular stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Mazı Underground City",
+        "title": "Nevşehir Mazı Underground City | Turkish Museums",
+        "url": "https://www.turkishmuseums.com/museum/detail/2208-nevsehir-mazi-underground-city/2208/4"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "maz-underground-city-7a2d6cf5",
+      "kind": "observation",
+      "note": "Outside the city, the rock around the village is riddled with more caves, mostly tombs with pillared and gabled facades, plus some churches.",
+      "old": -1,
+      "part": "rock tombs around the village",
+      "place": "Mazı Underground City",
+      "quote": "Most of them are tombs, the facades decorated with pillars and gables, some are churches.",
+      "source": {
+        "class": "independent",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Subterranea of Turkey: Mazı Yeraltı Şehri",
+        "url": "https://showcaves.com/english/tr/subterranea/Mazi.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maz-underground-city-8f2b5371",
+      "kind": "interpretation",
+      "note": "Wikipedia says only one Hittite-origin tool is known from Derinkuyu and it may have arrived later, so a Bronze Age start for Cappadocian underground cities is argued but not shown by finds; regional context, not specific to Mazı.",
+      "old": -1,
+      "part": "",
+      "place": "Mazı Underground City",
+      "quote": "In Derinkuyu underground city , only one tool of Hittite origin has been found and it might have been brought there at a later date.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Rock-cut architecture of Cappadocia",
+        "url": "https://en.wikipedia.org/wiki/Rock-cut_architecture_of_Cappadocia"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "maz-underground-city-968da29c",
+      "kind": "observation",
+      "note": "Today, only 2 floors of the underground city, which is thought to have four floors, can be visited.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Mazı Underground City",
+      "quote": "Today, only 2 floors of the underground city, which is thought to have four floors, can be visited.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Mazı Underground City",
+        "title": "Nevşehir Mazı Underground City | Turkish Museums",
+        "url": "https://www.turkishmuseums.com/museum/detail/2208-nevsehir-mazi-underground-city/2208/4"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor"
+      ],
+      "id": "maz-underground-city-c0658afd",
+      "kind": "observation",
+      "note": "The ministry text says a small room inside the short entrance corridor exists so the large bolt stone can move easily.",
+      "old": -1,
+      "part": "main entrance",
+      "place": "Mazı Underground City",
+      "quote": "İç kısımdaki küçük oda sürgü taşının rahat bir şekilde hareket etmesi için yapılmıştır.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Nevşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Nevşehir Müze Müdürlüğüne Bağlı Müze ve Örenyerleri (Mazı Yer Altı Şehri)",
+        "url": "https://nevsehir.ktb.gov.tr/TR-225524/nevsehir-muze-mudurlugune-bagli-muze-ve-oren-yerleri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "maz-underground-city-c4d935c8",
+      "kind": "observation",
+      "note": "It contained four different access points for entrance and exit to the city which all lead to a central hall.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Mazı Underground City",
+      "quote": "It contained four different access points for entrance and exit to the city which all lead to a central hall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mazı Underground City",
+        "url": "https://en.wikipedia.org/wiki/Maz%C4%B1_Underground_City"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "shaft"
+      ],
+      "id": "maz-underground-city-e2684282",
+      "kind": "observation",
+      "note": "One site guide says stables fill most of the city, and a wine cellar has ceiling holes, closed by stones, used to drop grapes in from above.",
+      "old": -1,
+      "part": "wine cellar",
+      "place": "Mazı Underground City",
+      "quote": "There are holes in the ceiling, closed by rocks, which were used to throw the grapes into the cellar.",
+      "source": {
+        "class": "independent",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Subterranea of Turkey: Mazı Yeraltı Şehri",
+        "url": "https://showcaves.com/english/tr/subterranea/Mazi.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "maz-underground-city-e3b7ade7",
+      "kind": "observation",
+      "note": "Mazı is cut into the west side of a valley slope, and its four known entrances are said to lead into one central hall.",
+      "old": -1,
+      "part": "",
+      "place": "Mazı Underground City",
+      "quote": "Mazi is carved to the west of the village perpendicular to the valley slope.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mazı Underground City",
+        "url": "https://en.wikipedia.org/wiki/Maz%C4%B1_Underground_City"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maz-underground-city-e5a56142",
+      "kind": "interpretation",
+      "note": "The same guide reads the large number of stables as evidence that many animals were kept and that residents were prosperous at the city's height; this is the author's inference.",
+      "old": -1,
+      "part": "stables",
+      "place": "Mazı Underground City",
+      "quote": "The great number of stables indicates that many animals were raised.",
+      "source": {
+        "class": "independent",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Subterranea of Turkey: Mazı Yeraltı Şehri",
+        "url": "https://showcaves.com/english/tr/subterranea/Mazi.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maz-underground-city-e78d4d22",
+      "kind": "interpretation",
+      "note": "A cultural-heritage scholar, as quoted by TRT World, says the best dates for Cappadocian underground cities in general come from Byzantine church paintings; this is regional context, not a date for Mazı.",
+      "old": -1,
+      "part": "",
+      "place": "Mazı Underground City",
+      "quote": "The best dates we have are from the Byzantine period because of the church paintings",
+      "source": {
+        "class": "curated",
+        "credit": "TRT World",
+        "title": "Aliens and priests: The many myths of Cappadocia's hidden world",
+        "url": "https://www.trtworld.com/article/18199105"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "en:User:Hawkeye58",
+      "credit": "en:User:Hawkeye58 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mazı Underground City · GateOfAugustus",
+      "license": "CC BY-SA 3.0",
+      "place": "Mazı Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/GateOfAugustus.jpg/500px-GateOfAugustus.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:GateOfAugustus.jpg"
+    }
+  ],
+  "site": "Mazı Underground City"
+}

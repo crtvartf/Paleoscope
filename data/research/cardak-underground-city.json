@@ -1,0 +1,287 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor",
+        "under"
+      ],
+      "id": "cardak-underground-city-17e9c6b9",
+      "kind": "observation",
+      "note": "A photo caption describes rolling stone closures of the entrances, hard to move from outside once closed.",
+      "old": -1,
+      "part": "access closures",
+      "place": "Çardak Underground City",
+      "quote": "Der klassische Verschluss von Zugängen in Form von runden und damit rollbaren Verschlusssteinen.",
+      "source": {
+        "class": "independent",
+        "credit": "Falk2 · CC BY-SA 4.0",
+        "title": "File:J22 279 Bleib-drau%C3%9Fen-Verschluss.jpg (Wikimedia Commons description)",
+        "url": "https://commons.wikimedia.org/wiki/File:J22_279_Bleib-drau%C3%9Fen-Verschluss.jpg"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cardak-underground-city-45b34aaa",
+      "kind": "observation",
+      "note": "A photo caption says the area above the underground city was abandoned as a settlement area.",
+      "old": -1,
+      "part": "",
+      "place": "Çardak Underground City",
+      "quote": "Richtung Norden, das Gebiet über der unterirdischen Stadt wurde als Siedlungsgebiet aufgegeben.",
+      "source": {
+        "class": "independent",
+        "credit": "Falk2 · CC BY-SA 4.0",
+        "title": "File:J22 294 %C3%87ardak.jpg (Wikimedia Commons description)",
+        "url": "https://commons.wikimedia.org/wiki/File:J22_294_%C3%87ardak.jpg"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "cardak-underground-city-680ece24",
+      "kind": "observation",
+      "note": "A photo caption notes that the church room was not cut in the style of an above-ground church.",
+      "old": -1,
+      "part": "church room",
+      "place": "Çardak Underground City",
+      "quote": "Die Mühe, Kirchenräume im Stil von zeitgenössischen oberirdischen Kirchengebäuden auszuhauen, hat man sich hier nicht gemacht.",
+      "source": {
+        "class": "independent",
+        "credit": "Falk2 · CC BY-SA 4.0",
+        "title": "File:J22 288 Kirchenraum mit Verbindungsgang.jpg (Wikimedia Commons description)",
+        "url": "https://commons.wikimedia.org/wiki/File:J22_288_Kirchenraum_mit_Verbindungsgang.jpg"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "cardak-underground-city-9aa4b621",
+      "kind": "interpretation",
+      "note": "A photo caption reads the small passage cross-section as an added defence, awkward for armed soldiers.",
+      "old": -1,
+      "part": "connecting passages",
+      "place": "Çardak Underground City",
+      "quote": "Zwischen den nutzbaren Räumen, der kleine Querschnitt ist eine zusätzliche Verteidigungsmaßnahme.",
+      "source": {
+        "class": "independent",
+        "credit": "Falk2 · CC BY-SA 4.0",
+        "title": "File:J22 283 Verbindungsgang.jpg (Wikimedia Commons description)",
+        "url": "https://commons.wikimedia.org/wiki/File:J22_283_Verbindungsgang.jpg"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "cardak-underground-city-a97fc85b",
+      "kind": "observation",
+      "note": "A photo caption describes a stable kept near the surface for air supply and short routes to pasture.",
+      "old": -1,
+      "part": "stable",
+      "place": "Çardak Underground City",
+      "quote": "Aus praktischen Gründen besonders oberflächennah, sowohl für die erforderliche Luftversorgung als auch für kurze Wege zu Weideflächen.",
+      "source": {
+        "class": "independent",
+        "credit": "Falk2 · CC BY-SA 4.0",
+        "title": "File:J22 287 Stall mit Deckenl%C3%BCfter.jpg (Wikimedia Commons description)",
+        "url": "https://commons.wikimedia.org/wiki/File:J22_287_Stall_mit_Deckenl%C3%BCfter.jpg"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "cardak-underground-city-c47428b0",
+      "kind": "observation",
+      "note": "A photo caption says the exit leads south towards the road and that its enclosure is a modern addition.",
+      "old": -1,
+      "part": "exit",
+      "place": "Çardak Underground City",
+      "quote": "Der Ausgang aus der unterirdischen Stadt führt Richtung Süden zur Straße, die Einhausung ist eine neuzeitliche Zugabe.",
+      "source": {
+        "class": "independent",
+        "credit": "Falk2 · CC BY-SA 4.0",
+        "title": "File:J22 293 %C3%87ardak%2C Ausgang.jpg (Wikimedia Commons description)",
+        "url": "https://commons.wikimedia.org/wiki/File:J22_293_%C3%87ardak%2C_Ausgang.jpg"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor",
+        "shaft"
+      ],
+      "id": "cardak-underground-city-cf3bd83a",
+      "kind": "observation",
+      "note": "A photo caption describes a closing stone at the end of a narrow access tunnel in the last room, with an extra air shaft beside it.",
+      "old": -1,
+      "part": "exit room",
+      "place": "Çardak Underground City",
+      "quote": "Im letzten Raum vor dem Ausgang, links liegt ein zusätzlicher Luftschacht. Auch hier liegt der Rollsteinverschluss am Ende eines engen Zugangstunnels.",
+      "source": {
+        "class": "independent",
+        "credit": "Falk2 · CC BY-SA 4.0",
+        "title": "File:J22 291 Zugangsverschluss und Luftschacht.jpg (Wikimedia Commons description)",
+        "url": "https://commons.wikimedia.org/wiki/File:J22_291_Zugangsverschluss_und_Luftschacht.jpg"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "cardak-underground-city-dacadbce",
+      "kind": "interpretation",
+      "note": "A photo caption gives a reason for the storerooms lying near the surface: transport routes and a buffer against intruders.",
+      "old": -1,
+      "part": "storerooms",
+      "place": "Çardak Underground City",
+      "quote": "Die Lagerräume liegen wegen der Transportwege und als Puffer gegen eindringende Gegner vergleichsweise oberflächennah.",
+      "source": {
+        "class": "independent",
+        "credit": "Falk2 · CC BY-SA 4.0",
+        "title": "File:J22 280 %C3%87ardak%2C Lagerraum.jpg (Wikimedia Commons description)",
+        "url": "https://commons.wikimedia.org/wiki/File:J22_280_%C3%87ardak%2C_Lagerraum.jpg"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · storeroom shortly after the entrance",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/J22_278_%C3%87ardak%2C_unterirdische_Stadt.jpg/500px-J22_278_%C3%87ardak%2C_unterirdische_Stadt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_278_%C3%87ardak%2C_unterirdische_Stadt.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · rolling-stone closure of an access",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/J22_279_Bleib-drau%C3%9Fen-Verschluss.jpg/500px-J22_279_Bleib-drau%C3%9Fen-Verschluss.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_279_Bleib-drau%C3%9Fen-Verschluss.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · living room behind the storerooms",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/J22_281_%C3%87ardak%2C_Wohnraum.jpg/500px-J22_281_%C3%87ardak%2C_Wohnraum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_281_%C3%87ardak%2C_Wohnraum.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · inside face of an access closure",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/J22_282_Zugangsverschluss%2C_Innenseite.jpg/500px-J22_282_Zugangsverschluss%2C_Innenseite.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_282_Zugangsverschluss%2C_Innenseite.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · connecting passage",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/J22_283_Verbindungsgang.jpg/500px-J22_283_Verbindungsgang.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_283_Verbindungsgang.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · church room with access closure",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/J22_284_Kirche%2C_Zugangsverschluss.jpg/500px-J22_284_Kirche%2C_Zugangsverschluss.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_284_Kirche%2C_Zugangsverschluss.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · stable and access",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/J22_286_Stall_und_Zugang.jpg/500px-J22_286_Stall_und_Zugang.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_286_Stall_und_Zugang.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · stable with ceiling vent",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/J22_287_Stall_mit_Deckenl%C3%BCfter.jpg/500px-J22_287_Stall_mit_Deckenl%C3%BCfter.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_287_Stall_mit_Deckenl%C3%BCfter.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · church room with connecting passage",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/J22_288_Kirchenraum_mit_Verbindungsgang.jpg/500px-J22_288_Kirchenraum_mit_Verbindungsgang.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_288_Kirchenraum_mit_Verbindungsgang.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · connecting passage with stair",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/J22_290_Verbindungsgang_mit_Treppe.jpg/500px-J22_290_Verbindungsgang_mit_Treppe.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_290_Verbindungsgang_mit_Treppe.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · access closure and air shaft",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/J22_291_Zugangsverschluss_und_Luftschacht.jpg/500px-J22_291_Zugangsverschluss_und_Luftschacht.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_291_Zugangsverschluss_und_Luftschacht.jpg"
+    },
+    {
+      "author": "Falk2",
+      "credit": "Falk2 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çardak Underground City · exit towards the south",
+      "license": "CC BY-SA 4.0",
+      "place": "Çardak Underground City",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/J22_293_%C3%87ardak%2C_Ausgang.jpg/500px-J22_293_%C3%87ardak%2C_Ausgang.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J22_293_%C3%87ardak%2C_Ausgang.jpg"
+    }
+  ],
+  "site": "Çardak Underground City"
+}

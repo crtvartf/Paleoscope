@@ -3,6 +3,26 @@
     {
       "author": "researcher",
       "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-00cade6b",
+      "kind": "observation",
+      "note": "The easternmost of three small pyramids south of Menkaure's is a true pyramid 44 m square, once 28.4 m high.",
+      "old": -1,
+      "part": "",
+      "place": "Queen's pyramid G3-a",
+      "quote": "with a base that is 44 metres (144 ft) square; its original height was 28.4 metres (93 ft) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G3-a (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G3-a"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "megablock"
       ],
       "id": "giza-01515930",
@@ -186,6 +206,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-06ca8e37",
+      "kind": "interpretation",
+      "note": "It was once thought a possible satellite pyramid because it lacked a boat pit, but was later judged an unfinished pyramid built in a hurry.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Queen's pyramid G1-c",
+      "quote": "It was later determined to be an unfinished pyramid which was constructed in a hurry.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-c (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-c"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-078efd06",
       "kind": "observation",
@@ -279,6 +319,24 @@
     {
       "author": "researcher",
       "glyphs": [],
+      "id": "giza-091dc257",
+      "kind": "observation",
+      "note": "Reisner found no material identifying any of the three owners; the only inscribed objects, five alabaster cups naming the king's son Kay in the G3-a temple, were a later offering.",
+      "old": -1,
+      "part": "group",
+      "place": "Queen's pyramid G3-b",
+      "quote": "He noted, however, that the excavation of the three pyramids and their temples yielded no material actually identifying their owners",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Menkaure (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Menkaure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
       "id": "giza-0a0b33a8",
       "kind": "observation",
       "note": "All samples were analyzed in Cairo at the Laboratory of Raw Building Materials and Processing Technology Research Institute using SEM-EDX and XRD, reportedly in accordance with local laws.",
@@ -291,6 +349,46 @@
         "credit": "Clarimma Sessa, Randa Deraz, Olga Popovych, Mehdi Tayoubi, Mohamed Elkarmoty, Hany Helal, Christian U. Grosse · CC BY 4.0",
         "title": "Material characterization of stone surfaces in the inner chambers of the Khufu (Cheops) Pyramid: towards informed conservation strategies",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13087131.1/PMC13087131.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-0b8c43f9",
+      "kind": "observation",
+      "note": "Found in 1992 during road clearance about 25 m east-south-east of the Great Pyramid's south-east corner.",
+      "old": -1,
+      "part": "discovery",
+      "place": "Satellite pyramid G1-d",
+      "quote": "The pyramid was discovered in 1992, during work to remove a road, about 25 metres (82 ft) east-southeast of the southeast corner of the Great Pyramid (G1)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-d (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-d"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-0c396810",
+      "kind": "observation",
+      "note": "It is one of the three queens' pyramids near the Great Pyramid, with G1-a, G1-c and the smaller G1-d.",
+      "old": -1,
+      "part": "",
+      "place": "Queen's pyramid G1-b",
+      "quote": "It is the central of the three pyramids of the queens, located ten meters south of the Pyramid G1-a .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-b (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-b"
       },
       "young": -1
     },
@@ -400,6 +498,24 @@
         "credit": "Mohamed ELGabry, Ayman Hamed, Sakuji Yoshimura, Hesham M. Hussein, Mohamed Maklad, Asem Salama · CC BY 4.0",
         "title": "Architectural and geotechnical aspects affecting earthquake resilience for the antique Egyptian Khufu pyramid",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13194686.1/PMC13194686.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "giza-0dd76025",
+      "kind": "interpretation",
+      "note": "Reisner speculated that either G3-b or G3-c was meant for Menkaure's half-sister Shepsetkau.",
+      "old": -1,
+      "part": "ownership",
+      "place": "Queen's pyramid G3-c",
+      "quote": "The American archaeologist George Andrew Reisner speculated that either this pyramid or G3-b may have been meant for Menkaure's half-sister",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G3-c (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G3-c"
       },
       "young": -1
     },
@@ -595,6 +711,24 @@
     {
       "author": "researcher",
       "glyphs": [],
+      "id": "giza-18b8b2c8",
+      "kind": "interpretation",
+      "note": "Reisner speculated the queen was Menkaure's half-sister Shepsetkau, daughter of Meresankh III and Khafre.",
+      "old": -1,
+      "part": "ownership",
+      "place": "Queen's pyramid G3-b",
+      "quote": "The American archaeologist George Andrew Reisner has speculated that the queen buried in the pyramid may have been Menkaure's half-sister, Shepsetkau , the daughter of Meresankh III and Khafre .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G3-b (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G3-b"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
       "id": "giza-191ac90d",
       "kind": "observation",
       "note": "Data from the 2022 measurement campaigns were processed into a 3D model described as a first representation of the interior of the King's Chamber building blocks; image reconstruction was done only for 16-channel array profiles.",
@@ -627,6 +761,26 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Giza pyramid complex",
         "url": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "giza-1af2c244",
+      "kind": "observation",
+      "note": "A first descending passage on the north side ends in a small chamber; a second, found in 1960 by Abdel Hafez Abd el-Al four metres to the west, ends in a niche with pieces of ritual furniture.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Satellite pyramid G2-a",
+      "quote": "The second passage, discovered in 1960 by Abdel Hafez Abd el-'Al, is located four meters to the west of the ruin, ending in a niche that contained pieces of ritualistic furniture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G2-a (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G2-a"
       },
       "young": -1
     },
@@ -668,6 +822,46 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-1bbc22fe",
+      "kind": "observation",
+      "note": "The northernmost of the three queens' pyramids east of the Great Pyramid has a 49.5 m base and has lost two-thirds of an original height of about 30 m.",
+      "old": -1,
+      "part": "",
+      "place": "Queen's pyramid G1-a",
+      "quote": "It has a base of 49.5 metres (162 ft) wide and originally a height of 30.25 metres (99.2 ft) ; the pyramid has lost two-thirds of its original height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-a (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-a"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-1bc45d0e",
+      "kind": "observation",
+      "note": "Its south side aligns with the mastaba of Khufukhaf I rather than the Great Pyramid, so it was originally not part of Khufu's pyramid complex.",
+      "old": -1,
+      "part": "layout",
+      "place": "Queen's pyramid G1-c",
+      "quote": "Pyramid G1-c was originally not a part of Khufu's pyramid complex, as its southern side is aligned not with the side of the Great Pyramid , but with Khufukhaf I 's mastaba tomb nearby.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-c (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-c"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-1c5d7f12",
       "kind": "observation",
@@ -704,6 +898,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "giza-229e6683",
+      "kind": "observation",
+      "note": "Its T-shaped chamber is cut in bedrock with the entrance on the north face; the structure once held a pink granite sarcophagus.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Queen's pyramid G3-a",
+      "quote": "The structure has a T-shaped chamber carved out of the bedrock, to which an entrance opens on the north face of the structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G3-a (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G3-a"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-250fbb6d",
       "kind": "observation",
@@ -717,6 +931,27 @@
         "credit": "Thomas Schumacher, Polina Pugacheva, Hussien Allam, Alejandro Ramirez-Pinero, Benedikt Maier, Johannes Rupfle, Khalid Helal, Olga Popovych, Amr G. Hamza, Mohamed Sholqamy, Mohamed Fath-Elbab, Mohamed Elkarmoty, Mehdi Tayoubi, Hany Helal, Christian U. Grosse · CC BY 4.0",
         "title": "Confirmation of the ScanPyramids North Face Corridor in the Great Pyramid of Giza using multi-modal image fusion from three non-destructive testing techniques",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11920056.1/PMC11920056.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "steppyr"
+      ],
+      "id": "giza-256eb826",
+      "kind": "observation",
+      "note": "A two-stepped tomb for the queen mother Khentkaus I, once called the fourth pyramid of Giza, built in two phases coinciding with its two steps.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Khentkaus I",
+      "quote": "The pyramid of Khentkaus I or step tomb of Khentkaus I is a Fourth Dynasty two-stepped tomb built for the Queen Mother Khentkaus I in Giza .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus I (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_I"
       },
       "young": -1
     },
@@ -779,6 +1014,27 @@
     {
       "author": "researcher",
       "glyphs": [
+        "pyramid",
+        "steppyr"
+      ],
+      "id": "giza-29f46e43",
+      "kind": "observation",
+      "note": "The westernmost satellite is 31.24 m square and 21.2 m high, with four stepped platforms.",
+      "old": -1,
+      "part": "",
+      "place": "Queen's pyramid G3-c",
+      "quote": "The pyramid's base is 31.24 metres (102.5 ft) square, and its height is 21.2 metres (70 ft) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G3-c (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G3-c"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "pigment",
         "layers"
       ],
@@ -832,6 +1088,27 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Giza pyramid complex",
         "url": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "steppyr"
+      ],
+      "id": "giza-2b7e9bf5",
+      "kind": "observation",
+      "note": "The middle of the three satellites is 31.24 m square, with a stepped surface of four decreasing platforms.",
+      "old": -1,
+      "part": "",
+      "place": "Queen's pyramid G3-b",
+      "quote": "The surface of the pyramid is stepped, consisting of four platforms that decrease toward the top.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G3-b (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G3-b"
       },
       "young": -1
     },
@@ -904,6 +1181,24 @@
         "credit": "Mohamed ELGabry, Ayman Hamed, Sakuji Yoshimura, Hesham M. Hussein, Mohamed Maklad, Asem Salama · CC BY 4.0",
         "title": "Architectural and geotechnical aspects affecting earthquake resilience for the antique Egyptian Khufu pyramid",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13194686.1/PMC13194686.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "giza-2d38bd86",
+      "kind": "interpretation",
+      "note": "Lehner and Stadelmann attribute it to Queen Meritites I; Hawass suggests an unknown queen of Khufu who gave birth to Djedefre.",
+      "old": -1,
+      "part": "ownership",
+      "place": "Queen's pyramid G1-b",
+      "quote": "Egyptologists Mark Lehner and Rainer Stadelmann attribute it to the queen Meritites I .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-b (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-b"
       },
       "young": -1
     },
@@ -1169,6 +1464,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "giza-3525963e",
+      "kind": "observation",
+      "note": "A small niche cut into the west wall of the burial chamber held fragments of basalt.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Queen's pyramid G1-a",
+      "quote": "In the west wall of the burial chamber a small niche was dug in which were found fragments of basalt .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-a (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-a"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-35b70b32",
       "kind": "observation",
@@ -1259,6 +1574,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "giza-38ed841e",
+      "kind": "observation",
+      "note": "A T-shaped substructure of an inclined passage and a chamber matches later satellite pyramids; its floor may have held a plugging stone and four wall holes suggest two beams.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Satellite pyramid G1-d",
+      "quote": "Together they form a T-shaped structure that matches satellite pyramids subsequent to this one.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-d (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-d"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-3a362eba",
       "kind": "observation",
@@ -1272,6 +1607,24 @@
         "credit": "Benedikt Maier, Amr G. Hamza, Alejandro Ramirez-Pinero, Khaled Taie, Thomas Schumacher, Olga Popovych, Mohamed Elkarmoty, Mehdi Tayoubi, Hany Helal, Christian U. Grosse · CC BY 4.0",
         "title": "Investigation of the lower block rows in the King’s Chamber of the Great Pyramid using ultrasonic testing with shear wave arrays",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13279776.1/PMC13279776.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "giza-3aa832e5",
+      "kind": "interpretation",
+      "note": "Reisner was confident the pyramid housed Khamerernebty II, but this is far from certain.",
+      "old": -1,
+      "part": "ownership",
+      "place": "Queen's pyramid G3-a",
+      "quote": "was \"confident\" that the structure housed Khamerernebty II ,",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G3-a (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G3-a"
       },
       "young": -1
     },
@@ -1326,6 +1679,26 @@
         "credit": "Polina Pugacheva, Hussien Allam, Mohamed Fath-Elbab, Mohamed Sholqamy, Khaled Taie, Khalid Helal, Olga Popovych, Mohamed Elkarmoty, Norbert Klitzsch, Mehdi Tayoubi, Hany Helal, Christian U. Grosse · CC BY 4.0",
         "title": "Investigation of the North Face Corridor in the Great Pyramid of Giza using Electrical Resistivity Tomography",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12638825.1/PMC12638825.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-41c102ec",
+      "kind": "interpretation",
+      "note": "A New Kingdom stele found in the remains of the Temple of Isis names Henutsen as the owner of a pyramid beside the temple.",
+      "old": -1,
+      "part": "ownership",
+      "place": "Queen's pyramid G1-c",
+      "quote": "It is next to the temple he built a pyramid for the king's daughter, Henutsen.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-c (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-c"
       },
       "young": -1
     },
@@ -1554,6 +1927,46 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-4ecdbf4d",
+      "kind": "observation",
+      "note": "The middle queens' pyramid has a 50 m base and an original height of 30 m, ten metres south of G1-a.",
+      "old": -1,
+      "part": "",
+      "place": "Queen's pyramid G1-b",
+      "quote": "It has a base of 50 meters and had an original height of 30 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-b (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-b"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "giza-504d66d4",
+      "kind": "observation",
+      "note": "The upper step, built most likely in the Fifth Dynasty of seven courses of local limestone, is mastaba-like, 28.5 by 21 m, and set off-centre so its weight would not collapse the tomb.",
+      "old": -1,
+      "part": "upper step",
+      "place": "Pyramid of Khentkaus I",
+      "quote": "In the second phase, most likely in the Fifth Dynasty , her tomb was enlarged with a large limestone structure built on top of the bedrock block.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus I (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-50de9096",
       "kind": "observation",
@@ -1567,6 +1980,24 @@
         "credit": "Benedikt Maier, Amr G. Hamza, Alejandro Ramirez-Pinero, Khaled Taie, Thomas Schumacher, Olga Popovych, Mohamed Elkarmoty, Mehdi Tayoubi, Hany Helal, Christian U. Grosse · CC BY 4.0",
         "title": "Investigation of the lower block rows in the King’s Chamber of the Great Pyramid using ultrasonic testing with shear wave arrays",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13279776.1/PMC13279776.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "giza-51853ab0",
+      "kind": "interpretation",
+      "note": "Zahi Hawass suggests instead that it might belong to an unknown Queen of Khufu who gave birth to Djedefre.",
+      "old": -1,
+      "part": "ownership dissent",
+      "place": "Queen's pyramid G1-b",
+      "quote": "Zahi Hawass , however, suggests it might be attributed to an unknown Queen of Khufu, who gave birth to Djedefre .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-b (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-b"
       },
       "young": -1
     },
@@ -2056,6 +2487,27 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "reuse",
+        "quarry"
+      ],
+      "id": "giza-69795078",
+      "kind": "observation",
+      "note": "Almost nothing remains but core blocks and a foundation outline, after probable dismantling in the 12th century by Emir Karakoush and later stone robbing.",
+      "old": -1,
+      "part": "condition",
+      "place": "Satellite pyramid G2-a",
+      "quote": "After centuries of exposure to the elements and further stone robbing, almost nothing remains of G2-a other than some core blocks and the outline of the foundation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G2-a (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G2-a"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-6b02dfc8",
       "kind": "observation",
@@ -2521,6 +2973,24 @@
     {
       "author": "researcher",
       "glyphs": [],
+      "id": "giza-8084d6ac",
+      "kind": "interpretation",
+      "note": "Stadelmann believes Khufukhaf is the same person as Khafre and that Khafre built the pyramid for his mother, an identification the article calls doubtful.",
+      "old": -1,
+      "part": "ownership dissent",
+      "place": "Queen's pyramid G1-c",
+      "quote": "Rainer Stadelmann believes Khufukhaf is the same person as Khafra and the pyramid was built by him for his mother,",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-c (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-c"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
       "id": "giza-81d4f649",
       "kind": "observation",
       "note": "The study presents XRF element-distribution maps for four measurement points (P33, P42, P36, P46), with signal intensity coded by color from low (blue) to high (red).",
@@ -2533,6 +3003,26 @@
         "credit": "Clarimma Sessa, Randa Deraz, Olga Popovych, Mehdi Tayoubi, Mohamed Elkarmoty, Hany Helal, Christian U. Grosse · CC BY 4.0",
         "title": "Material characterization of stone surfaces in the inner chambers of the Khufu (Cheops) Pyramid: towards informed conservation strategies",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13087131.1/PMC13087131.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "giza-8520cbaa",
+      "kind": "interpretation",
+      "note": "Her unique title is read as mother of two kings, or as king and mother of a king; the depiction with vulture crown and false beard suggests kingship, yet her name is in no cartouche or king list.",
+      "old": -1,
+      "part": "title and status",
+      "place": "Pyramid of Khentkaus I",
+      "quote": "However, her name does not appear in cartouche, nor in any king list, indicating against a reign.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus I (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_I"
       },
       "young": -1
     },
@@ -2944,6 +3434,24 @@
     {
       "author": "researcher",
       "glyphs": [],
+      "id": "giza-95ea2ea2",
+      "kind": "interpretation",
+      "note": "Lehner argues its layout resembles a ka pyramid; the granite sarcophagus led others to suggest a reused queen's burial or a chapel where Menkaure was mummified.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Queen's pyramid G3-a",
+      "quote": "Egyptologist Mark Lehner argues that this is akin to the layout of a satellite or ka pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G3-a (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G3-a"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
       "id": "giza-961dffa0",
       "kind": "observation",
       "note": "A snapshot of the first video taken from inside the SP-NFC in early 2023 is shown, and further 3D visualizations and interior views based on photogrammetry are documented elsewhere.",
@@ -3104,6 +3612,26 @@
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12638825.1/PMC12638825.1.xml"
       },
       "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-9f11908f",
+      "kind": "phase",
+      "note": "Menkaure, for whom the three subsidiary pyramids were built, is given as living about 2550-2503 BC.",
+      "old": 4550,
+      "part": "",
+      "place": "Queen's pyramid G3-a",
+      "quote": "Menkaure or Menkaura ( Egyptian transliteration: mn-kꜣw-rꜥ ; c. 2550 BC - c. 2503 BC)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Menkaure (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Menkaure"
+      },
+      "young": 4503
     },
     {
       "author": "researcher",
@@ -3312,6 +3840,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-abdcb47f",
+      "kind": "observation",
+      "note": "Khafre's satellite pyramid stood south of the main pyramid on its centreline and likely held a statue for the king's ka.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid G2-a",
+      "quote": "The structure was built south of the main pyramid along its centerline, and likely contained a statue dedicated to the king's ka .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G2-a (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G2-a"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-abf6c0ac",
       "kind": "observation",
@@ -3343,6 +3891,28 @@
         "credit": "Benedikt Maier, Amr G. Hamza, Alejandro Ramirez-Pinero, Khaled Taie, Thomas Schumacher, Olga Popovych, Mohamed Elkarmoty, Mehdi Tayoubi, Hany Helal, Christian U. Grosse · CC BY 4.0",
         "title": "Investigation of the lower block rows in the King’s Chamber of the Great Pyramid using ultrasonic testing with shear wave arrays",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13279776.1/PMC13279776.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "outcrop",
+        "masonry"
+      ],
+      "id": "giza-ae044cd9",
+      "kind": "observation",
+      "note": "The lower step is a nearly square block of bedrock, about 45.8 by 45.5 m and 10 m high, left when stone was quarried for the Giza pyramids and cased in Tura limestone.",
+      "old": -1,
+      "part": "lower step",
+      "place": "Pyramid of Khentkaus I",
+      "quote": "In the first phase, a nearly square block of bedrock, around which the stone had been quarried for the Giza pyramids , was utilised to construct her tomb and encased with fine white Tura limestone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus I (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_I"
       },
       "young": -1
     },
@@ -3528,6 +4098,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-b596d117",
+      "kind": "observation",
+      "note": "Built in the Fourth Dynasty, presumably for one of Menkaure's wives.",
+      "old": -1,
+      "part": "",
+      "place": "Queen's pyramid G3-c",
+      "quote": "The pyramid was built during the Fourth Dynasty of Egypt , presumably for one of the wives of Menkaure .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G3-c (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G3-c"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-b5e92a5c",
       "kind": "observation",
@@ -3559,6 +4149,26 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Giza pyramid complex",
         "url": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-b6b612d1",
+      "kind": "interpretation",
+      "note": "Miroslav Verner believes the enlargement was meant to convert the tomb into a full pyramid, possibly three steps high, but stability concerns stopped it.",
+      "old": -1,
+      "part": "purpose of expansion",
+      "place": "Pyramid of Khentkaus I",
+      "quote": "The Egyptologist Miroslav Verner suggests that this may have been intended to convert her tomb into a pyramid, but was abandoned as a result of stability concerns.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus I (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_I"
       },
       "young": -1
     },
@@ -3764,6 +4374,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-c2cd243a",
+      "kind": "observation",
+      "note": "The actual pyramidion was found accidentally in 1993 north of the pyramid; it is the second oldest pyramid capstone found, after that of Sneferu's Red Pyramid.",
+      "old": -1,
+      "part": "pyramidion",
+      "place": "Satellite pyramid G1-d",
+      "quote": "It is the second oldest capstone of a pyramid ever found; the earliest belonged to the Red Pyramid of Sneferu at Dahshur .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-d (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-d"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-c3821fd0",
       "kind": "observation",
@@ -3876,6 +4506,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "giza-c82526dd",
+      "kind": "observation",
+      "note": "Its pyramid is said to have contained the body of a woman; it was built presumably for one of Menkaure's wives.",
+      "old": -1,
+      "part": "burial",
+      "place": "Queen's pyramid G3-b",
+      "quote": "The pyramid was built during the Fourth Dynasty of Egypt , presumably for one of the wives of Menkaure .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G3-b (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G3-b"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-c95f8a34",
       "kind": "observation",
@@ -3909,6 +4559,26 @@
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13194686.1/PMC13194686.1.xml"
       },
       "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-cacb9042",
+      "kind": "phase",
+      "note": "Khafre, whose complex includes the satellite, is given as ruling about 2558-2532 BC.",
+      "old": 4558,
+      "part": "",
+      "place": "Satellite pyramid G2-a",
+      "quote": "It is the tomb of the Fourth-Dynasty Pharaoh Khafre (Chefren), who ruled c. 2558−2532 BC .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khafre (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khafre"
+      },
+      "young": 4532
     },
     {
       "author": "researcher",
@@ -4022,6 +4692,26 @@
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12638825.1/PMC12638825.1.xml"
       },
       "test": "Sample the limestone adjacent to the corridor to measure porosity and crack density and compare it with resistivity values; if the two correlate, this distinguishes a material effect from resolution or joint/air-gap effects.",
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-cf11a426",
+      "kind": "observation",
+      "note": "The base was 21.75 m and the height 13.8 m at a slope of about 51 degrees 45 minutes, close to the Great Pyramid's.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid G1-d",
+      "quote": "The pyramid's original base length was 21.75 metres (71.4 ft) , with a height of 13.8 metres (45 ft) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-d (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-d"
+      },
       "young": -1
     },
     {
@@ -4227,6 +4917,26 @@
     {
       "author": "researcher",
       "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-d84aa998",
+      "kind": "observation",
+      "note": "Three of four subsidiary pyramids on the east side, G1-a to G1-c, still stand almost to full height and are popularly called the Queens' Pyramids; the fourth, G1-d, is nearly lost.",
+      "old": -1,
+      "part": "group",
+      "place": "Queen's pyramid G1-a",
+      "quote": "The three that remain standing to almost full height are popularly known as the Queens' Pyramids ( G1-a , G1-b and G1-c ).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Great Pyramid of Giza (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "ashlar"
       ],
       "id": "giza-d85e1575",
@@ -4264,6 +4974,27 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "reuse"
+      ],
+      "id": "giza-d8f74873",
+      "kind": "observation",
+      "note": "Red-paint graffito on a core block, meaning on the south (back) side, probably guided the stone movers; blocks were dismantled in the 12th century, probably by Emir Karakoush, for reuse.",
+      "old": -1,
+      "part": "construction marks",
+      "place": "Satellite pyramid G1-d",
+      "quote": "This graffito, meaning \"on the south (back) side\", probably instructed the stone movers where to place the block.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-d (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-d"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-dac2498c",
       "kind": "observation",
@@ -4277,6 +5008,27 @@
         "credit": "Sharafeldin M. Sharafeldin, Khalid S. Essa, Mohamed Ahmed Youssef, Hakan Karslı et al. · 2019",
         "title": "Shallow geophysical techniques to investigate the groundwater table at the Great Pyramids of Giza, Egypt",
         "url": "https://doi.org/10.5194/gi-8-29-2019"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "quarry"
+      ],
+      "id": "giza-db2f7824",
+      "kind": "observation",
+      "note": "The substructure has an antechamber and a burial chamber split in two, with six storage magazines, pink granite false doors and fragments of an alabaster sarcophagus as the only significant finds by Selim Hassan.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Pyramid of Khentkaus I",
+      "quote": "The west half of the chamber was once occupied by a large alabaster sarcophagus, fragments of which constituted the only significant finds by Selim Hassan .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus I (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_I"
       },
       "young": -1
     },
@@ -4356,6 +5108,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-e3443aaa",
+      "kind": "phase",
+      "note": "The Great Pyramid, whose complex includes the subsidiary pyramids, is dated to about 2600 BC and a construction span of about 26 years.",
+      "old": 4600,
+      "part": "Khufu complex",
+      "place": "Queen's pyramid G1-a",
+      "quote": "over a period of about 26 years.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Great Pyramid of Giza (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+      },
+      "young": 4600
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-e37ddb84",
       "kind": "observation",
@@ -4369,6 +5141,24 @@
         "credit": "Thomas Schumacher, Polina Pugacheva, Hussien Allam, Alejandro Ramirez-Pinero, Benedikt Maier, Johannes Rupfle, Khalid Helal, Olga Popovych, Amr G. Hamza, Mohamed Sholqamy, Mohamed Fath-Elbab, Mohamed Elkarmoty, Mehdi Tayoubi, Hany Helal, Christian U. Grosse · CC BY 4.0",
         "title": "Confirmation of the ScanPyramids North Face Corridor in the Great Pyramid of Giza using multi-modal image fusion from three non-destructive testing techniques",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC11920056.1/PMC11920056.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "giza-e4a41bce",
+      "kind": "observation",
+      "note": "A long boat pit south-west of the tomb housed the Night boat of Re; no companion day boat has been found.",
+      "old": -1,
+      "part": "boat pit",
+      "place": "Pyramid of Khentkaus I",
+      "quote": "South-west of the tomb was a long boat pit, which housed the Night boat of Re .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus I (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_I"
       },
       "young": -1
     },
@@ -4522,6 +5312,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "giza-e9d2ffce",
+      "kind": "observation",
+      "note": "A planned settlement around the tomb, with ten carefully laid out homes along a causeway, granaries and a large water tank, was probably occupied by her mortuary priests until the end of the Sixth Dynasty.",
+      "old": -1,
+      "part": "pyramid town",
+      "place": "Pyramid of Khentkaus I",
+      "quote": "A settlement was built around Khentkaus' tomb, and probably occupied by priests of her mortuary cult until the end of the Sixth Dynasty .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus I (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-ea1dd7c2",
       "kind": "observation",
@@ -4553,6 +5363,27 @@
         "credit": "Erin Nell, Clive Ruggles · 2014",
         "title": "The Orientations of the Giza Pyramids and Associated Structures",
         "url": "https://doi.org/10.1177/0021828614533065"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "giza-eb8bf8e1",
+      "kind": "observation",
+      "note": "Each of the three South pyramids had a small mudbrick temple on its east face and a substructure, and all stood in their own thick rubble enclosure wall.",
+      "old": -1,
+      "part": "group",
+      "place": "Queen's pyramid G3-a",
+      "quote": "The three pyramids were surrounded by a thick rubble enclosure wall of their own",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Menkaure (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Menkaure"
       },
       "young": -1
     },
@@ -4762,6 +5593,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-f1c6ed19",
+      "kind": "observation",
+      "note": "The southern queens' pyramid is 46.25 m wide and was 29.6 m high, with a four-inch niche in the south wall of the burial chamber.",
+      "old": -1,
+      "part": "",
+      "place": "Queen's pyramid G1-c",
+      "quote": "It is 46.25 metres wide and had a height of 29.6 metres.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-c (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-c"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "giza-f340866f",
       "kind": "observation",
@@ -4793,6 +5644,24 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Giza pyramid complex",
         "url": "https://en.wikipedia.org/wiki/Giza_pyramid_complex"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "giza-f67c8fd3",
+      "kind": "interpretation",
+      "note": "The pyramid was first thought to belong to Queen Meritites I, but is also known as the Pyramid of Hetepheres I after Mark Lehner's identification.",
+      "old": -1,
+      "part": "ownership",
+      "place": "Queen's pyramid G1-a",
+      "quote": "It is also known as the Pyramid of Hetepheres I as discovered by Mark Lehner ; it was originally thought to belong to Queen Meritites I .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-a (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-a"
       },
       "young": -1
     },
@@ -4837,6 +5706,24 @@
     {
       "author": "researcher",
       "glyphs": [],
+      "id": "giza-f832f877",
+      "kind": "interpretation",
+      "note": "The tomb was identified as a pyramid by Perring and Vyse in 1837-38; Lepsius thought it private, Holscher and Reisner took it for an unfinished pyramid of Shepseskaf, until Selim Hassan showed in 1932 it was Khentkaus's.",
+      "old": -1,
+      "part": "excavation history",
+      "place": "Pyramid of Khentkaus I",
+      "quote": "In 1932, Selim Hassan was able to demonstrate that the tomb belonged to Khentkaus I .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khentkaus I (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khentkaus_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
       "id": "giza-faf3d4d0",
       "kind": "observation",
       "note": "The authors state that their SEM-EDX results are compatible with published composition of the backing limestone blocks of the Khufu Pyramid (Hemeda et al.), in which calcite is the main component with minor iron oxides and quartz, traces of dolomite and opaque minerals, and halite.",
@@ -4849,6 +5736,26 @@
         "credit": "Clarimma Sessa, Randa Deraz, Olga Popovych, Mehdi Tayoubi, Mohamed Elkarmoty, Hany Helal, Christian U. Grosse · CC BY 4.0",
         "title": "Material characterization of stone surfaces in the inner chambers of the Khufu (Cheops) Pyramid: towards informed conservation strategies",
         "url": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13087131.1/PMC13087131.1.xml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "giza-fb7d7c14",
+      "kind": "interpretation",
+      "note": "Its purpose is debated: the king's ka, the king as ruler of both lands, his viscera, a Sed-festival dummy room or a solar role; Hawass held it was a symbolic changing room for the Sed festival.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Satellite pyramid G1-d",
+      "quote": "The purpose of the pyramid is under debate by scholars.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid G1-d (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_G1-d"
       },
       "young": -1
     },
@@ -4911,6 +5818,166 @@
       "place": "Giza",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Giza-pyramids.JPG/500px-Giza-pyramids.JPG",
       "url": "https://commons.wikimedia.org/wiki/File:Giza-pyramids.JPG"
+    },
+    {
+      "author": "Matson Collection",
+      "credit": "Matson Collection · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Khentkaus I · close-up of one side of the tomb, Matson Collection photograph",
+      "license": "Public domain",
+      "place": "Pyramid of Khentkaus I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Egypt._The_fourth_pyramid._Close_up_of_one_side_of_pyramid_with_Dr._Selim_Bey_in_picture_LOC_matpc.17971.jpg/500px-Egypt._The_fourth_pyramid._Close_up_of_one_side_of_pyramid_with_Dr._Selim_Bey_in_picture_LOC_matpc.17971.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Egypt._The_fourth_pyramid._Close_up_of_one_side_of_pyramid_with_Dr._Selim_Bey_in_picture_LOC_matpc.17971.jpg"
+    },
+    {
+      "author": "Matson Collection",
+      "credit": "Matson Collection · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Khentkaus I · the tomb as discovered by Selim Hassan, Matson Collection photograph",
+      "license": "Public domain",
+      "place": "Pyramid of Khentkaus I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Egypt._The_fourth_pyramid._Discovered_by_Dr._Selim_Bey_Hassan_LOC_matpc.17967.jpg/500px-Egypt._The_fourth_pyramid._Discovered_by_Dr._Selim_Bey_Hassan_LOC_matpc.17967.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Egypt._The_fourth_pyramid._Discovered_by_Dr._Selim_Bey_Hassan_LOC_matpc.17967.jpg"
+    },
+    {
+      "author": "Matson Collection",
+      "credit": "Matson Collection · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Khentkaus I · Selim Hassan's excavations, Matson Collection photograph",
+      "license": "Public domain",
+      "place": "Pyramid of Khentkaus I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Egypt._The_fourth_pyramid._Dr._Selim_Bey_Hassan%27s_excavations_close_to_4th_pyramid_in_progress_LOC_matpc.17972.jpg/500px-Egypt._The_fourth_pyramid._Dr._Selim_Bey_Hassan%27s_excavations_close_to_4th_pyramid_in_progress_LOC_matpc.17972.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Egypt._The_fourth_pyramid._Dr._Selim_Bey_Hassan%27s_excavations_close_to_4th_pyramid_in_progress_LOC_matpc.17972.jpg"
+    },
+    {
+      "author": "Matson Collection",
+      "credit": "Matson Collection · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Khentkaus I · the tomb in a closer view, Matson Collection photograph",
+      "license": "Public domain",
+      "place": "Pyramid of Khentkaus I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Egypt._The_fourth_pyramid._The_pyramid_%28closer_view%29_LOC_matpc.17968.jpg/500px-Egypt._The_fourth_pyramid._The_pyramid_%28closer_view%29_LOC_matpc.17968.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Egypt._The_fourth_pyramid._The_pyramid_%28closer_view%29_LOC_matpc.17968.jpg"
+    },
+    {
+      "author": "Наумов Андрей",
+      "credit": "Наумов Андрей · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G1-a · ruins of the pyramid of Queen Hetepheres I",
+      "license": "CC BY-SA 4.0",
+      "place": "Queen's pyramid G1-a",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/%D0%9F%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0_%D1%86%D0%B0%D1%80%D0%B8%D1%86%D1%8B_%D0%A5%D0%B5%D1%82%D0%B5%D0%BF%D1%85%D0%B5%D1%80%D0%B5%D1%81_%28G1a%29.jpg/500px-%D0%9F%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0_%D1%86%D0%B0%D1%80%D0%B8%D1%86%D1%8B_%D0%A5%D0%B5%D1%82%D0%B5%D0%BF%D1%85%D0%B5%D1%80%D0%B5%D1%81_%28G1a%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B8%D1%80%D0%B0%D0%BC%D0%B8%D0%B4%D0%B0_%D1%86%D0%B0%D1%80%D0%B8%D1%86%D1%8B_%D0%A5%D0%B5%D1%82%D0%B5%D0%BF%D1%85%D0%B5%D1%80%D0%B5%D1%81_%28G1a%29.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Queen's pyramid G1-a · the three queens' pyramids east of the Great Pyramid, G1-a to G1-c",
+      "license": "Public domain",
+      "place": "Queen's pyramid G1-a",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Pyramides_reines_Kh%C3%A9ops.JPG/500px-Pyramides_reines_Kh%C3%A9ops.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramides_reines_Kh%C3%A9ops.JPG"
+    },
+    {
+      "author": "Wknight94",
+      "credit": "Wknight94 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G1-b · G1-b at Giza",
+      "license": "CC BY-SA 3.0",
+      "place": "Queen's pyramid G1-b",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Pyramid_GIb_2010.jpg/500px-Pyramid_GIb_2010.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_GIb_2010.jpg"
+    },
+    {
+      "author": "Wknight94",
+      "credit": "Wknight94 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G1-b · G1-b (left) beside G1-c",
+      "license": "CC BY-SA 3.0",
+      "place": "Queen's pyramid G1-b",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Pyramid_GIb_and_GIc_2010.jpg/500px-Pyramid_GIb_and_GIc_2010.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_GIb_and_GIc_2010.jpg"
+    },
+    {
+      "author": "Wknight94",
+      "credit": "Wknight94 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G1-b · G1-b (left) beside G1-c",
+      "license": "CC BY-SA 3.0",
+      "place": "Queen's pyramid G1-b",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Pyramid_GIb_and_GIc_2010_2.jpg/500px-Pyramid_GIb_and_GIc_2010_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_GIb_and_GIc_2010_2.jpg"
+    },
+    {
+      "author": "Lyn Gateley from Silicon Valley, CA, USA",
+      "credit": "Lyn Gateley from Silicon Valley, CA, USA · CC BY 2.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G1-b · G1-b and G1-c",
+      "license": "CC BY 2.0",
+      "place": "Queen's pyramid G1-b",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Queen_Pyramids_G1b_G1c.jpg/500px-Queen_Pyramids_G1b_G1c.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Queen_Pyramids_G1b_G1c.jpg"
+    },
+    {
+      "author": "Wknight94",
+      "credit": "Wknight94 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G1-c · G1-c with G1-b behind",
+      "license": "CC BY-SA 3.0",
+      "place": "Queen's pyramid G1-c",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Pyramid_GIb_and_GIc_2010_4.jpg/500px-Pyramid_GIb_and_GIc_2010_4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_GIb_and_GIc_2010_4.jpg"
+    },
+    {
+      "author": "Wknight94",
+      "credit": "Wknight94 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G1-c · G1-c with G1-b behind",
+      "license": "CC BY-SA 3.0",
+      "place": "Queen's pyramid G1-c",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Pyramid_GIb_and_GIc_2010_5.jpg/500px-Pyramid_GIb_and_GIc_2010_5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_GIb_and_GIc_2010_5.jpg"
+    },
+    {
+      "author": "Wknight94",
+      "credit": "Wknight94 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G1-c · G1-c with G1-b behind",
+      "license": "CC BY-SA 3.0",
+      "place": "Queen's pyramid G1-c",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Pyramid_GIb_and_GIc_2010_3.jpg/500px-Pyramid_GIb_and_GIc_2010_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_GIb_and_GIc_2010_3.jpg"
+    },
+    {
+      "author": "Jorge Láscar from Melbourne, Australia",
+      "credit": "Jorge Láscar from Melbourne, Australia · CC BY 2.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G1-c · pyramid of Queen Henutsen with the main pyramids behind",
+      "license": "CC BY 2.0",
+      "place": "Queen's pyramid G1-c",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/The_Pyramid_of_Queen_Henutsen_and_behind_it_Cheops_%28right%29%2C_Chephren_%28left%29_and_Mykerinus_%28far_left%29_%2814613684137%29.jpg/500px-The_Pyramid_of_Queen_Henutsen_and_behind_it_Cheops_%28right%29%2C_Chephren_%28left%29_and_Mykerinus_%28far_left%29_%2814613684137%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Pyramid_of_Queen_Henutsen_and_behind_it_Cheops_%28right%29%2C_Chephren_%28left%29_and_Mykerinus_%28far_left%29_%2814613684137%29.jpg"
+    },
+    {
+      "author": "Quintin Soloviev",
+      "credit": "Quintin Soloviev · CC BY 4.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G3-a · remains of the mortuary chapel beside G3-a",
+      "license": "CC BY 4.0",
+      "place": "Queen's pyramid G3-a",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Mortuary_chapel_next_to_Satellite_Pyramid_GIII-a.jpg/500px-Mortuary_chapel_next_to_Satellite_Pyramid_GIII-a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mortuary_chapel_next_to_Satellite_Pyramid_GIII-a.jpg"
+    },
+    {
+      "author": "Quintin Soloviev",
+      "credit": "Quintin Soloviev · CC BY 4.0",
+      "kind": "Images",
+      "label": "Queen's pyramid G3-c · G3-c, the westernmost of the three small queens' pyramids south of Menkaure",
+      "license": "CC BY 4.0",
+      "place": "Queen's pyramid G3-c",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Pyramid_G3-c.jpg/500px-Pyramid_G3-c.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_G3-c.jpg"
     }
   ],
   "site": "Giza"

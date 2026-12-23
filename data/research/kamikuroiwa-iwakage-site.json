@@ -1,0 +1,402 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "kamikuroiwa-iwakage-site-21890549",
+      "kind": "observation",
+      "note": "Many animal species were found, mostly deer and boar, and a buried dog (Jōmon dog) is noted as significant.",
+      "old": -1,
+      "part": "",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "家畜 では 埋葬 事例とされる イヌ （ 縄文犬 ）の出土が特筆される。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上黒岩岩陰遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%BB%92%E5%B2%A9%E5%B2%A9%E9%99%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "kamikuroiwa-iwakage-site-3372018b",
+      "kind": "observation",
+      "note": "Stratigraphic examination of over 14 layers indicated occupation from the early to late Jōmon period",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "stratigraphic examination of over 14 layers indicated that it had been occupied from the early to late Jōmon period",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kamikuroiwaiwakage Site",
+        "url": "https://en.wikipedia.org/wiki/Kamikuroiwaiwakage_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "kamikuroiwa-iwakage-site-3fd1c26c",
+      "kind": "observation",
+      "note": "The passage identifies the site as a Jōmon period rock shelter dwelling.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "a Jōmon period rock shelter dwelling",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kamikuroiwaiwakage Site",
+        "url": "https://en.wikipedia.org/wiki/Kamikuroiwaiwakage_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "kamikuroiwa-iwakage-site-412b715d",
+      "kind": "interpretation",
+      "note": "A museum paper dates the Kamikuroiwa stone female figurines to 14,500 years ago and treats them as a Japanese type among Final Palaeolithic female figurines of Eurasia.",
+      "old": -1,
+      "part": "",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "Stone female figurines were discovered at the Kamikuroiwa site in Ehime Prefecture dating back 14,500 years.",
+      "source": {
+        "class": "curated",
+        "credit": "National Museum of Japanese History repository",
+        "title": "旧石器時代の女性像と線刻棒 (Bulletin of the National Museum of Japanese History 172)",
+        "url": "https://rekihaku.repo.nii.ac.jp/records/2010"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kamikuroiwa-iwakage-site-4a2be9a0",
+      "kind": "observation",
+      "note": "Archaeological excavations have been conducted five times since 1970, with stratigraphic examination of over 14 layers indicated that it had been occupied from the early to late Jōmon period .",
+      "old": -1,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "Archaeological excavations have been conducted five times since 1970, with stratigraphic examination of over 14 layers indicated that it had been occupied from the early to late Jōmon period .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kamikuroiwaiwakage Site",
+        "url": "https://en.wikipedia.org/wiki/Kamikuroiwaiwakage_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave",
+        "layers"
+      ],
+      "id": "kamikuroiwa-iwakage-site-4aa62a13",
+      "kind": "observation",
+      "note": "The shelter's deposit has layers 1 to 9 of finds, from the Incipient to the Late Jōmon, nearly 10,000 years of use; five digs ran from 1961 to 1970.",
+      "old": -1,
+      "part": "",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "第1層から第9層まで 遺物包含層 が確認され、 縄文時代 草創期から縄文時代後期までの1万年近くにわたって使用されてきた岩陰であったことが判明した。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上黒岩岩陰遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%BB%92%E5%B2%A9%E5%B2%A9%E9%99%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "kamikuroiwa-iwakage-site-4afb2779",
+      "kind": "observation",
+      "note": "The Kamikuroiwaiwakage Site ( 上黒岩岩陰遺跡 , Kamikuroiwaiwakage iseki ) is an archaeological site consisting of a Jōmon period rock shelter dwelling in the Mikawa neighborhood of the typo of Kumakōgen , Ehime Prefecture in the island of Shikoku Japan.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "The Kamikuroiwaiwakage Site ( 上黒岩岩陰遺跡 , Kamikuroiwaiwakage iseki ) is an archaeological site consisting of a Jōmon period rock shelter dwelling in the Mikawa neighborhood of the typo of Kumakōgen , Ehime Prefecture in the island of Shikoku Japan.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kamikuroiwaiwakage Site",
+        "url": "https://en.wikipedia.org/wiki/Kamikuroiwaiwakage_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "kamikuroiwa-iwakage-site-69f4ac1c",
+      "kind": "interpretation",
+      "note": "A pebble engraved with a female figure, called a Venus, is said to have been made with a sharp flake tool, and its use as an object of worship has been suggested.",
+      "old": -1,
+      "part": "",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "信仰の対象だった可能性が指摘されている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上黒岩岩陰遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%BB%92%E5%B2%A9%E5%B2%A9%E9%99%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "carbon"
+      ],
+      "id": "kamikuroiwa-iwakage-site-75380b16",
+      "kind": "interpretation",
+      "note": "The authors note their dog-burial dates are not consistent with earlier archaeological interpretations of the site.",
+      "old": -1,
+      "part": "layer 4 burials",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "Although these results are not consistent with previous archeological interpretations for this site",
+      "source": {
+        "class": "curated",
+        "credit": "Anthropological Science (J-STAGE)",
+        "title": "Radiocarbon dating of one human and two dog burials from the Kamikuroiwa rock shelter site, Ehime Prefecture",
+        "url": "https://www.jstage.jst.go.jp/article/ase/123/2/123_150309/_html/-char/en"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave",
+        "outcrop"
+      ],
+      "id": "kamikuroiwa-iwakage-site-828970e6",
+      "kind": "observation",
+      "note": "The site lies in the shadow of a 30-meter-high limestone outcrop, and the center of the ruins extends from the north end to the southwest side of the rock wall.",
+      "old": -1,
+      "part": "general",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "It is in the shadow of a 30-meter-high limestone outcrop, the center of the ruins extends from the north end to the southwest side of the rock wall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kamikuroiwaiwakage Site",
+        "url": "https://en.wikipedia.org/wiki/Kamikuroiwaiwakage_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "kamikuroiwa-iwakage-site-979a1d75",
+      "kind": "observation",
+      "note": "A total of 28 sets of human remains were also found, notably a female human hipbone with a deer-antler javelin stuck in it, believed to have been part of a posthumous ritual, as well as a female statue carved into a stone using a sharp flake stone tool, which may have been a ritual object.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "A total of 28 sets of human remains were also found, notably a female human hipbone with a deer-antler javelin stuck in it, believed to have been part of a posthumous ritual, as well as a female statue carved into a stone using a sharp flake stone tool, which may have been a ritual object.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kamikuroiwaiwakage Site",
+        "url": "https://en.wikipedia.org/wiki/Kamikuroiwaiwakage_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "kamikuroiwa-iwakage-site-a55ac50d",
+      "kind": "interpretation",
+      "note": "The same paper reads the engraved batons as symbols of sexual intercourse, comparable to marks on Eurasian Palaeolithic ivory objects.",
+      "old": -1,
+      "part": "",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "These shapes and patterns are the symbols of sexual intercourse which represent female genital organs on priapic ivories in Eurasia.",
+      "source": {
+        "class": "curated",
+        "credit": "National Museum of Japanese History repository",
+        "title": "旧石器時代の女性像と線刻棒 (Bulletin of the National Museum of Japanese History 172)",
+        "url": "https://rekihaku.repo.nii.ac.jp/records/2010"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "carbon"
+      ],
+      "id": "kamikuroiwa-iwakage-site-b1e88fd3",
+      "kind": "phase",
+      "note": "A pottery fragment from the same layer as the figure is dated to about 14,500 years ago, among the oldest in the world at the time of its discovery.",
+      "old": 14550,
+      "part": "",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "同じ 土層 からはおよそ1万4千5百年前の、発見当時としては世界最古級の土器片も出土した。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上黒岩岩陰遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%BB%92%E5%B2%A9%E5%B2%A9%E9%99%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": 14550
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "carbon"
+      ],
+      "id": "kamikuroiwa-iwakage-site-b3a717bd",
+      "kind": "phase",
+      "note": "A direct radiocarbon study put the human burial in the middle Initial Jōmon (8977-8725 cal BP) and the two dog burials in the latest Initial or earliest Early Jōmon (7414-7273 cal BP).",
+      "old": 9030,
+      "part": "layer 4 burials",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "the human thought to have been buried with the dogs was assigned to the middle Initial Jomon period (8977–8725 calBP), whereas, on the other hand, dates for the dog burials are very close to each other and were assigned to the latest Initial Jomon or the initial Early Jomon periods (7414–7273 calBP)",
+      "source": {
+        "class": "curated",
+        "credit": "Anthropological Science (J-STAGE)",
+        "title": "Radiocarbon dating of one human and two dog burials from the Kamikuroiwa rock shelter site, Ehime Prefecture",
+        "url": "https://www.jstage.jst.go.jp/article/ase/123/2/123_150309/_html/-char/en"
+      },
+      "young": 7320
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "layers"
+      ],
+      "id": "kamikuroiwa-iwakage-site-d4ce2059",
+      "kind": "phase",
+      "note": "Radiocarbon dates given for the deposit are 17,000 ± 300 BP for layer 6 and 12,165 ± 600 BP for layer 11.",
+      "old": -1,
+      "part": "layers 6 and 11",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "年代測定 では6層が1万7000±300B.P.、11層が1万2165±600B.P.。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上黒岩岩陰遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%BB%92%E5%B2%A9%E5%B2%A9%E9%99%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "kamikuroiwa-iwakage-site-d74197b2",
+      "kind": "interpretation",
+      "note": "The female statue may have been a ritual object.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "which may have been a ritual object",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kamikuroiwaiwakage Site",
+        "url": "https://en.wikipedia.org/wiki/Kamikuroiwaiwakage_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "kamikuroiwa-iwakage-site-da36f1c6",
+      "kind": "observation",
+      "note": "A hip bone with a javelin point in it, first taken as a man's of the Early Jōmon, was in a later report a woman who had given birth, pierced around death, with a possible post-death ritual.",
+      "old": -1,
+      "part": "",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "のちの報告書によれば、経産婦の腰骨で、生前かまたは死後まもなく刺突されたものであろうという。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上黒岩岩陰遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%BB%92%E5%B2%A9%E5%B2%A9%E9%99%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "tool"
+      ],
+      "id": "kamikuroiwa-iwakage-site-e2ac0b6a",
+      "kind": "observation",
+      "note": "Layer 9 yielded fine-ridge-line pottery, tanged points, and seven engraved chlorite-schist stone slabs from the Incipient Jōmon.",
+      "old": -1,
+      "part": "layer 9",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "第9層からは、縄文時代草創期の 細隆起線文土器 、有舌 尖頭器 、矢柄研磨器、削器、 礫器 、緑泥片岩製の 礫石 に線刻した岩版7個などが一括して出土している。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上黒岩岩陰遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%BB%92%E5%B2%A9%E5%B2%A9%E9%99%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "kamikuroiwa-iwakage-site-e97c6835",
+      "kind": "observation",
+      "note": "A female statue was carved into a stone using a sharp flake stone tool at the site.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kamikuroiwa Iwakage Site",
+      "quote": "a female statue carved into a stone using a sharp flake stone tool",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kamikuroiwaiwakage Site",
+        "url": "https://en.wikipedia.org/wiki/Kamikuroiwaiwakage_Site"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "As6022014",
+      "credit": "As6022014 · Public domain",
+      "kind": "Images",
+      "label": "Kamikuroiwa Iwakage Site · Kamikuroiwaiseki",
+      "license": "Public domain",
+      "place": "Kamikuroiwa Iwakage Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Kamikuroiwaiseki.jpg/500px-Kamikuroiwaiseki.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kamikuroiwaiseki.jpg"
+    }
+  ],
+  "site": "Kamikuroiwa Iwakage Site"
+}

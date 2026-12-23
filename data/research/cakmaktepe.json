@@ -1,0 +1,298 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "cakmaktepe-02af96cb",
+      "kind": "observation",
+      "note": "Conical holes of varied size and depth are cut into the bedrock inside buildings, read by the excavators as mortars.",
+      "old": -1,
+      "part": "",
+      "place": "Çakmaktepe",
+      "quote": "Inside the buildings, conical holes of various sizes and depths are carved into the bedrock",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cakmaktepe-10b2a3e0",
+      "kind": "phase",
+      "note": "Turkish Wikipedia dates the site to the start of the Pre-Pottery Neolithic A, 10000-9500 BCE with a query mark, based on El-Khiam type points in the flaked stone.",
+      "old": 12000,
+      "part": "",
+      "place": "Çakmaktepe",
+      "quote": "Çakmaktepe yerleşimi Çanak Çömleksiz Neolitik Çağ (PPNA) başına (MÖ. 10000-9500 ?) tarihlendirilmektedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Vikipedi katkıda bulunanlar · CC BY-SA 4.0",
+        "title": "Çakmaktepe",
+        "url": "https://tr.wikipedia.org/wiki/%C3%87akmaktepe"
+      },
+      "young": 11500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cakmaktepe-1db5dadd",
+      "kind": "observation",
+      "note": "The communal building was deliberately and carefully backfilled in a short time, with stones set in rows within the fill.",
+      "old": -1,
+      "part": "Communal building",
+      "place": "Çakmaktepe",
+      "quote": "It appears that this special/communal building was intentionally filled in a short period of time rather than by a natural process.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cakmaktepe-30160d76",
+      "kind": "observation",
+      "note": "The settlement, about 150 m across at 670 m on the Fatik Mountains limestone plateau, was spotted in satellite imagery in the first year of the Şanlıurfa survey.",
+      "old": -1,
+      "part": "",
+      "place": "Çakmaktepe",
+      "quote": "Çakmaktepe was discovered as a result of satellite imagery analysis and later that year, joint excavations were initiated with Çukurova University and Şanlıurfa Archaeological Museum",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cakmaktepe-309177c4",
+      "kind": "interpretation",
+      "note": "Turkish Wikipedia calls it one of the earliest known settlements of sedentary hunter-gatherers in Anatolia under excavation, earlier in the settling process than Göbeklitepe and its neighbours.",
+      "old": -1,
+      "part": "",
+      "place": "Çakmaktepe",
+      "quote": "Çakmaktepe yerleşik yaşama geçmiş avcı-toplayıcıların Anadolu’da şimdiye kadar tespit edilmiş ve kazısı yapılmakta olan en eski yerleşimlerinden bir tanesidir",
+      "source": {
+        "class": "curated",
+        "credit": "Vikipedi katkıda bulunanlar · CC BY-SA 4.0",
+        "title": "Çakmaktepe",
+        "url": "https://tr.wikipedia.org/wiki/%C3%87akmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "cakmaktepe-4a986963",
+      "kind": "observation",
+      "note": "Fragments of well-worked pillars lay close to the large communal building.",
+      "old": -1,
+      "part": "Communal building",
+      "place": "Çakmaktepe",
+      "quote": "Fragments of well-worked pillars were also unearthed in the immediate vicinity of the building",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cakmaktepe-951260fd",
+      "kind": "interpretation",
+      "note": "The project reads rock-cut buildings near 16 m wide as evidence that early sedentary hunter-gatherers gathered as communities through shared building.",
+      "old": -1,
+      "part": "",
+      "place": "Çakmaktepe",
+      "quote": "not only sought food but also brought communities together by emphasizing social connections and communal life",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cakmaktepe-9eaee712",
+      "kind": "observation",
+      "note": "Grinding stones and slabs indicate that wild plants were gathered and ground here.",
+      "old": -1,
+      "part": "",
+      "place": "Çakmaktepe",
+      "quote": "The groundstones and grinding slabs unearthed during the excavations indicate that wild plants were collected and ground during this period.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead"
+      ],
+      "id": "cakmaktepe-a631d231",
+      "kind": "observation",
+      "note": "Small finds include stone vessels and stone beads.",
+      "old": -1,
+      "part": "",
+      "place": "Çakmaktepe",
+      "quote": "The small finds from Çakmaktepe include stone vessels and ornaments such as stone beads.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "outcrop"
+      ],
+      "id": "cakmaktepe-b4d81026",
+      "kind": "observation",
+      "note": "Dwellings of 3 to 5 m diameter use bedrock as floor, with gravel floors laid where the rock slopes.",
+      "old": -1,
+      "part": "",
+      "place": "Çakmaktepe",
+      "quote": "The bedrock was used as the floors of the dwellings with diameters ranging from 3-5 m",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cakmaktepe-c2d15c30",
+      "kind": "observation",
+      "note": "Early animal bone identification lists wild cattle, horses, pigs, gazelles and rabbits, and hunting traps lie around the settlements.",
+      "old": -1,
+      "part": "",
+      "place": "Çakmaktepe",
+      "quote": "Preliminary identification of animal bones unearthed during the excavations indicates the presence of wild species such as cattle, horses, pigs, gazelles, and rabbits.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cakmaktepe-d3209502",
+      "kind": "observation",
+      "note": "One circular communal building, about 16 m across, is carved into the bedrock and had no partition walls, only a bench and post holes.",
+      "old": -1,
+      "part": "Communal building",
+      "place": "Çakmaktepe",
+      "quote": "It is a circular building with a diameter of about 16 m, built by carving the floor into the bedrock in correlation with the topography of the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cakmaktepe-f0202ee4",
+      "kind": "observation",
+      "note": "In a second communal building, burnt skulls of wild cattle, sheep and equids had been placed at the foot of the walls.",
+      "old": -1,
+      "part": "Second communal building",
+      "place": "Çakmaktepe",
+      "quote": "skulls of wild cattle, sheep, and equids were found deliberately placed at the foot of the walls inside the building after having been burned outside",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cakmaktepe-f2ed0ce3",
+      "kind": "interpretation",
+      "note": "The excavators suggest that the skull deposits point to ritual use of these buildings.",
+      "old": -1,
+      "part": "",
+      "place": "Çakmaktepe",
+      "quote": "Such practices suggest that these buildings may have been used for ritual purposes.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Fatma Şahin",
+      "credit": "Fatma Şahin · CC0",
+      "kind": "Images",
+      "label": "Çakmaktepe · general view of the hilltop settlement",
+      "license": "CC0",
+      "place": "Çakmaktepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Cakmaktepe_general_view.jpg/500px-Cakmaktepe_general_view.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cakmaktepe_general_view.jpg"
+    },
+    {
+      "author": "Ödüllü",
+      "credit": "Ödüllü · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Çakmaktepe · Building 10, a rock-cut communal building",
+      "license": "CC BY-SA 4.0",
+      "place": "Çakmaktepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Cakmaktepe_building_10.jpg/500px-Cakmaktepe_building_10.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cakmaktepe_building_10.jpg"
+    },
+    {
+      "author": "Fatma Şahin",
+      "credit": "Fatma Şahin · CC0",
+      "kind": "Images",
+      "label": "Çakmaktepe · wild cattle skull from a communal building",
+      "license": "CC0",
+      "place": "Çakmaktepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Cakmaktepe_aurochs.jpg/500px-Cakmaktepe_aurochs.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cakmaktepe_aurochs.jpg"
+    }
+  ],
+  "site": "Çakmaktepe"
+}

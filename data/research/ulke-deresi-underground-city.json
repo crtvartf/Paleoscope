@@ -1,0 +1,86 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ulke-deresi-underground-city-0c2dade0",
+      "kind": "observation",
+      "note": "Near the start of the rock ridge, galleries mostly run north-south beside a three-aisled rock-cut church whose eastern apse has largely collapsed.",
+      "old": -1,
+      "part": "",
+      "place": "Ülke Deresi Underground City",
+      "quote": "Kayaç silsilesinin başlangıç noktasına yakın yerde geneli kuzey-güney yönde uzanan galerilerin yanında kayaya oyma üç sahınlı doğu yönde apsisi büyük oranda yıkılmış olan kilise yapısı vardır.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bozköy, Çiftlik",
+        "url": "https://tr.wikipedia.org/wiki/Bozk%C3%B6y,_%C3%87iftlik"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ulke-deresi-underground-city-146d58c1",
+      "kind": "observation",
+      "note": "Simple grave hollows run east-west beside rows of mostly single-room galleries in the rock masses.",
+      "old": -1,
+      "part": "",
+      "place": "Ülke Deresi Underground City",
+      "quote": "Vadi içerisindeki peribacası kütleleri içlerinde ve yamacın kuzey doğrultusundaki kayaç kütleleri içlerinde doğu-batı yönde basit mezar oyukları yanında geneli tek oda şeklinde galeri dizileri mevcuttur.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bozköy, Çiftlik",
+        "url": "https://tr.wikipedia.org/wiki/Bozk%C3%B6y,_%C3%87iftlik"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ulke-deresi-underground-city-5b9fce83",
+      "kind": "observation",
+      "note": "The article gives a location 1.5 km north-west of Bozköy and says it was cleaned in 2017.",
+      "old": -1,
+      "part": "",
+      "place": "Ülke Deresi Underground City",
+      "quote": "Gelemiş (Bozköy) kasabasında bulunan ve 2017 yılında tarafımızca temizlik çalışmaları yapılan Ülke Deresi (Tıraz) Yeraltı Şehri; kasabanın kuzeybatı yönünde kasabaya ortalama 1.5 km. uzaklıktadır.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bozköy, Çiftlik",
+        "url": "https://tr.wikipedia.org/wiki/Bozk%C3%B6y,_%C3%87iftlik"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "stonetype"
+      ],
+      "id": "ulke-deresi-underground-city-e0547d0a",
+      "kind": "observation",
+      "note": "The settlement lies on a fan-shaped slope at the valley head, among fairy chimneys of volcanic tuff.",
+      "old": -1,
+      "part": "",
+      "place": "Ülke Deresi Underground City",
+      "quote": "Ülke Deresi (Tıraz) yeraltı yerleşimi vadi başlangıcında yelpaze formundaki yamaç yapısı içerisinde volkanik karakterli tüf kayaçlarla oluşan peribacaları vardır.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bozköy, Çiftlik",
+        "url": "https://tr.wikipedia.org/wiki/Bozk%C3%B6y,_%C3%87iftlik"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ülke Deresi Underground City"
+}

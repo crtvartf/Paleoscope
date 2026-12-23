@@ -1,0 +1,250 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "idojiri-site-2a9cf9b2",
+      "kind": "observation",
+      "note": "The Idojiri site is located at the southeastern foot of Mount Yatsugatake at an elevation of 800 to 1000 meters, with abundant spring water, which drains on a gentle slope towards the Fuji River .",
+      "old": -1,
+      "part": "water management",
+      "place": "Idojiri Site",
+      "quote": "The Idojiri site is located at the southeastern foot of Mount Yatsugatake at an elevation of 800 to 1000 meters, with abundant spring water, which drains on a gentle slope towards the Fuji River .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Idojiri ruins",
+        "url": "https://en.wikipedia.org/wiki/Idojiri_ruins"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "idojiri-site-4f57fddc",
+      "kind": "interpretation",
+      "note": "The chipped axes are thought to be digging tools for clearing trees and roots, and the grinding slabs and hollowed stones for processing nuts such as acorns.",
+      "old": -1,
+      "part": "",
+      "place": "Idojiri Site",
+      "quote": "打製石斧は雑木林の伐採や根茎、球根などの土掘り道具で、石皿・凹石は ドングリ など加工が必要な 堅果 の調理用であったと考えられている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "井戸尻遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E5%B0%BB%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "house"
+      ],
+      "id": "idojiri-site-64d9d0eb",
+      "kind": "observation",
+      "note": "Large deep bowls carry abstract designs, some perhaps showing animal or human heads; twelve intact pots came from one building.",
+      "old": -1,
+      "part": "",
+      "place": "Idojiri Site",
+      "quote": "建物跡から12個の完形の土器が出土している。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "井戸尻遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E5%B0%BB%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "house"
+      ],
+      "id": "idojiri-site-65e64a7b",
+      "kind": "observation",
+      "note": "Stone tools are mostly hollowed stones, chipped axes and grinding slabs; building 3 had 43 chipped axes and 10 hollowed stones.",
+      "old": -1,
+      "part": "",
+      "place": "Idojiri Site",
+      "quote": "3号建物跡からは打製石斧が43個、凹石が10個検出されている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "井戸尻遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E5%B0%BB%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "idojiri-site-6862ead6",
+      "kind": "interpretation",
+      "note": "Fujimori Eiichi argued from Idojiri and nearby sites for Jōmon farming, against the view that Jōmon society was based on hunting and gathering; no cultivated plant was found to prove it.",
+      "old": -1,
+      "part": "",
+      "place": "Idojiri Site",
+      "quote": "しかし、農耕の存在をはっきりと証明する栽培植物が検出されなかった。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "井戸尻遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E5%B0%BB%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "idojiri-site-798ae2aa",
+      "kind": "observation",
+      "note": "Idojiri is a settlement of mainly the Middle Jōmon on ridges and terraces at 800-1000 m on the south side of Yatsugatake, and is part of a cluster of sites (Idojiri, Sori, Tōnai and others) known as the Idojiri site group.",
+      "old": -1,
+      "part": "",
+      "place": "Idojiri Site",
+      "quote": "井戸尻遺跡は八ヶ岳南麓、海抜800メートル～1000メートルの尾根や台地上に立地する。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "井戸尻遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E5%B0%BB%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "statue"
+      ],
+      "id": "idojiri-site-a9b64ea9",
+      "kind": "observation",
+      "note": "The Tōnai finds, including a half-human, half-frog design perforated-rim pot, are a National Important Cultural Property.",
+      "old": -1,
+      "part": "",
+      "place": "Idojiri Site",
+      "quote": "藤内遺跡から出土した半人半蛙文 有孔鍔付土器 を含む土器、土製品、石器は「長野県藤内遺跡出土品」の名称で国の 重要文化財 に指定されている",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "井戸尻遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E5%B0%BB%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "idojiri-site-c7d6c1a9",
+      "kind": "observation",
+      "note": "The Idojiri site was excavated numerous times from 1949 onwards.",
+      "old": -1,
+      "part": "general",
+      "place": "Idojiri Site",
+      "quote": "The Idojiri site was excavated numerous times from 1949 onwards.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Idojiri ruins",
+        "url": "https://en.wikipedia.org/wiki/Idojiri_ruins"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "idojiri-site-f547fa64",
+      "kind": "phase",
+      "note": "The peak was the middle of the Middle Jōmon, whose pots are named Tōnai and Idojiri types.",
+      "old": -1,
+      "part": "",
+      "place": "Idojiri Site",
+      "quote": "中期中葉の最盛期の土器は、土器形式で藤内式や井戸尻式と呼ばれる。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "井戸尻遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E5%B0%BB%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "idojiri-site-f5d6cfe9",
+      "kind": "observation",
+      "note": "Over 50 middle Jōmon period ruins lie in the immediate area surrounding the Idojiri site because of abundant spring water.",
+      "old": -1,
+      "part": "general",
+      "place": "Idojiri Site",
+      "quote": "Over 50 middle Jōmon period ruins in the immediate area surrounding the Idojiri site because of abundant spring water.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Idojiri ruins",
+        "url": "https://en.wikipedia.org/wiki/Idojiri_ruins"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "idojiri-site-f5e2870a",
+      "kind": "observation",
+      "note": "Excavation at Idojiri itself was carried out from 1958, after Tōnai was dug in 1953.",
+      "old": -1,
+      "part": "",
+      "place": "Idojiri Site",
+      "quote": "井戸尻遺跡の発掘調査が行われ",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "井戸尻遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%BA%95%E6%88%B8%E5%B0%BB%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Takuma-sa",
+      "credit": "Takuma-sa · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Idojiri Site · Idojiri ruins",
+      "license": "CC BY-SA 3.0",
+      "place": "Idojiri Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Idojiri_ruins.JPG/500px-Idojiri_ruins.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Idojiri_ruins.JPG"
+    },
+    {
+      "author": "Takuma-sa",
+      "credit": "Takuma-sa · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Idojiri Site · Idojiri-type Jōmon pot",
+      "license": "CC BY-SA 3.0",
+      "place": "Idojiri Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Jomon_pottery-Idojiri.JPG/500px-Jomon_pottery-Idojiri.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Jomon_pottery-Idojiri.JPG"
+    }
+  ],
+  "site": "Idojiri Site"
+}

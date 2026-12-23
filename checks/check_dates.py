@@ -63,15 +63,15 @@ def check(page):
     page.keyboard.press('Escape')
     page.click('#brand')
     page.fill('#query','Tas Tepeler')
-    assert page.locator('.row').count()==4
+    assert page.locator('.row').count()==9
     page.fill('#query','Turkey')
     assert not page.is_checked('#limitAge')
-    assert page.locator('.row').count()==48
+    assert page.locator('.row').count()==85
     page.click('#featurePicker')
     page.click('[data-glyph=under]')
     page.click('#doneFeatures')
-    assert page.locator('.row').count()==3
-    assert page.inner_text('#results').count('Undated')==1
+    assert page.locator('.row').count()==30
+    assert page.inner_text('#results').count('Undated')==19
     page.locator('.row',has_text='Özkonak').click()
     assert 'Undated' in page.text_content('#match')
     page.click('#brand')
@@ -85,7 +85,7 @@ def check(page):
     page.click('#featurePicker')
     page.click('[data-glyph=pyramid]')
     page.click('#doneFeatures')
-    assert page.inner_text('#counts')=='16 sites'
+    assert page.inner_text('#counts')=='28 sites'
     page.fill('#query','Giza')
     assert 'Giza' in page.inner_text('#results')
     assert 'Burial' not in page.inner_text('#results')
@@ -98,7 +98,7 @@ def check(page):
     page.click('.row')
     assert 'Disputed proposal' not in page.text_content('#match')
     page.click('#match')
-    assert page.locator('.phase').count()==14
+    assert page.locator('.phase').count()==17
     page.wait_for_timeout(800)
     page.screenshot(path='/tmp/giza-phases.png')
     page.click('.editor summary')

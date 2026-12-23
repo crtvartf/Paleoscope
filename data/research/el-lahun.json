@@ -1,0 +1,713 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-lahun-07f87c00",
+      "kind": "observation",
+      "note": "The El-Lahun Survey Project, initiated by the Museum of Fine Arts, seeks to address significant gaps in the archaeological knowledge of the El-Lahun site, specifically focusing on documentation deficiencies, site deterioration, and the integration of material culture with philological and ethnographic studies.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "El Lahun",
+      "quote": "The El-Lahun Survey Project, initiated by the Museum of Fine Arts, seeks to address significant gaps in the archaeological knowledge of the El-Lahun site, specifically focusing on documentation deficiencies, site deterioration, and the integration of material culture with philological and",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · El Lahun",
+        "title": "(PDF) El-Lahun Survey Project: The Archaeological Mission of the Museum of Fine Arts",
+        "url": "https://www.academia.edu/401845/El_Lahun_Survey_Project_The_Archaeological_Mission_of_the_Museum_of_Fine_Arts"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "el-lahun-0c4a1031",
+      "kind": "observation",
+      "note": "It is located west of the town and the first entrance discovered was found on the south side farther away from the pyramid than expected.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Pyramid of Senusret II",
+      "quote": "It is located west of the town and the first entrance discovered was found on the south side farther away from the pyramid than expected.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "el-lahun-0d5e3463",
+      "kind": "observation",
+      "note": "In the Bashkatib cemetery, there have been multiple types of burials found: open graves, shallow shaft tombs, stairway tombs, and deep shaft tombs.",
+      "old": -1,
+      "part": "Bashkatib cemetery",
+      "place": "Shafts",
+      "quote": "In the Bashkatib cemetery, there have been multiple types of burials found: open graves, shallow shaft tombs, stairway tombs, and deep shaft tombs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "el-lahun-0ed464bb",
+      "kind": "observation",
+      "note": "The article calls the small north-side pyramid either the Queen's Pyramid or a subsidiary pyramid, so its role is not fixed.",
+      "old": -1,
+      "part": "",
+      "place": "Queen's pyramid of Senusret II",
+      "quote": "Also on the north side is the Queen's Pyramid or subsidiary pyramid",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "under"
+      ],
+      "id": "el-lahun-1e0f4fdd",
+      "kind": "observation",
+      "note": "In front of each mastaba is a narrow shaft leading down to the burial chamber underneath.",
+      "old": -1,
+      "part": "north-side mastabas",
+      "place": "Pyramid of Senusret II",
+      "quote": "In front of each mastaba is a narrow shaft leading down to the burial chamber underneath.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-lahun-4e8875b2",
+      "kind": "observation",
+      "note": "The fourth wall may have collapsed and been washed away during the annual inundation or covered due to the cultivation in the area.",
+      "old": -1,
+      "part": "town walls",
+      "place": "El Lahun",
+      "quote": "The fourth wall may have collapsed and been washed away during the annual inundation or covered due to the cultivation in the area.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-lahun-5b133378",
+      "kind": "observation",
+      "note": "North of the pyramid lay the king's pyramid town, now called Kahun, with a Royal Ontario Museum team re-recording architecture there since 1989.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret II",
+      "quote": "To the north, lay Senusret II's pyramid town",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-lahun-6c6a3d0c",
+      "kind": "observation",
+      "note": "Lepsius surveyed the pyramid in the 1840s; Petrie made the first comprehensive excavation about fifty years later.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret II",
+      "quote": "Fifty years later, Flinders Petrie conducted the first comprehensive excavations there.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-lahun-7133015a",
+      "kind": "interpretation",
+      "note": "A temple inspectional protocol discussed in the study is interpreted as a reference to the valley temple and the eastern temple at the pyramid.",
+      "old": -1,
+      "part": "valley temple",
+      "place": "El Lahun",
+      "quote": "A temple inspectional protocol discussed in the study is interpreted as a reference to the valley temple and the eastern temple at the pyramid",
+      "source": {
+        "class": "curated",
+        "credit": "Zoltán Horváth · 2006",
+        "title": "What was the “August Chamber” of el-Lahun? A Lexicographical Approach to the Cult Complex of Sesostris II",
+        "url": "https://doi.org/10.1556/aant.46.2006.1-2.12"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-lahun-77619b1c",
+      "kind": "observation",
+      "note": "The town and pyramid complex at El Lahun was founded by Senusret II.",
+      "old": -1,
+      "part": "foundation",
+      "place": "El Lahun",
+      "quote": "is a town and pyramid complex in Faiyum , Egypt founded by Senusret II",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-lahun-8567c384",
+      "kind": "observation",
+      "note": "Flinders Petrie first excavated El Lahun in 1889-1890: he mapped the town of Kahun, located the pyramid's entrance, found many objects of daily life, and returned in 1920.",
+      "old": -1,
+      "part": "excavation history",
+      "place": "Tunnels",
+      "quote": "He mapped the town of Kahun, located the pyramid's entrance, found many objects of daily life, and returned in 1920 to continue his work.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-lahun-8c51a138",
+      "kind": "observation",
+      "note": "The mudbrick 'acropolis' building at Lahun stands on a platform carved down from existing stone.",
+      "old": -1,
+      "part": "acropolis building",
+      "place": "El Lahun",
+      "quote": "The platform the mudbrick building was built on was carved out of stone that already existed; it was only carved down to create the platform.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "el-lahun-8c772f1d",
+      "kind": "interpretation",
+      "note": "Petrie took a gold uraeus found in the looted chambers as proof that the pyramid held Senusret II's burial.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret II",
+      "quote": "which convinced him that the pyramid was the sight of Senusret II's burial.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-lahun-afe848c0",
+      "kind": "observation",
+      "note": "The paper attempts to reconstruct the room programme of the dismantled valley temple of Sesostris II based on the data preserved on hieratic papyri from the site and a comparison with the mortuary temple of Sesostris III at South Abydos and the ka-chapel at Ezbet Rushdi.",
+      "old": -1,
+      "part": "valley temple",
+      "place": "Church",
+      "quote": "The paper attempts to reconstruct the room programme of the dismantled valley temple of Sesostris II based on the data preserved on hieratic papyri from the site and a comparison with the mortuary temple of Sesostris III at South Abydos and the ka-chapel at Ezbet Rushdi.",
+      "source": {
+        "class": "curated",
+        "credit": "Zoltán Horváth · 2006",
+        "title": "What was the “August Chamber” of el-Lahun? A Lexicographical Approach to the Cult Complex of Sesostris II",
+        "url": "https://doi.org/10.1556/aant.46.2006.1-2.12"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-lahun-bb5c9c4b",
+      "kind": "observation",
+      "note": "The Pyramid of Senusret II is located near the modern town and is often called the Pyramid of Lahun.",
+      "old": -1,
+      "part": "location",
+      "place": "Pyramid of Senusret II",
+      "quote": "The Pyramid of Senusret II ( Greek : Sesostris II ) is located near the modern town, and is often called the Pyramid of Lahun.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "el-lahun-e4bc0bd4",
+      "kind": "observation",
+      "note": "Re-excavation of the area in 2009 by Egyptian archaeologists revealed a cache of pharaonic-era mummies in brightly painted wooden coffins in the sand-covered desert rock surrounding the pyramid.",
+      "old": -1,
+      "part": "2009 re-excavation",
+      "place": "El Lahun",
+      "quote": "Re-excavation of the area in 2009 by Egyptian archaeologists revealed a cache of pharaonic-era mummies in brightly painted wooden coffins in the sand-covered desert rock surrounding the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "el-lahun-e5bba6d8",
+      "kind": "interpretation",
+      "note": "The north-side pyramid is believed to be for Queen Atmuneferu on the basis of an inscription.",
+      "old": -1,
+      "part": "",
+      "place": "Queen's pyramid of Senusret II",
+      "quote": "believed to have been for Queen Atmuneferu based on the inscription.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "El Lahun",
+        "url": "https://en.wikipedia.org/wiki/El_Lahun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "el-lahun-f928721a",
+      "kind": "phase",
+      "note": "Proposed reign dates for Senusret II vary between sources; the earliest range listed, c. 1900-1880 BCE, is plotted here for the pyramid's building.",
+      "old": 3900,
+      "part": "",
+      "place": "Pyramid of Senusret II",
+      "quote": "Proposed dates for Senusret II's reign: c. 1900–1880 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": 3880
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "pyramid-of-senusret-ii-0935f19f",
+      "kind": "observation",
+      "note": "The passage chamber is uneven, averaging 3.19 m north-south by 6.90 m east-west, and was found filled with debris rock from an unknown source.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Senusret II",
+      "quote": "The 'passage chamber' is uneven with an average length of 3.19 m (10 ft 6 in) north–south and 6.90 m (22 ft 8 in) east–west, and was found filled with debris rock from an unknown source.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "pyramid-of-senusret-ii-160bfe09",
+      "kind": "interpretation",
+      "note": "The exit passage points toward the circumpolar stars, which the pharaoh was believed to join in the afterlife.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Senusret II",
+      "quote": "This served a religious function by pointing the exit passage towards the circumpolar stars, which the pharaoh joined in the afterlife.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "ceramic",
+        "under"
+      ],
+      "id": "pyramid-of-senusret-ii-2de028d5",
+      "kind": "observation",
+      "note": "A shaft held a small pit containing an immaculately thrown red pottery bowl and probably the bones of a calf, found scattered on the floor.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Pyramid of Senusret II",
+      "quote": "The shaft had a small pit containing an immaculately thrown red pottery bowl and probably also the bones of a calf that were found scattered around the floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-4923364b",
+      "kind": "observation",
+      "note": "The princess’s tomb was reached by a wide shaft 8.64 m deep.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Pyramid of Senusret II",
+      "quote": "The princess's tomb was accessed from a wide shaft 8.64 m (28 ft 4 in) deep.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-5201b58d",
+      "kind": "observation",
+      "note": "Tomb 9 is the westernmost of four shaft tombs found on the pyramid’s south side.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Pyramid of Senusret II",
+      "quote": "'Tomb 9' is the westernmost of the four shaft tombs discovered on the pyramid's south side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "under"
+      ],
+      "id": "pyramid-of-senusret-ii-6b2eb5e1",
+      "kind": "observation",
+      "note": "The substructure has two entrances: a shaft 11.1 m deep directly above the tomb, and a long staircase 1.9 m wide that descends from the west to meet the shaft at its base.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Pyramid of Senusret II",
+      "quote": "It has two entrances: a 11.1 m (36 ft 5 in) deep shaft seated directly above the tomb, and a long 1.9 m (6 ft 3 in) wide staircase that descends from the west to meet the shaft at its base before turning north towards the tombs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "under"
+      ],
+      "id": "pyramid-of-senusret-ii-95b6ffdc",
+      "kind": "observation",
+      "note": "A second, larger shaft further south, beneath the floor of a princess’s tomb, was used to bring the sarcophagus and building materials into the substructure.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Pyramid of Senusret II",
+      "quote": "Instead, a second, larger shaft found further south beneath the floor of a princess's tomb was used for transporting the sarcophagus and building materials into the substructure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "under"
+      ],
+      "id": "pyramid-of-senusret-ii-9b97dbe3",
+      "kind": "observation",
+      "note": "In the antechamber of tomb 10, a pavement collapse revealed a secondary shaft joined to a long corridor that was originally closed with limestone blocks; robbers bypassed this by cutting away the corner wall between the rooms.",
+      "old": -1,
+      "part": "shafts and ventilation, unexcavated extent",
+      "place": "Pyramid of Senusret II",
+      "quote": "In the antechamber of 'tomb 10', a collapse in the pavement revealed a secondary shaft that connected on its east to a long north–south oriented corridor which was originally closed off by limestone blocks, but that defence had been circumvented by robbers cutting away the corner wall between the",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "pyramid-of-senusret-ii-a6561fde",
+      "kind": "observation",
+      "note": "A passage leads from the west end to the burial chamber; its final 0.48 m is lined with red granite rather than limestone.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Senusret II",
+      "quote": "In the west end is a passage to the burial chamber, the final 0.48 m (1 ft 7 in) of which is lined with red granite, rather than limestone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-senusret-ii-c7affddf",
+      "kind": "observation",
+      "note": "The substructure was designed to protect the tomb from thieves, but Petrie, delayed by months in finding the passage, found it had been robbed millennia earlier.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Senusret II",
+      "quote": "This was intended to protect the tomb from thieves, and while Petrie was delayed by months in discovering a passage to the substructure, he found that it had nevertheless been robbed millennia prior.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-dacc1d4c",
+      "kind": "observation",
+      "note": "The first shaft was used for the king’s burial rites but was too narrow for use in construction.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Pyramid of Senusret II",
+      "quote": "This first shaft was used for the burial rites of the king, but was too narrow for use in construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "shaft"
+      ],
+      "id": "pyramid-of-senusret-ii-e0dbfdfc",
+      "kind": "observation",
+      "note": "The entrance chamber lies about 16 m below ground level and measured 3.35 m north-south by 5.28 m east-west, up to a recessed room containing a deep well.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Senusret II",
+      "quote": "The entrance chamber sits about 16 m (52 ft 6 in) below ground level, and measured 3.35 m (11.0 ft) north–south by 5.28 m (17 ft 4 in) east–west up to a recessed room containing a deep well.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-senusret-ii-ef242135",
+      "kind": "observation",
+      "note": "The completed pyramid was cased in fine Tura limestone, set into a bedrock trench to prevent collapse in rain; Ramesses II plundered the casing in the Nineteenth Dynasty, as Petrie learned from an inscription.",
+      "old": -1,
+      "part": "construction sequence and reuse, unexcavated extent",
+      "place": "Pyramid of Senusret II",
+      "quote": "The completed pyramid was encased in fine Tura limestone, which was set into a trench cut into the bedrock intended to prevent a collapse during rainfall, that was plundered in the Nineteenth Dynasty by Ramesses II for his own projects as Petrie discovered from an inscription.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "under"
+      ],
+      "id": "pyramid-of-senusret-ii-f7df6102",
+      "kind": "observation",
+      "note": "The second shaft descends a further 4 m before opening west into a rock-cut chamber, with a 12.2 m corridor leading to the lower tomb.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Pyramid of Senusret II",
+      "quote": "The second shaft descends a further 4 m (13 ft) before opening on its west into a rock-cut chamber with a 12.2 m (40 ft) long corridor leading to the lower tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret II",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · El Lahun Pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/El_Lahun_Pyramid_01.JPG/500px-El_Lahun_Pyramid_01.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Lahun_Pyramid_01.JPG"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · El Lahun Pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/El_Lahun_Pyramid_04.JPG/500px-El_Lahun_Pyramid_04.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Lahun_Pyramid_04.JPG"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · El Lahun Pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/El_Lahun_Pyramid_07.JPG/500px-El_Lahun_Pyramid_07.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Lahun_Pyramid_07.JPG"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · El Lahun Pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/El_Lahun_Pyramid_08.JPG/500px-El_Lahun_Pyramid_08.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Lahun_Pyramid_08.JPG"
+    },
+    {
+      "author": "Tobeytravels",
+      "credit": "Tobeytravels · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · Side Passage of Senusret II's pyramid - Cropped derivative",
+      "license": "CC BY-SA 2.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Side_Passage_of_Senusret_II%27s_pyramid_-_Cropped_derivative.jpg/500px-Side_Passage_of_Senusret_II%27s_pyramid_-_Cropped_derivative.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Side_Passage_of_Senusret_II%27s_pyramid_-_Cropped_derivative.jpg"
+    },
+    {
+      "author": "TobeyTravels",
+      "credit": "TobeyTravels · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · Senusret II’s sarcophagus in his Lahun Pyramid",
+      "license": "CC BY-SA 2.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Senusret_II%E2%80%99s_sarcophagus_in_his_Lahun_Pyramid.jpg/500px-Senusret_II%E2%80%99s_sarcophagus_in_his_Lahun_Pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Senusret_II%E2%80%99s_sarcophagus_in_his_Lahun_Pyramid.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Queen's pyramid of Senusret II · queen's pyramid north of the pyramid of Senusret II",
+      "license": "CC BY-SA 3.0",
+      "place": "Queen's pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/LahunQueensPyramid.jpg/500px-LahunQueensPyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:LahunQueensPyramid.jpg"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Queen's pyramid of Senusret II · queen's pyramid and mastabas beside the pyramid of Senusret II",
+      "license": "CC BY-SA 3.0",
+      "place": "Queen's pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/El_Lahun_Pyramid_09.JPG/500px-El_Lahun_Pyramid_09.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Lahun_Pyramid_09.JPG"
+    }
+  ],
+  "site": "El Lahun"
+}

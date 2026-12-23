@@ -1,0 +1,240 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "torihama-shell-mound-10bf6227",
+      "kind": "observation",
+      "note": "A wood piece found in 1984 and tested by Tohoku University in 2011 was a lacquer-tree branch about 12,600 years old.",
+      "old": -1,
+      "part": "",
+      "place": "Torihama Shell Mound",
+      "quote": "およそ1万2600年前の ウルシ の枝であることが判った。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "鳥浜貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "layers"
+      ],
+      "id": "torihama-shell-mound-5f08c3d6",
+      "kind": "observation",
+      "note": "The shell midden lies 0 to 4 m below sea level in a waterlogged lowland at the south-east of Lake Mikata; layers hold shells, bones, wood, seeds, pots, stone and bone tools, lacquer and fibre objects.",
+      "old": -1,
+      "part": "",
+      "place": "Torihama Shell Mound",
+      "quote": "投棄されたものは、貝殻、動物骨、木や種子、葉、土器、石器、骨角器、木製品、漆製品、繊維製品など多彩である。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "鳥浜貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "torihama-shell-mound-6cb0c27c",
+      "kind": "observation",
+      "note": "The Shiibayama hill on which the site is located extended like a cape from the west to the east, and Lake Mikata extended to the tip of the hill.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Torihama Shell Mound",
+      "quote": "At that time, the Shiibayama hill on which the site is located extended like a cape from the west to the east, and Lake Mikata extended to the tip of the hill.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Torihama shell mound",
+        "url": "https://en.wikipedia.org/wiki/Torihama_shell_mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "layers"
+      ],
+      "id": "torihama-shell-mound-7adb88ab",
+      "kind": "observation",
+      "note": "A layer about 60 cm thick of finds about 5,500 years old held nut-seed, fish-bone and freshwater-shell layers, which show a seasonal diet.",
+      "old": -1,
+      "part": "",
+      "place": "Torihama Shell Mound",
+      "quote": "約5,500年前の遺物層が約60センチメートルの厚さで検出され",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "鳥浜貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "torihama-shell-mound-8eea287b",
+      "kind": "observation",
+      "note": "At the time it was used as a garbage dumping site, it was in the lake.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Torihama Shell Mound",
+      "quote": "At the time it was used as a garbage dumping site, it was in the lake.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Torihama shell mound",
+        "url": "https://en.wikipedia.org/wiki/Torihama_shell_mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "torihama-shell-mound-aff6ffcb",
+      "kind": "observation",
+      "note": "Three pit-dwelling foundations were found in 1984 on the south slope of Shiiyama hill, all Early Jōmon.",
+      "old": -1,
+      "part": "",
+      "place": "Torihama Shell Mound",
+      "quote": "遺跡北部の椎山丘陵の南斜面部から 竪穴建物 跡3軒分が1984年に検出された",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "鳥浜貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "torihama-shell-mound-ccfa6c46",
+      "kind": "observation",
+      "note": "Waterlogging preserved organic finds such as red-lacquered combs, axe handles, woven fabric, cords, gourds, hemp and burdock, so the site is called a Jōmon time capsule.",
+      "old": -1,
+      "part": "",
+      "place": "Torihama Shell Mound",
+      "quote": "「縄文の タイムカプセル 」と呼ばれることがある。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "鳥浜貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "layers"
+      ],
+      "id": "torihama-shell-mound-cd094ff2",
+      "kind": "phase",
+      "note": "Radiocarbon dating gave about 12,000 years ago at 7 m depth, about 8,000 years ago at 6 m and about 5,500 years ago at 3 m, with a peak of the village 6,000 to 5,500 years ago.",
+      "old": 12050,
+      "part": "",
+      "place": "Torihama Shell Mound",
+      "quote": "地下7メートルで今から約1万2000年前（縄文時代草創期）、約6メートルで約8000年前（縄文時代早期）、約3メートル下で約5500年前（縄文時代前期）",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "鳥浜貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A"
+      },
+      "young": 5550
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "torihama-shell-mound-d2df19bc",
+      "kind": "observation",
+      "note": "Two logboats were found: No. 1 from the Early Jōmon, 6.08 m long, then the oldest known in Japan, and No. 2 from the Late Jōmon, about 3,000 years ago.",
+      "old": -1,
+      "part": "",
+      "place": "Torihama Shell Mound",
+      "quote": "前者は縄文時代前期のもので、当時この期の丸木舟としては日本最古であったので第1号丸木舟と名付けられた",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "鳥浜貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "torihama-shell-mound-d741a0c1",
+      "kind": "observation",
+      "note": "The site is located in the area of Lake Mikata, one of the Mikata five lakes , near the confluence of Hasu and Takase Rivers, within the borders of the Wakasa Wan Quasi-National Park .",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Torihama Shell Mound",
+      "quote": "The site is located in the area of Lake Mikata, one of the Mikata five lakes , near the confluence of Hasu and Takase Rivers, within the borders of the Wakasa Wan Quasi-National Park .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Torihama shell mound",
+        "url": "https://en.wikipedia.org/wiki/Torihama_shell_mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "torihama-shell-mound-ea2288a2",
+      "kind": "phase",
+      "note": "The site was occupied mainly from the Incipient Jomon period to the Early Jomon period, from 12,000 to 5,000 years ago (10,000–3,000 BC).",
+      "old": 12000,
+      "part": "construction sequence and reuse",
+      "place": "Torihama Shell Mound",
+      "quote": "It is a waterlogged midden site that was occupied mainly from the Incipient Jomon period to the Early Jomon period from 12,000 to 5,000 years ago (10,000–3,000 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Torihama shell mound",
+        "url": "https://en.wikipedia.org/wiki/Torihama_shell_mound"
+      },
+      "young": 5000
+    }
+  ],
+  "images": [
+    {
+      "author": "Opqr",
+      "credit": "Opqr · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Torihama Shell Mound · Torihama hukugen",
+      "license": "CC BY-SA 4.0",
+      "place": "Torihama Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Torihama_hukugen.JPG/500px-Torihama_hukugen.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Torihama_hukugen.JPG"
+    }
+  ],
+  "site": "Torihama Shell Mound"
+}

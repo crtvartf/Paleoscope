@@ -1,0 +1,310 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kitakogane-shell-mound-1a7f3913",
+      "kind": "phase",
+      "note": "Official stage date given for the Kitakogane component: Stage IIa, about 5,000 to 3,500 BCE, within a wider Historic Site range of 5,000 to 2,000 BCE.",
+      "old": 7000,
+      "part": "",
+      "place": "Kitakogane Shell Mound",
+      "quote": "Stage IIa (ca. 5,000 BCE – 3,500 BCE) ( Historic Site: ca. 5,000 BCE – 2,000 BCE)",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Kitakogane Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/kitakogane"
+      },
+      "young": 1500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "midden"
+      ],
+      "id": "kitakogane-shell-mound-3f2ba0a5",
+      "kind": "observation",
+      "note": "A ritual place joins a shell mound with a burial area; graves hold human bones and the remains of rituals with animals, such as arranged deer cranial bones.",
+      "old": -1,
+      "part": "",
+      "place": "Kitakogane Shell Mound",
+      "quote": "A ritual place integrates a shell mound and a burial area where graves with human bones and the remains of rituals involving animals, such as the arranged cranial bones of deer, have been discovered.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Kitakogane Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/kitakogane"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "kitakogane-shell-mound-5ca56c5d",
+      "kind": "interpretation",
+      "note": "Because most grinding stones were found broken, the spring-side area is read as a ritual ground where stone tools were disposed of.",
+      "old": -1,
+      "part": "",
+      "place": "Kitakogane Shell Mound",
+      "quote": "Most of these were broken when found, indicating that the place was used as a ritual ground for the disposal of stone tools.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Kitakogane Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/kitakogane"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "kitakogane-shell-mound-5cdfe627",
+      "kind": "observation",
+      "note": "Spoon-shaped objects of antler and whale bone have handles decorated with openwork carving and projections; the site calls them ritual tools.",
+      "old": -1,
+      "part": "",
+      "place": "Kitakogane Shell Mound",
+      "quote": "The handles are decorated with openwork carving, projections and other kinds of art. They are made of antler (right) and whale bone (left).",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Kitakogane Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/kitakogane"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kitakogane-shell-mound-6cb7f652",
+      "kind": "observation",
+      "note": "The shell mounds contain shells, fish bones and marine mammal bones, which the heritage office reads as a fishing-oriented livelihood.",
+      "old": -1,
+      "part": "",
+      "place": "Kitakogane Shell Mound",
+      "quote": "Countless sea shells (from common Orient clams, oysters, scallops, etc.), fish bones (from tuna, flounder, etc.) and marine mammal bones (from fur seals, whales, etc.) have been excavated from the shell mounds.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Kitakogane Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/kitakogane"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "kitakogane-shell-mound-bb9e7305",
+      "kind": "observation",
+      "note": "The mound on display is covered with present-day seashells to show the extent of its buried part, so the visible shells are a marker.",
+      "old": -1,
+      "part": "",
+      "place": "Kitakogane Shell Mound",
+      "quote": "This mound has been covered with present-day seashells to provide an at-a-glance view of the extent of the mound's underground portion.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Kitakogane Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/kitakogane"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "midden"
+      ],
+      "id": "kitakogane-shell-mound-c6f62166",
+      "kind": "observation",
+      "note": "The settlement sits on a hill 10 to 20 m above Uchiura Bay and combines pit dwellings, graves, shell mounds and a watering place.",
+      "old": -1,
+      "part": "",
+      "place": "Kitakogane Shell Mound",
+      "quote": "The settlement comprises myriad features, including pit dwellings, graves, shell mounds, and a watering place.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Kitakogane Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/kitakogane"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "kitakogane-shell-mound-d99bfa36",
+      "kind": "observation",
+      "note": "Many broken grinding stones and milling basins came from a watering place beside a spring.",
+      "old": -1,
+      "part": "",
+      "place": "Kitakogane Shell Mound",
+      "quote": "Large numbers of pebble tools (grinding stones and milling basins) that are considered to have been used to crush nuts have been excavated from the remains of a watering place near a spring.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Kitakogane Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/kitakogane"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "house"
+      ],
+      "id": "kitakogane-shell-mound-f8e215a5",
+      "kind": "interpretation",
+      "note": "Shell mounds and pit dwellings are said to date from a time of shifting shoreline, so the site is presented as showing links between environmental change and where people lived.",
+      "old": -1,
+      "part": "",
+      "place": "Kitakogane Shell Mound",
+      "quote": "The shell mounds and pit dwellings date from a time when the shoreline was changing due to marine transgressions and regressions",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Kitakogane Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/kitakogane"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_01)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_01.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_01.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_02)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_02.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_02.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_03)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_03.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_03.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_04)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_04.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_04.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_05)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_05.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_05.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_06)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_06.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_06.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_06.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_07)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_07.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_07.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_07.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_08)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_08.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_08.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_08.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_09)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_09.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_09.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_09.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_10)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_10.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_10.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_10.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_11)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_11.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_11.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_11.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kitakogane Shell Mound · shell mound park (Commons: 北黄金貝塚_12)",
+      "license": "CC BY-SA 4.0",
+      "place": "Kitakogane Shell Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_12.jpg/500px-%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_12.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%BB%84%E9%87%91%E8%B2%9D%E5%A1%9A_12.jpg"
+    }
+  ],
+  "site": "Kitakogane Shell Mound"
+}

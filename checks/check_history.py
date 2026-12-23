@@ -106,11 +106,13 @@ def check(p,width):
     closed_width=p.locator('#time').bounding_box()['width']
     p.click('#openHistory')
     assert p.locator('.phaseTrack').count()==1
-    assert '14 phases' in p.inner_text('.trackMeta')
+    assert '17 phases' in p.inner_text('.trackMeta')
     assert abs(p.locator('#historyDock').bounding_box()['width']-closed_width)<1
     p.locator('.phaseBar.combined').first.click()
     assert p.locator('#phaseChoice option').count()>=4
-    assert 'Great Pyramid' in p.inner_text('#phaseInfo strong')
+    # The oldest phase in the group leads: Khufu's queens' pyramid G1-a, then the Great Pyramid itself.
+    assert "Queen's pyramid G1-a" in p.inner_text('#phaseInfo strong')
+    assert 'Great Pyramid' in p.inner_text('#phaseChoice')
     p.select_option('#phaseChoice',p.eval_on_selector('#phaseChoice','s=>[...s.options].find(o=>o.text.startsWith("Great Sphinx")).value'))
     assert 'Great Sphinx' in p.inner_text('#phaseInfo strong')
     p.click('#zoomPhase')

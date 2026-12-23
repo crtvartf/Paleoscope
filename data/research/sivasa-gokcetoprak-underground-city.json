@@ -1,0 +1,107 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "stonetype"
+      ],
+      "id": "sivasa-gokcetoprak-underground-city-0b4a40c8",
+      "kind": "observation",
+      "note": "The city is cut into reddish mudstone and a tuff or agglomerate layer beneath a hard andesite cap, unlike other Cappadocian cities.",
+      "old": -1,
+      "part": "",
+      "place": "Sivasa Gökçetoprak Underground City",
+      "quote": "At the bottom are mudstones with reddish brown color, covered by a 3-4 m thick layer of coarse-grained tuff or agglomerate, and a hard layer of andesite on top.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Sivasa Gökçetoprak Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/SivasaGokcetoprak.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "sivasa-gokcetoprak-underground-city-39ab5d5d",
+      "kind": "observation",
+      "note": "Large irregular rectangular rooms are joined by narrow, long corridors, a layout described as unique.",
+      "old": -1,
+      "part": "",
+      "place": "Sivasa Gökçetoprak Underground City",
+      "quote": "Large and irregular rectangular spaces are connected to each other by narrow and long corridors.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Sivasa Gökçetoprak Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/SivasaGokcetoprak.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "shaft"
+      ],
+      "id": "sivasa-gokcetoprak-underground-city-93641f84",
+      "kind": "observation",
+      "note": "The second level lies about 15 m down and holds a water well reaching 25 m below ground.",
+      "old": -1,
+      "part": "second level",
+      "place": "Sivasa Gökçetoprak Underground City",
+      "quote": "The second level is 15 m below ground and has a water well which reaches a depth of 25 m below ground.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Sivasa Gökçetoprak Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/SivasaGokcetoprak.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "sivasa-gokcetoprak-underground-city-b07291a4",
+      "kind": "observation",
+      "note": "Showcaves records a 1989 discovery by French researchers and a 1991 exploration by two Italian cavers.",
+      "old": -1,
+      "part": "",
+      "place": "Sivasa Gökçetoprak Underground City",
+      "quote": "1989 discovered by French researchers. 1991 explored by Roberto Bixio and Stefano Saj , Commissione Nazionale.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Sivasa Gökçetoprak Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/SivasaGokcetoprak.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "sivasa-gokcetoprak-underground-city-f3744701",
+      "kind": "observation",
+      "note": "Showcaves says the thickness of the soft layers limits the city to two levels.",
+      "old": -1,
+      "part": "",
+      "place": "Sivasa Gökçetoprak Underground City",
+      "quote": "The underground city was dug into the mudstone and agglomerate layers. The city is restricted by the thickness of those layers and has only two levels.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Sivasa Gökçetoprak Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/SivasaGokcetoprak.html"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Sivasa Gökçetoprak Underground City"
+}

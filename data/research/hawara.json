@@ -135,6 +135,24 @@
     },
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-26e10e51",
+      "kind": "observation",
+      "note": "During Ahmed Pasha Kamal’s excavations in the Greco-Roman cemetery to the north-east of the pyramid of Amenemhat III at Hawara in 1862, there discovered a rare offering table housed now at the Egyptian Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Hawara",
+      "quote": "During Ahmed Pasha Kamal’s excavations in the Greco-Roman cemetery to the north-east of the pyramid of Amenemhat III at Hawara in 1862, there discovered a rare offering table housed now at the Egyptian Museum.",
+      "source": {
+        "class": "curated",
+        "credit": "Maissara Abd Allah Hussien · 2022",
+        "title": "“May He Live Among Them” Offering table CG.23240 at the Egyptian Museum",
+        "url": "https://doi.org/10.21608/jarch.2022.212058"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
         "pyramid"
       ],
@@ -394,6 +412,45 @@
     {
       "author": "researcher",
       "glyphs": [
+        "trapdoor",
+        "under"
+      ],
+      "id": "hawara-75aa7f1c",
+      "kind": "interpretation",
+      "note": "Whether the open trapdoors and doors found by Petrie show negligence, an intention to add burials, or deliberate facilitation of robbery cannot be known.",
+      "old": -1,
+      "part": "robbery question",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "Whether this indicated negligence on the part of the burial party, an intention to return and place further burials in the pyramid",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-76f6153d",
+      "kind": "observation",
+      "note": "Phase 1 was the excavation of the Pyramid of Amenemhat III itself (not to be confused with the Black Pyramid).",
+      "old": -1,
+      "part": "general",
+      "place": "Hawara",
+      "quote": "Phase 1 was the excavation of the Pyramid of Amenemhat III itself (not to be confused with the Black Pyramid ).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "under"
       ],
       "id": "hawara-77737e6c",
@@ -445,6 +502,28 @@
         "class": "curated",
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor",
+        "shaft",
+        "under"
+      ],
+      "id": "hawara-7e4d1e72",
+      "kind": "observation",
+      "note": "A false passage with a concealed 20-ton sliding trapdoor leads robbers to blocked decoys, while the real entrance to the burial chamber lies between two blind shafts and opposite a shallow alcove.",
+      "old": -1,
+      "part": "anti-robbery design",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "for the real entrance to the burial chamber was even more carefully concealed and lay between the blind shafts and opposite the alcove.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara (Wikipedia)",
         "url": "https://en.wikipedia.org/wiki/Hawara"
       },
       "young": -1
@@ -547,7 +626,9 @@
     },
     {
       "author": "researcher",
-      "glyphs": [],
+      "glyphs": [
+        "waterworks"
+      ],
       "id": "hawara-a03a3acc",
       "kind": "observation",
       "note": "Increasing agriculture, with flood irrigation in the planted areas around the pyramid site, is blamed for continuous surface-water infiltration and a rising subsurface water level.",
@@ -621,6 +702,24 @@
     },
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-b4bbe1bd",
+      "kind": "observation",
+      "note": "But to better critique him, this paper aims to reassess Petrie’s mindset, field work, and results in Hawara, first by the standards he began to craft for himself in the field, before briefly taking a modern perspective to complete the critical picture.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Hawara",
+      "quote": "But to better critique him, this paper aims to reassess Petrie’s mindset, field work, and results in Hawara, first by the standards he began to craft for himself in the field, before briefly taking a modern perspective to complete the critical picture.",
+      "source": {
+        "class": "curated",
+        "credit": "David Brügger · 2022",
+        "title": "Petrie at Hawara: Pioneering Debatable Standards?",
+        "url": "https://doi.org/10.5334/bha-666"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
         "layers"
       ],
@@ -642,6 +741,26 @@
     {
       "author": "researcher",
       "glyphs": [
+        "pyramid"
+      ],
+      "id": "hawara-c1444591",
+      "kind": "interpretation",
+      "note": "The pyramid is believed to date later than the Black Pyramid at Dahshur built by the same king, and to be his final resting place.",
+      "old": -1,
+      "part": "ownership",
+      "place": "Pyramid of Amenemhat III",
+      "quote": "This is believed to have been Amenemhat's final resting place.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "layers"
       ],
       "id": "hawara-c24c3055",
@@ -656,6 +775,24 @@
         "credit": "Mohamed Ahmed Khalil, Abbas Mohamed Abbas, Fernando A. Monteiro Santos, Hany S. A. Mesbah et al. · 2010",
         "title": "VLF‐EM study for archaeological investigation of the labyrinth mortuary temple complex at Hawara area, Egypt",
         "url": "https://doi.org/10.3997/1873-0604.2010004"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-c56c2a67",
+      "kind": "observation",
+      "note": "He would assume that the blocking concealed the entrance and waste time removing it (thereby increasing the likelihood of detection by the pyramid guardians).",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "He would assume that the blocking concealed the entrance and waste time removing it (thereby increasing the likelihood of detection by the pyramid guardians).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
       },
       "young": -1
     },
@@ -732,6 +869,24 @@
       "part": "Concealed sliding trapdoor",
       "place": "Pyramid of Amenemhat III",
       "quote": "In the roof of this horizontal passage there was a concealed sliding trapdoor weighing 20 tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hawara",
+        "url": "https://en.wikipedia.org/wiki/Hawara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-d51e4567",
+      "kind": "observation",
+      "note": "The pyramid Amenemhat III built at Hawara is believed to post-date the so-called \"Black Pyramid\" built by the same ruler at Dahshur.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Hawara",
+      "quote": "the pyramid he built at Hawara is believed to post-date the so-called \"Black Pyramid\" built by the same ruler at Dahshur",
       "source": {
         "class": "curated",
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
@@ -920,6 +1075,24 @@
         "url": "https://en.wikipedia.org/wiki/Hawara"
       },
       "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hawara-ff9ded0a",
+      "kind": "observation",
+      "note": "Only scanty remains are left of this temple which was part of the pyramid complex of Amenemhat III.",
+      "old": -1,
+      "part": "general",
+      "place": "Hawara",
+      "quote": "Only scanty remains are left of this temple which was part of the pyramid complex of Amenemhat III.",
+      "source": {
+        "class": "curated",
+        "credit": "Inge Uytterhoeven, Ingrid Blom-Böer · 2002",
+        "title": "New Light on the Egyptian Labyrinth: Evidence from a Survey at Hawara",
+        "url": "https://doi.org/10.1177/030751330208800108"
+      },
+      "young": -1
     }
   ],
   "images": [
@@ -982,6 +1155,66 @@
       "place": "Hawara",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Hawara_MoS_1911.210.1.JPG/500px-Hawara_MoS_1911.210.1.JPG",
       "url": "https://commons.wikimedia.org/wiki/File:Hawara_MoS_1911.210.1.JPG"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat III · east side of the pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Amenemhat III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/HawaraEastSide.jpg/500px-HawaraEastSide.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:HawaraEastSide.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat III · entrance",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Amenemhat III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/HawaraEntrance.jpg/500px-HawaraEntrance.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:HawaraEntrance.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat III · passage inside the pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Amenemhat III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/HawaraPassage.jpg/500px-HawaraPassage.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:HawaraPassage.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat III · south side of the pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Amenemhat III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/HawaraSouthSide.jpg/500px-HawaraSouthSide.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:HawaraSouthSide.jpg"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat III · ruined mudbrick pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Amenemhat III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Hawara_Pyramid_01.JPG/500px-Hawara_Pyramid_01.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Hawara_Pyramid_01.JPG"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat III · entrance of the pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Amenemhat III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Hawara_Pyramid_07.JPG/500px-Hawara_Pyramid_07.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Hawara_Pyramid_07.JPG"
     }
   ],
   "site": "Hawara"

@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "edfu-south-pyramid-4bccef13",
+      "kind": "observation",
+      "note": "In Fall 2011 a team of forty Egyptian workers exposed the nearly complete superstructure.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Edfu South Pyramid",
+      "quote": "In Fall 2011 a team of forty Egyptian workers exposed the nearly complete superstructure.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Edfu South Pyramid",
+        "title": "Edfu South pyramid — Edgepedia",
+        "url": "https://www.edgepedia.org/edfu-south-pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "edfu-south-pyramid-9a32b671",
+      "kind": "observation",
+      "note": "Fieldwork stopped in 2012, and a protective wall built that year has kept the site clean and well protected.",
+      "old": -1,
+      "part": "conservation",
+      "place": "Edfu South Pyramid",
+      "quote": "Fieldwork stopped in 2012, and a protective wall built that year has kept the site clean and well protected.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Edfu South Pyramid",
+        "title": "Edfu South pyramid — Edgepedia",
+        "url": "https://www.edgepedia.org/edfu-south-pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "edfu-south-pyramid-a7298cb6",
+      "kind": "observation",
+      "note": "In 2022 Gregory Marouard returned and completed a full photogrammetry survey producing an accurate 3D model of the entire monument.",
+      "old": -1,
+      "part": "survey",
+      "place": "Edfu South Pyramid",
+      "quote": "In 2022 Gregory Marouard returned and completed a full photogrammetry survey producing an accurate 3D model of the entire monument.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Edfu South Pyramid",
+        "title": "Edfu South pyramid — Edgepedia",
+        "url": "https://www.edgepedia.org/edfu-south-pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "edfu-south-pyramid-cc084624",
+      "kind": "observation",
+      "note": "The American Research Center in Egypt records that the Tell Edfu team worked over several seasons on the study of the el-Ghonameya pyramid, which it dates to the early Old Kingdom.",
+      "old": -1,
+      "part": "date",
+      "place": "Edfu South Pyramid",
+      "quote": "The American Research Center in Egypt records that the Tell Edfu team worked over several seasons on the study of the el-Ghonameya pyramid, which it dates to the early Old Kingdom.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Edfu South Pyramid",
+        "title": "Edfu South pyramid — Edgepedia",
+        "url": "https://www.edgepedia.org/edfu-south-pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "edfu-south-pyramid-e015d473",
+      "kind": "observation",
+      "note": "A preliminary survey in 2010 registered surface pottery with a total station and defined an archaeological zone of 220 m east-west and 120 m north-south, about 6 acres.",
+      "old": -1,
+      "part": "2010 survey",
+      "place": "Edfu South Pyramid",
+      "quote": "A preliminary survey in 2010 registered surface pottery with a total station and defined an archaeological zone of 220 m east-west and 120 m north-south, about 6 acres.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Edfu South Pyramid",
+        "title": "Edfu South pyramid — Edgepedia",
+        "url": "https://www.edgepedia.org/edfu-south-pyramid"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Edfu South Pyramid"
+}

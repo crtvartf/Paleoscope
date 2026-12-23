@@ -1,0 +1,267 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "togariishi-site-062ec4a2",
+      "kind": "observation",
+      "note": "Excavation history: first reported in 1893; Miyasaka Hidekazu began digging alone in 1930 and from 1940 excavated systematically to confirm a Jōmon settlement, continuing to 1952, with Yosukeone dug from 1946.",
+      "old": -1,
+      "part": "",
+      "place": "Togariishi Site",
+      "quote": "1930年（昭和5年）から独力で発掘を開始し、同年には 炉跡 を発掘。1940年（昭和15年）からは、縄文集落の確認を目的として本格的な発掘を開始し、途中 太平洋戦争 を挟んで発掘は 1952年 （昭和27年）まで続けられた",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "尖石・与助尾根遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%96%E7%9F%B3%E3%83%BB%E4%B8%8E%E5%8A%A9%E5%B0%BE%E6%A0%B9%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "togariishi-site-2582e351",
+      "kind": "observation",
+      "note": "Togariishi is a Middle Jōmon ring settlement in Chino, nationally designated as the Togariishi Stone Age Site; the Yosukeone part lies on the plateau across a shallow stream.",
+      "old": -1,
+      "part": "",
+      "place": "Togariishi Site",
+      "quote": "縄文時代 中期の 環状集落 の 遺跡 。国の 特別史跡 に指定されている（指定名称は「尖石石器時代遺跡」）。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "尖石・与助尾根遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%96%E7%9F%B3%E3%83%BB%E4%B8%8E%E5%8A%A9%E5%B0%BE%E6%A0%B9%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "ceramic"
+      ],
+      "id": "togariishi-site-4e845c16",
+      "kind": "observation",
+      "note": "Togariishi proper yielded 33 pit-dwelling foundations and 53 hearths, plus stone alignments, pit groups and pots buried outdoors; stone tools were extremely scarce compared with pottery.",
+      "old": -1,
+      "part": "Togariishi",
+      "place": "Togariishi Site",
+      "quote": "竪穴建物 跡33棟をはじめ、53基の炉跡や列石、竪穴群、屋外埋甕などが発掘されたが、土器に比べ石器の出土が極端に少なく",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "尖石・与助尾根遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%96%E7%9F%B3%E3%83%BB%E4%B8%8E%E5%8A%A9%E5%B0%BE%E6%A0%B9%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "togariishi-site-79db663b",
+      "kind": "interpretation",
+      "note": "Fujimori Eiichi proposed instead that some subsistence beyond hunting and gathering, such as slash-and-burn farming, existed there.",
+      "old": -1,
+      "part": "",
+      "place": "Togariishi Site",
+      "quote": "藤森栄一 は狩猟・採集以外の何かの生業、例えば 焼畑農業 が存在したのではないかと考えた。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "尖石・与助尾根遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%96%E7%9F%B3%E3%83%BB%E4%B8%8E%E5%8A%A9%E5%B0%BE%E6%A0%B9%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "togariishi-site-afa36ec9",
+      "kind": "observation",
+      "note": "Several pots from Togariishi, among them snake-handled deep bowls, were designated Nagano Prefectural Treasures in 2018.",
+      "old": -1,
+      "part": "",
+      "place": "Togariishi Site",
+      "quote": "尖石遺跡出土土器の一部は、「 信州の特色ある縄文土器 」158点の一部として2018年（平成30年）9月27日に長野県宝（考古資料）に指定されている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "尖石・与助尾根遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%96%E7%9F%B3%E3%83%BB%E4%B8%8E%E5%8A%A9%E5%B0%BE%E6%A0%B9%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "togariishi-site-ceea0f2f",
+      "kind": "interpretation",
+      "note": "Miyasaka read the livelihood as trapping, chestnut woods and obsidian trade.",
+      "old": -1,
+      "part": "",
+      "place": "Togariishi Site",
+      "quote": "宮坂は、ワナ猟とクリ林、黒曜石の交易が行われていたと考えた。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "尖石・与助尾根遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%96%E7%9F%B3%E3%83%BB%E4%B8%8E%E5%8A%A9%E5%B0%BE%E6%A0%B9%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "togariishi-site-dedd8193",
+      "kind": "observation",
+      "note": "The settlement ran in a U-shape about 170 m east-west and 90 m north-south around a central open space, the first Jōmon ring settlement confirmed in Japan.",
+      "old": -1,
+      "part": "",
+      "place": "Togariishi Site",
+      "quote": "この集落遺跡は、東西170メートル・南北90メートルの範囲をU字形に巡り中央に広場が存在していたことが判明し、これによって日本で最初の縄文時代の 環状集落 の存在が確認された遺跡となった。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "尖石・与助尾根遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%96%E7%9F%B3%E3%83%BB%E4%B8%8E%E5%8A%A9%E5%B0%BE%E6%A0%B9%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "tool"
+      ],
+      "id": "togariishi-site-e57a7ec7",
+      "kind": "observation",
+      "note": "Yosukeone, the northern part, gave 28 buildings, 10 arrowheads, 14 chipped stone axes and many ground axes, grinding stones and hollowed stones.",
+      "old": -1,
+      "part": "Yosukeone",
+      "place": "Togariishi Site",
+      "quote": "与助尾根でも28棟の建物、石鏃10、打製石斧14、破片4、磨製石斧、石皿、凹石など多数を発掘している。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "尖石・与助尾根遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%96%E7%9F%B3%E3%83%BB%E4%B8%8E%E5%8A%A9%E5%B0%BE%E6%A0%B9%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Takuma-sa",
+      "credit": "Takuma-sa · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Togariishi Site · the Togari-ishi stone (Commons: Togari-ishi)",
+      "license": "CC BY-SA 3.0",
+      "place": "Togariishi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Togari-ishi.JPG/500px-Togari-ishi.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Togari-ishi.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Togariishi Site · site view (Commons: Togariishi_Site,_Togariishi)",
+      "license": "CC0",
+      "place": "Togariishi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Togariishi_Site%2C_Togariishi.jpg/500px-Togariishi_Site%2C_Togariishi.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Togariishi_Site%2C_Togariishi.jpg"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Togariishi Site · site view (Commons: Togariishi_Site,_gaikan-2)",
+      "license": "CC0",
+      "place": "Togariishi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Togariishi_Site%2C_gaikan-2.jpg/500px-Togariishi_Site%2C_gaikan-2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Togariishi_Site%2C_gaikan-2.jpg"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Togariishi Site · site view (Commons: Togariishi_Site,_gaikan)",
+      "license": "CC0",
+      "place": "Togariishi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Togariishi_Site%2C_gaikan.jpg/500px-Togariishi_Site%2C_gaikan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Togariishi_Site%2C_gaikan.jpg"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Togariishi Site · site view (Commons: Togariishi_Site,_tatemono-33)",
+      "license": "CC0",
+      "place": "Togariishi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Togariishi_Site%2C_tatemono-33.jpg/500px-Togariishi_Site%2C_tatemono-33.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Togariishi_Site%2C_tatemono-33.jpg"
+    },
+    {
+      "author": "Takuma-sa",
+      "credit": "Takuma-sa · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Togariishi Site · site view (Commons: Togariishi_ruins)",
+      "license": "CC BY-SA 3.0",
+      "place": "Togariishi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Togariishi_ruins.JPG/500px-Togariishi_ruins.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Togariishi_ruins.JPG"
+    },
+    {
+      "author": "z tanuki",
+      "credit": "z tanuki · CC BY 3.0",
+      "kind": "Images",
+      "label": "Togariishi Site · site view (Commons: Togarishi_ruins_,_尖石遺跡_-_panoramio)",
+      "license": "CC BY 3.0",
+      "place": "Togariishi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Togarishi_ruins_%2C_%E5%B0%96%E7%9F%B3%E9%81%BA%E8%B7%A1_-_panoramio.jpg/500px-Togarishi_ruins_%2C_%E5%B0%96%E7%9F%B3%E9%81%BA%E8%B7%A1_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Togarishi_ruins_%2C_%E5%B0%96%E7%9F%B3%E9%81%BA%E8%B7%A1_-_panoramio.jpg"
+    },
+    {
+      "author": "z tanuki",
+      "credit": "z tanuki · CC BY 3.0",
+      "kind": "Images",
+      "label": "Togariishi Site · site view (Commons: Togarishi_ruins_,_尖石遺跡_-_panoramio_(1))",
+      "license": "CC BY 3.0",
+      "place": "Togariishi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Togarishi_ruins_%2C_%E5%B0%96%E7%9F%B3%E9%81%BA%E8%B7%A1_-_panoramio_%281%29.jpg/500px-Togarishi_ruins_%2C_%E5%B0%96%E7%9F%B3%E9%81%BA%E8%B7%A1_-_panoramio_%281%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Togarishi_ruins_%2C_%E5%B0%96%E7%9F%B3%E9%81%BA%E8%B7%A1_-_panoramio_%281%29.jpg"
+    },
+    {
+      "author": "z tanuki",
+      "credit": "z tanuki · CC BY 3.0",
+      "kind": "Images",
+      "label": "Togariishi Site · site view (Commons: Togarishi_ruins_,_尖石遺跡_-_panoramio_(2))",
+      "license": "CC BY 3.0",
+      "place": "Togariishi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Togarishi_ruins_%2C_%E5%B0%96%E7%9F%B3%E9%81%BA%E8%B7%A1_-_panoramio_%282%29.jpg/500px-Togarishi_ruins_%2C_%E5%B0%96%E7%9F%B3%E9%81%BA%E8%B7%A1_-_panoramio_%282%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Togarishi_ruins_%2C_%E5%B0%96%E7%9F%B3%E9%81%BA%E8%B7%A1_-_panoramio_%282%29.jpg"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Togariishi Site · Yosukeone part (Commons: Yosukeone_Site,_gaikan)",
+      "license": "CC0",
+      "place": "Togariishi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Yosukeone_Site%2C_gaikan.jpg/500px-Yosukeone_Site%2C_gaikan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yosukeone_Site%2C_gaikan.jpg"
+    }
+  ],
+  "site": "Togariishi Site"
+}

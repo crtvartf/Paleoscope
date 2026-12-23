@@ -1,0 +1,105 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "pyramid"
+      ],
+      "id": "pyramid-of-khui-01a006c5",
+      "kind": "observation",
+      "note": "The structure of the burial chamber bears many similarities with that of Mastaba K1 of Beit Khallaf, dating back to the 3rd Dynasty.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Pyramid of Khui",
+      "quote": "The structure of the burial chamber bears many similarities with that of Mastaba K1 of Beit Khallaf , dating back to the 3rd Dynasty .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khui",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "masonry"
+      ],
+      "id": "pyramid-of-khui-427861b1",
+      "kind": "observation",
+      "note": "The corridor then continues to a descending gallery, lined with limestone, topped by eleven arches and reinforced with pilasters.",
+      "old": -1,
+      "part": "descending gallery",
+      "place": "Pyramid of Khui",
+      "quote": "The corridor then continues to a descending gallery, lined with limestone , topped by eleven arches and reinforced with pilasters .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khui",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-khui-6bf73cb0",
+      "kind": "phase",
+      "note": "The pyramid of Khui is datable to the early First Intermediate Period, a period given as 2181-2055 BCE.",
+      "old": 4181,
+      "part": "date",
+      "place": "Pyramid of Khui",
+      "quote": "datable to the early First Intermediate Period (2181 BC – 2055 BC)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khui",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khui"
+      },
+      "young": 4055
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "pyramid-of-khui-94d3afc5",
+      "kind": "observation",
+      "note": "From the North face of the structure, an horizontal corridor, whose entrance is at ground level, goes straight into the center of the structure.",
+      "old": -1,
+      "part": "entrance corridor",
+      "place": "Pyramid of Khui",
+      "quote": "From the North face of the structure, an horizontal corridor, whose entrance is at ground level, goes straight into the center of the structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khui",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "pyramid-of-khui-d0c46ede",
+      "kind": "observation",
+      "note": "The rectangular burial chamber is located 8.8 metres (29 ft) meters under the ground level and measures 3.5 metres (11 ft) x 7 metres (23 ft) .",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Pyramid of Khui",
+      "quote": "The rectangular burial chamber is located 8.8 metres (29 ft) meters under the ground level and measures 3.5 metres (11 ft) x 7 metres (23 ft) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Khui",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Khui"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pyramid of Khui"
+}

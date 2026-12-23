@@ -1,0 +1,120 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "layers"
+      ],
+      "id": "pyramid-of-elephantine-0e2a9878",
+      "kind": "observation",
+      "note": "The pyramid consisted of a core structure which was surrounded by two layers of stone with a thickness of four cubits.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Elephantine",
+      "quote": "The pyramid consisted of a core structure which was surrounded by two layers of stone with a thickness of four cubits.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Elephantine",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Elephantine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "pyramid-of-elephantine-196f49c6",
+      "kind": "observation",
+      "note": "To deal with the irregular ground level, the pyramid was built on a square platform, which measured 23.7 metres on each side.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Elephantine",
+      "quote": "To deal with the irregular ground level, the pyramid was built on a square platform, which measured 23.7 metres on each side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Elephantine",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Elephantine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-elephantine-60a57f1e",
+      "kind": "observation",
+      "note": "The structure was discovered in 1907.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Elephantine",
+      "quote": "The structure was discovered in 1907",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Elephantine",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Elephantine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-elephantine-9fe27913",
+      "kind": "observation",
+      "note": "The structure could only be identified as a pyramid after excavations by the German Archaeological Institute in 1978–79.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Elephantine",
+      "quote": "it could only be identified as a pyramid after excavations by the German Archaeological Institute in 1978–79",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Elephantine",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Elephantine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-elephantine-aa7ef9f4",
+      "kind": "observation",
+      "note": "On the north side of the structure is a cut near the middle, which was made by the 1909 French excavation team led by Henri Gauthier.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Elephantine",
+      "quote": "On the north side of the structure is a cut near the middle, which was made by the 1909 French excavation team led by Henri Gauthier .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Elephantine",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Elephantine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-elephantine-ba0facd5",
+      "kind": "observation",
+      "note": "Today it is 5.1 metres tall, but the original height would have been between 20 and 24 cubits (10.46 - 12.55 m).",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Elephantine",
+      "quote": "Today it is 5.1 metres tall, but the original height would have been between 20 and 24 cubits (10.46 - 12.55 m).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Elephantine",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Elephantine"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pyramid of Elephantine"
+}

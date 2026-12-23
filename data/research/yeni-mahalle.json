@@ -1,0 +1,379 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yeni-mahalle-02014c8b",
+      "kind": "observation",
+      "note": "Terrazzo floor coverings were discovered at the site and are understood as an architectural element and part of such buildings.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Yeni Mahalle",
+      "quote": "Furthermore, terrazzo floor coverings, which are understood as an architectural element and part of such buildings were also discovered (Fig. 4).",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Yeni Mahalle",
+        "title": "Şanlıurfa-Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "yeni-mahalle-09dc7049",
+      "kind": "observation",
+      "note": "Salvage work in 1997 on a 15 m road-cut section found 13 cultural levels, all Pre-Pottery Neolithic.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "13 cultural levels are discovered, all of which are understood to be from PrePottery Neolithic period.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik",
+        "title": "Şanlıurfa - Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yeni-mahalle-15c74c94",
+      "kind": "interpretation",
+      "note": "Çelik says a pillar fragment found nearby raises the chance that Yeni Mahalle held both cult and civilian buildings, as at Nevali Çori and Çayönü.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "dikili taş parçası53 da buranın hem kült yapısı hem de sivil yapıları barındıran bir",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yeni-mahalle-180d78b7",
+      "kind": "interpretation",
+      "note": "Wikipedia says the statue's exact findspot was not properly recorded and may be a different site, Urfa Yeni-Yol, so the link to the mound is contested.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "The statue was found during construction work, and the exact location of the find has not been properly recorded, but it may have come from the nearby Pre-Pottery Neolithic A site of Urfa Yeni-Yol.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Urfa Man",
+        "url": "https://en.wikipedia.org/wiki/Urfa_Man"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "yeni-mahalle-248e71d2",
+      "kind": "observation",
+      "note": "Flint tools are dominated by large arrowheads, matched with Byblos, Aswad, Cheikh Hassan and Mureybet finds.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "domination of the Big Arrowheads Industry (BAI)",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik",
+        "title": "Şanlıurfa - Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yeni-mahalle-383d708b",
+      "kind": "interpretation",
+      "note": "Çelik treats the 11210 BC date as Epi-Palaeolithic and unrelated to the small finds, a choice between the two dates.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "The date 11210 BC is a period that rather represents the Epi-Paleolithic period in the region and no small artifacts are discovered from",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik",
+        "title": "Şanlıurfa - Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "yeni-mahalle-41827d8f",
+      "kind": "observation",
+      "note": "The whole mound lies within the old town centre of Şanlıurfa, north of Balıklıgöl, beneath single-storey houses.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "Today, the entire mound is located within the ancient town center and is underneath singlestorey dwellings.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik",
+        "title": "Şanlıurfa - Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "yeni-mahalle-479ffc08",
+      "kind": "observation",
+      "note": "Two charcoal dates from 2004 fall around 11210 BC and 8690 BC, which Çelik links to terrazzo phases I and II.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "Two distinct dates came up as a result of the C14 analyzes conducted in year 2004 with the charcoal samples collected from Yeni Mahalle section.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik",
+        "title": "Şanlıurfa - Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yeni-mahalle-8c4caabc",
+      "kind": "observation",
+      "note": "A salvage excavation is then initiated at this section in year 1997 as directed by Şanlıurfa Museum Directorate with Harran University Archeology Department acting as counselors.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Yeni Mahalle",
+      "quote": "A salvage excavation is then initiated at this section in year 1997 as directed by Şanlıurfa Museum Directorate with Harran University Archeology Department acting as counselors.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Yeni Mahalle",
+        "title": "Şanlıurfa-Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yeni-mahalle-8cdd1ec1",
+      "kind": "interpretation",
+      "note": "Çelik allows that round buildings with terrazzo may point to Pre-Pottery Neolithic A levels, an earlier alternative.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "the round architectural building remnants revealed at the section may point out the possibility that levels pertaining to the Epoch A of the Pre-Pottery Neolithic period.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik",
+        "title": "Şanlıurfa - Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yeni-mahalle-bb5a8fe7",
+      "kind": "observation",
+      "note": "Çelik reads the round buildings as civilian structures, unlike the round buildings at Göbekli Tepe that its excavators call cult structures.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "The round building architecture present at Yeni Mahalle section is a civilian structure",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik",
+        "title": "Şanlıurfa - Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yeni-mahalle-c0f77392",
+      "kind": "interpretation",
+      "note": "Çelik holds that the 1997 excavations proved the 1993 statue belongs to Yeni Mahalle and follows the tradition of T-shaped pillars.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "Söz konusu heykel, Göbekli Tepe ve Nevali Çori’den ele geçen “T” şeklindeki dikilitaşların ardılı niteliğindedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yeni-mahalle-ddc10b33",
+      "kind": "phase",
+      "note": "Çelik, after three more radiocarbon dates, places the Pre-Pottery Neolithic section at 8830 to 8650 BC.",
+      "old": 10830,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "must date to 8830-8650 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik",
+        "title": "Şanlıurfa - Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": 10650
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "yeni-mahalle-e0774ffe",
+      "kind": "observation",
+      "note": "Statue found 1993: the figure has a V-shaped collar and clasped hands covering the genitals.",
+      "old": -1,
+      "part": "Urfa Man statue",
+      "place": "Yeni Mahalle",
+      "quote": "It features a V-shaped collar or necklace. [ 8 ] [ 3 ] The hands are clasped in front, covering the genitals.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Urfa Man",
+        "url": "https://en.wikipedia.org/wiki/Urfa_Man"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "yeni-mahalle-e9aae537",
+      "kind": "observation",
+      "note": "Two round buildings were exposed in the section, with terrazzo floors, a pairing Çelik notes at Göbekli Tepe level III.",
+      "old": -1,
+      "part": "",
+      "place": "Yeni Mahalle",
+      "quote": "The remnants of two round architectural buildings were revealed at the section where the salvage excavation was performed.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik",
+        "title": "Şanlıurfa - Yeni Mahalle Höyüğü in the Light of Novel C14 Analysis",
+        "url": "https://www.tastepelertravels.com/wp-content/uploads/2026/01/Yeni_Mahalle_C14.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "yeni-mahalle-fc0fe35c",
+      "kind": "observation",
+      "note": "Statue found 1993: the Urfa Man is a sandstone figure about 1.90 m tall with deep eye sockets for obsidian inlays; the photos here show the statue, whose findspot is linked to this mound.",
+      "old": -1,
+      "part": "Urfa Man statue",
+      "place": "Yeni Mahalle",
+      "quote": "The eyes form deep holes, in which are set segments of black obsidian",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Urfa Man",
+        "url": "https://en.wikipedia.org/wiki/Urfa_Man"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yeni Mahalle · the Urfa Man statue in Şanlıurfa Museum",
+      "license": "CC BY-SA 4.0",
+      "place": "Yeni Mahalle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Urfa_museum_Urfa_man_sept_2019_4717.jpg/500px-Urfa_museum_Urfa_man_sept_2019_4717.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Urfa_museum_Urfa_man_sept_2019_4717.jpg"
+    },
+    {
+      "author": "Cobija",
+      "credit": "Cobija · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yeni Mahalle · the Urfa Man statue",
+      "license": "CC BY-SA 4.0",
+      "place": "Yeni Mahalle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Urfa_Adam%C4%B1.jpg/500px-Urfa_Adam%C4%B1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Urfa_Adam%C4%B1.jpg"
+    },
+    {
+      "author": "Cobija",
+      "credit": "Cobija · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yeni Mahalle · the Urfa Man statue, portrait",
+      "license": "CC BY-SA 4.0",
+      "place": "Yeni Mahalle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Urfa_man_portrait.jpg/500px-Urfa_man_portrait.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Urfa_man_portrait.jpg"
+    },
+    {
+      "author": "Carotisque",
+      "credit": "Carotisque · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yeni Mahalle · the Urfa Man statue in Şanlıurfa Museum",
+      "license": "CC BY-SA 4.0",
+      "place": "Yeni Mahalle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Balikligol.heykeli.jpg/500px-Balikligol.heykeli.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Balikligol.heykeli.jpg"
+    },
+    {
+      "author": "Immanuelle",
+      "credit": "Immanuelle · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yeni Mahalle · the Urfa Man (Balıklıgöl) statue",
+      "license": "CC BY-SA 4.0",
+      "place": "Yeni Mahalle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Baliklig%C3%B6l_Statue.jpg/500px-Baliklig%C3%B6l_Statue.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Baliklig%C3%B6l_Statue.jpg"
+    },
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yeni Mahalle · the Urfa Man statue on display",
+      "license": "CC BY-SA 4.0",
+      "place": "Yeni Mahalle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Sanliurfa_June_2010_9170.jpg/500px-Sanliurfa_June_2010_9170.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sanliurfa_June_2010_9170.jpg"
+    },
+    {
+      "author": "Cobija",
+      "credit": "Cobija · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yeni Mahalle · the Urfa Man statue on display",
+      "license": "CC BY-SA 4.0",
+      "place": "Yeni Mahalle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Urfa_man.jpg/500px-Urfa_man.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Urfa_man.jpg"
+    }
+  ],
+  "site": "Yeni Mahalle"
+}

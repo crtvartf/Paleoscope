@@ -1,0 +1,221 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "tagoyano-site-122a020c",
+      "kind": "observation",
+      "note": "The shell mounds yielded brackish-water clam shells, carp and mackerel bones, and goose and duck bones.",
+      "old": -1,
+      "part": "",
+      "place": "Tagoyano Site",
+      "quote": "The shell mounds have yielded shells from brackish shellfish (Japanese basket clams and other shellfish), fish bones (from carp, mackerel, etc.), and bird bones (from geese, ducks, etc.).",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Tagoyano Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/tagoyano"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "house"
+      ],
+      "id": "tagoyano-site-1f37fffb",
+      "kind": "observation",
+      "note": "The settlement lies on a hill 10 to 15 m above the Iwaki River beside a former inland bay, Paleo-Lake Jusanko, with pit dwellings, graves, shell mounds, dumping grounds and storage pits.",
+      "old": -1,
+      "part": "",
+      "place": "Tagoyano Site",
+      "quote": "The settlement comprises pit dwellings, graves, shell mounds, dumping grounds, storage pits and other features",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Tagoyano Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/tagoyano"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "tagoyano-site-3f712dc8",
+      "kind": "observation",
+      "note": "Excavations were made in 1928 by Nakaya Jiujirō and Imai Fujio, and in 1990 and 1993 by the prefectural museum, which found one pit-dwelling.",
+      "old": -1,
+      "part": "",
+      "place": "Tagoyano Site",
+      "quote": "1928年（昭和3年）に 中谷治宇二郎 と 今井冨士雄 が 発掘調査 を実施した。また1990年（平成2年）と1993年（平成5年）に県立郷士館が発掘調査し、1棟の 竪穴建物 跡を検出している",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "田小屋野貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B0%8F%E5%B1%8B%E9%87%8E%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "ceramic"
+      ],
+      "id": "tagoyano-site-5ebbc397",
+      "kind": "observation",
+      "note": "The dumping ground, where rituals were part of daily life, gave implements of whale and dolphin bone as well as pots and stone tools.",
+      "old": -1,
+      "part": "",
+      "place": "Tagoyano Site",
+      "quote": "implements made from the bones of whales, dolphins, and other large animals, have been found, in addition to pots and stone tools.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Tagoyano Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/tagoyano"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "tagoyano-site-613764c1",
+      "kind": "interpretation",
+      "note": "Dog-cockle bracelets of the same period in Hokkaido and Hokkaido obsidian at Tagoyano are read as evidence of production and trade across the Tsugaru Strait.",
+      "old": -1,
+      "part": "",
+      "place": "Tagoyano Site",
+      "quote": "These facts shed light on production and trade across the Tsugaru Strait at that time.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Tagoyano Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/tagoyano"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel",
+        "midden"
+      ],
+      "id": "tagoyano-site-7716685d",
+      "kind": "observation",
+      "note": "Many unfinished dog-cockle shell bracelets were found, taken to show shell bracelets were made on site.",
+      "old": -1,
+      "part": "",
+      "place": "Tagoyano Site",
+      "quote": "The excavation of many unfinished bracelets made of dog-cockle shells ( Gycymeris albolineata ) shows that people living in this settlement manufactured shell products onsite.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Tagoyano Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/tagoyano"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "tagoyano-site-a07c764f",
+      "kind": "phase",
+      "note": "Official stage date is Stage IIa, about 4,000 to 3,000 BCE, within a Historic Site range of 4,000 to 2,000 BCE.",
+      "old": 6000,
+      "part": "",
+      "place": "Tagoyano Site",
+      "quote": "Stage IIa (ca. 4,000 BCE – 3,000 BCE) ( Historic Site: ca. 4,000 BCE – 2,000 BCE )",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Tagoyano Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/tagoyano"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "tagoyano-site-aeab52d4",
+      "kind": "observation",
+      "note": "A pit grave held the bones of an adult female whose pelvis shows she had given birth.",
+      "old": -1,
+      "part": "",
+      "place": "Tagoyano Site",
+      "quote": "A pit grave has yielded the bones of an adult female that indicate she had given birth.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Tagoyano Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/tagoyano"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel",
+        "ceramic"
+      ],
+      "id": "tagoyano-site-b9d128e6",
+      "kind": "observation",
+      "note": "Japan Sea-side shell mounds are few; finds include Early to Middle Jōmon cylindrical pots, bone and antler tools and shell bracelets, and the dog-cockle bracelets numbered around 60.",
+      "old": -1,
+      "part": "",
+      "place": "Tagoyano Site",
+      "quote": "ベンケイガイ は特に出土数が多く、その数は60点ほど。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "田小屋野貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B0%8F%E5%B1%8B%E9%87%8E%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "tagoyano-site-de5de2e3",
+      "kind": "interpretation",
+      "note": "One account holds that the dog-cockle bracelets made here were taken to Hokkaido.",
+      "old": -1,
+      "part": "",
+      "place": "Tagoyano Site",
+      "quote": "一説によれば、ここで作られたベンケイガイの貝輪は、 北海道 に持ち込まれた。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "田小屋野貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E5%B0%8F%E5%B1%8B%E9%87%8E%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tagoyano Site · Tagoyano Shell Mound",
+      "license": "CC BY-SA 4.0",
+      "place": "Tagoyano Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Tagoyano_Shell_Mound_03.jpg/500px-Tagoyano_Shell_Mound_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tagoyano_Shell_Mound_03.jpg"
+    }
+  ],
+  "site": "Tagoyano Site"
+}

@@ -1,0 +1,109 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sinki-0cd70297",
+      "kind": "interpretation",
+      "note": "Construction of the pyramid stopped after four ramps were erected on each side, once manual lifting of building materials was no longer possible.",
+      "old": -1,
+      "part": "construction",
+      "place": "Pyramid of Sinki",
+      "quote": "When manual lifting of building materials was no longer possible, four ramps were erected on each side of the pyramid, but construction stopped at this point as well.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sinki",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sinki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sinki-76187790",
+      "kind": "observation",
+      "note": "Four construction ramps were found at the pyramid, one on each side, as well as others in the middle.",
+      "old": -1,
+      "part": "construction ramps",
+      "place": "Pyramid of Sinki",
+      "quote": "Four construction ramps were found at the pyramid, one on each side, as well as others in the middle.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sinki",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sinki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sinki-aa58131f",
+      "kind": "observation",
+      "note": "The pyramid was rediscovered in 1977 by Nabil Swelim.",
+      "old": -1,
+      "part": "research history",
+      "place": "Pyramid of Sinki",
+      "quote": "The pyramid was largely forgotten until it was rediscovered in 1977 by Nabil Swelim.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Pyramid of Sinki",
+        "title": "The unfinished limestone step pyramid of Sinki | Reveal.World",
+        "url": "https://reveal.world/en/story/the-enchanted-pyramid-of-sinki-abandoned-in-the-timeless"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sinki-c6e9c82c",
+      "kind": "phase",
+      "note": "A web summary attributes the structure to Pharaoh Huni and dates it to the Third Dynasty, around 2686 BCE.",
+      "old": 4686,
+      "part": "attribution and date",
+      "place": "Pyramid of Sinki",
+      "quote": "the structure is attributed to Pharaoh Huni and dates back to the Third Dynasty, around 2686 BC",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Pyramid of Sinki",
+        "title": "The unfinished limestone step pyramid of Sinki | Reveal.World",
+        "url": "https://reveal.world/en/story/the-enchanted-pyramid-of-sinki-abandoned-in-the-timeless"
+      },
+      "young": 4686
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "pyramid-of-sinki-e802efe7",
+      "kind": "observation",
+      "note": "The pyramid was built on a sand surface, as were several other step pyramids in the region.",
+      "old": -1,
+      "part": "foundation",
+      "place": "Pyramid of Sinki",
+      "quote": "Built on a sand surface, which was common for several step pyramids in the region, the structure is attributed to Pharaoh Huni and dates back to the Third Dynasty, around 2686 BC.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Pyramid of Sinki",
+        "title": "The unfinished limestone step pyramid of Sinki | Reveal.World",
+        "url": "https://reveal.world/en/story/the-enchanted-pyramid-of-sinki-abandoned-in-the-timeless"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Franck Monnier",
+      "credit": "Franck Monnier · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Sinki · Pyramide-sinki-rampes",
+      "license": "Public domain",
+      "place": "Pyramid of Sinki",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Pyramide-sinki-rampes.jpg/500px-Pyramide-sinki-rampes.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramide-sinki-rampes.jpg"
+    }
+  ],
+  "site": "Pyramid of Sinki"
+}
