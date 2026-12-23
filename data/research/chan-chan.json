@@ -1,0 +1,198 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "chan-chan-4612cee7",
+      "kind": "observation",
+      "note": "The city has ten walled ciudadelas that housed ceremonial rooms, burial chambers, temples, reservoirs and residences for the Chimú rulers.",
+      "old": -1,
+      "part": "water management",
+      "place": "Chan Chan",
+      "quote": "The city has ten walled ciudadelas that housed ceremonial rooms, burial chambers, temples, reservoirs, and residences for the Chimú rulers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chan Chan",
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "chan-chan-4d68ee9a",
+      "kind": "observation",
+      "note": "Runoff at Chan Chan allowed control of land and water through irrigation systems.",
+      "old": -1,
+      "part": "water management",
+      "place": "Chan Chan",
+      "quote": "This runoff allows for control of land and water through irrigation systems .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chan Chan",
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "chan-chan-4fc80bf6",
+      "kind": "observation",
+      "note": "Canals could run as long as 20 miles down the mountain of the Moche Valley River into Chan Chan.",
+      "old": -1,
+      "part": "water management",
+      "place": "Chan Chan",
+      "quote": "Since the canals could run as long as 20 miles down the mountain of the Moche Vally River into Chan Chan",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chan Chan",
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "chan-chan-56a784de",
+      "kind": "observation",
+      "note": "Canals supplying Chan Chan ran as far as 20 miles down from the mountains of the Moche Valley; the Incas cut off the irrigation system, leaving the crops to die for lack of water.",
+      "old": -1,
+      "part": "water management",
+      "place": "Chan Chan",
+      "quote": "Since the canals could run as long as 20 miles down the mountain of the Moche Vally River into Chan Chan, the Incas ended up cutting off their irrigation system, which left them with dying crops from lack of water.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chan Chan",
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chan-chan-74ae50ea",
+      "kind": "observation",
+      "note": "The meaning of the name Chan Chan will stay unknown until grammatical sources for the Chimú language, Quingnam, turn up in an archive.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Chan Chan",
+      "quote": "As long as there are no grammatical findings about Chimo's own language, Quingnam, in any American or European archive containing sermons, vocabularies, etc., we will remain without knowing the term Chan Chan, since there is no possible scientific help",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chan Chan",
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chan-chan-8365be05",
+      "kind": "observation",
+      "note": "The name first appears in documents as ‘Cauchan’, in the 1536 foundation act of the Trujillo town council.",
+      "old": 464,
+      "part": "reports and local archives",
+      "place": "Chan Chan",
+      "quote": "the toponym appears for the first time in documentation written as 'Cauchan' in the foundation act of the Trujillo town council of 1536",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chan Chan",
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+      },
+      "young": 464
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "chan-chan-bc262c0a",
+      "kind": "observation",
+      "note": "Conservation teams have tried to build new drainage systems to drain rainwater from Chan Chan faster.",
+      "old": -1,
+      "part": "water management",
+      "place": "Chan Chan",
+      "quote": "They have also been trying to build new drainage systems to drain the rainwater faster.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chan Chan",
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "chan-chan-decc890f",
+      "kind": "observation",
+      "note": "The Incas cut off the irrigation system at Chan Chan, leaving the crops dying from lack of water.",
+      "old": -1,
+      "part": "water management",
+      "place": "Chan Chan",
+      "quote": "the Incas ended up cutting off their irrigation system, which left them with dying crops from lack of water",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chan Chan",
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chan-chan-e8026a65",
+      "kind": "observation",
+      "note": "The Tschudi complex had a single entrance and walls up to twelve metres high, five metres thick at the base and one at the top, built in anticipation of earthquakes on the seismic coast.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The \"Tschudi\" complex had a single entrance and high walls up to twelve meters for a better defense, and was wider at its bases (five meters) than at its summits (one meter), in anticipation of possible earthquakes on the seismic coast.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chan Chan",
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chan-chan-ef789076",
+      "kind": "observation",
+      "note": "A typical citadel complex in Chan Chan is 40 feet tall and built with only one entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A typical citadel complex in the city is 40 feet tall and built with only one entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chan Chan",
+        "url": "https://en.wikipedia.org/wiki/Chan_Chan"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Chan Chan"
+}

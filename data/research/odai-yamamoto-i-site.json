@@ -1,0 +1,66 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "odai-yamamoto-i-site-071b723d",
+      "kind": "observation",
+      "note": "The pottery is described as the oldest known in Japan and second oldest in the world, after pottery from Hunan, China dated about 1,000 years earlier.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ōdai Yamamoto I Site",
+      "quote": "making it the oldest known pottery in Japan and the second oldest known pottery in the world — the oldest was found in Hunan , China and dated about 1,000 years earlier",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ōdai Yamamoto I Site",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Cdai_Yamamoto_I_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "carbon"
+      ],
+      "id": "odai-yamamoto-i-site-13557179",
+      "kind": "phase",
+      "note": "Pottery shards found in 1998 while a private residence was being rebuilt were radiocarbon dated by the Aomori Prefectural Board of Education and found to have been produced 16,500 years ago.",
+      "old": 16500,
+      "part": "construction sequence and reuse",
+      "place": "Ōdai Yamamoto I Site",
+      "quote": "Pottery shards found during the rebuilding of a private residence in 1998 were submitted for radiocarbon dating by the Aomori Prefectural Board of Education, and were found to have been produced 16,500 years ago",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ōdai Yamamoto I Site",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Cdai_Yamamoto_I_Site"
+      },
+      "young": 16500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "odai-yamamoto-i-site-84555b3b",
+      "kind": "interpretation",
+      "note": "This date puts the development of the site’s pottery before the warming at the end of the Pleistocene.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Ōdai Yamamoto I Site",
+      "quote": "Such a date puts the development of pottery before the warming at the end of the Pleistocene .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ōdai Yamamoto I Site",
+        "url": "https://en.wikipedia.org/wiki/%C5%8Cdai_Yamamoto_I_Site"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ōdai Yamamoto I Site"
+}

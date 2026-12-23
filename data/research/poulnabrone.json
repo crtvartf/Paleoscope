@@ -1,0 +1,65 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "poulnabrone-2eccec36",
+      "kind": "phase",
+      "note": "An infant was buried just outside the entrance between 1750 and 1420 BC, in the Irish Bronze Age.",
+      "old": 3750,
+      "part": "tunnels and passages",
+      "place": "Poulnabrone",
+      "quote": "1750 and 1420 BC (corresponding with the Irish Bronze Age ), an infant was buried just outside the entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Poulnabrone dolmen",
+        "url": "https://en.wikipedia.org/wiki/Poulnabrone_dolmen"
+      },
+      "young": 3420
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "poulnabrone-56fd62ee",
+      "kind": "observation",
+      "note": "Excavations uncovered the remains of up to 22 people in the chamber area, 16 adults and 6 children.",
+      "old": -1,
+      "part": "general",
+      "place": "Poulnabrone",
+      "quote": "During the excavations, the remains of up to 22 people were discovered, 16 adults and 6 children were found within the chamber area.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Poulnabrone",
+        "title": "Poulnabrone Dolmen Portal Tomb - The Irish Place",
+        "url": "https://www.theirishplace.com/heritage/megalithic-monuments/poulnabrone-dolmen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "poulnabrone-7a6f0fe8",
+      "kind": "observation",
+      "note": "The portal stones stand on either side of the lower end of the capstone and mark the tomb's entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The portal stones are positioned at either side of the lower side of the capstone, marking the tomb's entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Poulnabrone dolmen",
+        "url": "https://en.wikipedia.org/wiki/Poulnabrone_dolmen"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Poulnabrone"
+}

@@ -1,0 +1,62 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "house"
+      ],
+      "id": "boncuklu-hoyuk-46a03555",
+      "kind": "observation",
+      "note": "Human burials were found below the floors of the buildings.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Boncuklu Höyük",
+      "quote": "The remains of burials of human bodies were found below the floors of the buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Boncuklu Höyük",
+        "url": "https://en.wikipedia.org/wiki/Boncuklu_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "boncuklu-hoyuk-aacc1f39",
+      "kind": "phase",
+      "note": "Eighteen years of excavation at Boncuklu Höyük traced a forager wetland settlement in central Anatolia that adopted food production from about 9400 to 7500 cal BC.",
+      "old": 11400,
+      "part": "general",
+      "place": "Boncuklu Höyük",
+      "quote": "Boncuklu Höyük’s excavation over 18 years tracked the development of a forager wetland settlement that adopted food production in central Anatolia from ca. 9400–7500 cal bc",
+      "source": {
+        "class": "curated",
+        "credit": "Steve Chaddock, Andrew Fairbairn, Douglas Baird, Gökhan Mustafaoğlu · 2026",
+        "title": "Archaeobotanical storytelling in a landscape of the mind: community engagement and education at Neolithic Boncuklu Höyük, Türkiye",
+        "url": "https://doi.org/10.1007/s00334-026-01118-2"
+      },
+      "young": 9500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "boncuklu-hoyuk-f5796630",
+      "kind": "observation",
+      "note": "In 2022 the 16th and final excavation season of the Boncuklu project was conducted.",
+      "old": -1,
+      "part": "general",
+      "place": "Boncuklu Höyük",
+      "quote": "I n 2022, we conducted the 16th and final excavation season of the Boncuklu project and renewed excavations at Pınarbaşı, one of the very few known Epipalaeolithic sites on the Anatolian plateau.",
+      "source": {
+        "class": "curated",
+        "credit": "Douglas Baird, Andrew Fairbairn, Gökhan Mustafaoğlu · 2022",
+        "title": "Boncuklu and Pınarbaşı: from forager to farmer in central Anatolia",
+        "url": "https://doi.org/10.18866/biaa2021.20"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Boncuklu Höyük"
+}

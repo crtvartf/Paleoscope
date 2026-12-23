@@ -1,0 +1,115 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ring-of-brodgar-36566684",
+      "kind": "observation",
+      "note": "The stones stand within a circular ditch up to 3 m deep, 9 m wide and 380 m in circumference, cut out of the solid sandstone bedrock.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ring of Brodgar",
+      "quote": "The stones are set within a circular ditch up to 3 metres (9.8 ft) deep, 9 metres (30 ft) wide and 380 metres (1,250 ft) in circumference that was carved out of the solid sandstone bedrock by the ancient residents.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ring of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ring_of_Brodgar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ring-of-brodgar-4b56262e",
+      "kind": "interpretation",
+      "note": "Martin Martin, writing in the late 17th century, recorded a local tradition that the Sun was worshipped in the larger circle, the Ring of Brodgar, and the Moon in the lesser, the Stones of Stenness.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "Several of the Inhabitants have a Tradition that the Sun was worshipped in the larger, and the Moon in the lesser Circle",
+      "source": {
+        "class": "curated",
+        "credit": "J N Graham Ritchie · 1982",
+        "title": "ARCHAEOLOGY AND ASTRONOMY: AN ARCHAEOLOGICAL VIEW",
+        "url": "https://doi.org/10.1017/cbo9780511898310.003"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ring-of-brodgar-5c07c3df",
+      "kind": "observation",
+      "note": "The first written record of the Ring of Brodgar dates from 1529.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ring of Brodgar",
+      "quote": "The first written record of the Ring of Brodgar dates from 1529.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ring of Brodgar",
+        "title": "Ring of Brodgar, Scotland | Sacred Destinations",
+        "url": "https://www.sacred-destinations.com/scotland/ring-of-brodgar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "ring-of-brodgar-cf19e352",
+      "kind": "phase",
+      "note": "The Ring of Brodgar, a stone circle between two lakes on Mainland Orkney, dates from around 2500 BC.",
+      "old": 4500,
+      "part": "host rock and sediment",
+      "place": "Ring of Brodgar",
+      "quote": "Dating from around 2500 BC, the Ring of Brodgar (also spelled Ring of Brogar) is a magnificent stone circle occupying a scenic location between two lakes on the mainland of the Orkney Islands.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ring of Brodgar",
+        "title": "Ring of Brodgar, Scotland | Sacred Destinations",
+        "url": "https://www.sacred-destinations.com/scotland/ring-of-brodgar"
+      },
+      "young": 4500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ring-of-brodgar-db623c6b",
+      "kind": "interpretation",
+      "note": "Many archaeologists still call the structure a henge; Aubrey Burl classes the ditch as a Class II henge, with two opposing entrances to the north-west and south-east.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ring of Brodgar",
+      "quote": "Many archaeologists continue to refer to this structure as a henge; for example, Aubrey Burl classifies the ditch as a Class II henge; one that has two opposing entrances, in this case on the north-west and south-east.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ring of Brodgar",
+        "url": "https://en.wikipedia.org/wiki/Ring_of_Brodgar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ring-of-brodgar-fda15537",
+      "kind": "observation",
+      "note": "A major excavation in 2008 was the first at the stone circle in 35 years.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ring of Brodgar",
+      "quote": "In 2008, the Ring of Brodgar was the focus of a major archaeological excavation – the first at the stone circle in 35 years.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ring of Brodgar",
+        "title": "The 2008 Ring of Brodgar excavations - Archaeology Orkney",
+        "url": "https://archaeologyorkney.com/ring-of-brodgar-2008"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ring of Brodgar"
+}

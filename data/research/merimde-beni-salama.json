@@ -1,0 +1,43 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "merimde-beni-salama-1b2360a1",
+      "kind": "observation",
+      "note": "Excavations from the 1930s to the 1990s found domestic structures, a mixed economy of domesticated species, hunting and fishing, and many artefacts.",
+      "old": -1,
+      "part": "general",
+      "place": "Merimde Beni Salama",
+      "quote": "Previous excavations at Merimde Beni Salama from the 1930s until the 1990s have successfully pro-vided evidence of domestic structures, a mixed economy of do-mesticated species, hunting, and fishing, and a great deal of artefactual evidence.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Merimde Beni Salama",
+        "title": "Previous excavations at Merimde Beni Salama from the 1930s until the 1990s have successfully pro-vided evidence of domestic structures, a mixed economy of do-mesticated species, hu",
+        "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/265345066/RowlandJ2020NewPerspectivesAndMethods.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "merimde-beni-salama-e4d15f95",
+      "kind": "phase",
+      "note": "The site was occupied from about 5000 to 4100 BC, a span of 900 years.",
+      "old": 7000,
+      "part": "construction sequence and reuse",
+      "place": "Merimde Beni Salama",
+      "quote": "The site was occupied from approximately 5000 to 4100 BC — a span of 900 years",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Merimde Beni Salama",
+        "title": "Merimde Beni-Salama: Egypt's Oldest Village",
+        "url": "https://culturalheritageonline.com/places/merimde-beni-salama"
+      },
+      "young": 6100
+    }
+  ],
+  "site": "Merimde Beni Salama"
+}

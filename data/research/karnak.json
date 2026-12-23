@@ -1,0 +1,250 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karnak-055483f0",
+      "kind": "observation",
+      "note": "The vast open-air complex has nearly two dozen temples, chapels and other structures, built over centuries across the reigns of some 30 pharaohs.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Karnak",
+      "quote": "The vast open-air complex includes nearly two dozen temples, chapels, and other structures, built over centuries and across the reigns of some 30 pharaohs.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Karnak",
+        "title": "Most Comprehensive Survey of Egypt's Karnak Temple Reveals 'Unprecedented Detail'",
+        "url": "https://www.artnews.com/art-news/news/a-new-study-conducted-the-most-comprehensive-survey-of-egypts-karnak-temple-revealing-unprecedented-detail-1234755494"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karnak-1bb42359",
+      "kind": "observation",
+      "note": "Twin obelisks, at the time the tallest in the world, were erected at the entrance to the temple.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "She had twin obelisks , at the time the tallest in the world, erected at the entrance to the temple.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karnak",
+        "url": "https://en.wikipedia.org/wiki/Karnak"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karnak-2d71afdf",
+      "kind": "observation",
+      "note": "Stone bleeding at Karnak is caused mainly by environmental deterioration, especially saline groundwater that weakens the interior of the stone and dissolves its components.",
+      "old": -1,
+      "part": "water management",
+      "place": "Karnak",
+      "quote": "The main results of this study showed that stone bleeding is formed essentially by environmental deterioration factors, especially saline groundwater that causes the weakening of the interior components of the stone and dissolving the binding of its materials.",
+      "source": {
+        "class": "curated",
+        "credit": "Mohamed A. El-Gohary, M. Mosalem, Mostafa Redwan · 2022",
+        "title": "THE STONE BLEEDING PHENOMENON AFFECTING SOME SANDSTONE INSCRIPTIONS IN THE KARNAK TEMPLES",
+        "url": "https://doi.org/10.21608/ejars.2022.276151"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karnak-350e8ba6",
+      "kind": "observation",
+      "note": "Seismic activity has caused out-of-plane displacements, fractures and chipping in the Karnak Temples, and flooding has worsened structural instability through uplift and prolonged water exposure.",
+      "old": -1,
+      "part": "water management",
+      "place": "Karnak",
+      "quote": "Seismic activities have induced out-of-plane displacements, fractures, and chipping, while flooding has worsened structural instability through uplift and prolonged water exposure.",
+      "source": {
+        "class": "curated",
+        "credit": "Abdelrhman Fahmy, Eduardo Molina-Piernas, Salvador Domínguez Bella · 2024",
+        "title": "Conservation Assessment of the Stone Blocks in the Northeast Corner of the Karnak Temples in Luxor, Egypt",
+        "url": "https://doi.org/10.3390/min14090890"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karnak-3772e1ab",
+      "kind": "observation",
+      "note": "Extreme temperature swings, wind erosion and groundwater infiltration have contributed to sandstone deterioration at Karnak.",
+      "old": -1,
+      "part": "water management",
+      "place": "Karnak",
+      "quote": "the results indicate that climatic factors such as extreme temperature fluctuations, wind erosion, and groundwater infiltration contributed to sandstone deterioration",
+      "source": {
+        "class": "curated",
+        "credit": "Abdelrhman Fahmy, Salvador Domínguez Bella, Ana Durante Macías, Fabiola Martínez-Viñas et al. · 2025",
+        "title": "Integrated Documentation and Non-Destructive Surface Characterization of Ancient Egyptian Sandstone Blocks at Karnak Temples (Luxor, Egypt)",
+        "url": "https://doi.org/10.3390/heritage8080320"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "karnak-37f4c2fc",
+      "kind": "observation",
+      "note": "Excavation uncovered many reused blocks that allow a first reconstruction of the original Kushite gate of the kiosk, and another gate belonging to the screen-walls of Taharqa.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Karnak",
+      "quote": "The excavation led to the discovery of many reused blocks that allow a first restitution of the original Kushite gate of the kiosk, and also, more surprisingly, another one belonging to the screen-walls of Taharqa.",
+      "source": {
+        "class": "curated",
+        "credit": "Jérémy Hourdin · 2023",
+        "title": "L’étude des colonnades de Taharqa à Karnak (2020-2022) : un premier bilan",
+        "url": "https://doi.org/10.3917/bsfe.208.0078"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "karnak-50ba6365",
+      "kind": "observation",
+      "note": "Researchers analysed 61 sediment cores from across the site and dated them using thousands of ceramic fragments within.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Karnak",
+      "quote": "The team analyzed data from 61 sediment cores taken across the site, dating them by examining thousands of ceramic fragments contained within.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Karnak",
+        "title": "Most Comprehensive Survey of Egypt's Karnak Temple Reveals 'Unprecedented Detail'",
+        "url": "https://www.artnews.com/art-news/news/a-new-study-conducted-the-most-comprehensive-survey-of-egypts-karnak-temple-revealing-unprecedented-detail-1234755494"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse",
+        "painting"
+      ],
+      "id": "karnak-5a5e9807",
+      "kind": "observation",
+      "note": "Karnak was mostly abandoned by late antiquity and Christian churches were founded among the ruins; the Festival Hall of Thutmose III's central hall was reused as one, and its painted saints and Coptic inscriptions can still be seen.",
+      "old": -1,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Karnak",
+      "quote": "Karnak was by this time mostly abandoned, and Christian churches were founded among the ruins, the most famous example of this is the reuse of the Festival Hall of Thutmose III 's central hall, where painted decorations of saints and Coptic inscriptions can still be seen.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karnak",
+        "url": "https://en.wikipedia.org/wiki/Karnak"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karnak-6e058488",
+      "kind": "observation",
+      "note": "Upper Egyptian agricultural workers performed folksongs on the excavation sites of Karnak and Dendera at the turn of the twentieth century (1885–1914).",
+      "old": 115,
+      "part": "reports and local archives",
+      "place": "Karnak",
+      "quote": "the performance of folksongs by Upper Egyptian agricultural workers on the archaeological excavation sites of Karnak and Dendera at the turn of the twentieth century (1885–1914)",
+      "source": {
+        "class": "curated",
+        "credit": "Anne Clément · 2010",
+        "title": "Rethinking “Peasant Consciousness” in Colonial Egypt: An Exploration of the Performance of Folksongs by Upper Egyptian Agricultural Workers on the Archaeological Excavation Sites of Karnak and Dendera at the Turn of the Twentieth Century (1885–1914)",
+        "url": "https://doi.org/10.1080/02757201003754210"
+      },
+      "young": 86
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karnak-6eda6dc1",
+      "kind": "observation",
+      "note": "The Karnak Temples were continuously expanded until the Ptolemaic period (305-30 BC).",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Karnak",
+      "quote": "2000–1700 BC) and were continuously expanded until the Ptolemaic period (305–30 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Abdelrhman Fahmy, Salvador Domínguez Bella, Ana Durante Macías, Fabiola Martínez-Viñas et al. · 2025",
+        "title": "Integrated Documentation and Non-Destructive Surface Characterization of Ancient Egyptian Sandstone Blocks at Karnak Temples (Luxor, Egypt)",
+        "url": "https://doi.org/10.3390/heritage8080320"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "karnak-7ddb8550",
+      "kind": "observation",
+      "note": "Soil liquefaction and fluctuating groundwater levels have worsened the misalignment and embedding of stone blocks.",
+      "old": -1,
+      "part": "water management",
+      "place": "Karnak",
+      "quote": "Soil liquefaction and fluctuating groundwater levels have exacerbated the misalignment and embedding of stone blocks.",
+      "source": {
+        "class": "curated",
+        "credit": "Abdelrhman Fahmy, Eduardo Molina-Piernas, Salvador Domínguez Bella · 2024",
+        "title": "Conservation Assessment of the Stone Blocks in the Northeast Corner of the Karnak Temples in Luxor, Egypt",
+        "url": "https://doi.org/10.3390/min14090890"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "karnak-83c64cd3",
+      "kind": "observation",
+      "note": "Recent excavation in the Ptah temple has reached its earliest levels, providing a first securely dated stratigraphic sequence.",
+      "old": -1,
+      "part": "host rock and sediment, reports and local archives",
+      "place": "Karnak",
+      "quote": "Recent archaeological excavation in the Ptah temple, however, has reached its earliest levels, providing a first, securely dated stratigraphic sequence.",
+      "source": {
+        "class": "curated",
+        "credit": "Guillaume Charloux, Mona Ali Abady Mahmoud, Ahmed Mohammed Sayed ElNasseh, Sylvie Marchand · 2021",
+        "title": "The shifting Nile and the origins and development of ancient Karnak",
+        "url": "https://doi.org/10.15184/aqy.2021.73"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "karnak-be007597",
+      "kind": "observation",
+      "note": "Karnak's Red Chapel (Chapelle Rouge) was intended as a barque shrine and may originally have stood between two obelisks.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "Another of her projects at the site, Karnak's Red Chapel or Chapelle Rouge , was intended as a barque shrine and originally may have stood between her two obelisks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Karnak",
+        "url": "https://en.wikipedia.org/wiki/Karnak"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Karnak"
+}

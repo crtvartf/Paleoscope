@@ -1,0 +1,147 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers",
+        "submerged"
+      ],
+      "id": "atlit-yam-02a62a92",
+      "kind": "observation",
+      "note": "New sediment coring at the submerged Early Neolithic site revealed stratified archaeological deposits 0.7-0.9 m below the seabed.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Atlit Yam",
+      "quote": "The authors discuss new sediment coring at the Early Neolithic submerged site of Atlit-Yam, Israel, that reveals stratified archaeological deposits 0.7–0.9m below the seabed.",
+      "source": {
+        "class": "curated",
+        "credit": "David E. Friesem, Isaac Ogloblin Ramírez, Roni Zuckerman‐Cooper, Elle Grono et al. · 2022",
+        "title": "Deep stratigraphy of submerged Neolithic sites: a micro-geoarchaeological approach to the study of coastal settlements in the Eastern Mediterranean",
+        "url": "https://doi.org/10.15184/aqy.2022.123"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "atlit-yam-321901db",
+      "kind": "phase",
+      "note": "Atlit Yam appears to be a one-phase settlement, occupied briefly before the sea encroached and the site was abandoned around 6300 BC.",
+      "old": 8300,
+      "part": "construction sequence and reuse",
+      "place": "Atlit Yam",
+      "quote": "Atlit Yam appears to be a one-phase settlement, representing a short period of occupation before the encroachment of the sea that led to Atlit Yam being abandoned around 6300 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Atlit Yam",
+        "title": "Atlit Yam – The Sunken Neolithic Settlement",
+        "url": "https://www.heritagedaily.com/2021/09/atlit-yam-the-sunken-neolithic-settlement/141434"
+      },
+      "young": 8300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "submerged"
+      ],
+      "id": "atlit-yam-60a0c6ef",
+      "kind": "observation",
+      "note": "Of 155 lithic tools collected, most lay on the surface of the sea floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Atlit Yam",
+      "quote": "Out of the 155 lithic tools collected, a majority were recovered on the surface of the sea floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Atlit Yam",
+        "url": "https://en.wikipedia.org/wiki/Atlit_Yam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "point"
+      ],
+      "id": "atlit-yam-7adb436c",
+      "kind": "observation",
+      "note": "Bone artefacts include a drilled needle, fishing hooks, projectile points, awls and ornaments carved with unidentified animals or geometric designs.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Atlit Yam",
+      "quote": "Some of the bone artifacts recovered from Atlit Yam include a drilled needle, fishing hooks, projectile points, awls, and ornaments carved with unidentified animals or geometric designs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Atlit Yam",
+        "url": "https://en.wikipedia.org/wiki/Atlit_Yam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "atlit-yam-87bd10c7",
+      "kind": "phase",
+      "note": "Sea level rise at the start of the Holocene left the site completely submerged by about 7000 BP.",
+      "old": 7000,
+      "part": "host rock and sediment",
+      "place": "Atlit Yam",
+      "quote": "The beginning of the Holocene saw a rise in sea levels which left the site completely submerged by approximately 7000 BP .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Atlit Yam",
+        "url": "https://en.wikipedia.org/wiki/Atlit_Yam"
+      },
+      "young": 7000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "layers",
+        "remains",
+        "tool"
+      ],
+      "id": "atlit-yam-b9762c16",
+      "kind": "observation",
+      "note": "Inside the well, marine sediment holds hundreds of thermally fractured limestone pebbles, animal bones, stone tools, waterlogged and charred plant remains and several fragments of human bone.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Shafts",
+      "quote": "Within the build-up of marine sediment inside the well, underwater archaeologists found hundreds of thermally fractured limestone pebbles, animal bones, stone tools, waterlogged and carbonised plant remains, and several fragments of human bone.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Atlit Yam",
+        "title": "Atlit Yam – The Sunken Neolithic Settlement",
+        "url": "https://www.heritagedaily.com/2021/09/atlit-yam-the-sunken-neolithic-settlement/141434"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "atlit-yam-bd2d2a9e",
+      "kind": "interpretation",
+      "note": "Stones carved with cup marks are arranged around a freshwater spring, which suggests a water ritual.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Atlit Yam",
+      "quote": "The stones have cup marks carved into them and are arranged around a freshwater spring, which suggests that they may have been used for a water ritual.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Atlit Yam",
+        "url": "https://en.wikipedia.org/wiki/Atlit_Yam"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Atlit Yam"
+}

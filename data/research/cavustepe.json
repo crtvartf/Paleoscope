@@ -1,0 +1,121 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cavustepe-4c531fc9",
+      "kind": "phase",
+      "note": "Cavuştepe was built by King Sarduri II around 764 BCE as a royal citadel overlooking the broad plain east of Lake Van.",
+      "old": 2764,
+      "part": "host rock and sediment",
+      "place": "",
+      "quote": "built by King Sarduri II around 764 BCE as a royal citadel overlooking the broad plain east of Lake Van",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Çavuştepe",
+        "title": "Cavustepe: Ancient Türkiye | Atlas Anatolia",
+        "url": "https://atlasanatolia.com/site/cavustepe"
+      },
+      "young": 2764
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cavustepe-4d519570",
+      "kind": "observation",
+      "note": "The first excavation at Cavuştepe Fortress was led by Prof. Dr. Afif Erzen and ran continuously for 25 years, from 1961 to 1986.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Çavuştepe",
+      "quote": "The first archaeological excavation at Cavuştepe Fortress was initiated by Prof.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Çavuştepe",
+        "title": "The first archaeological excavation at Cavuştepe Fortress was initiated by Prof. Dr. Afif Erzen and carried out continuously for 25 years between 1961-1986. The second campaign of",
+        "url": "https://www.turkishmuseums.com/Uploads/M%C3%BCze/Dosya/0e26d596-699c-44b3-9a0d-59eb532466cd.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "cavustepe-4f2b99bb",
+      "kind": "observation",
+      "note": "A rock-cut aqueduct channel here is the earliest known in the region.",
+      "old": -1,
+      "part": "water management",
+      "place": "Geology",
+      "quote": "Rock-cut aqueduct channel — earliest known in region",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Çavuştepe",
+        "title": "Cavustepe: Ancient Türkiye | Atlas Anatolia",
+        "url": "https://atlasanatolia.com/site/cavustepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower",
+        "column",
+        "waterworks"
+      ],
+      "id": "cavustepe-c34045b0",
+      "kind": "observation",
+      "note": "The upper and lower fortress held the Temple of Khaldi or Irmushini, citadel walls, a king's tower, workshops (7th century BC), storehouses, cisterns, a kitchen, a palace with a throne room, a \"royal\" toilet, a harem and colonnaded halls.",
+      "old": -1,
+      "part": "water management",
+      "place": "Çavuştepe",
+      "quote": "There are upper and lower sections of the fortress in which the Temple of Khaldi or Irmushini, citadel walls, king's tower, workshops (7th century BC), storehouses, cisterns, kitchen, palace with a throne room, \"royal\" toilet, harem and colonnaded halls were located.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Çavuştepe",
+        "url": "https://en.wikipedia.org/wiki/%C3%87avu%C5%9Ftepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cyclopean"
+      ],
+      "id": "cavustepe-d14753b7",
+      "kind": "observation",
+      "note": "The site consists of an upper and a lower fortress connected by massive cyclopean walls.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Çavuştepe",
+      "quote": "The site consists of an upper and lower fortress connected by massive cyclopean walls",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Çavuştepe",
+        "title": "Cavustepe: Ancient Türkiye | Atlas Anatolia",
+        "url": "https://atlasanatolia.com/site/cavustepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cavustepe-d7dff0ed",
+      "kind": "observation",
+      "note": "Cavuştepe is the best-preserved Urartian fortress in Turkey.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Çavuştepe",
+      "quote": "Cavustepe is the best-preserved Urartian fortress in Turkey, built by King Sarduri II around 764 BCE as a royal citadel overlooking the broad plain east of Lake Van.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Çavuştepe",
+        "title": "Cavustepe: Ancient Türkiye | Atlas Anatolia",
+        "url": "https://atlasanatolia.com/site/cavustepe"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Çavuştepe"
+}

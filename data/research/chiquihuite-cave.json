@@ -1,0 +1,66 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "layers"
+      ],
+      "id": "chiquihuite-cave-0e574ce7",
+      "kind": "observation",
+      "note": "Researchers obtained 46 radiocarbon dates from bone, charcoal and sediment samples.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Chiquihuite Cave",
+      "quote": "The researchers obtained 46 radiocarbon dates from bone, charcoal, and sediment samples.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chiquihuite cave",
+        "url": "https://en.wikipedia.org/wiki/Chiquihuite_cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "chiquihuite-cave-61c19fac",
+      "kind": "interpretation",
+      "note": "Evidence of wind-blown sediment indicates that material could have moved horizontally, but not vertically, through the stratigraphic layers used to date it.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Chiquihuite Cave",
+      "quote": "Evidence of wind-blown sediment indicates that they could have moved horizontally, but not vertically through stratigraphic layers used to date them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chiquihuite cave",
+        "url": "https://en.wikipedia.org/wiki/Chiquihuite_cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "chiquihuite-cave-a21c47c7",
+      "kind": "interpretation",
+      "note": "Chatters found that the diet shown by faunal analysis and the use of such an inaccessible area at Chiquihuite Cave are incompatible with existing scientific understanding of early humans.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Chiquihuite Cave",
+      "quote": "Finally, Chatters found that the human behaviors at Chiquihuite Cave, namely the diet shown through faunal analysis and patterns of usage of such an inaccessible area, are incompatible with existing scientific understanding of early humans.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chiquihuite cave",
+        "url": "https://en.wikipedia.org/wiki/Chiquihuite_cave"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Chiquihuite Cave"
+}

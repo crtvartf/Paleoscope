@@ -1,0 +1,86 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "bouldnor-cliff-992d81d6",
+      "kind": "interpretation",
+      "note": "Investigations suggest that between 8000 and 4000 BC the western Solent was a sheltered, wooded river basin fed by a river at Lymington and drained by the Western Yar at Freshwater.",
+      "old": 10000,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Investigations suggest that during the Mesolithic era, between 8000 and 4000 BC, the western Solent was a sheltered river basin, rich in woodland and fed by a river at Lymington and drained by the Western Yar at Freshwater .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bouldnor Cliff",
+        "url": "https://en.wikipedia.org/wiki/Bouldnor_Cliff"
+      },
+      "young": 6000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "carbon"
+      ],
+      "id": "bouldnor-cliff-b4637a0b",
+      "kind": "interpretation",
+      "note": "Under a large mound of worked timbers at BC 5, archaeologists found large areas of burnt clay, burnt flint and charcoal, interpreted as the floor of a living space.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bouldnor Cliff",
+      "quote": "Under a large mound of worked timbers at BC 5, archaeologists discovered large areas of burnt clay, burnt flint and charcoal, which has been interpreted as the floor of a living space.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bouldnor Cliff",
+        "url": "https://en.wikipedia.org/wiki/Bouldnor_Cliff"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "bouldnor-cliff-d9573852",
+      "kind": "observation",
+      "note": "Loss of the submerged forest and its root system will speed erosion, because the sediments can then simply wash away.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Bouldnor Cliff",
+      "quote": "Losing the submerged forest and root system will also accelerate the speed of erosion, as it allows for the sediments to be simply washed away.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Bouldnor Cliff",
+        "title": "# Bouldnor Cliff Interpretation of the results would help us understand the potential and character of international connections and help us locate comparable sites within the subm",
+        "url": "https://maritimearchaeologytrust.org/projects-research/bouldnor-cliff"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "bouldnor-cliff-dec03d42",
+      "kind": "phase",
+      "note": "Fieldwork has shown that Bouldnor was a settlement site about 8,000 years ago, when lower sea levels made the Solent a river valley.",
+      "old": 8000,
+      "part": "reports and local archives",
+      "place": "Bouldnor Cliff",
+      "quote": "Since then, several years of fieldwork have revealed that Bouldnor was a settlement site about 8,000 years ago, at a time when lower sea levels meant that the Solent was just a river valley.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bouldnor Cliff",
+        "url": "https://en.wikipedia.org/wiki/Bouldnor_Cliff"
+      },
+      "young": 8000
+    }
+  ],
+  "site": "Bouldnor Cliff"
+}

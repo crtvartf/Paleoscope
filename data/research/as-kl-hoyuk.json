@@ -1,0 +1,293 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "as-kl-hoyuk-01d8c101",
+      "kind": "observation",
+      "note": "Asikli Hoyuk preserves an unusually high-resolution record of the first 1,000 years of Neolithic existence in Central Anatolia.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Aşıklı Höyük",
+      "quote": "which preserves an unusually high-resolution record of the first 1,000 y of Neolithic existence in Central Anatolia",
+      "source": {
+        "class": "curated",
+        "credit": "Mary C. Stiner, Natalie D. Munro, Hijlke Buitenhuis, Güneş Duru et al. · 2022",
+        "title": "An endemic pathway to sheep and goat domestication at Aşıklı Höyük (Central Anatolia, Turkey)",
+        "url": "https://doi.org/10.1073/pnas.2110930119"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "as-kl-hoyuk-1e9c6ea4",
+      "kind": "observation",
+      "note": "Fieldwork around the mound, in, across and along the valley included several coring episodes between 2010 and 2015.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Aşıklı Höyük",
+      "quote": "The efforts to answer these questions included mainly fieldwork (including several coring episodes) around the mound, in, accross and along the valley between 2010 and 2015.",
+      "source": {
+        "class": "curated",
+        "credit": "Catherine Kuzucuoğlu, Jean‐Pascal Dumoulin, Ségolène Saulnier · 2018",
+        "title": "Geomorphological and Palaeoenvironmental Setting of Asikli Hoyük",
+        "url": "https://paris1.hal.science/hal-03939316"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "as-kl-hoyuk-24d8b3ce",
+      "kind": "observation",
+      "note": "Aşıklı Höyük preserves an unusually high-resolution record of the first 1,000 years of Neolithic existence in Central Anatolia, including the early trajectory of sheep and goat domestication.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Aşıklı Höyük",
+      "quote": "The dead were placed in pits cut through the floor during the occupation of the building.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Aşıklı Höyük",
+        "url": "https://en.wikipedia.org/wiki/A%C5%9F%C4%B1kl%C4%B1_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "as-kl-hoyuk-2f689738",
+      "kind": "phase",
+      "note": "Aşıklı Höyük was occupied about 8,500 to 7,300 years ago (8.5-7.3 ka cal BP), and geomorphological research there began in the early 1990s alongside the excavation.",
+      "old": 8500,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "In 1995 and 1996 , field survey and three cores in the valley (Kuzucuoglu, 2013) did not allow us to answer this question.",
+      "source": {
+        "class": "curated",
+        "credit": "Catherine Kuzucuoğlu, Jean‐Pascal Dumoulin, Ségolène Saulnier · 2018",
+        "title": "Geomorphological and Palaeoenvironmental Setting of Asikli Hoyük",
+        "url": "https://paris1.hal.science/hal-03939316"
+      },
+      "young": 7300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "as-kl-hoyuk-3d58a46e",
+      "kind": "observation",
+      "note": "On one occasion two graves were found under the floor of room AB, belonging to an adjacent court (HG) with a large domed mudbrick oven paved with blocks of basalt.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Aşıklı Höyük",
+      "quote": "On one occasion two graves were found under the floor of room AB, belonging to an adjacent court (HG) with a large domed mudbrick oven paved with blocks of basalt.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Aşıklı Höyük",
+        "url": "https://en.wikipedia.org/wiki/A%C5%9F%C4%B1kl%C4%B1_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "as-kl-hoyuk-3f4aea4b",
+      "kind": "observation",
+      "note": "Salvage excavations began in 1989 under Professor Ufuk Esin of the University of Istanbul, when a government plan threatened to raise the waters of Mamasın Lake close to the site.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Aşıklı Höyük",
+      "quote": "When a location for the hearth was chosen it was important that the placement did not change in later rebuilding sequences of the structure (see picture: Deep sounding).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Aşıklı Höyük",
+        "url": "https://en.wikipedia.org/wiki/A%C5%9F%C4%B1kl%C4%B1_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "as-kl-hoyuk-43531864",
+      "kind": "observation",
+      "note": "Early Neolithic earthen architecture at Asikli Hoyuk shows changes in sediment source, tempering strategies and shaping process.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Aşıklı Höyük",
+      "quote": "This article illustrates how changes in the sediment source, tempering strategies, and shaping process in early Neolithic earthen architecture in Aşıklı Höyük have a major impact on many aspects of techno-environmental know-how traces.",
+      "source": {
+        "class": "curated",
+        "credit": "Melis Üzdürüm, Susan M. Mentzer, Güneş Duru, Catherine Kuzucuoğlu et al. · 2023",
+        "title": "Kerpiç production and environmental dynamics in an early sedentary community: micromorphological evidence from Aşıklı Höyük, Central Anatolia (Turkey)",
+        "url": "https://doi.org/10.1007/s12520-023-01904-3"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "as-kl-hoyuk-7704f708",
+      "kind": "interpretation",
+      "note": "The buildings have no entrance that can be traced in the base of their walls, so access must have been through window-like openings high on the walls or from the flat roofs.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Aşıklı Höyük",
+      "quote": "In 1995 and 1996 , field survey and three cores in the valley (Kuzucuoglu, 2013) did not allow us to answer this question.",
+      "source": {
+        "class": "curated",
+        "credit": "Catherine Kuzucuoğlu, Jean‐Pascal Dumoulin, Ségolène Saulnier · 2018",
+        "title": "Geomorphological and Palaeoenvironmental Setting of Asikli Hoyük",
+        "url": "https://paris1.hal.science/hal-03939316"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "as-kl-hoyuk-7c7d1d3c",
+      "kind": "observation",
+      "note": "A group of houses unearthed in the excavations has been recreated using experimental archaeology methods at the mound's entrance and opened to visitors.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A group of houses unearthed during these excavations have been recreated using experimental archaeology methods at the mound's entrance and opened to visitors.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Aşıklı Höyük",
+        "title": "Aşıklı Höyük",
+        "url": "https://muze.gov.tr/muze-detay?SectionId=AHK01&DistId=MRK"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "as-kl-hoyuk-9458c458",
+      "kind": "observation",
+      "note": "The initial excavations, a rescue operation because of the threat from an adjacent reservoir, focused on two main areas, one in the north and one in the northwest, plus several 10 x 20 m open areas on the surface to understand the settlement layout.",
+      "old": -1,
+      "part": "water management",
+      "place": "Aşıklı Höyük",
+      "quote": "These initial excavations, conducted as a rescue operation due to the threat posed by an adjacent reservoir, focused on two main areas—one in the north and another in the northwest—along with several 10 x 20 meter open areas on the surface aimed at understanding the settlement layout.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Aşıklı Höyük",
+        "title": "Aşıklı Höyük | KÜRE Encyclopedia",
+        "url": "https://kureansiklopedi.com/en/detay/asikli-hoyuk-751430"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "as-kl-hoyuk-b06f408e",
+      "kind": "observation",
+      "note": "The burial under the floor of room AB lies within walls whose interior side was painted purplish red.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Aşıklı Höyük",
+      "quote": "Esin asked us to undertake geomorphological research in the Melendiz valley, where the Asikli Höyük settlement was founded.",
+      "source": {
+        "class": "curated",
+        "credit": "Catherine Kuzucuoğlu, Jean‐Pascal Dumoulin, Ségolène Saulnier · 2018",
+        "title": "Geomorphological and Palaeoenvironmental Setting of Asikli Hoyük",
+        "url": "https://paris1.hal.science/hal-03939316"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "as-kl-hoyuk-c83097a9",
+      "kind": "observation",
+      "note": "The surrounding landscape is formed by erosion of river valleys into tuff deposits.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "The surrounding landscape is formed by erosion of river valleys into tuff deposits.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Aşıklı Höyük",
+        "url": "https://en.wikipedia.org/wiki/A%C5%9F%C4%B1kl%C4%B1_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "as-kl-hoyuk-dcdc34fb",
+      "kind": "observation",
+      "note": "Ground stone implements recovered in the excavations at Aşıklı Höyük are stored in the Aksaray Archaeological Museum.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Aşıklı Höyük",
+      "quote": "The burial under the floor AB is accommodated by walls with the interior side were painted in a purplish red colour.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Aşıklı Höyük",
+        "url": "https://en.wikipedia.org/wiki/A%C5%9F%C4%B1kl%C4%B1_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "as-kl-hoyuk-e62dd598",
+      "kind": "observation",
+      "note": "Changes in sediment source, tempering strategies and shaping process in the early Neolithic earthen architecture of Aşıklı Höyük left traces of techno-environmental know-how.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "Aşıklı Höyük is located in an area covered by the volcanic tuff of central Cappadocia , in Aksaray Province .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Aşıklı Höyük",
+        "url": "https://en.wikipedia.org/wiki/A%C5%9F%C4%B1kl%C4%B1_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "as-kl-hoyuk-f1b73ba2",
+      "kind": "observation",
+      "note": "Geomorphological research at PPN Asikli Hüyük started in the early 1990's in the framework of the archaeological excavation and associated projects run by Prof.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Aşıklı Höyük",
+      "quote": "Geomorphological research at PPN Asikli Hüyük (ascertained 8.5-7.3 ka cal BP occupation time) started in the early 1990's in the framework of the archaeological excavation and associated projects run by Prof.",
+      "source": {
+        "class": "curated",
+        "credit": "Catherine Kuzucuoğlu, Jean‐Pascal Dumoulin, Ségolène Saulnier · 2018",
+        "title": "Geomorphological and Palaeoenvironmental Setting of Asikli Hoyük",
+        "url": "https://paris1.hal.science/hal-03939316"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Aşıklı Höyük"
+}

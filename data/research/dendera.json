@@ -1,0 +1,97 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dendera-0bd8b211",
+      "kind": "observation",
+      "note": "The Hathor temple's subterranean tombs contain twelve chambers.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Dendera",
+      "quote": "The Hathor temple's subterranean tombs contain twelve chambers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dendera Temple complex",
+        "url": "https://en.wikipedia.org/wiki/Dendera_Temple_complex"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dendera-2e0deee2",
+      "kind": "phase",
+      "note": "The hypostyle hall was built in the Roman period under Tiberius.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "hypostyle hall",
+      "quote": "The hypostyle hall was built in the Roman period under Tiberius .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dendera Temple complex",
+        "url": "https://en.wikipedia.org/wiki/Dendera_Temple_complex"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dendera-4f20b60c",
+      "kind": "observation",
+      "note": "An opening in the floor of the Flame Room leads to a narrow chamber with wall representations of the objects once kept in it.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Dendera",
+      "quote": "An opening in the Flame Room floor leads to a narrow chamber with representations on the walls of the objects which were kept in them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dendera Temple complex",
+        "url": "https://en.wikipedia.org/wiki/Dendera_Temple_complex"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dendera-7a5d71a5",
+      "kind": "observation",
+      "note": "A cooperative effort with the French Archaeological delegation, started in 2019, aims to turn the Dendera temple courtyard into an open museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Dendera",
+      "quote": "a cooperative effort started in 2019 with the French Archaeological delegation to turn the temple courtyard into an open museum",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dendera Temple complex",
+        "url": "https://en.wikipedia.org/wiki/Dendera_Temple_complex"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dendera-96cac070",
+      "kind": "observation",
+      "note": "The staircase shows wear from millennia of use and an apparent accretion of material, which gave it the informal name \"the melted stairs\".",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Dendera",
+      "quote": "The staircase shows wear from millennia of use, but it also shows an apparent accretion of material, which has lent the staircase the informal name of \"the melted stairs.\"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dendera Temple complex",
+        "url": "https://en.wikipedia.org/wiki/Dendera_Temple_complex"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Dendera"
+}

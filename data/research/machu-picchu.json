@@ -1,0 +1,235 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "machu-picchu-122f67b6",
+      "kind": "observation",
+      "note": "The terraces were built with stone retaining walls and well-drained topsoil, using deeper strata and stone chips for drainage and stability.",
+      "old": -1,
+      "part": "water management",
+      "place": "Shafts",
+      "quote": "Constructed with stone retaining walls and well-drained topsoil, the terraces were built using deeper strata and stone chips to enhance drainage and ensure stability.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Machu Picchu",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "machu-picchu-24f31245",
+      "kind": "interpretation",
+      "note": "The burials are interpreted as largely those of yanaconas of diverse ethnic origins rather than the Inca elite.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "",
+      "quote": "interpreted as largely belonging to yanaconas of diverse ethnic origins rather than the Inca elite",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Machu Picchu",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "machu-picchu-3b66b270",
+      "kind": "observation",
+      "note": "The population of Machu Picchu is estimated at around 2,400 from the capacity of its water supply.",
+      "old": -1,
+      "part": "water management",
+      "place": "Machu Picchu",
+      "quote": "The population in Machu Picchu was estimated around 2400 from the water supply capacity.",
+      "source": {
+        "class": "curated",
+        "credit": "Tetsuya Kusuda, Ryujiro KONDO, Hideki Harada, Akiyosi Sakoda et al. · 2001",
+        "title": "Sanitary and Ritual Meaning on Water Supply and Drainage System in Machu Picchu",
+        "url": "https://doi.org/10.2208/journalhs1990.21.365"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "machu-picchu-5a49e2a5",
+      "kind": "observation",
+      "note": "A survey in 1999 and 2000 studied Machu Picchu's water supply and drainage system.",
+      "old": -1,
+      "part": "water management",
+      "place": "Machu Picchu",
+      "quote": "Machu Picchu, one of the towns in Inca, was surveyed in 1999 and 2000 on the system of water supply and drainage to investigate sustainable systems which it might own.",
+      "source": {
+        "class": "curated",
+        "credit": "Tetsuya Kusuda, Ryujiro KONDO, Hideki Harada, Akiyosi Sakoda et al. · 2001",
+        "title": "Sanitary and Ritual Meaning on Water Supply and Drainage System in Machu Picchu",
+        "url": "https://doi.org/10.2208/journalhs1990.21.365"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "machu-picchu-7090f2a4",
+      "kind": "observation",
+      "note": "Machu Picchu lies between 2,200 and 2,500 m above sea level in a subtropical highland climate, with average annual rainfall of 2,010 mm and a mean temperature of about 18 °C.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Machu Picchu",
+      "quote": "Between the valley floor and the altitudinal zone of the Inca citadel, ranging from 2,200 metres (7,200 ft) to 2,500 metres (8,200 ft) meters above sea level, Machu Picchu features a subtropical highland climate , with an average annual precipitation of 2,010 millimetres (79 in) and an annual mean",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Machu Picchu",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "cave"
+      ],
+      "id": "machu-picchu-722b2d6d",
+      "kind": "observation",
+      "note": "Excavations documented about 104 caves and rock shelters used as burial chambers around Machu Picchu, holding the remains of about 174 individuals.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "",
+      "quote": "Excavations documented approximately 104 caves and rock shelters used as burial chambers around Machu Picchu, containing the remains of about 174 individuals",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Machu Picchu",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "machu-picchu-8c9eb3fe",
+      "kind": "observation",
+      "note": "Machu Picchu's society had a severely restricted water supply, and its drinking water was not safe.",
+      "old": -1,
+      "part": "water management",
+      "place": "Machu Picchu",
+      "quote": "The society of Machu Picchu was under severe restriction on water supply, and not safe on drinking water.",
+      "source": {
+        "class": "curated",
+        "credit": "Tetsuya Kusuda, Ryujiro KONDO, Hideki Harada, Akiyosi Sakoda et al. · 2001",
+        "title": "Sanitary and Ritual Meaning on Water Supply and Drainage System in Machu Picchu",
+        "url": "https://doi.org/10.2208/journalhs1990.21.365"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor",
+        "cave"
+      ],
+      "id": "machu-picchu-b8729a6c",
+      "kind": "observation",
+      "note": "The Hurin sector has trapezoidal doorways and small rectangular kanchas, including three large symmetrical kanchas with housing and workshops overlooking the Main Square and a single-entrance building interpreted as an Acllahuasi; nearby, the Temple of the Condor has ritual caves and a large carved stone often seen as a condor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "In contrast, the Hurin is marked by trapezoidal doorways and small rectangular kanchas , including three large, symmetrically arranged kanchas with housing and workshops overlooking the Main Square ( Plaza Principal ), and a large single-entrance building interpreted as an Acllahuasi ; nearby is the",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Machu Picchu",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "machu-picchu-b9e6989f",
+      "kind": "observation",
+      "note": "Archaeological records and multiscale remote sensing, including satellite, drone and geophysical surveys, identified the first construction phase of Machu Picchu and the preparation work that preceded the building.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Machu Picchu",
+      "quote": "Archaeological records and multiscale remote sensing (including satellite, UAS, and geophysical surveys) enabled the identification and characterization of the first construction phase of the site, including the preparation phases before building Machu Picchu.",
+      "source": {
+        "class": "curated",
+        "credit": "Nicola Masini, Gerardo Romano, Dominika Sieczkowska, Luigi Capozzoli et al. · 2023",
+        "title": "Non invasive subsurface imaging to investigate the site evolution of Machu Picchu",
+        "url": "https://doi.org/10.1038/s41598-023-43361-x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "machu-picchu-cc604f2b",
+      "kind": "phase",
+      "note": "Machu Picchu was used for 80 years before being abandoned, seemingly because of the Spanish conquests elsewhere in the Inca Empire.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Machu Picchu",
+      "quote": "Rather, it was used for 80 years before being abandoned, seemingly because of the Spanish conquests in other parts of the Inca Empire .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Machu Picchu",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "machu-picchu-e2697387",
+      "kind": "phase",
+      "note": "Machu Picchu is believed to have been abandoned in the mid-16th century, around the Spanish conquest, likely because of the collapse of Inca rule and disease after European contact.",
+      "old": 450,
+      "part": "construction sequence and reuse, unexcavated extent",
+      "place": "Machu Picchu",
+      "quote": "Machu Picchu is believed to have been abandoned in the mid-16th century, around the time of the Spanish conquest, likely due to the collapse of Inca rule and disease following European contact.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Machu Picchu",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      "young": 450
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "machu-picchu-f735ed3a",
+      "kind": "observation",
+      "note": "Research indicates the topsoil on the terraces was probably moved from the valley floor because it was much better than the soil higher up the mountain.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Machu Picchu",
+      "quote": "Research showed that the topsoil was probably moved from the valley floor to the terraces because it was much better than the soil higher up the mountain.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Machu Picchu",
+        "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Machu Picchu"
+}

@@ -1,0 +1,238 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "troy-11d5cf86",
+      "kind": "interpretation",
+      "note": "The excavators claim to have found a \"Level 0\" at Troy near the entrance of Troy II, which would push the city's history back 600 years.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The excavators claim to have found a \"Level 0\" at Troy near the entrance of Troy-II with the new level pushing the city's history back 600 years.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Troy",
+        "url": "https://en.wikipedia.org/wiki/Troy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "midden"
+      ],
+      "id": "troy-554c788d",
+      "kind": "observation",
+      "note": "Finds include huts, stone paving, threshing floors, pithoi and murex shells left by the manufacture of purple dye.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Troy",
+      "quote": "These include huts, stone paving, threshing floors, pithoi, and waste left behind by Bronze Age industry such as murex shells associated with the manufacture of purple dye.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Troy",
+        "url": "https://en.wikipedia.org/wiki/Troy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "troy-576a7b6a",
+      "kind": "interpretation",
+      "note": "Researchers suggest that silted-up basins among the marshes of the floodplain may be the long-sought ports of Bronze Age Troy.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Troy",
+      "quote": "Recently, it was suggested that one or several of the marshes and wetlands in the floodplain may represent silted-up basins which could have served as the Jong sought-after ports of bronze age Troy.",
+      "source": {
+        "class": "curated",
+        "credit": "Eberhard Zangger, Michael E. Timpson, Sergei B. Yazvenko, Horst Leiermann · 1998",
+        "title": "Searching for the Ports of Troy",
+        "url": "https://doi.org/10.5281/zenodo.18520461"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "troy-5bb8584d",
+      "kind": "interpretation",
+      "note": "Researchers have suggested that one or several marshes and wetlands in the floodplain are silted-up basins that could have served as the long-sought ports of Bronze Age Troy.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Troy",
+      "quote": "Recently, it was suggested that one or several of the marshes and wetlands in the floodplain may represent silted-up basins which could have served as the Jong sought-after ports of bronze age Troy.",
+      "source": {
+        "class": "curated",
+        "credit": "Eberhard Zangger, Michael E. Timpson, Sergei B. Yazvenko, Horst Leiermann · 1998",
+        "title": "Searching for the Ports of Troy",
+        "url": "https://doi.org/10.5281/zenodo.18520461"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "troy-5ee65a47",
+      "kind": "observation",
+      "note": "Both the Troy VI walls and the Troy VIIa Terrace House were reused for worship and communal feasting.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Troy",
+      "quote": "(Because other artefacts do not show these links, archaeologists believe that Greek settlement of Troy did not begin until later.) Both the Troy VI walls and the Troy VIIa Terrace House were reused for worship and communal feasting, as evidenced by animal bones, pottery assemblages, and traces of",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Troy",
+        "url": "https://en.wikipedia.org/wiki/Troy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "troy-7eeb021c",
+      "kind": "observation",
+      "note": "In the Archaic period the city's defences again included the reused citadel wall of Troy VI.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Troy",
+      "quote": "During the Archaic period , the city's defences once again included the reused citadel wall of Troy VI.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Troy",
+        "url": "https://en.wikipedia.org/wiki/Troy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse",
+        "tower",
+        "mudbrick"
+      ],
+      "id": "troy-b0504f05",
+      "kind": "observation",
+      "note": "The builders of the later city reused many surviving structures of the earlier one, notably its citadel wall, renovated with additional stone towers and mudbrick breastworks.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Troy",
+      "quote": "The builders reused many of the earlier city's surviving structures, notably its citadel wall, which they renovated with additional stone towers and mudbrick breastworks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Troy",
+        "url": "https://en.wikipedia.org/wiki/Troy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "troy-b68b6cad",
+      "kind": "observation",
+      "note": "The interior of the citadel was occupied by a series of large, multi-room limestone buildings.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Troy",
+      "quote": "The interior of the citadel was occupied by a series of large, multi-room limestone buildings",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Troy",
+        "title": "DeMille. This has been the case for Troy in particular, and since the “Troy” ﬁlmmakers have taken certain liberties with both Homer’s narrative and Bronze Age archaeol-ogy, I’ve in",
+        "url": "https://www.archaeological.org/pdfs/papers/AIA_Troy.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "troy-c03335d5",
+      "kind": "interpretation",
+      "note": "Excavators claim to have found a \"Level 0\" near the entrance of Troy II, which would push the city's history back 600 years.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The excavators claim to have found a \"Level 0\" at Troy near the entrance of Troy-II with the new level pushing the city's history back 600 years.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Troy",
+        "url": "https://en.wikipedia.org/wiki/Troy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "troy-d6687b40",
+      "kind": "observation",
+      "note": "The houses had no ground-floor windows, and their stone exterior walls mirrored the architecture of the citadel fortifications.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Troy",
+      "quote": "These houses lacked ground-floor windows, and their stone exterior walls mirrored the architecture of the citadel fortifications.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Troy",
+        "url": "https://en.wikipedia.org/wiki/Troy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "troy-f0668a3a",
+      "kind": "observation",
+      "note": "The Troy VIh layer shows extensive collapsed masonry and subsidence in the southeast of the citadel, indicative of an earthquake.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Troy",
+      "quote": "Damage in the Troy VIh layer includes extensive collapsed masonry and subsidence in the southeast of the citadel, indicative of an earthquake .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Troy",
+        "url": "https://en.wikipedia.org/wiki/Troy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "troy-fc30275d",
+      "kind": "interpretation",
+      "note": "The Troy VIh layer shows extensive collapsed masonry and subsidence in the southeast of the citadel, taken as the mark of an earthquake.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Troy",
+      "quote": "Damage in the Troy VIh layer includes extensive collapsed masonry and subsidence in the southeast of the citadel, indicative of an earthquake .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Troy",
+        "url": "https://en.wikipedia.org/wiki/Troy"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Troy"
+}

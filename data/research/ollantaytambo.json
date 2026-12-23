@@ -1,0 +1,1055 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-0693ecfa",
+      "kind": "interpretation",
+      "note": "The authors describe their Ollantaytambo fieldwork as primary architectural surveying using manual planimetry, drone imaging and field observation.",
+      "old": -1,
+      "part": "field survey method",
+      "place": "Ollantaytambo",
+      "quote": "primary architectural surveying (manual planimetry, drone imaging, and field observation) conducted in Ollantaytambo",
+      "source": {
+        "class": "curated",
+        "credit": "Carlos Guillermo Vargas Febres, Edson Fernando Gutiérrez Zárate, Jorge Reynaldo Segura Mendívil, Luis Fernando Garcés Giraldo et al. · 2026",
+        "title": "A comparative architectural study between the Inca llaqta of Ollantaytambo (Peru) and the Mogao Caves in Dunhuang (China)",
+        "url": "https://doi.org/10.36922/jcau025350069"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "ollantaytambo-08425947",
+      "kind": "observation",
+      "note": "The main quarries at Kachiqhata lie in a ravine across the Urubamba River about 5 km from the town.",
+      "old": -1,
+      "part": "",
+      "place": "Quarries",
+      "quote": "The main quarries of Ollantaytambo were located at Kachiqhata, in a ravine across the Urubamba River some 5 km from the town.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-120aa58b",
+      "kind": "phase",
+      "note": "The record indicates sustained aridity beginning in AD 880, followed by warming from AD 1100 that persisted beyond the Spanish arrival in AD 1532.",
+      "old": 1120,
+      "part": "aridity then warming",
+      "place": "Ollantaytambo",
+      "quote": "a period of sustained aridity that began from AD 880, followed by increased warming from AD 1100 that lasted beyond the arrival of the Spanish in AD 1532",
+      "source": {
+        "class": "curated",
+        "credit": "Alex Chepstow‐Lusty, Michael R. Frogley, Brian S. Bauer, Melanie J. Leng et al. · 2009",
+        "title": "Putting the rise of the Inca Empire within a climatic and land management context",
+        "url": "https://doi.org/10.5194/cp-5-375-2009"
+      },
+      "young": 468
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "ollantaytambo-1317715f",
+      "kind": "interpretation",
+      "note": "The proposal integrates a rainwater-harvesting system alongside photovoltaic lighting, with 30 solar luminaires and 135 panels specified.",
+      "old": -1,
+      "part": "rainwater harvesting and photovoltaics",
+      "place": "Ollantaytambo",
+      "quote": "the project integrates a rainwater-harvesting system and a photovoltaic lighting system. It includes 30 solar-powered luminaires",
+      "source": {
+        "class": "curated",
+        "credit": "Jesica Vilchez Cairo, Alison Narumi Rodriguez Chumpitaz, Doris Esenarro, Carmen Milagros Ruiz-Huaman et al. · 2025",
+        "title": "Green Infrastructure and the Growth of Ecotourism at the Ollantaytambo Archeological Site, Urubamba Province, Peru, 2024",
+        "url": "https://doi.org/10.3390/urbansci9080317"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-17cd4e7e",
+      "kind": "observation",
+      "note": "Sunken terraces south of the Plaza de Armas run about 700 m long and 60 m wide, up to 15 m below surrounding terraces.",
+      "old": -1,
+      "part": "Callejón",
+      "place": "",
+      "quote": "They are about 700 m long, 60 m wide, and up to 15 m below the level of surrounding terraces",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-1a7a602c",
+      "kind": "interpretation",
+      "note": "The analytical framework applied to both sites is defined by rock morphology, bodily scale and hydraulic or representational mediation.",
+      "old": -1,
+      "part": "analytical framework",
+      "place": "Ollantaytambo",
+      "quote": "a consistent analytical framework (rock morphology, bodily scale, and hydraulic/representational mediation)",
+      "source": {
+        "class": "curated",
+        "credit": "Carlos Guillermo Vargas Febres, Edson Fernando Gutiérrez Zárate, Jorge Reynaldo Segura Mendívil, Luis Fernando Garcés Giraldo et al. · 2026",
+        "title": "A comparative architectural study between the Inca llaqta of Ollantaytambo (Peru) and the Mogao Caves in Dunhuang (China)",
+        "url": "https://doi.org/10.36922/jcau025350069"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-1d1246cb",
+      "kind": "interpretation",
+      "note": "The comparative framework is explicitly asymmetric, with richer metric and tactile data for Ollantaytambo than for the secondary-source-based Mogao reading.",
+      "old": -1,
+      "part": "methodological asymmetry",
+      "place": "Ollantaytambo",
+      "quote": "richer empirical, metric, and tactile data for Ollantaytambo versus secondary-source-based spatial readings for Mogao",
+      "source": {
+        "class": "curated",
+        "credit": "Carlos Guillermo Vargas Febres, Edson Fernando Gutiérrez Zárate, Jorge Reynaldo Segura Mendívil, Luis Fernando Garcés Giraldo et al. · 2026",
+        "title": "A comparative architectural study between the Inca llaqta of Ollantaytambo (Peru) and the Mogao Caves in Dunhuang (China)",
+        "url": "https://doi.org/10.36922/jcau025350069"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "ollantaytambo-1f877faa",
+      "kind": "observation",
+      "note": "The Sun Temple is uncompleted and features the Wall of the Six Monoliths.",
+      "old": -1,
+      "part": "Sun Temple",
+      "place": "Temple Hill",
+      "quote": "The main structure of the whole sector is the Sun Temple, an uncompleted building which features the Wall of the Six Monoliths.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-222b2988",
+      "kind": "observation",
+      "note": "The terraces at Ollantaytambo were built to a higher standard than common Inca agricultural terraces, with higher walls of cut stone instead of rough fieldstone.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ollantaytambo",
+      "quote": "Terraces at Ollantaytambo were built to a higher standard than common Inca agricultural terraces; for instance, they have higher walls made of cut stones instead of rough fieldstones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "ollantaytambo-2267612a",
+      "kind": "observation",
+      "note": "North of Manyaraki lie several sanctuaries with carved stones, sculpted rock faces and elaborate waterworks, including the Templo de Agua and the Bano de la Nusta.",
+      "old": -1,
+      "part": "water management",
+      "place": "Geology",
+      "quote": "To the north of Manyaraki are several sanctuaries with carved stones, sculpted rock faces, and elaborate waterworks; they include the Templo de Agua and the Baño de la Ñusta.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "ollantaytambo-26199ad6",
+      "kind": "phase",
+      "note": "Evidence of Huari settlement is reported in and around the town, with a stated span of 600 to 1000 AD, i.e. 1400 to 1000 years before 2000.",
+      "old": 1400,
+      "part": "Huari settlement evidence",
+      "place": "Ollantaytambo",
+      "quote": "In and around the town of Ollantaytambo contains evidence of settlements of the Huari civilization (600 – 1000 AD).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": 1000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-281188a2",
+      "kind": "interpretation",
+      "note": "Unfinished structures and blocks littering the site, some removed from finished walls, are read as evidence that construction and a remodeling effort were still underway at abandonment.",
+      "old": -1,
+      "part": "unfinished construction and remodeling",
+      "place": "Temple Hill",
+      "quote": "Some of the blocks show evidence of having been removed from finished walls, which provides evidence that a major remodeling effort was also underway.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "ollantaytambo-29c6f47d",
+      "kind": "observation",
+      "note": "Canals running along the mountainside supplied water to the Inkamisana from the Patacancha watershed.",
+      "old": -1,
+      "part": "",
+      "place": "Inkamisana",
+      "quote": "Water from the surrounding Patacancha watershed supplied water to the Inkamisana via a series of canals that run along the mountainside.",
+      "source": {
+        "class": "curated",
+        "credit": "Benjamin Doran · 2012",
+        "title": "The Hydraulic Analysis and Simulation of the Inkamisana at Ollantaytambo, Peru",
+        "url": "https://doi.org/10.18130/v3008b"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "ollantaytambo-2b2a394c",
+      "kind": "interpretation",
+      "note": "Small stone towers called chullpas, used as burial sites in pre-Hispanic times, stand in the quarries; the article gives no date for them.",
+      "old": -1,
+      "part": "chullpa burial towers",
+      "place": "Kachiqhata",
+      "quote": "In the quarries are several chullpas , small stone towers used as burial sites in pre-Hispanic times.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-2ba60dfb",
+      "kind": "interpretation",
+      "note": "The study frames Ollantaytambo as an open Andean landscape in which rock was transformed into a ritual device.",
+      "old": -1,
+      "part": "open Andean landscape",
+      "place": "Ollantaytambo",
+      "quote": "rock was transformed into a ritual device both in an open Andean landscape and in the excavated environment of Central Asia",
+      "source": {
+        "class": "curated",
+        "credit": "Carlos Guillermo Vargas Febres, Edson Fernando Gutiérrez Zárate, Jorge Reynaldo Segura Mendívil, Luis Fernando Garcés Giraldo et al. · 2026",
+        "title": "A comparative architectural study between the Inca llaqta of Ollantaytambo (Peru) and the Mogao Caves in Dunhuang (China)",
+        "url": "https://doi.org/10.36922/jcau025350069"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "ollantaytambo-2d06b08b",
+      "kind": "observation",
+      "note": "The Inkamisana, used by the Inca for the worship of water, has a flow network that distributes water to sixteen fountains.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ollantaytambo",
+      "quote": "The site, known as the Inkamisana, was used by the Inca for the worship of water and incorporates a flow network system for distributing water to sixteen different fountains.",
+      "source": {
+        "class": "curated",
+        "credit": "Benjamin Doran · 2012",
+        "title": "The Hydraulic Analysis and Simulation of the Inkamisana at Ollantaytambo, Peru",
+        "url": "https://doi.org/10.18130/v3008b"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "ollantaytambo-2ede5bd6",
+      "kind": "interpretation",
+      "note": "The Inkamisana flow network is said to distribute water to sixteen fountains, fed by canals running along the mountainside from the Patacancha watershed.",
+      "old": -1,
+      "part": "canal-fed network of sixteen fountains",
+      "place": "Inkamisana",
+      "quote": "incorporates a flow network system for distributing water to sixteen different fountains. Water from the surrounding Patacancha watershed supplied water to the Inkamisana via a series of canals that run along the mountainside.",
+      "source": {
+        "class": "curated",
+        "credit": "Benjamin Doran · 2012",
+        "title": "The Hydraulic Analysis and Simulation of the Inkamisana at Ollantaytambo, Peru",
+        "url": "https://doi.org/10.18130/v3008b"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-35c8cd85",
+      "kind": "interpretation",
+      "note": "The proposed cultural centre is designed with green roofs and walls, efficient irrigation and native vegetation for seasonal thermal comfort.",
+      "old": -1,
+      "part": "proposed cultural centre",
+      "place": "Ollantaytambo",
+      "quote": "a sustainable cultural center, conceived to ensure seasonal thermal comfort through the use of green roofs and walls, efficient irrigation systems, and native vegetation",
+      "source": {
+        "class": "curated",
+        "credit": "Jesica Vilchez Cairo, Alison Narumi Rodriguez Chumpitaz, Doris Esenarro, Carmen Milagros Ruiz-Huaman et al. · 2025",
+        "title": "Green Infrastructure and the Growth of Ecotourism at the Ollantaytambo Archeological Site, Urubamba Province, Peru, 2024",
+        "url": "https://doi.org/10.3390/urbansci9080317"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-388dd7a4",
+      "kind": "observation",
+      "note": "Excavation beneath the abandoned megaliths exposed purpose-built roads of clay and gravel, and wooden rollers were found under another megalith.",
+      "old": -1,
+      "part": "clay and gravel roads and wooden rollers",
+      "place": "Kachiqhata",
+      "quote": "Excavations under these abandoned megaliths revealed that they carefully constructed roads of clay and gravel to aid in moving these stones. Wooden rollers were discovered under another of these megaliths.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-3a8e08b0",
+      "kind": "phase",
+      "note": "The study places rapid Inca expansion from the Cuzco area within roughly AD 1400 to 1532.",
+      "old": 600,
+      "part": "Inca expansion",
+      "place": "Ollantaytambo",
+      "quote": "The rapid expansion of the Inca from the Cuzco area of highland Peru (ca. AD 1400–1532)",
+      "source": {
+        "class": "curated",
+        "credit": "Alex Chepstow‐Lusty, Michael R. Frogley, Brian S. Bauer, Melanie J. Leng et al. · 2009",
+        "title": "Putting the rise of the Inca Empire within a climatic and land management context",
+        "url": "https://doi.org/10.5194/cp-5-375-2009"
+      },
+      "young": 468
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-3e6273fe",
+      "kind": "observation",
+      "note": "Abandoned megaliths called piedras cansadas were left in transit along the quarry route, including one at the base of a ramp.",
+      "old": -1,
+      "part": "",
+      "place": "Quarries",
+      "quote": "Numerous \"piedras cansadas\" (tired stones) were left in transit along this route, including one at the base of this ramp.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-4206e74b",
+      "kind": "observation",
+      "note": "Buildings in the southern half of the town are arranged as walled compounds with four one-room buildings around a central courtyard.",
+      "old": -1,
+      "part": "",
+      "place": "Town",
+      "quote": "each comprised two kanchas , walled compounds with four one-room buildings around a central courtyard",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-499d53af",
+      "kind": "interpretation",
+      "note": "The authors argue warmer conditions after AD 1150 allowed the Inca and their predecessors to exploit higher altitudes with glacial-fed terrace irrigation and agroforestry.",
+      "old": -1,
+      "part": "terrace agriculture at altitude",
+      "place": "Ollantaytambo",
+      "quote": "exploit higher altitudes (post-AD 1150) by constructing agricultural terraces that employed glacial-fed irrigation, in combination with deliberate agroforestry techniques",
+      "source": {
+        "class": "curated",
+        "credit": "Alex Chepstow‐Lusty, Michael R. Frogley, Brian S. Bauer, Melanie J. Leng et al. · 2009",
+        "title": "Putting the rise of the Inca Empire within a climatic and land management context",
+        "url": "https://doi.org/10.5194/cp-5-375-2009"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "ollantaytambo-4f404923",
+      "kind": "observation",
+      "note": "The Inkamisana incorporates a flow network distributing water to sixteen fountains.",
+      "old": -1,
+      "part": "",
+      "place": "Inkamisana",
+      "quote": "incorporates a flow network system for distributing water to sixteen different fountains",
+      "source": {
+        "class": "curated",
+        "credit": "Benjamin Doran · 2012",
+        "title": "The Hydraulic Analysis and Simulation of the Inkamisana at Ollantaytambo, Peru",
+        "url": "https://doi.org/10.18130/v3008b"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone"
+      ],
+      "id": "ollantaytambo-5eed7c32",
+      "kind": "interpretation",
+      "note": "Storehouses or qullqas were built of fieldstone on the surrounding hills, sited high for wind and cold and fitted with ventilation systems.",
+      "old": -1,
+      "part": "qullqa storehouses with ventilation",
+      "place": "Ollantaytambo",
+      "quote": "The Incas built several storehouses or qullqas ( Quechua : qollqa ) out of fieldstones on the hills surrounding Ollantaytambo.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-84b65be8",
+      "kind": "observation",
+      "note": "The main settlement sits on the left bank of the Patakancha River near its junction with the Willkanuta River.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The main settlement is located on the left bank of the Patakancha, with a smaller compound called 'Araqhama on the right bank.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-854eca93",
+      "kind": "interpretation",
+      "note": "The ecotourism study locates the archaeological site in Urubamba Province and treats poor heritage preservation as an obstacle to ecotourism.",
+      "old": -1,
+      "part": "site location and condition",
+      "place": "Ollantaytambo",
+      "quote": "the Ollantaytambo archeological site, located in the Urubamba Province, Peru",
+      "source": {
+        "class": "curated",
+        "credit": "Jesica Vilchez Cairo, Alison Narumi Rodriguez Chumpitaz, Doris Esenarro, Carmen Milagros Ruiz-Huaman et al. · 2025",
+        "title": "Green Infrastructure and the Growth of Ecotourism at the Ollantaytambo Archeological Site, Urubamba Province, Peru, 2024",
+        "url": "https://doi.org/10.3390/urbansci9080317"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "ollantaytambo-8600738e",
+      "kind": "observation",
+      "note": "A multi-proxy, high-resolution 1200-year lake sediment record comes from Marcacocha, 12 km north of Ollantaytambo, in the heartland of the Inca Empire.",
+      "old": -1,
+      "part": "host rock and sediment, reports and local archives",
+      "place": "Ollantaytambo",
+      "quote": "Here we present a multi-proxy, high-resolution 1200-year lake sediment record from Marcacocha, located 12 km north of Ollantaytambo, in the heartland of the Inca Empire.",
+      "source": {
+        "class": "curated",
+        "credit": "Alex Chepstow‐Lusty, Michael R. Frogley, Brian S. Bauer, Melanie J. Leng et al. · 2009",
+        "title": "Putting the rise of the Inca Empire within a climatic and land management context",
+        "url": "https://doi.org/10.5194/cp-5-375-2009"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-86fca21e",
+      "kind": "interpretation",
+      "note": "The review treats scrutiny of specific artifacts and structures as a route to Inca daily life, cultural practice and technological advancement.",
+      "old": -1,
+      "part": "artifact and structure analysis",
+      "place": "Ollantaytambo",
+      "quote": "The analysis further scrutinizes specific artifacts, structures, and their functions, offering insights into daily life, cultural practices, and technological advancements",
+      "source": {
+        "class": "curated",
+        "credit": "Winda Purwanti · 2024",
+        "title": "Unveiling the Secrets of the Inca Kingdom: Insights from Archaeological Findings in Peruvian History",
+        "url": "https://journals.ristek.or.id/index.php/jiph/article/view/99"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-88c58e99",
+      "kind": "observation",
+      "note": "The hill face toward the town is occupied by the Pumatallis terraces, framed on both flanks by rock outcrops.",
+      "old": -1,
+      "part": "",
+      "place": "Temple Hill",
+      "quote": "The part of the hill facing the town is occupied by the terraces of Pumatallis, framed on both flanks by rock outcrops.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "ollantaytambo-8b9d2df5",
+      "kind": "interpretation",
+      "note": "The study argues that at Ollantaytambo rock was treated as a living huaca tied to mountain and water, an attributed reading rather than a dated construction sequence.",
+      "old": -1,
+      "part": "rock as huaca",
+      "place": "Ollantaytambo",
+      "quote": "in Ollantaytambo, rock is conceived as a living huaca, articulated with the mountain and water, producing a collective and expansive experience",
+      "source": {
+        "class": "curated",
+        "credit": "Carlos Guillermo Vargas Febres, Edson Fernando Gutiérrez Zárate, Jorge Reynaldo Segura Mendívil, Luis Fernando Garcés Giraldo et al. · 2026",
+        "title": "A comparative architectural study between the Inca llaqta of Ollantaytambo (Peru) and the Mogao Caves in Dunhuang (China)",
+        "url": "https://doi.org/10.36922/jcau025350069"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-8f441ee2",
+      "kind": "interpretation",
+      "note": "The design mixes Cusco vernacular earth techniques of rammed earth, adobe and quincha with bamboo and timber.",
+      "old": -1,
+      "part": "proposed construction technique",
+      "place": "Ollantaytambo",
+      "quote": "combining traditional earth-based construction techniques, such as rammed earth, adobe, and quincha, with contemporary materials, such as bamboo and timber",
+      "source": {
+        "class": "curated",
+        "credit": "Jesica Vilchez Cairo, Alison Narumi Rodriguez Chumpitaz, Doris Esenarro, Carmen Milagros Ruiz-Huaman et al. · 2025",
+        "title": "Green Infrastructure and the Growth of Ecotourism at the Ollantaytambo Archeological Site, Urubamba Province, Peru, 2024",
+        "url": "https://doi.org/10.3390/urbansci9080317"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-92c9c478",
+      "kind": "observation",
+      "note": "Numerous stone blocks litter the site, and some show evidence of having been removed from finished walls.",
+      "old": -1,
+      "part": "",
+      "place": "Temple Hill",
+      "quote": "Some of the blocks show evidence of having been removed from finished walls",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "ollantaytambo-9443af7b",
+      "kind": "interpretation",
+      "note": "During the conquest the Incas channeled the Urubamba to make it cross the valley twice, forming two defensive water lines backed by fortifications.",
+      "old": -1,
+      "part": "channeled Urubamba defensive lines",
+      "place": "Urubamba Valley",
+      "quote": "the Incas channeled the Urubamba to make it cross the valley from right to left and back, thus forming two more lines",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "ollantaytambo-9625cd9f",
+      "kind": "interpretation",
+      "note": "The main quarries are placed at Kachiqhata in a ravine across the Urubamba about 5 km from town, with three named working areas: Mullup'urku, Kantirayoq and Sirkusirkuyoq.",
+      "old": -1,
+      "part": "Mullup'urku, Kantirayoq and Sirkusirkuyoq working areas",
+      "place": "Kachiqhata",
+      "quote": "The site features three main quarrying areas: Mullup'urku, Kantirayoq, and Sirkusirkuyoq; all of them provided blocks of rose rhyolite for the elaborate buildings of the Temple Hill.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-97305a35",
+      "kind": "interpretation",
+      "note": "The review lists carbon dating, geospatial analysis and ethnographic studies among the methods used to interpret Inca sites.",
+      "old": -1,
+      "part": "archaeological methods",
+      "place": "Ollantaytambo",
+      "quote": "from excavation techniques to scientific analyses like carbon dating, geospatial analysis, and ethnographic studies",
+      "source": {
+        "class": "curated",
+        "credit": "Winda Purwanti · 2024",
+        "title": "Unveiling the Secrets of the Inca Kingdom: Insights from Archaeological Findings in Peruvian History",
+        "url": "https://journals.ristek.or.id/index.php/jiph/article/view/99"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-9905d474",
+      "kind": "phase",
+      "note": "The Battle of Ollantaytambo on the Mascabamba plain, where Manco Inca defeated a Spanish expedition, is dated to 1537, i.e. 463 years before 2000.",
+      "old": 463,
+      "part": "Battle of Ollantaytambo",
+      "place": "Mascabamba",
+      "quote": "In 1537, on the plain of Mascabamba, near Ollantaytambo, Manco Inca defeated a Spanish expedition in what is known as Battle of Ollantaytambo",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": 463
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-9d9f5497",
+      "kind": "interpretation",
+      "note": "Site analysis for the green-infrastructure proposal covered climate, flora and fauna, supported by digital tools including Google Earth Pro and OpenStreetMap 2024.",
+      "old": -1,
+      "part": "site analysis",
+      "place": "Ollantaytambo",
+      "quote": "a site analysis focusing on climate, flora, and fauna; and the development of a comprehensive architectural proposal",
+      "source": {
+        "class": "curated",
+        "credit": "Jesica Vilchez Cairo, Alison Narumi Rodriguez Chumpitaz, Doris Esenarro, Carmen Milagros Ruiz-Huaman et al. · 2025",
+        "title": "Green Infrastructure and the Growth of Ecotourism at the Ollantaytambo Archeological Site, Urubamba Province, Peru, 2024",
+        "url": "https://doi.org/10.3390/urbansci9080317"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-9ec8e8e5",
+      "kind": "observation",
+      "note": "The Manyaraki plaza is surrounded by adobe and semicut stone constructions with very tall walls and oversized doors.",
+      "old": -1,
+      "part": "",
+      "place": "Araqhama",
+      "quote": "it features a large plaza, called Manyaraki, surrounded by constructions made out of adobe and semicut stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-aec533e8",
+      "kind": "phase",
+      "note": "In 1540 the native population of Ollantaytambo was assigned in encomienda to Hernando Pizarro, 460 years before 2000.",
+      "old": 460,
+      "part": "encomienda assignment to Hernando Pizarro",
+      "place": "Ollantaytambo",
+      "quote": "In 1540, the native population of Ollantaytambo was assigned in encomienda to Hernando Pizarro .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": 460
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "ollantaytambo-b404e937",
+      "kind": "interpretation",
+      "note": "The Sun Temple is described as uncompleted and as featuring the Wall of the Six Monoliths, the sector's main structure.",
+      "old": -1,
+      "part": "Sun Temple and Wall of the Six Monoliths",
+      "place": "Temple Hill",
+      "quote": "The main structure of the whole sector is the Sun Temple, an uncompleted building which features the Wall of the Six Monoliths.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "ollantaytambo-c0b2b0c0",
+      "kind": "interpretation",
+      "note": "The Temple sector is described as built of cut and fitted stones, in contrast to the fieldstone Middle and Funerary sectors of the same hill.",
+      "old": -1,
+      "part": "Temple sector masonry",
+      "place": "Temple Hill",
+      "quote": "The Temple sector is built out of cut and fitted stones in contrast to the other two sectors of the Temple Hill, which are made out of fieldstones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "ollantaytambo-c7792b31",
+      "kind": "interpretation",
+      "note": "Abandoned megaliths called piedras cansadas were left in transit along the quarry route, one at the base of the ramp leading to the Wall of the Six Monoliths.",
+      "old": -1,
+      "part": "piedras cansadas in transit",
+      "place": "Kachiqhata",
+      "quote": "Numerous \"piedras cansadas\" (tired stones) were left in transit along this route, including one at the base of this ramp.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-cfb58596",
+      "kind": "observation",
+      "note": "The main settlement has an orthogonal grid of four longitudinal streets crossed by seven parallel streets.",
+      "old": -1,
+      "part": "",
+      "place": "Town",
+      "quote": "The main settlement at Ollantaytambo has an orthogonal layout with four longitudinal streets crossed by seven parallel streets.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-db1f536c",
+      "kind": "observation",
+      "note": "Later construction has altered the town's layout and buildings; on the southern edge, the Inca esplanade with the original town entrance was rebuilt as a Plaza de Armas surrounded by colonial and republican buildings.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Its layout and buildings have been altered to different degrees by later constructions; for instance, on the southern edge of the town, an Inca esplanade with the original entrance to the town was rebuilt as a Plaza de Armas surrounded by colonial and republican buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "ollantaytambo-de0f918b",
+      "kind": "observation",
+      "note": "Small stone towers called chullpas stand in the quarries.",
+      "old": -1,
+      "part": "",
+      "place": "Quarries",
+      "quote": "In the quarries are several chullpas , small stone towers used as burial sites in pre-Hispanic times.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-ed6f56fc",
+      "kind": "interpretation",
+      "note": "An attributed conjecture holds that the unfinished Temple Hill structures are the work of the earlier Tiwanaku culture, set against the Inca reading.",
+      "old": -1,
+      "part": "Tiwanaku authorship conjecture",
+      "place": "Temple Hill",
+      "quote": "However it is also theorised that they are the work of the earlier Tiwanaku culture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-f0b34ff9",
+      "kind": "interpretation",
+      "note": "Ollantaytambo is grouped with Machu Picchu and Sacsayhuaman as a site whose discoveries are read as evidence of engineering skill and urban planning.",
+      "old": -1,
+      "part": "architectural achievement",
+      "place": "Ollantaytambo",
+      "quote": "Archaeological discoveries at significant sites such as Machu Picchu, Sacsayhuaman, and Ollantaytambo shed light on the architectural achievements and urban planning sophistication of the Inca",
+      "source": {
+        "class": "curated",
+        "credit": "Winda Purwanti · 2024",
+        "title": "Unveiling the Secrets of the Inca Kingdom: Insights from Archaeological Findings in Peruvian History",
+        "url": "https://journals.ristek.or.id/index.php/jiph/article/view/99"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "ollantaytambo-f50d66b9",
+      "kind": "observation",
+      "note": "The Temple sector is built of cut and fitted stones, unlike the fieldstone of the other two sectors.",
+      "old": -1,
+      "part": "Temple sector",
+      "place": "Temple Hill",
+      "quote": "The Temple sector is built out of cut and fitted stones in contrast to the other two sectors of the Temple Hill, which are made out of fieldstones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-f51d5a15",
+      "kind": "observation",
+      "note": "The Middle and Funerary sectors have several rectangular buildings, some of two floors, and the Middle sector has several fountains.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ollantaytambo",
+      "quote": "The Middle and Funerary sectors have several rectangular buildings, some of them with two floors; also, several fountains are in the Middle sector.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-f581ff61",
+      "kind": "observation",
+      "note": "A stairway ends on a terrace with a half-finished gate and the Enclosure of the Ten Niches.",
+      "old": -1,
+      "part": "",
+      "place": "Temple Hill",
+      "quote": "It is accessed by a stairway that ends on a terrace with a half-finished gate and the Enclosure of the Ten Niches, a one-room building.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "ollantaytambo-fd02a1b4",
+      "kind": "observation",
+      "note": "Araqhama has been continuously occupied since Inca times, as the Roman Catholic church on the east side of the plaza shows.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ollantaytambo",
+      "quote": "Araqhama has been continuously occupied since Inca times, as evidenced by the Roman Catholic church on the eastern side of the plaza.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ollantaytambo",
+        "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "User Wolfgangbeyer on de.wikipedia",
+      "credit": "User Wolfgangbeyer on de.wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Temple Hill · Wall of the Six Monoliths, Sun Temple, Temple Hill",
+      "license": "CC BY-SA 3.0",
+      "place": "Temple Hill",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Ollantaytambo_Monolithen.jpg/500px-Ollantaytambo_Monolithen.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ollantaytambo_Monolithen.jpg"
+    },
+    {
+      "author": "Stevage",
+      "credit": "Stevage · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ollantaytambo · Fountain known as the Baño de la Ñusta at the base of the ruins",
+      "license": "CC BY-SA 3.0",
+      "place": "Ollantaytambo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Ollantaytambo_bath_of_the_princess_Stevage.jpg/500px-Ollantaytambo_bath_of_the_princess_Stevage.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ollantaytambo_bath_of_the_princess_Stevage.jpg"
+    },
+    {
+      "author": "No machine-readable author provided. Xauxa assumed (based on copyright claims).",
+      "credit": "No machine-readable author provided. Xauxa assumed (based on copyright claims). · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "'Araqhama · 'Araqhama and the plaza of Manyaraki",
+      "license": "CC BY-SA 3.0",
+      "place": "'Araqhama",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Ollantaytambo1.jpg/500px-Ollantaytambo1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ollantaytambo1.jpg"
+    },
+    {
+      "author": "Stevage",
+      "credit": "Stevage · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pinkuylluna · Inca storehouses at Pinkuylluna near Ollantaytambo",
+      "license": "CC BY-SA 3.0",
+      "place": "Pinkuylluna",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Ollantaytambo_granaries_Stevage.jpg/500px-Ollantaytambo_granaries_Stevage.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ollantaytambo_granaries_Stevage.jpg"
+    },
+    {
+      "author": "Stevage",
+      "credit": "Stevage · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ollantaytambo · An Inca doorway still used in the town",
+      "license": "CC BY-SA 4.0",
+      "place": "Ollantaytambo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Ollantaytambo_doorway_Stevage.jpg/500px-Ollantaytambo_doorway_Stevage.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ollantaytambo_doorway_Stevage.jpg"
+    },
+    {
+      "author": "Eric Hossinger",
+      "credit": "Eric Hossinger · CC BY 2.0",
+      "kind": "Images",
+      "label": "Ollantaytambo · View of Ollantaytambo while hiking to the Pinkuylluna granaries",
+      "license": "CC BY 2.0",
+      "place": "Ollantaytambo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/View_of_Ollantaytambo_town_and_ruins.jpg/500px-View_of_Ollantaytambo_town_and_ruins.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Ollantaytambo_town_and_ruins.jpg"
+    },
+    {
+      "author": "FLASHPACKER TRAVELGUIDE",
+      "credit": "FLASHPACKER TRAVELGUIDE · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Ollantaytambo · Ollantaytambo, general view of the site",
+      "license": "CC BY-SA 2.0",
+      "place": "Ollantaytambo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Ollantaytambo_-_Heiliges_Tal.jpg/500px-Ollantaytambo_-_Heiliges_Tal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ollantaytambo_-_Heiliges_Tal.jpg"
+    }
+  ],
+  "site": "Ollantaytambo"
+}

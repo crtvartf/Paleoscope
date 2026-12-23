@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "giant-s-ring-1623f2e4",
+      "kind": "observation",
+      "note": "Excavations in 1917 (by Lawlor) and 1954 (by Collins) cut into the bank and the \"dolmen\" at the centre.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Giant's Ring",
+      "quote": "Early excavations in 1917 (by Lawlor) and again in 1954 (by Collins) cut into the bank and the “dolmen” at the centre.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Giant's Ring",
+        "title": "Giant's Ring, Belfast: History, Photos and Ballynahatty",
+        "url": "https://www.danielkirkpatrick.co.uk/historical-sites/giants-ring-belfast"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "giant-s-ring-a865ad70",
+      "kind": "interpretation",
+      "note": "Archaeologist Michael J. O'Kelly believed that the Giant's Ring, like hundreds of other Irish Neolithic passage tombs, showed evidence of a religion that venerated the dead as a core principle.",
+      "old": -1,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Archaeologist Michael J. O'Kelly believed that the Giant's Ring, like hundreds of other passage tombs built in Ireland during the Neolithic period, such as Newgrange , showed evidence for a religion which venerated the dead as one of its core principles.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Giant's Ring",
+        "url": "https://en.wikipedia.org/wiki/Giant%27s_Ring"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "giant-s-ring-d89a4a2a",
+      "kind": "observation",
+      "note": "A Neolithic woman's remains were found in a nearby tomb chamber in 1855.",
+      "old": -1,
+      "part": "general",
+      "place": "",
+      "quote": "Indeed, a Neolithic woman’s remains were found in a nearby tomb chamber in 1855.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Giant's Ring",
+        "title": "Giant's Ring, Belfast: History, Photos and Ballynahatty",
+        "url": "https://www.danielkirkpatrick.co.uk/historical-sites/giants-ring-belfast"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "giant-s-ring-d9af6edf",
+      "kind": "observation",
+      "note": "A small passage tomb with a vestigial passage facing west lies east of the centre of the enclosure.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "East of the centre of the enclosure is a small passage tomb with a vestigial passage facing west.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Giant's Ring",
+        "url": "https://en.wikipedia.org/wiki/Giant%27s_Ring"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "giant-s-ring-e3475b5c",
+      "kind": "phase",
+      "note": "The Giant's Ring was built around 2700 BC.",
+      "old": 4700,
+      "part": "construction sequence and reuse",
+      "place": "Giant's Ring",
+      "quote": "was built around 2700 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Giant's Ring",
+        "url": "https://en.wikipedia.org/wiki/Giant%27s_Ring"
+      },
+      "young": 4700
+    }
+  ],
+  "site": "Giant's Ring"
+}

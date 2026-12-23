@@ -1,0 +1,147 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "cumbe-mayo-2cc7435e",
+      "kind": "observation",
+      "note": "Vegetation growth, sediment accumulation and crab burrows have blocked and eroded the stone channels, compromising their stability.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Cumbe Mayo",
+      "quote": "Additionally, the growth of vegetation, sediment accumulation, and the presence of crab burrows have caused blockages and erosion of the stone, compromising their stability.",
+      "source": {
+        "class": "curated",
+        "credit": "Doris Esenarro, Dayana Palomino Gutierrez, Katherin Santa Cruz Peña, Jesica Vilchez Cairo et al. · 2025",
+        "title": "Water Efficiency in the Construction of Water Channels and the Ancestral Constructive Sustainability of Cumbemayo, Peru",
+        "url": "https://doi.org/10.3390/heritage8090345"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "cumbe-mayo-387c66b1",
+      "kind": "phase",
+      "note": "Cumbe Mayo was built around 1500 BCE.",
+      "old": 3500,
+      "part": "water management",
+      "place": "Cumbe Mayo",
+      "quote": "Built around 1500 B.C.E",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cumbe Mayo",
+        "url": "https://en.wikipedia.org/wiki/Cumbe_Mayo"
+      },
+      "young": 3500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "outcrop"
+      ],
+      "id": "cumbe-mayo-3d8c79ff",
+      "kind": "observation",
+      "note": "Near the aqueduct are stairways sculpted in stone and a carved stone that was used as a ceremonial altar.",
+      "old": -1,
+      "part": "water management",
+      "place": "Cumbe Mayo",
+      "quote": "Heading towards the aqueduct one can observe some stairways sculpted in stone, and a carved stone which had been used as a ceremonial altar.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cumbe Mayo",
+        "url": "https://en.wikipedia.org/wiki/Cumbe_Mayo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "cumbe-mayo-54441e16",
+      "kind": "observation",
+      "note": "A canal about 9 km long, carefully carved in volcanic rock, diverts water from the hills to cultivation fields and a large reservoir.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Cumbe Mayo",
+      "quote": "This is a canal of approximately 9 km in length, carefully carved in volcanic rock to divert the water from the hills to cultivation fields and a large reservoir",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cumbe Mayo",
+        "url": "https://en.wikipedia.org/wiki/Cumbe_Mayo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cumbe-mayo-83fcacf2",
+      "kind": "interpretation",
+      "note": "The erosive forces of wind and rain likely carved out the pillars.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Cumbe Mayo",
+      "quote": "The erosive forces of wind and rain likely carved out the pillars.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cumbe Mayo",
+        "url": "https://en.wikipedia.org/wiki/Cumbe_Mayo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "cave",
+        "petro"
+      ],
+      "id": "cumbe-mayo-98134fd6",
+      "kind": "observation",
+      "note": "The site comprises aqueducts, a grotto and petroglyphs, all within an area of rock formations.",
+      "old": -1,
+      "part": "water management",
+      "place": "Cumbe Mayo",
+      "quote": "it comprises aqueducts , a grotto and petroglyphs ; all within an area of rock formations",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cumbe Mayo",
+        "url": "https://en.wikipedia.org/wiki/Cumbe_Mayo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "cumbe-mayo-a040274e",
+      "kind": "observation",
+      "note": "Los Frailones are massive volcanic pillars, some as high as 18 metres.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Cumbe Mayo",
+      "quote": "Los Frailones are massive volcanic pillars, some stretching as high as 60 feet (18 metres) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cumbe Mayo",
+        "url": "https://en.wikipedia.org/wiki/Cumbe_Mayo"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Cumbe Mayo"
+}

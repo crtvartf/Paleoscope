@@ -1,0 +1,161 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ramesseum-170b01f7",
+      "kind": "observation",
+      "note": "One block atop the first pylon records the pillaging in the eighth year of the king's reign of a city called \"Shalem\", which may or may not have been Jerusalem; the Battle of Kadesh (ca. 1274 BC) is also given great importance.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ramesseum",
+      "quote": "In Ramesses's case, much importance is placed on the Battle of Kadesh (ca. 1274 BC); more intriguingly, however, one block atop the first pylon records his pillaging, in the eighth year of his reign, a city called \"Shalem\", which may or may not have been Jerusalem .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ramesseum",
+        "url": "https://en.wikipedia.org/wiki/Ramesseum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "ramesseum-2384d2a3",
+      "kind": "observation",
+      "note": "The site was in use before Ramesses laid the first stone: beneath the hypostyle hall, archaeologists found a Middle Kingdom shaft tomb with a rich hoard of religious and funerary artefacts.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "The site was in use before Ramesses had the first stone put in place: beneath the hypostyle hall, modern archaeologists have found a shaft tomb from the Middle Kingdom, yielding a rich hoard of religious and funerary artefacts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ramesseum",
+        "url": "https://en.wikipedia.org/wiki/Ramesseum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ramesseum-438da7b9",
+      "kind": "observation",
+      "note": "Groundwater levels and temperature are considered the main causes of deterioration at the Ramesseum and Medinet Habu temples.",
+      "old": -1,
+      "part": "water management",
+      "place": "Ramesseum",
+      "quote": "Both of them strongly influence the distribution in the levels of groundwater which along with temperature are considered as the main causes of the deterioration process affecting the Medinet Habu and Ramesseum temple.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ramesseum",
+        "title": "Monitoring the Environmental Risks Around Medinet Habu and Ramesseum Temple at West Luxor, Egypt, Using Remote Sensing and GIS Techniques | Journal of Archaeological Method and Theory | Springer Nature Link",
+        "url": "https://link.springer.com/article/10.1007/s10816-017-9347-x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "ramesseum-504d2292",
+      "kind": "observation",
+      "note": "Votive beds have been confirmed at the Third Intermediate Period necropolis at the Ramesseum, which reused the temple's storehouses.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ramesseum",
+      "quote": "Thanks to new discoveries, votive beds have also been confirmed at the Ramesseum, specifically at the Third Intermediate Period necropolis, which reused the temple’s storehouses.",
+      "source": {
+        "class": "curated",
+        "credit": "Anna Consonni · 2025",
+        "title": "Two fragments of votive beds from the Ramesseum: new data on funerary practices in the Third Intermediate Period necropolis",
+        "url": "https://doi.org/10.37343/uw.2083-537x.pam34.3.01"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ramesseum-56139be0",
+      "kind": "observation",
+      "note": "Were it still standing, the Ozymandias colossus would tower 19 m (62 ft), rivalling the Colossi of Memnon and the statues of Ramesses at Abu Simbel.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Ramesseum",
+      "quote": "Were it still standing, the Ozymandias colossus would tower 19 m (62 ft) above the ground, rivalling the Colossi of Memnon and the statues of Ramesses carved into the mountain at Abu Simbel.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ramesseum",
+        "url": "https://en.wikipedia.org/wiki/Ramesseum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ramesseum-5e8d14c5",
+      "kind": "observation",
+      "note": "Belzoni used hydraulics to move the 7-ton stone head, which reached London in 1818 as \"The Younger Memnon\" and was later given pride of place in the British Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ramesseum",
+      "quote": "Thanks to Belzoni's hydraulics and his skill as an engineer (Napoleon's men had failed in the same endeavour a decade or so earlier), the 7-ton stone head arrived in London in 1818, where it was dubbed \"The Younger Memnon\" and, some years later, given pride of place in the British Museum .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ramesseum",
+        "url": "https://en.wikipedia.org/wiki/Ramesseum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ramesseum-a7786cc5",
+      "kind": "observation",
+      "note": "Scattered remains of the two seated statues of the king that once flanked the temple entrance can be seen, one in pink granite and one in black granite.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Scattered remains of the two statues of the seated king which once flanked the entrance to the temple can also be seen, one in pink granite and the other in black granite.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ramesseum",
+        "url": "https://en.wikipedia.org/wiki/Ramesseum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "ramesseum-bdb0ca31",
+      "kind": "observation",
+      "note": "The pylons and outer walls were decorated with scenes commemorating the pharaoh's military victories and his kinship with the gods.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ramesseum",
+      "quote": "As was customary, the pylons and outer walls were decorated with scenes commemorating the pharaoh's military victories and leaving due record of his dedication to, and kinship with, the gods .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ramesseum",
+        "url": "https://en.wikipedia.org/wiki/Ramesseum"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ramesseum"
+}

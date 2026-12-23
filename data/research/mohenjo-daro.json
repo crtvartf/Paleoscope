@@ -1,0 +1,256 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "mohenjo-daro-118bee92",
+      "kind": "observation",
+      "note": "With the excavations done so far, over 700 wells are present at Mohenjo-daro, alongside drainage and bathing systems.",
+      "old": -1,
+      "part": "water management",
+      "place": "Mohenjo-daro",
+      "quote": "With the excavations done so far, over 700 wells are present at Mohenjo-daro, alongside drainage and bathing systems.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mohenjo-daro",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "mohenjo-daro-215bd74b",
+      "kind": "observation",
+      "note": "A centralized drainage system ran alongside the streets and carried away sewage and waste water from buildings.",
+      "old": -1,
+      "part": "water management",
+      "place": "Mohenjo-daro",
+      "quote": "Sewage and waste water for buildings at the site were disposed of via a centralized drainage system that ran alongside the site's streets.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mohenjo-daro",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mohenjo-daro-249289f7",
+      "kind": "observation",
+      "note": "R. D. Banerji of the Archaeological Survey of India visited the ruins in 1919-1920, identified a Buddhist stupa and found a flint scraper that convinced him of the site's antiquity.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Mohenjo-daro",
+      "quote": "The ruins of the city remained undocumented for around 3,700 years until R. D. Banerji , an officer of the Archaeological Survey of India (ASI), visited the site in 1919–1920 identifying what he thought to be a Buddhist stupa (150–500 CE) known to be there and finding a flint scraper which convinced",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mohenjo-daro",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mohenjo-daro-32cc49e2",
+      "kind": "interpretation",
+      "note": "The circular brick well design is likely an Indus invention, since no earlier evidence of it exists in Mesopotamia or Egypt.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Shafts",
+      "quote": "Due to the period in which these wells were built and used, it is likely that the circular brick well design used at this and many other Harappan sites are an invention that should be credited to the Indus civilisation, as there is no existing evidence of this design from Mesopotamia or Egypt at",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mohenjo-daro",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "mohenjo-daro-469adc8f",
+      "kind": "observation",
+      "note": "The water supply and drainage system includes sewers, wells and soak-pits.",
+      "old": -1,
+      "part": "water management",
+      "place": "Mohenjo-daro",
+      "quote": "This supply-drainage system includes some pieces of software such as water supply capacity, rainfall intensity, and water use form and also hardware such as sewer, well, and soak-pit.",
+      "source": {
+        "class": "curated",
+        "credit": "Takashi Nakamura, Tetsuya Kusuda, Arata Ichikawa, Saburo Matsui et al. · 1995",
+        "title": "Reconsideration of water supply-drainage system on the ancient remains of Mohenjo-Daro",
+        "url": "https://doi.org/10.2208/journalhs1990.15.87"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "mohenjo-daro-66b6a12d",
+      "kind": "observation",
+      "note": "The drainage system seems to have been made mainly to remove waste water from floor-paved rooms near wells.",
+      "old": -1,
+      "part": "water management, tunnels and passages",
+      "place": "Mohenjo-daro",
+      "quote": "As a conclusion, this drainage system seems to have been made mainly for the removal of waste water from floor-paved rooms near wells.",
+      "source": {
+        "class": "curated",
+        "credit": "Takashi Nakamura, Tetsuya Kusuda, Arata Ichikawa, Saburo Matsui et al. · 1995",
+        "title": "Reconsideration of water supply-drainage system on the ancient remains of Mohenjo-Daro",
+        "url": "https://doi.org/10.2208/journalhs1990.15.87"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mohenjo-daro-6d6a7ee2",
+      "kind": "observation",
+      "note": "A smaller private structure just north of the Great Bath holds eight bathrooms and a staircase to an upper level.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Mohenjo-daro",
+      "quote": "Just north of the \"Great Bath\" is a smaller, private structure containing 8 bathrooms and a staircase to an uper level.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mohenjo-daro",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mohenjo-daro-959a926a",
+      "kind": "phase",
+      "note": "A Buddhist stupa of 150-500 CE stands at the site.",
+      "old": 1850,
+      "part": "unexcavated extent",
+      "place": "Mohenjo-daro",
+      "quote": "a Buddhist stupa (150–500 CE)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mohenjo-daro",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      "young": 1500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "mohenjo-daro-caf5cee5",
+      "kind": "interpretation",
+      "note": "With so many wells, the inhabitants are thought to have relied on annual rainfall and the nearby Indus, and the wells could supply water for long periods if the city came under siege.",
+      "old": -1,
+      "part": "water management, shafts and ventilation",
+      "place": "Shafts",
+      "quote": "Because of the large number of wells, it is believed that the inhabitants relied solely on annual rainfall, as well as the Indus River's course remaining close to the site, alongside the wells providing water for long periods of time in the case of the city coming under siege.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mohenjo-daro",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "trapdoor"
+      ],
+      "id": "mohenjo-daro-cbdb713b",
+      "kind": "observation",
+      "note": "A large central well had an entrance doorway opening onto the main street, so the public could use it.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "The city had a large central well with an entrance doorway that opened to the city's main street; thus, this well was used by the general public.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mohenjo-daro",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "core"
+      ],
+      "id": "mohenjo-daro-cc27adb5",
+      "kind": "observation",
+      "note": "A dry core drilling conducted in 2015 by Pakistan's National Fund for Mohenjo-daro revealed that the site is larger than the unearthed area.",
+      "old": -1,
+      "part": "drill cores and boreholes",
+      "place": "Mohenjo-daro",
+      "quote": "A dry core drilling conducted in 2015 by Pakistan's National Fund for Mohenjo-daro revealed that the site is larger than the unearthed area.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mohenjo-daro",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mohenjo-daro-d0eaf240",
+      "kind": "observation",
+      "note": "After its abandonment, the ruins of Mohenjo-daro remained undocumented for about 3,700 years.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Mohenjo-daro",
+      "quote": "After its abandonment, the ruins of Mohenjo-daro remained undocumented for approximately 3,700 years.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Mohenjo-daro",
+        "title": "Mohenjo-daro Timeline | Preceden",
+        "url": "https://www.preceden.com/timeline/mohenjo-daro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "mohenjo-daro-e22c09b5",
+      "kind": "interpretation",
+      "note": "Mohenjo-daro was built in a relatively short time, with the water supply system and wells among the first planned constructions.",
+      "old": -1,
+      "part": "water management, construction sequence and reuse",
+      "place": "Mohenjo-daro",
+      "quote": "The location of Mohenjo-daro was built in a relatively short period of time, with the water supply system and wells being some of the first planned constructions.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mohenjo-daro",
+        "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Mohenjo-daro"
+}

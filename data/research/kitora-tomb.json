@@ -1,0 +1,193 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "kitora-tomb-3034336c",
+      "kind": "observation",
+      "note": "Fragments of a lacquered wooden coffin, torn apart when the tomb was robbed, lay 5 cm thick on the chamber floor, mixed with grave goods and human bone.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kitora Tomb",
+      "quote": "Fragments of a lacquered wooden coffin, torn apart when the tomb was robbed, lay 5 cm thick on the chamber floor, mixed with grave goods and human bone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kitora Tomb",
+        "url": "https://en.wikipedia.org/wiki/Kitora_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kitora-tomb-3af7c991",
+      "kind": "phase",
+      "note": "The tomb is believed to have been built between the 7th and early 8th centuries, but was only discovered in 1983.",
+      "old": 1400,
+      "part": "general",
+      "place": "Kitora Tomb",
+      "quote": "The tomb is believed to have been constructed some time between the 7th and early 8th centuries, but was only discovered in 1983.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kitora Tomb",
+        "url": "https://en.wikipedia.org/wiki/Kitora_Tomb"
+      },
+      "young": 1250
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "kitora-tomb-3bc92536",
+      "kind": "observation",
+      "note": "Twelve zodiac figures with animal heads and human bodies are painted on the wall.",
+      "old": -1,
+      "part": "general",
+      "place": "Kitora Tomb",
+      "quote": "the 12 zodiac animal-headed figures with human bodies are painted on the wall",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kitora Tomb",
+        "url": "https://en.wikipedia.org/wiki/Kitora_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kitora-tomb-5a757204",
+      "kind": "observation",
+      "note": "The plaster walls of the Kitora Tomb stone chamber deteriorated like cracked egg-shells.",
+      "old": -1,
+      "part": "general",
+      "place": "Kitora Tomb",
+      "quote": "how the plaster walls deteriorated like cracked egg-shells",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Kitora Tomb",
+        "title": "REPRODUCTION OF KITORA TOMB｜REPORT｜Ceramic Panel and Relief, Otsuka Ohmi Ceramics co., LTD",
+        "url": "https://www.ohmi.co.jp/en/report/index.php?c=topics2_en_view&pk=1469155064"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kitora-tomb-5fb41b9c",
+      "kind": "observation",
+      "note": "The Kitora Tomb is a small stone chamber a little over 1 m high and wide and about 2.4 m long, just large enough to bury one person.",
+      "old": -1,
+      "part": "general",
+      "place": "Kitora Tomb",
+      "quote": "A small stone chamber, the Kitora Tomb is a little over 1 metre in height and width and about 2.4 metres long, just large enough to bury a single person.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kitora Tomb",
+        "url": "https://en.wikipedia.org/wiki/Kitora_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "kitora-tomb-6d9d64bb",
+      "kind": "observation",
+      "note": "An astronomical chart on the chamber ceiling has been the focus of much research and debate in archaeoastronomy.",
+      "old": -1,
+      "part": "general",
+      "place": "Kitora Tomb",
+      "quote": "On the ceiling of the chamber, there is also an astronomical chart that has been the focus of much research and debate by scholars in the field of archaeoastronomy .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kitora Tomb",
+        "url": "https://en.wikipedia.org/wiki/Kitora_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kitora-tomb-8fb107cc",
+      "kind": "observation",
+      "note": "In June 2010 the Nara National Research Institute for Cultural Properties surveyed the inside of the Kitora stone chamber to record its structure, the condition of the rock and the remaining state of the cinnabar red lines drawn on the stone.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Kitora Tomb",
+      "quote": "In June, 2010, the Nara National Research Institute for Cultural Properties surveyed the inside of the stone chamber of the Kitora tomb to probe and record the structure of the chamber, conditions of the rocks, and the remaining state of the red lines (made of cinnabar) drawn on the stone, and",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Kitora Tomb",
+        "title": "Nara National Research Institute for Cultural Properties",
+        "url": "https://www.nabunken.go.jp/english/report/49-2.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "kitora-tomb-9c4e01f4",
+      "kind": "interpretation",
+      "note": "The zodiac murals may be among the oldest remaining zodiac murals in East Asia.",
+      "old": -1,
+      "part": "general",
+      "place": "Kitora Tomb",
+      "quote": "which may be one of the oldest remaining zodiac murals in East Asia",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kitora Tomb",
+        "url": "https://en.wikipedia.org/wiki/Kitora_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kitora-tomb-c011e63b",
+      "kind": "observation",
+      "note": "No one can now view the inside of the Kitora stone chamber.",
+      "old": -1,
+      "part": "general",
+      "place": "Kitora Tomb",
+      "quote": "Therefore, no one is able to view the inside of the stone chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Kitora Tomb",
+        "title": "REPRODUCTION OF KITORA TOMB｜REPORT｜Ceramic Panel and Relief, Otsuka Ohmi Ceramics co., LTD",
+        "url": "https://www.ohmi.co.jp/en/report/index.php?c=topics2_en_view&pk=1469155064"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kitora-tomb-ee3c3e00",
+      "kind": "observation",
+      "note": "Plant roots made their way into the Kitora Tomb stone chamber.",
+      "old": -1,
+      "part": "general",
+      "place": "Kitora Tomb",
+      "quote": "the way the plant roots sneaked into the stone chamber",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Kitora Tomb",
+        "title": "REPRODUCTION OF KITORA TOMB｜REPORT｜Ceramic Panel and Relief, Otsuka Ohmi Ceramics co., LTD",
+        "url": "https://www.ohmi.co.jp/en/report/index.php?c=topics2_en_view&pk=1469155064"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Kitora Tomb"
+}

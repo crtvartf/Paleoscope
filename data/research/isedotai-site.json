@@ -1,0 +1,62 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "isedotai-site-3f84c0f5",
+      "kind": "observation",
+      "note": "The stones, including porphyrite, rhyolite and tuff, were brought from rivers up to five kilometres away.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Isedōtai Site",
+      "quote": "The stones, including porphyrite , rhyolite and tuff , were brought from rivers up to five kilometers away",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Isedōtai Site",
+        "url": "https://en.wikipedia.org/wiki/Ised%C5%8Dtai_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "isedotai-site-54a7bfee",
+      "kind": "observation",
+      "note": "The site has a moat on its eastern side more than 100 metres long.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Isedōtai Site",
+      "quote": "the site has a moat on its eastern side with a length of more than 100 meters",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Isedōtai Site",
+        "url": "https://en.wikipedia.org/wiki/Ised%C5%8Dtai_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "statue"
+      ],
+      "id": "isedotai-site-5855bf9f",
+      "kind": "observation",
+      "note": "The Isedotai Jomonkan Museum displays about 300 clay figurines and earthenware excavated from the Isedotai Site.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Isedōtai Site",
+      "quote": "The Isedotai Jomonkan Museum displays about 300 clay figurines and earthenware excavated from the Isedotai Site.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Isedōtai Site",
+        "title": "\"Isedotai Site and Jomonkan Museum (Kitaakita, Akita Prefecture) \"｜Search Destinations in Tohoku | TRAVEL TO TOHOKU - The official tourism website of Tohoku, Japan",
+        "url": "https://www.tohokukanko.jp/en/attractions/detail_1006997.html"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Isedōtai Site"
+}

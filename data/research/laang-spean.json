@@ -1,0 +1,222 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "laang-spean-17ba9f5a",
+      "kind": "observation",
+      "note": "Laang Spean is a karstic cave with three main chambers, a floor area of about 1000 m2 and a vault height of thirty metres.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "",
+      "quote": "the Lang Spean cave is a karstic cavity with three main chambers with a floor area of about 1000 m2 and a vault height of thirty metres",
+      "source": {
+        "class": "curated",
+        "credit": "Valéry Zeitoun, Sophady Heng, Hubert Forestier · 2021",
+        "title": "The funeral cave of Laang Spean | ល្អា ងបញច្ុះសពនៃស្ថា ៃីយល្អា ងស្ពា ៃ",
+        "url": "https://doi.org/10.26721/spafa.pqcnu8815a-14"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "laang-spean-69411cc5",
+      "kind": "observation",
+      "note": "Excavations between 2009 and 2015 enriched the known archaeological sequence over a stratigraphic thickness of 5 m.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Laang Spean",
+      "quote": "Les découvertes obtenues entre 2009 et 2015 constituent le matériel d’étude de cette thèse et ont permis d’enrichir la séquence archéologique connue sur une puissance stratigraphique de 5 mètres de profondeur.",
+      "source": {
+        "class": "curated",
+        "credit": "Heng Sophady · 2016",
+        "title": "Archaeo-stratigraphy of Laang Spean prehistoric site (Battambang Province) : a contribution to Cambodian Prehistory",
+        "url": "https://doi.org/10.70675/195aaedbzec53z4a0dz8289z8c75733cfea7"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "laang-spean-8f1ffa13",
+      "kind": "observation",
+      "note": "A sealed horizon (SU18) yielded three cobble-based artefacts, unequivocal evidence of human activity during Marine Isotope Stage 5.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Laang Spean",
+      "quote": "The assemblage, recovered from a sealed archaeological horizon (SU18), comprises three cobble-based artefacts providing unequivocal evidence of human activities during Marine Isotope Stage 5.",
+      "source": {
+        "class": "curated",
+        "credit": "Justin Guibert, Heng Sophady, Christelle Lahaye, Simon Puaud et al. · 2026",
+        "title": "Filling a gap in the peopling of Mainland Southeast Asia: 100,000-year-old lithic evidence from Laang Spean Cave (Cambodia)",
+        "url": "https://doi.org/10.21203/rs.3.rs-10575404/v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "laang-spean-a42dbbd0",
+      "kind": "observation",
+      "note": "The earliest evidence of human occupation comes from the lowest archaeological unit (SU18), excavated in a 4 m2 test pit that reaches about 5 m below the present cave floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Laang Spean",
+      "quote": "The earliest evidence of human occupation derives from the lowermost archaeological unit (SU18), excavated within a 4 m² deep test pit reaching approximately 5 m below the present-day cave floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Laang Spean",
+        "title": "Filling a gap in the peopling of Mainland Southeast Asia: 100,000-year-old lithic evidence from Laang Spean Cave (Cambodia)",
+        "url": "https://www.researchsquare.com/article/rs-10575404/latest.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "laang-spean-a635773d",
+      "kind": "observation",
+      "note": "Laang Spean is the only prehistoric site with Hoabinhian stone tools found in a well-defined stratigraphy in Cambodia.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Shafts",
+      "quote": "Laang Spean is the only prehistoric site associated with Hoabinhian stone tools discovered in a well defined stratigraphy in Cambodia.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Laang Spean",
+        "title": "Laang Spean cave (Battambang province): a tale of occupation in Cambodia from the Late Upper Pleistocene to Holocene - Macquarie University",
+        "url": "https://researchers.mq.edu.au/en/publications/laang-spean-cave-battambang-province-a-tale-of-occupation-in-camb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "laang-spean-b86b1380",
+      "kind": "observation",
+      "note": "The finds at Laang Spean Cave substantially narrow a major chronological gap in the regional archaeological record.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Laang Spean",
+      "quote": "these discoveries substantially narrow a major chronological gap in the regional archaeological record",
+      "source": {
+        "class": "curated",
+        "credit": "Justin Guibert, Heng Sophady, Christelle Lahaye, Simon Puaud et al. · 2026",
+        "title": "Filling a gap in the peopling of Mainland Southeast Asia: 100,000-year-old lithic evidence from Laang Spean Cave (Cambodia)",
+        "url": "https://doi.org/10.21203/rs.3.rs-10575404/v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "laang-spean-baade1a8",
+      "kind": "phase",
+      "note": "The cobble-tool finds give new insight into human behavioural diversity around 100,000 years ago.",
+      "old": 100000,
+      "part": "reports and local archives",
+      "place": "Laang Spean",
+      "quote": "provide new insights into human behavioural diversity around 100,000 years ago",
+      "source": {
+        "class": "curated",
+        "credit": "Justin Guibert, Heng Sophady, Christelle Lahaye, Simon Puaud et al. · 2026",
+        "title": "Filling a gap in the peopling of Mainland Southeast Asia: 100,000-year-old lithic evidence from Laang Spean Cave (Cambodia)",
+        "url": "https://doi.org/10.21203/rs.3.rs-10575404/v1"
+      },
+      "young": 100000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "laang-spean-cdbccc4c",
+      "kind": "observation",
+      "note": "The cave, found in 1965 by Cecile and Roland Mourer in the limestone massifs of Battambang, Cambodia, is a karstic cavity with three main chambers, about 1000 square metres of floor and a vault 30 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Laang Spean",
+      "quote": "Discovered in 1965 by Cécile and Roland Mourer in the limestone massifs of the Battambang region in Cambodia, the Lang Spean cave is a karstic cavity with three main chambers with a floor area of about 1000 m2 and a vault height of thirty metres.",
+      "source": {
+        "class": "curated",
+        "credit": "Valéry Zeitoun, Sophady Heng, Hubert Forestier · 2021",
+        "title": "The funeral cave of Laang Spean | ល្អា ងបញច្ុះសពនៃស្ថា ៃីយល្អា ងស្ពា ៃ",
+        "url": "https://doi.org/10.26721/spafa.pqcnu8815a-14"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "laang-spean-d159a6f7",
+      "kind": "observation",
+      "note": "The tools cannot be assigned to a human taxon because no human remains were found with them.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Laang Spean",
+      "quote": "Although no taxonomic attribution is possible in the absence of associated human remains",
+      "source": {
+        "class": "curated",
+        "credit": "Justin Guibert, Heng Sophady, Christelle Lahaye, Simon Puaud et al. · 2026",
+        "title": "Filling a gap in the peopling of Mainland Southeast Asia: 100,000-year-old lithic evidence from Laang Spean Cave (Cambodia)",
+        "url": "https://doi.org/10.21203/rs.3.rs-10575404/v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "layers"
+      ],
+      "id": "laang-spean-e0602c8a",
+      "kind": "observation",
+      "note": "The stratigraphic sequence at Laang Spean gave a first series of radiocarbon dates, with a minimum date of 8500 BP (uncalibrated) for the Lower Hoabinhian level.",
+      "old": 8500,
+      "part": "host rock and sediment",
+      "place": "Laang Spean",
+      "quote": "The ensemble of the stratigraphical sequence of Laang Spean led to a first series of radiocarbon dating, indicating a minimum date of 8500 BP (non calibrated) for the Lower Hoabinhian level and a more recent date of",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Laang Spean",
+        "title": "Direct dating of a Neolithic burial in the Laang Spean cave (Battambang Province, Cambodia): First regional chrono-cultural implications",
+        "url": "https://sciencepress.mnhn.fr/sites/default/files/articles/pdf/comptes-rendus-palevol2012v11f7a07.pdf"
+      },
+      "young": 8500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "laang-spean-f3f9435d",
+      "kind": "observation",
+      "note": "Excavators resumed work in room two, the central part of the cave, over more than 40 square metres, producing new stratigraphic, chronocultural and archaeo-zoological results.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Laang Spean",
+      "quote": "The team of archaeologists and students resumed work in room number two (the central part of the cave) over a surface of more than 40 m (430 sq ft) that has provided new stratigraphic , chronocultural and archaeo-zoological results.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Laang Spean",
+        "url": "https://en.wikipedia.org/wiki/Laang_Spean"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Laang Spean"
+}

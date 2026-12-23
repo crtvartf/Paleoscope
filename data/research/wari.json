@@ -1,0 +1,43 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "wari-8b99905d",
+      "kind": "observation",
+      "note": "Excavations in the centre of the site revealed well-preserved architecture, including gypsum-plastered floors and walls, collapsed superimposed floors showing multi-storied buildings, plastered staircases and plaster-lined niches.",
+      "old": -1,
+      "part": "unexcavated extent, tunnels and passages",
+      "place": "Shafts",
+      "quote": "Excavations revealed well-preserved architecture in the center of the site, including such features as gypsum-plastered floors and walls; superimposed floor remains collapsed on one another, demonstrating the existence of multi-storied buildings; plastered staircases; plaster-lined niches; and a",
+      "source": {
+        "class": "curated",
+        "credit": "Gordon Francis McEwan · 1996",
+        "title": "Archaeological Investigations at Pikillacta, a Wari Site in Peru",
+        "url": "https://doi.org/10.1179/009346996791973945"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "wari-8f897266",
+      "kind": "phase",
+      "note": "The site was founded early in the Middle Horizon (AD 650-1000) and abandoned during the collapse of the Wari system.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Wari",
+      "quote": "The site was founded early in the Middle Horizon (A.D. 650-1000) and then abandoned during the collapse of the Wari system.",
+      "source": {
+        "class": "curated",
+        "credit": "Matthew J. Edwards, Katharina Jeanne Schreiber · 2014",
+        "title": "Pataraya: The Archaeology of a Wari Outpost in Nasca",
+        "url": "https://doi.org/10.7183/1045-6635.25.2.215"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Wari"
+}

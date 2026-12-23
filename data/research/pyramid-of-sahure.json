@@ -1,0 +1,229 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-0ee07445",
+      "kind": "observation",
+      "note": "One room had a polished basalt floor, a red granite dado under limestone bas-relief, and a blue-painted limestone ceiling with relief-carved golden stars representing the entrance into the Duat.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Its floor was paved with polished basalt, its walls had a red granite dado above which was limestone decorated with bas-relief, and it had a blue-painted limestone ceiling decorated with relief-carved golden stars representing the entrance into the Duat .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "chisel"
+      ],
+      "id": "pyramid-of-sahure-1cfc05a9",
+      "kind": "interpretation",
+      "note": "Chisel marks on the sarcophagus fragments and their state suggest the burial chamber was looted in antiquity, with tomb robbers breaking the sarcophagus apart to reach the pharaoh's now-lost mummy.",
+      "old": -1,
+      "part": "tool marks and cutting",
+      "place": "Pyramid of Sahure",
+      "quote": "The state of the sarcophagus and chisel marks on the fragments suggest that the chamber had been anciently looted and damaged by tomb robbers, who broke apart the sarcophagus to get to the now-lost mummy of the pharaoh.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "pyramid-of-sahure-55f495ba",
+      "kind": "observation",
+      "note": "The columns, each 6.4 m tall, were carved as date palms symbolising fertility and immortality, with the king's name and titulary inscribed and painted green.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "Each was 6.4 m (21 ft) tall, and carved into the form of date palms, symbolising fertility and immortality, upon which the king's name and titulary was inscribed and painted in green.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "pyramid-of-sahure-63931264",
+      "kind": "observation",
+      "note": "The staircase of the transverse corridor leads to the five-niche statue chapel, a room of considerable religious importance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "The transverse corridor staircase leads into the five-niche statue chapel, a room with considerable religious importance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-640e02cb",
+      "kind": "observation",
+      "note": "A chamber had a square pit cut into its limestone floor that presumably held the canopic chest.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "The chamber also contained a square pit cut into its limestone floor that presumably held the canopic chest .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-78160a89",
+      "kind": "observation",
+      "note": "One corridor is 4.25 m long, sloped at 24 degrees 48 minutes, and 1.27 m wide by 1.87 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The corridor is 4.25 m (14 ft) long sloped at 24° 48′, with a passage 1.27 m (4.2 ft) wide and 1.87 m (6.1 ft) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-95ec5df4",
+      "kind": "observation",
+      "note": "One room was entered through a black granite door onto a white alabaster floor; its walls had a black granite dado under fine white limestone with polychrome bas-relief of divinities bringing offerings to the king, and a vaulted ceiling painted with stars.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "It was entered through a black granite door that opened up to a white alabaster paved floor, and walls with dado of black granite above which was fine white limestone decorated with polychromatic bas-relief depicting divinities bringing offerings to the king, and covered along its length by a",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-9f515fb1",
+      "kind": "observation",
+      "note": "A path south out of the chapel leads through two rooms, including a rectangular vestibule that appears to be a predecessor of the antichambre carree, around a great stone massif and into the offering hall at the temple's western end.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "Exiting the chapel to the south is a path leading through two rooms – including a rectangular vestibule that appears to be a predecessor of the antichambre carrée , first found in Nyuserre's mortuary temple – passing around a great stone massif and into the westernmost room of the temple, the",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-a724a26f",
+      "kind": "observation",
+      "note": "One room, reached through a double door, had a white alabaster floor, red granite sheathing in the niches and dado, richly relief-decorated white limestone walls, and a limestone ceiling decorated with stars evoking the night sky of the Duat.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "Accessed through a double-door, it had a floor paved with white alabaster, red granite sheathing in the niches and dado, fine white limestone sheathed walls elsewhere which was lavishly decorated in relief, and a limestone ceiling decorated with stars evoking the night sky of the Duat .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-dd75c5f8",
+      "kind": "observation",
+      "note": "A ditch was left in the pyramid's north face during construction so that workers could build the inner corridor and chambers while the core rose around it; it was then filled with rubble.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "A ditch was left in the pyramid's north face during construction, which allowed workers to build the inner corridor and chambers while the core was being erected around it, before filling it in with rubble.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-sahure-e62d0336",
+      "kind": "observation",
+      "note": "The northern gallery had ten rooms in two rows, each with its own staircase cut directly into the limestone walls and leading to the second story.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Pyramid of Sahure",
+      "quote": "The northern gallery consisted of ten rooms arranged in two rows, each outfitted with its own staircase – cut directly into the limestone walls – leading to the second story.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "pyramid-of-sahure-f697eea6",
+      "kind": "observation",
+      "note": "A room originally held a black granite statue and an offering basin in a recessed niche in its south-west corner, with an outflow of copper piping.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "The room also originally contained a black granite statue and an offering basin, located in a recessed niche in its south-west corner, with an outflow of copper piping.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Sahure",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Sahure"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pyramid of Sahure"
+}

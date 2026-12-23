@@ -1,0 +1,113 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medinet-habu-169d5b91",
+      "kind": "observation",
+      "note": "The chapel of Shepenwepet II was modified to also hold a later adoratrice, Nitocris I, daughter of pharaoh Psamtik I (664–610 BC).",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "The chapel of Shepenwepet II was modified to also hold a later adortrice, Nitocris I , daughter of pharaoh Psamtik I (664–610 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Medinet Habu (temple)",
+        "url": "https://en.wikipedia.org/wiki/Medinet_Habu_(temple)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medinet-habu-27e35d5e",
+      "kind": "observation",
+      "note": "Groundwater levels and temperature are considered the main causes of deterioration at the Medinet Habu and Ramesseum temples.",
+      "old": -1,
+      "part": "water management",
+      "place": "Medinet Habu",
+      "quote": "Both of them strongly influence the distribution in the levels of groundwater which along with temperature are considered as the main causes of the deterioration process affecting the Medinet Habu and Ramesseum temple.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Medinet Habu",
+        "title": "Monitoring the Environmental Risks Around Medinet Habu and Ramesseum Temple at West Luxor, Egypt, Using Remote Sensing and GIS Techniques | Journal of Archaeological Method and Theory | Springer Nature Link",
+        "url": "https://link.springer.com/article/10.1007/s10816-017-9347-x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medinet-habu-c9467094",
+      "kind": "observation",
+      "note": "The chapels were built mainly of Nubian siliceous sandstone from the quarry at Gebel el-Silsila.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Medinet Habu",
+      "quote": "The chapels were constructed mainly of Nubian siliceous sandstone from the quary at Gebel el-Silsila .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Medinet Habu (temple)",
+        "url": "https://en.wikipedia.org/wiki/Medinet_Habu_(temple)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medinet-habu-d182d990",
+      "kind": "observation",
+      "note": "During these decades the main temple was cleared, and many Greco-Roman buildings, including a substantial Byzantine church in the second court, were destroyed without notes or records.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Medinet Habu",
+      "quote": "During these decades the main temple was cleared, and a large number of the Greco-Roman period buildings, including a substantial Byzantine Church in the second court, were destroyed without notes or records being taken.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Medinet Habu (temple)",
+        "url": "https://en.wikipedia.org/wiki/Medinet_Habu_(temple)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medinet-habu-e4012f4f",
+      "kind": "observation",
+      "note": "The Greco-Roman temple of Isis at Deir el-Shelwit, 4 km to the south, reused inscribed blocks from Medinet Habu.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Medinet Habu",
+      "quote": "The Greco-Roman period temple to Isis, Deir el-Shelwit , lies 4 kilometers to the south and re-used inscribed blocks from Medinet Habu were found there.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Medinet Habu (temple)",
+        "url": "https://en.wikipedia.org/wiki/Medinet_Habu_(temple)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medinet-habu-f6b6af4f",
+      "kind": "observation",
+      "note": "Several churches were built in different sectors of the mortuary temple, including the five-aisled basilica known as the \"Holy Church of Djeme\" in the second court of Ramses III's temple.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "Several churches were built in different sectors of the mortuary temple, including the great five-aisled basilica known as the \"Holy Church of Djeme\", which was located in the second court of Ramses III's temple.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Medinet Habu (temple)",
+        "url": "https://en.wikipedia.org/wiki/Medinet_Habu_(temple)"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Medinet Habu"
+}

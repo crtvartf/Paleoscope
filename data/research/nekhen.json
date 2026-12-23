@@ -1,0 +1,103 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "nekhen-0df694ec",
+      "kind": "observation",
+      "note": "The structure at Nekhen misleadingly known as the \"fort\" is a massive mud-brick enclosure built by King Khasekhemwy of the Second Dynasty.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Nekhen",
+      "quote": "The structure at Nekhen known by the misnomer \"fort\" is a massive mud-brick enclosure built by king Khasekhemwy of the Second Dynasty .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nekhen",
+        "url": "https://en.wikipedia.org/wiki/Nekhen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "nekhen-46ca6a66",
+      "kind": "observation",
+      "note": "The concession was later excavated by a multinational team of archaeologists, Egyptologists and geologists, coordinated by Michael Hoffman until 1990, then by Barbara Adams and Renée Friedman, and by Friedman alone after Adams died in 2002.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Nekhen",
+      "quote": "More recently, the concession was excavated further by a multinational team of archaeologists, Egyptologists, geologists, and members of other sciences, which was coordinated by Michael Hoffman until his death in 1990, then by Barbara Adams of University College London and Dr. Renée Friedman",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nekhen",
+        "url": "https://en.wikipedia.org/wiki/Nekhen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nekhen-b994ee23",
+      "kind": "observation",
+      "note": "Quibell was the lead archaeologist when Hierakonpolis was first discovered in 1897, and he catalogued antiquities from the site for the Cairo Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Nekhen",
+      "quote": "When they first discovered Heirakonpolis in 1897, Quibell was the lead archaeologist and he cataloged antiquities from the site for the Cairo Museum.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nekhen",
+        "url": "https://en.wikipedia.org/wiki/Nekhen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "nekhen-e893b9bb",
+      "kind": "observation",
+      "note": "The funeral sites share a brick ring structure, a burial shaft, Nubian and Egyptian pottery, and other Egyptian and Nubian items.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "The funeral sites share a brick ring structure, burial shaft, Nubian pottery, Egyptian pottery, and other shared Egyptian and Nubian items.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nekhen",
+        "url": "https://en.wikipedia.org/wiki/Nekhen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "nekhen-f4db76c6",
+      "kind": "observation",
+      "note": "Excavations and later brick robbers seriously undermined the walls and brought the structure close to collapse.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Nekhen",
+      "quote": "The excavations there, as well as the work of later brick robbers, have seriously undermined the walls and led to the near collapse of the structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nekhen",
+        "url": "https://en.wikipedia.org/wiki/Nekhen"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Nekhen"
+}

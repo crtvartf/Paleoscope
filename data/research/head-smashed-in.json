@@ -1,0 +1,95 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "head-smashed-in-a1a1e300",
+      "kind": "observation",
+      "note": "A University of Lethbridge and Royal Alberta Museum team returned in 2021 to dig beneath the earlier excavations and reach the earliest stages of use.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Head-Smashed-In",
+      "quote": "A joint team from the University of Lethbridge and the Royal Alberta Museum returned to the site in 2021 with the express goal of digging beneath where Jack had stopped and unearthing the earliest stages of use.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Head-Smashed-In",
+        "title": "The 2021 excavations at Head-Smashed-In Buffalo Jump, UNESCO World Heritage Site : taking Jack Brink’s excavations to a new level - Open Government",
+        "url": "https://open.alberta.ca/publications/occasional-paper-42-bubel-et-al-hsibj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "head-smashed-in-af0cad5a",
+      "kind": "observation",
+      "note": "The site's components are the gathering basins, the drivelanes, the kill site and the butchering camp sites, which together hold almost all the archaeological remains.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Head-Smashed-In",
+      "quote": "This includes the gathering basins, the drivelanes, the kill site, and the butchering camp sites and includes almost all the archaeological remains.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Head-Smashed-In",
+        "title": "Periodic Report - Second Cycle Section II-Head-Smashed-In Buffalo Jump",
+        "url": "https://whc.unesco.org/document/164077"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "head-smashed-in-c1029862",
+      "kind": "observation",
+      "note": "The landscape inside and around the inscribed area remains basically unimpaired and relates almost exactly to its ancient appearance and form.",
+      "old": -1,
+      "part": "water management",
+      "place": "Head-Smashed-In",
+      "quote": "the landscape of Head-Smashed-In Buffalo Jump World Heritage Site remains basically unimpaired inside and around the inscribed area and relates almost exactly to its ancient appearance and form",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Head-Smashed-In",
+        "title": "Periodic Report - Second Cycle Section II-Head-Smashed-In Buffalo Jump",
+        "url": "https://whc.unesco.org/document/164077"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "head-smashed-in-d37e7dd3",
+      "kind": "observation",
+      "note": "The site was first recorded by Europeans in the 1880s and first excavated by the American Museum of Natural History in 1938.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Head-Smashed-In",
+      "quote": "The site was first recorded by Europeans in the 1880s, and first excavated by the American Museum of Natural History in 1938.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Head-Smashed-In Buffalo Jump",
+        "url": "https://en.wikipedia.org/wiki/Head-Smashed-In_Buffalo_Jump"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "head-smashed-in-e7bcedd9",
+      "kind": "interpretation",
+      "note": "The hunters wasted little; no skull monuments have been found, but discarded horn sheaths and the absence of horn cores in kill-site deposits may reflect ceremonial activity.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Shafts",
+      "quote": "As with other jumps and pounds in the Middle Precontact Period, the hunters who used HSIBJ wasted little, and while no skull monuments have been found at the site, discarded horn sheaths and the absence of horn cores in kill site deposits may well reflect ceremonial activities.",
+      "source": {
+        "class": "curated",
+        "credit": "Matthew R. Sawchuk, University of Lethbridge. Faculty of Arts and Science · 2025",
+        "title": "Pulling apart the pile: analyzing the chronology and zooarchaeology of Head-Smashed-In Buffalo Jump",
+        "url": "https://hdl.handle.net/10133/7151"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Head-Smashed-In"
+}

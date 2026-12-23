@@ -1,0 +1,99 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "elkab-31476ea8",
+      "kind": "phase",
+      "note": "The subterranean part of a stone building is dated by its ceramics to the Roman period, possibly the 2nd century AD.",
+      "old": 1899,
+      "part": "tunnels and passages",
+      "place": "Elkab",
+      "quote": "the subterranean part of a stone building that, based on the ceramic evidence, is to be dated in the Roman period, possible the 2nd century AD",
+      "source": {
+        "class": "curated",
+        "credit": "David Depraetere, Anne Devillers, Morgan DE DAPPER, Wouter Claes · 2021",
+        "title": "AN ENIGMATIC SUBTERRANEAN BUILDING WITHIN THE GREAT WALLS AT ELKAB",
+        "url": "https://doi.org/10.2307/j.ctv27vt57q.26"
+      },
+      "young": 1800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "elkab-348cfd99",
+      "kind": "observation",
+      "note": "A block taken to the Egyptian Museum in Cairo, now lost, is decisive evidence for an Early Dynastic temple at Elkab.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Elkab",
+      "quote": "The block was brought to the Egyptian Museum in Cairo, but although currently lost, it constitutes decisive evidence of the existence of an Early Dynastic temple at the site of Elkab.",
+      "source": {
+        "class": "curated",
+        "credit": "David Depraetere, Anne Devillers, Morgan DE DAPPER, Wouter Claes · 2021",
+        "title": "AN ENIGMATIC SUBTERRANEAN BUILDING WITHIN THE GREAT WALLS AT ELKAB",
+        "url": "https://doi.org/10.2307/j.ctv27vt57q.26"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "elkab-947192e4",
+      "kind": "phase",
+      "note": "Massive mudbrick walls from the Late Period (747-332 BC), thought to have been built by Nectanebo II as a defence, are still largely preserved.",
+      "old": 2747,
+      "part": "construction sequence and reuse",
+      "place": "Elkab",
+      "quote": "Its massive mudbrick walls, dating to the Late Period (747–332 BC) and thought to have been built by Nectanebo II as a defensive measure, are still largely preserved.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Elkab",
+        "url": "https://en.wikipedia.org/wiki/Elkab"
+      },
+      "young": 2332
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "elkab-9d10d9d8",
+      "kind": "observation",
+      "note": "In spring 2015, excavation in the settlement found a complete, almost intact crucible on the floor of a Second Dynasty building.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Elkab",
+      "quote": "During excavations in the spring of 2015 in the settlement of Elkab, a complete and almost intact crucible was discovered on the floor level of a Second Dynasty building.",
+      "source": {
+        "class": "curated",
+        "credit": "Wouter Claes, Christopher J. Davey, Stan Hendrickx · 2019",
+        "title": "An Early Dynastic Crucible from the Settlement of Elkab (Upper Egypt)",
+        "url": "https://doi.org/10.1177/0307513319885098"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "elkab-ad746a4a",
+      "kind": "observation",
+      "note": "Elkab consists of prehistoric and ancient Egyptian settlements, rock-cut tombs of the early Eighteenth Dynasty (1550-1295 BC), temple remains from the Early Dynastic period (3100-2686 BC) to the Ptolemaic Kingdom (332-30 BC), and part of the walls of a Coptic monastery.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Elkab",
+      "quote": "Elkab consists of prehistoric and ancient Egyptian settlements, rock-cut tombs of the early Eighteenth Dynasty (1550–1295 BC), remains of temples dating from the Early Dynastic period (3100–2686 BC) to the Ptolemaic Kingdom (332–30 BC), as well as part of the walls of a Coptic monastery",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Elkab",
+        "url": "https://en.wikipedia.org/wiki/Elkab"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Elkab"
+}

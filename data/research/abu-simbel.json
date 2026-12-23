@@ -1,0 +1,205 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-simbel-241c5c96",
+      "kind": "observation",
+      "note": "The complex was relocated in its entirety in 1968 to higher ground to avoid being submerged by Lake Nasser, the Aswan High Dam reservoir.",
+      "old": -1,
+      "part": "host rock and sediment, water management",
+      "place": "Abu Simbel",
+      "quote": "The complex was relocated in its entirety in 1968 to higher ground to avoid it being submerged by Lake Nasser , the Aswan Dam reservoir.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Simbel",
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-simbel-3557045d",
+      "kind": "observation",
+      "note": "Abu Simbel lies on the western bank of Lake Nasser, about 230 km southwest of Aswan (about 300 km by road).",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Abu Simbel",
+      "quote": "It is located on the western bank of Lake Nasser , about 230 km (140 mi) southwest of Aswan (about 300 km (190 mi) by road).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Simbel",
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-simbel-46a22000",
+      "kind": "observation",
+      "note": "No structure of this weight had ever been lifted before, and it would take three years before the temples could actually be raised.",
+      "old": -1,
+      "part": "water management",
+      "place": "Shafts",
+      "quote": "No structure of this weight had ever been lifted before, and as well as its significant cost it would take three years before it would be possible to actually commence raising the temples, despite the reservoir was expected to begin being raised in the autumn of 1964.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Simbel",
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "abu-simbel-5502db30",
+      "kind": "phase",
+      "note": "The twin temples were carved out of the mountainside in the 13th century BC, during the reign of Ramesses II of the 19th Dynasty.",
+      "old": 3300,
+      "part": "construction sequence and reuse, tunnels and passages",
+      "place": "Abu Simbel",
+      "quote": "The twin temples were originally carved out of the mountainside in the 13th century BC, during the 19th Dynasty reign of the Pharaoh Ramesses II .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Simbel",
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+      },
+      "young": 3201
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-simbel-57bfcd66",
+      "kind": "observation",
+      "note": "In early 1816 the French ex-consul Bernardino Drovetti attempted to excavate Abu Simbel, leaving 300 piastres with the local sheikh to dig out the temple entrance before travelling upriver to Wadi Halfa.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "In early 1816, the French ex-consul Bernardino Drovetti made an attempt to excavate Abu Simbel, leaving 300 piastres with the local sheikh to pay for digging out the temple entrance, before continuing upriver to Wadi Halfa.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Simbel",
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-simbel-73d7263c",
+      "kind": "observation",
+      "note": "Another scheme, proposed by an American construction executive, was to build concrete barges under the temples and let the rising lake water float them up.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Abu Simbel",
+      "quote": "Another scheme proposed by an American construction executive was to construct concrete barges under the temples and then allow the rising lake water to raise them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Simbel",
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-simbel-a1eac84a",
+      "kind": "observation",
+      "note": "Over time the temples fell into disuse and the Great Temple became mostly covered by a sand dune.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "With the passage of time, the temples fell into disuse and the Great Temple eventually became mostly covered by a sand dune .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Simbel",
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-simbel-c8a3d6b0",
+      "kind": "observation",
+      "note": "Removal of the sand exposed an unsuspected grave at the southern end of the rock cutting, near the Chapel of Thoth.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "The removal of the sand exposed an unsuspected grave at the southern end of the cutting in the rock, near the Chapel of Thoth.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Simbel",
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-simbel-e27ee5b1",
+      "kind": "observation",
+      "note": "During the Nubian rescue campaign necropolises were excavated, portable artefacts and relics were moved to museums, and 14 temples were salvaged while others disappeared beneath the lake.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Abu Simbel",
+      "quote": "Necropolises were excavated, all portable artefacts and relics were removed to museums and, while some temples disappeared beneath the lake, 14 were salvaged.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Abu Simbel",
+        "title": "Abu Simbel: The great temple of Egypt",
+        "url": "https://www.bbc.com/travel/article/20100803-abu-simbel-the-great-temple-of-egypt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-simbel-e995cb0c",
+      "kind": "observation",
+      "note": "One rescue scheme, based on an idea by film producer William MacQuitty, was to leave the temples in place and build a dam around them, holding filtered water at the same height as the muddy Nile outside.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Abu Simbel",
+      "quote": "One scheme to save the temples, based on an idea by Irish film producer William MacQuitty , was to leave them where they were and building a dam around them, containing crystal-clear filtered water kept at the same height as the muddy Nile water outside.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Simbel",
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "abu-simbel-ff07f88b",
+      "kind": "observation",
+      "note": "The lake created by the Aswan High Dam would raise the water level at Abu Simbel by up to 60 m.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Abu Simbel",
+      "quote": "The resulting lake would raise the water level at Abu Simbel by up to 60 metres (200 ft) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abu Simbel",
+        "url": "https://en.wikipedia.org/wiki/Abu_Simbel"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Abu Simbel"
+}

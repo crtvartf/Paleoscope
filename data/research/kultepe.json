@@ -1,0 +1,135 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kultepe-3cd19caa",
+      "kind": "observation",
+      "note": "An Old Assyrian seal impression from Kültepe, now in the Pushkin State Museum of Fine Arts in Moscow, shows a serpent-fighting scene.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Kültepe",
+      "quote": "recently discovered composition with a serpent-fighting scene on an Old Assyrian seal impression from Kültepe kept at the Pushkin State Museum of Fine Arts in Moscow (I 2 б 1591)",
+      "source": {
+        "class": "curated",
+        "credit": "Vladimir Shelestin, Alexandre Nemirovsky, Anastasia Iasenovskaia · 2023",
+        "title": "The Serpent-Fighting Imagery of Anatolia in the 2nd Millennium BC and Malatya Serpentine Monster in the Light of Newly Published Old Assyrian Seal Impression from Kültepe",
+        "url": "https://doi.org/10.37879/belleten.2023.001"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "kultepe-54f55213",
+      "kind": "phase",
+      "note": "The lower town shows four levels of occupation; only Level II (about 1945-1835 BCE) and Level Ib (about 1832-1700 BCE), roughly the Middle Bronze Age, yielded significant written records, with around 22,200 and 560 tablets.",
+      "old": 3945,
+      "part": "reports and local archives",
+      "place": "Kültepe",
+      "quote": "The lower town displays four levels of occupation, with only levels II (approximately 1945–1835 BCE) and Ib (approximately 1832–1700 BCE)—which roughly correspond to the Middle Bronze Age—yielding significant written records, totaling around 22,200 and 560 tablets, respectively.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kültepe",
+        "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe"
+      },
+      "young": 3700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kultepe-7195664d",
+      "kind": "phase",
+      "note": "The lower town shows four levels of occupation; only Level II (c. 1945-1835 BCE) and Level Ib (c. 1832-1700 BCE), roughly the Middle Bronze Age, yielded significant written records, about 22,200 and 560 tablets respectively.",
+      "old": 3945,
+      "part": "reports and local archives",
+      "place": "Kültepe",
+      "quote": "The lower town displays four levels of occupation, with only levels II (approximately 1945–1835 BCE) and Ib (approximately 1832–1700 BCE)—which roughly correspond to the Middle Bronze Age—yielding significant written records, totaling around 22,200 and 560 tablets, respectively.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kültepe",
+        "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe"
+      },
+      "young": 3700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kultepe-7602929e",
+      "kind": "interpretation",
+      "note": "According to one narrative, the Assyrian merchants assimilated to local culture to such a degree that Kültepe's archaeological record is entirely Anatolian in character.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Kültepe",
+      "quote": "assimilating to local culture to such a degree that Kültepe’s archaeological record is entirely of Anatolian character",
+      "source": {
+        "class": "curated",
+        "credit": "Yağmur Heffron · 2021",
+        "title": "Factoids of Assyrian presence in Anatolia: towards a historiography of archaeological interpretation at Kültepe-Kaneš",
+        "url": "https://doi.org/10.1017/s0066154621000120"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "kultepe-c66e10c1",
+      "kind": "observation",
+      "note": "Floors of small stones have been uncovered in some rooms, together with the remains of a hearth, potsherds and work tools.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Kültepe",
+      "quote": "The remains of a floor made of small stones have been brought to light in some of the rooms, where the remains of a hearth, potsherds and work tools have also been found.",
+      "source": {
+        "class": "curated",
+        "credit": "Veli B. Bakhshaliyev · 2026",
+        "title": "THE NEOLITHIC LAYER OF KÜLTEPE SETTLEMENT (NAKHCHIVAN, AZERBAIJAN)",
+        "url": "https://doi.org/10.30546/679523.2.2026.005.1024"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kultepe-f9433d92",
+      "kind": "phase",
+      "note": "Old Assyrian merchants lived and conducted business at Kaneš from the early 20th to the late 18th century BC.",
+      "old": 4000,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "Old Assyrian merchants who lived and conducted business at Kaneš from the early 20th to the late 18th century BC",
+      "source": {
+        "class": "curated",
+        "credit": "Yağmur Heffron · 2021",
+        "title": "Factoids of Assyrian presence in Anatolia: towards a historiography of archaeological interpretation at Kültepe-Kaneš",
+        "url": "https://doi.org/10.1017/s0066154621000120"
+      },
+      "young": 3700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kultepe-fc092c1c",
+      "kind": "interpretation",
+      "note": "According to one narrative, the Assyrian merchants left no trace in the archaeological record except for cuneiform tablets and cylinder seals.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "left no trace in the archaeological record except for cuneiform tablets and cylinder seals",
+      "source": {
+        "class": "curated",
+        "credit": "Yağmur Heffron · 2021",
+        "title": "Factoids of Assyrian presence in Anatolia: towards a historiography of archaeological interpretation at Kültepe-Kaneš",
+        "url": "https://doi.org/10.1017/s0066154621000120"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Kültepe"
+}

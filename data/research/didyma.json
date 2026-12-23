@@ -1,0 +1,245 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "didyma-13ece083",
+      "kind": "observation",
+      "note": "Statues from Didyma dating to the 6th century BC, excavated by Charles Thomas Newton in the 19th century, are now in the British Museum.",
+      "old": 2600,
+      "part": "reports and local archives",
+      "place": "Didyma",
+      "quote": "Some of these statues, dating to the 6th century BC, are now in the British Museum (Room 13), excavated by the British archaeologist Charles Thomas Newton in the 19th century.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": 2501
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "didyma-2ad895e0",
+      "kind": "phase",
+      "note": "In the 11th century AD another earthquake occurred and the church in the sekos collapsed.",
+      "old": 999,
+      "part": "unexcavated extent",
+      "place": "Church",
+      "quote": "In the 11th century AD, another earthquake occurred and the church in the sekos collapsed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": 900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "didyma-3c0d9bef",
+      "kind": "observation",
+      "note": "Entry lay down either of two long, constricted sloping tunnels built within the thickness of the walls, giving access to an inner court open to the sky but shut off by the sekos walls, 25 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Didyma",
+      "quote": "The entry route lay down either of two long constricted sloping tunnels built within the thickness of the walls and giving access to the inner court, still open to the sky but isolated from the world by the 25 meters high walls of the sekos.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "didyma-82d49659",
+      "kind": "observation",
+      "note": "Between the two tunnel exits in the sekos, a monumental staircase leads up to three openings into a room whose roof was supported by two columns on the central cross-axis.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Between the two tunnel exits in the sekos a monumental staircase leads up to three openings into a room whose roof was supported by two columns on the central cross-axis.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "didyma-8da98b44",
+      "kind": "observation",
+      "note": "Excavation found the Greek theatre in 2010-11 and, in 2013, the foundations of the temple of Artemis and another Hellenistic building beneath a Byzantine chapel.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Church",
+      "quote": "Afterwards, also under her auspices, were the discovery of the Greek theatre in 2010/11 and during 2013 the foundations of the temple of Artemis and of another Hellenistic building, residing under a Byzantine chapel.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "didyma-91f54112",
+      "kind": "observation",
+      "note": "In antiquity, sediment from the Meander River silted up the harbour of Miletus.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Didyma",
+      "quote": "But during antiquity the sediments from the Meander River silted up the harbour of Miletus.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "didyma-c4ec963b",
+      "kind": "observation",
+      "note": "Literary testimony records Didyma's role as an oracle, including Apollo's supposed sanction of Diocletian's persecution of Christians, until the temples were closed under Theodosius I.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Didyma",
+      "quote": "These included inquiries and responses, and literary testimony records Didyma's role as an oracle, with the \"grim epilogue\" of Apollo's supposed sanction of Diocletian's persecution of Christians , until the closing of the temples under Theodosius I .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "didyma-d8f45e68",
+      "kind": "observation",
+      "note": "The threshold of the great door stands 1.5 m above the pronaos floor, and the door is 14 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Didyma",
+      "quote": "The impassable threshold of this door stands 1.5 meters above the floor of the pronaos , while the entire door reaches a height of 14 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "didyma-df18c1d8",
+      "kind": "observation",
+      "note": "Herakleian marble from Lake Bafa replaced the earlier marble source just before the dodekastylos was finished.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Didyma",
+      "quote": "This source of marble was then replaced by importing Herakleian marble from Lake Bafa just before the dodekastylos was finished.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "didyma-e0627764",
+      "kind": "observation",
+      "note": "Silting slowly turned the nearby Latmian Gulf from a bay into a lake, today Bafa Gölü.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Didyma",
+      "quote": "A slow process which eventually meant that the nearby Latmian Gulf developed from a bay into a lake (today Bafa Gölü ).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "didyma-e6e2cd7e",
+      "kind": "observation",
+      "note": "In the Hellenistic and Roman periods, Milesian marble from around Lake Bafa was the most widely used stone.",
+      "old": -1,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Didyma",
+      "quote": "During the Hellenistic and Roman periods, Milesian marble that originated around Lake Bafa was most widely used.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "didyma-e7d15c7e",
+      "kind": "phase",
+      "note": "Blocks from the southern tier of the stadium were reused for the cavea of the theatre in the second half of the 1st century AD.",
+      "old": 1950,
+      "part": "construction sequence and reuse",
+      "place": "Didyma",
+      "quote": "Astonishingly, the blocks of the southern tier of the stadium were reused for the cavea of the theatre in the second half of the 1st century AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": 1900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "didyma-f6e3a0d9",
+      "kind": "observation",
+      "note": "A small church was built above the substructure in Byzantine times and was rebuilt several times up to the 19th century.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Didyma",
+      "quote": "Above the substructure was a small church built in Byzantine times which has seen several reconstructions up until the 19th century.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Didyma",
+        "url": "https://en.wikipedia.org/wiki/Didyma"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Didyma"
+}

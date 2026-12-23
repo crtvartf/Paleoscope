@@ -1,0 +1,102 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beycesultan-17bd5b48",
+      "kind": "observation",
+      "note": "The site was also occupied, on a smaller scale, in the Byzantine, Seljuk and Ottoman periods.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Beycesultan",
+      "quote": "The site was also the occupied, to a lesser scale, in the Byzantine , Seljuk and Ottoman period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Beycesultan",
+        "url": "https://en.wikipedia.org/wiki/Beycesultan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "beycesultan-436d1c68",
+      "kind": "observation",
+      "note": "Excavations at Beycesultan were planned for July 1954 under Seton Lloyd of the British Institute in Ankara, with an architect taking charge of the architectural recording.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Beycesultan",
+      "quote": "It was a great privilege in the early stages of a connection with archaeological field work to be asked by Seton Lloyd to return to the British Institute in Ankara to take charge of the architectural recording of the excavations planned for Beycesultan in July 1954.",
+      "source": {
+        "class": "curated",
+        "credit": "G. R. H. Wright · 1997",
+        "title": "Beycesultan 1954: some Byzantine Remains",
+        "url": "https://doi.org/10.2307/3642906"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell",
+        "layers"
+      ],
+      "id": "beycesultan-d1b1d3b5",
+      "kind": "observation",
+      "note": "New excavations at Beycesultan prompted a re-evaluation of the site stratigraphy and new dating of its Late Bronze Age layers.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Beycesultan",
+      "quote": "New excavations of Beycesultan have brought forward the necessity to revaluate the stratigraphy of the site as well as new dating of Late Bronze Age layers.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Beycesultan",
+        "title": "(PDF) F. Dedeoğlu-E. Abay: “Beycesultan Höyük Excavation Project: New Archaeological Evidence from Late Bronze Age Layers”, Arkeoloji Dergisi 17, 2014, 1-39.",
+        "url": "https://www.academia.edu/9925731/F_Dedeo%C4%9Flu_E_Abay_Beycesultan_H%C3%B6y%C3%BCk_Excavation_Project_New_Archaeological_Evidence_from_Late_Bronze_Age_Layers_Arkeoloji_Dergisi_17_2014_1_39"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "beycesultan-d219414f",
+      "kind": "observation",
+      "note": "Chrono-typological and spatial analysis of ceramic assemblages from about 40 years of survey presents new evidence on the Pisidia/Lakes Region cultural group of the Early Bronze Age.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "",
+      "quote": "This paper aims at presenting new evidence on one of these cultural groups, the “Pisidia/Lakes Region”, through the chrono-typological and spatial distribution analysis of ceramic assemblages from ca 40 years of survey projects in the area.",
+      "source": {
+        "class": "curated",
+        "credit": "Sinem TÜRKTEKİ · 2020",
+        "title": "BEYCESULTAN EARLY BRONZE AGE I POTTERY GROUP IN THE LIGHT OF NEW DATA",
+        "url": "https://doi.org/10.5281/zenodo.3605663"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "beycesultan-dcf4c859",
+      "kind": "observation",
+      "note": "Red or black burnished, thin-walled, shallow-fluted pottery and amphorae characteristic of the Beycesultan Early Bronze Age culture were found for the first time in the Pisidia/Lakes survey region.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Beycesultan",
+      "quote": "During Pisidia/Lake District survey, red or black brilliantly burnished, thin walled and shallow fluted pottery and amphorae characterizing the Beycesultan EBA culture was discovered for the first time in the region.",
+      "source": {
+        "class": "curated",
+        "credit": "Sinem TÜRKTEKİ · 2020",
+        "title": "BEYCESULTAN EARLY BRONZE AGE I POTTERY GROUP IN THE LIGHT OF NEW DATA",
+        "url": "https://doi.org/10.5281/zenodo.3605663"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Beycesultan"
+}

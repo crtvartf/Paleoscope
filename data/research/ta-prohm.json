@@ -1,0 +1,115 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ta-prohm-3e5febf9",
+      "kind": "observation",
+      "note": "The stele records a further 80,000 inhabitants in surrounding villages who worked to provide services and supplies.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ta Prohm",
+      "quote": "with an additional 80,000 inhabitants in the surrounding villages working to provide services and supplies",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ta Prohm",
+        "url": "https://en.wikipedia.org/wiki/Ta_Prohm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ta-prohm-3fb68044",
+      "kind": "observation",
+      "note": "The temple's stele records that the site was home to more than 12,500 people, including 18 high priests and 615 dancers.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ta Prohm",
+      "quote": "The temple's stele records that the site was home to more than 12,500 people (including 18 high priests and 615 dancers)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ta Prohm",
+        "url": "https://en.wikipedia.org/wiki/Ta_Prohm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "ta-prohm-42e177fa",
+      "kind": "observation",
+      "note": "Some of the face towers have collapsed.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Ta Prohm",
+      "quote": "Some of the face towers have collapsed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ta Prohm",
+        "url": "https://en.wikipedia.org/wiki/Ta_Prohm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ta-prohm-6961f606",
+      "kind": "observation",
+      "note": "By 2013 the Archaeological Survey of India had restored most parts of the temple complex, some of them built from scratch.",
+      "old": -1,
+      "part": "general",
+      "place": "Ta Prohm",
+      "quote": "By 2013, the Archaeological Survey of India restored most parts of the temple complex, some of which were constructed from scratch.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ta Prohm",
+        "url": "https://en.wikipedia.org/wiki/Ta_Prohm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ta-prohm-db2f190d",
+      "kind": "observation",
+      "note": "Access to the temple is circuitous because of its partially collapsed state and the many other buildings dotting the site, some of them later additions.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Shafts",
+      "quote": "This basic plan is complicated for the visitor by the circuitous access necessitated by the temple's partially collapsed state, as well as by the large number of other buildings dotting the site, some of which represent later additions.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ta Prohm",
+        "url": "https://en.wikipedia.org/wiki/Ta_Prohm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ta-prohm-f01bafc1",
+      "kind": "observation",
+      "note": "Entrance gopuras stand at each of the cardinal points, although access today is only possible from the east and west.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "There are entrance gopuras at each of the cardinal points , although access today is now only possible from the east and west.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ta Prohm",
+        "url": "https://en.wikipedia.org/wiki/Ta_Prohm"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Ta Prohm"
+}

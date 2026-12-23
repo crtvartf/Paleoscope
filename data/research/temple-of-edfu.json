@@ -1,0 +1,103 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "temple-of-edfu-8796ee8d",
+      "kind": "phase",
+      "note": "Building began on 23 August 237 BC under Ptolemy III Euergetes, with a pillared hall, two transverse halls and a barque sanctuary surrounded by chapels, and was completed in 57 BC under Ptolemy XII Auletes.",
+      "old": 2237,
+      "part": "tunnels and passages",
+      "place": "Temple of Edfu",
+      "quote": "The present temple, which was begun \"on 23 August 237 BC, initially consisted of a pillared hall, two transverse halls, and a barque sanctuary surrounded by chapels.\" The building was started during the reign of Ptolemy III Euergetes and completed in 57 BC under Ptolemy XII Auletes .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Temple of Edfu",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Edfu"
+      },
+      "young": 2057
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "temple-of-edfu-a696a6ed",
+      "kind": "observation",
+      "note": "A naos of Nectanebo II, a relic of an earlier building, is preserved in the inner sanctuary, which stands alone while the barque sanctuary is surrounded by nine chapels.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Temple of Edfu",
+      "quote": "A naos of Nectanebo II , a relic from an earlier building, is preserved in the inner sanctuary, which stands alone while the temple's barque sanctuary is surrounded by nine chapels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Temple of Edfu",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Edfu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "temple-of-edfu-bb0e7e4f",
+      "kind": "observation",
+      "note": "Over the centuries the temple was buried to a depth of 12 m beneath drifting desert sand and layers of Nile silt.",
+      "old": -1,
+      "part": "general",
+      "place": "Temple of Edfu",
+      "quote": "Over the centuries, the temple became buried to a depth of 12 metres (39 ft) beneath drifting desert sand and layers of river silt deposited by the Nile.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Temple of Edfu",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Edfu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "temple-of-edfu-cea56ba0",
+      "kind": "observation",
+      "note": "A small chamber known as the laboratory lies on the western side of the inner hypostyle hall.",
+      "old": -1,
+      "part": "general",
+      "place": "Temple of Edfu",
+      "quote": "The temple contains a small chamber known as the laboratory, located on the western side of the inner hypostyle hall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Temple of Edfu",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Edfu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "temple-of-edfu-f9930dc6",
+      "kind": "observation",
+      "note": "The temple's reliefs tell the story of the beginning of the world, when it was still entirely covered by water.",
+      "old": -1,
+      "part": "general",
+      "place": "Temple of Edfu",
+      "quote": "They tell the story of the beginning of the world, when it was still entirely covered by water.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Temple of Edfu",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Edfu"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Temple of Edfu"
+}

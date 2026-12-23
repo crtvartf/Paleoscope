@@ -1,0 +1,188 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chavin-de-huantar-0c43d5d2",
+      "kind": "phase",
+      "note": "The Wacheqsa Sector was occupied from 1200 BC to 500 BC, during the Middle and Late Formative Periods.",
+      "old": 3200,
+      "part": "construction sequence and reuse",
+      "place": "Wacheqsa Sector",
+      "quote": "The Wacheqsa Sector was occupied from 1200 BC to 500 BC, during the Middle and Late Formative Periods.",
+      "source": {
+        "class": "curated",
+        "credit": "Christian Mesía-Montenegro · 2018",
+        "title": "Intrasite spatial organization at Chavín de Huantar during the andean formative: three dimensional modeling, stratigraphy and ceramics",
+        "url": "https://doi.org/10.31237/osf.io/6uhxq"
+      },
+      "young": 2500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "shaft"
+      ],
+      "id": "chavin-de-huantar-17ee3bbf",
+      "kind": "observation",
+      "note": "Geophysical surveys mapped subsurface features without excavation, revealing hidden galleries, water channels and structural layouts tied to the site's ritual use.",
+      "old": -1,
+      "part": "water management",
+      "place": "Chavín de Huántar",
+      "quote": "These surveys mapped subsurface features without invasive excavation, revealing hidden galleries, water channels, and structural layouts crucial to the site’s ritual use.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Chavín de Huántar",
+        "title": "Chavín de Huántar is an archaeological site in Peru",
+        "url": "https://searchandfind.biz/chavin-de-huantar-peru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chavin-de-huantar-5c918523",
+      "kind": "observation",
+      "note": "Multiple occupation floors show the village was continuously occupied through the 1940s.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chavín de Huántar",
+      "quote": "Multiple occupation floors indicate the village was continuously occupied through the 1940s.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chavin-de-huantar-76c24690",
+      "kind": "observation",
+      "note": "Archaeologists report that people on both sides of the river were artists who made jewelry and other items carved from bone.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chavín de Huántar",
+      "quote": "Investigations done by archaeologists show that people on both sides of the river were artists who created jewelry and other items carved out of bone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chavin-de-huantar-8454bdf6",
+      "kind": "observation",
+      "note": "The circular plaza is close to 20 m in diameter, with a floor of pillow-shaped pavers of yellow diatomite.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chavín de Huántar",
+      "quote": "The plaza is perfectly circular and is close to 20 metres (66 ft) in diameter, with a floor consisted of pillow-shaped pavers of yellow diatomite .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chavin-de-huantar-9440301a",
+      "kind": "observation",
+      "note": "Investigators found 30 tunnels, as well as the graves of several people buried under rocks.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "They discovered 30 tunnels, as well as the graves of several people buried under rocks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chavin-de-huantar-99034991",
+      "kind": "observation",
+      "note": "Before 800-700 BC the plaza location had several functions, including serving as an atrium for entering Temple A by its north staircase.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chavín de Huántar",
+      "quote": "Prior to 800–700 BC, this location had a number of functions, including serving as an atrium for entering Temple A through the temple's north staircase.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chavin-de-huantar-b8e0c4db",
+      "kind": "observation",
+      "note": "In the classic period, after 700 BC, the plaza is bounded on three sides by Temples A, B and C; it is perfectly circular, close to 20 m in diameter, and floored with pillow-shaped pavers of yellow diatomite.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chavín de Huántar",
+      "quote": "The plaza in the classic period, after 700 BC, is bounded on three sides by major Temples A, B, and C. The plaza is perfectly circular and is close to 20 metres (66 ft) in diameter, with a floor consisted of pillow-shaped pavers of yellow diatomite .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chavin-de-huantar-c06a8440",
+      "kind": "observation",
+      "note": "Deposits recently excavated from a sealed underground gallery held twenty-three artifacts, especially bone tubes, of forms linked elsewhere in the region to the consumption of psychoactive plants.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Chavín de Huántar",
+      "quote": "Recently excavated deposits sealed in an underground gallery at Chavín contained twenty-three artifacts of forms (especially bone tubes) associated with consumption of psychoactive plants elsewhere in the region.",
+      "source": {
+        "class": "curated",
+        "credit": "John W. Rick, Verónica Soledad Lema, Javier Echeverría, Giuseppe Alva Valverde et al. · 2025",
+        "title": "Pre-Hispanic ritual use of psychoactive plants at Chavín de Huántar, Peru",
+        "url": "https://doi.org/10.1073/pnas.2425125122"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chavin-de-huantar-da1a3b82",
+      "kind": "interpretation",
+      "note": "Because details such as stair placement stay constant through generations of builders, the site may be a very early example of a standardized building code.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chavín de Huántar",
+      "quote": "Because details such as stair placement remain constant throughout generations of builders, the site may be a very early example of the use of a standardized building code .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Chavín de Huántar"
+}

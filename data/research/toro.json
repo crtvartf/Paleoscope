@@ -1,0 +1,82 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "toro-64ee3d8c",
+      "kind": "observation",
+      "note": "The raised-floor buildings had an entrance ladder carved from a single log.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The elevated buildings had an entrance ladder carved from a single log of wood.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Toro (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Toro_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "toro-70dcf13e",
+      "kind": "observation",
+      "note": "Inside the houses, the floor was level with the outside ground and a hearth was sunk into the floor at the centre.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Toro",
+      "quote": "Within, the floor level was even with the outside ground, and a hearth was sunk into the floor in the center.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Toro (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Toro_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "midden"
+      ],
+      "id": "toro-7d196c0e",
+      "kind": "observation",
+      "note": "Besides the agricultural remains, the excavations found pit-house dwellings, refuse pits and raised-floor buildings.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "As well as the agricultural remains, archaeological findings included Pit-house dwellings, refuse pits , and raised-floor buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Toro (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Toro_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "toro-7f6476c4",
+      "kind": "observation",
+      "note": "Two raised-floor buildings were found in addition to the houses.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Toro",
+      "quote": "In addition to the houses, two raised-floor buildings were found.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Toro (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Toro_(archaeological_site)"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Toro"
+}

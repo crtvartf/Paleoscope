@@ -1,0 +1,59 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kamegaoka-stone-age-site-3e90d7e9",
+      "kind": "phase",
+      "note": "The remains at the site belong to the final Jōmon period (1000-300 BC), not the Palaeolithic its name implies.",
+      "old": 3000,
+      "part": "general",
+      "place": "Kamegaoka Stone Age Site",
+      "quote": "the remains discovered are from the final Jōmon period (1,000 – 300 BC), rather than the Japanese Paleolithic period, as the name would imply",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kamegaoka Stone Age Site",
+        "url": "https://en.wikipedia.org/wiki/Kamegaoka_Stone_Age_Site"
+      },
+      "young": 2300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kamegaoka-stone-age-site-ce66e5a5",
+      "kind": "observation",
+      "note": "The Shakōki-dogū ('goggle-eyed clay idol') was found at Kamegaoka in 1887 and is held at the Tokyo National Museum.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "",
+      "quote": "One of the most iconic artifacts of ancient Japan is the Shakōki-dogū (\"goggle-eyed clay idol\"), which was found at the Kamegaoka archaeological site in Aomori Prefecture in 1887 and is held at the Tokyo National Museum today.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Kamegaoka Stone Age Site",
+        "title": "Kamegaoka Stone Age Site in Tsugaru - Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/kamegaoka-stone-age-site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kamegaoka-stone-age-site-f80e76ab",
+      "kind": "observation",
+      "note": "Clay figurines and pottery were found at the site in 1622, when Tsugaru Nobuhira, second daimyō of Tsugaru Domain, built a fortification.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Kamegaoka Stone Age Site",
+      "quote": "clay figurines and pottery were discovered in 1622 when Tsugaru Nobuhira , the second daimyō of Tsugaru Domain built a fortification",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Kamegaoka Stone Age Site",
+        "url": "https://en.wikipedia.org/wiki/Kamegaoka_Stone_Age_Site"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Kamegaoka Stone Age Site"
+}

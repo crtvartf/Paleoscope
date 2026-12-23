@@ -1,0 +1,642 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "caral-023363e6",
+      "kind": "observation",
+      "note": "The geoglyph was etched among circular stone lines on the desert floor just west of the main site.",
+      "old": -1,
+      "part": "Circular stone lines",
+      "place": "",
+      "quote": "discovered a large shape etched on the ground among circular stone lines near Caral. This geoglyph is located on the desert floor just west of the main site at Caral.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "caral-031a1cad",
+      "kind": "observation",
+      "note": "The Upper Half complexes are named the Great Temple/Great Pyramid, Central Pyramid, Quarry Pyramid, Lesser Pyramid, Pyramid of the Gallery and Pyramid of the Huanca.",
+      "old": -1,
+      "part": "Named pyramids",
+      "place": "Upper Half",
+      "quote": "These are the \"Great Temple/Great Pyramid\", \"Central Pyramid\", \"Quarry Pyramid\", \"Lesser Pyramid\", \"Pyramid of the Gallery\", and \"Pyramid of the Huanca\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "caral-1572918b",
+      "kind": "observation",
+      "note": "A baby was found wrapped and buried with a necklace made of stone beads.",
+      "old": -1,
+      "part": "Baby burial with bead necklace",
+      "place": "",
+      "quote": "One find revealed the remains of a baby, wrapped and buried with a necklace made of stone beads.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caral-15de2d81",
+      "kind": "interpretation",
+      "note": "The authors tentatively suggest the fogón's ventilation needs shaped siting and orientation: the pyramid was placed at the edge of a natural alluvial terrace and oriented toward then-prevailing winds.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "The analysis indicates that ventilating the fogón must have been a major consideration in deciding a) the construction of the pyramid, b) locating the structure at the edge of a natural alluvial terrace, and c) orientating the pyramid towards the then contemporary prevailing winds.",
+      "source": {
+        "class": "curated",
+        "credit": "Sagripanti J, Wise D, Yoon E, Kleihege C. · 2024",
+        "title": "Technology In Ancient Peru. I Advanced Aerodynamic Knowledge in an Archaic Firing Structure on Top of the Main Pyramid of Caral",
+        "url": "https://europepmc.org/article/PPR/PPR824075"
+      },
+      "test": "Independent paleo-wind reconstruction or measured terrace-edge wind exposure consistent with the chosen orientation, versus equivalent airflows achievable at alternative orientations, would distinguish deliberate wind-aligning design from coincidental siting.",
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "caral-1e9d92e8",
+      "kind": "interpretation",
+      "note": "The geoglyph's gaping mouth is compared with similar figures cut on stone walls at Cerro Sechín, 240 km north, though what the figure represents is unclear.",
+      "old": -1,
+      "part": "Gaping-mouth figure",
+      "place": "Caral",
+      "quote": "The geoglyph at Caral is similar to others with similar gaping mouths found etched onto the stone walls at a site called Cerro Sechín , in the Casma Valley 240 kilometres (150 mi) to the north. What this figure represents is unclear.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "caral-20d2eda1",
+      "kind": "phase",
+      "note": "One skeleton, with skull fractures and finger mutilations, is called the earliest known evidence of human sacrifice in the Andes, around 3000 BC.",
+      "old": 5000,
+      "part": "Sacrificial skeleton",
+      "place": "",
+      "quote": "One such skeleton represents the earliest known evidence of human sacrifice in the Andean region, dating to around 3000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caral-2ff45d98",
+      "kind": "observation",
+      "note": "A geoglyph lies on the desert floor just west of the main site at Caral.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Caral",
+      "quote": "This geoglyph is located on the desert floor just west of the main site at Caral.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "caral-4087e539",
+      "kind": "phase",
+      "note": "The unusual flutes were radiocarbon dated to 2170 plus or minus 90 BC, a determination distinct from the reed-bag date.",
+      "old": 4170,
+      "part": "Flutes",
+      "place": "Caral",
+      "quote": "The flutes were radiocarbon dated to 2170±90 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": 4170
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "caral-46f04f6b",
+      "kind": "observation",
+      "note": "The Lower Half contains residential buildings, small pyramids and one monumental complex called the Temple of the Amphitheater.",
+      "old": -1,
+      "part": "Temple of the Amphitheater",
+      "place": "Lower Half",
+      "quote": "In the Lower Half there are residential buildings, small pyramids, and one monumental complex called the \"Temple of the Amphitheater\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead"
+      ],
+      "id": "caral-4d4c4692",
+      "kind": "observation",
+      "note": "The necklace buried with the wrapped baby was made of stone beads.",
+      "old": -1,
+      "part": "Stone bead necklace",
+      "place": "",
+      "quote": "One find revealed the remains of a baby, wrapped and buried with a necklace made of stone beads.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caral-610eef18",
+      "kind": "observation",
+      "note": "A knotted textile piece labelled a quipu was among the artifacts found at Caral.",
+      "old": -1,
+      "part": "Knotted textile quipu",
+      "place": "",
+      "quote": "Among the artifacts found at Caral is a knotted textile piece that the excavators have labelled a quipu .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caral-66875779",
+      "kind": "observation",
+      "note": "The technological analysis concluded that the corridor with antechamber and duct atop the Pirámide Mayor at Caral functioned as a ventilation system supplying roughly 3,000 to 18,000 liters of air per minute to the attached fogón (firing structure).",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "All approaches employed in this study demonstrated that the corridor with antechamber and duct on top of Pirámide Mayor of Caral was a sophisticated ventilation system capable of providing between 3,000 and 18,000 liters of air per minute for combustion in the attached fogón.",
+      "source": {
+        "class": "curated",
+        "credit": "Sagripanti J, Wise D, Yoon E, Kleihege C. · 2024",
+        "title": "Technology In Ancient Peru. I Advanced Aerodynamic Knowledge in an Archaic Firing Structure on Top of the Main Pyramid of Caral",
+        "url": "https://europepmc.org/article/PPR/PPR824075"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "caral-84acba79",
+      "kind": "observation",
+      "note": "A collection of musical instruments included 37 cornetts of deer and llama bone and 33 flutes of unusual construction.",
+      "old": -1,
+      "part": "Cornetts and flutes",
+      "place": "",
+      "quote": "Another significant find at the site was a collection of musical instruments, including 37 cornetts made of deer and llama bones and 33 flutes of unusual construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "caral-8ad58f44",
+      "kind": "observation",
+      "note": "Thirty-two flutes made of condor and pelican bones were found in one of the Caral temples.",
+      "old": -1,
+      "part": "Bone flutes",
+      "place": "",
+      "quote": "In one of the Caral temples, researchers found 32 flutes made of condor and pelican bones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "caral-971613a4",
+      "kind": "phase",
+      "note": "The occupation of Caral is bracketed between about 2600 and 2000 BC, a span the source states without giving the basis for either endpoint.",
+      "old": 4600,
+      "part": "Occupation span",
+      "place": "Caral",
+      "quote": "Caral was inhabited from around 2600 BC to 2000 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": 4000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caral-a03a7b87",
+      "kind": "interpretation",
+      "note": "Excavators labelled a knotted textile a quipu, taking it as evidence that this record-keeping system is older than thought.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Caral",
+      "quote": "Excavators labelled a knotted textile a quipu, which they take as evidence that this record-keeping system was older than thought.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Caral",
+        "title": "Caral (c. 2600–2000 BCE): Archaeological site in Peru",
+        "url": "https://the-epoch-institute.org/encyclopedia/caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caral-a5333a21",
+      "kind": "observation",
+      "note": "In 1975 the Peruvian architect Carlos Williams made a detailed record of most archaeological sites in the Supe valley, including Caral.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Caral",
+      "quote": "In 1975, the Peruvian architect Carlos Williams made a detailed record of most of the archaeological sites of the valley of Supe, among which he recorded Caral.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "caral-a921ecc7",
+      "kind": "phase",
+      "note": "Reed and woven carrying bags found on site yielded a carbon date of 2627 BC, though the excavators caution that older deposits remain undated.",
+      "old": 4627,
+      "part": "Reed and woven carrying bags",
+      "place": "Caral",
+      "quote": "The date of 2627 BC for Caral is based on the carbon dating of reed and woven carrying bags that were found on site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": 4627
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "caral-ab3c0a45",
+      "kind": "phase",
+      "note": "A skeleton with skull fractures and finger mutilations is presented as the earliest known evidence of human sacrifice in the Andes, around 3000 BC.",
+      "old": 5000,
+      "part": "Skeleton with skull fractures",
+      "place": "Caral",
+      "quote": "One such skeleton represents the earliest known evidence of human sacrifice in the Andean region, dating to around 3000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "caral-b867e66a",
+      "kind": "observation",
+      "note": "The Upper Half contains six monumental complexes, each with a pyramid, open plaza and residential buildings.",
+      "old": -1,
+      "part": "Upper Half complexes",
+      "place": "Upper Half",
+      "quote": "In the Upper Half there are six monumental complexes, each of which includes a pyramid, open plaza, and assemblage of residential buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "caral-be5fec8a",
+      "kind": "phase",
+      "note": "The Caral culture as a whole is placed between 3000 and 1800 BC, a range broader than the inhabited span given for the city itself.",
+      "old": 5000,
+      "part": "Caral culture",
+      "place": "Caral",
+      "quote": "The Caral culture developed between 3000 and 1800 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": 3800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "caral-bfd5ee62",
+      "kind": "phase",
+      "note": "A date of 2627 BC rests on carbon dating of reed and woven carrying bags found on site and used to carry temple stones.",
+      "old": 4627,
+      "part": "Reed and woven carrying bags",
+      "place": "",
+      "quote": "The date of 2627 BC for Caral is based on the carbon dating of reed and woven carrying bags that were found on site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": 4627
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caral-cdac5c0a",
+      "kind": "phase",
+      "note": "Max Uhle discovered Caral in 1905 but did not recognize the hills as pyramids and gave them little importance.",
+      "old": 95,
+      "part": "Discovery by Max Uhle",
+      "place": "",
+      "quote": "Max Uhle discovered Caral in 1905 while conducting a survey of ancient Peruvian cities and cemeteries. He did not, however, recognize the hills at the site as being pyramids and attributed to them little importance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": 95
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "caral-ce1fcd4e",
+      "kind": "observation",
+      "note": "Residential structures around each Upper Half pyramid yielded food remnants exclusive to elite lifestyles, such as sea lion bones.",
+      "old": -1,
+      "part": "Elite residences",
+      "place": "Upper Half",
+      "quote": "The associated residential structures around each of these pyramids contain evidence of elite living, including food remnants that would have been exclusive to elite lifestyles, such as sea lion bones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "caral-d467c824",
+      "kind": "observation",
+      "note": "The main temple complex is recorded as a 150 m by 110 m by 28 m structure whose construction date is unknown.",
+      "old": -1,
+      "part": "Main temple complex",
+      "place": "Main temple complex",
+      "quote": "The main temple complex ( Spanish : Templo Mayor ) is 150 meters (490 ft) long, 110 meters (360 ft) wide and 28 meters (92 ft) high. The date of its construction is unknown.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "caral-e6195b34",
+      "kind": "phase",
+      "note": "Flutes of unusual construction were radiocarbon dated to 2170±90 BC.",
+      "old": 4170,
+      "part": "Flutes",
+      "place": "",
+      "quote": "The flutes were radiocarbon dated to 2170±90 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": 4170
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "caral-ecbe6d8e",
+      "kind": "observation",
+      "note": "Lower Half residences are smaller, with single rooms used for more than one purpose, and diets mostly of agricultural plants and some fish.",
+      "old": -1,
+      "part": "Lower Half residences",
+      "place": "Lower Half",
+      "quote": "Instead of the large structures, exclusively elite residential complexes of the Upper Half, these residences are smaller and single rooms are used for more than one purpose.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "caral-f7968b8c",
+      "kind": "observation",
+      "note": "A large shape etched on the ground among circular stone lines west of the main site forms a human face with long hair and a gaping mouth.",
+      "old": -1,
+      "part": "Geoglyph",
+      "place": "",
+      "quote": "This geoglyph is located on the desert floor just west of the main site at Caral. The lines form the shape of a human face with long, streaming hair and a gaping mouth.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caral-fa195903",
+      "kind": "observation",
+      "note": "The passage attributes the Pirámide Mayor complex to an Archaic Period society flourishing ca. 2,700–2,000 cal B.C. on the north-central coast of present-day Peru, and states the fogón analysis supports practical decisions by the builders.",
+      "old": -1,
+      "part": "",
+      "place": "",
+      "quote": "This Archaic Period society flourished between ca 2,700 and 2,000 cal B.C. and was located near the Pacific Ocean on the north-central coast of present-day Peru.",
+      "source": {
+        "class": "curated",
+        "credit": "Sagripanti J, Wise D, Yoon E, Kleihege C. · 2024",
+        "title": "Technology In Ancient Peru. I Advanced Aerodynamic Knowledge in an Archaic Firing Structure on Top of the Main Pyramid of Caral",
+        "url": "https://europepmc.org/article/PPR/PPR824075"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "caral-fc7df0b3",
+      "kind": "interpretation",
+      "note": "The site may date earlier, since samples from the oldest parts of the excavation have yet to be dated.",
+      "old": -1,
+      "part": "Oldest excavation samples",
+      "place": "",
+      "quote": "The site may date even earlier, however, as samples from the oldest parts of the excavation have yet to be dated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Caral",
+        "url": "https://en.wikipedia.org/wiki/Caral"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Jon Gudorf Photography",
+      "credit": "Jon Gudorf Photography · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Main temple complex · Mayor Pyramid and circular enclosure at Caral",
+      "license": "CC BY-SA 2.0",
+      "place": "Main temple complex",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Mayor_Pyramid_and_circular_enclosure._Caral%2C_Peru.jpg/500px-Mayor_Pyramid_and_circular_enclosure._Caral%2C_Peru.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mayor_Pyramid_and_circular_enclosure._Caral%2C_Peru.jpg"
+    },
+    {
+      "author": "Håkan Svensson Xauxa",
+      "credit": "Håkan Svensson Xauxa · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "View of the Caral site",
+      "license": "CC BY-SA 3.0",
+      "place": "",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/PeruCaral01.jpg/500px-PeruCaral01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:PeruCaral01.jpg"
+    },
+    {
+      "author": "KyleThayer",
+      "credit": "KyleThayer · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Caral site structures",
+      "license": "CC BY-SA 3.0",
+      "place": "",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Caral_1.JPG/500px-Caral_1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Caral_1.JPG"
+    },
+    {
+      "author": "KyleThayer",
+      "credit": "KyleThayer · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Panorama of the Caral site",
+      "license": "CC BY-SA 3.0",
+      "place": "",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Caral_9.jpg/500px-Caral_9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Caral_9.jpg"
+    },
+    {
+      "author": "Mfdutra",
+      "credit": "Mfdutra · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "360 degree panorama of Caral",
+      "license": "CC BY-SA 3.0",
+      "place": "",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Caral-panorama1.jpg/500px-Caral-panorama1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Caral-panorama1.jpg"
+    }
+  ],
+  "site": "Caral"
+}

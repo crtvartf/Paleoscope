@@ -1,0 +1,928 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "gunung-padang-03d5dd2f",
+      "kind": "interpretation",
+      "note": "The site is described as a cone-shaped hill area with megalithic stone relics and terraced punden structures.",
+      "old": -1,
+      "part": "punden terraces",
+      "place": "Gunung Padang",
+      "quote": "Gunung Padang Site in Cianjur is a cone-shaped hill area filled with relics of the Megalithic era in the form of stone objects",
+      "source": {
+        "class": "curated",
+        "credit": "Winny Gunarti Widya Wardani, Wulandari Wulandari, Syahid Syahid · 2019",
+        "title": "Strategi Visual Punden Berundak Situs Gunung Padang dalam Genre Fotografi Landscape sebagai Pesan Budaya",
+        "url": "https://doi.org/10.25077/jantro.v21.n2.p185-193.2019"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-0686dc9d",
+      "kind": "observation",
+      "note": "Terraces described as artificial platforms made by lowering highs and filling depressions to a flat surface.",
+      "old": -1,
+      "part": "platform construction",
+      "place": "Gunung Padang",
+      "quote": "They are artificial platforms created by lowering elevated areas and filling in depressions until a flat surface was achieved.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "gunung-padang-07cd9f74",
+      "kind": "observation",
+      "note": "Charcoal from excavations on terraces 1 to 4 supplied 14C dates.",
+      "old": -1,
+      "part": "charcoal samples",
+      "place": "Gunung Padang",
+      "quote": "carbon dating (14C) from the discovery of charcoal excavation results on terrace 1 to terrace 4",
+      "source": {
+        "class": "curated",
+        "credit": "Lutfi Yondri · 2024",
+        "title": "BAB 11 Punden Berundak Gunung Padang: Konstruksi Batuan Tertua untuk Kebutuhan Ritual di Tatar Sunda",
+        "url": "https://doi.org/10.55981/brin.710.c1081"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "gunung-padang-08a65235",
+      "kind": "observation",
+      "note": "Andesite porphyry at the summit shows columnar jointing forming trigonal to hexagonal columns 1–3 m long.",
+      "old": -1,
+      "part": "columnar jointing",
+      "place": "Gunung Padang",
+      "quote": "andesite porphyry exhibiting well-developed columnar jointing , which forms trigonal to hexagonal stone columns that vary in shape and symmetry and in length from 1–3 metres",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gunung-padang-09ccfa38",
+      "kind": "interpretation",
+      "note": "The site is characterized as a later Holocene ceremonial complex rather than an anomalously early occupation.",
+      "old": -1,
+      "part": "later Holocene ceremonial complex",
+      "place": "Gunung Padang",
+      "quote": "emphasizing the site’s significance as a later Holocene ceremonial complex",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "gunung-padang-138fe61b",
+      "kind": "observation",
+      "note": "Pottery fragments from the site dated by the Bandung bureau of archaeology to 45 BCE–22 CE.",
+      "old": -1,
+      "part": "pottery fragments",
+      "place": "Gunung Padang",
+      "quote": "Pottery fragments found at the site were dated by the bureau of archaeology in the range 45 BCE–22 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-19f9aebb",
+      "kind": "observation",
+      "note": "Clay crusts on columns, mistaken for manmade mortar, are natural weathering rinds.",
+      "old": -1,
+      "part": "clay crusts",
+      "place": "Gunung Padang",
+      "quote": "These clay crusts, which have been mistaken for manmade mortar , are natural weathering rinds formed as a result of weathering penetrating inward from the columnar jointing.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-2d169ee8",
+      "kind": "observation",
+      "note": "The circular basin in which Gunung Padang lies is inferred to be the caldera of an extinct, deeply eroded composite volcano, the Karyamukti paleovolcano.",
+      "old": -1,
+      "part": "host rock and sediment, reports and local archives",
+      "place": "Geology",
+      "quote": "Based on local field studies, regional geology, and local geomorphology , the circular basin within which Gunung Padang lies is inferred to be the caldera of an extinct, deeply eroded composite volcano , called the Karyamukti composite paleovolcano , which lies at the intersection of the Cimandiri",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gunung-padang-310b8a9a",
+      "kind": "interpretation",
+      "note": "The authors caution that natural rock formations in such regions can mimic cultural features and require stratigraphic and geophysical verification.",
+      "old": -1,
+      "part": "verification caution",
+      "place": "Gunung Padang",
+      "quote": "The results urge caution in interpreting megalithic sites without robust stratigraphic and geophysical verification, particularly in regions prone to natural rock formations that may mimic cultural features",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gunung-padang-33441284",
+      "kind": "interpretation",
+      "note": "Taphonomic bias is identified as a specific difficulty for separating cultural deposits in the site's volcanic sediments.",
+      "old": -1,
+      "part": "taphonomic biases",
+      "place": "Gunung Padang",
+      "quote": "Taphonomic biases in earlier studies are addressed through detailed sedimentological assessment, highlighting the challenges of distinguishing cultural deposits in dynamic volcanic environments",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gunung-padang-3761f01b",
+      "kind": "interpretation",
+      "note": "The paper frames its central disagreement as a challenge to an early Pleistocene-age pyramid model at about 20,000 BP.",
+      "old": -1,
+      "part": "early Pleistocene-age pyramid claim",
+      "place": "Gunung Padang",
+      "quote": "Challenging previous interpretations that propose an early Pleistocene-age pyramid (∼20,000 BP)",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gunung-padang-40276529",
+      "kind": "interpretation",
+      "note": "The authors place the anthropogenic occupation of the site within a multi-phase Holocene span of roughly 5,000 to 2,500 BP.",
+      "old": -1,
+      "part": "multi-phase Holocene occupation",
+      "place": "Gunung Padang",
+      "quote": "supporting a multi-phase Holocene occupation (∼5,000–2,500 BP)",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "gunung-padang-435f84da",
+      "kind": "interpretation",
+      "note": "The terraced structure is characterized as a Megalithic Age heritage building requiring care and preservation.",
+      "old": -1,
+      "part": "Megalithic Age heritage building",
+      "place": "Gunung Padang",
+      "quote": "This Megalithic Age heritage building is a form of cultural reality that must be cared for and preserved",
+      "source": {
+        "class": "curated",
+        "credit": "Winny Gunarti Widya Wardani, Wulandari Wulandari, Syahid Syahid · 2020",
+        "title": "Designing Human Interest Photography: The Role of Gunung Padang Site Keeper As Cultural Heritage Guard",
+        "url": "https://theartsjournal.org/index.php/site/article/view/1988"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "gunung-padang-45f3227c",
+      "kind": "interpretation",
+      "note": "The terraced stone arrangements are assigned to prehistoric times in the study's framing.",
+      "old": -1,
+      "part": "prehistoric attribution",
+      "place": "Gunung Padang",
+      "quote": "Patterned stones arranged on five terraces have been discovered at the site, dating back to prehistoric times",
+      "source": {
+        "class": "curated",
+        "credit": "Winny Gunarti Widya Wardani, Wulandari Wulandari, Rezha Destiadi, Syahid Syahid · 2019",
+        "title": "REPRESENTASI INTERAKSI MANUSIA DALAM GENRE FOTOGRAFI “STORY” SITUS MEGALITIKUM GUNUNG PADANG",
+        "url": "https://doi.org/10.24912/jmishumsen.v3i1.3451"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "gunung-padang-467352c1",
+      "kind": "interpretation",
+      "note": "The terraces are attributed in this study to ancestral-spirit worship and treated as a cultural hallmark of the site.",
+      "old": -1,
+      "part": "punden terraces",
+      "place": "Gunung Padang",
+      "quote": "Punden terraces – a place for the worship of ancestral spirits – has become a hallmark and an important cultural heritage",
+      "source": {
+        "class": "curated",
+        "credit": "Winny Gunarti Widya Wardani, Wulandari Wulandari, Syahid Syahid · 2019",
+        "title": "Strategi Visual Punden Berundak Situs Gunung Padang dalam Genre Fotografi Landscape sebagai Pesan Budaya",
+        "url": "https://doi.org/10.25077/jantro.v21.n2.p185-193.2019"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-4d6428eb",
+      "kind": "interpretation",
+      "note": "The reassessment urges caution in interpreting megalithic sites without stratigraphic and geophysical verification, especially where natural rock formations can mimic cultural features.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Gunung Padang",
+      "quote": "The results urge caution in interpreting megalithic sites without robust stratigraphic and geophysical verification, particularly in regions prone to natural rock formations that may mimic cultural features.",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-5206c55c",
+      "kind": "observation",
+      "note": "Summit partially collapsed in the Late Pleistocene before the site was created; landslide deposits underlie western, upper eastern and northern slopes.",
+      "old": -1,
+      "part": "collapse deposits",
+      "place": "Gunung Padang",
+      "quote": "the summit of Gunung Padang partially collapsed during the Late Pleistocene , prior to the creation of the Gunung Padang Site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-56c856bd",
+      "kind": "observation",
+      "note": "The site covers an extinct volcanic hill 885 m above sea level in five terraces bordered by stone retaining walls, reached by 370 andesite steps rising about 95 m.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Gunung Padang",
+      "quote": "Located at 885 metres (2,904 ft) above sea level, the site covers a hill—an extinct volcano —in a series of five terraces bordered by retaining walls of stone that are accessed by 370 successive andesite steps rising about 95 metres (312 ft) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-5a8828c2",
+      "kind": "observation",
+      "note": "Gunung Padang is made of hydrothermally altered volcanic rock: lava flows alternating with volcanic breccia, intruded by andesite.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Gunung Padang",
+      "quote": "Gunung Padang, on which the terraces of the Gunung Padang Site lie, is made up of hydrothermally altered volcanic rocks consisting of lava flows alternating with volcanic breccia that are intruded by andesite intrusive rocks .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-618f96c6",
+      "kind": "observation",
+      "note": "Declared a National Site Area of 29 hectares in June 2014.",
+      "old": -1,
+      "part": "heritage designation",
+      "place": "Gunung Padang",
+      "quote": "At the end of June 2014, the ministry declared Gunung Padang a National Site Area, covering a total of 29 hectares (72 acres)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "gunung-padang-67d0072c",
+      "kind": "observation",
+      "note": "The site is reported to hold many patterned stone scatters arranged across five stepped terraces.",
+      "old": -1,
+      "part": "five terraces",
+      "place": "Gunung Padang",
+      "quote": "Situs yang berasal dari zaman prasejarah ini memiliki banyak serakan batu berpola dan tersusun dalam lima teras berundak",
+      "source": {
+        "class": "curated",
+        "credit": "Winny Gunarti Widya Wardani, Wulandari Wulandari, Rezha Destiadi, Syahid Syahid · 2019",
+        "title": "REPRESENTASI INTERAKSI MANUSIA DALAM GENRE FOTOGRAFI “STORY” SITUS MEGALITIKUM GUNUNG PADANG",
+        "url": "https://doi.org/10.24912/jmishumsen.v3i1.3451"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-6a5a93a6",
+      "kind": "phase",
+      "note": "Yondri's estimate for construction, 2nd–5th centuries CE.",
+      "old": 1801,
+      "part": "construction estimate (Yondri)",
+      "place": "Gunung Padang",
+      "quote": "may have been built sometime between the 2nd and 5th centuries CE",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": 1500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-72d0d1f0",
+      "kind": "phase",
+      "note": "Simanjuntak's later estimate, 6th–8th centuries CE.",
+      "old": 1400,
+      "part": "construction estimate (Simanjuntak)",
+      "place": "Gunung Padang",
+      "quote": "has suggested a later date in historical times, between the 6th and 8th centuries CE",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": 1200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-75855ecc",
+      "kind": "observation",
+      "note": "Retraction grounds: radiocarbon dated soil not associated with artifacts or features reliably interpretable as anthropogenic.",
+      "old": -1,
+      "part": "retraction",
+      "place": "Gunung Padang",
+      "quote": "the radiocarbon dating was applied to soil samples that were not associated with any artifacts or features that could be reliably interpreted as anthropogenic",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "gunung-padang-75cda55a",
+      "kind": "interpretation",
+      "note": "The authors argue that such structures show precision in alignment and spatial organization despite lacking written construction records.",
+      "old": -1,
+      "part": "alignment and spatial organization",
+      "place": "Gunung Padang",
+      "quote": "Notably, many lack written construction records, yet show remarkable precision in alignment and spatial organization",
+      "source": {
+        "class": "curated",
+        "credit": "Sam Osmanagich · 2025",
+        "title": "Megalithic Pyramid Engineering: A Comparative Study of Scale, Material Use, and Structural Complexity across Ancient Civilizations",
+        "url": "https://doi.org/10.33140/acem.02.02.02"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-7edad08e",
+      "kind": "observation",
+      "note": "Central stairway has 370 steps, 45-degree inclination and 110 m length.",
+      "old": -1,
+      "part": "central stairway",
+      "place": "Gunung Padang",
+      "quote": "a central stairway with 370 steps, an inclination of 45 degrees, and a length of 110 m (360 ft)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-8444d9f2",
+      "kind": "observation",
+      "note": "A stone staircase made of columnar-jointed rock connects the well to the five terraces.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "To reach the five terraces from the well connected by a stone staircase which is also made of the columnar joint.",
+      "source": {
+        "class": "curated",
+        "credit": "Lutfi Yondri, Zusneli Zubir, Nurul Fithriyah Awaliatul Laili, Ani Rostiyati et al. · 2024",
+        "title": "Gunung Padang Stone Terraces as a Modification of the Highland Resource for Ancestor Worship Activity",
+        "url": "https://doi.org/10.2991/978-2-38476-224-8_7"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-849e6634",
+      "kind": "observation",
+      "note": "Photographic study identifies five stone structures as gates or entrances, streets and stairs, walls, spaces, and wells.",
+      "old": -1,
+      "part": "five stone structures",
+      "place": "Gunung Padang",
+      "quote": "five stone structures as gates or entrances, streets and stairs, walls, spaces, and wells as a source of life",
+      "source": {
+        "class": "curated",
+        "credit": "Winny Gunarti Widya Wardani, Wulandari Wulandari, Syahid Syahid · 2019",
+        "title": "VISUAL ANTHROPOLOGICAL STUDY OF PHOTOGRAPHIC WORKS OF GUNUNG PADANG SITE AS A TOURIST ATTRACTION IN KARYAMUKTI VILLAGE, CIANJUR, WEST JAVA",
+        "url": "https://doi.org/10.31940/ijaste.v3i2.1459"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "gunung-padang-8745bed0",
+      "kind": "observation",
+      "note": "Terraces are one rectangular and four trapezoidal, diminishing in size upward, aligned on a NW–SE axis.",
+      "old": -1,
+      "part": "terrace plan",
+      "place": "Gunung Padang",
+      "quote": "one rectangular and four trapezoidal—that occur, in succession, at progressively higher elevations. These terraces also diminish in size as elevation increases",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "gunung-padang-889683da",
+      "kind": "interpretation",
+      "note": "The punden terraces are presented as archaeological evidence for prehistoric human presence at the site.",
+      "old": -1,
+      "part": "punden terraces",
+      "place": "Gunung Padang",
+      "quote": "Punden terraces on the Gunung Padang Site, Cianjur, West Java is archaeological evidence about the existence of prehistoric humans",
+      "source": {
+        "class": "curated",
+        "credit": "Winny Gunarti Widya Wardani, Wulandari Wulandari, Syahid Syahid · 2020",
+        "title": "Designing Human Interest Photography: The Role of Gunung Padang Site Keeper As Cultural Heritage Guard",
+        "url": "https://theartsjournal.org/index.php/site/article/view/1988"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gunung-padang-8b40b25f",
+      "kind": "interpretation",
+      "note": "The study's method combines micromorphology, radiocarbon dating and geophysics to test natural against anthropogenic formation.",
+      "old": -1,
+      "part": "interdisciplinary method",
+      "place": "Gunung Padang",
+      "quote": "integrating micromorphology, radiocarbon dating, and geophysical surveys to systematically differentiate natural geological formations from anthropogenic modifications",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-91aca8cf",
+      "kind": "observation",
+      "note": "Gunung Padang is part of an ancient volcano about 1-2 million years old.",
+      "old": 2000000,
+      "part": "host rock and sediment",
+      "place": "Gunung Padang",
+      "quote": "Geologically, Gunung Padang is a part of the archaic volcano around 1–2 million years ago.",
+      "source": {
+        "class": "curated",
+        "credit": "Lutfi Yondri, Zusneli Zubir, Nurul Fithriyah Awaliatul Laili, Ani Rostiyati et al. · 2024",
+        "title": "Gunung Padang Stone Terraces as a Modification of the Highland Resource for Ancestor Worship Activity",
+        "url": "https://doi.org/10.2991/978-2-38476-224-8_7"
+      },
+      "young": 1000000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-93b77e18",
+      "kind": "observation",
+      "note": "Columns were used as ready-made blocks in constructing the megaliths.",
+      "old": -1,
+      "part": "building stone",
+      "place": "Gunung Padang",
+      "quote": "These stone columns have been used as ready-made blocks in the construction of the megaliths at the Gunung Padang Site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gunung-padang-9b85848b",
+      "kind": "interpretation",
+      "note": "The reassessment treats the site's deposits as stratified layers whose cultural component is localized rather than a deep artificial pyramid.",
+      "old": -1,
+      "part": "stratigraphic and micromorphological analysis",
+      "place": "Gunung Padang",
+      "quote": "Stratigraphic and micromorphological analyses reveal localized anthropogenic interventions within a predominantly geogenic context",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "gunung-padang-9eacb587",
+      "kind": "interpretation",
+      "note": "Columnar basalt at the site is read by this study as largely volcanic in origin rather than built architecture.",
+      "old": -1,
+      "part": "columnar basalt arrangements",
+      "place": "Gunung Padang",
+      "quote": "the site’s structural elements, including columnar basalt arrangements previously interpreted as architectural features, are primarily the product of volcanic processes rather than human construction",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-af4d7f55",
+      "kind": "observation",
+      "note": "Natawidjaja et al. 2023 claimed a pyramid up to 27,000 years old; Wiley retracted the paper in March 2024.",
+      "old": -1,
+      "part": "retracted pyramid claim",
+      "place": "Gunung Padang",
+      "quote": "claimed that Gunung Padang is the oldest pyramid in the world, dating as far back as 27,000 years ago",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "gunung-padang-b82452c1",
+      "kind": "observation",
+      "note": "Site described as a hill with five terraces bordered by stone retaining walls, reached by 370 andesite steps rising about 95 m.",
+      "old": -1,
+      "part": "five terraces",
+      "place": "Gunung Padang",
+      "quote": "in a series of five terraces bordered by retaining walls of stone that are accessed by 370 successive andesite steps rising about 95 metres (312 ft)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "gunung-padang-bf095aaa",
+      "kind": "interpretation",
+      "note": "The comparative study uses construction volume, geometry, orientation and material manipulation as proxies for engineering capacity.",
+      "old": -1,
+      "part": "engineering proxies",
+      "place": "Gunung Padang",
+      "quote": "It evaluates scale, volume, base dimensions, construction materials, alignment, and logistical challenges as proxies for civil and structural engineering capacity in antiquity",
+      "source": {
+        "class": "curated",
+        "credit": "Sam Osmanagich · 2025",
+        "title": "Megalithic Pyramid Engineering: A Comparative Study of Scale, Material Use, and Structural Complexity across Ancient Civilizations",
+        "url": "https://doi.org/10.33140/acem.02.02.02"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-bf3863e5",
+      "kind": "interpretation",
+      "note": "Author's attribution of worship use to about 2000 BCE, based on orientation and philosophy.",
+      "old": -1,
+      "part": "occupation (attributed)",
+      "place": "Gunung Padang",
+      "quote": "has a function as a place of worship for the people who settled there about 2000BC",
+      "source": {
+        "class": "curated",
+        "credit": "Nadia Absharina Idris, Adinda Putri Maharani, Miftah Tri Nur Fauzi, I Putu Wijaya THomas Brunner · 2013",
+        "title": "Correlation between Gunung Padang and Sundanese Traditional Roof",
+        "url": "https://ejurnal.itenas.ac.id/index.php/rekakarsa/article/view/292"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-c8d5bd2a",
+      "kind": "observation",
+      "note": "Site largely forgotten after 1914 until farmers rediscovered it in 1979.",
+      "old": -1,
+      "part": "rediscovery",
+      "place": "Gunung Padang",
+      "quote": "After 1914, the site was largely forgotten until 1979, when a group of local farmers rediscovered Gunung Padang.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "gunung-padang-e2dbb2ad",
+      "kind": "observation",
+      "note": "Retaining walls built of volcanic polygonal columns stacked horizontally and set vertically as posts.",
+      "old": -1,
+      "part": "retaining walls",
+      "place": "Gunung Padang",
+      "quote": "The perimeters of the terraces feature retaining walls constructed from volcanic polygonal columns, stacked horizontally and erected vertically as posts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-ef60ec98",
+      "kind": "observation",
+      "note": "A well below the terraces served for purification, linked to the terraces by a stone staircase of columnar joint.",
+      "old": -1,
+      "part": "well",
+      "place": "Gunung Padang",
+      "quote": "starting with the well as a place to purify themselves, then at the top of the hill, there are five terraces",
+      "source": {
+        "class": "curated",
+        "credit": "Lutfi Yondri, Zusneli Zubir, Nurul Fithriyah Awaliatul Laili, Ani Rostiyati et al. · 2024",
+        "title": "Gunung Padang Stone Terraces as a Modification of the Highland Resource for Ancestor Worship Activity",
+        "url": "https://doi.org/10.2991/978-2-38476-224-8_7"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "gunung-padang-f3105b87",
+      "kind": "interpretation",
+      "note": "Gunung Padang is included among ten monumental pyramidal structures compared for scale, volume, materials and alignment.",
+      "old": -1,
+      "part": "comparative pyramid sample",
+      "place": "Gunung Padang",
+      "quote": "The pyramids examined include the Great Pyramid of Giza (Egypt), Bosnian Pyramid of the Sun (Bosnia-Herzegovina), La Danta (Guatemala), Pyramid of the Sun at Teotihuacan (Mexico), Great Pyramid of Cholula (Mexico), Gunung Padang (Indonesia)",
+      "source": {
+        "class": "curated",
+        "credit": "Sam Osmanagich · 2025",
+        "title": "Megalithic Pyramid Engineering: A Comparative Study of Scale, Material Use, and Structural Complexity across Ancient Civilizations",
+        "url": "https://doi.org/10.33140/acem.02.02.02"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "gunung-padang-f5ab4d8e",
+      "kind": "observation",
+      "note": "The site is located in Karyamukti Village, Cianjur Regency, according to the study.",
+      "old": -1,
+      "part": "site location",
+      "place": "Gunung Padang",
+      "quote": "Situs Megalitikum Gunung Padang terletak di Desa Karyamukti, Kabupaten Cianjur",
+      "source": {
+        "class": "curated",
+        "credit": "Winny Gunarti Widya Wardani, Wulandari Wulandari, Rezha Destiadi, Syahid Syahid · 2019",
+        "title": "REPRESENTASI INTERAKSI MANUSIA DALAM GENRE FOTOGRAFI “STORY” SITUS MEGALITIKUM GUNUNG PADANG",
+        "url": "https://doi.org/10.24912/jmishumsen.v3i1.3451"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-f8aec1dd",
+      "kind": "interpretation",
+      "note": "A 2025 geoarchaeological reassessment concludes that the site's columnar basalt arrangements, previously read as architecture, are mainly the product of volcanic processes rather than human construction.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Gunung Padang",
+      "quote": "The results demonstrate that the site’s structural elements, including columnar basalt arrangements previously interpreted as architectural features, are primarily the product of volcanic processes rather than human construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-f9972606",
+      "kind": "observation",
+      "note": "Site recorded by Verbeek from De Corte's 1890 visit and published in 1891.",
+      "old": -1,
+      "part": "first record",
+      "place": "Gunung Padang",
+      "quote": "based on a visit and report by M. De Corte in 1890",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gunung Padang",
+        "url": "https://en.wikipedia.org/wiki/Gunung_Padang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gunung-padang-ff5f1e06",
+      "kind": "interpretation",
+      "note": "Some earlier interpretations propose an early Pleistocene pyramid of about 20,000 BP; a 2025 study combining micromorphology, radiocarbon dating and geophysical surveys challenges this.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Gunung Padang",
+      "quote": "Challenging previous interpretations that propose an early Pleistocene-age pyramid (∼20,000 BP), the research employs a comprehensive interdisciplinary approach integrating micromorphology, radiocarbon dating, and geophysical surveys to systematically differentiate natural geological formations from",
+      "source": {
+        "class": "curated",
+        "credit": "Sameer Meralli · 2025",
+        "title": "Challenging Depositional Integrity and Taphonomic Bias: A Geoarchaeological Empirical Reassessment of Anthropogenic Occupation vs Geological Formation Chronologies at Gunung Padang",
+        "url": "https://doi.org/10.31235/osf.io/9wx3k_v1"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "RaiyaniM",
+      "credit": "RaiyaniM · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Gunung Padang · Megalithic terraces of Gunung Padang, Cianjur",
+      "license": "CC BY-SA 4.0",
+      "place": "Gunung Padang",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Situs_Megalitikum_Gunung_Padang_Cianjur.jpg/500px-Situs_Megalitikum_Gunung_Padang_Cianjur.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Situs_Megalitikum_Gunung_Padang_Cianjur.jpg"
+    },
+    {
+      "author": "Mohammad Fadli",
+      "credit": "Mohammad Fadli · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Gunung Padang · Stone terraces at Gunung Padang site",
+      "license": "CC BY-SA 3.0",
+      "place": "Gunung Padang",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Gunung_Padang_Site.jpg/500px-Gunung_Padang_Site.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gunung_Padang_Site.jpg"
+    }
+  ],
+  "record": {
+    "country": "Indonesia",
+    "lat": -6.99389,
+    "lon": 107.05639,
+    "summary": "Site described as a hill with five terraces bordered by stone retaining walls, reached by 370 andesite steps rising about 95 m. Terraces are one rectangular and four trapezoidal, diminishing in size upward, aligned on a NW–SE axis.",
+    "wikipedia": "Gunung_Padang"
+  },
+  "site": "Gunung Padang"
+}

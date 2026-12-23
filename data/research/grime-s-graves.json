@@ -1,0 +1,315 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-054d7ff9",
+      "kind": "observation",
+      "note": "The landscape around Grime's Graves has a characteristic pockmarked appearance caused by the infilled shafts.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "The landscape around Grime's Graves has a characteristic pockmarked appearance caused by the infilled shafts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Grime's Graves",
+        "url": "https://en.wikipedia.org/wiki/Grime%27s_Graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "grime-s-graves-16e215d7",
+      "kind": "observation",
+      "note": "Extrapolation across the site suggests that Grime's Graves may have produced around 16–18,000 tonnes of flint across the 433 shafts recorded to date.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "Extrapolation across the site suggests that Grime's Graves may have produced around 16–18,000 tonnes of flint across the 433 shafts recorded to date.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Grime's Graves",
+        "url": "https://en.wikipedia.org/wiki/Grime%27s_Graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-17f7262b",
+      "kind": "observation",
+      "note": "Miners sank substantial shafts through the chalk until they reached particular layers of flint, then dug galleries along those levels.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "They had sunk substantial shafts through it until they encountered particular layers of flint, and then excavated galleries along those levels.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Grime's Graves",
+        "title": "Exploring Grime’s Graves: Britain's Ancient Flint Mine",
+        "url": "https://depositsmag.com/2026/09/14/geology-museums-of-britain-grimes-graves-mining-the-stone-beneath-the-chalk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-48c2c8cf",
+      "kind": "observation",
+      "note": "Visitors can descend a 9 m (30 ft) ladder to explore one of the shafts.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "It is open to the public and it is possible to descend a 9 m (30 ft) ladder and explore one of the shafts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Grime's Graves",
+        "url": "https://en.wikipedia.org/wiki/Grime%27s_Graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-649bcb9d",
+      "kind": "observation",
+      "note": "It has been calculated that more than 2,000 tonnes of chalk had to be removed from the larger shafts, taking 20 men around five months, before stone of sufficient quality was reached.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "It has been calculated that more than 2,000 tonnes of chalk had to be removed from the larger shafts, taking 20 men around five months, before stone of sufficient quality was reached.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Grime's Graves",
+        "url": "https://en.wikipedia.org/wiki/Grime%27s_Graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-6d94eeef",
+      "kind": "phase",
+      "note": "The deepest, most complex galleried shafts were probably worked from the third quarter of the 27th century cal BC and are among the earliest on the site.",
+      "old": 4650,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "The deepest, most complex galleried shafts were worked probably from the third quarter of the 27th century calbcand are amongst the earliest on the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Frances Healy, Peter Marshall, Alex Bayliss, Gordon Cook et al. · 2018",
+        "title": "When and Why? The Chronology and Context of Flint Mining at Grime’s Graves, Norfolk, England",
+        "url": "https://doi.org/10.1017/ppr.2018.14"
+      },
+      "young": 4625
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "grime-s-graves-6df0bc95",
+      "kind": "observation",
+      "note": "The site's name means literally \"the masked one's quarries\" (or Grim's Graben); the pagan Anglo-Saxons seem to have had some idea of what it was.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "Although the pagan Anglo-Saxons seem to have had some idea of what the site was, as the name of the site means literally \"the masked one's quarries\" (or Grim's Graben), it was not until Canon William Greenwell excavated one of the shafts in 1868–1870 that their purpose was discovered in modern",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Grime's Graves",
+        "url": "https://en.wikipedia.org/wiki/Grime%27s_Graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-90c6a88f",
+      "kind": "observation",
+      "note": "The scheduled monument extends over an area of some 37 ha (91 acres) and consists of at least 433 shafts dug into the natural chalk to reach seams of flint.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "The scheduled monument extends over an area of some 37 ha (91 acres) and consists of at least 433 shafts dug into the natural chalk to reach seams of flint.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Grime's Graves",
+        "url": "https://en.wikipedia.org/wiki/Grime%27s_Graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-9f05ae48",
+      "kind": "observation",
+      "note": "In order to remove the chalk efficiently, the ancient miners built wooden platforms and ladders as they dug downwards and piled the spoil around the shaft opening using turf revetments to hold it in place for the season, after which the shaft and all its galleries were thoroughly and fastidiously backfilled to promote stability.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "In order to remove the chalk efficiently, the ancient miners built wooden platforms and ladders as they dug downwards and piled the spoil around the shaft opening using turf revetments to hold it in place for the season, after which the shaft and all its galleries were thoroughly and fastidiously",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Grime's Graves",
+        "url": "https://en.wikipedia.org/wiki/Grime%27s_Graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-b4ae4b0e",
+      "kind": "observation",
+      "note": "The medium-depth shafts yielded as much as 60 tons of flint nodules , which were brought to the surface and roughly worked into shape on site.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "The medium-depth shafts yielded as much as 60 tons of flint nodules , which were brought to the surface and roughly worked into shape on site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Grime's Graves",
+        "url": "https://en.wikipedia.org/wiki/Grime%27s_Graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-c58e1cfb",
+      "kind": "interpretation",
+      "note": "One unproductive shaft (pit 15) appears to have been turned into a shrine.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "One unproductive shaft (pit 15) appears to have been turned into a shrine.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Grime's Graves",
+        "url": "https://en.wikipedia.org/wiki/Grime%27s_Graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "grime-s-graves-d6f73a8f",
+      "kind": "interpretation",
+      "note": "Assuming no more than two shafts were open at any one time, around 120 red deer may have been bred and managed nearby to supply antler, skin and food for the miners.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "Assuming no more than two shafts were open at any one time, around 120 red deer may have needed to be bred and managed nearby, in order to provide a steady supply of antler as well as skin, food and other products that the miners would require.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Grime's Graves",
+        "url": "https://en.wikipedia.org/wiki/Grime%27s_Graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-e30d31ef",
+      "kind": "observation",
+      "note": "Greenwell found a large shaft that ran 12m underground before branching off in multiple directions.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Shafts",
+      "quote": "Greenwell found a large shaft that ran 12m underground before branching off in multiple directions.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Grime's Graves",
+        "title": "# Grimes Graves The fieldwork at Grime’s Graves began in 1868 under the supervision of Reverend Canon Greenwell, with a second excavation once again being carried out by Greenwell,",
+        "url": "https://archaeologyathull.wordpress.com/archaeology-of-britain/g/grimes-graves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "grime-s-graves-ee6a4064",
+      "kind": "observation",
+      "note": "Excavations in September 1920 revealed a chipping site, Floor 85, with two pieces of engraved flint crust, Le Moustier-type flint implements, bone tools and pottery on a living level over glacial sand.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Grime's Graves",
+      "quote": "Excavations at Grime's Graves, Norfolk, during September 1920, revealed a new chipping site (Floor 85), and resulted in the discovery thereon of two pieces of engraved flint crust, associated with a series of flint implements of Le Moustier type, bone tools, and pottery, upon a living level",
+      "source": {
+        "class": "curated",
+        "credit": "A. Leslie Armstrong · 1921",
+        "title": "The Discovery of Engravings upon Flint Crust at Grime's Graves, Norfolk",
+        "url": "https://doi.org/10.1017/s000358150000202x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "grime-s-graves-eef8bb0f",
+      "kind": "observation",
+      "note": "Canon William Greenwell excavated a deep shaft in 1868-70, proving Grime's Graves to be a Neolithic flint mine, the first recognised as such in Britain.",
+      "old": 132,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "But it was not until 1868–70, when notable Victorian antiquarian and archaeologist Canon William Greenwell excavated a deep shaft, that Grime’s Graves was proved to be a Neolithic flint mine – the first to be recognised as such in Britain.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Grime's Graves",
+        "title": "History of Grime's Graves | English Heritage",
+        "url": "https://www.english-heritage.org.uk/visit/places/grimes-graves-prehistoric-flint-mine/history"
+      },
+      "young": 130
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "grime-s-graves-f1774182",
+      "kind": "observation",
+      "note": "The final use of galleried shafts coincides with the first evidence of Beaker pottery and copper metallurgy in Britain.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Grime's Graves",
+      "quote": "The final use of galleried shafts coincides with the first evidence of Beaker pottery and copper metallurgy in Britain.",
+      "source": {
+        "class": "curated",
+        "credit": "Frances Healy, Peter Marshall, Alex Bayliss, Gordon Cook et al. · 2018",
+        "title": "When and Why? The Chronology and Context of Flint Mining at Grime’s Graves, Norfolk, England",
+        "url": "https://doi.org/10.1017/ppr.2018.14"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Grime's Graves"
+}

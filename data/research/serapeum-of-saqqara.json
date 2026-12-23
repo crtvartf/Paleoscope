@@ -1,0 +1,1684 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-0042683d",
+      "kind": "observation",
+      "note": "A renewed mission from 2020 cleared sand above the Lesser Vaults and stabilized bedrock for excavation.",
+      "old": -1,
+      "part": "renewed excavation",
+      "place": "Serapeum of Saqqara",
+      "quote": "In 2020 a mission began to remove the sands above the Lesser Vaults and to stabilize the bedrock, so that excavation work could be finally carried out.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-01e7d8c3",
+      "kind": "interpretation",
+      "note": "A stela records 28 working days to move one sarcophagus and lid into its chamber in year 37 of Ptolemy II, about 247 BC.",
+      "old": -1,
+      "part": "sarcophagus transport",
+      "place": "Serapeum of Saqqara",
+      "quote": "According to a stela found in the Serapeum, it took 28 working days to transport one of the sarcophagi and its lid into its burial chamber, in the 37th year of Ptolemy II , circa 247 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "serapeum-of-saqqara-01f889da",
+      "kind": "observation",
+      "note": "Cracks appeared on the tunnel walls after an earthquake.",
+      "old": -1,
+      "part": "tunnel walls",
+      "place": "",
+      "quote": "The 1992 Cairo earthquake caused cracks to appear on the tunnel walls",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-02cbfed4",
+      "kind": "interpretation",
+      "note": "From Amasis II onward the Apis sarcophagi were cut from hard stone and could reach 62 tonnes with the lid.",
+      "old": -1,
+      "part": "sarcophagi",
+      "place": "Serapeum of Saqqara",
+      "quote": "From Amasis II to the end of the Ptolemaic dynasty , the sarcophagi for the Apis bulls were made of hard stone, weighing as much as 62 tonnes (68 short tons) each, including the lid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-053f9921",
+      "kind": "interpretation",
+      "note": "Auguste Mariette rediscovered the Serapeum in 1850 and entered the catacombs in November of the following year.",
+      "old": -1,
+      "part": "rediscovery by Auguste Mariette",
+      "place": "Serapeum of Saqqara",
+      "quote": "In 1850, Mariette found the head of one sphinx sticking out of the shifting desert dunes , cleared the sand and followed the avenue to the site. In November the following year he entered the catacombs for the first time.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "serapeum-of-saqqara-0aa3376a",
+      "kind": "observation",
+      "note": "Four sarcophagi bear inscriptions, two with additional decorations.",
+      "old": -1,
+      "part": "sarcophagi",
+      "place": "Greater Vaults",
+      "quote": "Four bear inscriptions (dedications and/or spells of the pyramid texts ), two of which have additional decorations.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-0d3f2eed",
+      "kind": "interpretation",
+      "note": "The earliest burials at the Serapeum were isolated tombs, and only later were connected underground galleries dug.",
+      "old": -1,
+      "part": "isolated tombs of the earliest Apis burials",
+      "place": "Serapeum of Saqqara",
+      "quote": "For the earliest burials, isolated tombs were constructed. As the cult gained importance, underground galleries were dug that connected subsequent burial chambers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-0e86b2c2",
+      "kind": "interpretation",
+      "note": "The Apis cult is said to date back to very early times, possibly founded by pharaoh Menes around 3000 BC.",
+      "old": -1,
+      "part": "origin of the Apis cult",
+      "place": "Serapeum of Saqqara",
+      "quote": "The Apis cult dates back to very early times, possibly founded by pharaoh Menes , around 3,000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-11a4265f",
+      "kind": "observation",
+      "note": "In the bedrock beneath, a sloping passage led to a rectangular chamber which housed coffins with the remains of the bull, canopic jars and other burial items.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "In the bedrock beneath, a sloping passage led to a rectangular chamber which housed coffins with the remains of the bull, canopic jars and other burial items.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "serapeum-of-saqqara-13227fae",
+      "kind": "observation",
+      "note": "Recesses were cut into the bedrock to fit the sarcophagi.",
+      "old": -1,
+      "part": "burial chambers",
+      "place": "Greater Vaults",
+      "quote": "For further protection, the ancient Egyptians cut recesses into the bedrock, about 1 metre (3.3 ft) deep, with the exact width and length of the sarcophagi.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-157aff85",
+      "kind": "interpretation",
+      "note": "Psamtik I renovated the decayed temple and began the second underground gallery, the Greater Vaults, after an Apis died around 612 BC.",
+      "old": -1,
+      "part": "Greater Vaults",
+      "place": "Serapeum of Saqqara",
+      "quote": "When the Apis died around 612 BC, the Serapeum was in a state of decay. Pharaoh Psamtik I renovated the temple, and started a second underground gallery of burial chambers, now known as the \"Greater Vaults\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-17f8ddc4",
+      "kind": "observation",
+      "note": "The votive stelae, previously fixed to the outside of the masonry that closed each burial chamber, were now put up collectively on the walls of the entrance and the new tunnel leading to the Ptolemaic section.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The votive stelae, previously fixed to the outside of the masonry that closed each burial chamber, were now put up collectively on the walls of the entrance and the new tunnel leading to the Ptolemaic section.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-18559c58",
+      "kind": "interpretation",
+      "note": "The Serapeum was abandoned at the beginning of the Roman period shortly after 30 BC, and Apis bulls continued to be buried elsewhere in the Saqqara-Abusir region.",
+      "old": -1,
+      "part": "abandonment of the Serapeum",
+      "place": "Serapeum of Saqqara",
+      "quote": "The Serapeum was abandoned at the beginning of the Roman Period, shortly after 30 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "serapeum-of-saqqara-1c6150e5",
+      "kind": "observation",
+      "note": "A tunnel with side chambers was excavated for burials.",
+      "old": -1,
+      "part": "Lesser Vaults",
+      "place": "",
+      "quote": "ordered a tunnel with side chambers – now known as the \"Lesser Vaults\" – to be excavated, for the burial of the Apis bulls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-29f2337f",
+      "kind": "interpretation",
+      "note": "The Serapeum fell into disuse shortly after the Ptolemaic period and was buried by sand.",
+      "old": -1,
+      "part": "abandonment",
+      "place": "Serapeum of Saqqara",
+      "quote": "The Serapeum fell into disuse shortly after and was swallowed by the sands.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "serapeum-of-saqqara-2d500284",
+      "kind": "interpretation",
+      "note": "The 1992 Cairo earthquake cracked the tunnel walls and closed the Serapeum, and conservation work stabilizing roofs and walls ran from 2001 to 2012.",
+      "old": -1,
+      "part": "tunnel walls and roofs",
+      "place": "Serapeum of Saqqara",
+      "quote": "The 1992 Cairo earthquake caused cracks to appear on the tunnel walls, and the Serapeum was closed to the public. In 2001 conservation work started, stabilizing the roofs and walls, which lasted until 2012.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-2f28556f",
+      "kind": "interpretation",
+      "note": "The latest sarcophagus in the Greater Vaults was made about 500 years after the oldest, under Augustus.",
+      "old": -1,
+      "part": "sarcophagi",
+      "place": "Serapeum of Saqqara",
+      "quote": "The final was made some 500 years later, during the reign of the first Roman emperor Augustus .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-352d795e",
+      "kind": "interpretation",
+      "note": "The Ptolemaic cult buried Apis bulls from 305 to 30 BC, enlarging the main corridor beyond 200 metres and cutting a bypass service tunnel.",
+      "old": -1,
+      "part": "Ptolemaic gallery",
+      "place": "Serapeum of Saqqara",
+      "quote": "The cult continued to bury Apis bulls throughout the Ptolemaic dynasty , 305 to 30 BC. The main corridor of the Greater Vaults was enlarged and extended, ultimately totalling over 200 metres (660 ft) in length.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-355e8655",
+      "kind": "interpretation",
+      "note": "A red granite sarcophagus was dedicated by Amasis II around 550 BC, its exterior panelled and inscribed with a pyramid text spell coloured green.",
+      "old": -1,
+      "part": "Amasis II sarcophagus",
+      "place": "Serapeum of Saqqara",
+      "quote": "A red granite sarcophagus was dedicated by Amasis II ( c. 550 BC ). It is very well crafted, with the exterior of the body being embellished with panelling and a spell of the pyramid texts running round close to the upper edge. The symbols were coloured green, except the white-black Apis sign.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serapeum-of-saqqara-3716554f",
+      "kind": "observation",
+      "note": "The floors of the burial chambers lie 2–3 metres (6.6–9.8 ft) below that of the hallway, thus the sarcophagi had to be lowered to their final positions.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Serapeum of Saqqara",
+      "quote": "The floors of the burial chambers lie 2–3 metres (6.6–9.8 ft) below that of the hallway, thus the sarcophagi had to be lowered to their final positions.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-3d5e19e8",
+      "kind": "observation",
+      "note": "A service tunnel was dug that bypassed the earlier galleries.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Additionally, a \"service tunnel\" was dug, which bypassed earlier galleries.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-40a4c0ae",
+      "kind": "interpretation",
+      "note": "A long avenue flanked by 370 to 380 sphinxes was probably built under Nectanebo I.",
+      "old": -1,
+      "part": "sphinx avenue",
+      "place": "Serapeum of Saqqara",
+      "quote": "A long avenue, flanked by 370-380 sphinxes , likely was built under Nectanebo I , (379/8–361/0 BC) the founder of the Thirtieth Dynasty (the last native one).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-46146262",
+      "kind": "observation",
+      "note": "The presumably final sarcophagus was not transported all the way to its burial chamber but was abandoned in the \"service tunnel\".",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The presumably final sarcophagus was not transported all the way to its burial chamber but was abandoned in the \"service tunnel\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-488f42fc",
+      "kind": "interpretation",
+      "note": "The Serapeum was abandoned at the start of the Roman period, shortly after 30 BC.",
+      "old": -1,
+      "part": "abandonment",
+      "place": "Serapeum of Saqqara",
+      "quote": "The Serapeum was abandoned at the beginning of the Roman Period, shortly after 30 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "serapeum-of-saqqara-49fb0509",
+      "kind": "observation",
+      "note": "A sphinx head protruded from the desert dunes.",
+      "old": -1,
+      "part": "sphinx",
+      "place": "",
+      "quote": "Mariette found the head of one sphinx sticking out of the shifting desert dunes",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "serapeum-of-saqqara-55a45006",
+      "kind": "interpretation",
+      "note": "A long avenue flanked by 370 to 380 sphinxes was probably built under Nectanebo I of the Thirtieth Dynasty.",
+      "old": -1,
+      "part": "sphinx avenue (dromos)",
+      "place": "Serapeum of Saqqara",
+      "quote": "A long avenue, flanked by 370-380 sphinxes , likely was built under Nectanebo I , (379/8–361/0 BC) the founder of the Thirtieth Dynasty (the last native one).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-59a587a5",
+      "kind": "interpretation",
+      "note": "Conservation work stabilizing roofs and walls ran from 2001 until 2012.",
+      "old": -1,
+      "part": "conservation",
+      "place": "Serapeum of Saqqara",
+      "quote": "In 2001 conservation work started, stabilizing the roofs and walls, which lasted until 2012.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-5a03b323",
+      "kind": "observation",
+      "note": "The 1992 Cairo earthquake cracked the tunnel walls and the Serapeum was closed to the public.",
+      "old": -1,
+      "part": "closure",
+      "place": "Serapeum of Saqqara",
+      "quote": "The 1992 Cairo earthquake caused cracks to appear on the tunnel walls, and the Serapeum was closed to the public.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "serapeum-of-saqqara-5c73074d",
+      "kind": "interpretation",
+      "note": "A second gallery, the Greater Vaults, was begun under Psamtik I and later extended in the Ptolemaic dynasty to about 350 m with a parallel service tunnel.",
+      "old": -1,
+      "part": "Greater Vaults gallery",
+      "place": "Serapeum of Saqqara",
+      "quote": "A second gallery of chambers, now called the \"Greater Vaults\", was commenced under Psamtik I (664–610 BC) of the Twenty-sixth Dynasty and extended during the Ptolemaic dynasty to approximately 350 m (1,150 ft) in length along with a parallel service tunnel.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "serapeum-of-saqqara-5ed9fc96",
+      "kind": "interpretation",
+      "note": "A tunnel with side chambers, later called the Lesser Vaults, was ordered dug under Ramesses II for Apis burial.",
+      "old": -1,
+      "part": "Lesser Vaults",
+      "place": "Serapeum of Saqqara",
+      "quote": "Khaemweset , working as an administrator during the reign of his father Ramesses II (1279–1213 BC) in the Nineteenth Dynasty , ordered a tunnel with side chambers – now known as the \"Lesser Vaults\" – to be excavated, for the burial of the Apis bulls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-6851b9fc",
+      "kind": "interpretation",
+      "note": "The most ancient burials at the Serapeum, in isolated tombs, date to the reign of Amenhotep III in the 14th century BC.",
+      "old": -1,
+      "part": "most ancient isolated-tomb burials",
+      "place": "Serapeum of Saqqara",
+      "quote": "The most ancient burials at the Serapeum, found in isolated tombs, date back to the reign of Amenhotep III of the Eighteenth Dynasty in the 14th century BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "serapeum-of-saqqara-699a6707",
+      "kind": "observation",
+      "note": "The site contains underground galleries connecting burial chambers.",
+      "old": -1,
+      "part": "Greater Vaults",
+      "place": "",
+      "quote": "A second gallery of chambers, now called the \"Greater Vaults\", was commenced under Psamtik I (664–610 BC) of the Twenty-sixth Dynasty and extended during the Ptolemaic dynasty to approximately 350 m (1,150 ft) in length along with a parallel service tunnel.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-69b7ee2f",
+      "kind": "interpretation",
+      "note": "A stela records that moving one sarcophagus and its lid into its burial chamber took 28 working days in year 37 of Ptolemy II, about 247 BC.",
+      "old": -1,
+      "part": "sarcophagus transport into burial chamber",
+      "place": "Serapeum of Saqqara",
+      "quote": "According to a stela found in the Serapeum, it took 28 working days to transport one of the sarcophagi and its lid into its burial chamber, in the 37th year of Ptolemy II , circa 247 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-6aca010f",
+      "kind": "interpretation",
+      "note": "A smaller sarcophagus at the entrance of an unused tunnel is dated by a lid text to year 2 of Khabash.",
+      "old": -1,
+      "part": "Khabash sarcophagus",
+      "place": "Serapeum of Saqqara",
+      "quote": "A smaller sarcophagus stands at the entrance of an otherwise unused tunnel. A short text on its lid dates it to year 2 of Khabash ( c. 336 BC ), who had led a rebellion against the second Persian occupation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-6d8ee736",
+      "kind": "phase",
+      "note": "Gaston Maspero released one volume of Le Sérapeum de Memphis in 1882, a year after Mariette's death, based on surviving manuscripts.",
+      "old": 118,
+      "part": "publication of Le Sérapeum de Memphis",
+      "place": "Serapeum of Saqqara",
+      "quote": "Gaston Maspero released one volume of Le Sérapeum de Memphis based on the surviving manuscripts in 1882, a year after Mariette's death.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": 118
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-74057548",
+      "kind": "interpretation",
+      "note": "The Ptolemaic gallery has thirteen niches corresponding to thirteen bulls attested from the death in year 6 of Ptolemy I Soter onward.",
+      "old": -1,
+      "part": "Ptolemaic niches",
+      "place": "Serapeum of Saqqara",
+      "quote": "The thirteen niches of the Ptolemaic gallery correspond to the thirteen bulls attested during this period, from the one that died in year 6 of Ptolemy I Soter to the bull Augustus refused to visit.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serapeum-of-saqqara-790aac02",
+      "kind": "observation",
+      "note": "Mariette recognized traces of rollers on the floor of the galleries, and found two wooden horizontal winches, each operated with eight levers, in one of the niches.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Serapeum of Saqqara",
+      "quote": "Mariette recognized traces of rollers on the floor of the galleries, and found two wooden horizontal winches, each operated with eight levers, in one of the niches.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-7b19d279",
+      "kind": "phase",
+      "note": "In 1862 the Prince of Wales, Edward VII, visited the Serapeum and lunched with his party inside one of the sarcophagi.",
+      "old": 138,
+      "part": "visit of Edward VII",
+      "place": "Serapeum of Saqqara",
+      "quote": "In 1862 the then Prince of Wales , Edward VII visited the Serapeum and had luncheon with his party in one of the sarcophagi.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": 138
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serapeum-of-saqqara-83972de3",
+      "kind": "phase",
+      "note": "The Serapeum was abandoned at the beginning of the Roman Period, shortly after 30 BC.",
+      "old": 1980,
+      "part": "construction sequence and reuse",
+      "place": "Serapeum of Saqqara",
+      "quote": "The Serapeum was abandoned at the beginning of the Roman Period, shortly after 30 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": 1980
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-87bf9f04",
+      "kind": "interpretation",
+      "note": "At least sixty Apis are attested interred at the Serapeum over roughly 1400 years, from the New Kingdom to the Ptolemaic Period.",
+      "old": -1,
+      "part": "Apis interments",
+      "place": "Serapeum of Saqqara",
+      "quote": "Over a timespan of approximately 1400 years, from the New Kingdom of Egypt to the end of the Ptolemaic Period , at least sixty Apis are attested to have been interred at the Serapeum .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-8852611b",
+      "kind": "observation",
+      "note": "Large stone sarcophagi remain in the Greater Vaults.",
+      "old": -1,
+      "part": "sarcophagi",
+      "place": "Greater Vaults",
+      "quote": "Nowadays 24 sarcophagi remain in the Greater Vaults.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-8b5e1232",
+      "kind": "interpretation",
+      "note": "The final Ptolemaic sarcophagus was abandoned in the service tunnel rather than transported to its burial chamber.",
+      "old": -1,
+      "part": "service tunnel",
+      "place": "Serapeum of Saqqara",
+      "quote": "The presumably final sarcophagus was not transported all the way to its burial chamber but was abandoned in the \"service tunnel\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-8e8911d8",
+      "kind": "interpretation",
+      "note": "The Isolated Tombs are dated to the Eighteenth and Nineteenth Dynasties, between the reigns of Amenhotep III and Ramesses II.",
+      "old": -1,
+      "part": "Isolated Tombs",
+      "place": "Serapeum of Saqqara",
+      "quote": "Isolated Tombs were constructed in the 18th and 19th dynasty of Egypt , during a timespan of about 140 years ( c. 1390 – c. 1250 BC ), between the reigns of Amenhotep III and Ramesses II .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-9420b8d4",
+      "kind": "observation",
+      "note": "Heinrich Brugsch , visiting the Serapeum in 1853, noted that the \"double-rails\", on which the sarcophagi were rolled in, were still clearly preserved on the floor of the Ptolemaic service tunnel and the following passages.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Heinrich Brugsch , visiting the Serapeum in 1853, noted that the \"double-rails\", on which the sarcophagi were rolled in, were still clearly preserved on the floor of the Ptolemaic service tunnel and the following passages.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "serapeum-of-saqqara-944ca669",
+      "kind": "observation",
+      "note": "Sand accumulated in the tunnels, making parts inaccessible.",
+      "old": -1,
+      "part": "tunnels",
+      "place": "",
+      "quote": "Yet sands quickly made all parts but the Greater Vaults inaccessible.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-94c23d2b",
+      "kind": "phase",
+      "note": "Mariette discovered the Isolated Tombs in 1852, finding three burials undisturbed, one in chamber E and two in G.",
+      "old": 148,
+      "part": "Mariette excavation",
+      "place": "Serapeum of Saqqara",
+      "quote": "Six Isolated tombs for eight bulls have been identified; three burials were undisturbed (one in chamber E and two in G) when discovered by Auguste Mariette in 1852:",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": 148
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "serapeum-of-saqqara-94d12bdb",
+      "kind": "observation",
+      "note": "An avenue flanked by hundreds of sphinxes leads to the site.",
+      "old": -1,
+      "part": "avenue",
+      "place": "",
+      "quote": "A long avenue, flanked by 370-380 sphinxes , likely was built under Nectanebo I , (379/8–361/0 BC) the founder of the Thirtieth Dynasty (the last native one).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "serapeum-of-saqqara-9ddb9bcf",
+      "kind": "interpretation",
+      "note": "A second gallery, the Greater Vaults, was begun under Psamtik I and later extended in Ptolemaic times.",
+      "old": -1,
+      "part": "Greater Vaults",
+      "place": "Serapeum of Saqqara",
+      "quote": "A second gallery of chambers, now called the \"Greater Vaults\", was commenced under Psamtik I (664–610 BC) of the Twenty-sixth Dynasty and extended during the Ptolemaic dynasty to approximately 350 m (1,150 ft) in length along with a parallel service tunnel.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-9e2f1c43",
+      "kind": "interpretation",
+      "note": "A grey granite sarcophagus dedicated by Cambyses II around 530 BC blocks the original entrance to the Greater Vaults; only its lid is inscribed.",
+      "old": -1,
+      "part": "Cambyses II sarcophagus",
+      "place": "Serapeum of Saqqara",
+      "quote": "Blocking the original entrance to the Greater Vaults is the \"grey granite\" sarcophagus dedicated by Cambyses II ( c. 530 BC ), first Persian ruler of Egypt. Only its lid is inscribed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "serapeum-of-saqqara-a0fa1f79",
+      "kind": "interpretation",
+      "note": "Khaemweset, son of Ramesses II, ordered excavation of a tunnel with side chambers, now called the Lesser Vaults.",
+      "old": -1,
+      "part": "Lesser Vaults tunnel",
+      "place": "Serapeum of Saqqara",
+      "quote": "Khaemweset , working as an administrator during the reign of his father Ramesses II (1279–1213 BC) in the Nineteenth Dynasty , ordered a tunnel with side chambers – now known as the \"Lesser Vaults\" – to be excavated",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serapeum-of-saqqara-a1d596bc",
+      "kind": "observation",
+      "note": "Cambyses' sarcophagus blocked the entryway, so a makeshift entrance was cut close by and used for the first two burials.",
+      "old": -1,
+      "part": "unexcavated extent, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Since the entry way was essentially blocked by Cambyses' sarcophagus, a new makeshift entrance was cut closeby, that was used for the first two burials.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-a4aaddc0",
+      "kind": "interpretation",
+      "note": "The avenue of 370-380 sphinxes was likely built under Nectanebo I, founder of the Thirtieth Dynasty.",
+      "old": -1,
+      "part": "Avenue of sphinxes",
+      "place": "Serapeum of Saqqara",
+      "quote": "A long avenue flanked by 370-380 sphinxes was the main approach to the dromos of the Serapeum. It was likely built under Nectanebo I , (379/8–361/0 BC) the founder of the Thirtieth Dynasty (the last native one).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-ad545763",
+      "kind": "observation",
+      "note": "A smaller sarcophagus stands at the entrance of an otherwise unused tunnel.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A smaller sarcophagus stands at the entrance of an otherwise unused tunnel.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "track"
+      ],
+      "id": "serapeum-of-saqqara-ae226ce7",
+      "kind": "observation",
+      "note": "Traces of rollers were recognized on the gallery floor.",
+      "old": -1,
+      "part": "gallery floor",
+      "place": "",
+      "quote": "Mariette recognized traces of rollers on the floor of the galleries",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "track"
+      ],
+      "id": "serapeum-of-saqqara-b64dac1d",
+      "kind": "observation",
+      "note": "Double-rails were preserved on the floor of the service tunnel.",
+      "old": -1,
+      "part": "service tunnel floor",
+      "place": "",
+      "quote": "noted that the \"double-rails\", on which the sarcophagi were rolled in, were still clearly preserved on the floor of the Ptolemaic service tunnel and the following passages.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-b64e8f99",
+      "kind": "phase",
+      "note": "The Greater Vaults, a second gallery of chambers, was begun under Psamtik I (664–610 BC) and extended in the Ptolemaic period to about 350 m, with a parallel service tunnel.",
+      "old": 2664,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A second gallery of chambers, now called the \"Greater Vaults\", was commenced under Psamtik I (664–610 BC) of the Twenty-sixth Dynasty and extended during the Ptolemaic dynasty to approximately 350 m (1,150 ft) in length along with a parallel service tunnel.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": 2610
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "serapeum-of-saqqara-bc27385f",
+      "kind": "observation",
+      "note": "In 2020 a mission began removing sand above the collapsed Lesser Vaults and stabilizing the bedrock to allow renewed excavation.",
+      "old": -1,
+      "part": "Lesser Vaults collapse and renewed excavation",
+      "place": "Serapeum of Saqqara",
+      "quote": "In 2020 a mission began to remove the sands above the Lesser Vaults and to stabilize the bedrock, so that excavation work could be finally carried out.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-bdbef3ce",
+      "kind": "interpretation",
+      "note": "The earliest documented Apis interments at the site were placed in isolated tombs during the 14th century BC.",
+      "old": -1,
+      "part": "Isolated Tombs",
+      "place": "Serapeum of Saqqara",
+      "quote": "The most ancient burials at the Serapeum, found in isolated tombs, date back to the reign of Amenhotep III of the Eighteenth Dynasty in the 14th century BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-bf24e070",
+      "kind": "interpretation",
+      "note": "The Apis cult is said to date back to very early times, possibly founded by Menes around 3000 BC.",
+      "old": -1,
+      "part": "Apis cult",
+      "place": "Serapeum of Saqqara",
+      "quote": "The Apis cult dates back to very early times, possibly founded by pharaoh Menes , around 3,000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-c0763c65",
+      "kind": "interpretation",
+      "note": "The coffer near the end of the Ptolemaic tunnel might date, from its position, to year 7 of Ptolemy XII (73 BC).",
+      "old": 2073,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "On the basis of the position of the coffer, towards the end of the Ptolemaic tunnel, it might date to year 7 of Ptolemy XII (73 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": 2073
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "chisel"
+      ],
+      "id": "serapeum-of-saqqara-c1dbfdea",
+      "kind": "observation",
+      "note": "Some inscriptions are crudely scratched onto polished surfaces.",
+      "old": -1,
+      "part": "sarcophagi",
+      "place": "Greater Vaults",
+      "quote": "whereas those on an anonymous sarcophagus were only crudely scratched on the polished surface.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-c680f91a",
+      "kind": "interpretation",
+      "note": "The Serapeum was closed at the beginning of the Roman period after 30 BC, followed by centuries of large-scale looting.",
+      "old": -1,
+      "part": "closure and subsequent looting",
+      "place": "Serapeum of Saqqara",
+      "quote": "The Serapeum was closed in the beginning of the Roman period , after 30 BC. In the subsequent centuries large-scale looting took place.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-ca47d871",
+      "kind": "interpretation",
+      "note": "Three Apis bulls were buried during the reign of Darius the Great, the first two through a makeshift entrance cut beside the blocked original way.",
+      "old": -1,
+      "part": "Apis burials under Darius I",
+      "place": "Serapeum of Saqqara",
+      "quote": "Three Apis bulls were buried during the reign of Darius the Great . Since the entry way was essentially blocked by Cambyses' sarcophagus, a new makeshift entrance was cut closeby, that was used for the first two burials.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-ccdd6286",
+      "kind": "interpretation",
+      "note": "Khaemweset, son of Ramesses II, ordered a tunnel excavated and the Lesser Vaults catacomb designed with side chambers for bull sarcophagi.",
+      "old": -1,
+      "part": "Lesser Vaults",
+      "place": "Serapeum of Saqqara",
+      "quote": "Khaemweset , a son of Ramesses II (1279–1213 BC) of the Nineteenth Dynasty , ordered that a tunnel be excavated at the site, and a catacomb of galleries – now known as the \"Lesser Vaults\" – be designed with side chambers to contain the sarcophagi for the mummified remains of the bulls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-d2f3b142",
+      "kind": "interpretation",
+      "note": "A stela records an Apis bull buried in Year 16 of Necho II of the Twenty-sixth Dynasty, aged about 17 years.",
+      "old": -1,
+      "part": "Apis burial under Necho II",
+      "place": "Serapeum of Saqqara",
+      "quote": "An Apis stele at the Serapium commemorated the death of an Apis bull in Year 16 of pharaoh Necho II , 26th Dynasty. This bull was about 17 years old at the time (\"16 years, 7 months, and 17 days\", according to the stele).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-d4b3af5c",
+      "kind": "interpretation",
+      "note": "Two Apis bulls died under Shoshenq V of the late Twenty-second Dynasty, buried in his years 11 and 37.",
+      "old": -1,
+      "part": "Apis burials under Shoshenq V",
+      "place": "Serapeum of Saqqara",
+      "quote": "Two Apis died under Shoshenq V of the late 22nd Dynasty . The first one, installed in regnal year 2 of Pami , died and was buried in Shoshenq V's year 11. Its replacement in turn died and was buried in year 37.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serapeum-of-saqqara-d77c118d",
+      "kind": "observation",
+      "note": "In 1850 Auguste Mariette rediscovered the Serapeum, and excavated it the following years.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Serapeum of Saqqara",
+      "quote": "In 1850 Auguste Mariette rediscovered the Serapeum, and excavated it the following years.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "serapeum-of-saqqara-d799198e",
+      "kind": "observation",
+      "note": "The Lesser Vaults suffered a collapsed ceiling.",
+      "old": -1,
+      "part": "Lesser Vaults",
+      "place": "",
+      "quote": "Due to the collapsed ceiling of the Lesser Vaults, Mariette left several tens of meters unexplored.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-d85057b9",
+      "kind": "interpretation",
+      "note": "The Serapeum was opened to visitors in the second half of the 19th century, shortly after excavations.",
+      "old": -1,
+      "part": "opening to visitors",
+      "place": "Serapeum of Saqqara",
+      "quote": "The Serapeum was opened to visitors shortly after excavations, in the second half of the 19th century.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-d9e457c1",
+      "kind": "interpretation",
+      "note": "From Amasis II onward the Apis sarcophagi were cut from hard stone and could weigh as much as 62 tonnes including the lid.",
+      "old": -1,
+      "part": "hard-stone Apis sarcophagi",
+      "place": "Serapeum of Saqqara",
+      "quote": "From Amasis II to the end of the Ptolemaic dynasty , the sarcophagi for the Apis bulls were made of hard stone, weighing as much as 62 tonnes (68 short tons) each, including the lid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "serapeum-of-saqqara-dbb70263",
+      "kind": "observation",
+      "note": "Stelae continued to be made during the Ptolemies, but instead of affixing them to the walls that closed each burial chamber, they were put up on the walls of the entrance and \"service shaft\".",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Shafts",
+      "quote": "Stelae continued to be made during the Ptolemies, but instead of affixing them to the walls that closed each burial chamber, they were put up on the walls of the entrance and \"service shaft\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-e04491f8",
+      "kind": "interpretation",
+      "note": "The oldest surviving sarcophagus in the Greater Vaults is dated to about 550 BC under Amasis II.",
+      "old": -1,
+      "part": "sarcophagi",
+      "place": "Serapeum of Saqqara",
+      "quote": "The oldest dates to the last great native ruler Amasis II , around 550 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-e4369c84",
+      "kind": "interpretation",
+      "note": "The Serapeum was closed at the start of the Roman period after 30 BC, followed by large-scale looting.",
+      "old": -1,
+      "part": "looting",
+      "place": "Serapeum of Saqqara",
+      "quote": "The Serapeum was closed in the beginning of the Roman period , after 30 BC. In the subsequent centuries large-scale looting took place.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-e48dc3f9",
+      "kind": "interpretation",
+      "note": "The oldest surviving sarcophagus in the Greater Vaults dates to Amasis II around 550 BC, and the last was made about 500 years later under Augustus.",
+      "old": -1,
+      "part": "surviving sarcophagi of the Greater Vaults",
+      "place": "Serapeum of Saqqara",
+      "quote": "The oldest dates to the last great native ruler Amasis II , around 550 BC. The final was made some 500 years later, during the reign of the first Roman emperor Augustus .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-e76a1f58",
+      "kind": "interpretation",
+      "note": "A stela states the burial chamber was built in year 33 of Ptolemy II over six months and five days.",
+      "old": -1,
+      "part": "burial chamber construction",
+      "place": "Serapeum of Saqqara",
+      "quote": "I constructed the aforementioned burial chamber and the ... in the year 33 (of Ptolemy II), Paopi day 4. I completed the construction in 6 months and 5 days.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-e8aff3c8",
+      "kind": "interpretation",
+      "note": "Mariette rediscovered the Serapeum in 1850 and entered the catacombs the following November.",
+      "old": -1,
+      "part": "rediscovery",
+      "place": "Serapeum of Saqqara",
+      "quote": "In 1850, Mariette found the head of one sphinx sticking out of the shifting desert dunes , cleared the sand and followed the avenue to the site. In November the following year he entered the catacombs for the first time.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-ea9158f3",
+      "kind": "phase",
+      "note": "Khaemweset, a son of Ramesses II (1279–1213 BC), ordered a tunnel with side chambers, now called the Lesser Vaults, excavated for the sarcophagi of the mummified Apis bulls.",
+      "old": 3279,
+      "part": "tunnels and passages",
+      "place": "Lesser Vaults",
+      "quote": "Working as an administrator during the reign of his father, Khaemweset , a son of Ramesses II (1279–1213 BC) of the Nineteenth Dynasty , ordered that a tunnel be excavated at the site, and a catacomb of galleries – now known as the \"Lesser Vaults\" – be designed with side chambers to contain the",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": 3213
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "serapeum-of-saqqara-ecd957c4",
+      "kind": "interpretation",
+      "note": "The earliest Apis interments at the site were made in scattered, irregularly planned Isolated Tombs over roughly 140 years.",
+      "old": -1,
+      "part": "Isolated Tombs construction",
+      "place": "Serapeum of Saqqara",
+      "quote": "The oldest Apis burials in the confines of the Serapeum took place in Isolated Tombs, scattered here and there, without a regular plan.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-f2737c83",
+      "kind": "observation",
+      "note": "The sarcophagi are massive, weighing around 40 tonnes excluding lids.",
+      "old": -1,
+      "part": "sarcophagi",
+      "place": "Greater Vaults",
+      "quote": "They weigh around 40 tonnes (88,000 lb) , excluding their lids which are about half as heavy.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "serapeum-of-saqqara-f8deb46b",
+      "kind": "phase",
+      "note": "Mariette's excavation notes were largely unpublished, and many were destroyed when the Nile flooded the Boulaq museum in 1878.",
+      "old": 122,
+      "part": "Mariette excavation notes",
+      "place": "Serapeum of Saqqara",
+      "quote": "Many of them got destroyed when the Nile flooded the Museum of Egyptian Antiquities at Boulaq in 1878",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Serapeum of Saqqara",
+        "url": "https://en.wikipedia.org/wiki/Serapeum_of_Saqqara"
+      },
+      "young": 122
+    }
+  ],
+  "images": [
+    {
+      "author": "Happa",
+      "credit": "Happa · CC BY 3.0",
+      "kind": "Images",
+      "label": "Serapeum of Saqqara · Gate of the Serapeum of Saqqara",
+      "license": "CC BY 3.0",
+      "place": "Serapeum of Saqqara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Serapeum_gate.jpg/500px-Serapeum_gate.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Serapeum_gate.jpg"
+    },
+    {
+      "author": "Richard Mortel",
+      "credit": "Richard Mortel · CC BY 2.0",
+      "kind": "Images",
+      "label": "Serapeum of Saqqara · Main tunnel of the Greater Vaults",
+      "license": "CC BY 2.0",
+      "place": "Serapeum of Saqqara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/The_Serapeum_at_Saqqara%2C_1550-30_BCE_%2811%29.jpg/500px-The_Serapeum_at_Saqqara%2C_1550-30_BCE_%2811%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Serapeum_at_Saqqara%2C_1550-30_BCE_%2811%29.jpg"
+    },
+    {
+      "author": "Richard Mortel",
+      "credit": "Richard Mortel · CC BY 2.0",
+      "kind": "Images",
+      "label": "Serapeum of Saqqara · Typical sarcophagus in the Ptolemaic section of the Serapeum",
+      "license": "CC BY 2.0",
+      "place": "Serapeum of Saqqara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/The_Serapeum_at_Saqqara%2C_1550-30_BCE_%289%29.jpg/500px-The_Serapeum_at_Saqqara%2C_1550-30_BCE_%289%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Serapeum_at_Saqqara%2C_1550-30_BCE_%289%29.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Serapeum of Saqqara · Sarcophagus for the Apis bull that died in the 23rd year of Amasis II",
+      "license": "CC BY-SA 4.0",
+      "place": "Serapeum of Saqqara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Sacrophag_in_the_Serapeum_without_cover.jpg/500px-Sacrophag_in_the_Serapeum_without_cover.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacrophag_in_the_Serapeum_without_cover.jpg"
+    },
+    {
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "credit": "Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Serapeum of Saqqara · Lid for the Apis sarcophagus of Amasis II, relocated to the main entrance",
+      "license": "CC BY-SA 2.0",
+      "place": "Serapeum of Saqqara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/The_Serapeum%2C_a_burial_place_of_Apis_bulls%2C_1550-30_BC%2C_Saqqara%2C_Egypt_%2850601646887%29.jpg/500px-The_Serapeum%2C_a_burial_place_of_Apis_bulls%2C_1550-30_BC%2C_Saqqara%2C_Egypt_%2850601646887%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Serapeum%2C_a_burial_place_of_Apis_bulls%2C_1550-30_BC%2C_Saqqara%2C_Egypt_%2850601646887%29.jpg"
+    },
+    {
+      "author": "Carole Raddato",
+      "credit": "Carole Raddato · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Serapeum of Saqqara · Apis sarcophagus of Khabash",
+      "license": "CC BY-SA 2.0",
+      "place": "Serapeum of Saqqara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Apis_Sarcophagus_of_Khabash.jpg/500px-Apis_Sarcophagus_of_Khabash.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Apis_Sarcophagus_of_Khabash.jpg"
+    },
+    {
+      "author": "Ovedc",
+      "credit": "Ovedc · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Serapeum of Saqqara · Inscribed Apis sarcophagus in the Ptolemaic section of the Greater Vaults",
+      "license": "CC BY-SA 4.0",
+      "place": "Serapeum of Saqqara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/By_ovedc_-_Serapeum_of_Saqqara_-_18.jpg/500px-By_ovedc_-_Serapeum_of_Saqqara_-_18.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Serapeum_of_Saqqara_-_18.jpg"
+    },
+    {
+      "author": "Gary Todd from Xinzheng, China",
+      "credit": "Gary Todd from Xinzheng, China · CC0",
+      "kind": "Images",
+      "label": "Serapeum of Saqqara · Stela of Amasis II",
+      "license": "CC0",
+      "place": "Serapeum of Saqqara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Ancient_Egypt_Hieroglyphic_Relief_%2828387995716%29.jpg/500px-Ancient_Egypt_Hieroglyphic_Relief_%2828387995716%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ancient_Egypt_Hieroglyphic_Relief_%2828387995716%29.jpg"
+    }
+  ],
+  "record": {
+    "country": "Egypt",
+    "lat": 29.876,
+    "lon": 31.21,
+    "summary": "The site contains underground galleries connecting burial chambers. A tunnel with side chambers was excavated for burials.",
+    "wikipedia": "Serapeum_of_Saqqara"
+  },
+  "site": "Serapeum of Saqqara"
+}

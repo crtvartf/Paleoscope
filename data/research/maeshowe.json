@@ -1,0 +1,197 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maeshowe-08d6ea9e",
+      "kind": "observation",
+      "note": "Maeshowe is aligned with some other Neolithic sites in the vicinity, for example, the entrance of \"Structure 8\" of the nearby Barnhouse Settlement directly faces the mound.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Maeshowe is aligned with some other Neolithic sites in the vicinity, for example, the entrance of \"Structure 8\" of the nearby Barnhouse Settlement directly faces the mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Maeshowe",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maeshowe-0f8a16a0",
+      "kind": "observation",
+      "note": "Chambered tombs of the Maeshowe type have a long, low entrance passage leading to a square or rectangular chamber with access to several side cells.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Chambered tombs of the Maeshowe \"type\" are characterised by a long, low entrance passageway leading to a square or rectangular chamber from which there is access to several side cells.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Maeshowe",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "maeshowe-24183126",
+      "kind": "observation",
+      "note": "Farrer and his workmen broke through the roof of the entrance passage and found it filled with debris.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Farrer and his workmen broke through the roof of the entrance passage and found it filled with debris.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Maeshowe",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "maeshowe-45df41b0",
+      "kind": "observation",
+      "note": "Maeshowe (Old Norse Orkahaugr) is a Neolithic chambered cairn and passage grave on Mainland Orkney, Scotland.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Maeshowe (or Maes Howe ; Old Norse : Orkahaugr ) is a Neolithic chambered cairn and passage grave situated on Mainland Orkney , Scotland .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Maeshowe",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "maeshowe-48271d18",
+      "kind": "observation",
+      "note": "The entrance corridor lets the direct light of the setting sun into the chamber for a few days on each side of the winter solstice, illuminating the entrance to the back cell.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "This entrance corridor is so placed that it lets the direct light of the setting sun into the chamber for a few days on each side of the winter solstice , illuminating the entrance to the back cell.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Maeshowe",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "maeshowe-6b4b3f5c",
+      "kind": "observation",
+      "note": "The entrance passage is about 11 metres (36 ft) long and leads to a central chamber that is almost square, measuring about 4.6 metres (15 ft) on each side.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The entrance passage is about 11 metres (36 ft) long and leads to a central chamber that is almost square, measuring about 4.6 metres (15 ft) on each side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Maeshowe",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "maeshowe-7b522055",
+      "kind": "observation",
+      "note": "The passage is only about 0.91 metres (3 ft) high, so visitors stoop or crawl before reaching the taller central chamber.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The passage itself is only around 0.91 metres (3.0 ft) high, requiring visitors to stoop or crawl as they move inward before emerging into the taller central chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Maeshowe",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maeshowe-8787e646",
+      "kind": "observation",
+      "note": "The \"Barnhouse Stone\", in a field about 700 metres away, is aligned with the entrance to Maeshowe.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "In addition, the so-called \"Barnhouse Stone\" in a field around 700 metres away is perfectly aligned with the entrance to Maeshowe.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Maeshowe",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maeshowe-d9596d67",
+      "kind": "observation",
+      "note": "Many of the inscriptions in Maeshowe record the names of those who carved them.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Maeshowe",
+      "quote": "Many inscriptions also record the names of those who carved them, preserving brief traces of the individuals who entered the monument.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Maeshowe",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "maeshowe-ef9fc5d4",
+      "kind": "observation",
+      "note": "Beneath the mound lies a stone monument of a passage and central chamber built from large slabs of local flagstone.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Beneath the mound lies a carefully constructed stone monument composed of a passage and central chamber built from large slabs of local flagstone .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Maeshowe",
+        "url": "https://en.wikipedia.org/wiki/Maeshowe"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Maeshowe"
+}

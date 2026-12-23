@@ -1,0 +1,138 @@
+{
+  "sites": [
+    {
+      "site": "Stonehenge",
+      "column": "summary",
+      "old": "A circular earthwork preceded the famous stone settings on Salisbury Plain.",
+      "new": "A circular earthwork on Salisbury Plain preceded the main stone settings. Upright sarsens support horizontal lintels, and some of the smaller bluestones were rearranged. Excavators also recovered cremated human remains from several individuals."
+    },
+    {
+      "site": "Giza",
+      "column": "summary",
+      "old": "Three large pyramids, smaller pyramids, cut chambers, causeways and the Great Sphinx occupy the plateau. Their construction and use span multiple phases.",
+      "new": "Three large pyramids, smaller pyramids and the Great Sphinx occupy the plateau. Pale limestone casing survives near the summit of Khafre’s pyramid, while granite covers the lower courses of Menkaure’s. Beneath the causeway linking Khafre’s temples, vertical shafts lead to chambers cut into the rock."
+    },
+    {
+      "site": "Caral",
+      "column": "summary",
+      "old": "Large platforms and circular sunken courts form a monumental settlement in the Supe Valley.",
+      "new": "Large platforms and sunken circular courts form a monumental settlement in the Supe Valley. Finds include bone flutes and cornets."
+    },
+    {
+      "site": "Derinkuyu",
+      "column": "summary",
+      "old": "Narrow passages connect chambers, shafts and a chapel beneath Derinkuyu in Cappadocia.",
+      "new": "Narrow passages connect chambers, shafts and a chapel beneath Derinkuyu in Cappadocia. Türkiye’s culture ministry gives an estimate for the complex as a whole. Its account leaves the date of the first excavation and the sequence of individual levels open."
+    },
+    {
+      "site": "Hawara",
+      "column": "summary",
+      "old": "At the edge of the Fayum, the pyramid of Amenemhat III overlooks the remains of the complex known as the Egyptian Labyrinth. The marker locates the pyramid. The Labyrinth lies to its south.",
+      "new": "At the edge of the Fayum, the pyramid of Amenemhat III has a mudbrick core. Two blind shafts in its passage were filled with dressed stone. The remains of the complex known as the Egyptian Labyrinth lie south of the pyramid marked here."
+    },
+    {
+      "site": "Sacsayhuamán",
+      "column": "summary",
+      "old": "Inca citadel on a steep hill above Cusco with massive mortarless walls, terraces, towers and underground buildings, later pillaged by Spaniards.",
+      "new": "On a steep hill above Cusco, large irregular stone blocks interlock without mortar along zigzag terraces. The site also contains round towers and underground structures. Surface pottery points to activity around 900 CE. Its position on the surface leaves the construction date of the walls open."
+    },
+    {
+      "site": "Göbekli Tepe",
+      "column": "summary",
+      "old": "Early Neolithic builders set carved limestone pillars in monumental enclosures in southeast Anatolia.",
+      "new": "This Taş Tepeler site has monumental enclosures with carved limestone pillars. In Building D, a stone wild boar retained red pigment on its tongue and black and white traces on its body. Excavators also documented two intact human burials at the site."
+    },
+    {
+      "site": "Göbekli Tepe",
+      "column": "finds",
+      "old": "T-shaped pillars, Animal reliefs, Flint tools",
+      "new": "T-shaped pillars, Animal reliefs, Flint tools, Wild boar sculpture, Pigment residue, Human remains"
+    },
+    {
+      "site": "Göbekli Tepe",
+      "column": "summary",
+      "old": "Early Neolithic builders set carved limestone pillars in monumental enclosures in southeast Anatolia. The site is part of the Taş Tepeler research project.",
+      "new": "This Taş Tepeler site has monumental enclosures with carved limestone pillars. In Building D, a stone wild boar retained red pigment on its tongue and black and white traces on its body. Excavators also documented two intact human burials at the site."
+    },
+    {
+      "site": "Newgrange",
+      "column": "summary",
+      "old": "A passage tomb in the Boyne Valley admits the winter solstice sunrise through an opening above the entrance.",
+      "new": "A passage chamber in the Boyne Valley admits the winter solstice sunrise through an opening above the entrance."
+    },
+    {
+      "site": "Newgrange",
+      "column": "form",
+      "old": "Passage tomb",
+      "new": "Passage chamber"
+    },
+    {
+      "site": "Ħaġar Qim",
+      "column": "form",
+      "old": "Megalithic temple",
+      "new": "Megalithic chambers"
+    },
+    {
+      "site": "Giza",
+      "column": "finds",
+      "old": "Pyramids, Boat pits, Sarcophagi",
+      "new": "Pyramids, Boat pits, Sarcophagi, Sphinx, Causeways"
+    },
+    {
+      "site": "Giza",
+      "column": "summary",
+      "old": "Old Kingdom royal tombs dominate a plateau of smaller burials and mortuary buildings.",
+      "new": "Three large pyramids, smaller pyramids and the Great Sphinx occupy the plateau. Pale limestone casing survives near the summit of Khafre’s pyramid, while granite covers the lower courses of Menkaure’s. Beneath the causeway linking Khafre’s temples, vertical shafts lead to chambers cut into the rock."
+    },
+    {
+      "site": "Giza",
+      "column": "note",
+      "old": "The smaller tombs and causeways show how much social organization lay behind the famous silhouettes.",
+      "new": "The sarcophagus and associated buildings support a funerary interpretation for the Great Pyramid. The remains reported inside Menkaure’s pyramid do not establish that they belonged to the king. Each structure deserves a separate use history."
+    },
+    {
+      "site": "Poulnabrone",
+      "column": "summary",
+      "old": "A sloping limestone capstone covers a Neolithic burial chamber in the Burren. The people buried here span several centuries.",
+      "new": "A sloping limestone capstone covers a Neolithic chamber in the Burren. The people buried here span several centuries."
+    },
+    {
+      "site": "Ġgantija",
+      "column": "summary",
+      "old": "Two prehistoric temples stand side by side within a massive stone boundary on Gozo.",
+      "new": "Two groups of prehistoric chambers stand side by side within a massive stone boundary on Gozo."
+    },
+    {
+      "site": "Ġgantija",
+      "column": "form",
+      "old": "Megalithic temple",
+      "new": "Megalithic chambers"
+    },
+    {
+      "site": "West Kennet Long Barrow",
+      "column": "summary",
+      "old": "A long earthen mound covers a sequence of stone burial chambers near Avebury.",
+      "new": "A long earthen mound covers a sequence of stone chambers near Avebury."
+    },
+    {
+      "site": "West Kennet Long Barrow",
+      "column": "form",
+      "old": "Chambered tomb",
+      "new": "Chambered mound"
+    }
+  ],
+  "phases": [
+    {
+      "site": "Sacsayhuamán",
+      "subject": "Earlier occupation · Pottery",
+      "evidence": "Surface pottery points to activity around 900 CE. The massive retaining walls belong to the later Inca complex.",
+      "status": "reference",
+      "young": 1100,
+      "old": 1100,
+      "basis": "Approximate chronology",
+      "source": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n",
+      "counter": "",
+      "response": ""
+    }
+  ]
+}

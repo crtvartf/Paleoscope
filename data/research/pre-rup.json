@@ -1,0 +1,177 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "pre-rup-050e8c2c",
+      "kind": "observation",
+      "note": "Pre Rup stands on a square platform 100 metres on each side, with three tiered levels ascending to five towers on the top platform.",
+      "old": -1,
+      "part": "general",
+      "place": "Pre Rup",
+      "quote": "It is built on a square platform 100 meters on each side, with three tiered levels ascending to five towers on the top platform.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pre Rup",
+        "title": "Pre Rup: Sunset Views Over the Angkor Plain",
+        "url": "https://visitcambodia.co/cambodia/travel-guides/temples-heritage/pre-rup-sunset-temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pre-rup-06b1070a",
+      "kind": "observation",
+      "note": "Long, distinct galleries run along each side, a distinctive feature of 10th-century architecture that a continuous gallery replaced from Ta Keo onward.",
+      "old": -1,
+      "part": "general",
+      "place": "Pre Rup",
+      "quote": "There is also a series of long distinct galleries running along each side, a distinctive feature of 10th century architecture that would be substituted by a continuous gallery from Ta Keo onward.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pre Rup",
+        "url": "https://en.wikipedia.org/wiki/Pre_Rup"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "pre-rup-0a2984c4",
+      "kind": "interpretation",
+      "note": "Just before the entrance is a stone \"cistern\", which scholars believe was a base for a bronze Nandi statue rather than a basin for cremation ceremonies.",
+      "old": -1,
+      "part": "water management, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Just before the entrance there is a stone \"cistern\", but scholars believe it was a basement for a Nandi bronze statue rather than being used for cremation ceremonies.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Pre Rup",
+        "title": "Pre Rup ::: Open WIKI",
+        "url": "https://owiki.org/wiki/Pre_Rup"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pre-rup-29950814",
+      "kind": "observation",
+      "note": "A laterite causeway gives entry from the east.",
+      "old": -1,
+      "part": "general",
+      "place": "Pre Rup",
+      "quote": "A laterite causeway gives entry from the east;",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pre Rup",
+        "url": "https://en.wikipedia.org/wiki/Pre_Rup"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pre-rup-443e8ba9",
+      "kind": "interpretation",
+      "note": "Just before the entrance is a stone \"cistern\", which scholars believe was the base for a bronze Nandi statue rather than a place for cremation ceremonies.",
+      "old": -1,
+      "part": "water management, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Just before the entrance there is a stone \"cistern\", but scholars believe it was a basement for a Nandi bronze statue rather than being used for cremation ceremonies.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pre Rup",
+        "url": "https://en.wikipedia.org/wiki/Pre_Rup"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "pre-rup-4613b0e2",
+      "kind": "observation",
+      "note": "Pre Rup lies just south of the East Baray, a large eastern reservoir.",
+      "old": -1,
+      "part": "water management",
+      "place": "Pre Rup",
+      "quote": "Located just south of the East Baray , or eastern reservoir, Pre Rup is aligned on a north–south axis with the East Mebon temple, which is located on what was an artificial island in the baray.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pre Rup",
+        "url": "https://en.wikipedia.org/wiki/Pre_Rup"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "pre-rup-8eb36666",
+      "kind": "observation",
+      "note": "Deities carved in bas-relief guard either side of the central tower's eastern door; its other doors are false doors.",
+      "old": -1,
+      "part": "general",
+      "place": "",
+      "quote": "Deities carved as bas-reliefs stand guard at either side of the central tower's eastern door; its other doors are false doors.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pre Rup",
+        "url": "https://en.wikipedia.org/wiki/Pre_Rup"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pre-rup-b073ee10",
+      "kind": "observation",
+      "note": "The outer enclosure is a platform bounded by a laterite wall 117 m north-south by 127 m east-west.",
+      "old": -1,
+      "part": "general",
+      "place": "Pre Rup",
+      "quote": "The outer enclosure is a platform bounded by a laterite wall, 117 meters N-S by 127 meters E-W.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pre Rup",
+        "url": "https://en.wikipedia.org/wiki/Pre_Rup"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "pre-rup-bf7c9681",
+      "kind": "observation",
+      "note": "Pre Rup is aligned on a north-south axis with the East Mebon temple, which stood on an artificial island in the baray.",
+      "old": -1,
+      "part": "water management",
+      "place": "Pre Rup",
+      "quote": "Located just south of the East Baray , or eastern reservoir, Pre Rup is aligned on a north–south axis with the East Mebon temple, which is located on what was an artificial island in the baray.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pre Rup",
+        "url": "https://en.wikipedia.org/wiki/Pre_Rup"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pre Rup"
+}

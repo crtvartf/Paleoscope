@@ -1,0 +1,263 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chauvet-cave-0923ca36",
+      "kind": "interpretation",
+      "note": "The authors believe the first occupation phase ended with a rockfall that sealed the cave, and that two more rockfalls at the end of the second phase left it closed to humans and large animals until it was rediscovered.",
+      "old": -1,
+      "part": "construction sequence and reuse, unexcavated extent",
+      "place": "Chauvet Cave",
+      "quote": "The authors believe that the first phase ended with a rockfall that sealed the cave, with two more rockfalls at the end of the second occupation phase after which no humans or large animals entered the cave until it was rediscovered.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chauvet Cave",
+        "url": "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "chauvet-cave-2054228b",
+      "kind": "observation",
+      "note": "By 2011 more than 80 radiocarbon dates had been taken from torch marks, paintings, animal bones and charcoal on the cave floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "By 2011, more than 80 radiocarbon dates had been taken, with samples from torch marks and from the paintings themselves, as well as from animal bones and charcoal found on the cave floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chauvet Cave",
+        "url": "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "chauvet-cave-2747c809",
+      "kind": "phase",
+      "note": "The cave entrance was sealed by a collapsing cliff some 29,000 years ago.",
+      "old": 29000,
+      "part": "unexcavated extent, tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Their analysis showed that the entrance was sealed by a collapsing cliff some 29,000 years ago.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chauvet Cave",
+        "url": "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      },
+      "young": 29000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "chauvet-cave-3b737ccb",
+      "kind": "interpretation",
+      "note": "Researchers believe the first occupation phase ended with a rockfall that sealed the cave, and two more rockfalls at the end of the second phase left it closed to humans and large animals until its rediscovery.",
+      "old": -1,
+      "part": "construction sequence and reuse, unexcavated extent",
+      "place": "Chauvet Cave",
+      "quote": "The authors believe that the first phase ended with a rockfall that sealed the cave, with two more rockfalls at the end of the second occupation phase after which no humans or large animals entered the cave until it was rediscovered.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chauvet Cave",
+        "url": "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting",
+        "carbon"
+      ],
+      "id": "chauvet-cave-5232ff1d",
+      "kind": "observation",
+      "note": "The cave holds some of the oldest known cave paintings, according to Jean Clottes, based on radiocarbon dating of black from drawings, torch marks and floors.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chauvet Cave",
+      "quote": "The cave contains some of the oldest known cave paintings , based on radiocarbon dating of \"black from drawings, from torch marks and from the floors\", according to Jean Clottes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chauvet Cave",
+        "url": "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "chauvet-cave-573efd77",
+      "kind": "interpretation",
+      "note": "One drawing, later overlaid with a sketch of a deer, is reminiscent of a volcano spewing lava, like the regional volcanoes active at the time.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Chauvet Cave",
+      "quote": "One drawing, later overlaid with a sketch of a deer, is reminiscent of a volcano spewing lava, similar to the regional volcanoes that were active at the time.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chauvet Cave",
+        "url": "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "track",
+        "cave"
+      ],
+      "id": "chauvet-cave-617a5eef",
+      "kind": "observation",
+      "note": "The soft clay floor of the cave keeps the paw prints of cave bears and large rounded depressions believed to be the bears' sleeping nests.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chauvet Cave",
+      "quote": "The soft, clay-like floor of the cave retains the paw prints of cave bears along with large, rounded depressions that are believed to be the \"nests\" where the bears slept.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chauvet Cave",
+        "url": "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "chauvet-cave-785b873c",
+      "kind": "observation",
+      "note": "A multidisciplinary team of more than fifteen people, formed in 1996 and directed by Jean Clottes and then Jean-Michel Geneste, studies the remains on the cave floor and walls, the formation of the cavity and the animals present, and gathers material for absolute dating.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Chauvet Cave",
+      "quote": "Formed in 1996, a multidisciplinary scientific team of more than fifteen people directed by Jean Clottes and then Jean-Michel Geneste, analyse remains on the floor and walls of the cave, study the formation and evolution of the cavity and the presence of animals and obtain information for absolute",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Chauvet Cave",
+        "title": "Chauvet cave | Archéologie | culture.gouv.fr",
+        "url": "https://archeologie.culture.gouv.fr/en/chauvet-cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting",
+        "carbon"
+      ],
+      "id": "chauvet-cave-78b747fa",
+      "kind": "interpretation",
+      "note": "Radiocarbon assays have been used to argue that the black series charcoal drawings date to the Aurignacian, more than 20,000 years earlier than traditional stylistic models suggest.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Chauvet Cave",
+      "quote": "Radiocarbon assays have been used to argue that the ‘black series’ charcoal drawings date to the Aurignacian period, more than 20 000 years earlier than traditional stylistic models would suggest.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Chauvet Cave",
+        "title": "An alternative chronology for the art of Chauvet cave | Antiquity | Cambridge Core",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/an-alternative-chronology-for-the-art-of-chauvet-cave/723AB31F4E88629A2B7323BDD4845450"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave",
+        "carbon"
+      ],
+      "id": "chauvet-cave-af5364ac",
+      "kind": "observation",
+      "note": "Stalagmite dating gives accurate ages for several geomorphological events in the cave history since 34,000 years ago.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Chauvet Cave",
+      "quote": "These results give the following information: firstly, accurate ages of several geomorphological events that have marked the cave's history since 34 kyr and, secondly, precisions concerning the climatic evolution in this area since the last déglaciation.",
+      "source": {
+        "class": "curated",
+        "credit": "Dominique Genty, Dominique Blamart, Bassam Ghaleb · 2005",
+        "title": "Apport des stalagmites pour l'étude de la grotte Chauvet : datations absolues U/Th (TIMS) et reconstitution paléoclimatique par les isotopes stables de la calcite",
+        "url": "https://doi.org/10.3406/bspf.2005.13336"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chauvet-cave-af5bd511",
+      "kind": "observation",
+      "note": "The cave has been closed to the public since 1994.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Chauvet Cave",
+      "quote": "The cave has been sealed off to the public since 1994.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chauvet Cave",
+        "url": "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chauvet-cave-d26e41a3",
+      "kind": "observation",
+      "note": "A landslide covered the cave's historical entrance, and evidence suggests the cave stayed untouched after a child's visit until it was discovered in 1994.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "After the child's visit to the cave, evidence suggests that due to a landslide that covered its historical entrance, the cave remained untouched until it was discovered in 1994.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chauvet Cave",
+        "url": "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "chauvet-cave-e7d14965",
+      "kind": "interpretation",
+      "note": "One drawing, later overlaid with a sketch of a deer, is reminiscent of a volcano spewing lava, similar to the regional volcanoes active at the time.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Chauvet Cave",
+      "quote": "One drawing, later overlaid with a sketch of a deer, is reminiscent of a volcano spewing lava, similar to the regional volcanoes that were active at the time.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chauvet Cave",
+        "url": "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Chauvet Cave"
+}

@@ -1,0 +1,101 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mori-shogunzuka-kofun-1fbf06ea",
+      "kind": "observation",
+      "note": "A fragment of a triangular plate of leather-bound armor was found in the ruins of the burial chamber, although the tomb was robbed in antiquity.",
+      "old": -1,
+      "part": "general",
+      "place": "Mori Shōgunzuka Kofun",
+      "quote": "a fragment of a triangular plate of leather-bound armor was found in the ruins of the burial chamber",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mori Shogunzuka Kofun",
+        "url": "https://en.wikipedia.org/wiki/Mori_Shogunzuka_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "mori-shogunzuka-kofun-66a772d5",
+      "kind": "observation",
+      "note": "At the base of the hill is the Shinano no Sato Historic Park, an archaeological park with reconstructions of pit dwellings and raised-floor dwellings.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Mori Shōgunzuka Kofun",
+      "quote": "At the base of the hill containing the Mori Shōgunzuka Kofun is the Shinano no Sato Historic Park ( 科野の里歴史公園 , Shinano-no-sato rikishi Kōen ) an archaeological park containing faux reconstructions of pit dwellings and raised floor dwellings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mori Shogunzuka Kofun",
+        "url": "https://en.wikipedia.org/wiki/Mori_Shogunzuka_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mori-shogunzuka-kofun-77888a55",
+      "kind": "observation",
+      "note": "The kofun was backfilled after a complete excavation survey in 1999, and no trace of it remains today.",
+      "old": -1,
+      "part": "general",
+      "place": "Mori Shōgunzuka Kofun",
+      "quote": "It was backfilled after a complete excavation survey in 1999, and no trace of it remains today.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mori Shogunzuka Kofun",
+        "url": "https://en.wikipedia.org/wiki/Mori_Shogunzuka_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "mori-shogunzuka-kofun-8ce3ff3b",
+      "kind": "observation",
+      "note": "The mound contains a double stone walled burial chamber, 7.6 meters wide, with a height of 2.3 meters.",
+      "old": -1,
+      "part": "general",
+      "place": "Mori Shōgunzuka Kofun",
+      "quote": "The mound contains a double stone walled burial chamber , 7.6 meters wide, with a height of 2.3 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mori Shogunzuka Kofun",
+        "url": "https://en.wikipedia.org/wiki/Mori_Shogunzuka_Kofun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "mori-shogunzuka-kofun-f782ff12",
+      "kind": "observation",
+      "note": "The Mori-Shōgunzuka Kofun stands on a ridge of Mount Ariake at an elevation of 490 meters, on the right bank of the Chikuma River, which flows through the southern part of the Nagano Basin.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Mori Shōgunzuka Kofun",
+      "quote": "located on a ridge of Mount Ariake at an elevation of 490 meters on the right bank of the Chikuma River , which flows through the southern part of the Nagano Basin",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mori Shogunzuka Kofun",
+        "url": "https://en.wikipedia.org/wiki/Mori_Shogunzuka_Kofun"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Mori Shōgunzuka Kofun"
+}

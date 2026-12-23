@@ -1,0 +1,141 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "takamatsuzuka-tomb-1059de7f",
+      "kind": "observation",
+      "note": "The tumulus was discovered in October 1970 when villagers digging a hole to store ginger found old cut stones.",
+      "old": -1,
+      "part": "general",
+      "place": "Takamatsuzuka Tomb",
+      "quote": "The tumulus was discovered October 1970 when villagers dug a hole to store ginger and found old cut stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Takamatsuzuka Tomb",
+        "url": "https://en.wikipedia.org/wiki/Takamatsuzuka_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "takamatsuzuka-tomb-44cd8c25",
+      "kind": "phase",
+      "note": "The tumulus was first estimated to date from the late 7th to early 8th century from bronze mirrors that survived looting; excavations in 2005 narrowed its construction to 694-710 CE, in the Fujiwara-kyō period.",
+      "old": 1306,
+      "part": "construction sequence and reuse",
+      "place": "Takamatsuzuka Tomb",
+      "quote": "The tumulus was estimated to have been built from the end of the 7th century to the beginning of the 8th century based on bronze mirrors that had survived looting, but further excavations in 2005 narrowed the time frame to between 694 and 710 during the Fujiwara-kyō period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Takamatsuzuka Tomb",
+        "url": "https://en.wikipedia.org/wiki/Takamatsuzuka_Tomb"
+      },
+      "young": 1290
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "takamatsuzuka-tomb-4ea9b2b2",
+      "kind": "observation",
+      "note": "Because of its small size and lack of historical documentation, the tumulus was thought unimportant until the stone burial chamber was opened and revealed a decorated kofun.",
+      "old": -1,
+      "part": "general",
+      "place": "Takamatsuzuka Tomb",
+      "quote": "Due to its small size and lack of historical documentation, the tumulus was regarded as unimportant until the horizontal entry stone burial chamber was opened, at which time it was realized that this was a decorated kofun .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Takamatsuzuka Tomb",
+        "url": "https://en.wikipedia.org/wiki/Takamatsuzuka_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "takamatsuzuka-tomb-5fcf13df",
+      "kind": "observation",
+      "note": "The burial chamber measures about 2.65 m north to south, 1.03 m east to west and 1.13 m high inside, a very small space.",
+      "old": -1,
+      "part": "general",
+      "place": "Takamatsuzuka Tomb",
+      "quote": "The dimensions of the chamber are about 2.65 meters from north-to-south, about 1.03 meters from east-to-west, and about 1.13 meters high (all interior dimensions), making it a very small space.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Takamatsuzuka Tomb",
+        "url": "https://en.wikipedia.org/wiki/Takamatsuzuka_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "takamatsuzuka-tomb-b11bb813",
+      "kind": "observation",
+      "note": "The burial chamber is built of cut tuff stones, has a passageway on the south side and is long in the north-south direction.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "The burial chamber is made of cut tuff stones, has a passageway on the south side, and is long in the north-south direction.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Takamatsuzuka Tomb",
+        "url": "https://en.wikipedia.org/wiki/Takamatsuzuka_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "takamatsuzuka-tomb-dcd1c84d",
+      "kind": "observation",
+      "note": "The tomb has a horizontal-entrance stone coffin made of stone slabs combined on a flat bottom stone, similar to that of the nearly contemporary Kitora Kofun.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Takamatsuzuka Tomb",
+      "quote": "It has an horizontal-entrance stone coffin made by combining slabs of stone on a flat bottom stone, similar to that of the near contemporary Kitora Kofun .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Takamatsuzuka Tomb",
+        "url": "https://en.wikipedia.org/wiki/Takamatsuzuka_Tomb"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "takamatsuzuka-tomb-f0d73c48",
+      "kind": "phase",
+      "note": "The tumulus was first estimated to date from the end of the 7th to the start of the 8th century from bronze mirrors that survived looting; excavations in 2005 narrowed this to 694-710, the Fujiwara-kyo period.",
+      "old": 1306,
+      "part": "construction sequence and reuse",
+      "place": "Takamatsuzuka Tomb",
+      "quote": "The tumulus was estimated to have been built from the end of the 7th century to the beginning of the 8th century based on bronze mirrors that had survived looting, but further excavations in 2005 narrowed the time frame to between 694 and 710 during the Fujiwara-kyō period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Takamatsuzuka Tomb",
+        "url": "https://en.wikipedia.org/wiki/Takamatsuzuka_Tomb"
+      },
+      "young": 1290
+    }
+  ],
+  "site": "Takamatsuzuka Tomb"
+}

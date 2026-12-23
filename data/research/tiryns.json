@@ -1,0 +1,324 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-1ba8fd4b",
+      "kind": "interpretation",
+      "note": "Researchers have hypothesised that the Mycenaean citadels of Tiryns and Midea, both founded on bedrock, record synchronised earthquake damage around 1190 BCE, at the end of the Mycenaean palatial period.",
+      "old": 3190,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Geology",
+      "quote": "Previously interpreted archaeological and geological field data from the Argive Basin, Greece, have been used to hypothesized that the nearby Late Bronze Age Mycenaean citadels of Tiryns and Midea, which settled on bedrock, might record synchronized co-seismic structural damage due to earthquake",
+      "source": {
+        "class": "curated",
+        "credit": "Héctor R. Hinojosa‐Prieto · 2020",
+        "title": "Estimation of the moment magnitude and local site effects of a postulated Late Bronze Age earthquake: Mycenaean citadels of Tiryns and Midea, Greece",
+        "url": "https://doi.org/10.4401/ag-7721"
+      },
+      "young": 3190
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "tiryns-2473c641",
+      "kind": "observation",
+      "note": "The remains of Tiryns are buried under up to 6 m of sediment.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Tiryns",
+      "quote": "Its remains are today buried by up to 6 m of sediment.",
+      "source": {
+        "class": "curated",
+        "credit": "Eberhard Zangger · 1994",
+        "title": "Landscape Changes around Tiryns during the Bronze Age",
+        "url": "https://doi.org/10.2307/506635"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-2f38a5f5",
+      "kind": "observation",
+      "note": "The walls are usually 6 m thick, and up to 17 m thick where the tunnels pass through them.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tiryns",
+      "quote": "The walls are quite thick, usually 6 meters, and up to 17 m at the points where the tunnels pass through.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tiryns",
+        "url": "https://en.wikipedia.org/wiki/Tiryns"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-43b40222",
+      "kind": "interpretation",
+      "note": "Researchers hypothesize that the Late Bronze Age Mycenaean citadels of Tiryns and Midea, built on bedrock, might record synchronized structural damage from earthquake ground-shaking.",
+      "old": -1,
+      "part": "host rock and sediment, construction sequence and reuse",
+      "place": "Geology",
+      "quote": "Previously interpreted archaeological and geological field data from the Argive Basin, Greece, have been used to hypothesized that the nearby Late Bronze Age Mycenaean citadels of Tiryns and Midea, which settled on bedrock, might record synchronized co-seismic structural damage due to earthquake",
+      "source": {
+        "class": "curated",
+        "credit": "Héctor R. Hinojosa‐Prieto · 2020",
+        "title": "Estimation of the moment magnitude and local site effects of a postulated Late Bronze Age earthquake: Mycenaean citadels of Tiryns and Midea, Greece",
+        "url": "https://doi.org/10.4401/ag-7721"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-45324d21",
+      "kind": "observation",
+      "note": "The floor was richly decorated with varied themes around the walls and between the columns of the fireplace.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tiryns",
+      "quote": "The floor was richly decorated with different themes in the area around the walls and the space between the columns of the fireplace.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tiryns",
+        "url": "https://en.wikipedia.org/wiki/Tiryns"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "tiryns-4c415f0e",
+      "kind": "observation",
+      "note": "To protect the lower town from future floods, the inhabitants of Tiryns built an artificial river diversion: a 10 m high dam and a 1.5 km long canal.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Tiryns",
+      "quote": "To protect the lower town from future floods the inhabitants of Tiryns installed an artificial river diversion consisting of a 10-m-high dam and a 1.5-km-long canal.",
+      "source": {
+        "class": "curated",
+        "credit": "Eberhard Zangger · 1994",
+        "title": "Landscape Changes around Tiryns during the Bronze Age",
+        "url": "https://doi.org/10.2307/506635"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-524714dc",
+      "kind": "observation",
+      "note": "The citadel entrance was always on the east side, but its position and form differed in each of the three construction phases.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The entrance of the citadel was always on the east side, but had a different position and form in each of the three construction phases.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tiryns",
+        "url": "https://en.wikipedia.org/wiki/Tiryns"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-64676bb9",
+      "kind": "interpretation",
+      "note": "Elites and other interested parties could mobilise large-scale, interlinked human and natural resources to carry out the monumental building programmes of the Argos Plain.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Tiryns",
+      "quote": "The elites and other parties with vested interests were able to mobilize large-scale interlinked human and natural resources to implement the known monumental building programmes in the Argos Plain.",
+      "source": {
+        "class": "curated",
+        "credit": "Ann Brysbaert · 2014",
+        "title": "Set in Stone? Socio-Economic Reflections on Human and Animal Resources in Monumental Architecture of Late Bronze Age Tiryns in the Argos Plain, Greece",
+        "url": "https://doi.org/10.71390/arctos.85076"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-81d0ebf2",
+      "kind": "observation",
+      "note": "The second section, dating to the end of the Mycenaean era, has small gates and many tunnels under triangular roofs that sheltered the inhabitants of the lower city in times of danger.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tiryns",
+      "quote": "In this second section, which dates to the end of the Mycenaean era, small gates and many tunnels occasionally open, covered with a triangular roof, which served as a refuge for the inhabitants of the lower city in times of danger.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tiryns",
+        "url": "https://en.wikipedia.org/wiki/Tiryns"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cyclopean"
+      ],
+      "id": "tiryns-983c68b5",
+      "kind": "observation",
+      "note": "Tiryns was notable for its palace, its Cyclopean tunnels and above all its walls, which earned it the Homeric epithet \"mighty walled Tiryns\".",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tiryns",
+      "quote": "Its most notable features were its palace, its Cyclopean tunnels and especially its walls, which gave the city its Homeric epithet of \"mighty walled Tiryns\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tiryns",
+        "url": "https://en.wikipedia.org/wiki/Tiryns"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-a27603f6",
+      "kind": "interpretation",
+      "note": "Drought, plague, earthquakes, conflict and catastrophic erosion, along with internal conflict and social issues visible in burnt destruction layers, have been investigated as causes of the collapse of the Mycenaean palaces.",
+      "old": -1,
+      "part": "unexcavated extent",
+      "place": "Tiryns",
+      "quote": "Both external (drought, plague, earthquakes, conflict, catastrophic erosion) and internal (conflict, social issues visible in burnt destruction layers) factors affecting and eventually causing the collapse of the Mycenaean palaces have been investigated, 1 and further studies are on-going.2",
+      "source": {
+        "class": "curated",
+        "credit": "Ann Brysbaert · 2014",
+        "title": "Set in Stone? Socio-Economic Reflections on Human and Animal Resources in Monumental Architecture of Late Bronze Age Tiryns in the Argos Plain, Greece",
+        "url": "https://doi.org/10.71390/arctos.85076"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-b6a5ef09",
+      "kind": "observation",
+      "note": "The floor shows where the royal throne stood, in the middle of the eastern wall.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tiryns",
+      "quote": "In the middle of the eastern wall is visible in the floor the place that corresponded to the royal throne.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tiryns",
+        "url": "https://en.wikipedia.org/wiki/Tiryns"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "tiryns-d413be8a",
+      "kind": "observation",
+      "note": "Stratigraphy under the city walls shows cultural horizons alternating with single flood periods, interrupted by phases of human activity.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Tiryns",
+      "quote": "The stratigraphy under the walls of the city showed cultural horizons and single flood periods, which were interrupted by phases of human activity.",
+      "source": {
+        "class": "curated",
+        "credit": "Thomas Birndorfer · 2021",
+        "title": "Geoarchäologische Untersuchungen in Tiryns und Stymphalia (Peloponnes, Griechenland)",
+        "url": "https://macau.uni-kiel.de/receive/macau_mods_00001585"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-d8ec35eb",
+      "kind": "observation",
+      "note": "Three springs fed the compound: one on the west side of the large courtyard, reached by a secret entrance, and two at the end of the north side of the wall, reached through two tunnels in the wall.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Three springs fed into the compound, one in the western side of the large courtyard which could be accessed by a secret entrance, and two at the end of north side of the wall, accessed via two tunnels in the wall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tiryns",
+        "url": "https://en.wikipedia.org/wiki/Tiryns"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "tiryns-db833d2a",
+      "kind": "observation",
+      "note": "In the north-west lower city of Tiryns a spolia block was re-used as a threshold or stair.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "",
+      "quote": "Fig. 4/ Tiryns, NW lower city, spolia block re-used as threshold or stair.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Tiryns",
+        "title": "Tiryns, Lower City - 2015",
+        "url": "https://chronique.efa.gr?r=report&id=5591"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiryns-e94a7e2e",
+      "kind": "observation",
+      "note": "The lateral compartments of the palace seem to have had a second floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tiryns",
+      "quote": "The lateral compartments of the palace seem to have a second floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tiryns",
+        "url": "https://en.wikipedia.org/wiki/Tiryns"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "tiryns-ede19eca",
+      "kind": "observation",
+      "note": "At the gate a tower stood on the left and an arm of the wall on the right, so attackers had to cross a very narrow corridor while defenders struck from above and from both sides.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Shafts",
+      "quote": "Left there was a tower and to the right was the arm of the wall, so the gate was well protected, since the attackers were forced to cross a very narrow corridor, while the defense could hit them from above and from both sides.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tiryns",
+        "url": "https://en.wikipedia.org/wiki/Tiryns"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Tiryns"
+}

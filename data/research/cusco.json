@@ -1,0 +1,1866 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-02a6b5d1",
+      "kind": "phase",
+      "note": "The Cuzco Rebellion of 1814 was initiated by the Angulo brothers and Brigadier Mateo Pumacahua.",
+      "old": 186,
+      "part": "Cuzco Rebellion",
+      "place": "",
+      "quote": "In 1814, a new uprising against the viceregal administration occurred. The Cuzco Rebellion , initiated in 1814 by the Angulo brothers",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 186
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-040041e3",
+      "kind": "interpretation",
+      "note": "A sunken court, ritual canals and human burials were found in a ceremonial sector at Yuthu.",
+      "old": -1,
+      "part": "ceremonial sector",
+      "place": "",
+      "quote": "a sunken court, ritual canals, and human burials were found in a sector that was used for ceremonial activities during the early occupation of Yuthu",
+      "source": {
+        "class": "curated",
+        "credit": "Allison R. Davis · 2010",
+        "title": "Excavations at Yuthu A community study of an early village in Cusco, Peru (400-100 BC)",
+        "url": "https://hdl.handle.net/2027.42/77894"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-0435270d",
+      "kind": "interpretation",
+      "note": "City declared a UNESCO World Heritage Site in 1983 under the title City of Cusco.",
+      "old": -1,
+      "part": "UNESCO World Heritage designation",
+      "place": "",
+      "quote": "In 1983, Cusco was declared a World Heritage Site by UNESCO with the title \" City of Cusco \"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-076fb6ed",
+      "kind": "observation",
+      "note": "Excavations at Yuthu were conducted over three seasons from 2005 to 2007.",
+      "old": -1,
+      "part": "Yuthu",
+      "place": "",
+      "quote": "Using data that I collected from the site of Yuthu during three seasons of excavation (2005-2007)",
+      "source": {
+        "class": "curated",
+        "credit": "Allison R. Davis · 2010",
+        "title": "Excavations at Yuthu A community study of an early village in Cusco, Peru (400-100 BC)",
+        "url": "https://hdl.handle.net/2027.42/77894"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-092b107a",
+      "kind": "interpretation",
+      "note": "Siege of Cuzco by Manco Inca Yupanqui in 1536 lasted 10 months and failed.",
+      "old": -1,
+      "part": "Siege of Cuzco",
+      "place": "",
+      "quote": "During the Siege of Cuzco of 1536 by Manco Inca Yupanqui , a leader of the Sapa Inca , he took control of the city from the Spanish. Although the siege lasted 10 months, it was ultimately unsuccessful.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-09d34c4f",
+      "kind": "phase",
+      "note": "Cusco served as the last colonial capital under Viceroy José de la Serna between 31 December 1821 and December 1824.",
+      "old": 179,
+      "part": "last colonial capital",
+      "place": "",
+      "quote": "Cusco became the last colonial capital during the rule of Viceroy José de la Serna , who held that position from this city between 31 December 1821, and December 1824",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 176
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-0be48cfd",
+      "kind": "interpretation",
+      "note": "Neo-Inca State at Vilcabamba survived another 36 years after Manco's retreat.",
+      "old": -1,
+      "part": "Survival of Neo-Inca State",
+      "place": "",
+      "quote": "There his state survived another 36 years but he was never able to return to Cuzco.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "cusco-0edc1516",
+      "kind": "observation",
+      "note": "Tipón, near Cusco, has working water channels in wide terraces.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tipón",
+      "quote": "Tipón , with working water channels in wide terraces",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-1251437a",
+      "kind": "interpretation",
+      "note": "The ceque system was maintained by ayllus who made offerings to the shrines.",
+      "old": -1,
+      "part": "ceque system",
+      "place": "Qurikancha",
+      "quote": "This elaborate network, maintained by ayllus (kin groups) that made offerings to the shrines in their area, organized the city both temporally and spiritually.",
+      "source": {
+        "class": "curated",
+        "credit": "Brian S. Bauer · 1998",
+        "title": "The Sacred Landscape of the Inca: The Cusco Ceque System",
+        "url": "https://doi.org/10.7560/708655"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-17165376",
+      "kind": "interpretation",
+      "note": "All ruptures on the Tambomachay Fault predate Inca times.",
+      "old": -1,
+      "part": "Tambomachay Fault",
+      "place": "",
+      "quote": "All of the ruptures predate Inca times (>1 ka).",
+      "source": {
+        "class": "curated",
+        "credit": "Lorena Rosell, Carlos Benavente, Swann Zérathe, Sam Wimpenny et al. · 2023",
+        "title": "Holocene Earthquakes on the Tambomachay Fault near Cusco, Central Andes",
+        "url": "https://doi.org/10.55575/tektonika2023.1.2.27"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-182bed24",
+      "kind": "phase",
+      "note": "The Iglesia del Triunfo was built in 1539 on foundations of the Palace of Viracocha Inca.",
+      "old": 461,
+      "part": "Iglesia del Triunfo on Viracocha palace foundations",
+      "place": "",
+      "quote": "The first cathedral built in Cusco is the Iglesia del Triunfo , built in 1539 on the foundations of the Palace of Viracocha Inca .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 461
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "cusco-19a1df7a",
+      "kind": "interpretation",
+      "note": "Carbon-14 dating of Saksaywaman established Killke construction of the fortress about 1100 AD.",
+      "old": -1,
+      "part": "Killke construction of Saksaywaman",
+      "place": "Saksaywaman",
+      "quote": "Carbon-14 dating of Saksaywaman , the walled complex outside Cusco, established that Killke constructed the fortress about 1100 AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-1caea339",
+      "kind": "interpretation",
+      "note": "The most recent earthquake on the Tambomachay Fault occurred between 1.2 and 0.9 ka.",
+      "old": -1,
+      "part": "Tambomachay Fault",
+      "place": "",
+      "quote": "the most recent earthquake between 1.2 and 0.9 ka",
+      "source": {
+        "class": "curated",
+        "credit": "Lorena Rosell, Carlos Benavente, Swann Zérathe, Sam Wimpenny et al. · 2023",
+        "title": "Holocene Earthquakes on the Tambomachay Fault near Cusco, Central Andes",
+        "url": "https://doi.org/10.55575/tektonika2023.1.2.27"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-2858e892",
+      "kind": "interpretation",
+      "note": "Anthem composed by Roberto Ojeda Campana with lyrics by Luis Nieto Miranda in 1944.",
+      "old": -1,
+      "part": "Composition of the anthem",
+      "place": "",
+      "quote": "The Anthem of Cusco was composed by Roberto Ojeda Campana with lyrics by Luis Nieto Miranda in 1944.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-2939098f",
+      "kind": "interpretation",
+      "note": "Alcaldes and regidores established 24 March 1534, including Gonzalo and Juan Pizarro.",
+      "old": -1,
+      "part": "Establishment of alcaldes and regidores",
+      "place": "",
+      "quote": "Alcaldes were established and regidores on 24 March 1534, which included the brothers Gonzalo Pizarro and Juan Pizarro .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-2a4c6086",
+      "kind": "observation",
+      "note": "The Dominican Priory and Church of Santo Domingo were built on top of the Qurikancha, the Temple of the Sun.",
+      "old": -1,
+      "part": "Santo Domingo over Qurikancha",
+      "place": "Qurikancha",
+      "quote": "The Dominican Priory and Church of Santo Domingo, which were built on top of the impressive Qurikancha (Temple of the Sun)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "cusco-2bc0ad76",
+      "kind": "phase",
+      "note": "Carbon-14 dating of Saksaywaman established that the Killke built the fortress about 1100 AD, before Inca expansion of the complex.",
+      "old": 900,
+      "part": "Killke construction of Saksaywaman",
+      "place": "Sacsayhuamán",
+      "quote": "Carbon-14 dating of Saksaywaman , the walled complex outside Cusco, established that Killke constructed the fortress about 1100 AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-2cc69169",
+      "kind": "interpretation",
+      "note": "First three Spaniards reached the city in May 1533 collecting for Atahualpa's Ransom Room.",
+      "old": -1,
+      "part": "Arrival of first three Spaniards",
+      "place": "",
+      "quote": "The first three Spaniards arrived in the city in May 1533, after the Battle of Cajamarca , collecting for Atahualpa 's Ransom Room .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-33699481",
+      "kind": "interpretation",
+      "note": "The ceremonial structure at Yuthu was eventually abandoned while mummy veneration continued.",
+      "old": -1,
+      "part": "ceremonial center",
+      "place": "",
+      "quote": "The structure in the ceremonial center was eventually abandoned while mummy veneration continued.",
+      "source": {
+        "class": "curated",
+        "credit": "Allison R. Davis · 2010",
+        "title": "Excavations at Yuthu A community study of an early village in Cusco, Peru (400-100 BC)",
+        "url": "https://hdl.handle.net/2027.42/77894"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-386ab6de",
+      "kind": "phase",
+      "note": "The study frames its settlement analysis within a Late Formative span of 600 BCE to 200 CE for the Cusco region.",
+      "old": 2600,
+      "part": "Late Formative Period",
+      "place": "",
+      "quote": "during the Late Formative Period (600 BCE − 200 CE)",
+      "source": {
+        "class": "curated",
+        "credit": "Matthew T. Brown, Camille Weinberg, Nicole D. Payntar, Lia Tsesmeli et al. · 2025",
+        "title": "Ecological Variation and Early Village Organization in Formative Cusco, Peru: A GIS-Based Approach",
+        "url": "https://doi.org/10.1016/j.jasrep.2025.105383"
+      },
+      "young": 1800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cusco-3901f18a",
+      "kind": "observation",
+      "note": "The city was declared a World Heritage Site by UNESCO in 1983 under the title City of Cusco.",
+      "old": -1,
+      "part": "UNESCO World Heritage inscription",
+      "place": "",
+      "quote": "In 1983, Cusco was declared a World Heritage Site by UNESCO with the title \" City of Cusco \".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "cusco-398e919c",
+      "kind": "interpretation",
+      "note": "The Jesuit church was built over an underground chapel, a subsurface element of the standing structure.",
+      "old": -1,
+      "part": "underground chapel",
+      "place": "Church of the Society of Jesus",
+      "quote": "It was built over an underground chapel",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "cusco-39d7e618",
+      "kind": "observation",
+      "note": "Inkilltambo in Cusco is described as rock-cut architecture engaged directly with the geological substrate.",
+      "old": -1,
+      "part": "rock-cut architecture",
+      "place": "Inkilltambo",
+      "quote": "Rock-cut architecture constitutes key cultural infrastructure in many ancient societies, shaping ritual, spatial, and symbolic practices through direct engagement with the geological substrate",
+      "source": {
+        "class": "curated",
+        "credit": "Carlos Guillermo Vargas Febres, Luis Fernando Garcés Giraldo, David Alberto García Arang, Ernesto Favio Salazar Pilares · 2026",
+        "title": "Comparative analysis between Inkilltambo in Cusco, Peru, and the Longmen Caves in Henan, China",
+        "url": "https://doi.org/10.36922/jcau025350070"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-3d3f98c1",
+      "kind": "observation",
+      "note": "The 1950 earthquake exposed Inca granite retaining walls at Qurikancha that had been hidden beneath colonial construction.",
+      "old": -1,
+      "part": "Qurikancha granite retaining walls",
+      "place": "Qurikancha",
+      "quote": "the granite retaining walls of the Qurikancha were exposed",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "cusco-3f3a88f0",
+      "kind": "interpretation",
+      "note": "Colonists used the Qurikancha structure as a foundation for the Renaissance-style Convent of Santo Domingo.",
+      "old": -1,
+      "part": "Convent of Santo Domingo over Qurikancha",
+      "place": "Santo Domingo",
+      "quote": "With this structure as a foundation, colonists built the Convent of Santo Domingo in the Renaissance style.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-401e3afb",
+      "kind": "phase",
+      "note": "Many buildings damaged in 1950 had already been impacted by an earthquake only nine years earlier.",
+      "old": 59,
+      "part": "1941 earthquake",
+      "place": "",
+      "quote": "Many of the buildings damaged in 1950 had been impacted by an earthquake only nine years previously",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 59
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cusco-40753e6a",
+      "kind": "phase",
+      "note": "The city fell to Huáscar's sphere during the Inca Civil War after Huayna Capac died in 1528.",
+      "old": 472,
+      "part": "Inca Civil War alignment with Huáscar",
+      "place": "",
+      "quote": "The city fell to the sphere of Huáscar during the Inca Civil War after the death of Huayna Capac in 1528.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 472
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-40ba70df",
+      "kind": "interpretation",
+      "note": "Mayor's 1976 ordinance banned the traditional spelling and ordered Cusco in municipal publications.",
+      "old": -1,
+      "part": "Spelling ordinance",
+      "place": "",
+      "quote": "In 1976, the city mayor signed an ordinance banning the traditional spelling and ordering the use of a new spelling, Cusco , in municipality publications.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-46ba2c55",
+      "kind": "phase",
+      "note": "Patriot troops entered Cusco on 25 December 1824 under Gamarra's command, ending colonial intendancy.",
+      "old": 176,
+      "part": "patriot entry into Cusco",
+      "place": "",
+      "quote": "On 25 December 1824, patriot troops entered the city under Gamarra's command",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 176
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cusco-4776ae5d",
+      "kind": "phase",
+      "note": "Manco Inca Yupanqui besieged Cuzco in 1536; the ten-month siege ultimately failed and he retreated to Vilcabamba.",
+      "old": 464,
+      "part": "Siege of Cuzco by Manco Inca",
+      "place": "",
+      "quote": "During the Siege of Cuzco of 1536 by Manco Inca Yupanqui , a leader of the Sapa Inca , he took control of the city from the Spanish.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 464
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-497e7867",
+      "kind": "interpretation",
+      "note": "Violent earthquake in 1650 destroyed almost all colonial-era buildings.",
+      "old": -1,
+      "part": "Earthquake destruction",
+      "place": "",
+      "quote": "In 1650, a violent earthquake destroyed almost all the colonial-era buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-4b200a6a",
+      "kind": "interpretation",
+      "note": "Sacsayhuamán was later expanded by the Inca, after the initial Killke construction.",
+      "old": -1,
+      "part": "Inca expansion of Sacsayhuamán",
+      "place": "Sacsayhuamán",
+      "quote": "Sacsayhuamán was expanded by the Inca .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-4b817680",
+      "kind": "interpretation",
+      "note": "Inca expansion and occupation of the Saksaywaman complex is placed in the 13th century.",
+      "old": -1,
+      "part": "Inca expansion and occupation of Saksaywaman",
+      "place": "Saksaywaman",
+      "quote": "The Inca later expanded and occupied the complex in the 13th century.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-4bfccb75",
+      "kind": "observation",
+      "note": "Restoration at Santo Domingo revealed Inca masonry previously obscured by later superstructure without damaging the colonial heritage.",
+      "old": -1,
+      "part": "Inca masonry beneath Santo Domingo",
+      "place": "Santo Domingo",
+      "quote": "Restoration work at the Santo Domingo complex exposed the Inca masonry formerly obscured by the superstructure",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-4e23bae0",
+      "kind": "observation",
+      "note": "Brian Bauer directed a project documenting the ceque system between 1990 and 1995.",
+      "old": -1,
+      "part": "ceque system",
+      "place": "Qurikancha",
+      "quote": "From 1990 to 1995, Brian Bauer directed a major project to document the ceque system of Cusco.",
+      "source": {
+        "class": "curated",
+        "credit": "Brian S. Bauer · 1998",
+        "title": "The Sacred Landscape of the Inca: The Cusco Ceque System",
+        "url": "https://doi.org/10.7560/708655"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-5bce0240",
+      "kind": "observation",
+      "note": "The Museo de Qoricancha Temple is among the museums located at churches in Cusco.",
+      "old": -1,
+      "part": "Museum of Qoricancha Temple",
+      "place": "Qurikancha",
+      "quote": "There are also some museums located at churches, like the Museum and Convent of San Francisco and the Museum of Qoricancha Temple",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-5fb787d8",
+      "kind": "interpretation",
+      "note": "The cathedral was built between 1560 and 1664, using stone from nearby quarries plus red granite blocks taken from Saksaywaman.",
+      "old": -1,
+      "part": "cathedral construction",
+      "place": "Santo Domingo",
+      "quote": "The main basilica cathedral of the city was built between 1560 and 1664. The main material used was stone, which was extracted from nearby quarries, although some blocks of red granite were taken from the fortress of Saksaywaman.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "cusco-600665de",
+      "kind": "interpretation",
+      "note": "The streets and urban layout are described as following an order responding to the orientation of the sun.",
+      "old": -1,
+      "part": "street orientation",
+      "place": "",
+      "quote": "The streets and the entire urban layout followed an order that responded to the orientation of the sun",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-6371b82c",
+      "kind": "interpretation",
+      "note": "At Qurikancha only a curved outer wall and partial inner-temple ruins survive after Spanish plundering.",
+      "old": -1,
+      "part": "curved outer wall and inner temple ruins",
+      "place": "Qurikancha",
+      "quote": "Nowadays, only a curved outer wall and partial ruins of the inner temple remain at the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "cusco-6440a8ef",
+      "kind": "interpretation",
+      "note": "Chroniclers describe a Sacred Garden before the temple with gold plants, silver stems, gold corn-cobs and twenty gold llamas and herders.",
+      "old": -1,
+      "part": "Sacred Garden of gold and silver",
+      "place": "Qurikancha",
+      "quote": "Spanish chroniclers describe the Sacred Garden in front of the temple as a garden of golden plants with leaves of beaten gold, stems of silver, solid gold corn-cobs and 20 life-size llamas and their herders all in solid gold.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cusco-6634e428",
+      "kind": "phase",
+      "note": "The Spanish reestablished the city on 23 March 1534, with most of it constructed over monuments left from the Inca Empire.",
+      "old": 466,
+      "part": "Spanish reestablishment of the city",
+      "place": "",
+      "quote": "reestablished on 23 March 1534, with most of the city being constructed over monuments left from the Inca Empire.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 466
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-68e6be1b",
+      "kind": "interpretation",
+      "note": "The Stone of Twelve Angles on Hatun Rumiyoq street is cited as an emblem of ancient stonework near the former palace of Inca Roca.",
+      "old": -1,
+      "part": "Stone of Twelve Angles",
+      "place": "",
+      "quote": "one can see the Stone of Twelve Angles , which is viewed as a marvel of ancient stonework and has become emblematic of the city's history",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-6d4ff6cf",
+      "kind": "interpretation",
+      "note": "A trench across moraine crests on the Tambomachay Fault revealed three surface-rupturing earthquakes.",
+      "old": -1,
+      "part": "Tambomachay Fault",
+      "place": "",
+      "quote": "We also excavated a trench across the moraine crests. By reconstructing the trench stratigraphy with radiocarbon dating, we identified three surface-rupturing earthquakes over the last 8–9 ka.",
+      "source": {
+        "class": "curated",
+        "credit": "Lorena Rosell, Carlos Benavente, Swann Zérathe, Sam Wimpenny et al. · 2023",
+        "title": "Holocene Earthquakes on the Tambomachay Fault near Cusco, Central Andes",
+        "url": "https://doi.org/10.55575/tektonika2023.1.2.27"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "cusco-6d9ecf50",
+      "kind": "phase",
+      "note": "Appliques from Marcavalle, an early Huatanay Valley settlement dated 1100–700 BCE, are treated as a characteristic early Cusco art expression.",
+      "old": 3100,
+      "part": "Marcavalle applique assemblage",
+      "place": "",
+      "quote": "the archaeological site of Marcavalle, an early settlement (1100 - 700 BCE) located at the Huatanay Valley in Cusco, Peru",
+      "source": {
+        "class": "curated",
+        "credit": "Gori Tumi Echevarría López, Luz Marina Monrroy Quiñones · 2022",
+        "title": "The applique, an ancient decorative expression from the early societies of Cusco, Peru",
+        "url": "https://doi.org/10.4314/ijma.v2i17.3"
+      },
+      "young": 2700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-6ffb4d46",
+      "kind": "interpretation",
+      "note": "Killke occupation of the region is given as 900 to 1200 AD, before Inca arrival in the 13th century.",
+      "old": -1,
+      "part": "Killke occupation of the region",
+      "place": "",
+      "quote": "The Killke people occupied the region from 900 to 1200 AD, prior to the arrival of the Inca in the 13th century.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-700c0a9c",
+      "kind": "interpretation",
+      "note": "The oldest earthquake on the Tambomachay Fault occurred between 8.5 and 8.3 ka.",
+      "old": -1,
+      "part": "Tambomachay Fault",
+      "place": "",
+      "quote": "The oldest earthquake occurred between 8.5 and 8.3 ka",
+      "source": {
+        "class": "curated",
+        "credit": "Lorena Rosell, Carlos Benavente, Swann Zérathe, Sam Wimpenny et al. · 2023",
+        "title": "Holocene Earthquakes on the Tambomachay Fault near Cusco, Central Andes",
+        "url": "https://doi.org/10.55575/tektonika2023.1.2.27"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-7e35f0d7",
+      "kind": "interpretation",
+      "note": "Flag introduced in 1973 by Raúl Montesinos Espejo for his radio station's 25th anniversary.",
+      "old": -1,
+      "part": "Introduction of the city flag",
+      "place": "",
+      "quote": "This flag was introduced in 1973 by Raúl Montesinos Espejo in celebration of the 25th anniversary of his Tawantinsuyo Radio station.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "cusco-7f2c83e5",
+      "kind": "interpretation",
+      "note": "Red granite blocks from Saksaywaman were reused in the cathedral fabric, a documented transfer of stone.",
+      "old": -1,
+      "part": "red granite blocks from Saksaywaman",
+      "place": "Santo Domingo",
+      "quote": "some blocks of red granite were taken from the fortress of Saksaywaman",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-8114ffe9",
+      "kind": "observation",
+      "note": "The Spanish replaced indigenous temples with Catholic churches and Inca palaces with mansions for the invaders.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Cusco",
+      "quote": "The Spanish replaced indigenous temples with Catholic churches, and Inca palaces with mansions for the invaders.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-8177b5e4",
+      "kind": "interpretation",
+      "note": "The ceque system radiated from the Coricancha, a central temple in Cusco.",
+      "old": -1,
+      "part": "ceque system",
+      "place": "Qurikancha",
+      "quote": "From a center known as the Coricancha (Golden Enclosure) or the Temple of the Sun, a system of 328 huacas (shrines) arranged along 42 ceques (lines) radiated out toward the mountains surrounding the city.",
+      "source": {
+        "class": "curated",
+        "credit": "Brian S. Bauer · 1998",
+        "title": "The Sacred Landscape of the Inca: The Cusco Ceque System",
+        "url": "https://doi.org/10.7560/708655"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "cusco-818c616e",
+      "kind": "observation",
+      "note": "Water channels are one of the analytical dimensions operationalized in the Inkilltambo study.",
+      "old": -1,
+      "part": "water channels",
+      "place": "Inkilltambo",
+      "quote": "operationalized analytical dimensions such as lithology (rock), ritual space, topography, landscape, water channels, public space, spatiality, and functionality",
+      "source": {
+        "class": "curated",
+        "credit": "Carlos Guillermo Vargas Febres, Luis Fernando Garcés Giraldo, David Alberto García Arang, Ernesto Favio Salazar Pilares · 2026",
+        "title": "Comparative analysis between Inkilltambo in Cusco, Peru, and the Longmen Caves in Henan, China",
+        "url": "https://doi.org/10.36922/jcau025350070"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cusco-8595dd58",
+      "kind": "phase",
+      "note": "A violent earthquake in 1650 destroyed almost all the colonial-era buildings of the city.",
+      "old": 350,
+      "part": "Earthquake destruction of colonial buildings",
+      "place": "",
+      "quote": "In 1650, a violent earthquake destroyed almost all the colonial-era buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 350
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-875b3232",
+      "kind": "phase",
+      "note": "Earthquakes around Cusco severely damaged the city in pre-hispanic times, 1650 and 1950 CE.",
+      "old": 2000,
+      "part": "Tambomachay Fault",
+      "place": "",
+      "quote": "A system of active normal faults around the city of Cusco have severely damaged the city in major earthquakes in pre-hispanic times, 1650 and 1950 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Lorena Rosell, Carlos Benavente, Swann Zérathe, Sam Wimpenny et al. · 2023",
+        "title": "Holocene Earthquakes on the Tambomachay Fault near Cusco, Central Andes",
+        "url": "https://doi.org/10.55575/tektonika2023.1.2.27"
+      },
+      "young": 50
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "cusco-8ac7ff30",
+      "kind": "observation",
+      "note": "The Killke built a major temple near Saksaywaman, an aqueduct (Pukyus) and a roadway connecting earlier structures.",
+      "old": -1,
+      "part": "water management",
+      "place": "Shafts",
+      "quote": "The Killke built a major temple near Saksaywaman, as well as an aqueduct ( Pukyus ) and roadway connecting prehistoric structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cusco-8b60f126",
+      "kind": "phase",
+      "note": "Francisco Pizarro officially arrived in Cusco on 15 November 1533, nineteen months after the city's capture.",
+      "old": 467,
+      "part": "Pizarro's official arrival",
+      "place": "",
+      "quote": "On 15 November 1533 Francisco Pizarro officially arrived in Cusco.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 467
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-8ba9f486",
+      "kind": "interpretation",
+      "note": "The dating implies a Holocene-average fault slip rate of 0.3 ± 0.1 mm/yr.",
+      "old": -1,
+      "part": "Tambomachay Fault",
+      "place": "",
+      "quote": "implying a Holocene-average fault slip rate of 0.3 ± 0.1 mm/yr",
+      "source": {
+        "class": "curated",
+        "credit": "Lorena Rosell, Carlos Benavente, Swann Zérathe, Sam Wimpenny et al. · 2023",
+        "title": "Holocene Earthquakes on the Tambomachay Fault near Cusco, Central Andes",
+        "url": "https://doi.org/10.55575/tektonika2023.1.2.27"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-8cd55da6",
+      "kind": "interpretation",
+      "note": "The moraines were dated to 13.8 ± 0.6 ka using 10Be cosmogenic surface-exposure dating of embedded boulders.",
+      "old": -1,
+      "part": "moraines",
+      "place": "",
+      "quote": "We determine a 13.8 ± 0.6 ka depositional age of these moraines using 10Be cosmogenic surface-exposure dating of boulders embedded in the moraines",
+      "source": {
+        "class": "curated",
+        "credit": "Lorena Rosell, Carlos Benavente, Swann Zérathe, Sam Wimpenny et al. · 2023",
+        "title": "Holocene Earthquakes on the Tambomachay Fault near Cusco, Central Andes",
+        "url": "https://doi.org/10.55575/tektonika2023.1.2.27"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-8f254ef8",
+      "kind": "observation",
+      "note": "The Inca urban plan adapted to the rugged Andean topography at 3,399 meters above sea level.",
+      "old": -1,
+      "part": "urban plan",
+      "place": "",
+      "quote": "they responded with different design strategies to the rugged topography of the Andean area at 3,399 meters above sea level",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-903cc4bb",
+      "kind": "interpretation",
+      "note": "Coat of arms officially adopted in 1986.",
+      "old": -1,
+      "part": "Adoption of the coat of arms",
+      "place": "",
+      "quote": "The Coat of arms of Cusco was officially adopted in 1986",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-94f4fa12",
+      "kind": "observation",
+      "note": "Geomorphological and paleoseismological evidence shows multiple Holocene earthquakes on the Tambomachay Fault, a 20 km-long normal fault along the northern margin of the Cusco Basin.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Geology",
+      "quote": "We present new geomorphological and paleoseismological evidence for multiple Holocene earthquakes on the Tambomachay Fault, a 20 km-long normal fault that runs along the northern margin of the Cusco Basin.",
+      "source": {
+        "class": "curated",
+        "credit": "Lorena Rosell, Carlos Benavente, Swann Zérathe, Sam Wimpenny et al. · 2023",
+        "title": "Holocene Earthquakes on the Tambomachay Fault near Cusco, Central Andes",
+        "url": "https://doi.org/10.55575/tektonika2023.1.2.27"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-956b0e14",
+      "kind": "phase",
+      "note": "A major earthquake on 21 May 1950 damaged more than one third of the city's structures.",
+      "old": 50,
+      "part": "1950 earthquake",
+      "place": "",
+      "quote": "A major earthquake on 21 May 1950 damaged more than one third of the city's structures",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 50
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-97de40be",
+      "kind": "phase",
+      "note": "The Church of the Society of Jesus was begun by the Jesuits in 1576 on foundations attributed to Wayna Qhapaq's palace.",
+      "old": 424,
+      "part": "Jesuit construction start",
+      "place": "Church of the Society of Jesus",
+      "quote": "whose construction was initiated by the Jesuits in 1576 on the foundations of the Amarucancha or the palace of the Inca ruler Wayna Qhapaq",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 424
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "cusco-9a087da1",
+      "kind": "interpretation",
+      "note": "Garcilaso de la Vega's chronicle attributes to Qurikancha a large solid golden disc studded with precious stones representing Inti.",
+      "old": -1,
+      "part": "golden sun disc",
+      "place": "Qurikancha",
+      "quote": "Qurikancha was said to have featured a large solid golden disc that was studded with precious stones and represented the Inca Sun God – Inti.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cusco-9a54dbd9",
+      "kind": "phase",
+      "note": "Atahualpa's generals captured the city in April 1532 at the Battle of Quipaipan.",
+      "old": 468,
+      "part": "Capture at the Battle of Quipaipan",
+      "place": "",
+      "quote": "It was captured by the generals of Atahualpa in April 1532 in the Battle of Quipaipan .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 468
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-a092283b",
+      "kind": "phase",
+      "note": "Yuthu was occupied during the Formative period, 400-100 BC.",
+      "old": 2400,
+      "part": "Yuthu",
+      "place": "",
+      "quote": "This project is the first systematic excavation in the region focused on the Formative period (400-100 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Allison R. Davis · 2010",
+        "title": "Excavations at Yuthu A community study of an early village in Cusco, Peru (400-100 BC)",
+        "url": "https://hdl.handle.net/2027.42/77894"
+      },
+      "young": 2100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-a21e67b3",
+      "kind": "interpretation",
+      "note": "A first complex founded in 1536 was destroyed by the 1650 earthquake and rebuilding was completed in 1675.",
+      "old": -1,
+      "part": "foundation, 1650 destruction and 1675 rebuilding",
+      "place": "",
+      "quote": "Its foundation dates from 1536. The first complex was destroyed by the earthquake of 1650. Its rebuilding was completed in 1675.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-a7fe3c57",
+      "kind": "interpretation",
+      "note": "Spanish reestablishment of the city dated 23 March 1534.",
+      "old": -1,
+      "part": "Spanish reestablishment",
+      "place": "",
+      "quote": "The region was conquered in the 16th century by the Spanish and reestablished on 23 March 1534",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-ac582181",
+      "kind": "interpretation",
+      "note": "A second earthquake on the Tambomachay Fault occurred between 6.8 and 5.5 kyrs.",
+      "old": -1,
+      "part": "Tambomachay Fault",
+      "place": "",
+      "quote": "a second event between 6.8 and 5.5 kyrs",
+      "source": {
+        "class": "curated",
+        "credit": "Lorena Rosell, Carlos Benavente, Swann Zérathe, Sam Wimpenny et al. · 2023",
+        "title": "Holocene Earthquakes on the Tambomachay Fault near Cusco, Central Andes",
+        "url": "https://doi.org/10.55575/tektonika2023.1.2.27"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-ad2dfe24",
+      "kind": "phase",
+      "note": "Pizarro sacked much of the Inca city in 1535, a terminus for the standing Inca buildings described.",
+      "old": 465,
+      "part": "Spanish sack of Cusco",
+      "place": "",
+      "quote": "The Spanish explorer Pizarro sacked much of the Inca city in 1535.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 465
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-af050854",
+      "kind": "interpretation",
+      "note": "Flag officially adopted by the Municipality of Cusco in 1978.",
+      "old": -1,
+      "part": "Official adoption of the flag",
+      "place": "",
+      "quote": "Its popularity led to its official adoption by the Municipality of Cusco in 1978.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cusco-af747e87",
+      "kind": "phase",
+      "note": "The first three Spaniards arrived in the city in May 1533, after the Battle of Cajamarca, collecting for Atahualpa's Ransom Room.",
+      "old": 467,
+      "part": "First Spanish arrival",
+      "place": "",
+      "quote": "The first three Spaniards arrived in the city in May 1533, after the Battle of Cajamarca , collecting for Atahualpa 's Ransom Room .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 467
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-b2295357",
+      "kind": "interpretation",
+      "note": "Inca Empire as capital period given as 13th century to 1532.",
+      "old": -1,
+      "part": "Inca imperial capital period",
+      "place": "",
+      "quote": "It was the capital of the Inca Empire (13th century – 1532).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-b3dec770",
+      "kind": "observation",
+      "note": "The Inti Raymi festival continues to be celebrated every 24 June on the esplanade of Sacsayhuamán.",
+      "old": -1,
+      "part": "Inti Raymi esplanade",
+      "place": "Sacsayhuamán",
+      "quote": "which is celebrated every 24 June on the esplanade of Sacsayhuamán",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-b89c2c1b",
+      "kind": "phase",
+      "note": "The San Blas parish church, the oldest in Cusco, was built in 1563 and holds a carved wooden pulpit.",
+      "old": 437,
+      "part": "San Blas parish church",
+      "place": "",
+      "quote": "the oldest parish church in Cusco, built in 1563, which has a carved wooden pulpit considered the epitome of Colonial era woodwork in Cusco",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 437
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-b964394a",
+      "kind": "interpretation",
+      "note": "Georadar was applied for the first time in Cusco's main square.",
+      "old": -1,
+      "part": "Plaza de Armas",
+      "place": "",
+      "quote": "the georadar method was applied for the first time in the main square.",
+      "source": {
+        "class": "curated",
+        "credit": "Nicola Masini, Giovanni Leucci, David Vera, Maria Sileo et al. · 2020",
+        "title": "Towards Urban Archaeo-Geophysics in Peru. The Case Study of Plaza de Armas in Cusco",
+        "url": "https://doi.org/10.3390/s20102869"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-badecd66",
+      "kind": "observation",
+      "note": "Inca architecture survived the 1950 earthquake while many colonial-era buildings were damaged.",
+      "old": -1,
+      "part": "Inca architecture",
+      "place": "",
+      "quote": "Inca architecture withstood the earthquake",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-bb6dd690",
+      "kind": "observation",
+      "note": "Cusco's city center retains colonial buildings, plazas, streets and churches and some pre-Columbian structures, and was declared a UNESCO World Heritage Site in 1983.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Cusco",
+      "quote": "Because of its antiquity and importance, the city center retains many buildings, plazas, streets and churches from colonial times, and even some pre-Columbian structures, which led to its declaration as a World Heritage Site by UNESCO in 1983.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-c8084026",
+      "kind": "observation",
+      "note": "The city center was declared Cultural Heritage of the Nation by Supreme Resolution No. 2900-72-ED in 1972.",
+      "old": -1,
+      "part": "National Cultural Heritage declaration",
+      "place": "",
+      "quote": "the city was declared in 1972 as Cultural Heritage of the Nation by Supreme Resolution No. 2900-72-ED",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-cac0669e",
+      "kind": "observation",
+      "note": "The chapel that served as Túpac Amaru II's prison still stands next to the Church of the Society of Jesus.",
+      "old": -1,
+      "part": "leader's prison chapel",
+      "place": "Church of the Society of Jesus",
+      "quote": "The chapel that served as the leader's prison still stands today, next to the Church of the Society of Jesus",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "cusco-cbfddd37",
+      "kind": "interpretation",
+      "note": "The Jesuit church façade is described as carved in stone, with a gold-leafed wooden main altar inside.",
+      "old": -1,
+      "part": "carved stone façade",
+      "place": "Church of the Society of Jesus",
+      "quote": "Its façade is carved in stone and its main altar is made of carved wood covered with gold leaf.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "cusco-cf116071",
+      "kind": "interpretation",
+      "note": "The Killke are credited with an aqueduct and a roadway linking prehistoric structures near Sacsayhuamán.",
+      "old": -1,
+      "part": "Killke aqueduct (Pukyus) and roadway",
+      "place": "Sacsayhuamán",
+      "quote": "The Killke built a major temple near Saksaywaman, as well as an aqueduct ( Pukyus ) and roadway connecting prehistoric structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cusco-d0bdb4a0",
+      "kind": "phase",
+      "note": "Alcaldes and regidores were established on 24 March 1534, including Gonzalo and Juan Pizarro.",
+      "old": 466,
+      "part": "Establishment of alcaldes and regidores",
+      "place": "",
+      "quote": "Alcaldes were established and regidores on 24 March 1534, which included the brothers Gonzalo Pizarro and Juan Pizarro .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 466
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-d2b0d361",
+      "kind": "interpretation",
+      "note": "City captured by Atahualpa's generals in April 1532 at the Battle of Quipaipan.",
+      "old": -1,
+      "part": "Battle of Quipaipan",
+      "place": "",
+      "quote": "It was captured by the generals of Atahualpa in April 1532 in the Battle of Quipaipan .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-d4047cee",
+      "kind": "interpretation",
+      "note": "City originally founded in the 12th century by Manco Cápac as capital of the Kingdom of Cusco.",
+      "old": -1,
+      "part": "Foundation by Manco Cápac",
+      "place": "",
+      "quote": "The city was originally founded in the 12th century by Manco Cápac , as the capital of the Kingdom of Cusco",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-dba0938f",
+      "kind": "observation",
+      "note": "The city center preserves buildings, squares and streets from pre-Columbian times alongside colonial constructions.",
+      "old": -1,
+      "part": "historic center",
+      "place": "",
+      "quote": "the center of the city preserves many buildings, squares and streets from pre-Columbian times as well as colonial constructions",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-def6c3e2",
+      "kind": "interpretation",
+      "note": "The Killke walled complex at Sacsayhuamán is given a date of about 1100, before its later Inca expansion.",
+      "old": -1,
+      "part": "Killke construction of Sacsayhuamán",
+      "place": "Sacsayhuamán",
+      "quote": "The indigenous Killke culture built the walled complex of Sacsayhuamán about 1100.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-e2546af9",
+      "kind": "interpretation",
+      "note": "The western segment of the Tambomachay Fault preserves scarps cutting moraine crests with a mean throw of 4.3 ± 0.4 m.",
+      "old": -1,
+      "part": "western segment",
+      "place": "",
+      "quote": "The western segment of the fault preserves fault scarps that cut moraine crests with a mean throw of 4.3 ± 0.4 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Lorena Rosell, Carlos Benavente, Swann Zérathe, Sam Wimpenny et al. · 2023",
+        "title": "Holocene Earthquakes on the Tambomachay Fault near Cusco, Central Andes",
+        "url": "https://doi.org/10.55575/tektonika2023.1.2.27"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-e26a819d",
+      "kind": "observation",
+      "note": "A book combines archaeological survey with archival research on the Inca social groups of the Cusco region, their land holdings and shrine positions to give an empirical description of the ceque system.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Cusco",
+      "quote": "In this book, he synthesizes extensive archaeological survey work with archival research into the Inca social groups of the Cusco region, their land holdings, and the positions of the shrines to offer a comprehensive, empirical description of the ceque system.",
+      "source": {
+        "class": "curated",
+        "credit": "Brian S. Bauer · 1998",
+        "title": "The Sacred Landscape of the Inca: The Cusco Ceque System",
+        "url": "https://doi.org/10.7560/708655"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "cusco-ef4da144",
+      "kind": "observation",
+      "note": "The Twelve-Angled Stone on Hatun Rumiyoq Street measures two metres long and weighs about six tonnes, according to Andina.",
+      "old": -1,
+      "part": "Twelve-Angled Stone",
+      "place": "",
+      "quote": "La Piedra de los doce ángulos mide dos metros de largo y pesa alrededor de seis toneladas.",
+      "source": {
+        "class": "curated",
+        "credit": "Luis Zuta Dávila · Andina",
+        "title": "Piedra de los 12 Ángulos de Cusco",
+        "url": "https://andina.pe/agencia/noticia-piedra-los-12-angulos-cusco-sabes-por-es-famosa-simboliza-y-significa-986870.aspx"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-f0e3e463",
+      "kind": "interpretation",
+      "note": "Georadar results were interpreted using a model of electromagnetic wave reflection from archaeological structures and pipes.",
+      "old": -1,
+      "part": "Plaza de Armas",
+      "place": "",
+      "quote": "Starting from a model for the electromagnetic wave reflection from archaeological structures and pipes, georadar results were interpreted by means of comparative morphological analysis of high amplitude values observed from time slices with reflectors visualized in the radargrams.",
+      "source": {
+        "class": "curated",
+        "credit": "Nicola Masini, Giovanni Leucci, David Vera, Maria Sileo et al. · 2020",
+        "title": "Towards Urban Archaeo-Geophysics in Peru. The Case Study of Plaza de Armas in Cusco",
+        "url": "https://doi.org/10.3390/s20102869"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-f3f3ad0d",
+      "kind": "interpretation",
+      "note": "Huayna Capac died in 1528, after which the city fell to Huáscar's sphere in the civil war.",
+      "old": -1,
+      "part": "Death of Huayna Capac",
+      "place": "",
+      "quote": "The city fell to the sphere of Huáscar during the Inca Civil War after the death of Huayna Capac in 1528.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-f960452a",
+      "kind": "phase",
+      "note": "Túpac Amaru II's army besieged Cusco in 1781 during the indigenous rebellion against Spanish administration.",
+      "old": 219,
+      "part": "siege of Cusco",
+      "place": "",
+      "quote": "His army sieged the city in 1781",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 219
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-fb720256",
+      "kind": "interpretation",
+      "note": "The authors interpret the shared patterns as adaptive cultural strategies in diverse rock-cut contexts, an attributed reading.",
+      "old": -1,
+      "part": "adaptive cultural strategies",
+      "place": "Inkilltambo",
+      "quote": "these patterns reflect adaptive cultural strategies in diverse rock-cut contexts",
+      "source": {
+        "class": "curated",
+        "credit": "Carlos Guillermo Vargas Febres, Luis Fernando Garcés Giraldo, David Alberto García Arang, Ernesto Favio Salazar Pilares · 2026",
+        "title": "Comparative analysis between Inkilltambo in Cusco, Peru, and the Longmen Caves in Henan, China",
+        "url": "https://doi.org/10.36922/jcau025350070"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-fc4e4b93",
+      "kind": "interpretation",
+      "note": "Pizarro officially arrived in Cusco on 15 November 1533.",
+      "old": -1,
+      "part": "Pizarro's official arrival",
+      "place": "",
+      "quote": "On 15 November 1533 Francisco Pizarro officially arrived in Cusco.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cusco-ff311570",
+      "kind": "phase",
+      "note": "The city was the capital of the Inca Empire from the 13th century until 1532.",
+      "old": 700,
+      "part": "Capital of the Inca Empire",
+      "place": "",
+      "quote": "It was the capital of the Inca Empire (13th century – 1532).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": 468
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cusco-ffac287a",
+      "kind": "observation",
+      "note": "Cusco was declared a World Heritage Site by the UNESCO World Heritage Committee in 1983.",
+      "old": -1,
+      "part": "UNESCO World Heritage inscription",
+      "place": "",
+      "quote": "In 1983, during the VII session of the UNESCO World Heritage Committee, it was decided to declare this area as a World Heritage Site",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Cusco",
+        "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Church of the Society of Jesus · Iglesia de la Compañía de Jesús on the Plaza de Armas, Cusco",
+      "license": "CC BY-SA 4.0",
+      "place": "Church of the Society of Jesus",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Iglesia_de_la_Compa%C3%B1%C3%ADa_de_Jes%C3%BAs%2C_Plaza_de_Armas%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_74.JPG/500px-Iglesia_de_la_Compa%C3%B1%C3%ADa_de_Jes%C3%BAs%2C_Plaza_de_Armas%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_74.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Compa%C3%B1%C3%ADa_de_Jes%C3%BAs%2C_Plaza_de_Armas%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_74.JPG"
+    },
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sacsayhuamán · Sacsayhuamán, Cusco",
+      "license": "CC BY-SA 4.0",
+      "place": "Sacsayhuamán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_38.JPG/500px-Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_38.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_38.JPG"
+    },
+    {
+      "author": "Brian Jeffery Beggerly",
+      "credit": "Brian Jeffery Beggerly · CC BY 2.0",
+      "kind": "Images",
+      "label": "Santo Domingo · Convent of Santo Domingo atop the Coricancha",
+      "license": "CC BY 2.0",
+      "place": "Santo Domingo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Convent_of_Santo_Domingo_atop_the_Coricancha.jpg/500px-Convent_of_Santo_Domingo_atop_the_Coricancha.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Convent_of_Santo_Domingo_atop_the_Coricancha.jpg"
+    },
+    {
+      "author": "D. Gordon E. Robertson",
+      "credit": "D. Gordon E. Robertson · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Qurikancha · Qurikancha, Convento de Santo Domingo and Intipanpa",
+      "license": "CC BY-SA 3.0",
+      "place": "Qurikancha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Coricancha_Temple_%28Temple_of_Sun%29%2C_Cuzco.jpg/500px-Coricancha_Temple_%28Temple_of_Sun%29%2C_Cuzco.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Coricancha_Temple_%28Temple_of_Sun%29%2C_Cuzco.jpg"
+    }
+  ],
+  "record": {
+    "country": "Peru",
+    "lat": -13.5169,
+    "lon": -71.9786,
+    "summary": "The 1950 earthquake exposed Inca granite retaining walls at Qurikancha that had been hidden beneath colonial construction. Restoration at Santo Domingo revealed Inca masonry previously obscured by later superstructure without damaging the colonial heritage.",
+    "wikipedia": "Cusco"
+  },
+  "site": "Cusco"
+}

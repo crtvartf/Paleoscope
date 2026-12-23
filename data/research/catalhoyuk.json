@@ -1,0 +1,165 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "catalhoyuk-1c8ba193",
+      "kind": "interpretation",
+      "note": "Stephanie Meece argues that a painting is more likely a leopard skin than a volcano, and a decorative geometric design rather than a map.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Çatalhöyük",
+      "quote": "Stephanie Meece, for example, argues that it is more likely a painting of a leopard skin instead of a volcano, and a decorative geometric design instead of a map.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Çatalhöyük",
+        "url": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "catalhoyuk-37bf883c",
+      "kind": "phase",
+      "note": "Excavations in the TP, TPC and East Areas have produced a complete stratigraphic sequence for the East Mound, revealing complex architectural developments, burial practices and material culture from 7100 to 5950 BCE.",
+      "old": 9100,
+      "part": "host rock and sediment",
+      "place": "Çatalhöyük",
+      "quote": "The research, carried out in multiple excavation areas – including the TP, TPC, and East Areas – has enabled the construction of a complete stratigraphic sequence for the East Mound, revealing complex architectural developments, burial practices, and material culture spanning from 7100 to 5950 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Patrycja Filipowicz, Jędrzej Hordecki, Arkadiusz Marciniak · 2025",
+        "title": "25 Years of Adam Mickiewicz University Research at Çatalhöyük (Türkiye)",
+        "url": "https://doi.org/10.14746/fpp.2025.30.01"
+      },
+      "young": 7950
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "catalhoyuk-3e4d1f23",
+      "kind": "observation",
+      "note": "Human remains have been found in pits beneath the floors and especially beneath hearths, the platforms within the main rooms, and beds.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Çatalhöyük",
+      "quote": "Human remains have been found in pits beneath the floors and especially beneath hearths, the platforms within the main rooms, and beds.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Çatalhöyük",
+        "url": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "catalhoyuk-406a5b6e",
+      "kind": "observation",
+      "note": "Coring at Çatalhöyük in 1994 found 2-3 m of post-Neolithic alluvium over the site.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Çatalhöyük",
+      "quote": "coring at Çatalhöyük in 1994 indicated 2-3 metres of post-Neolithic alluvium",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Çatalhöyük",
+        "title": "Çatalhöyük 1995 Archive Report",
+        "url": "https://www.catalhoyuk.com/archive_reports/1995/ar95_05.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "catalhoyuk-464e1b49",
+      "kind": "observation",
+      "note": "Digital recording of the excavation made it possible to generate 3D models of layers and micro-stratigraphies in stereovision during the dig.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Çatalhöyük",
+      "quote": "The recording of the excavation process through the use of digital technologies gave the team the ability to generate 3D models of layers and micro-stratigraphies in stereovision during the excavation (using stereo projectors), so as to stimulate a new digital hermeneutics in archaeology.",
+      "source": {
+        "class": "curated",
+        "credit": "Maurizio Forte, Nicolò Dell’Unto, Justine Issavi, Llonel Onsurez et al. · 2012",
+        "title": "3D Archaeology at Çatalhöyük",
+        "url": "https://doi.org/10.1260/2047-4970.1.3.351"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "catalhoyuk-655d9de9",
+      "kind": "observation",
+      "note": "Houses had plaster interiors accessed by squared-off timber ladders or steep stairs.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Çatalhöyük",
+      "quote": "Houses had plaster interiors accessed by squared-off timber ladders or steep stairs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Çatalhöyük",
+        "url": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "catalhoyuk-675f8621",
+      "kind": "observation",
+      "note": "A building was uncovered where the remains of 20 individuals were placed beneath the floor, suggesting a ritual use.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Çatalhöyük",
+      "quote": "The team uncovered a building where the remains of 20 individuals were placed beneath the floor, suggesting a ritual use.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Çatalhöyük",
+        "url": "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "catalhoyuk-c8793200",
+      "kind": "observation",
+      "note": "Spectacular art was found within the buildings of the settlement, and elaborately furnished burials were unearthed beneath their floors.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Çatalhöyük",
+      "quote": "Within the buildings of this settlement spectacular ‘art’ was found, and beneath the floors of these buildings elaborately furnished burials were unearthed.",
+      "source": {
+        "class": "curated",
+        "credit": "Bleda S. Dürıng · 2001",
+        "title": "Social dimensions in the architecture of Neolithic Çatalhöyük",
+        "url": "https://doi.org/10.2307/3643025"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Çatalhöyük"
+}
