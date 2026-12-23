@@ -25,7 +25,7 @@ class Integrity(unittest.TestCase):
         self.assertEqual(self.db.execute('pragma core.foreign_key_check').fetchall(), [])
 
     def test_dates(self):
-        self.assertEqual(self.db.execute('select count(*) from core.samples where calibrated_range is null').fetchone()[0],977)
+        self.assertEqual(self.db.execute('select count(*) from core.samples where calibrated_range is null').fetchone()[0],2937)
         for assignment in ("source_id='missing'", "evidence_type='measured'", "raw_date='1 AD'", "error=-1",
                            "calibration_curve='IntCal20'", "calibrated_range='[[120,130]]'",
                            "calibration_curve='IntCal20',calibrated_range='[[100,150],[60,50]]'"):
@@ -82,7 +82,7 @@ class Integrity(unittest.TestCase):
             self.addCleanup(db.close)
             self.assertEqual(db.execute("select note from sites where name='Giza'").fetchone()[0],'Local work')
             self.assertEqual(db.execute('select count(*) from core.landscape').fetchone()[0],324)
-            self.assertEqual(db.execute('select count(*) from core.samples').fetchone()[0],977)
+            self.assertEqual(db.execute('select count(*) from core.samples').fetchone()[0],2937)
             item=library_page(db,'Giza','Radiocarbon','ETH-0315')['items'][0]['sample']
             self.assertEqual(item['calibrated_range'],[[4600,4650],[4780,4810]])
             fake=Path(folder)/'substitution.json'

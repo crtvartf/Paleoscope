@@ -6,12 +6,12 @@
         "under",
         "trapdoor"
       ],
-      "id": "keslik-underground-city-00358830",
+      "id": "keslik-00358830",
       "kind": "observation",
       "note": "An elderly resident, quoted in 2025, recalls walking nearly 500 m inside and describes stone doors that work only from within.",
       "old": -1,
       "part": "",
-      "place": "Keşlik Underground City",
+      "place": "Keşlik",
       "quote": "Elder resident Kemal Taş recalls having ventured nearly 500 meters inside when he was a young man. He describes massive stone doors operable only from within",
       "source": {
         "class": "curated",
@@ -26,12 +26,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "keslik-underground-city-08693762",
+      "id": "keslik-08693762",
       "kind": "observation",
       "note": "Blockages said to come from past flooding limit exploration, according to a resident quoted in 2025.",
       "old": -1,
       "part": "",
-      "place": "Keşlik Underground City",
+      "place": "Keşlik",
       "quote": "Metin added that limited access due to blockages caused by past flooding prevents deeper exploration.",
       "source": {
         "class": "curated",
@@ -46,12 +46,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "keslik-underground-city-0a0a72ac",
+      "id": "keslik-0a0a72ac",
       "kind": "interpretation",
       "note": "Locals quoted in 2025 call the chambers catacombs used by Christians fleeing Byzantine and Roman persecution; no survey supports this.",
       "old": -1,
       "part": "",
-      "place": "Keşlik Underground City",
+      "place": "Keşlik",
       "quote": "Locals explain that these underground chambers — often referred to as “catacombs” — were once used by Christian communities fleeing Byzantine and Roman persecution.",
       "source": {
         "class": "curated",
@@ -67,12 +67,12 @@
         "under",
         "shaft"
       ],
-      "id": "keslik-underground-city-0ca07a82",
+      "id": "keslik-0ca07a82",
       "kind": "observation",
       "note": "A Nov 2025 news report says narrow corridors lead to several rooms and ventilation shafts are visible.",
       "old": -1,
       "part": "",
-      "place": "Keşlik Underground City",
+      "place": "Keşlik",
       "quote": "Narrow corridors lead to multiple rooms, with ventilation shafts visible even today.",
       "source": {
         "class": "curated",
@@ -87,12 +87,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "keslik-underground-city-1a23d754",
+      "id": "keslik-1a23d754",
       "kind": "observation",
       "note": "A local resident says a stair leads into a place locals call Kestel, with corridors and several rooms.",
       "old": -1,
       "part": "",
-      "place": "Keşlik Underground City",
+      "place": "Keşlik",
       "quote": "Halk arasında ‘Kestel’ adı verilmiş olan yer altı şehrine girdiğimizde bizi bir merdiven karşılıyor. İçeride koridorlar ve farklı farklı odalar bulunmakta.",
       "source": {
         "class": "curated",
@@ -107,12 +107,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "keslik-underground-city-bc0769eb",
+      "id": "keslik-bc0769eb",
       "kind": "interpretation",
       "note": "A resident says a large underground city beneath the rocks deserves professional research, meaning its extent is unconfirmed.",
       "old": -1,
       "part": "",
-      "place": "Keşlik Underground City",
+      "place": "Keşlik",
       "quote": "says the existence of a large underground city beneath the rocks deserves professional research.",
       "source": {
         "class": "curated",
@@ -123,5 +123,5 @@
       "young": -1
     }
   ],
-  "site": "Keşlik Underground City"
+  "site": "Keşlik"
 }

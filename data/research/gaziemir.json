@@ -6,12 +6,12 @@
         "under",
         "masonry"
       ],
-      "id": "gaziemir-underground-city-031f7f63",
+      "id": "gaziemir-031f7f63",
       "kind": "observation",
       "note": "The directorate says the city is entered through a stone-laid corridor into a central square with rooms opening around it.",
       "old": -1,
       "part": "",
-      "place": "Gaziemir Underground City",
+      "place": "Gaziemir",
       "quote": "Yeraltı şehrine taş örme bir koridordan geçilerek giriliyor. Ortada bir meydan ve meydanın çevresinde açılmış odalar bulunuyor.",
       "source": {
         "class": "curated",
@@ -24,12 +24,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "gaziemir-underground-city-14a8ec14",
+      "id": "gaziemir-14a8ec14",
       "kind": "interpretation",
       "note": "Showcaves says the city reached its present size in the Byzantine period and was still used under the Seljuks.",
       "old": -1,
       "part": "",
-      "place": "Gaziemir Underground City",
+      "place": "Gaziemir",
       "quote": "It was expanded to it current size during the Byzantine period.",
       "source": {
         "class": "independent",
@@ -42,12 +42,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "gaziemir-underground-city-79a77fa9",
+      "id": "gaziemir-79a77fa9",
       "kind": "interpretation",
       "note": "English Wikipedia's village article says the underground city belongs to the Byzantine time, with two churches, a wine factory and a large camel staying place.",
       "old": -1,
       "part": "",
-      "place": "Gaziemir Underground City",
+      "place": "Gaziemir",
       "quote": "The underground city belongs to the Byzantine time.",
       "source": {
         "class": "curated",
@@ -60,12 +60,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "gaziemir-underground-city-8560a9b2",
+      "id": "gaziemir-8560a9b2",
       "kind": "observation",
       "note": "Showcaves says the central agora was used as a landfill for centuries, which hid the structure until excavation.",
       "old": -1,
       "part": "central square",
-      "place": "Gaziemir Underground City",
+      "place": "Gaziemir",
       "quote": "This agora was used as a landfill for centuries and so the structure was completely forgotten.",
       "source": {
         "class": "independent",
@@ -80,12 +80,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "gaziemir-underground-city-8b66a891",
+      "id": "gaziemir-8b66a891",
       "kind": "interpretation",
       "note": "The directorate reads the plan as caravanserai-like, with bays in the long corridors where people could lie down and rest.",
       "old": -1,
       "part": "",
-      "place": "Gaziemir Underground City",
+      "place": "Gaziemir",
       "quote": "Bir nevi kervansaray mantığında yapılmış olan yer altı şehrinin uzun koridorlarında insanların yatarak dinlenebileceği bölmeler yapılmıştır.",
       "source": {
         "class": "curated",
@@ -100,12 +100,12 @@
       "glyphs": [
         "masonry"
       ],
-      "id": "gaziemir-underground-city-a915dd89",
+      "id": "gaziemir-a915dd89",
       "kind": "interpretation",
       "note": "Showcaves, a single-author guide, says the Hittites began the city and its entrance passage uses a Hittite-style stone technique; no excavation or dated find is cited.",
       "old": -1,
       "part": "entrance passage",
-      "place": "Gaziemir Underground City",
+      "place": "Gaziemir",
       "quote": "The city was started by the Hittites, the entrance passage was built with the hitit style stone overlay technique.",
       "source": {
         "class": "independent",
@@ -118,12 +118,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "gaziemir-underground-city-d4d586de",
+      "id": "gaziemir-d4d586de",
       "kind": "interpretation",
       "note": "Showcaves calls it probably the only underground caravanserai in the world, a uniqueness claim resting on the plan alone.",
       "old": -1,
       "part": "",
-      "place": "Gaziemir Underground City",
+      "place": "Gaziemir",
       "quote": "This makes it the probably the only underground caravanserai in the world.",
       "source": {
         "class": "independent",
@@ -139,12 +139,12 @@
         "under",
         "ceramic"
       ],
-      "id": "gaziemir-underground-city-eac3d81c",
+      "id": "gaziemir-eac3d81c",
       "kind": "observation",
       "note": "Two churches, a wine workshop with many wine jars, storerooms, hearths, animal shelters and living spaces are listed.",
       "old": -1,
       "part": "",
-      "place": "Gaziemir Underground City",
+      "place": "Gaziemir",
       "quote": "İki kilise, şarap yapım atölyesi ve çok sayıda şarap küpünün bulunduğu yeraltı şehrinde erzak depoları, ocaklar, hayvan barınakları ile yaşam mekanları dikkat çekiyor.",
       "source": {
         "class": "curated",
@@ -155,5 +155,5 @@
       "young": -1
     }
   ],
-  "site": "Gaziemir Underground City"
+  "site": "Gaziemir"
 }

@@ -164,3 +164,10 @@ export function buildKey(){
     ).join('')+'</div></section>')
   }
 }
+
+// The short description beside a site's name: its form, else its first find. 'Research lead' is the catalogue
+// placeholder for a site with no recorded find, not a find, so it is never shown.
+export function kind(s){
+  const first=(s.finds||'').split(', ')[0]
+  return s.form||(first==='Research lead'?'':first)
+}

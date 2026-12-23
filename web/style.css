@@ -82,8 +82,7 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 #distance{position:absolute;left:16px;bottom:49px;pointer-events:none;color:white;border:solid currentColor;border-width:0 1px 2px;text-align:center;font:11px Mono;line-height:18px;text-shadow:0 1px 3px black;box-shadow:0 1px 1px #0006}
 @media(max-width:740px){#distance{bottom:171px;left:15px}}
 .hyp{width:12px;height:12px;border:1px dashed var(--gold);border-radius:50%;margin:0 3px}
-.pin.uncertain:after{content:'';position:absolute;inset:1px;border-radius:50%;border:1.5px dashed var(--gold)}
-.pin.uncertain span,.row time em{color:var(--gold)}
+.row time em{color:var(--gold)}
 .row time{text-align:right;max-width:45%}
 .row time em{font-size:11px}
 .editor input,.editor textarea,.editor select{background:#2c2722;color:#eee;border:1px solid var(--line);border-radius:5px;padding:5px 8px}
@@ -173,11 +172,10 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 .pin.engraved svg{width:17px;height:17px}
 .pin.cluster:before{content:attr(data-count);background:none;width:auto;height:auto;font:600 12px Space;border:0;box-shadow:none}
 .pin.cluster{background:#302b25;border-color:#e4d4b8;outline:1px solid #dfc5a494;outline-offset:2px}
-.pin.uncertain:after{inset:-4px}
 .pin:is(:hover,:focus-visible,.chosen){outline:2px solid #b2c9fa;outline-offset:3px}
 .pin span{pointer-events:none}
 .pinInfo{display:none;white-space:normal;font:12px/1.5 Space;color:#e3d6c6;margin-top:3px}
-.pin:not(.cluster):is(:hover,:focus-visible) span{display:block!important;background:#302924fa;width:185px;padding:10px 12px;font-size:19px;box-shadow:0 4px 16px #0005;text-shadow:none}
+.pin:not(.cluster):is(:hover,:focus-visible) span{display:block!important;background:#302924fa;width:185px;white-space:normal;overflow-wrap:break-word;padding:10px 12px;font-size:19px;box-shadow:0 4px 16px #0005;text-shadow:none}
 .pin:is(:hover,:focus-visible) .pinInfo{display:block}
 .row>svg+.dot{display:none}
 .row>svg{color:#d9c6ac}
@@ -229,7 +227,7 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 #detail #match,.row time{color:#a6e2d7}
 .pin.cluster{background:#1c3841;border-color:#76dfd4;outline-color:#80ddd880;color:#b8ffef}
 .pin.engraved{background:linear-gradient(#42494e,#1e2529);border-color:#cddced88}
-.pin.uncertain span,.row time em{color:#ffd490}
+.row time em{color:#ffd490}
 #options summary{display:list-item;cursor:pointer;font-size:13px;font-weight:500;padding:6px 0}
 #time{gap:14px}
 @media(min-width:951px){

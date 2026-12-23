@@ -6,12 +6,12 @@
         "trapdoor",
         "under"
       ],
-      "id": "doganl-underground-city-0e5d397d",
+      "id": "doganl-0e5d397d",
       "kind": "observation",
       "note": "All tunnel connections to the surface were protected by millstone doors, though some doors are gone.",
       "old": -1,
       "part": "",
-      "place": "Doğanlı Underground City",
+      "place": "Doğanlı",
       "quote": "All tunnel connections reaching to the surface are protected by millstone doors",
       "source": {
         "class": "curated",
@@ -27,12 +27,12 @@
         "under",
         "column"
       ],
-      "id": "doganl-underground-city-4c657e3d",
+      "id": "doganl-4c657e3d",
       "kind": "observation",
       "note": "A survey found a main chamber of 500 m2 supported by 15 columns, far larger than any similar chamber in Cappadocia.",
       "old": -1,
       "part": "main chamber",
-      "place": "Doğanlı Underground City",
+      "place": "Doğanlı",
       "quote": "Supported by 15 columns, this chamber with its 500 m² floor area is far larger than any other similar",
       "source": {
         "class": "curated",
@@ -47,12 +47,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "doganl-underground-city-7c445878",
+      "id": "doganl-7c445878",
       "kind": "interpretation",
       "note": "The authors say many architectural and archaeological questions about the shelter cannot be answered without excavation and cleaning.",
       "old": -1,
       "part": "",
-      "place": "Doğanlı Underground City",
+      "place": "Doğanlı",
       "quote": "there are many architecturally and archaeologically unanswered questions in this amazing underground Shelter.",
       "source": {
         "class": "curated",
@@ -67,12 +67,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "doganl-underground-city-800280a1",
+      "id": "doganl-800280a1",
       "kind": "observation",
       "note": "Turkish Wikipedia says an underground city similar to Derinkuyu was found in recent years at Arapsin Tepesi in Doğanlı and that rock tombs lie around it; the claim is unreferenced.",
       "old": -1,
       "part": "",
-      "place": "Doğanlı Underground City",
+      "place": "Doğanlı",
       "quote": "Son yıllarda Derinkuyu/Nevşehir yeraltı şehrinin bir benzeri Arapsin Tepesi olarak anılan yerde Doğanlı mahallesinde ortaya çıkmıştır.",
       "source": {
         "class": "curated",
@@ -87,12 +87,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "doganl-underground-city-b738771f",
+      "id": "doganl-b738771f",
       "kind": "interpretation",
       "note": "The paper dates such defensive shelters in general only as probably carved between the 7th and 12th centuries, not this one by excavation.",
       "old": -1,
       "part": "",
-      "place": "Doğanlı Underground City",
+      "place": "Doğanlı",
       "quote": "These structures, carved for defensive purposes probably between 7th and 12th centuries, are found in almost every part of Cappadocia.",
       "source": {
         "class": "curated",
@@ -108,12 +108,12 @@
         "under",
         "column"
       ],
-      "id": "doganl-underground-city-de57daa4",
+      "id": "doganl-de57daa4",
       "kind": "interpretation",
       "note": "The authors say it is a mystery why such a chamber was needed in a remote defensive shelter far from major settlements.",
       "old": -1,
       "part": "main chamber",
-      "place": "Doğanlı Underground City",
+      "place": "Doğanlı",
       "quote": "it still remains a mystery why it was considered necessary to have a 500 m² big chamber supported by 15 columns in an underground structure carved for defense purposes in such a remote area far away from all of the major settlements.",
       "source": {
         "class": "curated",
@@ -129,12 +129,12 @@
         "under",
         "waterworks"
       ],
-      "id": "doganl-underground-city-f22185d0",
+      "id": "doganl-f22185d0",
       "kind": "observation",
       "note": "The article says the neighbourhood water supply comes from a spring rising from the underground city.",
       "old": -1,
       "part": "",
-      "place": "Doğanlı Underground City",
+      "place": "Doğanlı",
       "quote": "Mahallenin su ihtiyacı da bu yeraltı şehrinden doğan kaynaktan karşılanmaktadır.",
       "source": {
         "class": "curated",
@@ -145,5 +145,5 @@
       "young": -1
     }
   ],
-  "site": "Doğanlı Underground City"
+  "site": "Doğanlı"
 }
