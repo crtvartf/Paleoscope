@@ -485,6 +485,7 @@ class Contributions(unittest.TestCase):
             dict(images=[dict(url='http://example.org/i.jpg')]),
             dict(images=[dict(ok, caption='x' * 301)]),
             dict(images=[dict(ok, thumbnail='ftp://x')]),
+            dict(images=[dict(ok, label='Site · Site underground city 101.jpg')]),
             # The atlas CSP loads images only from upload.wikimedia.org; Commons now hands out thumb.wikimedia.org.
             dict(images=[dict(ok, thumbnail='https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/500px-X.jpg')]),
             dict(record=dict(country='X', lat='x', lon=1, summary='s')),

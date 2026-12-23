@@ -1,4 +1,4 @@
-import {citation} from './notebook.js'
+import {citation,locator} from './notebook.js'
 import {openLibrary} from './library.js'
 import {glyph,glyphOption,names,tags} from './glyphs.js'
 
@@ -114,11 +114,14 @@ export function symbols(s){
 
 function card(host,label,text,url){
   const row=document.createElement('article')
-  const heading=document.createElement('small')
-  heading.textContent=label
   const p=document.createElement('p')
   p.textContent=text
-  row.append(heading,p)
+  if(label){
+    const heading=document.createElement('small')
+    heading.textContent=label
+    row.append(heading)
+  }
+  row.append(p)
   if(url){
     const a=document.createElement('a')
     a.href=url.href;a.textContent=url.hostname.replace(/^www\./,'')+' ↗'
@@ -135,7 +138,7 @@ function supportCards(host,place,keys,comparison=false){
   for(const entry of place.support||[]){
     if(!keys.has(entry.key))continue
     const label=comparison?names[entry.key]:place.name
-    card(host,[label,entry.locator].filter(Boolean).join(' · '),entry.note,citation(entry.url))
+    card(host,[label,locator(entry.locator)].filter(Boolean).join(' · '),entry.note,citation(entry.url))
   }
 }
 
@@ -188,10 +191,9 @@ export function editFinds(s,changed,key='',site=s,initial=null){
     recorded.textContent=k?'':s.finds||tags(s).map(t=>names[t]).join(', ')
     recorded.hidden=!!k
     if(k)for(const place of [s,...s.places||[]]){
-      const label=place===s?'Catalogue citation':place.name+' · Catalogue citation'
       for(const e of place.evidence){
         if(!e.keys.includes(k))continue
-        const row=card(mine,e.claim?place.name:label,e.note,citation(e.url))
+        const row=card(mine,place===s?'':place.name,e.note,citation(e.url))
         if(k==='carbon'&&!e.claim){
           const button=document.createElement('button')
           button.type='button'

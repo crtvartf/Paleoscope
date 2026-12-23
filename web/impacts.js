@@ -68,7 +68,7 @@ function view(next){
         const topic=document.createElement('b')
         topic.textContent=c.topic
         item.append(topic,' '+c.note)
-        // The quote shows as on the site Claims board: the exact words, then the credit and claim id.
+        // The quote shows as on the site Claims board: the exact words, then the source.
         if(c.quote){
           const quote=document.createElement('blockquote')
           quote.textContent=c.quote
@@ -78,14 +78,14 @@ function view(next){
         const a=document.createElement('a')
         a.textContent=(c.source.credit||c.source.title||'Source')+' ↗'
         a.href=c.source.url;a.target='_blank';a.rel='noopener'
-        credit.append(a,' · Claim '+c.id)
+        credit.append(a)
         item.append(credit)
         body.append(item)
       }
     }
   }else{
     const hits=catalogue().filter(s=>inside(s,current.zone))
-    row('p',hits.length?'Within the outline · Impact unconfirmed.':'No catalogue sites inside this outline.')
+    row('p',hits.length?'Within the outline · Impact unconfirmed.':'No sites inside this outline.')
     for(const s of hits){
       const ranges=s.phases?.length?s.phases:[{young:s.age,old:s.age}]
       const times=ranges.filter(p=>p.old!=null)
