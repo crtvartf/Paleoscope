@@ -80,5 +80,37 @@
       "young": 4500
     }
   ],
+  "images": [
+    {
+      "author": "Tumulus at English Wikipedia",
+      "credit": "Tumulus at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Long Meg and Her Daughters · LongMeg",
+      "license": "CC BY-SA 3.0",
+      "place": "Long Meg and Her Daughters",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/LongMeg001.jpg/500px-LongMeg001.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:LongMeg001.jpg"
+    },
+    {
+      "author": "Simon Ledingham",
+      "credit": "Simon Ledingham · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Long Meg and Her Daughters · Long Meg and Her Daughters, photographed at 19:37 on 14 May 2005. Long Meg is near the bottom of the picture.",
+      "license": "CC BY-SA 2.0",
+      "place": "Long Meg and Her Daughters",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/LongMegAndHerDaughters%28SimonLedingham%29May2005.jpg/500px-LongMegAndHerDaughters%28SimonLedingham%29May2005.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:LongMegAndHerDaughters%28SimonLedingham%29May2005.jpg"
+    },
+    {
+      "author": "Wikipedia user Swpmre",
+      "credit": "Wikipedia user Swpmre · CC0",
+      "kind": "Images",
+      "label": "Long Meg and Her Daughters · One of three cup and ring marks on the Long Meg stone",
+      "license": "CC0",
+      "place": "Long Meg and Her Daughters",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Cup_Ring_Long_Meg.jpg/500px-Cup_Ring_Long_Meg.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cup_Ring_Long_Meg.jpg"
+    }
+  ],
   "site": "Long Meg and Her Daughters"
 }

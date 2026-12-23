@@ -137,5 +137,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "ja:User:Sanjo",
+      "credit": "ja:User:Sanjo · Public domain",
+      "kind": "Images",
+      "label": "Yoshinogari · Yoshinogari Ancient Ruins",
+      "license": "Public domain",
+      "place": "Yoshinogari",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Yoshinogari_Ancient_Ruins_2008.jpg/500px-Yoshinogari_Ancient_Ruins_2008.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yoshinogari_Ancient_Ruins_2008.jpg"
+    },
+    {
+      "author": "Fg2",
+      "credit": "Fg2 · Public domain",
+      "kind": "Images",
+      "label": "Yoshinogari · Reconstructed dwellings.",
+      "license": "Public domain",
+      "place": "Yoshinogari",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/YoshinogariDwellings.jpg/500px-YoshinogariDwellings.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:YoshinogariDwellings.jpg"
+    },
+    {
+      "author": "Flamebroil at English Wikipedia",
+      "credit": "Flamebroil at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Yoshinogari · Northern Enclosure showing reconstructed Late Yayoi raised-floor buildings, ditches, and palisades at Yoshinogari",
+      "license": "CC BY-SA 3.0",
+      "place": "Yoshinogari",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Yoshinogari1.jpg/500px-Yoshinogari1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yoshinogari1.jpg"
+    }
+  ],
   "site": "Yoshinogari"
 }

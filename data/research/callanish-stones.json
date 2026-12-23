@@ -101,5 +101,67 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Tom Richardson",
+      "credit": "Tom Richardson · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Callanish Stones · Callanish at sunset - geograph.org.uk -",
+      "license": "CC BY-SA 2.0",
+      "place": "Callanish Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Callanish_at_sunset_-_geograph.org.uk_-_820680.jpg/500px-Callanish_at_sunset_-_geograph.org.uk_-_820680.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Callanish_at_sunset_-_geograph.org.uk_-_820680.jpg"
+    },
+    {
+      "author": "Stephen Branley",
+      "credit": "Stephen Branley · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Callanish Stones · Callanish stones seen from above",
+      "license": "CC BY-SA 2.0",
+      "place": "Callanish Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Calanais_Stones_-_geograph.org.uk_-_1236575.jpg/500px-Calanais_Stones_-_geograph.org.uk_-_1236575.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Calanais_Stones_-_geograph.org.uk_-_1236575.jpg"
+    },
+    {
+      "author": "Nachosan",
+      "credit": "Nachosan · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Callanish Stones · Chambered tomb",
+      "license": "CC BY-SA 3.0",
+      "place": "Callanish Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Callanish_I_2011_17.JPG/500px-Callanish_I_2011_17.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Callanish_I_2011_17.JPG"
+    },
+    {
+      "author": "Original uploader was Netvor at en.wikipedia",
+      "credit": "Original uploader was Netvor at en.wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Callanish Stones · A distant view of the circle, stone rows and part of the northern avenue",
+      "license": "CC BY-SA 3.0",
+      "place": "Callanish Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Callanish-circle.jpg/500px-Callanish-circle.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Callanish-circle.jpg"
+    },
+    {
+      "author": "LornaMCampbell",
+      "credit": "LornaMCampbell · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Callanish Stones · Callanish Stones",
+      "license": "CC BY-SA 4.0",
+      "place": "Callanish Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Callanish_Stones_3.jpg/500px-Callanish_Stones_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Callanish_Stones_3.jpg"
+    },
+    {
+      "author": "Chmee2",
+      "credit": "Chmee2 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Callanish Stones · Callanish Stones",
+      "license": "CC BY-SA 3.0",
+      "place": "Callanish Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Callanish_Stones_in_summer_2012_%287%29.JPG/500px-Callanish_Stones_in_summer_2012_%287%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Callanish_Stones_in_summer_2012_%287%29.JPG"
+    }
+  ],
   "site": "Callanish Stones"
 }

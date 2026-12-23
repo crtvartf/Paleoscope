@@ -193,5 +193,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Fantoman400",
+      "credit": "Fantoman400 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Maeshowe · Maeshowe soon after opening in 1861",
+      "license": "CC BY-SA 3.0",
+      "place": "Maeshowe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Maes_Howe_1861.jpg/500px-Maes_Howe_1861.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Maes_Howe_1861.jpg"
+    },
+    {
+      "author": "Scottish Government",
+      "credit": "Scottish Government · CC BY 2.0",
+      "kind": "Images",
+      "label": "Maeshowe · Maes Howe interior in 2012",
+      "license": "CC BY 2.0",
+      "place": "Maeshowe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Orkney_Cabinet_-_Maeshowe_-_Scottish_Ten_animation_%287883502538%29.jpg/500px-Orkney_Cabinet_-_Maeshowe_-_Scottish_Ten_animation_%287883502538%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Orkney_Cabinet_-_Maeshowe_-_Scottish_Ten_animation_%287883502538%29.jpg"
+    }
+  ],
   "site": "Maeshowe"
 }

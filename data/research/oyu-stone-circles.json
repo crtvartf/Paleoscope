@@ -20,6 +20,24 @@
     },
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "oyu-stone-circles-2e212c88",
+      "kind": "observation",
+      "note": "An on-site museum explains the stone circles and exhibits earthenware, ritual objects and other artifacts from the site.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ōyu Stone Circles",
+      "quote": "An on-site museum provides information about the stone circles and exhibits earthenware, ritual objects, and other artifacts uncovered at the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Oyu Stone Circles",
+        "url": "https://www.mlit.go.jp/tagengo-db/common/001564043.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
         "circle"
       ],
@@ -35,6 +53,24 @@
         "credit": "Tavily lead · Ōyu Stone Circles",
         "title": "Oyu Stone Circles",
         "url": "https://www.mlit.go.jp/tagengo-db/common/001564043.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "oyu-stone-circles-5c4d665a",
+      "kind": "observation",
+      "note": "The larger circle, named the Manza (万座) circle, has a diameter of 46 metres.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "The larger circle, named the Manza (万座) circle, has a diameter of 46 metres",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Ōyu Stone Circles - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ōyu_Stone_Circles"
       },
       "young": -1
     },
@@ -61,6 +97,62 @@
       "glyphs": [
         "circle"
       ],
+      "id": "oyu-stone-circles-86f3d41c",
+      "kind": "observation",
+      "note": "The Nonakadō circle lies about 90 m from the Manza circle, separated from it by Akita Prefectural Route 66.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "is around 90 metres away, separated from the Manza circle by Akita Prefectural Route 66",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Ōyu Stone Circles - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ōyu_Stone_Circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "oyu-stone-circles-a34aa55b",
+      "kind": "observation",
+      "note": "The site was discovered in 1931.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "The site was discovered in 1931",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Ōyu Stone Circles - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ōyu_Stone_Circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "oyu-stone-circles-a49c4efa",
+      "kind": "observation",
+      "note": "Each circle is made from rounded river stones brought from another river approximately 7 kilometres away.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "Each circle is made from rounded river stones brought from another river approximately 7 kilometres away.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Ōyu Stone Circles - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ōyu_Stone_Circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
       "id": "oyu-stone-circles-d859c6e2",
       "kind": "observation",
       "note": "Construction used about 6,500 stones, and more than 100 arrangements have been identified.",
@@ -73,6 +165,42 @@
         "credit": "Tavily lead · Ōyu Stone Circles",
         "title": "Oyu Stone Circles",
         "url": "https://www.mlit.go.jp/tagengo-db/common/001564043.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "oyu-stone-circles-de9693a2",
+      "kind": "observation",
+      "note": "Detailed archaeological excavations took place in 1946.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "detailed archaeological excavations taking place in 1946",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Ōyu Stone Circles - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ōyu_Stone_Circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "oyu-stone-circles-e4138f62",
+      "kind": "observation",
+      "note": "The Nonakadō circle is 42 metres in diameter.",
+      "old": -1,
+      "part": "general",
+      "place": "Ōyu Stone Circles",
+      "quote": "The slightly smaller circle, named the Nonakadō (野中堂) circle, is 42 metres in diameter",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ōyu Stone Circles",
+        "title": "Ōyu Stone Circles - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ōyu_Stone_Circles"
       },
       "young": -1
     },
@@ -95,6 +223,18 @@
         "url": "https://www.mlit.go.jp/tagengo-db/common/001564043.pdf"
       },
       "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Takuan~jawiki at Japanese Wikipedia",
+      "credit": "Takuan~jawiki at Japanese Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ōyu Stone Circles · Oyu-kanjyouretuseki",
+      "license": "CC BY-SA 3.0",
+      "place": "Ōyu Stone Circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Oyu-kanjyouretuseki.JPG/500px-Oyu-kanjyouretuseki.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Oyu-kanjyouretuseki.JPG"
     }
   ],
   "site": "Ōyu Stone Circles"

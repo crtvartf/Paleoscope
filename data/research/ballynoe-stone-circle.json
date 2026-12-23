@@ -102,5 +102,87 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "MoorsoP",
+      "credit": "MoorsoP · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ballynoe stone circle · Ballynoe aerial image taken looking roughly south towards the Mourne Mountains",
+      "license": "CC BY-SA 4.0",
+      "place": "Ballynoe stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Ballynoe_22.08.2026.jpg/500px-Ballynoe_22.08.2026.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ballynoe_22.08.2026.jpg"
+    },
+    {
+      "author": "Ardfern",
+      "credit": "Ardfern · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ballynoe stone circle · Ballynoe stone circle",
+      "license": "CC BY-SA 3.0",
+      "place": "Ballynoe stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Ballynoe_%2823%29%2C_September_2009.JPG/500px-Ballynoe_%2823%29%2C_September_2009.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Ballynoe_%2823%29%2C_September_2009.JPG"
+    },
+    {
+      "author": "STEPHEN REID",
+      "credit": "STEPHEN REID · Public domain",
+      "kind": "Images",
+      "label": "Ballynoe stone circle · Étaín and Midir, illustration by Stephen Reid in T. W. Rolleston 's The High Deeds of Finn (1910)",
+      "license": "Public domain",
+      "place": "Ballynoe stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/9_They_rose_up_in_the_air.jpg/500px-9_They_rose_up_in_the_air.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:9_They_rose_up_in_the_air.jpg"
+    },
+    {
+      "author": "Ardfern",
+      "credit": "Ardfern · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ballynoe stone circle · Ballynoe , September",
+      "license": "CC BY-SA 3.0",
+      "place": "Ballynoe stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Ballynoe_%2813%29%2C_September_2009.JPG/500px-Ballynoe_%2813%29%2C_September_2009.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Ballynoe_%2813%29%2C_September_2009.JPG"
+    },
+    {
+      "author": "Eric Jones",
+      "credit": "Eric Jones · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Ballynoe stone circle · Ballynoe Road at the entrance to the path leading to the Stone Circle - geograph.org.uk -",
+      "license": "CC BY-SA 2.0",
+      "place": "Ballynoe stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Ballynoe_Road_at_the_entrance_to_the_path_leading_to_the_Stone_Circle_-_geograph.org.uk_-_4200128.jpg/500px-Ballynoe_Road_at_the_entrance_to_the_path_leading_to_the_Stone_Circle_-_geograph.org.uk_-_4200128.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ballynoe_Road_at_the_entrance_to_the_path_leading_to_the_Stone_Circle_-_geograph.org.uk_-_4200128.jpg"
+    },
+    {
+      "author": "Rena Maguire",
+      "credit": "Rena Maguire · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ballynoe stone circle · Ballynoe Stone Circle",
+      "license": "CC BY-SA 4.0",
+      "place": "Ballynoe stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Ballynoe_Stone_Circle.jpg/500px-Ballynoe_Stone_Circle.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ballynoe_Stone_Circle.jpg"
+    },
+    {
+      "author": "Albert Bridge",
+      "credit": "Albert Bridge · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Ballynoe stone circle · Ballynoe Stone Circle (2 of 4) - geograph.org.uk -",
+      "license": "CC BY-SA 2.0",
+      "place": "Ballynoe stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Ballynoe_Stone_Circle_%282_of_4%29_-_geograph.org.uk_-_875278.jpg/500px-Ballynoe_Stone_Circle_%282_of_4%29_-_geograph.org.uk_-_875278.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ballynoe_Stone_Circle_%282_of_4%29_-_geograph.org.uk_-_875278.jpg"
+    },
+    {
+      "author": "Albert Bridge",
+      "credit": "Albert Bridge · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Ballynoe stone circle · Public lane to Ballynoe Stone Circle - geograph.org.uk -",
+      "license": "CC BY-SA 2.0",
+      "place": "Ballynoe stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Public_lane_to_Ballynoe_Stone_Circle_-_geograph.org.uk_-_875343.jpg/500px-Public_lane_to_Ballynoe_Stone_Circle_-_geograph.org.uk_-_875343.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Public_lane_to_Ballynoe_Stone_Circle_-_geograph.org.uk_-_875343.jpg"
+    }
+  ],
   "site": "Ballynoe stone circle"
 }

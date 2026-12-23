@@ -131,5 +131,57 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kültepe · KültepeOberstadtPalast",
+      "license": "CC BY-SA 3.0",
+      "place": "Kültepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/K%C3%BCltepeOberstadtPalast.jpg/500px-K%C3%BCltepeOberstadtPalast.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:K%C3%BCltepeOberstadtPalast.jpg"
+    },
+    {
+      "author": "Wolfgang Sauber",
+      "credit": "Wolfgang Sauber · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kültepe · Animal shaped rhyton from Kanesh (19th century BC) Vorderasiatisches Museum Berlin",
+      "license": "CC BY-SA 3.0",
+      "place": "Kültepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/VAM_-_Gie%C3%9Fgef%C3%A4%C3%9F.jpg/500px-VAM_-_Gie%C3%9Fgef%C3%A4%C3%9F.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:VAM_-_Gie%C3%9Fgef%C3%A4%C3%9F.jpg"
+    },
+    {
+      "author": "Noumenon",
+      "credit": "Noumenon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kültepe · A vessel shaped rhyton from Kültepe",
+      "license": "CC BY-SA 3.0",
+      "place": "Kültepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Vessel_rhyton_kultepe.jpg/500px-Vessel_rhyton_kultepe.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Vessel_rhyton_kultepe.jpg"
+    },
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY 3.0",
+      "kind": "Images",
+      "label": "Kültepe · Artifacts in Museum of Anatolian Civilizations",
+      "license": "CC BY 3.0",
+      "place": "Kültepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/AnkaraMuseum_Idol_aus_K%C3%BCltepe.jpg/500px-AnkaraMuseum_Idol_aus_K%C3%BCltepe.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:AnkaraMuseum_Idol_aus_K%C3%BCltepe.jpg"
+    },
+    {
+      "author": "Itur-ili (Assyrian)",
+      "credit": "Itur-ili (Assyrian) · Public domain",
+      "kind": "Images",
+      "label": "Kültepe · Around 20,000 clay tablets were found at the site of Kültepe",
+      "license": "Public domain",
+      "place": "Kültepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Itur-ili_-_Business_Letter_-_Walters_481462_-_View_A.jpg/500px-Itur-ili_-_Business_Letter_-_Walters_481462_-_View_A.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Itur-ili_-_Business_Letter_-_Walters_481462_-_View_A.jpg"
+    }
+  ],
   "site": "Kültepe"
 }

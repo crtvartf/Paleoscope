@@ -101,5 +101,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Véronique Debord-Lazaro",
+      "credit": "Véronique Debord-Lazaro · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Huaca Prieta · View from top of Huaca Cao Viejo",
+      "license": "CC BY-SA 2.0",
+      "place": "Huaca Prieta",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/View_from_top_of_Huaca_Cao_Viejo.jpg/500px-View_from_top_of_Huaca_Cao_Viejo.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:View_from_top_of_Huaca_Cao_Viejo.jpg"
+    },
+    {
+      "author": "Daderot",
+      "credit": "Daderot · CC0",
+      "kind": "Images",
+      "label": "Huaca Prieta · Cotton cloth fragment from Huaca Prieta, 2500 BCE - American Museum of Natural History , New York",
+      "license": "CC0",
+      "place": "Huaca Prieta",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Cloth_fragment%2C_cotton_and_bast%2C_c._2500_BC_-_Huaca_Prieta_-_DSC06148.JPG/500px-Cloth_fragment%2C_cotton_and_bast%2C_c._2500_BC_-_Huaca_Prieta_-_DSC06148.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Cloth_fragment%2C_cotton_and_bast%2C_c._2500_BC_-_Huaca_Prieta_-_DSC06148.JPG"
+    }
+  ],
   "site": "Huaca Prieta"
 }

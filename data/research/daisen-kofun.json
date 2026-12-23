@@ -59,5 +59,77 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "名古屋太郎",
+      "credit": "名古屋太郎 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Daisen Kofun · Kamiishizu Misanzai Kofun (Tomb of Emperor Richū ) which was drawn in 3DCG . This is a kofun of the second size in the group.",
+      "license": "CC BY-SA 4.0",
+      "place": "Daisen Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/CG_Misanzai_Kofun_10_7pbw.jpg/500px-CG_Misanzai_Kofun_10_7pbw.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CG_Misanzai_Kofun_10_7pbw.jpg"
+    },
+    {
+      "author": "名古屋太郎",
+      "credit": "名古屋太郎 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Daisen Kofun · Haze Nisanzai Kofun which was drawn in 3DCG. This is a kofun of the third size in the group.",
+      "license": "CC BY-SA 4.0",
+      "place": "Daisen Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/CG_Haze_Nisanzai_Kofun_1_7pbw.jpg/500px-CG_Haze_Nisanzai_Kofun_1_7pbw.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CG_Haze_Nisanzai_Kofun_1_7pbw.jpg"
+    },
+    {
+      "author": "Sakai Yayoi",
+      "credit": "Sakai Yayoi · CC0",
+      "kind": "Images",
+      "label": "Daisen Kofun · Daisenryo Kofun from balloon",
+      "license": "CC0",
+      "place": "Daisen Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Daisenryo_Kofun_from_balloon.jpg/500px-Daisenryo_Kofun_from_balloon.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Daisenryo_Kofun_from_balloon.jpg"
+    },
+    {
+      "author": "Sakai Yayoi",
+      "credit": "Sakai Yayoi · CC0",
+      "kind": "Images",
+      "label": "Daisen Kofun · Daisenryo Kofun",
+      "license": "CC0",
+      "place": "Daisen Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Haisho_of_Daisenryo_Kofun%2C_Mozu_Kofun_Group.jpg/500px-Haisho_of_Daisenryo_Kofun%2C_Mozu_Kofun_Group.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Haisho_of_Daisenryo_Kofun%2C_Mozu_Kofun_Group.jpg"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Daisen Kofun · Haze Nisanzai Kofun zenkei",
+      "license": "CC0",
+      "place": "Daisen Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Haze_Nisanzai_Kofun_zenkei.JPG/500px-Haze_Nisanzai_Kofun_zenkei.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Haze_Nisanzai_Kofun_zenkei.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Daisen Kofun · Mozu Gobyo-yama Kofun zenkei",
+      "license": "CC0",
+      "place": "Daisen Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Mozu_Gobyo-yama_Kofun_zenkei.JPG/500px-Mozu_Gobyo-yama_Kofun_zenkei.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Mozu_Gobyo-yama_Kofun_zenkei.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Daisen Kofun · Itasuke Kofun zenkei",
+      "license": "CC0",
+      "place": "Daisen Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Itasuke_Kofun_zenkei.JPG/500px-Itasuke_Kofun_zenkei.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Itasuke_Kofun_zenkei.JPG"
+    }
+  ],
   "site": "Daisen Kofun"
 }

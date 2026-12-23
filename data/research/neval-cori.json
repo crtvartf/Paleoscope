@@ -113,5 +113,77 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nevalı Çori · Urfa museum Urfa museum Nevalı Çori Temple in 2024",
+      "license": "CC BY-SA 4.0",
+      "place": "Nevalı Çori",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Urfa_museum_Urfa_museum_Neval%C4%B1_%C3%87ori_Temple_in_2024_0363.jpg/500px-Urfa_museum_Urfa_museum_Neval%C4%B1_%C3%87ori_Temple_in_2024_0363.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Urfa_museum_Urfa_museum_Neval%C4%B1_%C3%87ori_Temple_in_2024_0363.jpg"
+    },
+    {
+      "author": "Marco Restano",
+      "credit": "Marco Restano · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nevalı Çori · Nevalı Çori stela. Şanlıurfa - Archeology Museum, July",
+      "license": "CC BY-SA 4.0",
+      "place": "Nevalı Çori",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Neval%C4%B1_%C3%87ori_stela._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg/500px-Neval%C4%B1_%C3%87ori_stela._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Neval%C4%B1_%C3%87ori_stela._%C5%9Eanl%C4%B1urfa_-_Archeology_Museum%2C_July_2025.jpg"
+    },
+    {
+      "author": "Cobija",
+      "credit": "Cobija · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nevalı Çori · Temple from Nevalı Çori stela",
+      "license": "CC BY-SA 4.0",
+      "place": "Nevalı Çori",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Temple_from_Neval%C4%B1_%C3%87ori_stela.jpg/500px-Temple_from_Neval%C4%B1_%C3%87ori_stela.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_from_Neval%C4%B1_%C3%87ori_stela.jpg"
+    },
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nevalı Çori · Sculpted head ( Urfa Museum )",
+      "license": "CC BY-SA 4.0",
+      "place": "Nevalı Çori",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Neval%C4%B1_%C3%87ori_portrait%2C_Neolithic_age_%288400-8100_BCE%29%2C_Urfa_Museum.jpg/500px-Neval%C4%B1_%C3%87ori_portrait%2C_Neolithic_age_%288400-8100_BCE%29%2C_Urfa_Museum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Neval%C4%B1_%C3%87ori_portrait%2C_Neolithic_age_%288400-8100_BCE%29%2C_Urfa_Museum.jpg"
+    },
+    {
+      "author": "Drawing: Klaus Schmidt Photograph: Dosseman",
+      "credit": "Drawing: Klaus Schmidt Photograph: Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nevalı Çori · Totemlike head from Nevalı Çori. Urfa Museum object, with tentative reconstruction",
+      "license": "CC BY-SA 4.0",
+      "place": "Nevalı Çori",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Totemlike_head_from_Neval%C4%B1_%C3%87ori._Urfa_Museum_object%2C_with_tentative_reconstruction.jpg/500px-Totemlike_head_from_Neval%C4%B1_%C3%87ori._Urfa_Museum_object%2C_with_tentative_reconstruction.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Totemlike_head_from_Neval%C4%B1_%C3%87ori._Urfa_Museum_object%2C_with_tentative_reconstruction.jpg"
+    },
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nevalı Çori · Urfa museum Fragment of stone vessel Nevalı Çori - Neolithic age",
+      "license": "CC BY-SA 4.0",
+      "place": "Nevalı Çori",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Urfa_museum_Fragment_of_stone_vessel_Neval%C4%B1_%C3%87ori_-_Neolithic_age_4795.jpg/500px-Urfa_museum_Fragment_of_stone_vessel_Neval%C4%B1_%C3%87ori_-_Neolithic_age_4795.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Urfa_museum_Fragment_of_stone_vessel_Neval%C4%B1_%C3%87ori_-_Neolithic_age_4795.jpg"
+    },
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Nevalı Çori · UrfaMuseumNevaliCori",
+      "license": "CC BY-SA 3.0",
+      "place": "Nevalı Çori",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/UrfaMuseumNevaliCori.jpg/500px-UrfaMuseumNevaliCori.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:UrfaMuseumNevaliCori.jpg"
+    }
+  ],
   "site": "Nevalı Çori"
 }

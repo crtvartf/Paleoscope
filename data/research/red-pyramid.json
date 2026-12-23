@@ -2,6 +2,24 @@
   "claims": [
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-0f7f79a6",
+      "kind": "observation",
+      "note": "The floor of the third chamber is very rough and sunk below the level of the access passage, unlike the fine smooth floors of the first two chambers.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Unlike the first two chambers, which have fine smooth floors on the same level as the passages, the floor of the third chamber is very rough and sunk below the level of the access passage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
         "waterworks",
         "channel"
@@ -61,6 +79,78 @@
     },
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-3d524034",
+      "kind": "observation",
+      "note": "At the southern end of the first chamber, offset to the west, another short horizontal passage leads into the second chamber.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "At the southern end of the chamber, but offset to the west, another short horizontal passage leads into the second chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-48fb6c29",
+      "kind": "interpretation",
+      "note": "A host questions whether an ammonia smell could persist in the chambers for thousands of years.",
+      "old": -1,
+      "part": "general",
+      "place": "Red Pyramid",
+      "quote": "Host questions whether ammonia smell could persist thousands of years later in the chambers",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Red Pyramid",
+        "title": "Ammonia smell and wall staining inside Red Pyramid chambers | Ancient Nerds",
+        "url": "https://ancientnerds.com/news-archive/ammonia-smell-and-wall-staining-inside-red-pyramid-chambers-7281"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-49db1701",
+      "kind": "interpretation",
+      "note": "The ceiling and walls are blackened with soot, possibly from torches and possibly from tomb robbers heating and smashing the sarcophagus and limestone floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Red Pyramid",
+      "quote": "The ceiling and walls are also blackened with soot which may have been caused by torches and possibly by the heating and smashing of the sarcophagus and limestone floor by the tomb robbers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-5a4321ae",
+      "kind": "observation",
+      "note": "Geoffrey Drumm reports an intense ammonia smell and chemical staining on the walls of the Red Pyramid's inner chambers.",
+      "old": -1,
+      "part": "general",
+      "place": "Red Pyramid",
+      "quote": "Geoffrey Drumm reports encountering an intense ammonia smell and chemical staining on the walls of the Red Pyramid’s inner chambers.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Red Pyramid",
+        "title": "Ammonia smell and wall staining reported inside Red Pyramid chambers | Ancient Nerds",
+        "url": "https://ancientnerds.com/news-archive/ammonia-smell-and-wall-staining-reported-inside-red-pyramid-chambers-7281"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
         "quarry"
       ],
@@ -76,6 +166,152 @@
         "credit": "Tavily lead · Red Pyramid",
         "title": "Red Pyramid - Wikipedia",
         "url": "https://he.wikivoyage.org/wiki/en:w:Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-836971f5",
+      "kind": "interpretation",
+      "note": "The conventional explanation for the wall staining and the ammonia smell from the final chamber is bats.",
+      "old": -1,
+      "part": "general",
+      "place": "Red Pyramid",
+      "quote": "And the conventional explanation for not only the staining inside of the chambers, but also the smell of ammonia coming from the final chamber is from bats.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Red Pyramid",
+        "title": "Ammonia smell and wall staining inside Red Pyramid chambers | Ancient Nerds",
+        "url": "https://ancientnerds.com/news-archive/ammonia-smell-and-wall-staining-inside-red-pyramid-chambers-7281"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-966e4424",
+      "kind": "observation",
+      "note": "An entrance high in the southern wall of the second chamber is now reached by a large wooden staircase built for tourists.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "High in the southern wall of the second chamber is an entrance, now reached by a large wooden staircase built for the convenience of tourists.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "red-pyramid-aa9abea1",
+      "kind": "observation",
+      "note": "The pyramid is usually open to tourists, and a ventilation system now pipes air down the entrance shaft to the interior chambers.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Shafts",
+      "quote": "It is now usually open for tourists and a somewhat intrusive ventilation system has been installed which pipes air down the entrance shaft to the interior chambers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-c0d65db5",
+      "kind": "observation",
+      "note": "A passage 0.91 m high and 1.2 m wide slopes down at 27 degrees for 61 m to a short horizontal passage and a large hole in the floor about 1.3 m deep.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "A passage, 3 feet (0.91 m) in height and 4 feet (1.2 m) wide, slopes down at 27° for 200 feet (61 m) to the start of a short horizontal passage, and a large hole in the floor about 1.3m deep.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-c44bf907",
+      "kind": "observation",
+      "note": "A short horizontal passage leads to the third and final chamber, which has a corbelled roof 15 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "This gives onto a short horizontal passage that leads to the third and final chamber with a corbelled roof 50 feet (15 m) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-d85d8062",
+      "kind": "observation",
+      "note": "The second chamber has a corbelled roof 12 m high that rises in eleven steps.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "The short horizontal passage continues after this, leading into a chamber whose corbelled roof is 40 feet (12 m) high and rises in eleven steps.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-eb19cb7a",
+      "kind": "observation",
+      "note": "Visitors climb steps cut in or built over the pyramid's stones to an entrance high on the north side.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "Visitors climb steps cut in or built over the stones of the pyramid to an entrance high on the north side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-f2bb6e30",
+      "kind": "interpretation",
+      "note": "This passage was probably closed at one time, and the offset may have been meant to confuse tomb robbers.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Tunnels",
+      "quote": "This passage was probably closed at one time and the offset was a measure intended to confuse potential tomb robbers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
       },
       "young": -1
     },
@@ -98,6 +334,88 @@
         "url": "https://doi.org/10.1038/s40494-026-02833-9"
       },
       "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Rote Pyramide (Dahschur)",
+      "license": "CC BY 3.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Rote_Pyramide_%28Dahschur%29_04.jpg/500px-Rote_Pyramide_%28Dahschur%29_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Rote_Pyramide_%28Dahschur%29_04.jpg"
+    },
+    {
+      "author": "Daniel Csörföly",
+      "credit": "Daniel Csörföly · Public domain",
+      "kind": "Images",
+      "label": "Red Pyramid · The Red Pyramid, picture taken around February 2007.",
+      "license": "Public domain",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Dahshur_RedPyramid_Egypt_2007feb1-22_byDanielCsorfoly.JPG/500px-Dahshur_RedPyramid_Egypt_2007feb1-22_byDanielCsorfoly.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahshur_RedPyramid_Egypt_2007feb1-22_byDanielCsorfoly.JPG"
+    },
+    {
+      "author": "Sturm58 at English Wikipedia",
+      "credit": "Sturm58 at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Red-pyramid - entry",
+      "license": "CC BY-SA 3.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Red-pyramid_-_entry.jpg/500px-Red-pyramid_-_entry.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Red-pyramid_-_entry.jpg"
+    },
+    {
+      "author": "jokertrekker",
+      "credit": "jokertrekker · CC BY 3.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Inside the Red Pyramid - panoramio",
+      "license": "CC BY 3.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Inside_the_Red_Pyramid_-_panoramio.jpg/500px-Inside_the_Red_Pyramid_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Inside_the_Red_Pyramid_-_panoramio.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Red pyramid in Egypt",
+      "license": "CC BY-SA 4.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Red_pyramid_in_Egypt_2.jpg/500px-Red_pyramid_in_Egypt_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_pyramid_in_Egypt_2.jpg"
+    },
+    {
+      "author": "Jorge Láscar from Melbourne, Australia",
+      "credit": "Jorge Láscar from Melbourne, Australia · CC BY 2.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Massive corbel-vaulted ceiling of the Red Pyramid's Main burial chamber",
+      "license": "CC BY 2.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Massive_corbel-vaulted_ceiling_of_the_Red_Pyramid%27s_Main_burial_chamber_%2814609359948%29.jpg/500px-Massive_corbel-vaulted_ceiling_of_the_Red_Pyramid%27s_Main_burial_chamber_%2814609359948%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Massive_corbel-vaulted_ceiling_of_the_Red_Pyramid%27s_Main_burial_chamber_%2814609359948%29.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Red Pyramid · DahshurRedPyrChamber",
+      "license": "CC BY-SA 3.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/DahshurRedPyrChamber.jpg/500px-DahshurRedPyrChamber.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:DahshurRedPyrChamber.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Dahchour",
+      "license": "CC BY-SA 3.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Dahchour0019.jpg/500px-Dahchour0019.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahchour0019.jpg"
     }
   ],
   "site": "Red Pyramid"

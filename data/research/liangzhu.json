@@ -253,5 +253,57 @@
       "young": 5300
     }
   ],
+  "images": [
+    {
+      "author": "Siyuwj",
+      "credit": "Siyuwj · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Liangzhu · Liangzhu Archaeological Site, 2019-07-20",
+      "license": "CC BY-SA 4.0",
+      "place": "Liangzhu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Liangzhu_Archaeological_Site%2C_2019-07-20_04.jpg/500px-Liangzhu_Archaeological_Site%2C_2019-07-20_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Liangzhu_Archaeological_Site%2C_2019-07-20_04.jpg"
+    },
+    {
+      "author": "猫猫的日记本",
+      "credit": "猫猫的日记本 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Liangzhu · Layout of the city",
+      "license": "CC BY-SA 3.0",
+      "place": "Liangzhu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Model_of_Liangzhu_Ancient_City_02_2013-10.JPG/500px-Model_of_Liangzhu_Ancient_City_02_2013-10.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Model_of_Liangzhu_Ancient_City_02_2013-10.JPG"
+    },
+    {
+      "author": "Siyuwj",
+      "credit": "Siyuwj · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Liangzhu · High dam at Laohuling",
+      "license": "CC BY-SA 4.0",
+      "place": "Liangzhu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Liangzhu_High_Dams%2C_2020-10-18_13.jpg/500px-Liangzhu_High_Dams%2C_2020-10-18_13.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Liangzhu_High_Dams%2C_2020-10-18_13.jpg"
+    },
+    {
+      "author": "Siyuwj",
+      "credit": "Siyuwj · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Liangzhu · Yaoshan Site",
+      "license": "CC BY-SA 4.0",
+      "place": "Liangzhu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Yaoshan_Site%2C_2021-10-07_10.jpg/500px-Yaoshan_Site%2C_2021-10-07_10.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yaoshan_Site%2C_2021-10-07_10.jpg"
+    },
+    {
+      "author": "Siyuwj",
+      "credit": "Siyuwj · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Liangzhu · Courtyard of Liangzhu Museum",
+      "license": "CC BY-SA 4.0",
+      "place": "Liangzhu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Courtyard_of_Liangzhu_Museum%2C_2016-06-18.jpg/500px-Courtyard_of_Liangzhu_Museum%2C_2016-06-18.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Liangzhu_Museum%2C_2016-06-18.jpg"
+    }
+  ],
   "site": "Liangzhu"
 }

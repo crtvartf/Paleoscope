@@ -77,5 +77,77 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Stevekeiretsu",
+      "credit": "Stevekeiretsu · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Stanton Drew stone circles · Stanton Drew stone circle, Somerset",
+      "license": "CC BY-SA 4.0",
+      "place": "Stanton Drew stone circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Stanton_Drew_stone_circle%2C_Somerset.jpg/500px-Stanton_Drew_stone_circle%2C_Somerset.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stanton_Drew_stone_circle%2C_Somerset.jpg"
+    },
+    {
+      "author": "William Stukeley",
+      "credit": "William Stukeley · Public domain",
+      "kind": "Images",
+      "label": "Stanton Drew stone circles · Stukeley William",
+      "license": "Public domain",
+      "place": "Stanton Drew stone circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Stukeley_William.jpg/500px-Stukeley_William.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stukeley_William.jpg"
+    },
+    {
+      "author": "The original uploader was Rodw at English Wikipedia .",
+      "credit": "The original uploader was Rodw at English Wikipedia . · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Stanton Drew stone circles · Standing Stone at Stanton Drew",
+      "license": "CC BY-SA 3.0",
+      "place": "Stanton Drew stone circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/StantonDrewstandingstone.jpg/500px-StantonDrewstandingstone.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:StantonDrewstandingstone.jpg"
+    },
+    {
+      "author": "Rodw",
+      "credit": "Rodw · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Stanton Drew stone circles · The Great Circle",
+      "license": "CC BY-SA 3.0",
+      "place": "Stanton Drew stone circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Stanton_Drew_stone_circle_23.JPG/500px-Stanton_Drew_stone_circle_23.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Stanton_Drew_stone_circle_23.JPG"
+    },
+    {
+      "author": "Ethan_Doyle_White",
+      "credit": "Ethan_Doyle_White · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Stanton Drew stone circles · The southwest circle",
+      "license": "CC BY-SA 4.0",
+      "place": "Stanton Drew stone circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Southwest_circle_at_Stanton_Drew.jpg/500px-Southwest_circle_at_Stanton_Drew.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Southwest_circle_at_Stanton_Drew.jpg"
+    },
+    {
+      "author": "Rodw",
+      "credit": "Rodw · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Stanton Drew stone circles · The Cove",
+      "license": "CC BY-SA 3.0",
+      "place": "Stanton Drew stone circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Stanton_Drew_The_Cove_8.JPG/500px-Stanton_Drew_The_Cove_8.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Stanton_Drew_The_Cove_8.JPG"
+    },
+    {
+      "author": "Rwendland",
+      "credit": "Rwendland · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Stanton Drew stone circles · Stanton Drew North East Circle panorama",
+      "license": "CC BY-SA 3.0",
+      "place": "Stanton Drew stone circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Stanton_Drew_North_East_Circle_panorama.jpg/500px-Stanton_Drew_North_East_Circle_panorama.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stanton_Drew_North_East_Circle_panorama.jpg"
+    }
+  ],
   "site": "Stanton Drew stone circles"
 }

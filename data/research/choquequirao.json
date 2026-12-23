@@ -115,5 +115,147 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Sucram Yef",
+      "credit": "Sucram Yef · CC BY 2.0",
+      "kind": "Images",
+      "label": "Choquequirao · Choquequirao main structures",
+      "license": "CC BY 2.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Choquequirao_main_structures.jpg/500px-Choquequirao_main_structures.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Choquequirao_main_structures.jpg"
+    },
+    {
+      "author": "Ipeape",
+      "credit": "Ipeape · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Choquequirao · Choquequirao main structures",
+      "license": "CC BY-SA 4.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Choquequirao_Incan_Lost_City.jpg/500px-Choquequirao_Incan_Lost_City.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Choquequirao_Incan_Lost_City.jpg"
+    },
+    {
+      "author": "Ericbronder at English Wikipedia",
+      "credit": "Ericbronder at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · Truncated hilltop at Choquequirao",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Choquequirao-cimatruncada.jpg/500px-Choquequirao-cimatruncada.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Choquequirao-cimatruncada.jpg"
+    },
+    {
+      "author": "Ericbronder at English Wikipedia",
+      "credit": "Ericbronder at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · Terraces at Choquequirao",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Terrazas_de_Choquequirao.jpg/500px-Terrazas_de_Choquequirao.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Terrazas_de_Choquequirao.jpg"
+    },
+    {
+      "author": "Harley Calvert",
+      "credit": "Harley Calvert · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · White stone human figure in the terraces of Choquequirao",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/White_stone_woman.JPG/500px-White_stone_woman.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:White_stone_woman.JPG"
+    },
+    {
+      "author": "Harleyca",
+      "credit": "Harleyca · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · White stone llama in the terraces of Choquequirao",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/White_stone_llama_2.JPG/500px-White_stone_llama_2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:White_stone_llama_2.JPG"
+    },
+    {
+      "author": "Danielle Pereira",
+      "credit": "Danielle Pereira · CC BY 2.0",
+      "kind": "Images",
+      "label": "Choquequirao · Section of the trail leading to Choquequirao",
+      "license": "CC BY 2.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Choquequirao_-_5621104428.jpg/500px-Choquequirao_-_5621104428.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Choquequirao_-_5621104428.jpg"
+    },
+    {
+      "author": "Harley Calvert",
+      "credit": "Harley Calvert · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · Twin buildings",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Twin_buildings.JPG/500px-Twin_buildings.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Twin_buildings.JPG"
+    },
+    {
+      "author": "Harley Calvert",
+      "credit": "Harley Calvert · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · Big terraces bromeiliads",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Big_terraces_bromeiliads.JPG/500px-Big_terraces_bromeiliads.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Big_terraces_bromeiliads.JPG"
+    },
+    {
+      "author": "Harley Calvert",
+      "credit": "Harley Calvert · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · Stone house cascade",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Stone_house_cascade_1.JPG/500px-Stone_house_cascade_1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Stone_house_cascade_1.JPG"
+    },
+    {
+      "author": "Harley Calvert",
+      "credit": "Harley Calvert · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · Ruins and flowers",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ruins_and_flowers_1.JPG/500px-Ruins_and_flowers_1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Ruins_and_flowers_1.JPG"
+    },
+    {
+      "author": "Harley Calvert",
+      "credit": "Harley Calvert · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · Ruins and flowers",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Ruins_and_flowers_2.JPG/500px-Ruins_and_flowers_2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Ruins_and_flowers_2.JPG"
+    },
+    {
+      "author": "Harleyca",
+      "credit": "Harleyca · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · Ruins and flowers",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Ruins_and_flowers_3.JPG/500px-Ruins_and_flowers_3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Ruins_and_flowers_3.JPG"
+    },
+    {
+      "author": "Kaanek",
+      "credit": "Kaanek · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Choquequirao · Arquitectura de Choquequirao (plaza)",
+      "license": "CC BY-SA 3.0",
+      "place": "Choquequirao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Arquitectura_de_Choquequirao_%28plaza%29.JPG/500px-Arquitectura_de_Choquequirao_%28plaza%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Arquitectura_de_Choquequirao_%28plaza%29.JPG"
+    }
+  ],
   "site": "Choquequirao"
 }

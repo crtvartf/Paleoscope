@@ -96,5 +96,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Mytho88",
+      "credit": "Mytho88 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Iwajuku Site · Iwajuku Museum",
+      "license": "CC BY-SA 3.0",
+      "place": "Iwajuku Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Iwajuku_Museum_01.jpg/500px-Iwajuku_Museum_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Iwajuku_Museum_01.jpg"
+    }
+  ],
   "site": "Iwajuku Site"
 }

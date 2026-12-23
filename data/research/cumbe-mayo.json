@@ -143,5 +143,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Enrique Jara",
+      "credit": "Enrique Jara · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Cumbe Mayo · Los Frailones , rock formations at Cumbemayo.",
+      "license": "CC BY-SA 4.0",
+      "place": "Cumbe Mayo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Bosque_de_piedras_del_Cumbemayo_01.jpg/500px-Bosque_de_piedras_del_Cumbemayo_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bosque_de_piedras_del_Cumbemayo_01.jpg"
+    },
+    {
+      "author": "AgainErick",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Cumbe Mayo · Cumbe Mayo petroglyphs",
+      "license": "CC BY-SA 3.0",
+      "place": "Cumbe Mayo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Cumbe_Mayo_Archaeological_site_-_petroglyph.jpg/500px-Cumbe_Mayo_Archaeological_site_-_petroglyph.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cumbe_Mayo_Archaeological_site_-_petroglyph.jpg"
+    }
+  ],
   "site": "Cumbe Mayo"
 }

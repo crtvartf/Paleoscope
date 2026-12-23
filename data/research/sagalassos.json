@@ -130,7 +130,7 @@
       "author": "researcher",
       "glyphs": [
         "statue",
-        "core"
+        "hole"
       ],
       "id": "sagalassos-e0b413c8",
       "kind": "observation",
@@ -146,6 +146,148 @@
         "url": "https://en.wikipedia.org/wiki/Sagalassos"
       },
       "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "BerkhanTr",
+      "credit": "BerkhanTr · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sagalassos · Sagalassos Antik Kenti",
+      "license": "CC BY-SA 4.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sagalassos_Antik_Kenti_03.jpg/500px-Sagalassos_Antik_Kenti_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sagalassos_Antik_Kenti_03.jpg"
+    },
+    {
+      "author": "Ingo Mehling",
+      "credit": "Ingo Mehling · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sagalassos · Heroön in the northwest sector",
+      "license": "CC BY-SA 3.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Sagalassos_-_Heroon.jpg/500px-Sagalassos_-_Heroon.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sagalassos_-_Heroon.jpg"
+    },
+    {
+      "author": "Bodrumlu55",
+      "credit": "Bodrumlu55 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sagalassos · Head of Demeter , Roman Imperial period, 2nd century CE",
+      "license": "CC BY-SA 4.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Head_of_statue_of_Demeter.jpg/500px-Head_of_statue_of_Demeter.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Head_of_statue_of_Demeter.jpg"
+    },
+    {
+      "author": "Bodrumlu55",
+      "credit": "Bodrumlu55 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sagalassos · Head of the colossal statue of Emperor Hadrian , found at the Roman Baths complex and exhibited at the Burdur Archaeological Museum - temporarily on d",
+      "license": "CC BY-SA 4.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Head_of_the_statue_of_emperor_Hadrian.jpg/500px-Head_of_the_statue_of_emperor_Hadrian.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Head_of_the_statue_of_emperor_Hadrian.jpg"
+    },
+    {
+      "author": "Ad Meskens",
+      "credit": "Ad Meskens · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sagalassos · Portrait of Emperor Marcus Aurelius",
+      "license": "CC BY-SA 3.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Marcus_Aurelius_Sagalassos_Tongeren.JPG/500px-Marcus_Aurelius_Sagalassos_Tongeren.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Sagalassos_Tongeren.JPG"
+    },
+    {
+      "author": "Ingo Mehling",
+      "credit": "Ingo Mehling · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sagalassos · Sagalassos - Nymphaeum",
+      "license": "CC BY-SA 3.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Sagalassos_-_Nymphaeum.jpg/500px-Sagalassos_-_Nymphaeum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sagalassos_-_Nymphaeum.jpg"
+    },
+    {
+      "author": "Lovedbythepotato",
+      "credit": "Lovedbythepotato · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sagalassos · Nymphaeum of Antoninus Pius, July",
+      "license": "CC BY-SA 4.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Nymphaeum_of_Antoninus_Pius%2C_July_2026.jpg/500px-Nymphaeum_of_Antoninus_Pius%2C_July_2026.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nymphaeum_of_Antoninus_Pius%2C_July_2026.jpg"
+    },
+    {
+      "author": "Ingo Mehling",
+      "credit": "Ingo Mehling · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sagalassos · Sagalassos - Theatre",
+      "license": "CC BY-SA 3.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Sagalassos_-_Theatre.jpg/500px-Sagalassos_-_Theatre.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sagalassos_-_Theatre.jpg"
+    },
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sagalassos · Sagalassos Lower Agora in 2012",
+      "license": "CC BY-SA 4.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Sagalassos_Lower_Agora_in_2012_2770.jpg/500px-Sagalassos_Lower_Agora_in_2012_2770.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sagalassos_Lower_Agora_in_2012_2770.jpg"
+    },
+    {
+      "author": "Ingo Mehling",
+      "credit": "Ingo Mehling · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sagalassos · Sagalassos - Agora",
+      "license": "CC BY-SA 3.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Sagalassos_-_Agora.jpg/500px-Sagalassos_-_Agora.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sagalassos_-_Agora.jpg"
+    },
+    {
+      "author": "Ingeborg Simon",
+      "credit": "Ingeborg Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sagalassos · Sagalassos",
+      "license": "CC BY-SA 3.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Sagalassos_16.jpg/500px-Sagalassos_16.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sagalassos_16.jpg"
+    },
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sagalassos · Sagalassos Fountain House in 2012",
+      "license": "CC BY-SA 4.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Sagalassos_Fountain_House_in_2012_2513.jpg/500px-Sagalassos_Fountain_House_in_2012_2513.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sagalassos_Fountain_House_in_2012_2513.jpg"
+    },
+    {
+      "author": "Justinianus",
+      "credit": "Justinianus · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sagalassos · Sagalassos",
+      "license": "CC BY-SA 4.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Sagalassos.jpg/500px-Sagalassos.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sagalassos.jpg"
+    },
+    {
+      "author": "Ingeborg Simon",
+      "credit": "Ingeborg Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sagalassos · Museum Burdur",
+      "license": "CC BY-SA 3.0",
+      "place": "Sagalassos",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Museum_Burdur_03.jpg/500px-Museum_Burdur_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Museum_Burdur_03.jpg"
     }
   ],
   "site": "Sagalassos"

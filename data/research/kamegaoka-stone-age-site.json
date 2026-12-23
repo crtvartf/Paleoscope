@@ -55,5 +55,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Rc 13",
+      "credit": "Rc 13 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kamegaoka Stone Age Site · Clay statue, late Jomon period",
+      "license": "CC BY-SA 4.0",
+      "place": "Kamegaoka Stone Age Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Clay_statue%2C_late_Jomon_period.jpg/500px-Clay_statue%2C_late_Jomon_period.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Clay_statue%2C_late_Jomon_period.jpg"
+    }
+  ],
   "site": "Kamegaoka Stone Age Site"
 }

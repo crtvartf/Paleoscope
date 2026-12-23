@@ -192,5 +192,107 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Fujinoki Tomb · Fujinoki Kofun, entrance",
+      "license": "CC0",
+      "place": "Fujinoki Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Fujinoki_Kofun%2C_entrance.jpg/500px-Fujinoki_Kofun%2C_entrance.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Fujinoki_Kofun%2C_entrance.jpg"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Fujinoki Tomb · 藤ノ木古墳出土 鞍金具前輪",
+      "license": "Public domain",
+      "place": "Fujinoki Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%9E%8D%E9%87%91%E5%85%B7%E5%89%8D%E8%BC%AA.JPG/500px-%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%9E%8D%E9%87%91%E5%85%B7%E5%89%8D%E8%BC%AA.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%9E%8D%E9%87%91%E5%85%B7%E5%89%8D%E8%BC%AA.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Fujinoki Tomb · 藤ノ木古墳出土 鞍金具後輪",
+      "license": "Public domain",
+      "place": "Fujinoki Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%9E%8D%E9%87%91%E5%85%B7%E5%BE%8C%E8%BC%AA.JPG/500px-%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%9E%8D%E9%87%91%E5%85%B7%E5%BE%8C%E8%BC%AA.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%9E%8D%E9%87%91%E5%85%B7%E5%BE%8C%E8%BC%AA.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Fujinoki Tomb · 藤ノ木古墳出土 棘葉形杏葉・歩揺付飾り金具",
+      "license": "Public domain",
+      "place": "Fujinoki Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E6%A3%98%E8%91%89%E5%BD%A2%E6%9D%8F%E8%91%89%E3%83%BB%E6%AD%A9%E6%8F%BA%E4%BB%98%E9%A3%BE%E3%82%8A%E9%87%91%E5%85%B7.JPG/500px-%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E6%A3%98%E8%91%89%E5%BD%A2%E6%9D%8F%E8%91%89%E3%83%BB%E6%AD%A9%E6%8F%BA%E4%BB%98%E9%A3%BE%E3%82%8A%E9%87%91%E5%85%B7.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E6%A3%98%E8%91%89%E5%BD%A2%E6%9D%8F%E8%91%89%E3%83%BB%E6%AD%A9%E6%8F%BA%E4%BB%98%E9%A3%BE%E3%82%8A%E9%87%91%E5%85%B7.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Fujinoki Tomb · 藤ノ木古墳出土 龍紋飾り金具・心葉形鏡板付轡・帯先金具",
+      "license": "Public domain",
+      "place": "Fujinoki Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%BE%8D%E7%B4%8B%E9%A3%BE%E3%82%8A%E9%87%91%E5%85%B7%E3%83%BB%E5%BF%83%E8%91%89%E5%BD%A2%E9%8F%A1%E6%9D%BF%E4%BB%98%E8%BD%A1%E3%83%BB%E5%B8%AF%E5%85%88%E9%87%91%E5%85%B7.JPG/500px-%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%BE%8D%E7%B4%8B%E9%A3%BE%E3%82%8A%E9%87%91%E5%85%B7%E3%83%BB%E5%BF%83%E8%91%89%E5%BD%A2%E9%8F%A1%E6%9D%BF%E4%BB%98%E8%BD%A1%E3%83%BB%E5%B8%AF%E5%85%88%E9%87%91%E5%85%B7.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%BE%8D%E7%B4%8B%E9%A3%BE%E3%82%8A%E9%87%91%E5%85%B7%E3%83%BB%E5%BF%83%E8%91%89%E5%BD%A2%E9%8F%A1%E6%9D%BF%E4%BB%98%E8%BD%A1%E3%83%BB%E5%B8%AF%E5%85%88%E9%87%91%E5%85%B7.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Fujinoki Tomb · 藤ノ木古墳出土 土器群",
+      "license": "Public domain",
+      "place": "Fujinoki Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E5%9C%9F%E5%99%A8%E7%BE%A4.JPG/500px-%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E5%9C%9F%E5%99%A8%E7%BE%A4.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E5%9C%9F%E5%99%A8%E7%BE%A4.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Fujinoki Tomb · 藤ノ木古墳 神獣鏡",
+      "license": "Public domain",
+      "place": "Fujinoki Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3_%E7%A5%9E%E7%8D%A3%E9%8F%A1.JPG/500px-%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3_%E7%A5%9E%E7%8D%A3%E9%8F%A1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3_%E7%A5%9E%E7%8D%A3%E9%8F%A1.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Fujinoki Tomb · 藤ノ木古墳出土 金銅製冠",
+      "license": "Public domain",
+      "place": "Fujinoki Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%87%91%E9%8A%85%E8%A3%BD%E5%86%A0.JPG/500px-%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%87%91%E9%8A%85%E8%A3%BD%E5%86%A0.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%87%91%E9%8A%85%E8%A3%BD%E5%86%A0.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Fujinoki Tomb · 藤ノ木古墳出土 金銅製履",
+      "license": "Public domain",
+      "place": "Fujinoki Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%87%91%E9%8A%85%E8%A3%BD%E5%B1%A5.JPG/500px-%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%87%91%E9%8A%85%E8%A3%BD%E5%B1%A5.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%87%91%E9%8A%85%E8%A3%BD%E5%B1%A5.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Fujinoki Tomb · 藤ノ木古墳出土 金銅製筒型品",
+      "license": "Public domain",
+      "place": "Fujinoki Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%87%91%E9%8A%85%E8%A3%BD%E7%AD%92%E5%9E%8B%E5%93%81.JPG/500px-%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%87%91%E9%8A%85%E8%A3%BD%E7%AD%92%E5%9E%8B%E5%93%81.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%97%A4%E3%83%8E%E6%9C%A8%E5%8F%A4%E5%A2%B3%E5%87%BA%E5%9C%9F_%E9%87%91%E9%8A%85%E8%A3%BD%E7%AD%92%E5%9E%8B%E5%93%81.JPG"
+    }
+  ],
   "site": "Fujinoki Tomb"
 }

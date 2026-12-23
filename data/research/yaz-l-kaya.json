@@ -40,5 +40,67 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY 3.0",
+      "kind": "Images",
+      "label": "Yazılıkaya · Yazilikaya Kammer A",
+      "license": "CC BY 3.0",
+      "place": "Yazılıkaya",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Yazilikaya_Kammer_A.jpg/500px-Yazilikaya_Kammer_A.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yazilikaya_Kammer_A.jpg"
+    },
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY 3.0",
+      "kind": "Images",
+      "label": "Yazılıkaya · Yazilikaya B Thudalija",
+      "license": "CC BY 3.0",
+      "place": "Yazılıkaya",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Yazilikaya_B_Thudalija.jpg/500px-Yazilikaya_B_Thudalija.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yazilikaya_B_Thudalija.jpg"
+    },
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY 3.0",
+      "kind": "Images",
+      "label": "Yazılıkaya · Yazilikaya B Nergal",
+      "license": "CC BY 3.0",
+      "place": "Yazılıkaya",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Yazilikaya_B_Nergal.jpg/500px-Yazilikaya_B_Nergal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yazilikaya_B_Nergal.jpg"
+    },
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY 3.0",
+      "kind": "Images",
+      "label": "Yazılıkaya · Yazilikaya Eingang Kammer B",
+      "license": "CC BY 3.0",
+      "place": "Yazılıkaya",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Yazilikaya_Eingang_Kammer_B.jpg/500px-Yazilikaya_Eingang_Kammer_B.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yazilikaya_Eingang_Kammer_B.jpg"
+    },
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Yazılıkaya · Chamber B, Yazilikaya",
+      "license": "CC BY-SA 3.0",
+      "place": "Yazılıkaya",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Chamber_B%2C_Yazilikaya_01.jpg/500px-Chamber_B%2C_Yazilikaya_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chamber_B%2C_Yazilikaya_01.jpg"
+    },
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY 3.0",
+      "kind": "Images",
+      "label": "Yazılıkaya · Yazilikaya B 12erGruppe",
+      "license": "CC BY 3.0",
+      "place": "Yazılıkaya",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Yazilikaya_B_12erGruppe.jpg/500px-Yazilikaya_B_12erGruppe.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yazilikaya_B_12erGruppe.jpg"
+    }
+  ],
   "site": "Yazılıkaya"
 }

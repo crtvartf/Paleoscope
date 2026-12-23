@@ -117,5 +117,87 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Immanuel Giel",
+      "credit": "Immanuel Giel · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Silbury Hill · Silbury",
+      "license": "CC BY-SA 4.0",
+      "place": "Silbury Hill",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Silbury_1.jpg/500px-Silbury_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Silbury_1.jpg"
+    },
+    {
+      "author": "Dr John Wells",
+      "credit": "Dr John Wells · CC BY 4.0",
+      "kind": "Images",
+      "label": "Silbury Hill · A lidar view of the hill relative to the nearby Romano-British settlement.",
+      "license": "CC BY 4.0",
+      "place": "Silbury Hill",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Silbury_Hill_and_Romano-British_Settlement_in_Wiltshire.jpg/500px-Silbury_Hill_and_Romano-British_Settlement_in_Wiltshire.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Silbury_Hill_and_Romano-British_Settlement_in_Wiltshire.jpg"
+    },
+    {
+      "author": "Kenny Arne Lang Antonsen",
+      "credit": "Kenny Arne Lang Antonsen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Silbury Hill · Silbury Hill, modern artistic recreation of its construction c. 2350 BC",
+      "license": "CC BY-SA 4.0",
+      "place": "Silbury Hill",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Silbury_Hill%2C_England.jpg/500px-Silbury_Hill%2C_England.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Silbury_Hill%2C_England.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Silbury Hill · Silbury Hill, as viewed from the nearby hill near West Kennet Long Barrow",
+      "license": "CC BY-SA 3.0",
+      "place": "Silbury Hill",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Silbury_Hill%2C_as_seen_from_West_Kennet_Hill.jpg/500px-Silbury_Hill%2C_as_seen_from_West_Kennet_Hill.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Silbury_Hill%2C_as_seen_from_West_Kennet_Hill.jpg"
+    },
+    {
+      "author": "Gatis Kalniņš",
+      "credit": "Gatis Kalniņš · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Silbury Hill · Silbury Hill 3D model",
+      "license": "CC BY-SA 4.0",
+      "place": "Silbury Hill",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Silbury_hill.jpg/500px-Silbury_hill.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Silbury_hill.jpg"
+    },
+    {
+      "author": "Gatis Kalniņš",
+      "credit": "Gatis Kalniņš · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Silbury Hill · Silbury Hill 3D model",
+      "license": "CC BY-SA 4.0",
+      "place": "Silbury Hill",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Silbury_Hill_Profile_A_1.jpg/500px-Silbury_Hill_Profile_A_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Silbury_Hill_Profile_A_1.jpg"
+    },
+    {
+      "author": "Swindonian",
+      "credit": "Swindonian · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Silbury Hill · Silbury Hill after heavy rain",
+      "license": "CC BY-SA 4.0",
+      "place": "Silbury Hill",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Prehistoric_Silbury_Hill%2C_Wiltshire.JPG/500px-Prehistoric_Silbury_Hill%2C_Wiltshire.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Prehistoric_Silbury_Hill%2C_Wiltshire.JPG"
+    },
+    {
+      "author": "Peter Wasp",
+      "credit": "Peter Wasp · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Silbury Hill · Aerial view of Silbury Hill and the A4 road",
+      "license": "CC BY-SA 2.0",
+      "place": "Silbury Hill",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Silbury_Hill%2C_Wiltshire._-_geograph.org.uk_-_364299.jpg/500px-Silbury_Hill%2C_Wiltshire._-_geograph.org.uk_-_364299.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Silbury_Hill%2C_Wiltshire._-_geograph.org.uk_-_364299.jpg"
+    }
+  ],
   "site": "Silbury Hill"
 }

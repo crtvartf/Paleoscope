@@ -97,5 +97,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Mark Landon",
+      "credit": "Mark Landon · CC BY 4.0",
+      "kind": "Images",
+      "label": "İvriz relief · Detail of the relief",
+      "license": "CC BY 4.0",
+      "place": "İvriz relief",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Ivriz_Neo-Hittite_relief_detail_%281993%29.jpg/500px-Ivriz_Neo-Hittite_relief_detail_%281993%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ivriz_Neo-Hittite_relief_detail_%281993%29.jpg"
+    }
+  ],
   "site": "İvriz relief"
 }

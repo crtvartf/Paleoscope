@@ -39,5 +39,57 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "www.egyptarchive.co.uk",
+      "credit": "www.egyptarchive.co.uk · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Senusret I · Licht-senwsPyramids",
+      "license": "Public domain",
+      "place": "Pyramid of Senusret I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Licht-senwsPyramids_01.jpg/500px-Licht-senwsPyramids_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Licht-senwsPyramids_01.jpg"
+    },
+    {
+      "author": "Franck MONNIER",
+      "credit": "Franck MONNIER · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Senusret I · Diagram of the internal structure of the pyramid of Senusret I",
+      "license": "Public domain",
+      "place": "Pyramid of Senusret I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Pyramide-s%C3%A9sostrisI-structure.jpg/500px-Pyramide-s%C3%A9sostrisI-structure.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramide-s%C3%A9sostrisI-structure.jpg"
+    },
+    {
+      "author": "Franck MONNIER",
+      "credit": "Franck MONNIER · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Senusret I · Diagram of the pyramid of Senusret I at el-Lisht and surrounding temple complex",
+      "license": "Public domain",
+      "place": "Pyramid of Senusret I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Plan-compexe-s%C3%A9sostrisI.jpg/500px-Plan-compexe-s%C3%A9sostrisI.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Plan-compexe-s%C3%A9sostrisI.jpg"
+    },
+    {
+      "author": "www.egyptarchive.co.uk",
+      "credit": "www.egyptarchive.co.uk · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Senusret I · Fragments of the mortuary temple of the pyramid of Senusret I",
+      "license": "Public domain",
+      "place": "Pyramid of Senusret I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Licht-senwsPyramids_03.jpg/500px-Licht-senwsPyramids_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Licht-senwsPyramids_03.jpg"
+    },
+    {
+      "author": "Ludwig Borchardt (1863-1938)",
+      "credit": "Ludwig Borchardt (1863-1938) · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Senusret I · Intact statue of Senusret I from his pyramid complex at Lisht, now in the Egyptian Museum, Cairo (CG 411)",
+      "license": "Public domain",
+      "place": "Pyramid of Senusret I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Sesostris_I_CG_411.jpg/500px-Sesostris_I_CG_411.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sesostris_I_CG_411.jpg"
+    }
+  ],
   "site": "Pyramid of Senusret I"
 }

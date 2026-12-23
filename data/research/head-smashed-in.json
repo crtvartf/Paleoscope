@@ -91,5 +91,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Ken Thomas",
+      "credit": "Ken Thomas · Public domain",
+      "kind": "Images",
+      "label": "Head-Smashed-In · Head-Smashed-In Buffalo Jump-27527-",
+      "license": "Public domain",
+      "place": "Head-Smashed-In",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Head-Smashed-In_Buffalo_Jump-27527-2.jpg/500px-Head-Smashed-In_Buffalo_Jump-27527-2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Head-Smashed-In_Buffalo_Jump-27527-2.jpg"
+    },
+    {
+      "author": "Lazarus000",
+      "credit": "Lazarus000 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Head-Smashed-In · Sign at the entrance.",
+      "license": "CC BY-SA 4.0",
+      "place": "Head-Smashed-In",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Head_Smashed-In_Buffalo_Jump.jpeg/500px-Head_Smashed-In_Buffalo_Jump.jpeg",
+      "url": "https://commons.wikimedia.org/wiki/File:Head_Smashed-In_Buffalo_Jump.jpeg"
+    },
+    {
+      "author": "Ken Thomas",
+      "credit": "Ken Thomas · Public domain",
+      "kind": "Images",
+      "label": "Head-Smashed-In · Interpretive centre and museum.",
+      "license": "Public domain",
+      "place": "Head-Smashed-In",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Head-Smashed-In_Buffalo_Jump-27527-1.jpg/500px-Head-Smashed-In_Buffalo_Jump-27527-1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Head-Smashed-In_Buffalo_Jump-27527-1.jpg"
+    }
+  ],
   "site": "Head-Smashed-In"
 }

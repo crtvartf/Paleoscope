@@ -61,5 +61,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "photo: Qurren Taken with Canon IXY 10S",
+      "credit": "photo: Qurren Taken with Canon IXY 10S · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Hiraide ruins · Hira-ide Historic Site Park reconstructed Jomon period (3000 BC) houses",
+      "license": "CC BY-SA 3.0",
+      "place": "Hiraide ruins",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Hira-ide_Historic_Site_Park_reconstructed_Jomon_period_%283000_BC%29_houses.jpg/500px-Hira-ide_Historic_Site_Park_reconstructed_Jomon_period_%283000_BC%29_houses.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hira-ide_Historic_Site_Park_reconstructed_Jomon_period_%283000_BC%29_houses.jpg"
+    }
+  ],
   "site": "Hiraide ruins"
 }

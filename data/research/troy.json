@@ -234,5 +234,267 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "CherryX",
+      "credit": "CherryX · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Troy · Walls of Troy",
+      "license": "CC BY-SA 3.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Walls_of_Troy_%282%29.jpg/500px-Walls_of_Troy_%282%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Walls_of_Troy_%282%29.jpg"
+    },
+    {
+      "author": "Johann Georg Trautmann",
+      "credit": "Johann Georg Trautmann · Public domain",
+      "kind": "Images",
+      "label": "Troy · An 18th-century depiction of the legendary sack of Troy",
+      "license": "Public domain",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/J_G_Trautmann_Das_brennende_Troja.jpg/500px-J_G_Trautmann_Das_brennende_Troja.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:J_G_Trautmann_Das_brennende_Troja.jpg"
+    },
+    {
+      "author": "Elelicht",
+      "credit": "Elelicht · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Troy · Alexandria Troas",
+      "license": "CC BY-SA 3.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Alexandria_Troas_Thermen.JPG/500px-Alexandria_Troas_Thermen.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Alexandria_Troas_Thermen.JPG"
+    },
+    {
+      "author": "various",
+      "credit": "various · Public domain",
+      "kind": "Images",
+      "label": "Troy · Heinrich Schliemann",
+      "license": "Public domain",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Die_Gartenlaube_%281878%29_b_713.jpg/500px-Die_Gartenlaube_%281878%29_b_713.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_%281878%29_b_713.jpg"
+    },
+    {
+      "author": "Dennis G. Jarvis",
+      "credit": "Dennis G. Jarvis · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Troy I's fortifications were the most elaborate in northwestern Anatolia at the time.",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Turkey-2941_%282216425111%29.jpg/500px-Turkey-2941_%282216425111%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Turkey-2941_%282216425111%29.jpg"
+    },
+    {
+      "author": "ccarlstead",
+      "credit": "ccarlstead · CC BY 2.0",
+      "kind": "Images",
+      "label": "Troy · Troy II",
+      "license": "CC BY 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Troy_II.jpg/500px-Troy_II.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_II.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Troy · Troya",
+      "license": "CC BY-SA 4.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Troya_3.jpg/500px-Troya_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troya_3.jpg"
+    },
+    {
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "credit": "Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Troy (Ilion), Turkey",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Troy_%28Ilion%29%2C_Turkey_%287446526244%29.jpg/500px-Troy_%28Ilion%29%2C_Turkey_%287446526244%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_%28Ilion%29%2C_Turkey_%287446526244%29.jpg"
+    },
+    {
+      "author": "Dennis G. Jarvis",
+      "credit": "Dennis G. Jarvis · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Turkey-2937",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Turkey-2937_%282217216354%29.jpg/500px-Turkey-2937_%282217216354%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Turkey-2937_%282217216354%29.jpg"
+    },
+    {
+      "author": "Winstonza",
+      "credit": "Winstonza · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Troy · \" Schliemann's Trench \". Layers are marked with Roman numerals.",
+      "license": "CC BY-SA 3.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Layers_of_Troy.JPG/500px-Layers_of_Troy.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Layers_of_Troy.JPG"
+    },
+    {
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "credit": "Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Artist's representation of House VI M, part of the palatial complex",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Troy_%28Ilion%29%2C_Turkey_%287446656654%29.jpg/500px-Troy_%28Ilion%29%2C_Turkey_%287446656654%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_%28Ilion%29%2C_Turkey_%287446656654%29.jpg"
+    },
+    {
+      "author": "Bgabel",
+      "credit": "Bgabel · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Troy · Troja-an-Stadtmauer",
+      "license": "CC BY-SA 3.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Troja-an-Stadtmauer.jpg/500px-Troja-an-Stadtmauer.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troja-an-Stadtmauer.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Troy · Troya",
+      "license": "CC BY-SA 4.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Troya_9.jpg/500px-Troya_9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troya_9.jpg"
+    },
+    {
+      "author": "QuartierLatin1968",
+      "credit": "QuartierLatin1968 · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Troy walls VII and IX",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Troy_walls_VII_and_IX.jpg/500px-Troy_walls_VII_and_IX.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_walls_VII_and_IX.jpg"
+    },
+    {
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "credit": "Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Troy (Ilion), Turkey",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Troy_%28Ilion%29%2C_Turkey_%287446473680%29.jpg/500px-Troy_%28Ilion%29%2C_Turkey_%287446473680%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_%28Ilion%29%2C_Turkey_%287446473680%29.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Troy · Troya",
+      "license": "CC BY-SA 4.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Troya_6.jpg/500px-Troya_6.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troya_6.jpg"
+    },
+    {
+      "author": "Dennis G. Jarvis",
+      "credit": "Dennis G. Jarvis · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Turkey-2956",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Turkey-2956_%282217219986%29.jpg/500px-Turkey-2956_%282217219986%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Turkey-2956_%282217219986%29.jpg"
+    },
+    {
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "credit": "Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Troy6 pillar",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Troy6_pillar.jpg/500px-Troy6_pillar.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy6_pillar.jpg"
+    },
+    {
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "credit": "Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Anatolian Grey Ware",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Troy_%28Ilion%29%2C_Turkey_%287446237818%29.jpg/500px-Troy_%28Ilion%29%2C_Turkey_%287446237818%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_%28Ilion%29%2C_Turkey_%287446237818%29.jpg"
+    },
+    {
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "credit": "Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Troy (Ilion), Turkey",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Troy_%28Ilion%29%2C_Turkey_%287446501008%29.jpg/500px-Troy_%28Ilion%29%2C_Turkey_%287446501008%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_%28Ilion%29%2C_Turkey_%287446501008%29.jpg"
+    },
+    {
+      "author": "Carole Raddato",
+      "credit": "Carole Raddato · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Hadrianic Odeon in Troy IX (Ilion), Turkey",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Hadrianic_Odeon_in_Troy_IX_%28Ilion%29%2C_Turkey.jpg/500px-Hadrianic_Odeon_in_Troy_IX_%28Ilion%29%2C_Turkey.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hadrianic_Odeon_in_Troy_IX_%28Ilion%29%2C_Turkey.jpg"
+    },
+    {
+      "author": "Carole Raddato from FRANKFURT, Germany",
+      "credit": "Carole Raddato from FRANKFURT, Germany · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Troy · Troy (Ilion), Turkey",
+      "license": "CC BY-SA 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Troy_%28Ilion%29%2C_Turkey_%287446699076%29.jpg/500px-Troy_%28Ilion%29%2C_Turkey_%287446699076%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_%28Ilion%29%2C_Turkey_%287446699076%29.jpg"
+    },
+    {
+      "author": "Earth Observatory staff",
+      "credit": "Earth Observatory staff · Public domain",
+      "kind": "Images",
+      "label": "Troy · Troy composite",
+      "license": "Public domain",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Troy_composite.jpg/500px-Troy_composite.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_composite.jpg"
+    },
+    {
+      "author": "Jorge Láscar from Australia",
+      "credit": "Jorge Láscar from Australia · CC BY 2.0",
+      "kind": "Images",
+      "label": "Troy · Troy (and a trojan horse)",
+      "license": "CC BY 2.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Troy_%28and_a_trojan_horse%29_%288709942456%29.jpg/500px-Troy_%28and_a_trojan_horse%29_%288709942456%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_%28and_a_trojan_horse%29_%288709942456%29.jpg"
+    },
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Troy · Troy Museum",
+      "license": "CC BY-SA 4.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Troy_Museum_9919.jpg/500px-Troy_Museum_9919.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_Museum_9919.jpg"
+    },
+    {
+      "author": "Dosseman",
+      "credit": "Dosseman · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Troy · Troy Museum",
+      "license": "CC BY-SA 4.0",
+      "place": "Troy",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Troy_Museum_9913.jpg/500px-Troy_Museum_9913.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Troy_Museum_9913.jpg"
+    }
+  ],
   "site": "Troy"
 }

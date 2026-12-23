@@ -93,5 +93,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY 3.0",
+      "kind": "Images",
+      "label": "Karain Cave · Karain",
+      "license": "CC BY 3.0",
+      "place": "Karain Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Karain.JPG/500px-Karain.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Karain.JPG"
+    },
+    {
+      "author": "Ingo Mehling",
+      "credit": "Ingo Mehling · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Karain Cave · Second chamber",
+      "license": "CC BY-SA 3.0",
+      "place": "Karain Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Karain_-_Cave_Chamber.jpg/500px-Karain_-_Cave_Chamber.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Karain_-_Cave_Chamber.jpg"
+    }
+  ],
   "site": "Karain Cave"
 }

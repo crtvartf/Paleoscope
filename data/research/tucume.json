@@ -96,5 +96,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Túcume · Site of Túcume",
+      "license": "CC BY-SA 3.0",
+      "place": "Túcume",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Site_of_T%C3%BAcume_02.jpg/500px-Site_of_T%C3%BAcume_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Site_of_T%C3%BAcume_02.jpg"
+    },
+    {
+      "author": "David Baggins (David Almeida)",
+      "credit": "David Baggins (David Almeida) · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Túcume · The Túcume mounds",
+      "license": "CC BY-SA 2.0",
+      "place": "Túcume",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/The_Valleys_of_T%C3%BAcume_%28Peru%29.jpg/500px-The_Valleys_of_T%C3%BAcume_%28Peru%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Valleys_of_T%C3%BAcume_%28Peru%29.jpg"
+    }
+  ],
   "site": "Túcume"
 }

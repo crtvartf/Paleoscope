@@ -259,5 +259,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "HTO",
+      "credit": "HTO · Public domain",
+      "kind": "Images",
+      "label": "Chauvet Cave · Paintings from the Chauvet cave (museum replica)",
+      "license": "Public domain",
+      "place": "Chauvet Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Paintings_from_the_Chauvet_cave_%28museum_replica%29.jpg/500px-Paintings_from_the_Chauvet_cave_%28museum_replica%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Paintings_from_the_Chauvet_cave_%28museum_replica%29.jpg"
+    },
+    {
+      "author": "Romanian Post",
+      "credit": "Romanian Post · Public domain",
+      "kind": "Images",
+      "label": "Chauvet Cave · Image of steppe wisent ( Bison priscus ). Paintings in the Chauvet Cave on postage stamp of Romania 2001",
+      "license": "Public domain",
+      "place": "Chauvet Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Romania_stamp_2001_2400L_Steppe_Wisent_Chauvet_Cave.jpg/500px-Romania_stamp_2001_2400L_Steppe_Wisent_Chauvet_Cave.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Romania_stamp_2001_2400L_Steppe_Wisent_Chauvet_Cave.jpg"
+    },
+    {
+      "author": "HTO",
+      "credit": "HTO · Public domain",
+      "kind": "Images",
+      "label": "Chauvet Cave · Replica of painting of lions",
+      "license": "Public domain",
+      "place": "Chauvet Cave",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Lions_painting%2C_Chauvet_Cave_%28museum_replica%29.jpg/500px-Lions_painting%2C_Chauvet_Cave_%28museum_replica%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lions_painting%2C_Chauvet_Cave_%28museum_replica%29.jpg"
+    }
+  ],
   "site": "Chauvet Cave"
 }

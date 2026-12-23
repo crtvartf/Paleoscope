@@ -212,5 +212,147 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "MikPeach",
+      "credit": "MikPeach · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Avebury · Wiltshire-Avebury",
+      "license": "CC BY-SA 4.0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Wiltshire-Avebury.jpg/500px-Wiltshire-Avebury.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Wiltshire-Avebury.jpg"
+    },
+    {
+      "author": "Detmar Owen",
+      "credit": "Detmar Owen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Avebury · Aerial photo of the site and village in 2017",
+      "license": "CC BY-SA 4.0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Avebury_aerial.jpg/500px-Avebury_aerial.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Avebury_aerial.jpg"
+    },
+    {
+      "author": "Photograph by Greg O'Beirne",
+      "credit": "Photograph by Greg O'Beirne · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Avebury · SilburyHill gobeirne",
+      "license": "CC BY-SA 3.0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/SilburyHill_gobeirne.jpg/500px-SilburyHill_gobeirne.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:SilburyHill_gobeirne.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Avebury · The north-west sector of Avebury",
+      "license": "CC BY-SA 3.0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Northwest_of_Avebury_Circle.jpg/500px-Northwest_of_Avebury_Circle.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Northwest_of_Avebury_Circle.jpg"
+    },
+    {
+      "author": "Diliff",
+      "credit": "Diliff · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Avebury · South inner circle of megaliths within the Avebury henge stone circle",
+      "license": "CC BY-SA 3.0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Avebury_%28South_Inner_Circle%29%2C_Wiltshire%2C_UK_-_Diliff.jpg/500px-Avebury_%28South_Inner_Circle%29%2C_Wiltshire%2C_UK_-_Diliff.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Avebury_%28South_Inner_Circle%29%2C_Wiltshire%2C_UK_-_Diliff.jpg"
+    },
+    {
+      "author": "Harold St George Gray",
+      "credit": "Harold St George Gray · CC0",
+      "kind": "Images",
+      "label": "Avebury · Excavations at Avebury ditch showing 12 workers, taken on 21 April 1922, by Harold St George Gray",
+      "license": "CC0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Avebury_ditch%2C_21_April_1922%2C_by_Harold_St_George_Gray%2C_Alexander_Keiller_Museum_AVBAKP088_%28cropped%29.jpg/500px-Avebury_ditch%2C_21_April_1922%2C_by_Harold_St_George_Gray%2C_Alexander_Keiller_Museum_AVBAKP088_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Avebury_ditch%2C_21_April_1922%2C_by_Harold_St_George_Gray%2C_Alexander_Keiller_Museum_AVBAKP088_%28cropped%29.jpg"
+    },
+    {
+      "author": "Medievalfran",
+      "credit": "Medievalfran · CC0",
+      "kind": "Images",
+      "label": "Avebury · A spread from foreman William Young's Leaves from My Journal Volume 7. Two photographs by Alexander Keiller show Mr Van Ash (an explosives expert) and",
+      "license": "CC0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Photographs_of_archaeological_workers_at_Avebury_in_1937_Wiltshire_Museum_WEVY-LFMJ-009-130.jpg/500px-Photographs_of_archaeological_workers_at_Avebury_in_1937_Wiltshire_Museum_WEVY-LFMJ-009-130.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Photographs_of_archaeological_workers_at_Avebury_in_1937_Wiltshire_Museum_WEVY-LFMJ-009-130.jpg"
+    },
+    {
+      "author": "JimChampion",
+      "credit": "JimChampion · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Avebury · The Barber Stone",
+      "license": "CC BY-SA 3.0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/The_barber_stone_avebury_great_circle02.jpg/500px-The_barber_stone_avebury_great_circle02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_barber_stone_avebury_great_circle02.jpg"
+    },
+    {
+      "author": "William Stukeley",
+      "credit": "William Stukeley · Public domain",
+      "kind": "Images",
+      "label": "Avebury · Stukeley William",
+      "license": "Public domain",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Stukeley_William.jpg/500px-Stukeley_William.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stukeley_William.jpg"
+    },
+    {
+      "author": "William Stukeley",
+      "credit": "William Stukeley · Public domain",
+      "kind": "Images",
+      "label": "Avebury · William Stukeley's drawing of the stones being broken up by fire",
+      "license": "Public domain",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Stukeley_fire_at_Avebury.JPG/500px-Stukeley_fire_at_Avebury.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Stukeley_fire_at_Avebury.JPG"
+    },
+    {
+      "author": "Dr John Wells",
+      "credit": "Dr John Wells · CC BY 4.0",
+      "kind": "Images",
+      "label": "Avebury · A lidar image of Avebury in Wiltshire",
+      "license": "CC BY 4.0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Avebury_in_Wiltshire.jpg/500px-Avebury_in_Wiltshire.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Avebury_in_Wiltshire.jpg"
+    },
+    {
+      "author": "Diliff",
+      "credit": "Diliff · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Avebury · West Kennet Avenue",
+      "license": "CC BY-SA 3.0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Avebury%2C_West_Kennet_Avenue%2C_Wiltshire%2C_UK_-_Diliff.jpg/500px-Avebury%2C_West_Kennet_Avenue%2C_Wiltshire%2C_UK_-_Diliff.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Avebury%2C_West_Kennet_Avenue%2C_Wiltshire%2C_UK_-_Diliff.jpg"
+    },
+    {
+      "author": "Chris Talbot",
+      "credit": "Chris Talbot · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Avebury · The Barn Gallery of the Alexander Keiller Museum",
+      "license": "CC BY-SA 2.0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Avebury_-_Tithe_Barn_-_geograph.org.uk_-_723187.jpg/500px-Avebury_-_Tithe_Barn_-_geograph.org.uk_-_723187.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Avebury_-_Tithe_Barn_-_geograph.org.uk_-_723187.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Avebury · Panoramic view of the southern end of the monument",
+      "license": "CC BY-SA 3.0",
+      "place": "Avebury",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Panorama_of_Avebury_Henge.jpg/500px-Panorama_of_Avebury_Henge.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Panorama_of_Avebury_Henge.jpg"
+    }
+  ],
   "site": "Avebury"
 }

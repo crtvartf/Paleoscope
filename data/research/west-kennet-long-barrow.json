@@ -118,5 +118,77 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Immanuel Giel",
+      "credit": "Immanuel Giel · Public domain",
+      "kind": "Images",
+      "label": "West Kennet Long Barrow · The stones at the entrance to the chamber in West Kennet Long Barrow",
+      "license": "Public domain",
+      "place": "West Kennet Long Barrow",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/West_Kennet_Long_Barrow_01.jpg/500px-West_Kennet_Long_Barrow_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Kennet_Long_Barrow_01.jpg"
+    },
+    {
+      "author": "Jim Champion",
+      "credit": "Jim Champion · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "West Kennet Long Barrow · The barrow of West Kennet Long Barrow",
+      "license": "CC BY-SA 2.0",
+      "place": "West Kennet Long Barrow",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/West_Kennett_Long_Barrow_earthworks_-_geograph.org.uk_-_281992.jpg/500px-West_Kennett_Long_Barrow_earthworks_-_geograph.org.uk_-_281992.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Kennett_Long_Barrow_earthworks_-_geograph.org.uk_-_281992.jpg"
+    },
+    {
+      "author": "Jarkeld",
+      "credit": "Jarkeld · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "West Kennet Long Barrow · The chamber of West Kennet Long Barrow",
+      "license": "CC BY-SA 4.0",
+      "place": "West Kennet Long Barrow",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/1010628-WestKennettLongbarrow_%285%29.jpg/500px-1010628-WestKennettLongbarrow_%285%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1010628-WestKennettLongbarrow_%285%29.jpg"
+    },
+    {
+      "author": "Pasicles",
+      "credit": "Pasicles · CC0",
+      "kind": "Images",
+      "label": "West Kennet Long Barrow · Artefacts recovered from West Kennet Long Barrow on display in Wiltshire Museum , Devizes",
+      "license": "CC0",
+      "place": "West Kennet Long Barrow",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/West_Kennet_Long_Barrow_artefacts_-_Wiltshire_Museum%2C_Devizes.jpg/500px-West_Kennet_Long_Barrow_artefacts_-_Wiltshire_Museum%2C_Devizes.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Kennet_Long_Barrow_artefacts_-_Wiltshire_Museum%2C_Devizes.jpg"
+    },
+    {
+      "author": "Chris Talbot",
+      "credit": "Chris Talbot · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "West Kennet Long Barrow · View of Silbury Hill from West Kennet Long Barrow",
+      "license": "CC BY-SA 2.0",
+      "place": "West Kennet Long Barrow",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/West_Kennet_-_Long_Barrow_-_geograph.org.uk_-_721220.jpg/500px-West_Kennet_-_Long_Barrow_-_geograph.org.uk_-_721220.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Kennet_-_Long_Barrow_-_geograph.org.uk_-_721220.jpg"
+    },
+    {
+      "author": "HeritageDaily",
+      "credit": "HeritageDaily · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "West Kennet Long Barrow · One of the side chambers inside the central chamber of West Kennet Long Barrow",
+      "license": "CC BY-SA 4.0",
+      "place": "West Kennet Long Barrow",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/West_Kennet_Long_Barrow_6.jpg/500px-West_Kennet_Long_Barrow_6.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Kennet_Long_Barrow_6.jpg"
+    },
+    {
+      "author": "Jarkeld",
+      "credit": "Jarkeld · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "West Kennet Long Barrow · Offerings placed inside the chamber of West Kennet Long Barrow",
+      "license": "CC BY-SA 4.0",
+      "place": "West Kennet Long Barrow",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/1010628-WestKennettLongbarrow_%2811%29.jpg/500px-1010628-WestKennettLongbarrow_%2811%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1010628-WestKennettLongbarrow_%2811%29.jpg"
+    }
+  ],
   "site": "West Kennet Long Barrow"
 }

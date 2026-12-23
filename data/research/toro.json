@@ -78,5 +78,67 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Halowand",
+      "credit": "Halowand · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Toro · Shizuoka City Toro Museum",
+      "license": "CC BY-SA 3.0",
+      "place": "Toro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Shizuoka_City_Toro_Museum.JPG/500px-Shizuoka_City_Toro_Museum.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Shizuoka_City_Toro_Museum.JPG"
+    },
+    {
+      "author": "江戸村のとくぞう",
+      "credit": "江戸村のとくぞう · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Toro · Toro Site-",
+      "license": "CC BY-SA 4.0",
+      "place": "Toro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Toro_Site-1.jpg/500px-Toro_Site-1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Toro_Site-1.jpg"
+    },
+    {
+      "author": "江戸村のとくぞう",
+      "credit": "江戸村のとくぞう · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Toro · Toro Site-",
+      "license": "CC BY-SA 4.0",
+      "place": "Toro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Toro_Site-2.jpg/500px-Toro_Site-2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Toro_Site-2.jpg"
+    },
+    {
+      "author": "江戸村のとくぞう",
+      "credit": "江戸村のとくぞう · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Toro · Toro Site-",
+      "license": "CC BY-SA 4.0",
+      "place": "Toro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Toro_Site-4.jpg/500px-Toro_Site-4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Toro_Site-4.jpg"
+    },
+    {
+      "author": "The original uploader was Vihiqebia at Japanese Wikipedia .",
+      "credit": "The original uploader was Vihiqebia at Japanese Wikipedia . · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Toro · 2004年08月25日 登呂遺跡の復元竪穴状平地建物",
+      "license": "CC BY-SA 3.0",
+      "place": "Toro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/2004%E5%B9%B408%E6%9C%8825%E6%97%A5_%E7%99%BB%E5%91%82%E9%81%BA%E8%B7%A1%E3%81%AE%E5%BE%A9%E5%85%83%E7%AB%AA%E7%A9%B4%E7%8A%B6%E5%B9%B3%E5%9C%B0%E5%BB%BA%E7%89%A9.jpg/500px-2004%E5%B9%B408%E6%9C%8825%E6%97%A5_%E7%99%BB%E5%91%82%E9%81%BA%E8%B7%A1%E3%81%AE%E5%BE%A9%E5%85%83%E7%AB%AA%E7%A9%B4%E7%8A%B6%E5%B9%B3%E5%9C%B0%E5%BB%BA%E7%89%A9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2004%E5%B9%B408%E6%9C%8825%E6%97%A5_%E7%99%BB%E5%91%82%E9%81%BA%E8%B7%A1%E3%81%AE%E5%BE%A9%E5%85%83%E7%AB%AA%E7%A9%B4%E7%8A%B6%E5%B9%B3%E5%9C%B0%E5%BB%BA%E7%89%A9.jpg"
+    },
+    {
+      "author": "Unmaokur",
+      "credit": "Unmaokur · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Toro · Toro saiden",
+      "license": "CC BY-SA 3.0",
+      "place": "Toro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Toro_saiden.JPG/500px-Toro_saiden.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Toro_saiden.JPG"
+    }
+  ],
   "site": "Toro"
 }
