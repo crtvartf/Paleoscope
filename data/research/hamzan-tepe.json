@@ -1,0 +1,214 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hamzan-tepe-0257038c",
+      "kind": "observation",
+      "note": "Çelik gives the preserved part as roughly 5000 m2, while his later survey paper gives about 17 decares for the settlement.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "The preserved part of the settlement covers an area of approximately 5000m2.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 37 · CC BY-SA 4.0",
+        "title": "Hamzan Tepe in the light of new finds",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/37.22/1714"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "hamzan-tepe-2e05c691",
+      "kind": "observation",
+      "note": "Looters exposed two round-plan buildings in 2010 on the east side of the mound.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "Yerleşimin doğu bölümünde ise kaçak kazılar sonucu açılmış iki adet yuvarlak planlı yapı kalıntısı bulunmuştur.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "hamzan-tepe-4b593b37",
+      "kind": "observation",
+      "note": "The 2000 survey also recorded a T-shaped pillar, like those of Nevalı Çori and Göbekli Tepe.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "Also, a T-shaped pillar which is also familiar through Nevali Çori and Göbekli Tepe was found.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 37 · CC BY-SA 4.0",
+        "title": "Hamzan Tepe in the light of new finds",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/37.22/1714"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hamzan-tepe-4d33181e",
+      "kind": "observation",
+      "note": "Flint suggests a temporary open-air site in the Lower Palaeolithic and a minor Pre-Pottery Neolithic settlement.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "it is estimated that Hamzan Tepe was used as a temporary open air site in the Lower Palaeolithic and as a minor settlement in the Pre-Pottery Neolithic",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 37 · CC BY-SA 4.0",
+        "title": "Hamzan Tepe in the light of new finds",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/37.22/1714"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hamzan-tepe-540929b4",
+      "kind": "interpretation",
+      "note": "Arkeonews, summarising Çelik, says civil and cult areas coexist here as at Nevalı Çori and Çayönü.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "In Hamzan Tepe settlement, both civil and cult areas coexist, as in Nevali Çori and Çayönü.",
+      "source": {
+        "class": "curated",
+        "credit": "Arkeonews",
+        "title": "Turkey's Taş Tepeler marks the beginning of civilization",
+        "url": "https://arkeonews.net/turkeys-tas-tepeler-marks-the-beginning-of-civilization/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hamzan-tepe-630b1105",
+      "kind": "interpretation",
+      "note": "Çelik says the round building looks more like a civilian structure than a cult one.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "Yuvarlak planlı yapı kalıntısı, mevcut durumu ile daha çok sivil bir yapı görünümündedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "hamzan-tepe-6c10e323",
+      "kind": "observation",
+      "note": "Byblos and Nemrik type points typical of the Pre-Pottery Neolithic were found, along with Lower Palaeolithic flint.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "Finds from the Lower Paleolithic period and Byblos and Nemrik type tips specific to the Pre-Pottery Neolithic period were found at the settlement.",
+      "source": {
+        "class": "curated",
+        "credit": "Arkeonews",
+        "title": "Turkey's Taş Tepeler marks the beginning of civilization",
+        "url": "https://arkeonews.net/turkeys-tas-tepeler-marks-the-beginning-of-civilization/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole",
+        "tool"
+      ],
+      "id": "hamzan-tepe-a59270bb",
+      "kind": "observation",
+      "note": "Survey in 2000 found pools cut into the bedrock and abundant flint tools.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "During surveys of Hamzan Tepe in 2000, pools cut into the bed rock and plenty of flint stone tools were determined.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 37 · CC BY-SA 4.0",
+        "title": "Hamzan Tepe in the light of new finds",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/37.22/1714"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hamzan-tepe-b2d85cb3",
+      "kind": "observation",
+      "note": "Flint is plentiful across the site, about 250 pieces per square metre, with flint and basalt sources nearby.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "The flint stone finds were plentiful all around the site, some 250 per 1m2.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 37 · CC BY-SA 4.0",
+        "title": "Hamzan Tepe in the light of new finds",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/37.22/1714"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "hamzan-tepe-b7e064dd",
+      "kind": "observation",
+      "note": "Çelik presents the round buildings as the first round-plan civic architecture known in the Urfa region.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "the presence of these two building as the first round planned civic architecture elements in the Urfa region.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 37 · CC BY-SA 4.0",
+        "title": "Hamzan Tepe in the light of new finds",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/37.22/1714"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hamzan-tepe-dc90eca9",
+      "kind": "observation",
+      "note": "The site was first found in 2000 in the Şanlıurfa cultural inventory and lies on the edge of the Harran Plain about 10 km south of the city.",
+      "old": -1,
+      "part": "",
+      "place": "Hamzan Tepe",
+      "quote": "Hamzan Tepe is now located 10km south of modern Sanlıurfa city center.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 37 · CC BY-SA 4.0",
+        "title": "Hamzan Tepe in the light of new finds",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/37.22/1714"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Hamzan Tepe"
+}

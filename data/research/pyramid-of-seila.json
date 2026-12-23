@@ -1,0 +1,161 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-seila-0649c7f5",
+      "kind": "observation",
+      "note": "Test trenches dug along two sides of the pyramid indicate a possible offering area or chapel on the eastern face, where two stelae have been discovered, one naming Snofru, the successor of Huni and first king of the Fourth Dynasty.",
+      "old": -1,
+      "part": "east face trial trenches",
+      "place": "Pyramid of Seila",
+      "quote": "Test trenches dug along two sides of the pyramid indicate a possible offering area or chapel on the eastern face, where two stelae have been discovered, one naming Snofru, the successor of Huni and first king of the Fourth Dynasty.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pyramid of Seila",
+        "title": "Swelim in 1987–1988 at the pyramid of Seila have also been very sig-nificant.2 Test trenches dug along two sides of the pyramid indicate a possible offering area or chapel on the e",
+        "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/nn213.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-seila-2e3948eb",
+      "kind": "observation",
+      "note": "Flinders Petrie discovered the pyramid in 1889/1890 and Ludwig Borchardt revisited it in 1898.",
+      "old": -1,
+      "part": "research history",
+      "place": "Pyramid of Seila",
+      "quote": "It was discovered in 1889/1890 by Flinders Petrie and revisited in 1898 by Ludwig Borchardt .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Seila",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Seila"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "layers"
+      ],
+      "id": "pyramid-of-seila-34a03351",
+      "kind": "observation",
+      "note": "The pyramid originally had four steps and consisted of three layers, which encased an inner core.",
+      "old": -1,
+      "part": "structure",
+      "place": "Pyramid of Seila",
+      "quote": "The pyramid originally had four steps and consisted of three layers, which encased an inner core.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Seila",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Seila"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-seila-59d72eb9",
+      "kind": "phase",
+      "note": "A BYU summary of the Egypt Excavation Project gives the Old Kingdom pyramid of Seila a construction date of around 2500 BCE.",
+      "old": 4500,
+      "part": "construction date",
+      "place": "Pyramid of Seila",
+      "quote": "the Old Kingdom pyramid of Seila, built around 2500 B.C.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pyramid of Seila",
+        "title": "BYU hosts Egypt Excavation Conference Nov. 18 - BYU News",
+        "url": "https://news.byu.edu/news/byu-hosts-egypt-excavation-conference-nov-18"
+      },
+      "young": 4500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop",
+        "pyramid"
+      ],
+      "id": "pyramid-of-seila-6732cc9e",
+      "kind": "observation",
+      "note": "The pyramid is located on an outcrop between the Faiyum Oasis and the Nile Valley, about 6 km north of the motorway from Wasta to Faiyum.",
+      "old": -1,
+      "part": "location",
+      "place": "Pyramid of Seila",
+      "quote": "The pyramid is located on an outcrop between the Faiyum Oasis and the Nile Valley , about 6 km north of the motorway from Wasta to Faiyum .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Seila",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Seila"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-seila-9fbfa31c",
+      "kind": "interpretation",
+      "note": "Jean-Philippe Lauer suggested the pyramid might have been the original tomb of the queen Hetepheres I, but this is unlikely given the absence of a burial chamber.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Pyramid of Seila",
+      "quote": "Jean-Philippe Lauer suggested that it might have been the original tomb of the queen Hetepheres I , but this is unlikely given the absence of a burial chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Seila",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Seila"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-seila-c0bf0c0b",
+      "kind": "observation",
+      "note": "Since 1981, the Egypt Excavation Project has excavated the Old Kingdom pyramid of Seila.",
+      "old": -1,
+      "part": "research history",
+      "place": "Pyramid of Seila",
+      "quote": "Since 1981, the Egypt Excavation Project has excavated the Old Kingdom pyramid of Seila",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pyramid of Seila",
+        "title": "BYU hosts Egypt Excavation Conference Nov. 18 - BYU News",
+        "url": "https://news.byu.edu/news/byu-hosts-egypt-excavation-conference-nov-18"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Seila · SeilaPyramidSouthSide",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Seila",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/SeilaPyramidSouthSide.jpg/500px-SeilaPyramidSouthSide.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:SeilaPyramidSouthSide.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Seila · North side of the pyramid of Seila, 2003",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Seila",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/SeilaPyramidNorthSide.jpg/500px-SeilaPyramidNorthSide.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:SeilaPyramidNorthSide.jpg"
+    }
+  ],
+  "site": "Pyramid of Seila"
+}

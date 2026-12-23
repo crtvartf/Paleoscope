@@ -1,0 +1,178 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "chobonaino-site-28c75c37",
+      "kind": "observation",
+      "note": "The figurine's traits include one of the largest sizes in Japan, thin and finely made walls, and a realistic form.",
+      "old": -1,
+      "part": "",
+      "place": "Chobonaino Site",
+      "quote": "国内最大級の大きさであること、薄く精巧なつくりで写実的であること、文様構成に優れていることなどが挙げられる。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "著保内野遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%91%97%E4%BF%9D%E5%86%85%E9%87%8E%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "statue"
+      ],
+      "id": "chobonaino-site-2a18cd73",
+      "kind": "observation",
+      "note": "A re-examination in 2006 over 400 square metres (the 1975 dig covered 12) found magatama and lacquer fragments, confirming a group cemetery with the figurine buried in one corner.",
+      "old": -1,
+      "part": "",
+      "place": "Chobonaino Site",
+      "quote": "土偶はその一角に埋納されていたことが確認された。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "著保内野遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%91%97%E4%BF%9D%E5%86%85%E9%87%8E%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead",
+        "remains"
+      ],
+      "id": "chobonaino-site-32357907",
+      "kind": "observation",
+      "note": "Other graves yielded a jade magatama bead and part of a comb painted with red lacquer.",
+      "old": -1,
+      "part": "",
+      "place": "Chobonaino Site",
+      "quote": "他の墓からはヒスイ製の 勾玉 と赤漆が塗られた櫛の一部などが出土している。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "著保内野遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%91%97%E4%BF%9D%E5%86%85%E9%87%8E%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "chobonaino-site-50b760ea",
+      "kind": "observation",
+      "note": "The hollow dogū became Hokkaido's first National Treasure in 2007 and is nicknamed Kakkū; it is kept at the Hakodate Jōmon Culture Center.",
+      "old": -1,
+      "part": "",
+      "place": "Chobonaino Site",
+      "quote": "2007年 （ 平成19年 ）に北海道初の 国宝 に指定されている",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "著保内野遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%91%97%E4%BF%9D%E5%86%85%E9%87%8E%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chobonaino-site-86a08be5",
+      "kind": "observation",
+      "note": "The site is on private land and was backfilled, so its exact location is now hard to identify.",
+      "old": -1,
+      "part": "",
+      "place": "Chobonaino Site",
+      "quote": "著保内野遺跡は私有地にあり、埋め戻されて今ではその所在地はわかりにくい",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "著保内野遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%91%97%E4%BF%9D%E5%86%85%E9%87%8E%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "remains"
+      ],
+      "id": "chobonaino-site-8a0ae7b2",
+      "kind": "observation",
+      "note": "A double-ring stone setting only 6 m across was found, with pit graves thought to surround it.",
+      "old": -1,
+      "part": "",
+      "place": "Chobonaino Site",
+      "quote": "直径6メートルと小規模ながら2重の輪になっており、その周囲を土坑墓が取り囲んでいる様子も推測されている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "著保内野遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%91%97%E4%BF%9D%E5%86%85%E9%87%8E%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "chobonaino-site-d24509f5",
+      "kind": "phase",
+      "note": "Dated to the second half of the Late Jōmon, roughly 3,200 to 3,500 years ago, as a group burial site.",
+      "old": 3550,
+      "part": "",
+      "place": "Chobonaino Site",
+      "quote": "縄文時代 後期後半（約3200～3500年前）頃の集団墓の 遺跡 である。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "著保内野遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%91%97%E4%BF%9D%E5%86%85%E9%87%8E%E9%81%BA%E8%B7%A1"
+      },
+      "young": 3250
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "chobonaino-site-d2d4264d",
+      "kind": "observation",
+      "note": "The hollow dogū was found in 1975 by a local housewife while farming, which led to emergency excavation by the Minamikayabe Board of Education.",
+      "old": -1,
+      "part": "",
+      "place": "Chobonaino Site",
+      "quote": "1975年 （ 昭和50年 ）に地元の主婦が農作業中に土偶を発見したことを契機とする",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "著保内野遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E8%91%97%E4%BF%9D%E5%86%85%E9%87%8E%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "函館市縄文文化交流センター",
+      "credit": "函館市縄文文化交流センター · CC0",
+      "kind": "Images",
+      "label": "Chobonaino Site · hollow dogū found here, Hakodate Jōmon Culture Center",
+      "license": "CC0",
+      "place": "Chobonaino Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/%E4%B8%AD%E7%A9%BA%E5%9C%9F%E5%81%B6.jpg/500px-%E4%B8%AD%E7%A9%BA%E5%9C%9F%E5%81%B6.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E7%A9%BA%E5%9C%9F%E5%81%B6.jpg"
+    }
+  ],
+  "site": "Chobonaino Site"
+}

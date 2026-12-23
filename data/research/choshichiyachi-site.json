@@ -1,0 +1,198 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "choshichiyachi-site-166bf57c",
+      "kind": "interpretation",
+      "note": "The heritage office says people also hunted wild boar and deer in the hills behind.",
+      "old": -1,
+      "part": "",
+      "place": "Chōshichiyachi Site",
+      "quote": "People in those days hunted wild boar, deer, and other animals in the hilly hinterlands.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Choshichiyachi Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/choshichiyachi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "choshichiyachi-site-4feda478",
+      "kind": "phase",
+      "note": "Official stage date is Stage Ib, about 6,000 BCE.",
+      "old": 8000,
+      "part": "",
+      "place": "Chōshichiyachi Site",
+      "quote": "Stage Ib (ca. 6,000 BCE) ( Historic Site: ca. 6,000 BCE )",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Choshichiyachi Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/choshichiyachi"
+      },
+      "young": 8000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "choshichiyachi-site-58a2e994",
+      "kind": "observation",
+      "note": "This is a settlement centred on a shell mound at the base of a hill on the Gonohe River, by the former inland bay of ancient Oirase Bay.",
+      "old": -1,
+      "part": "",
+      "place": "Chōshichiyachi Site",
+      "quote": "This is an archaeological site of a settlement centering on a shell mound that dates from c. 6,000 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Choshichiyachi Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/choshichiyachi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "midden"
+      ],
+      "id": "choshichiyachi-site-5a0500cd",
+      "kind": "observation",
+      "note": "Bone and antler fishhooks combined with shafts and open-socketed harpoon heads show active fishing.",
+      "old": -1,
+      "part": "",
+      "place": "Chōshichiyachi Site",
+      "quote": "Many kinds of bone and antler objects, such as fishhooks combined with shafts and open-socketed harpoon heads, have also been unearthed, indicating that fishing was actively practiced.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Choshichiyachi Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/choshichiyachi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "choshichiyachi-site-a4d4cbab",
+      "kind": "observation",
+      "note": "The mound yielded inland-bay shells (common Orient clams, Myida clams, Japanese basket clams) and mostly inland-bay fish bones such as sea bass and black porgy.",
+      "old": -1,
+      "part": "",
+      "place": "Chōshichiyachi Site",
+      "quote": "Most of the fish bones that have been discovered are those of fish that are caught in inland bay areas, including Japanese sea bass, Japanese black porgy and bonito, but some are pelagic.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Choshichiyachi Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/choshichiyachi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "house",
+        "midden"
+      ],
+      "id": "choshichiyachi-site-aae9c9b0",
+      "kind": "observation",
+      "note": "The site centres on Akamido-type pottery of the later part of the Sōki (Initial) Jōmon; shell mounds, pots and pit-dwelling foundations were found.",
+      "old": -1,
+      "part": "",
+      "place": "Chōshichiyachi Site",
+      "quote": "遺跡は、縄文時代早期後半の赤御堂式土器を中心とする遺跡で、貝塚や土器、 竪穴建物 跡などが検出された。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "長七谷地貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E4%B8%83%E8%B0%B7%E5%9C%B0%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "choshichiyachi-site-b8c208f8",
+      "kind": "interpretation",
+      "note": "The mound is said to date from the highest sea level of the Jōmon transgression, when warming raised the sea.",
+      "old": -1,
+      "part": "",
+      "place": "Chōshichiyachi Site",
+      "quote": "The shell mound dates from a time when climate warming caused the sea level to reach its highest point during the Jomon transgression.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Choshichiyachi Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/choshichiyachi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "choshichiyachi-site-c2064a65",
+      "kind": "observation",
+      "note": "Investigations began in 1958 under Esaka Teruya of Keio University and Otokita Tomitoshi, and were followed by salvage digs in 1977-79 before an industrial estate.",
+      "old": -1,
+      "part": "",
+      "place": "Chōshichiyachi Site",
+      "quote": "1958年（昭和33年）から、 慶應義塾大学 の 江坂輝彌 と青森県文化財専門委員の 音喜多富寿 らにより調査が行われた。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "長七谷地貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E4%B8%83%E8%B0%B7%E5%9C%B0%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "choshichiyachi-site-de35c600",
+      "kind": "observation",
+      "note": "Hard clam is the commonest shell; shell layers average 40-50 cm thick, with 111 cm inside a building.",
+      "old": -1,
+      "part": "",
+      "place": "Chōshichiyachi Site",
+      "quote": "貝層 の厚さは平均して40～50センチメートルであるが、建物内貝層が最も厚く111センチメートルある。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "長七谷地貝塚 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E4%B8%83%E8%B0%B7%E5%9C%B0%E8%B2%9D%E5%A1%9A"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "MChew",
+      "credit": "MChew · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Chōshichiyachi Site · Choshichiyachi Shell Midden",
+      "license": "CC BY-SA 4.0",
+      "place": "Chōshichiyachi Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Choshichiyachi_Shell_Midden.jpg/500px-Choshichiyachi_Shell_Midden.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Choshichiyachi_Shell_Midden.jpg"
+    }
+  ],
+  "site": "Chōshichiyachi Site"
+}

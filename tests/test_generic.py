@@ -8,10 +8,11 @@ ROOT = Path(__file__).resolve().parent.parent
 # and a one-word site named by one of these words (a site called "Temple") is ignored too.
 # Words of three letters or fewer (el, la, ta, abu, red, ...) are ignored by length for the same reason.
 GENERIC = {
-    # English landscape and monument nouns and adjectives (Arbor Low, Bent Pyramid, Long Meg, Aswan Quarry, ...).
-    'arbor', 'barrow', 'bent', 'cave', 'chambered', 'circle', 'circles', 'giant', 'great', 'head',
-    'hill', 'lake', 'long', 'mound', 'mounds', 'mount', 'pyramid', 'quarry', 'ring', 'sands', 'shell', 'site',
-    'standing', 'star', 'stone', 'stones', 'temple', 'tomb', 'west', 'white',
+    # English landscape and monument nouns and adjectives (Arbor Low, Long Meg, Aswan Quarry, South Abydos,
+    # Mazı Underground City, Takasago Burial Site, Hoshigatō Obsidian Mine Site, ...).
+    'arbor', 'barrow', 'bent', 'burial', 'cave', 'chambered', 'circle', 'circles', 'city', 'giant', 'great', 'head',
+    'hill', 'lake', 'long', 'mound', 'mounds', 'mount', 'obsidian', 'pyramid', 'quarry', 'ring', 'sands', 'shell', 'site',
+    'south', 'standing', 'star', 'stone', 'stones', 'temple', 'tomb', 'underground', 'west', 'white',
     # UI and research vocabulary: the relief map layer, settlement evidence, masonry walls
     # (İvriz relief, Barnhouse Settlement, Durrington Walls).
     'relief', 'settlement', 'walls',

@@ -1,0 +1,769 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-09ed4bd3",
+      "kind": "observation",
+      "note": "The pyramid named 'Senusret Looks Down on Both Lands' was discovered by Gaston Maspero in 1882.",
+      "old": -1,
+      "part": "discovery",
+      "place": "Pyramid of Senusret I",
+      "quote": "This pyramid, named 'Senusret Looks Down on Both Lands' was also discovered by Gaston Maspero in 1882.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "lisht-0d7042c0",
+      "kind": "observation",
+      "note": "Maspero dug here first in 1882; French and Metropolitan Museum expeditions followed, but flooding stopped all of them from exploring the interior.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Amenemhat I",
+      "quote": "None of the expeditions successfully explored the interior of the pyramid due to the internal passageways being flooded with groundwater.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Amenemhat I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Amenemhat_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-25e5dc2b",
+      "kind": "observation",
+      "note": "The base of the pyramid of Senusret I was 105 meters wide.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pyramid of Senusret I",
+      "quote": "Its base was 105 meters wide",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "under"
+      ],
+      "id": "lisht-26f1d8d7",
+      "kind": "observation",
+      "note": "Senebtisi's tomb at Lisht was of the ordinary shaft-and-chamber type, consisting of a rectangular pit some 7 metres deep, with first an ante-chamber for the funereal furniture and then the burial-chamber itself opening out of it.",
+      "old": -1,
+      "part": "tomb of Senebtisi",
+      "place": "Lisht",
+      "quote": "Her tomb, which lay beneath the wall of the great mastaba of the said vizier in the close proximity of the pyramid of Amenemmes I at Lisht, was of the ordinary shaft-andchamber type, consisting of a rectangular pit some 7 metres deep, with first an ante-chamber for the funereal furniture and then",
+      "source": {
+        "class": "curated",
+        "credit": "Alan Henderson Gardiner, Albert Morton Lythgoe, Arthur C. Mace, Herbert Eustis Winlock · 1917",
+        "title": "Publications of the Metropolitan Museum of Art Egyptian Expedition, Vol. I. The Tomb of Senebtisi at Lisht",
+        "url": "https://doi.org/10.2307/3853890"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-2abd0a44",
+      "kind": "observation",
+      "note": "Middle Kingdom mastabas are best known from the cemeteries around the pyramids of Amenemhat I and Senwosret I at Lisht and Senwosret III at Dahshur, although all have been reduced to foundations and fragments.",
+      "old": -1,
+      "part": "general",
+      "place": "Lisht",
+      "quote": "Middle Kingdom mastabas are best known from the cemeteries around the pyramids of Amenemhat I and Senwosret I at Lisht and Senwosret III at Dahshur, although all have been reduced to foundations and fragments.",
+      "source": {
+        "class": "curated",
+        "credit": "Adela Oppenheim · 2021",
+        "title": "Elite Tombs at the Residence: The Decoration and Design of Twelfth Dynasty Tomb Chapels and Mastabas at Lisht and Dahshur",
+        "url": "https://doi.org/10.1163/9789004442825_015"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-2cf5c3ce",
+      "kind": "observation",
+      "note": "The article says the pyramid was begun at Thebes and the capital and pyramid site were then moved to Lisht, for reasons not known.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Amenemhat I",
+      "quote": "Archaeological evidence suggests that Amenemhat started to build his pyramid at Thebes but for unknown reasons switched his capital and the location of his pyramid to Lisht",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Amenemhat I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Amenemhat_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "lisht-33995555",
+      "kind": "observation",
+      "note": "Maspero concluded that the transporting tunnel was used by thieves to rob the pyramid because this is where funerary goods from the king’s chambers were found.",
+      "old": -1,
+      "part": "transport tunnel",
+      "place": "Pyramid of Senusret I",
+      "quote": "Maspero concluded that the transporting tunnel was used by thieves to rob the pyramid because this is where funerary goods from the king’s chambers were found.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "lisht-36567704",
+      "kind": "observation",
+      "note": "The article lists reused blocks from the pyramids of Khufu, Khafre, Unas and Pepi in the structure, and offers a route by which the Khufu blocks may have come.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Amenemhat I",
+      "quote": "Some of the limestone was stripped from other monuments",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Amenemhat I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Amenemhat_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "lisht-3ed297a2",
+      "kind": "observation",
+      "note": "The core was built of small rough local limestone blocks with a loose fill of sand, debris and mudbrick.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Amenemhat I",
+      "quote": "The core of the pyramid was made with small rough blocks of local",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Amenemhat I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Amenemhat_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "lisht-4041fc85",
+      "kind": "observation",
+      "note": "The unroofed causeway leading to the pyramid was punctuated with alcoves in which stood large limestone statues of Senusret I.",
+      "old": -1,
+      "part": "causeway",
+      "place": "Pyramid of Senusret I",
+      "quote": "The unroofed causeway leading to the pyramid was punctuated with alcoves in which stood large limestone statues of Senusret I",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-432c5a44",
+      "kind": "observation",
+      "note": "The north side of the pyramid was fronted by a small chapel with an alabaster false door stela , decorated with pictures of offerings being presented.",
+      "old": -1,
+      "part": "north chapel",
+      "place": "Pyramid of Senusret I",
+      "quote": "The north side of the pyramid was fronted by a small chapel with an alabaster false door stela , decorated with pictures of offerings being presented.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-66c63b86",
+      "kind": "observation",
+      "note": "The height of the pyramid of Senusret I once reached 61.25 meters tall.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pyramid of Senusret I",
+      "quote": "with a height that once reached 61.25 meters tall",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "lisht-67b91eea",
+      "kind": "observation",
+      "note": "Little of the complex including the subsidiary pyramids can be seen now because later Roman buildings were placed over it.",
+      "old": -1,
+      "part": "",
+      "place": "Subsidiary pyramids of Senusret I",
+      "quote": "Little of this is visible today, however, because later Roman buildings were built over the complex.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor"
+      ],
+      "id": "lisht-74444573",
+      "kind": "interpretation",
+      "note": "The plug system is read as an anti-robbery trap, which robbers bypassed by tunnelling around and below the shaft; the article dates the robbery to the Second Intermediate Period.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Amenemhat I",
+      "quote": "the security trap ended up being bypassed by tomb robbers, who tunneled around and below the shaft",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Amenemhat I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Amenemhat_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "lisht-75fe1f2f",
+      "kind": "interpretation",
+      "note": "Three explanations are offered for why the built pyramid is smaller than the plans found later: unsuitable terrain, the king's declining health, or a rushed memorial by his successor.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Amenemhat I",
+      "quote": "One theory is that the terrain of the site was unsuitable for the structure due to poor sloping topography.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "masonry"
+      ],
+      "id": "lisht-7a3428c3",
+      "kind": "observation",
+      "note": "Four walls radiated from the centre, with three more walls making 32 compartments filled with stone slabs and debris, under a fine limestone casing.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret I",
+      "quote": "four stone walls radiated from the center built of rough-hewn blocks that decreased in size the higher their placement.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "waterworks"
+      ],
+      "id": "lisht-7cee74c6",
+      "kind": "observation",
+      "note": "The central passage within the pyramid led to a burial chamber containing sculpted lion heads that would sprout water out which would flow away through a drain.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Pyramid of Senusret I",
+      "quote": "The central passage within the pyramid led to a burial chamber containing sculpted lion heads that would sprout water out which would flow away through a drain.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "lisht-7e22c00f",
+      "kind": "observation",
+      "note": "The Lisht article describes the two main pyramids as surrounded by smaller pyramids of royal family members, alongside many official mastabas.",
+      "old": -1,
+      "part": "",
+      "place": "Subsidiary pyramids of Senusret I",
+      "quote": "The two main pyramids were surrounded by smaller pyramids of members of the royal family, and many mastaba tombs of high officials and their family members.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-832c09d7",
+      "kind": "observation",
+      "note": "The site consists mainly of the pyramid complexes of Amenemhat I and Senwosret I.",
+      "old": -1,
+      "part": "general",
+      "place": "Lisht",
+      "quote": "consists mainly of the pyramid complexes of Amenemhat I and Senwosret I",
+      "source": {
+        "class": "curated",
+        "credit": "Jennifer Willoughby · 2012",
+        "title": "El‐Lisht",
+        "url": "https://doi.org/10.1002/9781444338386.wbeah15146"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "lisht-8c4488ef",
+      "kind": "interpretation",
+      "note": "Excavators concluded the tomb was robbed soon after sealing; Maspero read a transport tunnel as the robbers' route.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret I",
+      "quote": "According to the excavations, the tomb was robbed shortly after being sealed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "quarry"
+      ],
+      "id": "lisht-952fb7d1",
+      "kind": "observation",
+      "note": "No excavation reached the burial chamber because of high water levels, though the surrounding quarries taught much about construction.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret I",
+      "quote": "None of the excavations penetrated to the burial chamber due to high water levels",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "lisht-97b3a518",
+      "kind": "observation",
+      "note": "Lack of space caused the shaft to be orientated from east to west, instead of from north to south in accordance with custom; and this, the only departure from the normal which the tomb appears to display, has necessitated the skewing round of the actual burial-chamber so as to bring the mummy back to its correct ritualistic position with head to the north and feet to the south.",
+      "old": -1,
+      "part": "tomb of Senebtisi",
+      "place": "Shafts",
+      "quote": "Lack of space caused the shaft to be orientated from east to west, instead of from north to south in accordance with custom; and this, the only departure from the normal which the tomb appears to display, has necessitated the skewing round of the actual burial-chamber so as to bring the mummy back",
+      "source": {
+        "class": "curated",
+        "credit": "Alan Henderson Gardiner, Albert Morton Lythgoe, Arthur C. Mace, Herbert Eustis Winlock · 1917",
+        "title": "Publications of the Metropolitan Museum of Art Egyptian Expedition, Vol. I. The Tomb of Senebtisi at Lisht",
+        "url": "https://doi.org/10.2307/3853890"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "lisht-9e236a12",
+      "kind": "observation",
+      "note": "This type of approach is particularly true for the reuse of Old Kingdom blocks by the Middle Kingdom king Amenemhat I in his pyramid at Lisht, a case often classified as solely utilitarian.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Pyramid of Amenemhat I",
+      "quote": "This type of approach is particularly true for the reuse of Old Kingdom blocks by the Middle Kingdom king Amenemhat I in his pyramid at Lisht, a case often classified as solely utilitarian.",
+      "source": {
+        "class": "curated",
+        "credit": "Luiza Osorio G. Silva · 2023",
+        "title": "Out of Ruins: Contextualizing an Ancient Egyptian Spectacle of Architectural Reuse",
+        "url": "https://doi.org/10.1017/s0959774322000452"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor",
+        "shaft",
+        "under"
+      ],
+      "id": "lisht-a3a0e134",
+      "kind": "observation",
+      "note": "A sloping descending shaft was blocked with granite plugs, including drum-shaped ones, between the entrance chapel and a well chamber with a vertical shaft below.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Amenemhat I",
+      "quote": "a sloped descending shaft blocked with granite plugs, both regular and drum shaped upon burial ran from the ground level entrance chapel to a well chamber",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Amenemhat I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Amenemhat_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-ba669459",
+      "kind": "observation",
+      "note": "The pyramid's true entrance is found on its north side.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Pyramid of Amenemhat I",
+      "quote": "The pyramid's true entrance is found on its north side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "lisht-c21c12c4",
+      "kind": "observation",
+      "note": "The complex around Senusret I's pyramid included nine smaller pyramids, described as for his queens.",
+      "old": -1,
+      "part": "",
+      "place": "Subsidiary pyramids of Senusret I",
+      "quote": "nine smaller pyramids for Senusret's queens.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-c7fbb628",
+      "kind": "observation",
+      "note": "Both pyramid complexes are surrounded by private cemeteries dating from the Old Kingdom through the Roman period.",
+      "old": -1,
+      "part": "cemeteries",
+      "place": "Lisht",
+      "quote": "which are both surrounded by private cemeteries dating from the Old Kingdom through the Roman period",
+      "source": {
+        "class": "curated",
+        "credit": "Jennifer Willoughby · 2012",
+        "title": "El‐Lisht",
+        "url": "https://doi.org/10.1002/9781444338386.wbeah15146"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-cd921ee1",
+      "kind": "observation",
+      "note": "The site of El‐Lisht is located approximately 65 km south of Cairo.",
+      "old": -1,
+      "part": "general",
+      "place": "Lisht",
+      "quote": "The site of El‐Lisht, located approximately 65 km south of Cairo",
+      "source": {
+        "class": "curated",
+        "credit": "Jennifer Willoughby · 2012",
+        "title": "El‐Lisht",
+        "url": "https://doi.org/10.1002/9781444338386.wbeah15146"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "shaft"
+      ],
+      "id": "lisht-ce4a261e",
+      "kind": "observation",
+      "note": "From here, a hallway lined with pink granite leads to a small room at the core of the pyramid, from where a shaft connects to the burial chamber.",
+      "old": -1,
+      "part": "interior passage and shaft",
+      "place": "Pyramid of Amenemhat I",
+      "quote": "From here, a hallway lined with pink granite leads to a small room at the core of the pyramid, from where a shaft connects to the burial chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "lisht-dc5ed352",
+      "kind": "observation",
+      "note": "Clear evidence for the construction ramps survives at the pyramid.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret I",
+      "quote": "Unusually, clear evidence for the ramps used to construct the pyramid also remain.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-e2d6435e",
+      "kind": "observation",
+      "note": "A pioneer geophysical investigation utilizing magnetic gradiometry, ground-penetrating radar, and electrical resistivity tomography was conducted in the eastern area of Senusret I pyramid, El-Lisht area, Giza, Egypt, to identify all possible archaeological features and/or ancient historical remains.",
+      "old": -1,
+      "part": "geophysical survey",
+      "place": "Pyramid of Senusret I",
+      "quote": "A pioneer geophysical investigation utilizing magnetic gradiometry, ground-penetrating radar, and electrical resistivity tomography was conducted in the eastern area of Senusret I pyramid, El-Lisht area, Giza, Egypt, to identify all possible archaeological features and/or ancient historical remains.",
+      "source": {
+        "class": "curated",
+        "credit": "Dalia Hatem, Ahmed El Kotb, Tareq Fahmy Abdallatif, Khamis Mansour et al. · 2024 · via Crossref",
+        "title": "Geophysical Exploration for Archaeological Ruins North of Senusret I Pyramid, El-Lisht Area, Giza, Egypt",
+        "url": "https://doi.org/10.1007/s00024-024-03613-x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lisht-f4afc738",
+      "kind": "observation",
+      "note": "The pyramid of Senusret I was much larger than that of Amenemhet I.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pyramid of Senusret I",
+      "quote": "The pyramid of Senusret I was much larger than that of Amenemhet I.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lisht",
+        "url": "https://en.wikipedia.org/wiki/Lisht"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-senusret-i-1b5f3f10",
+      "kind": "observation",
+      "note": "The pyramid was built in Egypt's Twelfth Dynasty at el-Lisht, near the pyramid of Senusret's father, Amenemhat I.",
+      "old": -1,
+      "part": "location",
+      "place": "Pyramid of Senusret I",
+      "quote": "The pyramid was built during the Twelfth Dynasty of Egypt at el-Lisht , near the pyramid of his father, Amenemhat I .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret I",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_I"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-senusret-i-d590ae8e",
+      "kind": "observation",
+      "note": "A Metropolitan Museum of Art team, headed initially by Albert Lythgoe, Arthur Mace and Ambrose Lansing, excavated the pyramid from 1906 to 1943.",
+      "old": -1,
+      "part": "excavation history",
+      "place": "Pyramid of Senusret I",
+      "quote": "From 1906 to 1943, the pyramid was excavated by a team from the Metropolitan Museum of Art headed initially by Albert Lythgoe, Arthur Mace and Ambrose Lansing.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Pyramid of Senusret I",
+        "title": "Pyramid of Senusret I - Wikipedia",
+        "url": "https://en.wikivoyage.org/wiki/w:Pyramid_of_Senusret_I"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "www.egyptarchive.co.uk",
+      "credit": "www.egyptarchive.co.uk · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Senusret I · Licht-senwsPyramids",
+      "license": "Public domain",
+      "place": "Pyramid of Senusret I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Licht-senwsPyramids_01.jpg/500px-Licht-senwsPyramids_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Licht-senwsPyramids_01.jpg"
+    },
+    {
+      "author": "www.egyptarchive.co.uk",
+      "credit": "www.egyptarchive.co.uk · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Senusret I · Fragments of the mortuary temple of the pyramid of Senusret I",
+      "license": "Public domain",
+      "place": "Pyramid of Senusret I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Licht-senwsPyramids_03.jpg/500px-Licht-senwsPyramids_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Licht-senwsPyramids_03.jpg"
+    },
+    {
+      "author": "R.F.Morgan",
+      "credit": "R.F.Morgan · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat I · the ruined pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Amenemhat I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/025_Amenemhat_I.jpg/500px-025_Amenemhat_I.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:025_Amenemhat_I.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat I · the north side",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Amenemhat I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/LishtAm1NorthSide.jpg/500px-LishtAm1NorthSide.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:LishtAm1NorthSide.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat I · the east side",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Amenemhat I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/LishtAm1EastSide.jpg/500px-LishtAm1EastSide.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:LishtAm1EastSide.jpg"
+    },
+    {
+      "author": "Markh at English Wikipedia",
+      "credit": "Markh at English Wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat I · the pyramid mound",
+      "license": "Public domain",
+      "place": "Pyramid of Amenemhat I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Pyramid_of_amenemhet_01.jpg/500px-Pyramid_of_amenemhet_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_amenemhet_01.jpg"
+    },
+    {
+      "author": "Albert M. Lythgoe (1868-1934)",
+      "credit": "Albert M. Lythgoe (1868-1934) · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat I · during the Metropolitan Museum excavation of 1906",
+      "license": "Public domain",
+      "place": "Pyramid of Amenemhat I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Lythgoe_Lisht_BMMA_2-4_3.jpg/500px-Lythgoe_Lisht_BMMA_2-4_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lythgoe_Lisht_BMMA_2-4_3.jpg"
+    },
+    {
+      "author": "Arthur C. Mace (1874-1928)",
+      "credit": "Arthur C. Mace (1874-1928) · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat I · the entrance during excavation",
+      "license": "Public domain",
+      "place": "Pyramid of Amenemhat I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Mace_Lisht_BMMA_3-10_3.jpg/500px-Mace_Lisht_BMMA_3-10_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mace_Lisht_BMMA_3-10_3.jpg"
+    },
+    {
+      "author": "Arthur C. Mace (1874-1928)",
+      "credit": "Arthur C. Mace (1874-1928) · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat I · a reused Old Kingdom block",
+      "license": "Public domain",
+      "place": "Pyramid of Amenemhat I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Mace_Lisht_BMMA_17-12_12.jpg/500px-Mace_Lisht_BMMA_17-12_12.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mace_Lisht_BMMA_17-12_12.jpg"
+    },
+    {
+      "author": "Arthur C. Mace (1874-1928)",
+      "credit": "Arthur C. Mace (1874-1928) · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of Amenemhat I · a construction ramp",
+      "license": "Public domain",
+      "place": "Pyramid of Amenemhat I",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Mace_Lisht_BMMA_9-10_17.jpg/500px-Mace_Lisht_BMMA_9-10_17.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mace_Lisht_BMMA_9-10_17.jpg"
+    }
+  ],
+  "site": "Lisht"
+}

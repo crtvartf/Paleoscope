@@ -1,0 +1,14 @@
+# Keep gitleaks' default rules. public-seeds.json holds only SHA-256 hashes of public data files, keyed by
+# file name: the key "research/futatsumori-site.json" contains "sumo", so its hash reads as a Sumo Logic token.
+# Exempt only that rule, only in that file, and only for lowercase 64-character hex values.
+# (A global allowlist with paths skips the whole file whatever the condition, so the rule is named here.)
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "SHA-256 seed hashes in public-seeds.json"
+targetRules = ["sumologic-access-token"]
+condition = "AND"
+paths = ['''^public-seeds\.json$''']
+regexTarget = "secret"
+regexes = ['''^[0-9a-f]{64}$''']

@@ -1,0 +1,98 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-naqada-6818957d",
+      "kind": "observation",
+      "note": "The first (and so far only) excavation was undertaken in 1895 by Flinders Petrie and James Edward Quibell.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Naqada",
+      "quote": "The first (and so far only) excavation was undertaken in 1895 by Flinders Petrie and James Edward Quibell .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Naqada",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Naqada"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-naqada-a1efb8ec",
+      "kind": "interpretation",
+      "note": "Under the southwest corner, Petrie discovered a grave measuring 1.25 by 2.00 metres, which very likely does not belong to the pyramid.",
+      "old": -1,
+      "part": "grave under southwest corner",
+      "place": "Pyramid of Naqada",
+      "quote": "Under the southwest corner, Petrie discovered a grave measuring 1.25 by 2.00 metres, which very likely does not belong to the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Naqada",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Naqada"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-naqada-c6840da3",
+      "kind": "observation",
+      "note": "The pyramid is not oriented to true north, but 12° to the northeast, in parallel with the course of the Nile.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Naqada",
+      "quote": "It is not oriented to true north, but 12° to the northeast – in parallel with the course of the Nile.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Naqada",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Naqada"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "masonry"
+      ],
+      "id": "pyramid-of-naqada-d155e860",
+      "kind": "observation",
+      "note": "The pyramid consists of a core which measures about 5.75 metres on each side, around which three layers of roughly hewen stone were placed.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Naqada",
+      "quote": "The pyramid consists of a core which measures about 5.75 metres on each side, around which three layers of roughly hewen stone were placed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Naqada",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Naqada"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-naqada-dceffa92",
+      "kind": "observation",
+      "note": "The pyramid is located about 300 metres north of the ruins of the ancient site of Ombos, near the modern city of Naqada in Upper Egypt.",
+      "old": -1,
+      "part": "location",
+      "place": "Pyramid of Naqada",
+      "quote": "It is located about 300 metres north of the ruins of the ancient site of Ombos , near the modern city of Naqada in Upper Egypt .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Naqada",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Naqada"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pyramid of Naqada"
+}

@@ -13,10 +13,10 @@ with sync_playwright() as pw:
       await document.fonts.ready
       const r=await import('./region.js?v=2')
       r.focusSite({country:'Türkiye',lat:37.15,lon:39.08})
-      r.magnify(220/6400)
+      r.magnify(1200/6400)
     }""")
     page.wait_for_timeout(400)
-    names=['Sayburç','Göbekli Tepe','Karahan Tepe','Sefer Tepe']
+    names=['Sayburç','Çakmaktepe','Yoğunburç','Göbekli Tepe','Karahan Tepe','Sefer Tepe']
     boxes=[]
     for name in names:
         pin=page.locator(f'.pin[aria-label="{name}"]')

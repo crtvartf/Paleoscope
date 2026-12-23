@@ -102,12 +102,12 @@ class KnownSites(unittest.TestCase):
     def test_catalogue_wikipedia_title_comes_first(self):
         traits = dict(explore.atlas.TRAITS)
         traits['Abu Simbel'] = dict(traits['Abu Simbel'], wikipedia='Abu_Simbel_temples')
-        traits['Red Pyramid'] = dict(traits['Red Pyramid'], wikipedia='')
+        traits['Temple of Edfu'] = dict(traits['Temple of Edfu'], wikipedia='')
         with patch.object(explore.atlas, 'TRAITS', traits), patch.object(dataset, 'load', return_value={}):
             rows = {s['name']: s for s in explore.known_sites()}
         self.assertEqual(explore.resolve('abu simbel', list(rows.values()), fetch=no_network)['wikipedia'],
                          'Abu_Simbel_temples')   # over the catalogue source, a Wikipedia URL
-        self.assertEqual(rows['Red Pyramid']['wikipedia'], 'Red_Pyramid')   # the catalogue source is a Wikipedia URL
+        self.assertEqual(rows['Temple of Edfu']['wikipedia'], 'Temple_of_Edfu')   # the catalogue source is a Wikipedia URL
 
     def test_dataset_record_title_names_a_research_only_site(self):
         doc = dict(site='Tell Qaramel', claims=[], record=dict(wikipedia='Tell_Qaramel'))

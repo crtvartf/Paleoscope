@@ -1,0 +1,374 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "higashimyo-site-01ea5ff0",
+      "kind": "observation",
+      "note": "The oldest woven baskets, combs, wooden plates, and organic remains yet discovered in Japan have been found at the site.",
+      "old": -1,
+      "part": "general",
+      "place": "Higashimyō Site",
+      "quote": "is where the oldest woven baskets, combs, wooden plates, and organic remains yet discovered in Japan have been found",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Higashimyō Site",
+        "url": "https://en.wikipedia.org/wiki/Higashimy%C5%8D_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "higashimyo-site-23e52655",
+      "kind": "observation",
+      "note": "Woven baskets with varied weaving patterns and antler accessories at different stages of production were found.",
+      "old": -1,
+      "part": "general",
+      "place": "Higashimyō Site",
+      "quote": "the woven baskets with various weaving patterns and antler accessories at different stages of production",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Higashimyō Site",
+        "url": "https://en.wikipedia.org/wiki/Higashimy%C5%8D_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "higashimyo-site-2f82051b",
+      "kind": "interpretation",
+      "note": "Preservation is attributed to quick burial in low-permeability clay, a high water table keeping the soil waterlogged and reduced, and shell calcium carbonate neutralising the acid soil.",
+      "old": -1,
+      "part": "",
+      "place": "Higashimyō Site",
+      "quote": "間隙水内で貝塚に蓄積した貝殻の 炭酸カルシウム 分が溶出し、周囲の酸性土壌を 中和 した",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "higashimyo-site-53034823",
+      "kind": "observation",
+      "note": "Woven baskets number over 700 pieces including fragments, in three main forms, with several nearly complete; they are the oldest complete woven baskets in Japan, according to the page.",
+      "old": -1,
+      "part": "",
+      "place": "Higashimyō Site",
+      "quote": "出土点数は破片を含めると700点超。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "higashimyo-site-5ca9d6d9",
+      "kind": "observation",
+      "note": "In 2003 six shell middens were found, 0.5 to 2 m below present elevation, covering about 1,700 square metres in total, mainly of marsh clam and similar shells.",
+      "old": -1,
+      "part": "",
+      "place": "Higashimyō Site",
+      "quote": "河口の微高地の縁に沿って南北500m、現標高 -0.5 mから -2mの範囲に6つの貝塚が発見されている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "higashimyo-site-5fd1e213",
+      "kind": "observation",
+      "note": "Eight skeletons, all in flexed burials, came from a presumed cemetery; isotope analysis suggests a diet mainly of land plants with some fish and shellfish.",
+      "old": -1,
+      "part": "settlement",
+      "place": "Higashimyō Site",
+      "quote": "人骨 - 墓地と考えられる場所で8体が出土。いずれも屈葬。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "layers"
+      ],
+      "id": "higashimyo-site-752f0170",
+      "kind": "observation",
+      "note": "The dated finds span only about 500-600 years, and clay above them suggests the sea rose over the settlement within a few hundred years, making it unlivable.",
+      "old": -1,
+      "part": "",
+      "place": "Higashimyō Site",
+      "quote": "出土遺物の年代は約500 - 600年間に限られ",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "higashimyo-site-b1008002",
+      "kind": "observation",
+      "note": "Acorns in the baskets suggest leaching of bitter acorns, and sea lion, serow and other animal bones were also found.",
+      "old": -1,
+      "part": "",
+      "place": "Higashimyō Site",
+      "quote": "アク抜きが行われていたことが示唆される。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "higashimyo-site-bbe999b6",
+      "kind": "observation",
+      "note": "A vertical wooden comb found here is the oldest wooden comb excavated in Japan, according to the page.",
+      "old": -1,
+      "part": "",
+      "place": "Higashimyō Site",
+      "quote": "竪櫛で、木製櫛として国内最古の出土例",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "higashimyo-site-c1650c84",
+      "kind": "observation",
+      "note": "The site was designated a National Historic Site of Japan in 2016.",
+      "old": -1,
+      "part": "general",
+      "place": "Higashimyō Site",
+      "quote": "The site was designated a National Historic Site of Japan in 2016",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Higashimyō Site",
+        "url": "https://en.wikipedia.org/wiki/Higashimy%C5%8D_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "higashimyo-site-c2adb31e",
+      "kind": "observation",
+      "note": "A thick clay layer of over five meters was created by accumulation of floating mud (clay) carried by the flood tide in addition to sediment carried by the river, comparable to the current coast of the Ariake Sea.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Higashimyō Site",
+      "quote": "Since a thick clay layer of over five meters, which was created by the accumulation of floating mud (clay) carried by the flood tide in addition to the sediment carried by the river (just like the current coast of the Ariake Sea) has been deposited on top",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Higashimyō Site",
+        "url": "https://en.wikipedia.org/wiki/Higashimy%C5%8D_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "pound"
+      ],
+      "id": "higashimyo-site-cf3016bb",
+      "kind": "observation",
+      "note": "The settlement part had 167 stone-cluster hearths, spread along a rise beside the river.",
+      "old": -1,
+      "part": "settlement",
+      "place": "Higashimyō Site",
+      "quote": "集石遺構（炉跡） - 計167基",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "higashimyo-site-d207e2d7",
+      "kind": "observation",
+      "note": "After that, the sea gradually receded and the area became land again, but the groundwater level remained high.",
+      "old": -1,
+      "part": "water management",
+      "place": "Higashimyō Site",
+      "quote": "After that, the sea gradually receded and the area became land again, but the groundwater level remained high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Higashimyō Site",
+        "url": "https://en.wikipedia.org/wiki/Higashimy%C5%8D_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "hole"
+      ],
+      "id": "higashimyo-site-d278a7be",
+      "kind": "observation",
+      "note": "A total of 155 storage pits about 1 m deep held acorns in woven baskets and many wooden objects.",
+      "old": -1,
+      "part": "",
+      "place": "Higashimyō Site",
+      "quote": "計155基発見され、多くの編みかごや木製品が出土した",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "higashimyo-site-dc98d2d8",
+      "kind": "observation",
+      "note": "Most prehistoric sites in Japan lose organic finds to acidic soil, and few have well-preserved artifacts.",
+      "old": -1,
+      "part": "general",
+      "place": "Higashimyō Site",
+      "quote": "most prehistoric sites in Japan are prone to deterioration due to acidic soil, and there are few sites where the artifacts are well preserved",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Higashimyō Site",
+        "url": "https://en.wikipedia.org/wiki/Higashimy%C5%8D_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "higashimyo-site-ddbb1286",
+      "kind": "observation",
+      "note": "Shell middens 1 and 2 were excavated; middens 3 to 6 are preserved under earth fill with monitoring, and designated as a National Historic Site in 2016 (18,731 square metres).",
+      "old": -1,
+      "part": "",
+      "place": "Higashimyō Site",
+      "quote": "第3 - 第6貝塚の4つは掘り起こさず現地で盛土保存されている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "higashimyo-site-ff7ff931",
+      "kind": "phase",
+      "note": "The shoreline then lay near the site about 7,000 years ago on the uncalibrated scale; the page gives the calibrated age as about 8,000 years ago, the end of the Initial Jōmon.",
+      "old": 8050,
+      "part": "",
+      "place": "Higashimyō Site",
+      "quote": "約7,000年前（較正年代約8,000年前）当時の海岸線は遺跡付近にあり",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "東名遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9D%B1%E5%90%8D%E9%81%BA%E8%B7%A1"
+      },
+      "young": 8050
+    }
+  ],
+  "images": [
+    {
+      "author": "Pekachu",
+      "credit": "Pekachu · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Higashimyō Site · 8,000 years ago shell midden of 2-H-North part of Higashimyo Site",
+      "license": "CC BY-SA 4.0",
+      "place": "Higashimyō Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/8%2C000_years_ago_shell_midden_of_2-H-North_part_of_Higashimyo_Site.jpg/500px-8%2C000_years_ago_shell_midden_of_2-H-North_part_of_Higashimyo_Site.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:8%2C000_years_ago_shell_midden_of_2-H-North_part_of_Higashimyo_Site.jpg"
+    },
+    {
+      "author": "Pekachu",
+      "credit": "Pekachu · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Higashimyō Site · Higashimyo stored shell midden sites under pond of Kose River",
+      "license": "CC BY-SA 4.0",
+      "place": "Higashimyō Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Higashimyo_stored_shell_midden_sites_under_pond_of_Kose_River.jpg/500px-Higashimyo_stored_shell_midden_sites_under_pond_of_Kose_River.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Higashimyo_stored_shell_midden_sites_under_pond_of_Kose_River.jpg"
+    },
+    {
+      "author": "Pekachu",
+      "credit": "Pekachu · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Higashimyō Site · 8,000 years ago deer horn accessories from Higashimyo Site",
+      "license": "CC BY-SA 4.0",
+      "place": "Higashimyō Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/8%2C000_years_ago_deer_horn_accessories_from_Higashimyo_Site.jpg/500px-8%2C000_years_ago_deer_horn_accessories_from_Higashimyo_Site.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:8%2C000_years_ago_deer_horn_accessories_from_Higashimyo_Site.jpg"
+    },
+    {
+      "author": "Pekachu",
+      "credit": "Pekachu · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Higashimyō Site · Close up of 8,000 years ago wooden large basket from Higashimyo Site",
+      "license": "CC BY-SA 4.0",
+      "place": "Higashimyō Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Close_up_of_8%2C000_years_ago_wooden_large_basket_from_Higashimyo_Site.jpg/500px-Close_up_of_8%2C000_years_ago_wooden_large_basket_from_Higashimyo_Site.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Close_up_of_8%2C000_years_ago_wooden_large_basket_from_Higashimyo_Site.jpg"
+    }
+  ],
+  "site": "Higashimyō Site"
+}

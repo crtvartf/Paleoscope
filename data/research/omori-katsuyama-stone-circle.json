@@ -1,0 +1,243 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "omori-katsuyama-stone-circle-0911868f",
+      "kind": "observation",
+      "note": "No pit graves or similar features were confirmed under the stone assemblages, though a few sit in shallow hollows.",
+      "old": -1,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "土坑墓等の明確な 遺構 を伴う事例は確認されていない。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "大森勝山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E5%8B%9D%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "tool"
+      ],
+      "id": "omori-katsuyama-stone-circle-240309d6",
+      "kind": "observation",
+      "note": "About 250 disc-shaped stone objects of the same andesite came from in and around the circle.",
+      "old": -1,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "Some 250 disc-shaped stone objects have been unearthed in and around the stone circle.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Omori Katsuyama Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/omori-katsuyama"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "tumulus"
+      ],
+      "id": "omori-katsuyama-stone-circle-385e39f0",
+      "kind": "observation",
+      "note": "The 2006-2008 excavation showed the build sequence: the hill was levelled, up to 40 cm of earth heaped in a circle about 40 m across, then stones set on its edge.",
+      "old": -1,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "まず丘陵全体を平坦に整地した後に、直径40メートル程度の円形状に最高で40センチメートルほど土を盛り、その後その縁辺部に組石を配置するという、構築過程が明らかになった。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "大森勝山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E5%8B%9D%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "stonetype"
+      ],
+      "id": "omori-katsuyama-stone-circle-6b587fec",
+      "kind": "observation",
+      "note": "The stones are mainly pyroxene andesite collected from the Omori and Oishi rivers on either side of the site.",
+      "old": -1,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "The stones are mainly pyroxene andesite collected from the Omori and Oishi rivers, which flow on the north and south sides of the site, respectively.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Omori Katsuyama Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/omori-katsuyama"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "tumulus"
+      ],
+      "id": "omori-katsuyama-stone-circle-862b6fc2",
+      "kind": "observation",
+      "note": "The circle is 77 stone assemblages of about 1,200 stones forming an oval of 48.5 by 39.1 m, built on a round mound on levelled ground.",
+      "old": -1,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "The stone circle was made by building a round mound on artificially leveled ground and surrounding it with 77 stone assemblages that form an oval of 48.5 meters by 39.1 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Omori Katsuyama Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/omori-katsuyama"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "omori-katsuyama-stone-circle-875d0f7b",
+      "kind": "interpretation",
+      "note": "No recognisable burial area was found at the circle, so the site says burial areas are probably elsewhere.",
+      "old": -1,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "Since no clearly recognizable burial area can be found, it is probable that there are burial areas elsewhere.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Omori Katsuyama Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/omori-katsuyama"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "omori-katsuyama-stone-circle-879e0f00",
+      "kind": "phase",
+      "note": "Official stage date is Stage IIIb, about 1,000 BCE; the Historic Site date is the same.",
+      "old": 3000,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "Stage IIIb (ca. 1,000 BCE) ( Historic Site: ca. 1,000 BCE )",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Omori Katsuyama Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/omori-katsuyama"
+      },
+      "young": 3000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "omori-katsuyama-stone-circle-984e1ee4",
+      "kind": "observation",
+      "note": "The 1959-61 digs also found a large, nearly round pit dwelling 13.77 by 12.8 m, with walls 51.5 cm high.",
+      "old": -1,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "長径13.77メートル、短径12.8メートル、壁高51.5センチメートルのほぼ円形を呈する大型 竪穴建物 1棟",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "大森勝山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E5%8B%9D%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "omori-katsuyama-stone-circle-c905131c",
+      "kind": "interpretation",
+      "note": "The disc-shaped objects are taken to have been used in rituals associated with the circle.",
+      "old": -1,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "This suggests that these stone objects were used in one way or another for rituals and ceremonies in association with the stone circle.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Omori Katsuyama Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/omori-katsuyama"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "sky",
+        "house"
+      ],
+      "id": "omori-katsuyama-stone-circle-d81a75aa",
+      "kind": "observation",
+      "note": "On the winter solstice the sun sets behind the summit of Mt Iwaki as seen from the site, and a large pit dwelling lies on the line between circle and mountain.",
+      "old": -1,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "From the vantage of this site, the sun sets behind the summit of Mt. Iwaki on the winter solstice, and the site includes the remains of a large pit dwelling on a straight line connecting the stone circle and Mt. Iwaki.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Omori Katsuyama Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/omori-katsuyama"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "omori-katsuyama-stone-circle-ffcc7403",
+      "kind": "phase",
+      "note": "Japanese Wikipedia places the circle at the very start of the Final Jōmon, the youngest known circle, a later date than other large circles of the early Late Jōmon.",
+      "old": -1,
+      "part": "",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "quote": "環状列石としてはもっとも新しい縄文時代晩期初頭に属すること",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "大森勝山遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%A3%AE%E5%8B%9D%E5%B1%B1%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "MChew",
+      "credit": "MChew · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ōmori Katsuyama Stone Circle · Omori-Katsuyama Stone Circle",
+      "license": "CC BY-SA 4.0",
+      "place": "Ōmori Katsuyama Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Omori-Katsuyama_Stone_Circle.jpg/500px-Omori-Katsuyama_Stone_Circle.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Omori-Katsuyama_Stone_Circle.jpg"
+    }
+  ],
+  "site": "Ōmori Katsuyama Stone Circle"
+}

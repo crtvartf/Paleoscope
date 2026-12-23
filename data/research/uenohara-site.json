@@ -1,0 +1,304 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uenohara-site-13fce541",
+      "kind": "interpretation",
+      "note": "The site is said to challenge the common idea that Jōmon culture flourished in eastern Japan but was weak in the west.",
+      "old": -1,
+      "part": "",
+      "place": "Uenohara Site",
+      "quote": "「縄文文化は東日本で栄えて西日本では低調だった」という常識に疑問を呈する遺跡ともなった。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上野原遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "uenohara-site-1eada6d4",
+      "kind": "observation",
+      "note": "The site was found to contain 52 pit dwellings, 65 stone collection remains, and 16 storage pits arranged in an orderly manner.",
+      "old": -1,
+      "part": "general",
+      "place": "Uenohara Site",
+      "quote": "It was found to contain 52 pit dwellings , 65 stone collection remains, 16 storage pits arranged in an orderly manner",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Uenohara site",
+        "url": "https://en.wikipedia.org/wiki/Uenohara_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "uenohara-site-2231cfbb",
+      "kind": "phase",
+      "note": "Because ten dwellings were buried in Sakurajima ash P13 (about 9,500 years ago), they were placed between ashes P14 and P13, in the early Early Jōmon; this is the original dating of the oldest village.",
+      "old": 7550,
+      "part": "lowest layer",
+      "place": "Uenohara Site",
+      "quote": "竪穴建物跡のうち10棟については桜島火山灰P13で埋まっていたことから、これらの建物はP14からP13の間、すなわち約9500年前の縄文時代早期前葉に存在していたことが確認された。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上野原遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1"
+      },
+      "young": 7450
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "carbon"
+      ],
+      "id": "uenohara-site-3530ea05",
+      "kind": "phase",
+      "note": "The same re-measurement put the twin jars, formerly dated to 7,500 years ago, at 8,800 to 8,550 years ago.",
+      "old": 6800,
+      "part": "",
+      "place": "Uenohara Site",
+      "quote": "双子壺など7500年前のものとされた遺物群も再測定により8800～8550年前とされている",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上野原遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1"
+      },
+      "young": 6550
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "uenohara-site-3a9d8281",
+      "kind": "observation",
+      "note": "The known dates of eruptions from nearby Mount Sakurajima has assisted with dating, with some 17 layers of stratification identified.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Uenohara Site",
+      "quote": "The known dates of eruptions from nearby Mount Sakurajima has assisted with dating, with some 17 layers of stratification identified.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Uenohara site",
+        "url": "https://en.wikipedia.org/wiki/Uenohara_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uenohara-site-400f4572",
+      "kind": "observation",
+      "note": "The Uenohara Site is located on the Uenohara Plateau at an elevation of approximately 260 meters, bordering Kinko Bay ( Kagoshima Bay ).",
+      "old": -1,
+      "part": "general",
+      "place": "Uenohara Plateau, elevation approximately 260 meters, bordering Kinko Bay (Kagoshima",
+      "quote": "The Uenohara Site is located on the Uenohara Plateau at an elevation of approximately 260 meters, bordering Kinko Bay ( Kagoshima Bay ).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Uenohara site",
+        "url": "https://en.wikipedia.org/wiki/Uenohara_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "carbon"
+      ],
+      "id": "uenohara-site-492081fd",
+      "kind": "phase",
+      "note": "Re-measurement by AMS dating by 2020 (Chuo University and the Kagoshima centre) gave about 10,700 to 10,400 years ago for items attributed to the 9,500-year-old village.",
+      "old": 8700,
+      "part": "lowest layer",
+      "place": "Uenohara Site",
+      "quote": "約9500年前の集落跡の遺物とされたものは約1万700～1万400年前のものと分かった",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上野原遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1"
+      },
+      "young": 8400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "uenohara-site-78479af2",
+      "kind": "observation",
+      "note": "The site was found in 1986 during construction of an industrial park; Kagoshima Prefecture excavated 1986-1996 and found remains from the early Early Jōmon to the medieval period.",
+      "old": -1,
+      "part": "",
+      "place": "Uenohara Site",
+      "quote": "縄文時代早期前葉から中世までの遺跡群を含む複合遺跡であることがわかった",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上野原遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "uenohara-site-7f1c4cab",
+      "kind": "observation",
+      "note": "The remains of pit dwellings are square or rectangular with rounded corners, two to five meters on each side, and have a floor area of three to ten square meters.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Uenohara Site",
+      "quote": "The remains of pit dwellings are square or rectangular with rounded corners, two to five meters on each side, and have a floor area of three to ten square meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Uenohara site",
+        "url": "https://en.wikipedia.org/wiki/Uenohara_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pound"
+      ],
+      "id": "uenohara-site-b7fe6305",
+      "kind": "interpretation",
+      "note": "The tunnel-shaped pit hearths held residual fatty acids from deer and boar, which supports a view that they were smoking facilities for food preservation.",
+      "old": -1,
+      "part": "",
+      "place": "Uenohara Site",
+      "quote": "連穴土坑内からは狩猟獣である シカ ・ イノシシ に由来する残留脂肪酸が検出されており、食料の保存加工のための 燻製 施設とする説がある。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上野原遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "uenohara-site-c7357e45",
+      "kind": "observation",
+      "note": "A pair of jar-shaped pots resembling Yayoi pottery was found in the soil layers, an unusual find for the Jōmon.",
+      "old": -1,
+      "part": "",
+      "place": "Uenohara Site",
+      "quote": "特徴的な土器としては、 弥生土器 に類似した1組の壺形土器が 土層 から見つかった。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上野原遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "pound"
+      ],
+      "id": "uenohara-site-ddc576ac",
+      "kind": "observation",
+      "note": "The lowest layer held what was, at discovery, Japan's oldest large settled village: 46 pit dwellings, 39 stone-steaming cooking clusters, 15 tunnel-shaped pit hearths, about 125 other pits and two road traces.",
+      "old": -1,
+      "part": "lowest layer",
+      "place": "Uenohara Site",
+      "quote": "竪穴建物46棟、石蒸調理のための集石遺構が39基、連穴土坑15基、その他の土坑約125基、道の跡2条が確認された。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "上野原遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uenohara-site-efe05bc5",
+      "kind": "observation",
+      "note": "The plateau is composed of thick layers of pumice and volcanic ash that originate from Mount Sakurajima .",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Uenohara Site",
+      "quote": "The plateau is composed of thick layers of pumice and volcanic ash that originate from Mount Sakurajima .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Uenohara site",
+        "url": "https://en.wikipedia.org/wiki/Uenohara_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pound"
+      ],
+      "id": "uenohara-site-ff40d955",
+      "kind": "observation",
+      "note": "On the south side of the plateau are remains of stone collections from around 7,500 years ago from the late early Jōmon period, believed to be cooking and food preservation sites, ritual remains containing large pot-shaped Jōmon earthenware, and polished stone axes, etc., and more than 150,000 pieces of earthenware, stone tools, and accessories.",
+      "old": -1,
+      "part": "general",
+      "place": "south side of the plateau",
+      "quote": "On the south side of the plateau are remains of stone collections from around 7,500 years ago from the late early Jōmon period, believed to be cooking and food preservation sites, ritual remains containing large pot-shaped Jōmon earthenware , and polished stone axes , etc., and more than 150,000",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Uenohara site",
+        "url": "https://en.wikipedia.org/wiki/Uenohara_site"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Ray_go",
+      "credit": "Ray_go · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Uenohara Site · Uenohara Jomon No Mori",
+      "license": "CC BY-SA 3.0",
+      "place": "Uenohara Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Uenohara_Jomon_No_Mori.jpg/500px-Uenohara_Jomon_No_Mori.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Uenohara_Jomon_No_Mori.jpg"
+    },
+    {
+      "author": "Takuma-sa",
+      "credit": "Takuma-sa · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Uenohara Site · Jōmon pottery from the Uenohara Site",
+      "license": "CC BY-SA 3.0",
+      "place": "Uenohara Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Twin_Jomon_pottery-Uenohara.JPG/500px-Twin_Jomon_pottery-Uenohara.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Twin_Jomon_pottery-Uenohara.JPG"
+    }
+  ],
+  "site": "Uenohara Site"
+}

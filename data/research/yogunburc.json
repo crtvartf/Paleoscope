@@ -1,0 +1,138 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead",
+        "tool"
+      ],
+      "id": "yogunburc-0b428619",
+      "kind": "observation",
+      "note": "The head of the dig describes worked stones and decorative beads from the season, and sees them as showing clever people.",
+      "old": -1,
+      "part": "",
+      "place": "Yoğunburç",
+      "quote": "we found stones used by people during the Neolithic period for work, as well as beads worn for decoration.",
+      "source": {
+        "class": "curated",
+        "credit": "Daily Sabah",
+        "title": "Chinese team uncovers Neolithic traces in Türkiye's Şanlıurfa",
+        "url": "https://www.dailysabah.com/life/history/chinese-team-uncovers-neolithic-traces-in-turkiyes-sanliurfa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yogunburc-663343da",
+      "kind": "observation",
+      "note": "Two trenches along east-west and north-south axes were cut to find the site limits and find density, then a central square was laid out.",
+      "old": -1,
+      "part": "",
+      "place": "Yoğunburç",
+      "quote": "Gan said trenches were dug along the east-west and north-south axes to gauge the boundaries of the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Daily Sabah",
+        "title": "Chinese team uncovers Neolithic traces in Türkiye's Şanlıurfa",
+        "url": "https://www.dailysabah.com/life/history/chinese-team-uncovers-neolithic-traces-in-turkiyes-sanliurfa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "yogunburc-7cda3cca",
+      "kind": "observation",
+      "note": "Anadolu Agency gives the excavated area as about 22,000 square metres, with remains from the same Neolithic period as Göbeklitepe.",
+      "old": -1,
+      "part": "",
+      "place": "Yoğunburç",
+      "quote": "The excavation covers approximately 22,000 square meters (237,000 square feet) and examines remains dating to the same Neolithic period as the famed site of Gobeklitepe",
+      "source": {
+        "class": "curated",
+        "credit": "Anadolu Agency",
+        "title": "Chinese archaeologists trace Neolithic life in southeastern Türkiye",
+        "url": "https://www.aa.com.tr/en/turkiye/chinese-archaeologists-trace-neolithic-life-in-southeastern-turkiye/4022396"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yogunburc-c5c0f912",
+      "kind": "observation",
+      "note": "The first season opened on 16 July 2026 with a 22-member team, seven of them Chinese archaeologists, as China's first dig in Türkiye.",
+      "old": -1,
+      "part": "",
+      "place": "Yoğunburç",
+      "quote": "excavations began on July 16 with a 22-member team, including seven Chinese archaeologists",
+      "source": {
+        "class": "curated",
+        "credit": "Hürriyet Daily News",
+        "title": "Chinese archaeologists begin first excavations",
+        "url": "https://www.hurriyetdailynews.com/chinese-archaeologists-begin-first-excavations-225741"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yogunburc-ca5d1741",
+      "kind": "observation",
+      "note": "The Taş Tepeler page places Çakmaktepe on a line of Pre-Pottery Neolithic settlements 2 to 3 km apart that includes Yoğunburç.",
+      "old": -1,
+      "part": "",
+      "place": "Yoğunburç",
+      "quote": "Çakmaktepe is located on the same line with Bademli, Sayburç, Yoğunburç and Ayanlar in the north",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Çakmaktepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/cakmaktepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yogunburc-e6c6b187",
+      "kind": "observation",
+      "note": "Project coordinator Necmi Karul said China's archaeology institute had done preliminary research before the dig started.",
+      "old": -1,
+      "part": "",
+      "place": "Yoğunburç",
+      "quote": "Çin Arkeoloji Enstitüsü'nün konunun ön araştırmasını yaptığını söyledi",
+      "source": {
+        "class": "curated",
+        "credit": "Anadolu Ajansı via Haberler.com",
+        "title": "Japonlar Ayanlar'da, Çinliler Yoğunburç kazısında Neolitik çağın izini sürecek",
+        "url": "https://www.haberler.com/guncel/japonlar-ayanlar-da-cinliler-yogunburc-kazisinda-19792576-haberi/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead"
+      ],
+      "id": "yogunburc-fa70e1f3",
+      "kind": "observation",
+      "note": "The first season reports Neolithic beads, flint and wild boar teeth, all from press interviews and not a published excavation report.",
+      "old": -1,
+      "part": "",
+      "place": "Yoğunburç",
+      "quote": "Gan said that so far at Yoğunburç they have uncovered beads, flint and wild boar teeth.",
+      "source": {
+        "class": "curated",
+        "credit": "Daily Sabah",
+        "title": "Chinese team uncovers Neolithic traces in Türkiye's Şanlıurfa",
+        "url": "https://www.dailysabah.com/life/history/chinese-team-uncovers-neolithic-traces-in-turkiyes-sanliurfa"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Yoğunburç"
+}

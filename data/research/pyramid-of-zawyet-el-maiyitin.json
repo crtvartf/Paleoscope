@@ -1,0 +1,91 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-zawyet-el-maiyitin-667c9a80",
+      "kind": "observation",
+      "note": "In 1911, the site was examined by the French Egyptologist Raymond Weill.",
+      "old": -1,
+      "part": "research history",
+      "place": "Pyramid of Zawyet el-Maiyitin",
+      "quote": "In 1911, it was examined by the French Egyptologist Raymond Weill",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Zawyet el-Maiyitin",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Zawyet_el-Maiyitin"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-zawyet-el-maiyitin-6d657781",
+      "kind": "observation",
+      "note": "It is the only Egyptian pyramid built on the eastern bank of the Nile River",
+      "old": -1,
+      "part": "location",
+      "place": "Pyramid of Zawyet el-Maiyitin",
+      "quote": "It is the only Egyptian pyramid built on the eastern bank of the Nile River",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Zawyet el-Maiyitin",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Zawyet_el-Maiyitin"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-zawyet-el-maiyitin-7700f57c",
+      "kind": "observation",
+      "note": "In 1962, the site was examined by the French archaeologist Jean-Philippe Lauer.",
+      "old": -1,
+      "part": "research history",
+      "place": "Pyramid of Zawyet el-Maiyitin",
+      "quote": "and in 1962 by the French archaeologist Jean-Philippe Lauer",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Zawyet el-Maiyitin",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Zawyet_el-Maiyitin"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-zawyet-el-maiyitin-b5d8b7f2",
+      "kind": "observation",
+      "note": "The pyramid of Zawyet el-Maiyitin is located about 120 km south of the Faiyum Oasis and about 8.5 km south of the city of Minya.",
+      "old": -1,
+      "part": "location",
+      "place": "Pyramid of Zawyet el-Maiyitin",
+      "quote": "located about 120 km south of the Faiyum Oasis and about 8.5 km south of the city of Minya",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Zawyet el-Maiyitin",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Zawyet_el-Maiyitin"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Ronny Ueckermann Einsamer Schütze",
+      "credit": "Ronny Ueckermann Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Zawyet el-Maiyitin · Pyramide von Saujet el-Meitin",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Zawyet el-Maiyitin",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Pyramide_von_Saujet_el-Meitin.JPG/500px-Pyramide_von_Saujet_el-Meitin.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramide_von_Saujet_el-Meitin.JPG"
+    }
+  ],
+  "site": "Pyramid of Zawyet el-Maiyitin"
+}

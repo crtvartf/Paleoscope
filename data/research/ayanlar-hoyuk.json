@@ -1,0 +1,374 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-16b04b32",
+      "kind": "observation",
+      "note": "Surveys found two periods only, Pre-Pottery Neolithic and Byzantine, the latter confined to a small area around the village.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "The surface surveys conducted in Ayanlar Höyük led to the identification of two periods, the Pre-Pottery Neolithic period and Byzantine period.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 44 · CC BY-SA 4.0",
+        "title": "A new Pre-Pottery Neolithic site in Southeastern Turkey: Ayanlar Höyük (Gre Hut)",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/44.22/7357"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-19a5ada7",
+      "kind": "observation",
+      "note": "Three artefacts dated to the Pre-Pottery Neolithic period held by Şanlıurfa Museum were brought from Ayanlar Höyük.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Ayanlar Höyük",
+      "quote": "It was learned recently that three artefacts dated to the Pre-Pottery Neolithic period which are held by Şanlıurfa Museum were brought from Ayanlar Höyük.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Ayanlar Höyük",
+        "title": "A new Pre-Pottery Neolithic site in Southeastern Turkey: Ayanlar Höyük (Gre Hut)",
+        "url": "https://www.academia.edu/64354892/A_new_Pre_Pottery_Neolithic_site_in_Southeastern_Turkey_Ayanlar_H%C3%B6y%C3%BCk_Gre_Hut_"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "relief"
+      ],
+      "id": "ayanlar-hoyuk-1cac7b7a",
+      "kind": "observation",
+      "note": "A sculpture fragment thought to show a leopard or lion head resembles a relief lion in Building C at Göbekli Tepe.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "the sculpture fragment depicting the head of a lion/leopard among such artefacts greatly resembles the alto relievo lion located in Building C at Göbekli Tepe",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 44 · CC BY-SA 4.0",
+        "title": "A new Pre-Pottery Neolithic site in Southeastern Turkey: Ayanlar Höyük (Gre Hut)",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/44.22/7357"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "ayanlar-hoyuk-2e731927",
+      "kind": "observation",
+      "note": "Groups of hollows cut into the bedrock south of the mound resemble pool-cutting sites at Göbekli, Karahan and Hamzan Tepe.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "Groups of hollows carved into the bedrock were encountered on the rocky terrain located south of the",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 44 · CC BY-SA 4.0",
+        "title": "A new Pre-Pottery Neolithic site in Southeastern Turkey: Ayanlar Höyük (Gre Hut)",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/44.22/7357"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "ayanlar-hoyuk-3168881e",
+      "kind": "observation",
+      "note": "Six small hillocks rise on the mound, as at Göbekli Tepe and Karahan Tepe, and its cultural fill is about 10 m high.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "Höyüğün üstünde, Göbekli Tepe ve Karahan Tepe’de olduğu gibi galeri şeklinde toplam altı küçük tepe vardır.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-3ee9ffab",
+      "kind": "interpretation",
+      "note": "Çelik thinks the site is probably a large cult centre like Göbekli Tepe and Karahan Tepe, though no T-shaped pillar has been found.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "Ayanlar Höyük yerleşimi, 140 dekarlık alanı ile olasılıkla Göbekli Tepe ve Karahan Tepe gibi büyük bir kült merkezidir.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-4058972f",
+      "kind": "observation",
+      "note": "It is the remains of a settlement occupied during the early to mid Pre-Pottery Neolithic B period.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ayanlar Höyük",
+      "quote": "It is the remains of a settlement occupied during the early to mid Pre-Pottery Neolithic B period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ayanlar Höyük",
+        "url": "https://en.wikipedia.org/wiki/Ayanlar_H%C3%B6y%C3%BCk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-4693f357",
+      "kind": "observation",
+      "note": "At Ayanlar Höyük, no standing stones (dikili taşlar) were encountered, but pedestals on which standing stones were set, or a worked stone surface thought to be a door or window of cult structures, was identified.",
+      "old": -1,
+      "part": "general",
+      "place": "Ayanlar Höyük",
+      "quote": "Sadece Ayanlar Höyükte dikili taşlara rastlanmamıştır ancak dikili taşların oturtulduğu kaideler veya kült yapılarına ait kapı veya pencere olduğu düşünülen işlenmiş bir taş yüzeyde tespit edilmiştir.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ayanlar Höyük",
+        "title": "Göbekli Tepe 80 dekar, Karahan Tepe 110 dekar ve Ayanlar Höyük ise 140 dekarlık bir alana sahiptir. Her üç yerleşimde “T” şeklinde dikili taşlara rastlanmaktadır2. 2017 yılında Tep",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "ayanlar-hoyuk-4b4a940d",
+      "kind": "observation",
+      "note": "Çelik gives the mound as 14 hectares, a size like Göbekli Tepe and Karahan Tepe, found in the 2013 surface surveys.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "covering an overall surface area of 14 hectares",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 44 · CC BY-SA 4.0",
+        "title": "A new Pre-Pottery Neolithic site in Southeastern Turkey: Ayanlar Höyük (Gre Hut)",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/44.22/7357"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "ayanlar-hoyuk-73214570",
+      "kind": "observation",
+      "note": "Ayanlar Höyük is stated to cover an area of 140 dekar.",
+      "old": -1,
+      "part": "general",
+      "place": "Ayanlar Höyük",
+      "quote": "Ayanlar Höyük ise 140 dekarlık bir alana sahiptir",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Ayanlar Höyük",
+        "title": "Göbekli Tepe 80 dekar, Karahan Tepe 110 dekar ve Ayanlar Höyük ise 140 dekarlık bir alana sahiptir. Her üç yerleşimde “T” şeklinde dikili taşlara rastlanmaktadır2. 2017 yılında Tep",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-78ffb4e1",
+      "kind": "observation",
+      "note": "A stone fragment in the cemetery is read as a porthole or window piece, a type known from cult buildings at Göbekli and Karahan Tepe.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "Another interesting find discovered in the graveyard on Ayanlar Höyük is a stone fragment considered to be an entrance gate or window to cult areas, maybe a porthole",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 44 · CC BY-SA 4.0",
+        "title": "A new Pre-Pottery Neolithic site in Southeastern Turkey: Ayanlar Höyük (Gre Hut)",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/44.22/7357"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-912d0c75",
+      "kind": "phase",
+      "note": "Çelik dates the site from early to middle Pre-Pottery Neolithic B on the finds, and Wikipedia captions the decorated vessels as 8800 to 7000 BCE.",
+      "old": 10800,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "Stone vessels decorated with animal motif, Ayanlar Höyük (8800-7000 BCE)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Ayanlar Höyük",
+        "url": "https://en.wikipedia.org/wiki/Ayanlar_H%C3%B6y%C3%BCk"
+      },
+      "young": 9000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-d363f859",
+      "kind": "observation",
+      "note": "A hollowed pedestal base of the kind used in cult buildings lay in the village cemetery on one of the hillocks.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "Höyükte yer alan tepelerden birinde bulunan köy mezarlığında, kült yapıları için yapıldığını bildiğimiz ortası oyuk bir kaide parçası da tespit edilmiştir",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-ddba7ee6",
+      "kind": "interpretation",
+      "note": "The project coordinator expects the dig may reveal ritual spaces similar to those at Göbeklitepe and Karahantepe, an expectation and not a finding.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "Ayanlar Höyük may reveal similar ritual spaces.",
+      "source": {
+        "class": "curated",
+        "credit": "Anatolian Archaeology",
+        "title": "Japanese Princess Akiko Launches Excavations at Ayanlar Höyük",
+        "url": "https://www.anatolianarchaeology.net/japanese-princess-akiko-launches-excavations-at-ayanlar-hoyuk-turkiye-japan-partnership-expands-the-tas-tepeler-project"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-eb99107b",
+      "kind": "observation",
+      "note": "The museum pieces were first attributed to İnlice village, but a survey there found no settlement and learned a villager had carried the finds from the mound, so their provenance rests on interviews.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "However, the surface survey carried out at this village revealed no signs of settlement. It was later ascertained that such finds had been transported to İnlice village from Ayanlar Höyük by a villager.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 44 · CC BY-SA 4.0",
+        "title": "A new Pre-Pottery Neolithic site in Southeastern Turkey: Ayanlar Höyük (Gre Hut)",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/44.22/7357"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-f1503873",
+      "kind": "observation",
+      "note": "An almost intact decorated stone vessel is held at Şanlıurfa Museum, where Göbekli Tepe has yielded only four or five fragments.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "although only four or five decorated stone vessel fragments have been recovered from the excavations at Göbekli Tepe, an almost intact stone vessel was recovered from Ayanlar Höyük",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Documenta Praehistorica 44 · CC BY-SA 4.0",
+        "title": "A new Pre-Pottery Neolithic site in Southeastern Turkey: Ayanlar Höyük (Gre Hut)",
+        "url": "https://journals.uni-lj.si/DocumentaPraehistorica/article/download/44.22/7357"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ayanlar-hoyuk-f4b0f758",
+      "kind": "observation",
+      "note": "Excavation opened in September 2025 under the Taş Tepeler project with Japanese participation, so the mound is no longer unexcavated.",
+      "old": -1,
+      "part": "",
+      "place": "Ayanlar Höyük",
+      "quote": "excavations have officially begun at Ayanlar Höyük",
+      "source": {
+        "class": "curated",
+        "credit": "Anatolian Archaeology",
+        "title": "Japanese Princess Akiko Launches Excavations at Ayanlar Höyük",
+        "url": "https://www.anatolianarchaeology.net/japanese-princess-akiko-launches-excavations-at-ayanlar-hoyuk-turkiye-japan-partnership-expands-the-tas-tepeler-project"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "2017 Bahattin Celik",
+      "credit": "2017 Bahattin Celik · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ayanlar Höyük · Ayanlar Höyük and other Neolithic centers located in the region.",
+      "license": "CC BY-SA 4.0",
+      "place": "Ayanlar Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Ayanlar_H%C3%B6y%C3%BCk_and_other_Neolithic_centres_located_in_the_re-gion.jpg/500px-Ayanlar_H%C3%B6y%C3%BCk_and_other_Neolithic_centres_located_in_the_re-gion.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ayanlar_H%C3%B6y%C3%BCk_and_other_Neolithic_centres_located_in_the_re-gion.jpg"
+    },
+    {
+      "author": "2017 Bahattin Celik",
+      "credit": "2017 Bahattin Celik · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ayanlar Höyük · View of Ayanlar Höyük from the North",
+      "license": "CC BY-SA 4.0",
+      "place": "Ayanlar Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/View_of_Ayanlar_H%C3%B6y%C3%BCk_from_the_North.jpg/500px-View_of_Ayanlar_H%C3%B6y%C3%BCk_from_the_North.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Ayanlar_H%C3%B6y%C3%BCk_from_the_North.jpg"
+    },
+    {
+      "author": "2017 Bahattin Celik",
+      "credit": "2017 Bahattin Celik · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ayanlar Höyük · Decorated stone vessel from Ayanlar Höyük",
+      "license": "CC BY-SA 4.0",
+      "place": "Ayanlar Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Decorated_stone_vessel_from_Ayanlar_H%C3%B6y%C3%BCk.jpg/500px-Decorated_stone_vessel_from_Ayanlar_H%C3%B6y%C3%BCk.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Decorated_stone_vessel_from_Ayanlar_H%C3%B6y%C3%BCk.jpg"
+    },
+    {
+      "author": "2017 Bahattin Celik",
+      "credit": "2017 Bahattin Celik · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ayanlar Höyük · Top and bottom grindstones from Ayanlar Höyük",
+      "license": "CC BY-SA 4.0",
+      "place": "Ayanlar Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Top_and_bottom_grindstones_from_Ayanlar_H%C3%B6y%C3%BCk.jpg/500px-Top_and_bottom_grindstones_from_Ayanlar_H%C3%B6y%C3%BCk.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Top_and_bottom_grindstones_from_Ayanlar_H%C3%B6y%C3%BCk.jpg"
+    },
+    {
+      "author": "2017 Bahattin Celik",
+      "credit": "2017 Bahattin Celik · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ayanlar Höyük · Fragment of sculpturedepicting the head of a leopard from Ayanlar Höyük",
+      "license": "CC BY-SA 4.0",
+      "place": "Ayanlar Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Fragment_of_sculpturedepicting_the_head_of_a_leopard_from_Ayanlar_H%C3%B6y%C3%BCk.jpg/500px-Fragment_of_sculpturedepicting_the_head_of_a_leopard_from_Ayanlar_H%C3%B6y%C3%BCk.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Fragment_of_sculpturedepicting_the_head_of_a_leopard_from_Ayanlar_H%C3%B6y%C3%BCk.jpg"
+    }
+  ],
+  "site": "Ayanlar Höyük"
+}

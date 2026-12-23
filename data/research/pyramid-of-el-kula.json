@@ -1,0 +1,148 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-el-kula-029f8461",
+      "kind": "observation",
+      "note": "The core building has a side length of approximately 10.20 meters.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of el-Kula",
+      "quote": "It consists of a core building with a side length of approximately 10.20 meters",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of el-Kula",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_el-Kula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-el-kula-34e1e0b0",
+      "kind": "observation",
+      "note": "The cut can already be seen in a photo that was taken in 1882, according to Maspero's information.",
+      "old": -1,
+      "part": "cut on northwest side",
+      "place": "Pyramid of el-Kula",
+      "quote": "However, the cut can already be seen in a photo that was taken in 1882, according to Maspero's information.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of el-Kula",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_el-Kula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-el-kula-4fda18d9",
+      "kind": "observation",
+      "note": "The cut at the site has been attributed to Gaston Maspero, who excavated in el-Kula around 1900, as well as to Edouard Naville, who worked there in 1884.",
+      "old": -1,
+      "part": "cut on northwest side",
+      "place": "Pyramid of el-Kula",
+      "quote": "It is unclear who made this cut, it has been attributed to Gaston Maspero, who excavated in el-Kula around 1900, as well as to Edouard Naville, who worked there in 1884.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of el-Kula",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_el-Kula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-el-kula-81eace72",
+      "kind": "observation",
+      "note": "It was first described in 1837 by John Shae Perring and Richard William Howard Vyse, who called it el-Koofa.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of el-Kula",
+      "quote": "It was first described in 1837 by John Shae Perring and Richard William Howard Vyse , who called it el-Koofa.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of el-Kula",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_el-Kula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-el-kula-cd635287",
+      "kind": "observation",
+      "note": "A cut about eight meters deep was made on the northwest side in an attempt to access a suspected burial chamber that was not present.",
+      "old": -1,
+      "part": "cut on northwest side",
+      "place": "Pyramid of el-Kula",
+      "quote": "On the northwest side there is a cut about eight meters deep, which was made at the end of the 19th century in an attempt to access a suspected burial chamber that was not present.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of el-Kula",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_el-Kula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-el-kula-dceb9caa",
+      "kind": "observation",
+      "note": "A thorough excavation and examination of the structure was carried out in 1949 under the direction of the Belgian Egyptologist Jean Capart.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of el-Kula",
+      "quote": "A thorough excavation and examination of the structure was carried out in 1949 under the direction of the Belgian Egyptologist Jean Capart .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of el-Kula",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_el-Kula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers",
+        "pyramid"
+      ],
+      "id": "pyramid-of-el-kula-e1250eec",
+      "kind": "observation",
+      "note": "Two shells of 4.5 ells thickness each are arranged around the core building.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of el-Kula",
+      "quote": "around which two shells of 4.5 ells thickness each are arranged",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of el-Kula",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_el-Kula"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "John Shae Perring (1813-1869)",
+      "credit": "John Shae Perring (1813-1869) · Public domain",
+      "kind": "Images",
+      "label": "Pyramid of el-Kula · Perring Vyse Pyramid of el-Kula",
+      "license": "Public domain",
+      "place": "Pyramid of el-Kula",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Perring_Vyse_Pyramid_of_el-Kula.jpg/500px-Perring_Vyse_Pyramid_of_el-Kula.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Perring_Vyse_Pyramid_of_el-Kula.jpg"
+    }
+  ],
+  "site": "Pyramid of el-Kula"
+}

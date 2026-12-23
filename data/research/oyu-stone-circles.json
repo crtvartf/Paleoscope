@@ -20,6 +20,27 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "circle",
+        "sky"
+      ],
+      "id": "oyu-stone-circles-1d152c37",
+      "kind": "observation",
+      "note": "The centre stones of the circles line up with sundial-like stonework, and a line between the two circle centres points to the summer solstice sunset.",
+      "old": -1,
+      "part": "",
+      "place": "Nonakadō Stone Circle",
+      "quote": "A straight line drawn between the centers of the stone circles points toward the sunset on the summer solstice.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Oyu Stone Circles (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/oyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "oyu-stone-circles-2e212c88",
       "kind": "observation",
@@ -58,6 +79,69 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "oyu-stone-circles-4590b8cb",
+      "kind": "observation",
+      "note": "A clay tablet from the site shows the human body with puncture marks and numerals from one to six.",
+      "old": -1,
+      "part": "",
+      "place": "Nonakadō Stone Circle",
+      "quote": "This clay tablet shows a simple representation of the human body using puncture marks and numbers from one to six.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Oyu Stone Circles (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/oyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "hole",
+        "remains"
+      ],
+      "id": "oyu-stone-circles-557416e3",
+      "kind": "observation",
+      "note": "Each circle is made of river stones of different sizes in various arrangements, and is ringed concentrically by pillar-supported buildings, storage pits and pit graves.",
+      "old": -1,
+      "part": "",
+      "place": "Manza Stone Circle",
+      "quote": "Each stone circle is surrounded by the remains of pillar-supported buildings, storage pits, pit graves, and other features, all arranged concentrically.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Oyu Stone Circles (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/oyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "sky"
+      ],
+      "id": "oyu-stone-circles-5b927a4f",
+      "kind": "observation",
+      "note": "The sundial-like stonework is shown at the Nonakadō circle.",
+      "old": -1,
+      "part": "",
+      "place": "Nonakadō Stone Circle",
+      "quote": "Sundial-like stonework (Nonakado Stone Circle)",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Oyu Stone Circles (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/oyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "oyu-stone-circles-5c4d665a",
       "kind": "observation",
@@ -89,6 +173,27 @@
         "credit": "Tavily lead · Ōyu Stone Circles",
         "title": "Oyu Stone Circles",
         "url": "https://www.mlit.go.jp/tagengo-db/common/001564043.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "ceramic"
+      ],
+      "id": "oyu-stone-circles-82e43d3f",
+      "kind": "observation",
+      "note": "Ritual objects found around the circles include clay figurines and tablets, animal- and bell-shaped clay objects, stone rods and stone swords.",
+      "old": -1,
+      "part": "",
+      "place": "Manza Stone Circle",
+      "quote": "Large numbers of ritual tools have also been unearthed around the stone circles, including clay figurines, clay tablets, animal- and bell-shaped clay objects, stone rods, and stone swords.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Oyu Stone Circles (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/oyu"
       },
       "young": -1
     },
@@ -145,6 +250,27 @@
         "credit": "Tavily lead · Ōyu Stone Circles",
         "title": "Ōyu Stone Circles - Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Ōyu_Stone_Circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "sky"
+      ],
+      "id": "oyu-stone-circles-bb37304a",
+      "kind": "interpretation",
+      "note": "The heritage office reads the central-stone alignment with sundial-like stonework as showing that builders considered the movements of the sun.",
+      "old": -1,
+      "part": "",
+      "place": "Nonakadō Stone Circle",
+      "quote": "suggests that people built the stone circles in consideration of the sun’s movements.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Oyu Stone Circles (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/oyu"
       },
       "young": -1
     },
@@ -209,6 +335,46 @@
       "glyphs": [
         "circle"
       ],
+      "id": "oyu-stone-circles-e4c2b686",
+      "kind": "interpretation",
+      "note": "Ōyu is presented as a ritual site centred on stone circles, attesting to rituals and livelihood in an inland area.",
+      "old": -1,
+      "part": "",
+      "place": "Manza Stone Circle",
+      "quote": "is a ritual archaeological site that centers on stone circles.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Oyu Stone Circles (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/oyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "oyu-stone-circles-e7e2d782",
+      "kind": "phase",
+      "note": "Official stage date for the Ōyu circles is Stage IIIa, about 2,000 to 1,500 BCE, the same as the Special Historic Site range.",
+      "old": 4000,
+      "part": "",
+      "place": "Manza Stone Circle",
+      "quote": "Stage IIIa (ca. 2,000 BCE – 1,500 BCE) ( Special Historic Site: ca. 2,000 BCE – 1,500 BCE )",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Oyu Stone Circles (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/oyu"
+      },
+      "young": 3500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
       "id": "oyu-stone-circles-ebec9f5f",
       "kind": "observation",
       "note": "The Manza Stone Circle, the larger of the two circles, is 52 m in diameter.",
@@ -235,6 +401,126 @@
       "place": "Ōyu Stone Circles",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Oyu-kanjyouretuseki.JPG/500px-Oyu-kanjyouretuseki.JPG",
       "url": "https://commons.wikimedia.org/wiki/File:Oyu-kanjyouretuseki.JPG"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Manza Stone Circle · stone circle (Commons: Manza_Towadaōyu,_Kazuno-shi,_Akita-ken_0)",
+      "license": "CC BY-SA 3.0",
+      "place": "Manza Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio.jpg/500px-Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Manza Stone Circle · stone circle (Commons: Manza_Towadaōyu,_Kazuno-shi,_Akita-ken_0)",
+      "license": "CC BY-SA 3.0",
+      "place": "Manza Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%281%29.jpg/500px-Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%281%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%281%29.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Manza Stone Circle · stone circle (Commons: Manza_Towadaōyu,_Kazuno-shi,_Akita-ken_0)",
+      "license": "CC BY-SA 3.0",
+      "place": "Manza Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%282%29.jpg/500px-Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%282%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%282%29.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Manza Stone Circle · stone circle (Commons: Manza_Towadaōyu,_Kazuno-shi,_Akita-ken_0)",
+      "license": "CC BY-SA 3.0",
+      "place": "Manza Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%283%29.jpg/500px-Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%283%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%283%29.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Manza Stone Circle · stone circle (Commons: Manza_Towadaōyu,_Kazuno-shi,_Akita-ken_0)",
+      "license": "CC BY-SA 3.0",
+      "place": "Manza Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%284%29.jpg/500px-Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%284%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%284%29.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Manza Stone Circle · stone circle (Commons: Manza_Towadaōyu,_Kazuno-shi,_Akita-ken_0)",
+      "license": "CC BY-SA 3.0",
+      "place": "Manza Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%285%29.jpg/500px-Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%285%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Manza_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%285%29.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Nonakadō Stone Circle · stone circle (Commons: Nonakadō_Towadaōyu,_Kazuno-shi,_Akita-ke)",
+      "license": "CC BY-SA 3.0",
+      "place": "Nonakadō Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio.jpg/500px-Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Nonakadō Stone Circle · stone circle (Commons: Nonakadō_Towadaōyu,_Kazuno-shi,_Akita-ke)",
+      "license": "CC BY-SA 3.0",
+      "place": "Nonakadō Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%281%29.jpg/500px-Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%281%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%281%29.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Nonakadō Stone Circle · stone circle (Commons: Nonakadō_Towadaōyu,_Kazuno-shi,_Akita-ke)",
+      "license": "CC BY-SA 3.0",
+      "place": "Nonakadō Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%282%29.jpg/500px-Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%282%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%282%29.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Nonakadō Stone Circle · stone circle (Commons: Nonakadō_Towadaōyu,_Kazuno-shi,_Akita-ke)",
+      "license": "CC BY-SA 3.0",
+      "place": "Nonakadō Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%283%29.jpg/500px-Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%283%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%283%29.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Nonakadō Stone Circle · stone circle (Commons: Nonakadō_Towadaōyu,_Kazuno-shi,_Akita-ke)",
+      "license": "CC BY-SA 3.0",
+      "place": "Nonakadō Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%284%29.jpg/500px-Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%284%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%284%29.jpg"
+    },
+    {
+      "author": "kiwa dokokano",
+      "credit": "kiwa dokokano · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Nonakadō Stone Circle · stone circle (Commons: Nonakadō_Towadaōyu,_Kazuno-shi,_Akita-ke)",
+      "license": "CC BY-SA 3.0",
+      "place": "Nonakadō Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%285%29.jpg/500px-Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%285%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nonakad%C5%8D_Towada%C5%8Dyu%2C_Kazuno-shi%2C_Akita-ken_018-5421%2C_Japan_-_panoramio_%285%29.jpg"
     }
   ],
   "site": "Ōyu Stone Circles"

@@ -1,0 +1,231 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "sogut-tarlas-157a982a",
+      "kind": "observation",
+      "note": "Flint includes Neolithic points and blades together with Palaeolithic tools and cores.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "there are various tools and cores of the Paleolithic period.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Söğüt Tarlası - Biris Mezarlığı",
+        "url": "https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sogut-tarlas-1dcee05c",
+      "kind": "interpretation",
+      "note": "The project calls the site very promising for studying both early farming communities and earlier hunter-gatherers.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "Söğüt Tarlası is a very promising place to understand both the early farming communities and earlier hunter-gatherer groups of the region.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Söğüt Tarlası - Biris Mezarlığı",
+        "url": "https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "sogut-tarlas-251275d2",
+      "kind": "observation",
+      "note": "Four identified layers are silty alluvial deposits alternating with pebble levels, and the richest deposit may lie deeper.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "The 4 identified layers are formed by silty alluvial deposits, alternating with pebble levels",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Söğüt Tarlası - Biris Mezarlığı",
+        "url": "https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "sogut-tarlas-2ba163d6",
+      "kind": "observation",
+      "note": "Finds include polished stone pestles with modelled heads, greenstone axes, grooved smoothers and limestone cups.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "two fragments of polished stone pestles with modeled heads, greenstone axes, grooved stone smoothers (fig. 3) and limestone cups",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Söğüt Tarlası - Biris Mezarlığı",
+        "url": "https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "sogut-tarlas-30788837",
+      "kind": "observation",
+      "note": "The site lies about 32 km north-west of Şanlıurfa, just south of Bozova, as a broad area of low mounds and valleys.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "is a site located about 32 km northwest of Şanlıurfa, just south of the city center of Bozova and consists of a large area formed by low mounds and valleys.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Söğüt Tarlası - Biris Mezarlığı",
+        "url": "https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sogut-tarlas-34f1622c",
+      "kind": "phase",
+      "note": "University course notes date the 1964 flint industry to the end of the Upper or start of the Epi-Palaeolithic, roughly 10,000 to 8,000 BCE, which differs from the project page's Pre-Pottery Neolithic B horizon.",
+      "old": 12000,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "Şimdilik Üst Paleolitik Çağın sonuna, Epi-paleolitik Çağ’ın başına yaklaşık olarak M.Ö. 10.000-8.000 yılları arasına tarihlenmektedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Ankara University OpenCourseWare",
+        "title": "Biris Mezarlığı and Söğüt Tarlası (course notes)",
+        "url": "https://acikders.ankara.edu.tr/mod/resource/view.php?id=124027"
+      },
+      "young": 10000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sogut-tarlas-5783af09",
+      "kind": "observation",
+      "note": "The excavators see the 1960s Uruk evidence as a clue to links with southern Mesopotamia in the fourth millennium BCE.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "represent for this area a significant indication for the relationships, still to be explaned, with southern Mesopotamia during the fourth millennium BCE",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Söğüt Tarlası - Biris Mezarlığı",
+        "url": "https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sogut-tarlas-78098d2b",
+      "kind": "observation",
+      "note": "The same notes treat Biris Mezarlığı as a separate hill whose 1964 trenches were wholly disturbed by modern grave pits, so no settlement remains were found there.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "Modern mezarlığın gömüt çukurları burayı tamamen karıştırmıştır.",
+      "source": {
+        "class": "curated",
+        "credit": "Ankara University OpenCourseWare",
+        "title": "Biris Mezarlığı and Söğüt Tarlası (course notes)",
+        "url": "https://acikders.ankara.edu.tr/mod/resource/view.php?id=124027"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "sogut-tarlas-7d40d22e",
+      "kind": "observation",
+      "note": "A Turkish-American survey recorded it in 1963, and in 1964 Bruce Howe dug a mound and saw Pre-Pottery Neolithic B and Uruk horizons.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "On one of the mounds an excavation was carried out in 1964 led by dr. Bruce Howe, who highlighted two distinct cultural horizons: one of the Pre-Pottery Neolithic B and the other of the Uruk period.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Söğüt Tarlası - Biris Mezarlığı",
+        "url": "https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sogut-tarlas-a46ac548",
+      "kind": "observation",
+      "note": "Grinding stones and jamb stones match those from the Yeni Mahalle excavations in central Urfa.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "objects identical to those found in the excavations of “Yeni Mahalle Mevkii”, right in the center of Urfa.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Söğüt Tarlası - Biris Mezarlığı",
+        "url": "https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sogut-tarlas-ba511ddc",
+      "kind": "observation",
+      "note": "New Taş Tepeler work since 2022 surveyed 1200 m2 beside the 1960s dig and opened two small excavation areas.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "An intensive survey was carried out on an area of 1200 m2 adjacent to the excavations of the sixties",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Söğüt Tarlası - Biris Mezarlığı",
+        "url": "https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sogut-tarlas-e5412257",
+      "kind": "interpretation",
+      "note": "Course notes citing Hauptmann read the site as a settlement bridging Epi-Palaeolithic and Pre-Pottery Neolithic.",
+      "old": -1,
+      "part": "",
+      "place": "Söğüt Tarlası",
+      "quote": "Hauptmann’a göre burası Epi-paleolitik’ten çanak-çömleksiz Neolitik’e geçişi niteleyen bir yerleşimi temsil etmektedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Ankara University OpenCourseWare",
+        "title": "Anadolu Epi-paleolitik Yerleşimleri (course notes)",
+        "url": "https://acikders.ankara.edu.tr/mod/resource/view.php?id=18584"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Söğüt Tarlası"
+}

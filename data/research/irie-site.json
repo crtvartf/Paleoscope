@@ -1,0 +1,208 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "irie-site-07638ccb",
+      "kind": "interpretation",
+      "note": "The Irie and Takasago pages share one pamphlet and one Historic Site range, treating them as a pair within the World Heritage property; they lie about ten minutes apart on foot.",
+      "old": -1,
+      "part": "",
+      "place": "Irie Site",
+      "quote": "World Heritage Jomon Prehistoric Sites in Northern Japan, Irie Site / Takasago Burial Site [pamphlet in English and Japanese, November 2021]",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Irie Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/irie"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "irie-site-0c937035",
+      "kind": "observation",
+      "note": "Boar tusk ornaments made from wild boar canines are described as modelled after human teeth.",
+      "old": -1,
+      "part": "",
+      "place": "Irie Site",
+      "quote": "Boar tusk ornament: Made with canines from a wild boar, this ornament was modeled after human teeth.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Irie Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/irie"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "irie-site-14ac875e",
+      "kind": "phase",
+      "note": "Official stage date for Irie is Stage IIIa, about 1,800 BCE, while the Historic Site designation spans Irie and Takasago together at about 3,500 to 800 BCE.",
+      "old": 3800,
+      "part": "",
+      "place": "Irie Site",
+      "quote": "Stage IIIa (ca. 1,800 BCE) ( Historic Site [Irie Site and Takasago Burial Site]: ca. 3,500 BCE – 800 BCE )",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Irie Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/irie"
+      },
+      "young": 3800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "tool"
+      ],
+      "id": "irie-site-3f3acdc6",
+      "kind": "observation",
+      "note": "The mounds yielded shells, fish bones, mammal bones and bone and antler tools such as fishhooks and harpoons.",
+      "old": -1,
+      "part": "",
+      "place": "Irie Site",
+      "quote": "The mounds have yielded shells (from short-necked clams, bay mussels, etc.), fish bones (from herring, marbled rockfish, Japanese sea bass, tuna, etc.), mammal bones (from Hokkaido sika deer, dolphins, etc.), and bone and antler objects (fishhooks, harpoons, etc.).",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Irie Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/irie"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "irie-site-4109d65a",
+      "kind": "observation",
+      "note": "A pit grave held the bones of an adult with muscular atrophy, whom the site says was cared for over at least ten years.",
+      "old": -1,
+      "part": "",
+      "place": "Irie Site",
+      "quote": "Pit grave: The bones of an adult affected by muscular atrophy have been found. This person was under care for at least 10 years.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Irie Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/irie"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "midden",
+        "remains"
+      ],
+      "id": "irie-site-716a49cb",
+      "kind": "observation",
+      "note": "The Irie terrace, about 20 m above Uchiura Bay, has a residential area, a burial area, and shell mounds at the terrace edge and on its slopes.",
+      "old": -1,
+      "part": "",
+      "place": "Irie Site",
+      "quote": "The settlement consists of a residential area and a burial area, with shell mounds at the periphery of the terrace and on the slopes of the terrace.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Irie Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/irie"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "irie-site-ce722125",
+      "kind": "interpretation",
+      "note": "From the finds the heritage office infers that fishing and hunting were actively practised.",
+      "old": -1,
+      "part": "",
+      "place": "Irie Site",
+      "quote": "These archaeological finds indicate that fishing and hunting were actively practiced.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Irie Site (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/irie"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Irie Site · Irie shell mound (Commons: 入江貝塚_01)",
+      "license": "CC BY-SA 4.0",
+      "place": "Irie Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_01.jpg/500px-%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_01.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Irie Site · Irie shell mound (Commons: 入江貝塚_02)",
+      "license": "CC BY-SA 4.0",
+      "place": "Irie Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_02.jpg/500px-%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_02.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Irie Site · Irie shell mound (Commons: 入江貝塚_03)",
+      "license": "CC BY-SA 4.0",
+      "place": "Irie Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_03.jpg/500px-%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_03.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Irie Site · Irie shell mound (Commons: 入江貝塚_04)",
+      "license": "CC BY-SA 4.0",
+      "place": "Irie Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_04.jpg/500px-%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_04.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Irie Site · Irie shell mound (Commons: 入江貝塚_05)",
+      "license": "CC BY-SA 4.0",
+      "place": "Irie Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_05.jpg/500px-%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_05.jpg"
+    },
+    {
+      "author": "Indiana jo",
+      "credit": "Indiana jo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Irie Site · Irie shell mound (Commons: 入江貝塚_06)",
+      "license": "CC BY-SA 4.0",
+      "place": "Irie Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_06.jpg/500px-%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_06.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%85%A5%E6%B1%9F%E8%B2%9D%E5%A1%9A_06.jpg"
+    }
+  ],
+  "site": "Irie Site"
+}

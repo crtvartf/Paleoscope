@@ -32,7 +32,7 @@ python3 -m paleoscope.explore "Göbekli Tepe"                 # dry run
 python3 -m paleoscope.explore "Göbekli Tepe" --send          # research, write local/research/gobekli-tepe.json
 python3 -m paleoscope.explore "Göbekli Tepe" --send --dataset   # write data/research/gobekli-tepe.json instead
 python3 -m paleoscope.explore "Göbekli Tepe" --send --no-vision # skip the photograph checks
-python3 -m paleoscope.explore "Red Pyramid" --topic "red colour" --send   # one question, from every side
+python3 -m paleoscope.explore "Dahshur" --topic "Red Pyramid colour" --send   # one question, from every side
 python3 -m paleoscope.explore --pictures                    # free: add every site's reusable Commons photos
 ```
 
