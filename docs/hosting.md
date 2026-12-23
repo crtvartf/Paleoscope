@@ -1,0 +1,38 @@
+# Hosting
+
+[Back to Paleoscope](../README.md)
+
+Anyone can host the Paleoscope website. It is a folder of static files with no server code, database or keys.
+
+## Build
+
+From a checkout, run
+
+```sh
+python3 -m paleoscope.publish OUT
+```
+
+`OUT` must not exist yet. Without an argument the build goes to `local/public/`. The build:
+
+- copies the public data files and checks each against its hash in `public-seeds.json`. It stops with `Unreviewed public seed: NAME` if a file changed since its hash was recorded. See [public-seeds.json](data.md#public-seedsjson).
+- runs the catalogue in a clean temporary copy and writes `atlas.json` with every site, the research dataset, the events and the map areas, plus `sources/` and `doggerland.json`.
+- copies the JavaScript, CSS, fonts and map layers, and marks `index.html` as the public edition.
+- writes `_headers` with the security headers and a Content Security Policy, and a `404.html`.
+
+The build reads only files in the repository. It never reads your SQLite databases, `.env` or `local/`, so your private research and keys stay out of it.
+
+## Serve
+
+Upload the contents of `OUT` to any static host. Some hosts apply `_headers` automatically. On others, set the same headers in the host's configuration. To try the build on your machine:
+
+```sh
+python3 -m http.server 8000 --bind 127.0.0.1 --directory OUT
+```
+
+Then open [http://127.0.0.1:8000](http://127.0.0.1:8000).
+
+## What the website leaves out
+
+The local server's private endpoints, such as the research panel and the export of `local/research/`, accept requests only on loopback addresses and are not part of the static build. The website has no research panel. Visitors can still add personal sites, notes, boards and claims in their own browser, back them up, and use **Export my research** to download what they added there.
+
+The website loads satellite imagery from EOX, elevation tiles from AWS and photo previews from Wikimedia Commons, as the local server does. See [Security and privacy](../SECURITY.md#external-requests).

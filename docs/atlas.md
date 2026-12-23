@@ -2,6 +2,28 @@
 
 [Back to Paleoscope](../README.md)
 
+## Things to try
+
+**Follow a vanished coastline.** Move the timeline to 21,000 years ago and look between Britain and continental Europe. Scrub toward today to see the North Sea return. The map uses modern depths and a global sea-level curve. Local shorelines can differ substantially.
+
+**Explore Doggerland.** Choose **Countries & areas → Areas → Doggerland** to locate the North Sea survey. Select a channel or core to inspect the evidence. The [survey overlay](doggerland.md) spans several periods.
+
+**Open a site.** Choose Egypt, then Giza. Click the date to compare evidence, open a glyph to inspect its citations or use **Monuments → Show all 7 on map** to find individual pyramids, temples and the Osiris Shaft. **Finds** links to 3D scans. **Notebook** keeps personal notes and sources in your browser.
+
+![Egypt in satellite view with Giza selected and its photographs, evidence glyphs, date and site tabs open](screenshots/giza.png)
+
+**Compare site histories.** Open Yumuktepe and choose [Chronology](#comparing-ages). Search for another site to compare its dates. Open the [Claims board](#claims-board) to drag claims onto the canvas, attach sources, write notes and connect competing interpretations.
+
+**Search by observation.** Open **Features** and select several glyphs. Try **Notable chemicals** and **Human remains**. Switch from **Match any** to **Match all** to narrow the results, then open **Sources** to compare citations.
+
+![The feature picker with colored glyphs for objects, human activity and water, and two features selected](screenshots/glyphs.png)
+
+**Open a catastrophe.** Select an event icon below the timeline, such as the Storegga tsunami, to see its outline, affected sites, evidence and [claims](#exploring-an-event).
+
+**Study a video.** Open **Hawara → Sources & media → Videos → Study video**, or paste a YouTube link into **+ Add source**. See [Video study](research.md#video-study).
+
+**Add a personal site.** Choose **+ Add site**, pick a point or enter coordinates, and record an observation and HTTPS citation. [Personal sites](#personal-sites) stay in the current browser.
+
 ## Explore
 
 **Countries** selects the geographic area. Click a country on the map to focus it, Shift-click to toggle additional countries, or use the searchable checkbox list. Selected countries restrict the map, search results and Saved list. An empty selection includes the world. Zooming out preserves that selection. **Fit selection** frames the main landmasses, returning to the globe for widely separated choices. Right-click the map or use the globe × button beside zoom to clear all countries. Shift-click a selected country to remove just that one. Other filters stay in place.
@@ -27,9 +49,9 @@ Run `python3 checks/check_panels.py` against the preview for desktop and mobile 
 
 ## Claims board
 
-Open **Claims board** on a site. Search the list on the right by glyph, text or source. **Claims** shows or hides the list. On phones it starts closed. The list starts with individual monuments and recorded features. A single observation can document multiple features. At Giza, for example, the Osiris Shaft record includes human remains and ceramics. The list also includes dates, differing interpretations, personal proposals, approved research and timestamped video notes where available. Select a name to read the full text. Review source links before relying on an observation. A single research entry may summarize several claims from the same publication. The board keeps a snapshot of the wording when placed. Recheck the list and source for later changes.
+Open **Claims board** on a site. Search the list on the right by glyph, text or source. **Claims** shows or hides the list. On phones it starts closed. The list starts with individual monuments and recorded features. A single observation can document multiple features. At Giza, for example, the Osiris Shaft record includes human remains and ceramics. The list also includes dates, differing interpretations, personal proposals, research claims and timestamped video notes where available. Select a name to read the full text. Review source links before relying on an observation. A single research entry may summarize several claims from the same publication. The board keeps a snapshot of the wording when placed. Recheck the list and source for later changes.
 
-In the local edition, **Site claims** includes shortlisted research drafts alongside catalogue and personal entries. Choose **Research drafts** to isolate the shortlist or **Needs review** for flagged and unchecked drafts. Topic filters include both. Select **Sources** to inspect the quotation and attribution. Placing a draft on your board saves a private snapshot without approving it.
+Research claims from the open dataset appear in the list with their source. Each one is labelled **Curated source** or **Independent voice** after the kind of source it comes from. On your own server, claims from your private local layer in `local/research/` appear too, marked **My research**. Select **Sources** to inspect the quotation and attribution. Placing a claim on your board saves a private snapshot. It does not change the claim.
 
 - Drag a glyph from the list to place it. Dragging it again moves the same card. Pressing Enter on a focused claim places a card automatically and **Locate** recentres it. Each name sits above its glyph. Hover to read the full observation. Click or tap to keep the details open. Select the glyph again or click the background to close them.
 - **Sources** opens the references for one item. You can append HTTPS links before or after placing it. Your links stay in this browser and you can remove them without changing catalogue references.
@@ -63,7 +85,7 @@ Use **+** on a site or monument to propose a feature. Enter an observation and a
 
 Open a glyph to inspect its citations. **Retract** withdraws one personal citation. If it was the last source for a personal feature, the glyph disappears from the card and filters. Use **+** to restore a withdrawn citation or supply a source for an older draft. Catalogue citations are read-only. Use **Features → Sources** after selecting glyphs to compare evidence across the matching sites. The comparison includes individual monuments.
 
-Each row in `data/features.psv` links one observation and URL to one or more glyph keys for a site. Multiple rows can support a feature. For a monument, `data/places.psv` supplies the source, summary and glyph keys. New text in the finds field alone cannot create a glyph. Include specific supporting evidence when adding a site. The catalogue includes broad site references whose coverage still needs individual review. See [the review proposal](../HOSTING.md#community-review-proposal) for the future shared workflow.
+Each row in `data/features.psv` links one observation and URL to one or more glyph keys for a site. Multiple rows can support a feature. For a monument, `data/places.psv` supplies the source, summary and glyph keys. New text in the finds field alone cannot create a glyph. Include specific supporting evidence when adding a site. The catalogue includes broad site references whose coverage still needs individual review. To contribute evidence, see [CONTRIBUTING.md](../CONTRIBUTING.md).
 
 ## Places within sites
 
@@ -108,6 +130,8 @@ Selecting a regional event automatically centres the map on its source and shows
 
 **Evidence** shows numbered research locations. Select a row to zoom or follow its study link. Locations represent the named areas approximately. For the Younger Dryas and meltwater pulse 1A, only the evidence view is available. A measurement location cannot define the geographic limits of a climate change. Select the active view again to return to the overview.
 
+**Claims** lists the arguments about an event, grouped as **Supports**, **Disputes** and **Alternative**, each with its source. An event is a catastrophe that happened. Its causes, effects, dates and extent are what people argue about, so those are claims on the event. An event researched before anyone has drawn its map geometry opens with its summary and claims only.
+
 The age filter asks whether any qualifying phase could meet the minimum. The oldest end of a range determines inclusion. A dashed amber ring and an index label flag partial overlaps and hypotheses. A range may represent a period of activity, a reign or an estimated date. Read the attached evidence before interpreting it. BCE dates use a rounded 2000 CE reference and single estimates retain their approximate status.
 
 - A separately attributed proposal can keep an individual structure’s site visible beyond its reference age. The date on the card identifies disputed proposals and personal hypotheses. Open the date to compare them with the reference evidence.
@@ -126,3 +150,15 @@ mkdir -p web/media
 pdftoppm -f 17 -l 17 -singlefile -scale-to 1775 -x 231 -y 199 -W 632 -H 418 -jpeg report.pdf web/media/osiris-fig5
 pdftoppm -f 22 -l 22 -singlefile -scale-to 1775 -x 114 -y 213 -W 692 -H 456 -jpeg report.pdf web/media/osiris-fig7
 ```
+
+## Sharing and backups
+
+Open a catalogue site and use the share icon beside its bookmark to copy a view with the current camera, date, layers, filters, selected catalogue site and chronology comparisons. Anyone with the link can see the included map position. Sharing is unavailable for personal sites. Shared links exclude search text, notes, boards and files. A loopback link requires a running local server. To reopen a site that exists only in your local layer, the recipient also needs that record. The link carries its name and map position, without its research files.
+
+Open **Private workspace** in the top right and choose **Save backup** to download an encrypted `.paleo` file. Keep its passphrase separately. To move browsers, close other Paleoscope tabs, back up the destination first and choose **Restore backup**. Restoration replaces this browser's Paleoscope workspace, including saved stills. Only restore trusted files you created. Original videos, the server database, API keys and queued research remain separate. **Export my research** is different: it saves a plain, unencrypted JSON file of your sources and claims for contributing to the dataset. See [Export and merge](research.md#export-and-merge).
+
+Use **Report an issue** in the top right to save feedback locally. Only the text and creation time go into the browser’s `paleoscope.feedback` IndexedDB database. The dialog shows the latest 20 entries. No feedback is sent or included in workspace backups. Clearing site data removes these reports.
+
+## Screenshot credits
+
+The Giza screenshot shows clipped [EOxCloudless imagery](https://cloudless.eox.at/) by EOX IT Services GmbH with modified Copernicus Sentinel data from 2016 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The cropped gallery previews show [the pyramids by KennyOMG](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and public-domain photographs by [Auguste Léon](https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg) and [Maison Bonfils](https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg). The ice-age screenshot shows the map layers credited in [Glaciers and past coastlines](#glaciers-and-past-coastlines).
