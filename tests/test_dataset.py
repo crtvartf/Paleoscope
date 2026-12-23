@@ -226,6 +226,24 @@ class Attach(unittest.TestCase):
             dataset.attach(sites, dict(Baalbek=dict(site='Baalbek', claims=rows)))
         self.assertEqual([p['name'] for p in sites[0]['places']], ['North gate'])
 
+    def test_photos_reach_their_monument_when_a_site_has_no_claims(self):
+        site = dict(self.site(), places=[dict(name='Temple of Jupiter', media=[], evidence=[])])
+        photo = dict(url='https://commons.wikimedia.org/wiki/File:A.jpg', place='Temple of Jupiter',
+                     label='Temple of Jupiter · Columns', credit='A · CC BY 4.0')
+        dataset.attach([site], dict(Baalbek=dict(site='Baalbek', claims=[], images=[photo])))
+        self.assertEqual([m['url'] for m in site['places'][0]['media']], [photo['url']])
+
+    def test_research_keeps_no_place_named_after_a_renamed_site(self):
+        # Photos and claims bind to monuments by name: an old site name matches nothing after a rename.
+        renamed = {atlas.folded(r['old']) for r in json.loads((atlas.BASE / 'data/retired.json').read_text()).get('renamed', [])}
+        stale = []
+        for path in sorted(dataset.DATA.glob('*.json')):
+            doc = dataset.read(path)
+            for item in (doc.get('images') or []) + (doc.get('claims') or []):
+                names = [item.get('place', '')] + str(item.get('label', '')).split(' · ')[:1]
+                stale += [(path.name, n) for n in names if atlas.folded(n.strip()) in renamed]
+        self.assertEqual(sorted(set(stale)), [])
+
     def test_area_only_comes_from_the_record_not_the_name(self):
         record = dict(country='Nowhere', lat=1, lon=2, summary='A mound.')
         sites = []
