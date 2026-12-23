@@ -273,14 +273,12 @@ function render(){
   results.hidden=tab==='atlas'&&!nearby||!!selected
   if(results.hidden)return
   const rows=nearby?filtered.filter(s=>nearby.includes(s)):filtered
-  const outside=rows.filter(s=>s.match.outside).length
   // The Saved tab lists saved sites, then each saved monument under its site.
   const entries=rows.flatMap(s=>[...tab!=='saved'||saved.has(s.name)?[{s}]:[],...tab==='saved'?savedPlaces(s).map(p=>({s,p})):[]])
   const row=({s,p})=>p?
     `<button class="row">${p.tags?.length?glyph(p.tags[0]):''}<b class="dot"></b><span>${escapeText(p.name)}<em>${escapeText(s.name+' · '+s.country)}</em></span><time></time></button>`:
     `<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="dot"></b><span>${escapeText(s.name)}<em>${escapeText([s.country,kind(s)].filter(Boolean).join(' · '))}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`
   results.innerHTML=`<div class="top"><h2>${nearby?'Nearby sites':tab==='saved'?'Saved':'Search results'} · ${entries.length}</h2>${close}</div>
-  ${outside?'<small>'+outside+' outside the age filter or undated</small>':''}
   ${entries.map(row).join('')||
   '<p>'+(tab==='saved'&&!saved.size?'Open a site or monument and choose Save to keep it here.':'No matches. Check search, age and map layers.')+'</p>'}`
   $('#results .close').onclick=()=>switchTab(nearby?tab:'atlas')

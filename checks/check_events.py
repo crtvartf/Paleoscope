@@ -156,10 +156,10 @@ with sync_playwright() as pw:
     link=p.locator('#eventData .claim a').first
     assert 'Credit One ↗' in p.inner_text('#eventData')
     assert p.locator('#eventData .claim a[href="https://example.org/paper"]').count()==4
-    # Each claim shows its quote the way the site Claims board does, with the credit and claim id beneath.
+    # Each claim shows its quote the way the site Claims board does, with the credit beneath and no claim id.
     quotes=p.locator('#eventData .claim blockquote').evaluate_all('l=>l.map(x=>x.textContent)')
     assert quotes==['Exact source words 2.','Exact source words 4.','Exact source words 3.','Exact source words 1.'],quotes
-    assert 'Claim c2' in p.locator('#eventData .claim').first.inner_text()
+    assert 'Claim c2' not in p.locator('#eventData .claim').first.inner_text()
     p.click('#claimsView')
     assert p.is_visible('#eventSummary') and p.locator('#eventData h3').count()==0
     # An event without map geometry opens with its summary and Claims only.
