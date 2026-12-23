@@ -5,11 +5,11 @@ const range=p=>p.old==null?"Undated":p.young===p.old?'≈ '+num(p.old):num(p.you
 // Rows of dating evidence shown before a "Show more" button: the same for every site.
 export const SHOWN=8
 export const shown=(p,i)=>i<SHOWN||p.status==='personal'
-const labels={unknown:'First cutting',reference:'Reference',reuse:'Later use',hypothesis:'Disputed proposal',personal:'Your hypothesis'}
+const labels={unknown:'First cutting',reference:'Reference',reuse:'Later use',personal:'Your hypothesis'}
 
 export function phases(site){
   const list=site.phases.length?[...site.phases]:[{
-    subject:site.name,status:site.age==null?'unknown':site.debated?'hypothesis':'reference',young:site.age,old:site.age,
+    subject:site.name,status:site.age==null?'unknown':'reference',young:site.age,old:site.age,
     basis:'Catalogue estimate',evidence:site.age==null?'No date for the first cutting is recorded here. Inclusion as a lead implies no particular age.':'Only an approximate age is recorded here. No sourced interval has been entered.',source:site.source
   }]
   if(notes[site.name])list.push(notes[site.name])
@@ -37,7 +37,7 @@ export function match(site,cutoff,leads){
     if(!reference)return null
     return {outside:true,phase:reference,display:display(reference),label:reference.old==null?'Research lead':'Outside age filter'}
   }
-  const proposed=['hypothesis','personal'].includes(phase.status)
+  const proposed=phase.status==='personal'
   const reason=phase.young<cutoff?'Range overlaps':''
   return {phase, proposed, reason, display:display(phase), label:[proposed?labels[phase.status]:'',reason].filter(Boolean).join(' · ')}
 }
@@ -67,7 +67,7 @@ export function chronology(site,host,change){
     row.className='phase '+p.status
     row.hidden=!shown(p,i)
     rows.push(row)
-    row.open=p.status==='hypothesis'||p.status==='personal'
+    row.open=p.status==='personal'
     row.innerHTML=`<summary><small>${labels[p.status]} · ${range(p)}${p.old==null?'':' BP'}</small><strong></strong></summary><p></p>`
     row.querySelector('strong').textContent=p.subject
     row.querySelector('p').textContent=p.basis+' — '+p.evidence

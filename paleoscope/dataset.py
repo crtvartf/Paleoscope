@@ -390,7 +390,7 @@ def _site_row(name, doc):
         (doc['claims'][0]['source']['url'] if doc['claims'] else '')
     notes = [c['note'] for c in doc['claims'] if c['kind'] == 'observation']
     return dict(name=name, country=rec.get('country', ''), lat=lat, lon=lon, source=source,
-                age=None, debated=False, scope='lead', form='', finds='Research lead', note='',
+                age=None, scope='lead', form='', finds='Research lead', note='',
                 summary=rec.get('summary') or ' '.join(notes[:2]), evidence=[], phases=[],
                 researchOnly=True, areaOnly=rec.get('area') is True)
 
@@ -438,7 +438,7 @@ def attach(sites, docs):
             if c['kind'] == 'phase' and eras.to_bp('phase', c['young'], c['old'], '')[0] == 'phase':
                 if not s['phases'] and s['age'] is not None:
                     s['phases'].append(dict(subject=name, young=s['age'], old=s['age'], basis='Catalogue estimate',
-                        status='hypothesis' if s['debated'] else 'reference', source=s['source'], evidence=s['summary']))
+                        status='reference', source=s['source'], evidence=s['summary']))
                 s['phases'].append(dict(subject=' · '.join(filter(None, [c['place'], c['part']])),
                     young=c['young'], old=c['old'], status='reference', basis='Source claim',
                     evidence=c['note'], source=src['url'], claim=c['id']))

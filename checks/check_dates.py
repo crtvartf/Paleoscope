@@ -96,7 +96,7 @@ def check(page):
     assert not page.locator('#explore').count()
     page.fill('#query','sphinx')
     page.click('.row')
-    assert 'Disputed proposal' in page.text_content('#match')
+    assert 'Disputed proposal' not in page.text_content('#match')
     page.click('#match')
     assert page.locator('.phase').count()==14
     page.wait_for_timeout(800)

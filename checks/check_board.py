@@ -16,8 +16,7 @@ def check(p,width):
     board('Giza')
     assert p.locator('#claimList article').count()>5
     assert p.locator('#claimList article .claimGlyph svg').count()>=p.locator('#claimList article').count()
-    if p.locator('#claimList [title="Show more claims"]').count():
-        p.locator('#claimList [title="Show more claims"]').evaluate('e=>e.click()')
+    assert not p.locator('#claimList [title="Show more claims"]').count()
     listing=p.locator('#claimList').text_content()
     assert 'Site overview' not in listing and 'Counterpoint' not in listing
     for name in ['Great Pyramid of Khufu','Pyramid of Khafre','Pyramid of Menkaure','Human remains']:
@@ -120,10 +119,20 @@ def check(p,width):
     board('Baalbek')
     if width<=740:p.click('#toggleClaims')
     assert int(p.inner_text('#claimCount'))>=97,p.inner_text('#claimCount')
+    # Every claim is listed at once; the shelf scrolls.
+    assert p.locator('#claimList article').count()==int(p.inner_text('#claimCount'))
     assert not p.evaluate("()=>/unreviewed|needs review|research draft/i.test(document.body.innerText)")
     assert p.locator('#claimList article small',has_text='Curated source').count()
     p.fill('#claimSearch','Pregnant Woman')
     assert p.locator('#claimList article').count()>=1
+    p.keyboard.press('Escape')
+    board('Derinkuyu')
+    if width<=740:p.click('#toggleClaims')
+    p.fill('#claimSearch','proximal')
+    p.locator('#claimList article').first.locator('.sources').click()
+    # The note restates its quote, so the dialog shows the quote once.
+    assert p.locator('#claimEvidence blockquote').count()==1
+    assert p.locator('#sourceObservation').is_hidden()
     assert not errors,errors
     print(width,'board passed')
 

@@ -656,6 +656,13 @@ class Events(unittest.TestCase):
         self.assertTrue(storegga['map']['zone'])
         self.assertEqual(len(storegga['evidence']), 4)
 
+    def test_regional_events_with_an_origin_open_on_their_outline(self):
+        # The map shows the origin glyph and moves to the event only in the outline view (web/impacts.js).
+        events = dataset.read(Path(__file__).resolve().parents[1] / 'data/events.json')['events']
+        for e in events:
+            if e['scope'] == 'regional' and e.get('map', {}).get('origin'):
+                self.assertTrue(e['map'].get('zone'), e['id'])
+
     def test_validate_event_rejects(self):
         self.assertIsNone(dataset.validate_event(event()))
         self.assertIsNone(dataset.validate_event(event(claims=[event_claim()])))

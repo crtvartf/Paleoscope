@@ -1,7 +1,7 @@
 import {published} from './catalogue.js'
 import {thumbnail as savedThumb,original,putStill,removeStill,localFrame,jpeg} from './stills.js'
 import {youtube,stamp,at,interval,momentText,moments,saveMoment} from './moments.js'
-import {names,glyph} from './glyphs.js'
+import {names,glyph,glyphOption} from './glyphs.js'
 
 const el=id=>document.getElementById(id)
 const dialog=el('study')
@@ -771,8 +771,8 @@ export async function openStudy(site,item,sites,changed){
   }
   el('shotSite').replaceChildren(...sites.map(s=>new Option(s.name,s.name)))
   if(!sites.some(s=>s.name===site))el('shotSite').add(new Option(site,site))
-  el('shotGlyph').replaceChildren(new Option('Video observation',''))
-  for(const key of Object.keys(names).sort((a,b)=>names[a].localeCompare(names[b])))el('shotGlyph').add(new Option(names[key],key))
+  el('shotGlyph').replaceChildren(...el('shotGlyph').querySelectorAll('button'),new Option('Video observation',''))
+  for(const key of Object.keys(names).sort((a,b)=>names[a].localeCompare(names[b])))el('shotGlyph').add(glyphOption(key))
   el('fetchCaptions').disabled=false
   el('videoTitle').textContent=title()
   el('vtSite').textContent=site+' · Video study'

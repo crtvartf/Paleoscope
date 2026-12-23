@@ -355,17 +355,11 @@ def blocked_domains(path=None):
 
 
 def _normalize_tavily_results(site, results):
-    """Turn Tavily hits into bounded, site-anchored, quality-gated leads."""
+    """Turn Tavily hits into bounded, site-anchored leads. Hosts are dropped only when they cannot be quoted
+    verifiably (data/blocked-domains.txt), never for the conclusions they argue."""
     from urllib.parse import urlsplit
 
-    low_quality = blocked_domains()
-    sensational = re.compile(
-        r"(?:\banunnaki\b|\bsitchin\b|\bnephilim\b|\breptilian|\bparanormal\b|"
-        r"\bconspiracy\b|\barea\s*51\b|\bancient\s+aliens?\b|\baliens?\s+(?:built|made|carved)\b|"
-        r"\bgiants?\s+(?:built|made|carved)\b|\b4biddenknowledge\b|\bthe\s+galactic\s+mind\b|"
-        r"\bhidden\s+truth\b|\bforbidden\s+archaeology\b)",
-        re.I,
-    )
+    blocked = blocked_domains()
     scholarly = re.compile(
         r"(?:\.edu\b|\.gov\b|\.ac\.[a-z]{2}\b|researchgate\.net|doi\.org|"
         r"hal\.science|open\.metu\.edu\.tr|etd\.lib\.|unesco\.org|whc\.unesco|"
@@ -390,7 +384,9 @@ def _normalize_tavily_results(site, results):
         r"heritageinstitute\.com|sacred-texts\.com|"
         r"geopolymer\.org|geopolymerinstitute|davidhatcherchildress|"
         r"praveenmohan|brienfoerster|hancock|schoch|"
-        r"substack\.com|medium\.com|blogspot\.com|wordpress\.com)",
+        r"substack\.com|medium\.com|blogspot\.com|wordpress\.com|"
+        # Alternative-history publishers: a bounded share of leads, attributed, never ranked as curated.
+        r"curiosmos\.com|thegalacticmind\.com|ancient-origins\.net|anunnaki|4biddenknowledge|ancient-code|ancientcode|edgepedia|theoriesofanything|awaken|wakeup|collective-evolution|eraoflight|theeventchronicle|humansarefree|newspunch|veteranstoday|zerohedge|naturalnews|davidicke|stolenhistory|github\.io)",
         re.I,
     )
     platform_hosts = re.compile(
@@ -425,7 +421,7 @@ def _normalize_tavily_results(site, results):
         host = (urlsplit(url).hostname or "").lower()
         if host.startswith("www."):
             host = host[4:]
-        if low_quality.search(host) or low_quality.search(url):
+        if blocked.search(host) or blocked.search(url):
             continue
         if len(content) < 240:
             continue
@@ -440,8 +436,6 @@ def _normalize_tavily_results(site, results):
         is_independent_host = bool(independent_hosts.search(host))
         is_platform_host = bool(platform_hosts.search(host))
         is_file_host = bool(file_hosts.search(host))
-        if sensational.search(host) or sensational.search(title):
-            continue
         is_scholarly = bool(scholarly.search(url)) and not is_independent_host and not is_file_host
         is_overview = bool(reputable_overview.search(host))
         anchored_title = bool(site_rx.search(c2.fold(title)))
