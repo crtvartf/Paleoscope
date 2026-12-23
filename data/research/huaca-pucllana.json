@@ -198,5 +198,47 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "McKay Savage",
+      "credit": "McKay Savage · CC BY 2.0",
+      "kind": "Images",
+      "label": "Huaca Pucllana · Huaca Pucllana Miraflores",
+      "license": "CC BY 2.0",
+      "place": "Huaca Pucllana",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Huaca_Pucllana_Miraflores.jpg/500px-Huaca_Pucllana_Miraflores.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Huaca_Pucllana_Miraflores.jpg"
+    },
+    {
+      "author": "Pallares1",
+      "credit": "Pallares1 · Public domain",
+      "kind": "Images",
+      "label": "Huaca Pucllana · Huaca Pucllana 2009 detall",
+      "license": "Public domain",
+      "place": "Huaca Pucllana",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Huaca_Pucllana_2009_detall3.JPG/500px-Huaca_Pucllana_2009_detall3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Huaca_Pucllana_2009_detall3.JPG"
+    },
+    {
+      "author": "User:Splasho",
+      "credit": "User:Splasho · Public domain",
+      "kind": "Images",
+      "label": "Huaca Pucllana · Huaca Pucllana City",
+      "license": "Public domain",
+      "place": "Huaca Pucllana",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Huaca_Pucllana_City.jpg/500px-Huaca_Pucllana_City.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Huaca_Pucllana_City.jpg"
+    },
+    {
+      "author": "Sharonkuei",
+      "credit": "Sharonkuei · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Huaca Pucllana · Ceremonial pit at Huaca Pucllana",
+      "license": "CC BY-SA 4.0",
+      "place": "Huaca Pucllana",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Ceremonial_pit_at_Huaca_Pucllana.jpg/500px-Ceremonial_pit_at_Huaca_Pucllana.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ceremonial_pit_at_Huaca_Pucllana.jpg"
+    }
+  ],
   "site": "Huaca Pucllana"
 }

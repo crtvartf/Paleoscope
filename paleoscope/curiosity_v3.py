@@ -67,14 +67,33 @@ def _safe_note(text, limit=430):
     return value[:limit].strip()
 
 
+STONE_WORDS = (r"(?:stones?|granite|basalt|diorite|dolerite|limestone|sandstone|marble|rock|blocks?|boulders?|"
+               r"megaliths?|sarsens?|andesite|quartzite|agate|carnelian|jasper|chalcedony|gemstones?|beads?|"
+               r"sarcophag\w*|statues?|columns?|pillars?)")
+DRILLED_STONE = (r"\b(?:drill(?:ed)?[- ]holes?|dowel\s+holes?|drilled\s+(?:through|into|with)\b[^.]{0,40}?"
+                 + STONE_WORDS + r"|" + STONE_WORDS + r"[^.]{0,30}?\bdrilled\s+(?:through|with|holes?))")
+MODERN_DRILLING = (r"\b(?:core\s+samples?|test\s+cores?|coring|bore\s*holes?|sondages?|sediment\w*|"
+                   r"drilled\s+samples?|samples?\s+(?:were\s+)?drilled|cores?\s+(?:were\s+)?drilled|"
+                   r"drilled\s+(?:from|out\s+of)|conservation|(?:dry|deep|geological|geotechnical)\s+(?:core\s+)?drilling|"
+                   r"drilling\s+(?:survey|campaign|programme|program|project)|(?:1[89]|20)\d\d\s+(?:drill\s+)?cores?)\b")
+
+
+def focus_words(question):
+    """Folded words of a question, four letters or longer, for ranking passages."""
+    return tuple(dict.fromkeys(w for w in re.findall(r"\w+", c2.fold(question)) if len(w) >= 4))
+
+
 def map_glyph(claim):
     """Conservative glyph hint: only direct, explicit matches in the quote/claim."""
     text = c2.fold(f"{claim.get('claim','')} {claim.get('quote','')}")
     probe = claim.get("probe") or ""
-    if re.search(r"\b(?:tube[- ]?drill|drill\s+core|bore\s*hole|borehole|cylindrical\s+core)\b", text):
-        return "hole"
-    if re.search(r"\b(?:drill\w*|core\s+samples?|test\s+cores?)\b", text):
-        return "core"
+    # Drill glyphs mark holes and cores bored into stone by the site's makers. Modern sampling (conservation
+    # cores, boreholes, coring surveys) and pits dug in the ground (postholes, the Aubrey holes) get none.
+    if not re.search(MODERN_DRILLING, text):
+        if re.search(r"\btube[- ]?drill", text) or re.search(DRILLED_STONE, text):
+            return "hole"
+        if re.search(r"\b(?:drill\s+cores?|cylindrical\s+cores?)\b", text):
+            return "core"
     if re.search(r"\b(?:saw\s*(?:cut|mark|kerf)|kerf)\b", text):
         return "sawcut"
     if re.search(r"\b(?:chisel|tool\s*marks?|pick\s*marks?|dressing\s*marks?)\b", text):
@@ -192,7 +211,11 @@ def collect_photos(site, docs, flagship_home=None):
         if not rights:
             continue
         place = _safe_note(rights.get("place") or site, 85)
-        cap = _safe_note(caption or rights.get("caption") or "", 150)
+        cap = caption or rights.get("caption") or ""
+        if re.fullmatch(r"[^\s]*\.(?:jpe?g|png)|.*\.(?:jpe?g|png)", cap.strip(), re.I):
+            # A file name used as the caption: drop the extension, digits and separators.
+            cap = " ".join(re.sub(r"[_]+|\s*\(\d+\)|\d+$", " ", re.sub(r"\.(?:jpe?g|png)$", "", cap.strip(), flags=re.I)).split())
+        cap = _safe_note(cap, 150)
         if not cap:
             continue
         selected.append(
@@ -871,12 +894,14 @@ def project(site, report, docs, photos):
 
 
 def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_home=None,
-        compare=False, refresh=False, discover=False, tavily=False, vision=False, terms=(), event=False):
+        compare=False, refresh=False, discover=False, tavily=False, vision=False, terms=(), event=False,
+        questions=()):
     """Run curiosity v3 and return a JSON-serializable report.
 
     terms are extra discovery terms. For a site they narrow the Tavily probe queries. With event
     true the subject is a catastrophe: each term becomes its own search ("<site> <term>") on
     OpenAlex and Tavily, run before extraction, and every extracted claim carries a topic and a stance.
+    questions do the same up-front searches for a site ("<site> <question>"), with a site's extraction.
     """
     budget = (budget or c2.Budget()).validate()
     flagship_home = Path(flagship_home) if flagship_home else FLAGSHIP
@@ -884,14 +909,15 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
     started_at = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     wall_start = time.monotonic()
     input_docs = list(docs or [])
-    queries = [" ".join(f"{site} {term}".split()) for term in dict.fromkeys(terms or ())] if event else None
-    if event:
+    asked = terms if event else questions
+    queries = [" ".join(f"{site} {term}".split()) for term in dict.fromkeys(asked or ())] if event or questions else None
+    if queries:
         search = {"queries": queries, "max_queries": len(queries)}
     else:
         search = {"terms": list(terms)} if terms else {}
 
     # An event searches every side up front; dry runs never touch the network.
-    if event and discover and send and queries:
+    if discover and send and queries:
         try:
             event_state = {}
             found = c2.discover_sources(site, [], refresh=refresh, cache_home=cache_home, queries=queries,
@@ -929,7 +955,7 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
                     extras.append(doc)
                 # An event's searches are its other sides, so they keep their slots however large the packet;
                 # a site keeps at least two, so a full packet never throws away the searches it paid for.
-                cap = 4 if event else max(TAVILY_RESERVED, min(4, budget.max_sources - len(seed_docs)))
+                cap = 4 if queries else max(TAVILY_RESERVED, min(4, budget.max_sources - len(seed_docs)))
                 tavily_docs = c2.select_discovery_mix(extras, cap)
             except (HTTPError, OSError, ValueError, TypeError) as exc:
                 tavily_error = type(exc).__name__
@@ -948,6 +974,8 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
             refresh=refresh,
             discover=discover,
             **({"event": True} if event else {}),
+            # A site question's own words (its first search is the bare question) rank its passages first.
+            **({"focus": focus_words(questions[0])} if questions and not event else {}),
         )
         source_docs = _source_documents(site, report, [*input_docs, *tavily_docs], flagship_home, cache_home)
         photos = collect_photos(site, source_docs, flagship_home)
@@ -984,6 +1012,8 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
     report["usage"]["tokens"] = tokens
     if event:
         report["discoveryQueries"] = queries
+    elif queries:
+        report["questionQueries"] = queries
     if tavily:
         report["tavily"] = {
             "requested": True,

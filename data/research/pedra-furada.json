@@ -79,5 +79,47 @@
       "young": 18000
     }
   ],
+  "images": [
+    {
+      "author": "Cleude",
+      "credit": "Cleude · Public domain",
+      "kind": "Images",
+      "label": "Pedra Furada · 20030924PPedraFurada",
+      "license": "Public domain",
+      "place": "Pedra Furada",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/20030924PPedraFurada9.jpg/500px-20030924PPedraFurada9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:20030924PPedraFurada9.jpg"
+    },
+    {
+      "author": "Diego Rego Monteiro",
+      "credit": "Diego Rego Monteiro · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pedra Furada · Rock paintings at Pedra Furada",
+      "license": "CC BY-SA 4.0",
+      "place": "Pedra Furada",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/S%C3%ADtio_Arqueol%C3%B3gico_Boqueir%C3%A3o_da_Pedra_Furada.jpg/500px-S%C3%ADtio_Arqueol%C3%B3gico_Boqueir%C3%A3o_da_Pedra_Furada.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:S%C3%ADtio_Arqueol%C3%B3gico_Boqueir%C3%A3o_da_Pedra_Furada.jpg"
+    },
+    {
+      "author": "AUGUSTO PESSOA",
+      "credit": "AUGUSTO PESSOA · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pedra Furada · Visitors at the site",
+      "license": "CC BY-SA 3.0",
+      "place": "Pedra Furada",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/SERRA_DA_CAPIVARA01.jpg/500px-SERRA_DA_CAPIVARA01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:SERRA_DA_CAPIVARA01.jpg"
+    },
+    {
+      "author": "Vitor 1234",
+      "credit": "Vitor 1234 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pedra Furada · Painting from the site",
+      "license": "CC BY-SA 3.0",
+      "place": "Pedra Furada",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Serra_da_Capivara_-_Painting_3.JPG/500px-Serra_da_Capivara_-_Painting_3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Serra_da_Capivara_-_Painting_3.JPG"
+    }
+  ],
   "site": "Pedra Furada"
 }

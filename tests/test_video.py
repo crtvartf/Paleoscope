@@ -1,8 +1,37 @@
+import json
 import unittest
+from pathlib import Path
 from paleoscope.atlas import database, catalogue, library_page
 from paleoscope.video import read_sources
 
+
+def atlas_sources():
+    from paleoscope import atlas
+    return atlas.SOURCES
+
 class Videos(unittest.TestCase):
+    def setUp(self):
+        import tempfile
+        from unittest.mock import patch
+        from paleoscope import atlas
+        folder = tempfile.TemporaryDirectory()
+        self.addCleanup(folder.cleanup)
+        self.private = Path(folder.name)
+        patcher = patch.object(atlas, 'PRIVATE_SOURCES', self.private)   # never read this device's private layer
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def test_public_record_has_no_stills_and_private_record_replaces_it(self):
+        public = {v['id']: v for v in read_sources(atlas_sources())}
+        self.assertEqual(public['xwK3XIxTvzU']['photos'], [])
+        mine = dict(public['xwK3XIxTvzU'], photos=[[3210, 'My still.']])
+        (self.private / 'xwK3XIxTvzU.json').write_text(json.dumps(mine))
+        merged = {v['id']: v for v in read_sources()}
+        self.assertEqual(merged['xwK3XIxTvzU']['photos'], [[3210, 'My still.']])
+        with database(':memory:') as db:
+            images = library_page(db, 'Hawara', 'Images')['items']
+            self.assertIn('My still.', [i['label'] for i in images])
+
     def test_hawara(self):
         with database(':memory:') as db:
             sites = {s['name']:s for s in catalogue(db)}

@@ -59,5 +59,97 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Snjeschok",
+      "credit": "Snjeschok · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Almendres Cromlech · Ménec Alignment , Carnac Stones",
+      "license": "CC BY-SA 3.0",
+      "place": "Almendres Cromlech",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Carnac_megalith_alignment_1.jpg/500px-Carnac_megalith_alignment_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Carnac_megalith_alignment_1.jpg"
+    },
+    {
+      "author": "Jlrsousa",
+      "credit": "Jlrsousa · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Almendres Cromlech · The distribution of the Cromlech of the Almendres",
+      "license": "CC BY-SA 4.0",
+      "place": "Almendres Cromlech",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Cromeleque_dos_Almendres_Pan.jpg/500px-Cromeleque_dos_Almendres_Pan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cromeleque_dos_Almendres_Pan.jpg"
+    },
+    {
+      "author": "Reino Baptista",
+      "credit": "Reino Baptista · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Almendres Cromlech · Almendres Cromlech, Évora, Portugal, 2014",
+      "license": "CC BY-SA 4.0",
+      "place": "Almendres Cromlech",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Almendres_Cromlech%2C_2014%2C_Evora%2C_Portugal.jpg/500px-Almendres_Cromlech%2C_2014%2C_Evora%2C_Portugal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Almendres_Cromlech%2C_2014%2C_Evora%2C_Portugal.jpg"
+    },
+    {
+      "author": "Dicklyon",
+      "credit": "Dicklyon · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Almendres Cromlech · View from the top, 2019",
+      "license": "CC BY-SA 4.0",
+      "place": "Almendres Cromlech",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Megaliticos_do_Almendres_Cromlech.jpg/500px-Megaliticos_do_Almendres_Cromlech.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Megaliticos_do_Almendres_Cromlech.jpg"
+    },
+    {
+      "author": "Jose Manuel",
+      "credit": "Jose Manuel · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Almendres Cromlech · Megalithic spirals at Almendres Cromlech",
+      "license": "CC BY-SA 4.0",
+      "place": "Almendres Cromlech",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Megalithic_spirals_at_Almendres_Cromlech.jpg/500px-Megalithic_spirals_at_Almendres_Cromlech.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Megalithic_spirals_at_Almendres_Cromlech.jpg"
+    },
+    {
+      "author": "Xyzt1234",
+      "credit": "Xyzt1234 · Public domain",
+      "kind": "Images",
+      "label": "Almendres Cromlech · Almen",
+      "license": "Public domain",
+      "place": "Almendres Cromlech",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Almen6.jpg/500px-Almen6.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Almen6.jpg"
+    },
+    {
+      "author": "Xyzt1234",
+      "credit": "Xyzt1234 · Public domain",
+      "kind": "Images",
+      "label": "Almendres Cromlech · AlmenInvCrook",
+      "license": "Public domain",
+      "place": "Almendres Cromlech",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/AlmenInvCrook.jpg/500px-AlmenInvCrook.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:AlmenInvCrook.jpg"
+    },
+    {
+      "author": "Xyzt1234",
+      "credit": "Xyzt1234 · Public domain",
+      "kind": "Images",
+      "label": "Almendres Cromlech · Stone",
+      "license": "Public domain",
+      "place": "Almendres Cromlech",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Stone8.jpg/500px-Stone8.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stone8.jpg"
+    },
+    {
+      "author": "Joseolgon",
+      "credit": "Joseolgon · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Almendres Cromlech · Aerial view of Cromeleque dos Almendres",
+      "license": "CC BY-SA 4.0",
+      "place": "Almendres Cromlech",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Aerial_view_of_Cromeleque_dos_Almendres_%285%29.jpg/500px-Aerial_view_of_Cromeleque_dos_Almendres_%285%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Cromeleque_dos_Almendres_%285%29.jpg"
+    }
+  ],
   "site": "Almendres Cromlech"
 }

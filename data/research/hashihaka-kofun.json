@@ -99,5 +99,27 @@
       "young": 1740
     }
   ],
+  "images": [
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · CC0",
+      "kind": "Images",
+      "label": "Hashihaka Kofun · Princess Yamato Totohi Momoso Oichi Cemetery",
+      "license": "CC0",
+      "place": "Hashihaka Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Hashihaka-kofun_entrance-2.jpg/500px-Hashihaka-kofun_entrance-2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hashihaka-kofun_entrance-2.jpg"
+    },
+    {
+      "author": "紫煙",
+      "credit": "紫煙 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Hashihaka Kofun · Oike Pond",
+      "license": "CC BY-SA 3.0",
+      "place": "Hashihaka Kofun",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Hasinakaooike.jpg/500px-Hasinakaooike.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hasinakaooike.jpg"
+    }
+  ],
   "site": "Hashihaka Kofun"
 }

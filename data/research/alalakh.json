@@ -131,5 +131,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Fkitselis",
+      "credit": "Fkitselis · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Alalakh · Archaeological site of Alalakh (Tell Atchana)",
+      "license": "CC BY-SA 3.0",
+      "place": "Alalakh",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Archaeological_site_of_Alalakh_%28Tell_Atchana%29.JPG/500px-Archaeological_site_of_Alalakh_%28Tell_Atchana%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Archaeological_site_of_Alalakh_%28Tell_Atchana%29.JPG"
+    },
+    {
+      "author": "Jononmac46",
+      "credit": "Jononmac46 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Alalakh · Statue of Idrimi in the British Museum",
+      "license": "CC BY-SA 3.0",
+      "place": "Alalakh",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Idrimi-BM.JPG/500px-Idrimi-BM.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Idrimi-BM.JPG"
+    }
+  ],
   "site": "Alalakh"
 }

@@ -152,5 +152,57 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Martin St-Amant ( S23678 )",
+      "credit": "Martin St-Amant ( S23678 ) · CC BY 3.0",
+      "kind": "Images",
+      "label": "Kuélap · Kuelap - Août 2007 -",
+      "license": "CC BY 3.0",
+      "place": "Kuélap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Kuelap_-_Ao%C3%BBt_2007_-_05.jpg/500px-Kuelap_-_Ao%C3%BBt_2007_-_05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kuelap_-_Ao%C3%BBt_2007_-_05.jpg"
+    },
+    {
+      "author": "Martin St-Amant ( S23678 )",
+      "credit": "Martin St-Amant ( S23678 ) · CC BY 3.0",
+      "kind": "Images",
+      "label": "Kuélap · El Tintero",
+      "license": "CC BY 3.0",
+      "place": "Kuélap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Kuelap_-_El_Tintero_-_Ao%C3%BBt_2007.jpg/500px-Kuelap_-_El_Tintero_-_Ao%C3%BBt_2007.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kuelap_-_El_Tintero_-_Ao%C3%BBt_2007.jpg"
+    },
+    {
+      "author": "luiluilui",
+      "credit": "luiluilui · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kuélap · Detail of a relief at Kuelap.",
+      "license": "CC BY-SA 3.0",
+      "place": "Kuélap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Kuelap_Steine.JPG/500px-Kuelap_Steine.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Kuelap_Steine.JPG"
+    },
+    {
+      "author": "Elemaki",
+      "credit": "Elemaki · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Kuélap · Partial view of the site.",
+      "license": "CC BY-SA 2.5",
+      "place": "Kuélap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Kuelap.jpg/500px-Kuelap.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kuelap.jpg"
+    },
+    {
+      "author": "User:Gelber21",
+      "credit": "User:Gelber21 · Public domain",
+      "kind": "Images",
+      "label": "Kuélap · The massive walls that protected the fortress.",
+      "license": "Public domain",
+      "place": "Kuélap",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Fortress_wall_of_Kuelap.jpg/500px-Fortress_wall_of_Kuelap.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Fortress_wall_of_Kuelap.jpg"
+    }
+  ],
   "site": "Kuélap"
 }

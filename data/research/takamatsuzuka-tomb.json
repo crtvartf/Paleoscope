@@ -137,5 +137,47 @@
       "young": 1290
     }
   ],
+  "images": [
+    {
+      "author": "Tsuyoshi chiba",
+      "credit": "Tsuyoshi chiba · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Takamatsuzuka Tomb · 高松塚古墳",
+      "license": "CC BY-SA 4.0",
+      "place": "Takamatsuzuka Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/%E9%AB%98%E6%9D%BE%E5%A1%9A%E5%8F%A4%E5%A2%B3.jpg/500px-%E9%AB%98%E6%9D%BE%E5%A1%9A%E5%8F%A4%E5%A2%B3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E6%9D%BE%E5%A1%9A%E5%8F%A4%E5%A2%B3.jpg"
+    },
+    {
+      "author": "Anonymous Asuka-period artist-craftsmen",
+      "credit": "Anonymous Asuka-period artist-craftsmen · Public domain",
+      "kind": "Images",
+      "label": "Takamatsuzuka Tomb · Takamatsuzuka Asuka Bijin",
+      "license": "Public domain",
+      "place": "Takamatsuzuka Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Takamatsuzuka_Asuka_Bijin.jpg/500px-Takamatsuzuka_Asuka_Bijin.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Takamatsuzuka_Asuka_Bijin.jpg"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Takamatsuzuka Tomb · 高松塚古墳壁画 (複製)",
+      "license": "Public domain",
+      "place": "Takamatsuzuka Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/%E9%AB%98%E6%9D%BE%E5%A1%9A%E5%8F%A4%E5%A2%B3%E5%A3%81%E7%94%BB_%28%E8%A4%87%E8%A3%BD%29.JPG/500px-%E9%AB%98%E6%9D%BE%E5%A1%9A%E5%8F%A4%E5%A2%B3%E5%A3%81%E7%94%BB_%28%E8%A4%87%E8%A3%BD%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E6%9D%BE%E5%A1%9A%E5%8F%A4%E5%A2%B3%E5%A3%81%E7%94%BB_%28%E8%A4%87%E8%A3%BD%29.JPG"
+    },
+    {
+      "author": "Amcaja",
+      "credit": "Amcaja · Public domain",
+      "kind": "Images",
+      "label": "Takamatsuzuka Tomb · Asuka Byako",
+      "license": "Public domain",
+      "place": "Takamatsuzuka Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Asuka_Byako.JPEG/500px-Asuka_Byako.JPEG",
+      "url": "https://commons.wikimedia.org/wiki/File:Asuka_Byako.JPEG"
+    }
+  ],
   "site": "Takamatsuzuka Tomb"
 }

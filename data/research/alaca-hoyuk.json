@@ -143,5 +143,87 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Alaca Höyük · Alaca Höyük",
+      "license": "CC BY-SA 3.0",
+      "place": "Alaca Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Alaca_H%C3%B6y%C3%BCk_01.jpg/500px-Alaca_H%C3%B6y%C3%BCk_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Alaca_H%C3%B6y%C3%BCk_01.jpg"
+    },
+    {
+      "author": "Noumenon",
+      "credit": "Noumenon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Alaca Höyük · A sun disk found in tombs in Alacahöyük dates back to the early Bronze Age .",
+      "license": "CC BY-SA 3.0",
+      "place": "Alaca Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Sundisk_Alacahoyuk.jpg/500px-Sundisk_Alacahoyuk.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sundisk_Alacahoyuk.jpg"
+    },
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Alaca Höyük · A royal tomb in Alaca Höyük",
+      "license": "CC BY-SA 3.0",
+      "place": "Alaca Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Royal_tomb%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg/500px-Royal_tomb%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Royal_tomb%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg"
+    },
+    {
+      "author": "Kiss Tamás ( Kit36a at Hungarian Wikipedia )",
+      "credit": "Kiss Tamás ( Kit36a at Hungarian Wikipedia ) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Alaca Höyük · Artifacts from Alaca Höyük",
+      "license": "CC BY-SA 3.0",
+      "place": "Alaca Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Alaca_H%C3%BCy%C3%BCk_istenn%C5%91_idolok.jpg/500px-Alaca_H%C3%BCy%C3%BCk_istenn%C5%91_idolok.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Alaca_H%C3%BCy%C3%BCk_istenn%C5%91_idolok.jpg"
+    },
+    {
+      "author": "Stipich Béla",
+      "credit": "Stipich Béla · CC BY 2.5",
+      "kind": "Images",
+      "label": "Alaca Höyük · Dagger with iron blade and golden hilt from Alaca Höyük. Early evidence for the use of iron in Anatolia. 2500-2400 BC.",
+      "license": "CC BY 2.5",
+      "place": "Alaca Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Alaca_H%C3%BCy%C3%BCk_dagger.jpg/500px-Alaca_H%C3%BCy%C3%BCk_dagger.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Alaca_H%C3%BCy%C3%BCk_dagger.jpg"
+    },
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Alaca Höyük · The Sphinx Gate",
+      "license": "CC BY-SA 3.0",
+      "place": "Alaca Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Sphinx_Gate%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg/500px-Sphinx_Gate%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sphinx_Gate%2C_Alaca_H%C3%B6y%C3%BCk_02.jpg"
+    },
+    {
+      "author": "Carole Raddato from Frankfurt, Germany",
+      "credit": "Carole Raddato from Frankfurt, Germany · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Alaca Höyük · The Sphinx Gate detail",
+      "license": "CC BY-SA 2.0",
+      "place": "Alaca Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/The_Sphinx_Gate%2C_14th_century_BC%2C_Alacah%C3%B6y%C3%BCk%2C_Turkey_%2825533509653%29.jpg/500px-The_Sphinx_Gate%2C_14th_century_BC%2C_Alacah%C3%B6y%C3%BCk%2C_Turkey_%2825533509653%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Sphinx_Gate%2C_14th_century_BC%2C_Alacah%C3%B6y%C3%BCk%2C_Turkey_%2825533509653%29.jpg"
+    },
+    {
+      "author": "Carole Raddato from Frankfurt, Germany",
+      "credit": "Carole Raddato from Frankfurt, Germany · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Alaca Höyük · The Sphinx Gate detail",
+      "license": "CC BY-SA 2.0",
+      "place": "Alaca Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/The_Sphinx_Gate%2C_14th_century_BC%2C_Alacah%C3%B6y%C3%BCk%2C_Turkey_%2826136316945%29.jpg/500px-The_Sphinx_Gate%2C_14th_century_BC%2C_Alacah%C3%B6y%C3%BCk%2C_Turkey_%2826136316945%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Sphinx_Gate%2C_14th_century_BC%2C_Alacah%C3%B6y%C3%BCk%2C_Turkey_%2826136316945%29.jpg"
+    }
+  ],
   "site": "Alaca Höyük"
 }

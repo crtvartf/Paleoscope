@@ -150,5 +150,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "AgainErick",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pikillaqta · Piquillacta Archaeological site - street",
+      "license": "CC BY-SA 3.0",
+      "place": "Pikillaqta",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Piquillacta_Archaeological_site_-_street.jpg/500px-Piquillacta_Archaeological_site_-_street.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Piquillacta_Archaeological_site_-_street.jpg"
+    },
+    {
+      "author": "Xauxa",
+      "credit": "Xauxa · CC BY 2.5",
+      "kind": "Images",
+      "label": "Pikillaqta · A street of Pikillaqta",
+      "license": "CC BY 2.5",
+      "place": "Pikillaqta",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Piquillacta_view4.jpg/500px-Piquillacta_view4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Piquillacta_view4.jpg"
+    }
+  ],
   "site": "Pikillaqta"
 }

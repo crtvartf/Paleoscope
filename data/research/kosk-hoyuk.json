@@ -119,5 +119,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Köşk Höyük · KöskHüyük",
+      "license": "CC BY-SA 3.0",
+      "place": "Köşk Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/K%C3%B6skH%C3%BCy%C3%BCk1.jpg/500px-K%C3%B6skH%C3%BCy%C3%BCk1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:K%C3%B6skH%C3%BCy%C3%BCk1.jpg"
+    },
+    {
+      "author": "Klaus-Peter Simon",
+      "credit": "Klaus-Peter Simon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Köşk Höyük · Reconstruction of a house from Köşk Höyük in the Niğde Archaeological Museum",
+      "license": "CC BY-SA 3.0",
+      "place": "Köşk Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/NigdeMuseumK%C3%B6skHaus.jpg/500px-NigdeMuseumK%C3%B6skHaus.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:NigdeMuseumK%C3%B6skHaus.jpg"
+    }
+  ],
   "site": "Köşk Höyük"
 }

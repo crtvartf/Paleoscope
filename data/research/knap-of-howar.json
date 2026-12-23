@@ -41,5 +41,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Me677",
+      "credit": "Me677 · Public domain",
+      "kind": "Images",
+      "label": "Knap of Howar · Knapofhowarinsun",
+      "license": "Public domain",
+      "place": "Knap of Howar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Knapofhowarinsun.jpg/500px-Knapofhowarinsun.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Knapofhowarinsun.jpg"
+    }
+  ],
   "site": "Knap of Howar"
 }

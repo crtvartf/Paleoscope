@@ -195,9 +195,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "core"
-      ],
+      "glyphs": [],
       "id": "mohenjo-daro-cc27adb5",
       "kind": "observation",
       "note": "A dry core drilling conducted in 2015 by Pakistan's National Fund for Mohenjo-daro revealed that the site is larger than the unearthed area.",
@@ -250,6 +248,128 @@
         "url": "https://en.wikipedia.org/wiki/Mohenjo-daro"
       },
       "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Saqib Qayyum",
+      "credit": "Saqib Qayyum · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mohenjo-daro · Mohenjodaro - view of the stupa mound",
+      "license": "CC BY-SA 3.0",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Mohenjodaro_-_view_of_the_stupa_mound.JPG/500px-Mohenjodaro_-_view_of_the_stupa_mound.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Mohenjodaro_-_view_of_the_stupa_mound.JPG"
+    },
+    {
+      "author": "DEMIS Mapserver, पाटलिपुत्र",
+      "credit": "DEMIS Mapserver, पाटलिपुत्र · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mohenjo-daro · South Asia non political, with rivers",
+      "license": "CC BY-SA 3.0",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/South_Asia_non_political%2C_with_rivers.jpg/500px-South_Asia_non_political%2C_with_rivers.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:South_Asia_non_political%2C_with_rivers.jpg"
+    },
+    {
+      "author": "US Federal Central Intelligence Agency (CIA)",
+      "credit": "US Federal Central Intelligence Agency (CIA) · Public domain",
+      "kind": "Images",
+      "label": "Mohenjo-daro · Map showing the major sites and theorised extent of the Indus Valley Civilisation , including the location of the Mohenjo-daro site",
+      "license": "Public domain",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/IVC-major-sites-2.jpg/500px-IVC-major-sites-2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:IVC-major-sites-2.jpg"
+    },
+    {
+      "author": "Gaffar772",
+      "credit": "Gaffar772 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Mohenjo-daro · Regularity of streets and buildings suggests the influence of ancient urban planning in Mohenjo-daro's construction",
+      "license": "CC BY-SA 4.0",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Moen_Jo_Daro_%28The_Mond_of_the_Deads%29.jpg/500px-Moen_Jo_Daro_%28The_Mond_of_the_Deads%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Moen_Jo_Daro_%28The_Mond_of_the_Deads%29.jpg"
+    },
+    {
+      "author": "Saqib Qayyum",
+      "credit": "Saqib Qayyum · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mohenjo-daro · View of the site's Great Bath , showing the surrounding urban layout",
+      "license": "CC BY-SA 3.0",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Mohenjo-daro.jpg/500px-Mohenjo-daro.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg"
+    },
+    {
+      "author": "Saqib Qayyum",
+      "credit": "Saqib Qayyum · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mohenjo-daro · The Great Bath",
+      "license": "CC BY-SA 3.0",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Great_bath_view_Mohenjodaro.JPG/500px-Great_bath_view_Mohenjodaro.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Great_bath_view_Mohenjodaro.JPG"
+    },
+    {
+      "author": "Usman.pg",
+      "credit": "Usman.pg · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mohenjo-daro · Excavation of the city revealed very tall wells (left), which it seems were continually built up as flooding and rebuilding raised the elevation of st",
+      "license": "CC BY-SA 3.0",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Other_side_of_Moenjodaro_by_Usman_Ghani.jpg/500px-Other_side_of_Moenjodaro_by_Usman_Ghani.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Other_side_of_Moenjodaro_by_Usman_Ghani.jpg"
+    },
+    {
+      "author": "Gary Todd",
+      "credit": "Gary Todd · CC0",
+      "kind": "Images",
+      "label": "Mohenjo-daro · Boat with direction finding birds to find land. Model of Mohenjo-Daro seal, 2500–1750 BC",
+      "license": "CC0",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Disha_Kaka_Boat_with_Direction_Finding_Birds%2C_model_of_Mohenjo-Daro_seal%2C_3000_BCE.jpg/500px-Disha_Kaka_Boat_with_Direction_Finding_Birds%2C_model_of_Mohenjo-Daro_seal%2C_3000_BCE.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Disha_Kaka_Boat_with_Direction_Finding_Birds%2C_model_of_Mohenjo-Daro_seal%2C_3000_BCE.jpg"
+    },
+    {
+      "author": "Quratulain",
+      "credit": "Quratulain · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mohenjo-daro · \"The Mother Goddess\"",
+      "license": "CC BY-SA 3.0",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Picture_of_original_Godess.jpg/500px-Picture_of_original_Godess.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Picture_of_original_Godess.jpg"
+    },
+    {
+      "author": "Alfred Nawrath",
+      "credit": "Alfred Nawrath · Public domain",
+      "kind": "Images",
+      "label": "Mohenjo-daro · \" The Dancing Girl \"",
+      "license": "Public domain",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/The_Dancing_Girl%2C_in_a_photogravure_by_Alfred_Nawrath%2C1938.jpg/500px-The_Dancing_Girl%2C_in_a_photogravure_by_Alfred_Nawrath%2C1938.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Dancing_Girl%2C_in_a_photogravure_by_Alfred_Nawrath%2C1938.jpg"
+    },
+    {
+      "author": "Mamoon Mengal",
+      "credit": "Mamoon Mengal · CC BY-SA 1.0",
+      "kind": "Images",
+      "label": "Mohenjo-daro · \"The Priest-King\", a seated stone sculpture at the National Museum , Karachi",
+      "license": "CC BY-SA 1.0",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Mohenjo-daro_Priesterk%C3%B6nig.jpeg/500px-Mohenjo-daro_Priesterk%C3%B6nig.jpeg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mohenjo-daro_Priesterk%C3%B6nig.jpeg"
+    },
+    {
+      "author": "Ghanghro at English Wikipedia",
+      "credit": "Ghanghro at English Wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Mohenjo-daro · Surviving structures at Mohenjo-daro, 2005",
+      "license": "Public domain",
+      "place": "Mohenjo-daro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Ghanghro_location_-_Mohenjo-daro.jpg/500px-Ghanghro_location_-_Mohenjo-daro.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ghanghro_location_-_Mohenjo-daro.jpg"
     }
   ],
   "site": "Mohenjo-daro"

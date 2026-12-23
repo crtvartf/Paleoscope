@@ -291,5 +291,77 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · El Lahun Pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/El_Lahun_Pyramid_01.JPG/500px-El_Lahun_Pyramid_01.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Lahun_Pyramid_01.JPG"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · El Lahun Pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/El_Lahun_Pyramid_04.JPG/500px-El_Lahun_Pyramid_04.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Lahun_Pyramid_04.JPG"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · El Lahun Pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/El_Lahun_Pyramid_07.JPG/500px-El_Lahun_Pyramid_07.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Lahun_Pyramid_07.JPG"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · El Lahun Pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/El_Lahun_Pyramid_08.JPG/500px-El_Lahun_Pyramid_08.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Lahun_Pyramid_08.JPG"
+    },
+    {
+      "author": "Tobeytravels",
+      "credit": "Tobeytravels · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · Side Passage of Senusret II's pyramid - Cropped derivative",
+      "license": "CC BY-SA 2.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Side_Passage_of_Senusret_II%27s_pyramid_-_Cropped_derivative.jpg/500px-Side_Passage_of_Senusret_II%27s_pyramid_-_Cropped_derivative.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Side_Passage_of_Senusret_II%27s_pyramid_-_Cropped_derivative.jpg"
+    },
+    {
+      "author": "TobeyTravels",
+      "credit": "TobeyTravels · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · Senusret II’s sarcophagus in his Lahun Pyramid",
+      "license": "CC BY-SA 2.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Senusret_II%E2%80%99s_sarcophagus_in_his_Lahun_Pyramid.jpg/500px-Senusret_II%E2%80%99s_sarcophagus_in_his_Lahun_Pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Senusret_II%E2%80%99s_sarcophagus_in_his_Lahun_Pyramid.jpg"
+    },
+    {
+      "author": "Onceinawhile",
+      "credit": "Onceinawhile · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret II · Egyptian Museum Cairo 2022 19 (cropped)",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Senusret II",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Egyptian_Museum_Cairo_2022_19_%28cropped%29.jpg/500px-Egyptian_Museum_Cairo_2022_19_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Egyptian_Museum_Cairo_2022_19_%28cropped%29.jpg"
+    }
+  ],
   "site": "Pyramid of Senusret II"
 }

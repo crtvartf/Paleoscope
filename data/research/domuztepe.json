@@ -113,5 +113,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Stuart Campbell",
+      "credit": "Stuart Campbell · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Domuztepe · Domuztepe from NE.",
+      "license": "CC BY-SA 3.0",
+      "place": "Domuztepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Domuztepe_from_NE..jpg/500px-Domuztepe_from_NE..jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Domuztepe_from_NE..jpg"
+    },
+    {
+      "author": "Urek Meniashvili",
+      "credit": "Urek Meniashvili · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Domuztepe · Halaf style ceramic pot from Kultepe, Azerbaijan , c. 6000 BC",
+      "license": "CC BY-SA 3.0",
+      "place": "Domuztepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/X%C9%99l%C9%99f_tipli_saxs%C4%B1_qab%2C_I_K%C3%BClt%C9%99p%C9%99.JPG/500px-X%C9%99l%C9%99f_tipli_saxs%C4%B1_qab%2C_I_K%C3%BClt%C9%99p%C9%99.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:X%C9%99l%C9%99f_tipli_saxs%C4%B1_qab%2C_I_K%C3%BClt%C9%99p%C9%99.JPG"
+    }
+  ],
   "site": "Domuztepe"
 }

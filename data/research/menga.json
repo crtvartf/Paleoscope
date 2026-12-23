@@ -60,5 +60,87 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Tony Makepeace",
+      "credit": "Tony Makepeace · CC BY 2.0",
+      "kind": "Images",
+      "label": "Menga · Dolmen and Torcal-",
+      "license": "CC BY 2.0",
+      "place": "Menga",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Dolmen_and_Torcal-008.jpg/500px-Dolmen_and_Torcal-008.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_and_Torcal-008.jpg"
+    },
+    {
+      "author": "Pedro J Pacheco",
+      "credit": "Pedro J Pacheco · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Menga · Interior of the dolmen, looking outwards",
+      "license": "CC BY-SA 4.0",
+      "place": "Menga",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Dolmen_de_Menga._Interior_2.jpg/500px-Dolmen_de_Menga._Interior_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Menga._Interior_2.jpg"
+    },
+    {
+      "author": "Grez",
+      "credit": "Grez · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Menga · Dolmen de Menga Antequera",
+      "license": "CC BY-SA 3.0",
+      "place": "Menga",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Dolmen_de_Menga_Antequera.JPG/500px-Dolmen_de_Menga_Antequera.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Menga_Antequera.JPG"
+    },
+    {
+      "author": "Malopez 21",
+      "credit": "Malopez 21 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Menga · Dolmen de Menga, vista interior desde la entrada",
+      "license": "CC BY-SA 4.0",
+      "place": "Menga",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Dolmen_de_Menga%2C_vista_interior_desde_la_entrada.jpg/500px-Dolmen_de_Menga%2C_vista_interior_desde_la_entrada.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Menga%2C_vista_interior_desde_la_entrada.jpg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Menga · Dolmen de Menga",
+      "license": "CC BY 3.0",
+      "place": "Menga",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Dolmen_de_Menga_10.jpg/500px-Dolmen_de_Menga_10.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Menga_10.jpg"
+    },
+    {
+      "author": "Juan de Vojníkov",
+      "credit": "Juan de Vojníkov · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Menga · Unidentified object in the Dolmen of Menga, Antequera, Spain",
+      "license": "CC BY-SA 3.0",
+      "place": "Menga",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Unidentified_object_in_the_Dolmen_of_Menga%2C_Antequera%2C_Spain.JPG/500px-Unidentified_object_in_the_Dolmen_of_Menga%2C_Antequera%2C_Spain.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Unidentified_object_in_the_Dolmen_of_Menga%2C_Antequera%2C_Spain.JPG"
+    },
+    {
+      "author": "Grez",
+      "credit": "Grez · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Menga · Dolmen de Menga Antequera intérieur",
+      "license": "CC BY-SA 3.0",
+      "place": "Menga",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Dolmen_de_Menga_Antequera_int%C3%A9rieur.JPG/500px-Dolmen_de_Menga_Antequera_int%C3%A9rieur.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Menga_Antequera_int%C3%A9rieur.JPG"
+    },
+    {
+      "author": "Velin",
+      "credit": "Velin · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Menga · Dolmen de Menga 20170412-114210-2959-6-a1b2c",
+      "license": "CC BY-SA 4.0",
+      "place": "Menga",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Dolmen_de_Menga_20170412-114210-2959-6-a1b2c1.jpg/500px-Dolmen_de_Menga_20170412-114210-2959-6-a1b2c1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Menga_20170412-114210-2959-6-a1b2c1.jpg"
+    }
+  ],
   "site": "Menga"
 }

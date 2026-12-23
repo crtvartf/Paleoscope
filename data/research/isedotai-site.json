@@ -2,6 +2,46 @@
   "claims": [
     {
       "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "isedotai-site-049e28e4",
+      "kind": "observation",
+      "note": "The largest circle is between 42 and 45 meters in diameter and completely encloses a fourth stone circle.",
+      "old": -1,
+      "part": "general",
+      "place": "Isedōtai Site",
+      "quote": "The largest circle is between 42 and 45 meters in diameter, and completely encloses a fourth stone circle.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Isedōtai Site",
+        "url": "https://en.wikipedia.org/wiki/Ised%C5%8Dtai_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "isedotai-site-1cd994db",
+      "kind": "observation",
+      "note": "More than 100 pits inside and outside the stone circles held terracotta plates and jars, small clay objects, hunting and fishing implements and everyday tools.",
+      "old": -1,
+      "part": "general",
+      "place": "Isedōtai Site",
+      "quote": "More than 100 pits have been found, both inside and outside the stone circles, containing terracotta plates and jars, and small clay objects along with hunting and fishing implements and everyday tools.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Isedōtai Site",
+        "url": "https://en.wikipedia.org/wiki/Ised%C5%8Dtai_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "isedotai-site-3f84c0f5",
       "kind": "observation",
@@ -10,6 +50,26 @@
       "part": "host rock and sediment",
       "place": "Isedōtai Site",
       "quote": "The stones, including porphyrite , rhyolite and tuff , were brought from rivers up to five kilometers away",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Isedōtai Site",
+        "url": "https://en.wikipedia.org/wiki/Ised%C5%8Dtai_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "isedotai-site-4ea3457b",
+      "kind": "observation",
+      "note": "About 200 clay dogu figurines have been found at the site, many of them apparently broken on purpose.",
+      "old": -1,
+      "part": "general",
+      "place": "Isedōtai Site",
+      "quote": "Some 200 clay dogu have also been found on the site, many of which appear to have been intentionally broken.",
       "source": {
         "class": "curated",
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
@@ -56,6 +116,92 @@
         "url": "https://www.tohokukanko.jp/en/attractions/detail_1006997.html"
       },
       "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "isedotai-site-88f60112",
+      "kind": "observation",
+      "note": "The remains were found during construction of a highway to the nearby Odate-Noshiro Airport.",
+      "old": -1,
+      "part": "general",
+      "place": "Isedōtai Site",
+      "quote": "Discovered during the construction of a highway to nearby Odate–Noshiro Airport",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Isedōtai Site",
+        "url": "https://en.wikipedia.org/wiki/Ised%C5%8Dtai_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "isedotai-site-91e372b8",
+      "kind": "observation",
+      "note": "The remains were designated a National Historic Site of Japan in 2001.",
+      "old": -1,
+      "part": "general",
+      "place": "Isedōtai Site",
+      "quote": "the remains were designated a National Historic Site of Japan in 2001 by the Japanese government",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Isedōtai Site",
+        "url": "https://en.wikipedia.org/wiki/Ised%C5%8Dtai_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "isedotai-site-cb11a0c1",
+      "kind": "observation",
+      "note": "Post holes beside the stone circles indicate that as many as 37 pit-houses, 3-5 m wide and 6-7 m long, stood on the site.",
+      "old": -1,
+      "part": "general",
+      "place": "Isedōtai Site",
+      "quote": "post holes indicate that as many as 37 pit-houses with a width of 3–5 meters and length of 6–7 meters were built on the site",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Isedōtai Site",
+        "url": "https://en.wikipedia.org/wiki/Ised%C5%8Dtai_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "isedotai-site-ffe03c05",
+      "kind": "interpretation",
+      "note": "There is no indication that the pit-house settlement was permanently inhabited.",
+      "old": -1,
+      "part": "general",
+      "place": "Isedōtai Site",
+      "quote": "although there is no indication that this was a permanently inhabited settlement",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Isedōtai Site",
+        "url": "https://en.wikipedia.org/wiki/Ised%C5%8Dtai_Site"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "掬茶",
+      "credit": "掬茶 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Isedōtai Site · Plate-shaped dogū",
+      "license": "CC BY-SA 4.0",
+      "place": "Isedōtai Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Plate-shaped_dog%C5%AB_excavated_from_the_Ised%C5%8Dtai_Site.jpg/500px-Plate-shaped_dog%C5%AB_excavated_from_the_Ised%C5%8Dtai_Site.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Plate-shaped_dog%C5%AB_excavated_from_the_Ised%C5%8Dtai_Site.jpg"
     }
   ],
   "site": "Isedōtai Site"

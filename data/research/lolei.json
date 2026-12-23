@@ -156,5 +156,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Alcyon",
+      "credit": "Alcyon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Lolei · Lolei",
+      "license": "CC BY-SA 3.0",
+      "place": "Lolei",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Lolei1.JPG/500px-Lolei1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Lolei1.JPG"
+    },
+    {
+      "author": "Alcyon",
+      "credit": "Alcyon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Lolei · This sandstone carving at Lolei shows a fanged dvarapala armed with a trident standing in an arched doorway. At the level of his elbows, two makara he",
+      "license": "CC BY-SA 3.0",
+      "place": "Lolei",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Lolei2.JPG/500px-Lolei2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Lolei2.JPG"
+    },
+    {
+      "author": "The original uploader was Fuzheado at English Wikipedia .",
+      "credit": "The original uploader was Fuzheado at English Wikipedia . · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Lolei · Angkor wat temple",
+      "license": "CC BY-SA 2.0",
+      "place": "Lolei",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Angkor_wat_temple.jpg/500px-Angkor_wat_temple.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Angkor_wat_temple.jpg"
+    }
+  ],
   "site": "Lolei"
 }

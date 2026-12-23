@@ -95,5 +95,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Frantisek Trampota",
+      "credit": "Frantisek Trampota · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Sayburç · Sayburç excavation (central figure)",
+      "license": "CC BY-SA 4.0",
+      "place": "Sayburç",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Saybur%C3%A7_excavation_%28central_figure%29.jpg/500px-Saybur%C3%A7_excavation_%28central_figure%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saybur%C3%A7_excavation_%28central_figure%29.jpg"
+    },
+    {
+      "author": "Bautsch",
+      "credit": "Bautsch · CC0",
+      "kind": "Images",
+      "label": "Sayburç · Detail.Sayburc.Reliefszenen.Replik.P",
+      "license": "CC0",
+      "place": "Sayburç",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Detail.Sayburc.Reliefszenen.Replik.P1067769.jpg/500px-Detail.Sayburc.Reliefszenen.Replik.P1067769.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Detail.Sayburc.Reliefszenen.Replik.P1067769.jpg"
+    },
+    {
+      "author": "Bautsch",
+      "credit": "Bautsch · CC0",
+      "kind": "Images",
+      "label": "Sayburç · Sayburc.Reliefszenen.Replik",
+      "license": "CC0",
+      "place": "Sayburç",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Sayburc.Reliefszenen.Replik.jpg/500px-Sayburc.Reliefszenen.Replik.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sayburc.Reliefszenen.Replik.jpg"
+    }
+  ],
   "site": "Sayburç"
 }

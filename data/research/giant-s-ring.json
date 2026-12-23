@@ -97,5 +97,27 @@
       "young": 4700
     }
   ],
+  "images": [
+    {
+      "author": "robertpaulyoung",
+      "credit": "robertpaulyoung · CC BY 2.0",
+      "kind": "Images",
+      "label": "Giant's Ring · Northern Ireland Belfast Giants Ring",
+      "license": "CC BY 2.0",
+      "place": "Giant's Ring",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Northern_Ireland_Belfast_Giants_Ring_001.jpg/500px-Northern_Ireland_Belfast_Giants_Ring_001.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Northern_Ireland_Belfast_Giants_Ring_001.jpg"
+    },
+    {
+      "author": "Lordjaysus",
+      "credit": "Lordjaysus · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Giant's Ring · Giants Ring",
+      "license": "CC BY-SA 3.0",
+      "place": "Giant's Ring",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Giants_Ring.jpg/500px-Giants_Ring.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Giants_Ring.jpg"
+    }
+  ],
   "site": "Giant's Ring"
 }

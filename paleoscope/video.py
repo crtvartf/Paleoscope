@@ -1,11 +1,11 @@
-"""Publish reviewed YouTube references and local stills to Paleoscope."""
+"""Attach a reviewed YouTube video to a site: its stills and notes go to the private layer in local/videos."""
 import argparse
 import json
 from pathlib import Path
 import re
 import subprocess
 
-from .atlas import BASE as ROOT, SOURCES, MEDIA, read_sources, validate
+from .atlas import BASE as ROOT, PRIVATE_SOURCES, MEDIA, read_sources, validate
 
 
 def youtube_id(url):
@@ -41,7 +41,9 @@ def attach(folder, site, notes):
     source = dict(id=key,site=site,title=ref['title'],channel=ref['channel'],duration=ref['duration'],
                   automatic=ref.get('generated'),sources=notes.get('sources',[]),photos=notes['photos'],moments=notes['moments'])
     validate(source)
-    target = SOURCES/(key+'.json')
+    # The stills are frames of the creator's footage, so the record goes to the private layer.
+    PRIVATE_SOURCES.mkdir(parents=True,exist_ok=True)
+    target = PRIVATE_SOURCES/(key+'.json')
     if target.exists() and json.loads(target.read_text())['site'] != site:
         raise ValueError('This video already belongs to a different site')
     frames = {int(f['seconds']):f['file'] for f in ref['frames']}

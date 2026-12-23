@@ -164,11 +164,22 @@
           -149.5,
           "Tahiti · coral cores record rising sea level",
           "https://www.nature.com/articles/nature10902"
+        ],
+        [
+          13.1,
+          -59.6,
+          "Barbados · drilled coral reefs record the pulse",
+          "https://doi.org/10.1038/342637a0"
         ]
       ],
       "glyph": "melt",
       "id": "meltwater-pulse-1a",
       "map": {
+        "evidence_view": [
+          0,
+          -105,
+          1.2
+        ],
         "view": [
           -17.55,
           -149.5,
@@ -358,11 +369,28 @@
           -38.47,
           "Greenland · GISP2 ice core records rapid cooling",
           "https://www.icecoredata.org/GISP2/contribseries/full/06.html"
+        ],
+        [
+          50.0,
+          -97.0,
+          "Lake Agassiz · proposed meltwater source",
+          "https://doi.org/10.1029/2005eo400001"
+        ],
+        [
+          78.733,
+          -66.233,
+          "Hiawatha crater · once linked to the Younger Dryas, dated 58 million years old in 2022",
+          "https://doi.org/10.1126/sciadv.abm2434"
         ]
       ],
       "glyph": "cold",
       "id": "younger-dryas-onset",
       "map": {
+        "evidence_view": [
+          62,
+          -60,
+          1.8
+        ],
         "view": [
           72.58,
           -38.47,
@@ -373,6 +401,147 @@
       "source": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=noaa-lake-9717",
       "summary": "A sharp return to colder conditions affected much of the Northern Hemisphere. This marks the approximate onset of cooling.",
       "title": "Younger Dryas onset"
+    },
+    {
+      "bp": 11300,
+      "claims": [
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1b-c34b6af6",
+          "note": "Abdul et al. (2016) confirmed the existence of the abrupt stratigraphic feature called meltwater pulse 1B (MWP‐1B) based on new U‐Th ages of corals drilled offshore Barbados.",
+          "quote": "Based on new U‐Th ages of corals drilled offshore Barbados, Abdul et al. (2016) have confirmed the existence of the abrupt stratigraphic feature called meltwater pulse 1B (MWP‐1B)",
+          "source": {
+            "class": "curated",
+            "credit": "Édouard Bard, Bruno Hamelin, Pierre Deschamps, Gilbert F. Camoin · 2016",
+            "title": "Comment on “Younger Dryas sea level and meltwater pulse 1B recorded in Barbados reefal crest coral Acropora palmata” by N. A. Abdul et al.",
+            "url": "https://doi.org/10.1002/2016pa002979"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1b-c4950ea7",
+          "note": "Abdul et al. (2016) interpret MWP‐1B as being due to a very large and global sea level step change dated at about 11.3 kyr before present.",
+          "quote": "which they interpret as being due to a very large and global sea level step change dated at about 11.3 kyr before present",
+          "source": {
+            "class": "curated",
+            "credit": "Édouard Bard, Bruno Hamelin, Pierre Deschamps, Gilbert F. Camoin · 2016",
+            "title": "Comment on “Younger Dryas sea level and meltwater pulse 1B recorded in Barbados reefal crest coral Acropora palmata” by N. A. Abdul et al.",
+            "url": "https://doi.org/10.1002/2016pa002979"
+          },
+          "stance": "supports",
+          "topic": "date"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1b-23bb53b2",
+          "note": "The sea level step change attributed to MWP‐1B is approximately 15 m, equivalent to twice the amount of water stored in the present Greenland ice sheet.",
+          "quote": "(approximately 15 m and equivalent to twice the amount of water stored in the present Greenland ice sheet)",
+          "source": {
+            "class": "curated",
+            "credit": "Édouard Bard, Bruno Hamelin, Pierre Deschamps, Gilbert F. Camoin · 2016",
+            "title": "Comment on “Younger Dryas sea level and meltwater pulse 1B recorded in Barbados reefal crest coral Acropora palmata” by N. A. Abdul et al.",
+            "url": "https://doi.org/10.1002/2016pa002979"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1b-0a07ce0f",
+          "note": "Slow glacio-isostatic adjustment and rapid responses due to gravitational changes of ice and water masses complicate the interpretation of individual relative sea level records at specific locations.",
+          "quote": "Problem #3/The slow glacio‐isostatic adjustment and the rapid responses due to gravitational changes of ice and water masses complicate the interpretation of individual relative sea level (RSL) records at specific locations.",
+          "source": {
+            "class": "curated",
+            "credit": "Édouard Bard, Bruno Hamelin, Pierre Deschamps, Gilbert F. Camoin · 2016",
+            "title": "Comment on “Younger Dryas sea level and meltwater pulse 1B recorded in Barbados reefal crest coral Acropora palmata” by N. A. Abdul et al.",
+            "url": "https://doi.org/10.1002/2016pa002979"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1b-2b32d999",
+          "note": "The Tahiti record shows meltwater pulse 1B as essentially absent or very small.",
+          "quote": "This contrasts with the Tahiti record, in which MWP‐1B is essentially absent or very small",
+          "source": {
+            "class": "curated",
+            "credit": "Édouard Bard, Bruno Hamelin, Pierre Deschamps, Gilbert F. Camoin · 2016",
+            "title": "Comment on “Younger Dryas sea level and meltwater pulse 1B recorded in Barbados reefal crest coral Acropora palmata” by N. A. Abdul et al.",
+            "url": "https://doi.org/10.1002/2016pa002979"
+          },
+          "stance": "disputes",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1b-65680ffe",
+          "note": "Recent global-scale reviews of deglacial sea levels by Carlson and Clark (2012) and Lambeck et al. (2014) also conclude that MWP-1B is essentially absent or very small.",
+          "quote": "as Carlson and Clark (2012) and Lambeck et al. (2014) also conclude in their recent reviews of deglacial sea levels at the global scale",
+          "source": {
+            "class": "curated",
+            "credit": "Édouard Bard, Bruno Hamelin, Pierre Deschamps, Gilbert F. Camoin · 2016",
+            "title": "Comment on “Younger Dryas sea level and meltwater pulse 1B recorded in Barbados reefal crest coral Acropora palmata” by N. A. Abdul et al.",
+            "url": "https://doi.org/10.1002/2016pa002979"
+          },
+          "stance": "disputes",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "meltwater-pulse-1b-e5c731e7",
+          "note": "Great Barrier Reef drilling does not support the Barbados record of MWP-1B as an abrupt global sea-level step greater than 11 m.",
+          "quote": "do not support the Barbados record of MWP-1B as an abrupt step in global sea level, with a magnitude > 11 m",
+          "source": {
+            "class": "curated",
+            "credit": "Jody Michael Webster, Yūsuke Yokoyama, Marc Humblet, Juan Carlos Braga et al. · 2025",
+            "title": "Constraints on sea-level rise during meltwater pulse 1B from the Great Barrier Reef",
+            "url": "https://doi.org/10.1038/s41467-025-59858-0"
+          },
+          "stance": "disputes",
+          "topic": "extent"
+        }
+      ],
+      "evidence": [
+        [
+          13.1,
+          -59.6,
+          "Barbados · reef-crest corals show about 14 m of rise",
+          "https://doi.org/10.1002/2015PA002847"
+        ],
+        [
+          -17.55,
+          -149.5,
+          "Tahiti · boreholes show no sharp jump",
+          "https://doi.org/10.1126/science.1180557"
+        ],
+        [
+          -19.7,
+          150.3,
+          "Great Barrier Reef · drilled reefs cap the rise at about 10 m",
+          "https://doi.org/10.1038/s41467-025-59858-0"
+        ]
+      ],
+      "glyph": "melt",
+      "id": "meltwater-pulse-1b",
+      "map": {
+        "evidence_view": [
+          -5,
+          -120,
+          1.1
+        ],
+        "view": [
+          13.1,
+          -59.6,
+          4
+        ]
+      },
+      "scope": "global",
+      "source": "https://en.wikipedia.org/wiki/Meltwater_pulse_1B",
+      "summary": "A second burst of sea-level rise at the end of the Younger Dryas. Barbados corals record about 14 metres of rise between roughly 11,450 and 11,100 years ago. Tahiti and the Great Barrier Reef show a smaller or gradual rise, so its size is disputed.",
+      "title": "Meltwater pulse 1B"
     },
     {
       "bp": 8150,
@@ -502,6 +671,18 @@
           -3.2,
           "Firth of Forth · coastal deposits",
           "https://nora.nerc.ac.uk/id/eprint/513298/1/IR_15_043%20%20BGS%20Tsunami%20catalogue%20update.pdf#page=16"
+        ],
+        [
+          64.867,
+          1.3,
+          "Storegga Slide · two major landslides in the revised reconstruction",
+          "https://www.nature.com/articles/s43247-023-00710-y"
+        ],
+        [
+          54.7,
+          2.0,
+          "Doggerland · low ground flooded by the tsunami",
+          "https://doi.org/10.4312/dp.35.1"
         ]
       ],
       "glyph": "wave",
@@ -693,6 +874,18 @@
           -121.4,
           "Upper Skagit · lake sediment",
           "https://www.usgs.gov/publications/deposition-mount-mazama-tephra-a-landslide-dammed-lake-upper-skagit-river-state"
+        ],
+        [
+          42.94,
+          -122.1,
+          "Crater Lake · 8 by 10 km caldera left by the collapse",
+          "https://doi.org/10.3133/sir20175022j1"
+        ],
+        [
+          47.7,
+          -88.0,
+          "Lake Superior · Mazama cryptotephra in lake cores",
+          "https://doi.org/10.1130/g39394.1"
         ]
       ],
       "glyph": "eruption",
@@ -701,9 +894,9 @@
         "caption": "Stripes show the approximate minimum extent of ashfall.",
         "credit": "USGS · distribution map",
         "evidence_view": [
-          46,
-          -117,
-          2.25
+          45,
+          -106,
+          1.7
         ],
         "origin": [
           42.94,
@@ -786,6 +979,252 @@
       "source": "https://www.usgs.gov/volcanoes/crater-lake/science/eruption-history-mount-mazama-and-crater-lake-caldera",
       "summary": "A major eruption in present-day Oregon left the caldera that now holds Crater Lake. Ash spread across much of western North America.",
       "title": "Mount Mazama eruption"
+    },
+    {
+      "bp": 4750,
+      "claims": [
+        {
+          "author": "researcher",
+          "id": "burckle-impact-878290f8",
+          "note": "Burckle Crater's position was determined in 2006 by the Holocene Impact Working Group using prehistoric chevron dune formations in Australia and Madagascar.",
+          "quote": "Burckle Crater's position was determined in 2006 by the Holocene Impact Working Group using prehistoric chevron dune formations in Australia and Madagascar .",
+          "source": {
+            "class": "curated",
+            "credit": "Wikipedia contributors · CC BY-SA 4.0",
+            "title": "Burckle Crater",
+            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-69b4ab53",
+          "note": "The Holocene Impact Working Group proposes the Burckle feature to be an impact crater.",
+          "quote": "A team of Earth scientists called the Holocene Impact Working Group proposes the feature to be an impact crater",
+          "source": {
+            "class": "curated",
+            "credit": "Wikipedia contributors · CC BY-SA 4.0",
+            "title": "Burckle Crater",
+            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-e6e6a998",
+          "note": "Other geologists dispute the claims that the Burckle feature is an impact crater.",
+          "quote": "these claims are disputed by other geologists",
+          "source": {
+            "class": "curated",
+            "credit": "Wikipedia contributors · CC BY-SA 4.0",
+            "title": "Burckle Crater",
+            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
+          },
+          "stance": "disputes",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-a6155d27",
+          "note": "The Burckle crater is an undersea topographic feature about 29 kilometres (18 mi; 16 nmi) in diameter in the southwestern Indian Ocean.",
+          "quote": "The Burckle crater is an undersea topographic feature about 29 kilometres (18 mi; 16 nmi) in diameter in the southwestern Indian Ocean .",
+          "source": {
+            "class": "curated",
+            "credit": "Wikipedia contributors · CC BY-SA 4.0",
+            "title": "Burckle Crater",
+            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-1f7c971b",
+          "note": "Burckle Crater lies about 3,810 metres (12,500 ft) below the surface in the southern Indian Ocean.",
+          "quote": "Burckle Crater lies 3,810 metres (12,500 ft) below the surface in the southern Indian Ocean at 30°51′54″S 61°21′54″E ﻿ / ﻿ 30.865°S 61.365°E ﻿ / -30.865; 61.365 .",
+          "source": {
+            "class": "curated",
+            "credit": "Wikipedia contributors · CC BY-SA 4.0",
+            "title": "Burckle Crater",
+            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
+          },
+          "stance": "supports",
+          "topic": "extent"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-01bb79ec",
+          "note": "In southern Madagascar the chevron deposits record tsunami run-up of up to 205 m above sea level, reaching 45 km inland along the chevron axis.",
+          "quote": "In southern Madagascar we have documented evidence for tsunami wave run-up reaching 205 m above the sea-level and penetrating up to 45 km inland along the strike of the chevron axis.",
+          "source": {
+            "class": "curated",
+            "credit": "Abbott et al. · AvH6 conference 2010",
+            "title": "Largest natural catastrophes in Holocene and their possible connection with comet-asteroid impacts on the Earth",
+            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2010_Abstract_Largest_Catastrophes.html"
+          },
+          "stance": "supports",
+          "topic": "effect"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-03baa946",
+          "note": "Chevron dunes do not follow the prevailing wind, form where there are no beaches and hold grains over 2 mm, which the authors read as tsunami deposits rather than wind-blown sand.",
+          "quote": "Chevron dunes are not oriented in the direction of the prevailing wind, they can form where there are no beaches, and they contain grains larger than 2 mm in diameter.",
+          "source": {
+            "class": "curated",
+            "credit": "Abbott et al. · GSA Annual Meeting 2006",
+            "title": "Impact craters as sources of megatsunami generated chevron dunes",
+            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Chevrons_Megatsunami.html"
+          },
+          "stance": "supports",
+          "topic": "effect"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-adb29481",
+          "note": "Ejecta attributed to the Burckle crater contain meteorite fragments, impact glass, oceanic mantle fragments and impact spherules.",
+          "quote": "The impact ejecta from Burckle crater contain meteorite fragments, impact glass, oceanic mantle fragments, and impact spherules.",
+          "source": {
+            "class": "curated",
+            "credit": "Abbott et al. · GSA Annual Meeting 2006",
+            "title": "Impact craters as sources of megatsunami generated chevron dunes",
+            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Chevrons_Megatsunami.html"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-bc68425d",
+          "note": "The impact glasses contain no potassium, so they cannot come from continental rock.",
+          "quote": "The impact glasses have no K and cannot be continental in origin.",
+          "source": {
+            "class": "curated",
+            "credit": "Abbott et al. · GSA Annual Meeting 2006",
+            "title": "Impact craters as sources of megatsunami generated chevron dunes",
+            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Chevrons_Megatsunami.html"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-d9cf3c85",
+          "note": "A deep-sea core layer near the crater holds pure nickel with melted droplets; pure nickel melts at 1453°C, which the authors attribute to an impact.",
+          "quote": "One sample contains pure Ni with drops of oxidized Ni. Because pure Ni melts at 1453°C, it is very likely that the drops formed during an impact.",
+          "source": {
+            "class": "curated",
+            "credit": "Abbott et al. · The Atlantis Hypothesis 2006",
+            "title": "Burckle abyssal impact crater: Did this impact produce a global deluge?",
+            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Burckle.html"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-2657a43a",
+          "note": "Abbott and colleagues date the event to around 2807 BC.",
+          "quote": "We date the event to around 2807 B.C.",
+          "source": {
+            "class": "curated",
+            "credit": "Abbott et al. · The Atlantis Hypothesis 2006",
+            "title": "Burckle abyssal impact crater: Did this impact produce a global deluge?",
+            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Burckle.html"
+          },
+          "stance": "supports",
+          "topic": "date"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-56595eaf",
+          "note": "A 2010 summary by the same group places the Indian Ocean impact at about 2300–2800 BC.",
+          "quote": "one in the Indian Ocean about 2300-2800 BC",
+          "source": {
+            "class": "curated",
+            "credit": "Abbott et al. · AvH6 conference 2010",
+            "title": "Largest natural catastrophes in Holocene and their possible connection with comet-asteroid impacts on the Earth",
+            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2010_Abstract_Largest_Catastrophes.html"
+          },
+          "stance": "supports",
+          "topic": "date"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-dbd370ca",
+          "note": "The top layer of cores near the proposed craters in the Indian Ocean and the Gulf of Carpentaria holds quench-textured magnetite spherules, carbon spherules, teardrop tektites and glassy material.",
+          "quote": "the presence of high magnetic susceptibility, quench textured magnetite spherules and nearly pure carbon spherules, teardrop-shaped tektites with a trail of ablation, and a vitreous material",
+          "source": {
+            "class": "curated",
+            "credit": "Abbott et al. · AvH6 conference 2010",
+            "title": "Largest natural catastrophes in Holocene and their possible connection with comet-asteroid impacts on the Earth",
+            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2010_Abstract_Largest_Catastrophes.html"
+          },
+          "stance": "supports",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-841d6531",
+          "note": "Chevron dunes were first described as wind-blown landforms, in southwestern Egypt and northern Sudan.",
+          "quote": "V-shaped chevron dunes were first described as a wind-blown formation by Maxwell and Haynes (1989) in south-western Egypt and the northern Sudan",
+          "source": {
+            "class": "curated",
+            "credit": "Abbott et al. · AvH6 conference 2010",
+            "title": "Largest natural catastrophes in Holocene and their possible connection with comet-asteroid impacts on the Earth",
+            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2010_Abstract_Largest_Catastrophes.html"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "burckle-impact-ed7c9d82",
+          "note": "Bourgeois and Weiss (2009) modelled a tsunami and argued that the chevrons fit wind-blown deposition better than a megatsunami.",
+          "quote": "Using a computer model to simulate a tsunami, they argued that the structures are more consistent with aeolian processes.",
+          "source": {
+            "class": "curated",
+            "credit": "Wikipedia contributors · CC BY-SA 4.0",
+            "title": "Burckle Crater",
+            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
+          },
+          "stance": "disputes",
+          "topic": "cause"
+        }
+      ],
+      "evidence": [
+        [
+          -30.865,
+          61.365,
+          "Burckle crater · proposed 29 km impact crater, 3.8 km deep",
+          "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Burckle.html"
+        ],
+        [
+          -25.0167,
+          44.1771,
+          "Fenambosy chevron · proposed megatsunami deposit",
+          "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Chevrons_Megatsunami.html"
+        ]
+      ],
+      "glyph": "comet",
+      "id": "burckle-impact",
+      "map": {
+        "origin": [
+          -30.865,
+          61.365
+        ],
+        "view": [
+          -28,
+          53,
+          2.0
+        ]
+      },
+      "scope": "regional",
+      "source": "https://en.wikipedia.org/wiki/Burckle_Crater",
+      "summary": "A proposed comet or asteroid impact in the southern Indian Ocean around 2800 BC. The Holocene Impact Working Group links a 29 km seafloor crater to giant wedge-shaped sand ridges in Madagascar, which it reads as megatsunami deposits. The crater has never been sampled and the impact is not confirmed. Critics argue the ridges are wind-blown dunes.",
+      "title": "Burckle impact"
     }
   ]
 }

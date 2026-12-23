@@ -77,7 +77,7 @@
     {
       "author": "researcher",
       "glyphs": [
-        "core"
+        "tool"
       ],
       "id": "dholavira-54b8b950",
       "kind": "observation",
@@ -98,7 +98,7 @@
       "author": "researcher",
       "glyphs": [
         "bead",
-        "core"
+        "hole"
       ],
       "id": "dholavira-66e7a8e5",
       "kind": "observation",
@@ -118,7 +118,7 @@
     {
       "author": "researcher",
       "glyphs": [
-        "core"
+        "hole"
       ],
       "id": "dholavira-688e13fb",
       "kind": "observation",
@@ -354,6 +354,68 @@
         "url": "https://en.wikipedia.org/wiki/Dholavira"
       },
       "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Lalit Gajjer",
+      "credit": "Lalit Gajjer · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Dholavira · DHOLAVIRA SITE",
+      "license": "CC BY-SA 4.0",
+      "place": "Dholavira",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DHOLAVIRA_SITE_%2824%29.jpg/500px-DHOLAVIRA_SITE_%2824%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:DHOLAVIRA_SITE_%2824%29.jpg"
+    },
+    {
+      "author": "Rama's Arrow",
+      "credit": "Rama's Arrow · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Dholavira · One of the water reservoirs, with steps, at Dholavira",
+      "license": "CC BY-SA 3.0",
+      "place": "Dholavira",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Dholavira1.JPG/500px-Dholavira1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dholavira1.JPG"
+    },
+    {
+      "author": "Prof Ranga Sai",
+      "credit": "Prof Ranga Sai · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Dholavira · The Well at ancient Harappan city of Dholavira",
+      "license": "CC BY-SA 4.0",
+      "place": "Dholavira",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Well_at_ancient_Harappan_city_of_Dholavira.jpg/500px-Well_at_ancient_Harappan_city_of_Dholavira.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Well_at_ancient_Harappan_city_of_Dholavira.jpg"
+    },
+    {
+      "author": "Rahul Zota",
+      "credit": "Rahul Zota · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Dholavira · East gate",
+      "license": "CC BY-SA 4.0",
+      "place": "Dholavira",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Dholavira.jpg/500px-Dholavira.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dholavira.jpg"
+    },
+    {
+      "author": "Prof Ranga Sai",
+      "credit": "Prof Ranga Sai · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Dholavira · Circular houses of Dholavira - an ancient Harappan City",
+      "license": "CC BY-SA 4.0",
+      "place": "Dholavira",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Cicular_houses_Dholavira.jpg/500px-Cicular_houses_Dholavira.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cicular_houses_Dholavira.jpg"
+    },
+    {
+      "author": "Rahul Zota",
+      "credit": "Rahul Zota · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Dholavira · North gate",
+      "license": "CC BY-SA 4.0",
+      "place": "Dholavira",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Dholavira-1.jpg/500px-Dholavira-1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dholavira-1.jpg"
     }
   ],
   "site": "Dholavira"

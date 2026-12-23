@@ -97,5 +97,57 @@
       "young": 4200
     }
   ],
+  "images": [
+    {
+      "author": "663highland",
+      "credit": "663highland · CC BY 2.5",
+      "kind": "Images",
+      "label": "Sannai-Maruyama · 140913 Sannai-Maruyama site Aomori Japan01bs6bs",
+      "license": "CC BY 2.5",
+      "place": "Sannai-Maruyama",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/140913_Sannai-Maruyama_site_Aomori_Japan01bs6bs6.jpg/500px-140913_Sannai-Maruyama_site_Aomori_Japan01bs6bs6.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:140913_Sannai-Maruyama_site_Aomori_Japan01bs6bs6.jpg"
+    },
+    {
+      "author": "Perezoso",
+      "credit": "Perezoso · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sannai-Maruyama · Elevated storehouse at Sannai-Maruyama",
+      "license": "CC BY-SA 3.0",
+      "place": "Sannai-Maruyama",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/SannaiPiloti.jpg/500px-SannaiPiloti.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:SannaiPiloti.jpg"
+    },
+    {
+      "author": "Perezoso",
+      "credit": "Perezoso · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sannai-Maruyama · Reconstruction of a Jōmon period longhouse at Sannai-Maruyama. Only a few longhouses were found; they may have been meeting halls or workshops.",
+      "license": "CC BY-SA 3.0",
+      "place": "Sannai-Maruyama",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/SannaiCommun.jpg/500px-SannaiCommun.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:SannaiCommun.jpg"
+    },
+    {
+      "author": "Perezoso",
+      "credit": "Perezoso · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sannai-Maruyama · Ento style pottery recovered from Sannai-Maruyama. The word \"Ento\" means \"cylindrical\". This vessel is a long structure with a wide orifice at the top",
+      "license": "CC BY-SA 3.0",
+      "place": "Sannai-Maruyama",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/SannaiPoterie1.jpg/500px-SannaiPoterie1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:SannaiPoterie1.jpg"
+    },
+    {
+      "author": "Shōtei Takahashi",
+      "credit": "Shōtei Takahashi · Public domain",
+      "kind": "Images",
+      "label": "Sannai-Maruyama · Elevated storehouse at Sannai-Maruyama",
+      "license": "Public domain",
+      "place": "Sannai-Maruyama",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Shiki_no_Fuji%2C_%C5%8Cmuro_fukin_by_Takahashi_Sh%C5%8Dtei.jpg/500px-Shiki_no_Fuji%2C_%C5%8Cmuro_fukin_by_Takahashi_Sh%C5%8Dtei.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shiki_no_Fuji%2C_%C5%8Cmuro_fukin_by_Takahashi_Sh%C5%8Dtei.jpg"
+    }
+  ],
   "site": "Sannai-Maruyama"
 }

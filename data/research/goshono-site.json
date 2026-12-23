@@ -81,5 +81,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "小池 隆",
+      "credit": "小池 隆 · CC BY 3.0",
+      "kind": "Images",
+      "label": "Goshono Site · 御所野遺跡の復元竪穴建物",
+      "license": "CC BY 3.0",
+      "place": "Goshono Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/%E5%BE%A1%E6%89%80%E9%87%8E%E9%81%BA%E8%B7%A1%E3%81%AE%E5%BE%A9%E5%85%83%E7%AB%AA%E7%A9%B4%E5%BB%BA%E7%89%A9.jpg/500px-%E5%BE%A1%E6%89%80%E9%87%8E%E9%81%BA%E8%B7%A1%E3%81%AE%E5%BE%A9%E5%85%83%E7%AB%AA%E7%A9%B4%E5%BB%BA%E7%89%A9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%BE%A1%E6%89%80%E9%87%8E%E9%81%BA%E8%B7%A1%E3%81%AE%E5%BE%A9%E5%85%83%E7%AB%AA%E7%A9%B4%E5%BB%BA%E7%89%A9.jpg"
+    }
+  ],
   "site": "Goshono Site"
 }

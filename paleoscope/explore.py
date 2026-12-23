@@ -233,10 +233,12 @@ def _has_tavily():
         return False
 
 
-def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, sites=None, confirmed_only=False):
+def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, sites=None, confirmed_only=False,
+                 topic=''):
     """Research one site with Curiosity v3. A dry run (send false) spends nothing and writes no research file;
     it may cache a free seed packet (Wikipedia and OpenAlex) when none exists yet. With confirmed_only a paid run
-    of a site whose article would come from a search hit is skipped (returns {site, skipped}) before any call."""
+    of a site whose article would come from a search hit is skipped (returns {site, skipped}) before any call.
+    A topic is searched from every side first (its evidence, criticism and alternatives), as for an event."""
     found = resolve(name, known_sites() if sites is None else sites, fetch=fetch)
     site = found['site']
     wiki = found['wikipedia']
@@ -251,8 +253,10 @@ def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, si
     if (differs or flagship.is_fallback(site)) and not flagship.prepare(site, slug=wiki) and differs:
         raise ValueError(f'{site}: the seed packet (Wikipedia article {wiki!r} and papers) could not be built; nothing was run or written')
     tavily = send and _has_tavily()
+    if send:
+        flagship.check_pictures(site)   # free Commons licence check, so the run can attach reusable photos
     report = curiosity_v3.run(site, send=send, discover=send, tavily=tavily, vision=vision and send,
-                              flagship_home=flagship.HOME)
+                              flagship_home=flagship.HOME, **({'questions': event_terms(topic)} if topic else {}))
     sources = [d.get('url') for d in report.get('sourceDocuments') or [] if isinstance(d, dict) and d.get('url')]
     if not send:
         return dict(site=site, wikipedia=wiki, searched=searched, sources=sources,
@@ -300,6 +304,27 @@ def replay_report(path, *, dataset=False, fetch=None):
         raise ValueError(f'{path} is a catastrophe report; replay supports site reports only')
     found = resolve(report['site'], known_sites(), fetch=fetch)
     return _write_site(found['site'], found['record'], report, dataset=dataset)
+
+
+def add_pictures(only=(), *, dataset=False):
+    """Check the Commons licences of each site's seed-packet photos (free, no model call) and merge the reusable
+    ones into the local layer, or the dataset. Sites without a cached packet are left out. Returns one row per
+    site: {site, checked, images}."""
+    wanted = {ds.slug(n) for n in only}
+    names = [s['name'] for s in known_sites() if not wanted or ds.slug(s['name']) in wanted]
+    rows, docs = [], []
+    for site in names:
+        if not (flagship.HOME / f'{site}.json').exists():
+            continue
+        checked = flagship.check_pictures(site)
+        photos = curiosity_v3.collect_photos(site, [], flagship.HOME)
+        images = to_images(dict(merged=dict(photos=curiosity_v3.to_flagship_photos(photos))))
+        rows.append(dict(site=site, checked=checked, images=len(images)))
+        if images:
+            docs.append(dict(site=site, claims=[], images=images))
+    if docs:
+        ds.merge_docs(docs, into=ds.DATA if dataset else ds.LOCAL, seeds=dataset)
+    return rows
 
 
 # Every site ---------------------------------------------------------------------------------------
@@ -701,11 +726,14 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description='Explore a site or catastrophe with Curiosity v3 and write dataset claims.')
     parser.add_argument('name', nargs='?', help='Any site name; unknown names are looked up on Wikipedia')
     parser.add_argument('--event', metavar='NAME', help='Research a catastrophe instead of a site')
-    parser.add_argument('--topic', default='', help='With --event: the question to search from every side, e.g. impact')
+    parser.add_argument('--topic', default='',
+                        help='With a site name or --event: a question to search from every side, e.g. impact')
     parser.add_argument('--all', action='store_true',
                         help='Every catalogue and research site in turn, into the local layer only')
     parser.add_argument('--from-report', metavar='PATH',
                         help='Write a kept private site report into the local layer (or --dataset); no model call')
+    parser.add_argument('--pictures', action='store_true',
+                        help='Check the Commons licences of every site\'s photos (free) and add the reusable ones')
     parser.add_argument('--send', action='store_true', help='Make the paid model calls and write results')
     parser.add_argument('--dataset', action='store_true',
                         help='Write to data/research (data/events.json with --event) instead of local/research')
@@ -716,11 +744,19 @@ def main(argv=None):
     parser.add_argument('--stop-after', type=int, default=STOP_AFTER, metavar='N',
                         help=f'With --all: stop after N consecutive sites whose model calls all failed (default {STOP_AFTER})')
     args = parser.parse_args(argv)
-    modes = [m for m in ('name', 'event', 'all', 'from_report') if getattr(args, m)]
+    modes = [m for m in ('name', 'event', 'all', 'from_report', 'pictures') if getattr(args, m)]
     if len(modes) != 1:
-        parser.error('give one of: a site name, --event NAME, --all or --from-report PATH')
-    if args.topic and not args.event:
-        parser.error('--topic needs --event')
+        parser.error('give one of: a site name, --event NAME, --all, --from-report PATH or --pictures')
+    if args.pictures:
+        if args.send or args.force or args.limit is not None or args.stop_after != STOP_AFTER:
+            parser.error('--pictures makes no model call; it takes only --only and --dataset')
+        rows = add_pictures(args.only, dataset=args.dataset)
+        print(f"{len(rows)} sites; {sum(r['checked'] for r in rows)} photo licences checked; "
+              f"{sum(1 for r in rows if r['images'])} sites have reusable photos "
+              f"({sum(r['images'] for r in rows)} in all), added to the {'dataset' if args.dataset else 'local layer'}")
+        return
+    if args.topic and not (args.event or args.name):
+        parser.error('--topic needs a site name or --event')
     if (args.force or args.limit is not None or args.only or args.stop_after != STOP_AFTER) and not args.all:
         parser.error('--force, --limit, --only and --stop-after need --all')
     if args.all and args.dataset:
@@ -738,7 +774,8 @@ def main(argv=None):
         elif args.event:
             out = explore_event(args.event, topic=args.topic, send=args.send, dataset=args.dataset)
         else:
-            out = explore_site(args.name, send=args.send, dataset=args.dataset, vision=not args.no_vision)
+            out = explore_site(args.name, send=args.send, dataset=args.dataset, vision=not args.no_vision,
+                               topic=args.topic)
     except r.QuotaSpent as e:
         sys.exit(f'explore: stopped: {e}. Run the same command again after the reset; nothing was spent or written for this run.')
     except ValueError as e:

@@ -209,5 +209,17 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Ingo Mehling",
+      "credit": "Ingo Mehling · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Cahuachi · Adobe pyramids at Cahuachi",
+      "license": "CC BY-SA 3.0",
+      "place": "Cahuachi",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Cahuachi.jpg/500px-Cahuachi.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cahuachi.jpg"
+    }
+  ],
   "site": "Cahuachi"
 }

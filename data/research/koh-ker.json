@@ -320,5 +320,97 @@
       "young": 1000
     }
   ],
+  "images": [
+    {
+      "author": "(WT-en) Peaceofangkor at English Wikivoyage",
+      "credit": "(WT-en) Peaceofangkor at English Wikivoyage · Public domain",
+      "kind": "Images",
+      "label": "Koh Ker · 0505280017PThompyramid",
+      "license": "Public domain",
+      "place": "Koh Ker",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/0505280017PThompyramid.jpg/500px-0505280017PThompyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:0505280017PThompyramid.jpg"
+    },
+    {
+      "author": "fxru",
+      "credit": "fxru · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Koh Ker · Ancient script from the ruins of Koh Ker",
+      "license": "CC BY-SA 2.0",
+      "place": "Koh Ker",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Koh_Ker_script_%282006b%29.jpg/500px-Koh_Ker_script_%282006b%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Koh_Ker_script_%282006b%29.jpg"
+    },
+    {
+      "author": "PsamatheM",
+      "credit": "PsamatheM · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Koh Ker · Tower at Koh Ker",
+      "license": "CC BY-SA 4.0",
+      "place": "Koh Ker",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/04-Koh_Ker-nX-10.jpg/500px-04-Koh_Ker-nX-10.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:04-Koh_Ker-nX-10.jpg"
+    },
+    {
+      "author": "sailko",
+      "credit": "sailko · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Koh Ker · Statue of Brahma , Koh Ker style, 925-950 ca., Musée Guimet, Paris.",
+      "license": "CC BY-SA 3.0",
+      "place": "Koh Ker",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Cambogia%2C_brahma%2C_da_dintorni_di_vat_baset%2C_stile_di_koh_ker%2C_925-950_ca._03.JPG/500px-Cambogia%2C_brahma%2C_da_dintorni_di_vat_baset%2C_stile_di_koh_ker%2C_925-950_ca._03.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Cambogia%2C_brahma%2C_da_dintorni_di_vat_baset%2C_stile_di_koh_ker%2C_925-950_ca._03.JPG"
+    },
+    {
+      "author": "PsamatheM",
+      "credit": "PsamatheM · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Koh Ker · View of the seven tiered pyramid at Koh Ker",
+      "license": "CC BY-SA 4.0",
+      "place": "Koh Ker",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/04-Koh_Ker-nX-18.jpg/500px-04-Koh_Ker-nX-18.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:04-Koh_Ker-nX-18.jpg"
+    },
+    {
+      "author": "BluesyPete",
+      "credit": "BluesyPete · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Koh Ker · Prasat Pram",
+      "license": "CC BY-SA 3.0",
+      "place": "Koh Ker",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/KohKer_LePrasatBram.jpg/500px-KohKer_LePrasatBram.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:KohKer_LePrasatBram.jpg"
+    },
+    {
+      "author": "PsamatheM",
+      "credit": "PsamatheM · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Koh Ker · Prasat Neang Khmau showing fire-scarred walls",
+      "license": "CC BY-SA 4.0",
+      "place": "Koh Ker",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/03-Prasat_Neang_Khmau%2C_Koh_Ker-nX-4.jpg/500px-03-Prasat_Neang_Khmau%2C_Koh_Ker-nX-4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:03-Prasat_Neang_Khmau%2C_Koh_Ker-nX-4.jpg"
+    },
+    {
+      "author": "BluesyPete",
+      "credit": "BluesyPete · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Koh Ker · Ruins of Prasat Krachap",
+      "license": "CC BY-SA 3.0",
+      "place": "Koh Ker",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Cambodge-1223.jpg/500px-Cambodge-1223.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cambodge-1223.jpg"
+    },
+    {
+      "author": "BluesyPete",
+      "credit": "BluesyPete · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Koh Ker · Banteay Peechean",
+      "license": "CC BY-SA 3.0",
+      "place": "Koh Ker",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/KohKer_BanteayPichean.jpg/500px-KohKer_BanteayPichean.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:KohKer_BanteayPichean.jpg"
+    }
+  ],
   "site": "Koh Ker"
 }

@@ -115,5 +115,87 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Midnightblueowl at English Wikipedia",
+      "credit": "Midnightblueowl at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Rollright Stones · The King's Men stone circle, Rollright Stones",
+      "license": "CC BY-SA 3.0",
+      "place": "Rollright Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/The_King%27s_Men_stone_circle%2C_Rollright_Stones.jpg/500px-The_King%27s_Men_stone_circle%2C_Rollright_Stones.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_King%27s_Men_stone_circle%2C_Rollright_Stones.jpg"
+    },
+    {
+      "author": "Joan Blaeu",
+      "credit": "Joan Blaeu · Public domain",
+      "kind": "Images",
+      "label": "Rollright Stones · The Rollright Stones in 1645, with the King's Men in the middle, the Whispering Knights at the bottom right, and the King Stone at the middle right",
+      "license": "Public domain",
+      "place": "Rollright Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Rollright_Stones_-_Kings_Men_Blaeu_1645-1662_GMG1128-117_.jpg/500px-Rollright_Stones_-_Kings_Men_Blaeu_1645-1662_GMG1128-117_.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Rollright_Stones_-_Kings_Men_Blaeu_1645-1662_GMG1128-117_.jpg"
+    },
+    {
+      "author": "Midnightblueowl",
+      "credit": "Midnightblueowl · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Rollright Stones · The Whispering Knights, 2011.",
+      "license": "CC BY-SA 3.0",
+      "place": "Rollright Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Whispering_Knights.jpg/500px-Whispering_Knights.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Whispering_Knights.jpg"
+    },
+    {
+      "author": "Midnightblueowl",
+      "credit": "Midnightblueowl · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Rollright Stones · The King's Men circle in 2011",
+      "license": "CC BY-SA 3.0",
+      "place": "Rollright Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Rollrights_21.JPG/500px-Rollrights_21.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Rollrights_21.JPG"
+    },
+    {
+      "author": "AdamMIbbotson",
+      "credit": "AdamMIbbotson · CC BY 4.0",
+      "kind": "Images",
+      "label": "Rollright Stones · A comparison between the layout of Swinside stone circle and the King's Men",
+      "license": "CC BY 4.0",
+      "place": "Rollright Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Swinside_and_Rollright_Stones_plan_comparison.jpg/500px-Swinside_and_Rollright_Stones_plan_comparison.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Swinside_and_Rollright_Stones_plan_comparison.jpg"
+    },
+    {
+      "author": "Midnightblueowl",
+      "credit": "Midnightblueowl · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Rollright Stones · The largest stone in the King's Men",
+      "license": "CC BY-SA 3.0",
+      "place": "Rollright Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Rollrights_King%27s_Men.jpg/500px-Rollrights_King%27s_Men.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Rollrights_King%27s_Men.jpg"
+    },
+    {
+      "author": "Midnightblueowl at English Wikipedia",
+      "credit": "Midnightblueowl at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Rollright Stones · The King Stone, 2011",
+      "license": "CC BY-SA 3.0",
+      "place": "Rollright Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Rollright_King_Stone_2011.JPG/500px-Rollright_King_Stone_2011.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Rollright_King_Stone_2011.JPG"
+    },
+    {
+      "author": "William Stukeley",
+      "credit": "William Stukeley · Public domain",
+      "kind": "Images",
+      "label": "Rollright Stones · Stukeley William",
+      "license": "Public domain",
+      "place": "Rollright Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Stukeley_William.jpg/500px-Stukeley_William.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stukeley_William.jpg"
+    }
+  ],
   "site": "Rollright Stones"
 }

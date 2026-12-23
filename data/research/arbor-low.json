@@ -76,5 +76,37 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Michael Allen",
+      "credit": "Michael Allen · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Arbor Low · Arbor low 274167 560a8cc",
+      "license": "CC BY-SA 2.0",
+      "place": "Arbor Low",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Arbor_low_274167_560a8cc3.jpg/500px-Arbor_low_274167_560a8cc3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Arbor_low_274167_560a8cc3.jpg"
+    },
+    {
+      "author": "Thebrainchamber1",
+      "credit": "Thebrainchamber1 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Arbor Low · Arbor Low Henge",
+      "license": "CC BY-SA 4.0",
+      "place": "Arbor Low",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Arbor_Low_8.jpg/500px-Arbor_Low_8.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Arbor_Low_8.jpg"
+    },
+    {
+      "author": "MichaelMaggs",
+      "credit": "MichaelMaggs · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Arbor Low · One of the VR markers, indicating the Victorian area of statutory protection",
+      "license": "CC BY-SA 4.0",
+      "place": "Arbor Low",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/VR_heritage_marker_at_Arbor_Low_henge%2C_Derbyshire.jpg/500px-VR_heritage_marker_at_Arbor_Low_henge%2C_Derbyshire.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:VR_heritage_marker_at_Arbor_Low_henge%2C_Derbyshire.jpg"
+    }
+  ],
   "site": "Arbor Low"
 }

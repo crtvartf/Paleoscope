@@ -111,5 +111,87 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Stevekeiretsu",
+      "credit": "Stevekeiretsu · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ring of Brodgar · Ring of Brodgar, Orkney",
+      "license": "CC BY-SA 3.0",
+      "place": "Ring of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Ring_of_Brodgar%2C_Orkney.jpg/500px-Ring_of_Brodgar%2C_Orkney.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ring_of_Brodgar%2C_Orkney.jpg"
+    },
+    {
+      "author": "Taylor (Lt), War Office official photographer",
+      "credit": "Taylor (Lt), War Office official photographer · Public domain",
+      "kind": "Images",
+      "label": "Ring of Brodgar · Bren gun carriers of the 9th Battalion, Gordon Highlanders pass between the prehistoric standing stones 18 June 1941",
+      "license": "Public domain",
+      "place": "Ring of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Bren_gun_carriers_of_the_9th_Battalion%2C_Gordon_Highlanders_pass_between_the_prehistoric_standing_stones_of_the_Ring_of_Brodgar_on_Orkney%2C_18_June_1941._H10589.jpg/500px-Bren_gun_carriers_of_the_9th_Battalion%2C_Gordon_Highlanders_pass_between_the_prehistoric_standing_stones_of_the_Ring_of_Brodgar_on_Orkney%2C_18_June_1941._H10589.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bren_gun_carriers_of_the_9th_Battalion%2C_Gordon_Highlanders_pass_between_the_prehistoric_standing_stones_of_the_Ring_of_Brodgar_on_Orkney%2C_18_June_1941._H10589.jpg"
+    },
+    {
+      "author": "Nachosan",
+      "credit": "Nachosan · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ring of Brodgar · RingofBrodgar",
+      "license": "CC BY-SA 3.0",
+      "place": "Ring of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/RingofBrodgar.jpg/500px-RingofBrodgar.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:RingofBrodgar.jpg"
+    },
+    {
+      "author": "AlastairG",
+      "credit": "AlastairG · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Ring of Brodgar · Neolithic settlement at Brodgar, (August 2014)",
+      "license": "CC BY-SA 2.0",
+      "place": "Ring of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Neolithic_settlement_at_Brodgar_%28geograph_4125928%29.jpg/500px-Neolithic_settlement_at_Brodgar_%28geograph_4125928%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Neolithic_settlement_at_Brodgar_%28geograph_4125928%29.jpg"
+    },
+    {
+      "author": "Fantoman400",
+      "credit": "Fantoman400 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ring of Brodgar · 1823 woodcut, the Ring of Brodgar & surroundings",
+      "license": "CC BY-SA 3.0",
+      "place": "Ring of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Brodgar_woodcut.jpg/500px-Brodgar_woodcut.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Brodgar_woodcut.jpg"
+    },
+    {
+      "author": "Stephen McKay",
+      "credit": "Stephen McKay · CC BY 2.5",
+      "kind": "Images",
+      "label": "Ring of Brodgar · The Ring of Brodgar",
+      "license": "CC BY 2.5",
+      "place": "Ring of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Brodgar_1.jpg/500px-Brodgar_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Brodgar_1.jpg"
+    },
+    {
+      "author": "Chris",
+      "credit": "Chris · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Ring of Brodgar · The Ring of Brodgar seen from above",
+      "license": "CC BY-SA 2.0",
+      "place": "Ring of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Ring_of_Brodgar%2C_2007%2C_aerial_-_geograph.org.uk_-_3148599.jpg/500px-Ring_of_Brodgar%2C_2007%2C_aerial_-_geograph.org.uk_-_3148599.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ring_of_Brodgar%2C_2007%2C_aerial_-_geograph.org.uk_-_3148599.jpg"
+    },
+    {
+      "author": "David Hawgood",
+      "credit": "David Hawgood · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Ring of Brodgar · Ring of Brodgar",
+      "license": "CC BY-SA 2.0",
+      "place": "Ring of Brodgar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Ring_of_Brodgar_-_geograph.org.uk_-_3768252.jpg/500px-Ring_of_Brodgar_-_geograph.org.uk_-_3768252.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ring_of_Brodgar_-_geograph.org.uk_-_3768252.jpg"
+    }
+  ],
   "site": "Ring of Brodgar"
 }

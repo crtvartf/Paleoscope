@@ -79,5 +79,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Frantisek Trampota",
+      "credit": "Frantisek Trampota · Public domain",
+      "kind": "Images",
+      "label": "Sefer Tepe · Sefer Tepe T-shaped stelae",
+      "license": "Public domain",
+      "place": "Sefer Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Sefer_Tepe_T-stelae.jpg/500px-Sefer_Tepe_T-stelae.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sefer_Tepe_T-stelae.jpg"
+    },
+    {
+      "author": "en:User:Hawkeye58",
+      "credit": "en:User:Hawkeye58 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sefer Tepe · GateOfAugustus",
+      "license": "CC BY-SA 3.0",
+      "place": "Sefer Tepe",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/GateOfAugustus.jpg/500px-GateOfAugustus.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:GateOfAugustus.jpg"
+    }
+  ],
   "site": "Sefer Tepe"
 }

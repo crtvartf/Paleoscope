@@ -125,6 +125,22 @@ class Projection(unittest.TestCase):
         self.assertEqual(v3.map_glyph({"claim": "A ventilation shaft is 55 m deep.", "quote": "ventilation shaft", "probe": "shafts_ventilation"}), "shaft")
         self.assertEqual(v3.map_glyph({"claim": "The site is near the modern town.", "quote": "near the modern town", "probe": "unexcavated_extent"}), "")
 
+    def test_drill_glyphs_only_for_holes_bored_into_stone_by_its_makers(self):
+        glyph = lambda claim: v3.map_glyph({"claim": claim, "quote": "", "probe": "drill_core"})
+        self.assertEqual(glyph("Petrie recorded a tube-drilled hole in a granite sarcophagus."), "hole")
+        self.assertEqual(glyph("Carved marble toes were drilled with dowel holes."), "hole")
+        self.assertEqual(glyph("Artisans drilled through agate and carnelian beads."), "hole")
+        self.assertEqual(glyph("A granite drill core shows a spiral groove."), "core")
+        for modern in ("Two cores were drilled from the stone during conservation work in 1958.",
+                       "Two 1958 drill cores from Stone 58 show the sarsen is a silcrete.",
+                       "A dry core drilling conducted in 2015 revealed the site is larger.",
+                       "Drill sondages in the valley confirmed a harbour wall.",
+                       "A drilled sample section revealed a first cultural layer.",
+                       "Coring beside the temple reached 12 m, with drill bits of steel.",
+                       "The Aubrey holes are a ring of 56 pits.",
+                       "Early postholes suggest a timber structure."):
+            self.assertEqual(glyph(modern), "", modern)
+
 
 class Photos(unittest.TestCase):
     def test_cached_rights_are_reused_without_network(self):
@@ -589,6 +605,40 @@ class EventDiscovery(unittest.TestCase):
         self.assertNotIn("terms", tavily.call_args.kwargs)
         self.assertNotIn("event", model.call_args.kwargs)
         self.assertNotIn("discoveryQueries", report)
+
+    def test_site_questions_are_searched_first_with_site_extraction(self):
+        body = "The Red Pyramid is built of reddish limestone and its casing was removed. " * 4
+        with tempfile.TemporaryDirectory() as tmp, \
+                patch("paleoscope.curiosity_v3.tavily_discover", return_value=[]) as tavily, \
+                patch.object(v3.c2, "discover_sources", return_value=[]) as openalex, \
+                patch.object(v3.c2, "request_model", return_value=[]) as model:
+            tmp = Path(tmp)
+            report = v3.run("Red Pyramid", send=True, discover=True, tavily=True, questions=["red coating"],
+                            docs=[source("https://example.org/rp", "Red Pyramid", body)],
+                            flagship_home=tmp, cache_home=tmp / "cache",
+                            budget=v3.c2.Budget(max_passages=2, max_calls=1))
+        self.assertEqual(tavily.call_args.kwargs["queries"], ["Red Pyramid red coating"])
+        self.assertEqual(openalex.call_args_list[0].kwargs["queries"], ["Red Pyramid red coating"])
+        self.assertNotIn("event", model.call_args.kwargs)
+        self.assertEqual(report["questionQueries"], ["Red Pyramid red coating"])
+        self.assertNotIn("discoveryQueries", report)
+
+    def test_site_question_passages_are_read_first(self):
+        wiki = source("https://en.wikipedia.org/wiki/Red_Pyramid", "Red Pyramid",
+                      " ".join(f"The Red Pyramid chamber {n} has a corbelled roof 12 m high with eleven steps." for n in range(9)),
+                      kind="article")
+        report_page = source("https://example.org/ammonia", "Red Pyramid smell",
+                             "Visitors to the Red Pyramid report a strong ammonia smell in the third chamber.")
+        docs = v3.c2.dedupe_sources([wiki, report_page])
+        passages, _ = v3.c2.select_passages("Red Pyramid", docs, focus=v3.focus_words("ammonia smell in the chambers"))
+        self.assertIn("ammonia", passages[0]["text"])
+        with tempfile.TemporaryDirectory() as tmp, patch.object(v3.c2, "run", return_value={"accepted": [], "usage": {}}) as core:
+            try:
+                v3.run("Red Pyramid", questions=["ammonia smell in the chambers"], docs=[report_page],
+                       flagship_home=Path(tmp), cache_home=Path(tmp) / "cache")
+            except Exception:
+                pass
+        self.assertEqual(core.call_args.kwargs["focus"], ("ammonia", "smell", "chambers"))
 
 
 if __name__ == "__main__":

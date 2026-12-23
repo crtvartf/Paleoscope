@@ -37,6 +37,11 @@ def check(p,width):
         p.mouse.up()
         age=int(p.input_value('#sea'))
         assert (age-before)*direction>0,(age,before)
+        # The window widens on the dragged side instead of sliding, so the fitted phases stay on screen.
+        track=p.locator('#tracks').bounding_box()
+        for bar in p.locator('.phaseBar').all():
+            b=bar.bounding_box()
+            assert b and b['x']>=track['x']-1 and b['x']+b['width']<=track['x']+track['width']+1,(b,track)
         p.wait_for_timeout(150)
         assert int(p.input_value('#sea'))==age
         p.click('#fitHistory')

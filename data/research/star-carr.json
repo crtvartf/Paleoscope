@@ -245,5 +245,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Jonathan Cardy",
+      "credit": "Jonathan Cardy · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Star Carr · Red Deer Stag skull with holes",
+      "license": "CC BY-SA 3.0",
+      "place": "Star Carr",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Star_Carr_headdress_cropped.JPG/500px-Star_Carr_headdress_cropped.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Star_Carr_headdress_cropped.JPG"
+    },
+    {
+      "author": "Jonathan Cardy",
+      "credit": "Jonathan Cardy · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Star Carr · Barbed points",
+      "license": "CC BY-SA 3.0",
+      "place": "Star Carr",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Carr_spear_tips_01.jpg/500px-Star_Carr_spear_tips_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Star_Carr_spear_tips_01.jpg"
+    }
+  ],
   "site": "Star Carr"
 }

@@ -289,5 +289,157 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Joe Wallace",
+      "credit": "Joe Wallace · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · AshikliHoyuk",
+      "license": "CC BY-SA 2.0",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/AshikliHoyuk.jpg/500px-AshikliHoyuk.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:AshikliHoyuk.jpg"
+    },
+    {
+      "author": "Kvaestad",
+      "credit": "Kvaestad · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Panorama made from top of the mound, facing north-west",
+      "license": "CC BY-SA 3.0",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Asikli_Hoyuk_panorama.jpg/500px-Asikli_Hoyuk_panorama.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Asikli_Hoyuk_panorama.jpg"
+    },
+    {
+      "author": "Katpatuka",
+      "credit": "Katpatuka · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Aşıklı Höyük excavations in 2009",
+      "license": "CC BY-SA 3.0",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Asikli-hoyuk.jpg/500px-Asikli-hoyuk.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Asikli-hoyuk.jpg"
+    },
+    {
+      "author": "Kavita Gangal , Graeme R. Sarson, Anvar Shukurov",
+      "credit": "Kavita Gangal , Graeme R. Sarson, Anvar Shukurov · CC BY 4.0",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Earliest calibrated Carbon 14 dates for Aşıklı Höyük as of 2013.",
+      "license": "CC BY 4.0",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Earliest_Carbon_14_dates_for_Asikli_Hoyuk_as_of_2013.jpg/500px-Earliest_Carbon_14_dates_for_Asikli_Hoyuk_as_of_2013.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Earliest_Carbon_14_dates_for_Asikli_Hoyuk_as_of_2013.jpg"
+    },
+    {
+      "author": "Sarah Murray from Palo Alto, CA",
+      "credit": "Sarah Murray from Palo Alto, CA · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Hocker positioned burial found at Aşıklı Höyük",
+      "license": "CC BY-SA 2.0",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Asikli_Hoyuk_sarah_c_murray_6179.jpg/500px-Asikli_Hoyuk_sarah_c_murray_6179.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Asikli_Hoyuk_sarah_c_murray_6179.jpg"
+    },
+    {
+      "author": "Joe Wallace",
+      "credit": "Joe Wallace · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · General view of Aşıklı Höyük.",
+      "license": "CC BY-SA 2.0",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Ashikli_Hoyuk.jpg/500px-Ashikli_Hoyuk.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ashikli_Hoyuk.jpg"
+    },
+    {
+      "author": "Kvaestad",
+      "credit": "Kvaestad · Public domain",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Reconstructed ladder Asikli Hoyuk",
+      "license": "Public domain",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Reconstructed_ladder_Asikli_Hoyuk.JPG/500px-Reconstructed_ladder_Asikli_Hoyuk.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Reconstructed_ladder_Asikli_Hoyuk.JPG"
+    },
+    {
+      "author": "Kvaestad",
+      "credit": "Kvaestad · Public domain",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Deep Sounding Asikli Hoyuk",
+      "license": "Public domain",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Deep_Sounding_Asikli_Hoyuk.JPG/500px-Deep_Sounding_Asikli_Hoyuk.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Deep_Sounding_Asikli_Hoyuk.JPG"
+    },
+    {
+      "author": "Kvaestad",
+      "credit": "Kvaestad · Public domain",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Hearth in house Asikli hoyuk",
+      "license": "Public domain",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Hearth_in_house_Asikli_hoyuk.JPG/500px-Hearth_in_house_Asikli_hoyuk.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Hearth_in_house_Asikli_hoyuk.JPG"
+    },
+    {
+      "author": "Kvaestad",
+      "credit": "Kvaestad · Public domain",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Hearth in house 2 Asikli hoyuk",
+      "license": "Public domain",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Hearth_in_house_2_Asikli_hoyuk.JPG/500px-Hearth_in_house_2_Asikli_hoyuk.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Hearth_in_house_2_Asikli_hoyuk.JPG"
+    },
+    {
+      "author": "Kvaestad",
+      "credit": "Kvaestad · Public domain",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Reconstructed hearth",
+      "license": "Public domain",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Reconstructed_Hearth.JPG/500px-Reconstructed_Hearth.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Reconstructed_Hearth.JPG"
+    },
+    {
+      "author": "Kvaestad",
+      "credit": "Kvaestad · Public domain",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Original Structures Asikli Hoyuk",
+      "license": "Public domain",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Original_Structures_Asikli_Hoyuk.JPG/500px-Original_Structures_Asikli_Hoyuk.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Original_Structures_Asikli_Hoyuk.JPG"
+    },
+    {
+      "author": "Sarah Murray from Palo Alto, CA",
+      "credit": "Sarah Murray from Palo Alto, CA · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Asikli Hoyuk sarah c murray",
+      "license": "CC BY-SA 2.0",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Asikli_Hoyuk_sarah_c_murray_6176.jpg/500px-Asikli_Hoyuk_sarah_c_murray_6176.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Asikli_Hoyuk_sarah_c_murray_6176.jpg"
+    },
+    {
+      "author": "Kvaestad",
+      "credit": "Kvaestad · Public domain",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Reconstructed Structures Asikli Hoyuk",
+      "license": "Public domain",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Reconstructed_Structures_Asikli_Hoyuk.JPG/500px-Reconstructed_Structures_Asikli_Hoyuk.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Reconstructed_Structures_Asikli_Hoyuk.JPG"
+    },
+    {
+      "author": "Kvaestad",
+      "credit": "Kvaestad · Public domain",
+      "kind": "Images",
+      "label": "Aşıklı Höyük · Inside reconstructed building",
+      "license": "Public domain",
+      "place": "Aşıklı Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Inisde_Reconstructed_Structure.JPG/500px-Inisde_Reconstructed_Structure.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Inisde_Reconstructed_Structure.JPG"
+    }
+  ],
   "site": "Aşıklı Höyük"
 }

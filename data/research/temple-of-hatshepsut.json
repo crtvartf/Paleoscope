@@ -246,5 +246,407 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Templo funerario de Hatshepsut, Luxor, Egipto, 2022-04-03, DD",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg/500px-Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_13.jpg"
+    },
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Hatshepsut's expedition to Punt",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Templo_funerario_de_Hatshepsut%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_114.jpg/500px-Templo_funerario_de_Hatshepsut%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_114.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Templo_funerario_de_Hatshepsut%2C_Valle_de_las_Reyes%2C_Luxor%2C_Egipto%2C_2022-04-03%2C_DD_114.jpg"
+    },
+    {
+      "author": "Ovedc",
+      "credit": "Ovedc · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · By ovedc - Temple of Hatshepsut -",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/By_ovedc_-_Temple_of_Hatshepsut_-_01.jpg/500px-By_ovedc_-_Temple_of_Hatshepsut_-_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Temple_of_Hatshepsut_-_01.jpg"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Temple of Hatshepsut, Statue of Horus, Luxor, Egypt",
+      "license": "CC BY 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Temple_of_Hatshepsut%2C_Statue_of_Horus%2C_Luxor%2C_Egypt.jpg/500px-Temple_of_Hatshepsut%2C_Statue_of_Horus%2C_Luxor%2C_Egypt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut%2C_Statue_of_Horus%2C_Luxor%2C_Egypt.jpg"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Temple of Hatshepsut, Luxor, Egypt",
+      "license": "CC BY 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Temple_of_Hatshepsut%2C_Luxor%2C_Egypt.jpg/500px-Temple_of_Hatshepsut%2C_Luxor%2C_Egypt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut%2C_Luxor%2C_Egypt.jpg"
+    },
+    {
+      "author": "Cecioka",
+      "credit": "Cecioka · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Al-Deir Al-Bahari Temple",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Al-Deir_Al-Bahari_Temple_73.jpg/500px-Al-Deir_Al-Bahari_Temple_73.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_73.jpg"
+    },
+    {
+      "author": "Vyacheslav Argenberg",
+      "credit": "Vyacheslav Argenberg · CC BY 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Temple of Hatshepsut, Osirian statues, Luxor, Egypt",
+      "license": "CC BY 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Temple_of_Hatshepsut%2C_Osirian_statues%2C_Luxor%2C_Egypt.jpg/500px-Temple_of_Hatshepsut%2C_Osirian_statues%2C_Luxor%2C_Egypt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut%2C_Osirian_statues%2C_Luxor%2C_Egypt.jpg"
+    },
+    {
+      "author": "Cecioka",
+      "credit": "Cecioka · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Al-Deir Al-Bahari Temple",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Al-Deir_Al-Bahari_Temple_122.jpg/500px-Al-Deir_Al-Bahari_Temple_122.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Al-Deir_Al-Bahari_Temple_122.jpg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Totentempel Hatschepsut Hathorkapelle",
+      "license": "CC BY 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Totentempel_Hatschepsut_Hathorkapelle_12.jpg/500px-Totentempel_Hatschepsut_Hathorkapelle_12.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Totentempel_Hatschepsut_Hathorkapelle_12.jpg"
+    },
+    {
+      "author": "Pavel Špindler",
+      "credit": "Pavel Špindler · CC BY 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Chrám královny Hatšepsovet - panoramio",
+      "license": "CC BY 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Chr%C3%A1m_kr%C3%A1lovny_Hat%C5%A1epsovet_-_panoramio_%2811%29.jpg/500px-Chr%C3%A1m_kr%C3%A1lovny_Hat%C5%A1epsovet_-_panoramio_%2811%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chr%C3%A1m_kr%C3%A1lovny_Hat%C5%A1epsovet_-_panoramio_%2811%29.jpg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Hatschepsut-Tempel",
+      "license": "CC BY 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Hatschepsut-Tempel_09.JPG/500px-Hatschepsut-Tempel_09.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Hatschepsut-Tempel_09.JPG"
+    },
+    {
+      "author": "H. Grobe",
+      "credit": "H. Grobe · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Aegypten1959-033 hg",
+      "license": "CC BY-SA 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Aegypten1959-033_hg.jpg/500px-Aegypten1959-033_hg.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aegypten1959-033_hg.jpg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Deir el-Bahari",
+      "license": "CC BY-SA 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Deir_el-Bahari_09.jpg/500px-Deir_el-Bahari_09.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Deir_el-Bahari_09.jpg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Barque hall of the shrine to Amun",
+      "license": "CC BY 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Totentempel_Hatschepsut_Heiligtum_Amun-Re_Barkenhalle_02.jpg/500px-Totentempel_Hatschepsut_Heiligtum_Amun-Re_Barkenhalle_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Totentempel_Hatschepsut_Heiligtum_Amun-Re_Barkenhalle_02.jpg"
+    },
+    {
+      "author": "A. Parrot",
+      "credit": "A. Parrot · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Altar of the solar cult complex",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Solar_chapel_and_altar%2C_facing_east.jpg/500px-Solar_chapel_and_altar%2C_facing_east.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Solar_chapel_and_altar%2C_facing_east.jpg"
+    },
+    {
+      "author": "Aligatorek",
+      "credit": "Aligatorek · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Entrance to the mortuary cult complex flanked by columns and the coronation ritual",
+      "license": "CC BY-SA 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Alig_Deir_el_Bahari_Polish_Egyptian_mission_326.jpg/500px-Alig_Deir_el_Bahari_Polish_Egyptian_mission_326.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Alig_Deir_el_Bahari_Polish_Egyptian_mission_326.jpg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · A section of the Beautiful Festival of the Valley relief",
+      "license": "CC BY 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Totentempel_Hatschepsut_Festhof_2.Terrasse_04.jpg/500px-Totentempel_Hatschepsut_Festhof_2.Terrasse_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Totentempel_Hatschepsut_Festhof_2.Terrasse_04.jpg"
+    },
+    {
+      "author": "PtitBen at English Wikipedia",
+      "credit": "PtitBen at English Wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Mortuary Temple of Hatshepsut",
+      "license": "Public domain",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Mortuary_Temple_of_Hatshepsut.jpg/500px-Mortuary_Temple_of_Hatshepsut.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mortuary_Temple_of_Hatshepsut.jpg"
+    },
+    {
+      "author": "Dennis G. Jarvis",
+      "credit": "Dennis G. Jarvis · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Flickr - archer10 (Dennis) - Egypt-4B-027 (cropped)",
+      "license": "CC BY-SA 2.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Flickr_-_archer10_%28Dennis%29_-_Egypt-4B-027_%28cropped%29.jpg/500px-Flickr_-_archer10_%28Dennis%29_-_Egypt-4B-027_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_archer10_%28Dennis%29_-_Egypt-4B-027_%28cropped%29.jpg"
+    },
+    {
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "credit": "Warren LeMay from Chicago, IL, United States · CC0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Anubis Chapel, Mortuary Temple of Hatshepsut, Luxor, LG, EGY (cropped)",
+      "license": "CC0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010624633%29_%28cropped%29.jpg/500px-Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010624633%29_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010624633%29_%28cropped%29.jpg"
+    },
+    {
+      "author": "Ovedc",
+      "credit": "Ovedc · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · By ovedc - Temple of Hatshepsut - 61 (cropped)",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/By_ovedc_-_Temple_of_Hatshepsut_-_61_%28cropped%29.jpg/500px-By_ovedc_-_Temple_of_Hatshepsut_-_61_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Temple_of_Hatshepsut_-_61_%28cropped%29.jpg"
+    },
+    {
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "credit": "Warren LeMay from Chicago, IL, United States · CC0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Anubis Chapel, Mortuary Temple of Hatshepsut, Luxor, LG, EGY (Horus)",
+      "license": "CC0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010599421%29_%28Horus%29.jpg/500px-Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010599421%29_%28Horus%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010599421%29_%28Horus%29.jpg"
+    },
+    {
+      "author": "Rémih",
+      "credit": "Rémih · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Hatshepsut temple",
+      "license": "CC BY-SA 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Hatshepsut_temple35.JPG/500px-Hatshepsut_temple35.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Hatshepsut_temple35.JPG"
+    },
+    {
+      "author": "Francesco Gasparetti from Senigallia, Italy",
+      "credit": "Francesco Gasparetti from Senigallia, Italy · CC BY 2.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Flickr - Gaspa - Tempio di Hatshepsut, testa della Regina",
+      "license": "CC BY 2.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Flickr_-_Gaspa_-_Tempio_di_Hatshepsut%2C_testa_della_Regina.jpg/500px-Flickr_-_Gaspa_-_Tempio_di_Hatshepsut%2C_testa_della_Regina.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Tempio_di_Hatshepsut%2C_testa_della_Regina.jpg"
+    },
+    {
+      "author": "Hedwig Storch",
+      "credit": "Hedwig Storch · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Deir el-Bahari",
+      "license": "CC BY-SA 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Deir_el-Bahari_0538.JPG/500px-Deir_el-Bahari_0538.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Deir_el-Bahari_0538.JPG"
+    },
+    {
+      "author": "demonzak",
+      "credit": "demonzak · CC BY 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Qesm Al Wahat Al Khargah, New Valley Governorate, Egypt - panoramio - demonzak",
+      "license": "CC BY 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Qesm_Al_Wahat_Al_Khargah%2C_New_Valley_Governorate%2C_Egypt_-_panoramio_-_demonzak_%2815%29.jpg/500px-Qesm_Al_Wahat_Al_Khargah%2C_New_Valley_Governorate%2C_Egypt_-_panoramio_-_demonzak_%2815%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Qesm_Al_Wahat_Al_Khargah%2C_New_Valley_Governorate%2C_Egypt_-_panoramio_-_demonzak_%2815%29.jpg"
+    },
+    {
+      "author": "Steven C. Price",
+      "credit": "Steven C. Price · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Mortuary-Temple-of-Hatshepsut",
+      "license": "CC BY-SA 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Mortuary-Temple-of-Hatshepsut2.jpg/500px-Mortuary-Temple-of-Hatshepsut2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mortuary-Temple-of-Hatshepsut2.jpg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Totentempel Hatschepsut Heiligtum Amun-Re",
+      "license": "CC BY 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Totentempel_Hatschepsut_Heiligtum_Amun-Re_12.jpg/500px-Totentempel_Hatschepsut_Heiligtum_Amun-Re_12.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Totentempel_Hatschepsut_Heiligtum_Amun-Re_12.jpg"
+    },
+    {
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "credit": "Warren LeMay from Chicago, IL, United States · CC0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Anubis Chapel, Mortuary Temple of Hatshepsut, Luxor, LG, EGY (cropped)",
+      "license": "CC0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010688017%29_%28cropped%29.jpg/500px-Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010688017%29_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010688017%29_%28cropped%29.jpg"
+    },
+    {
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "credit": "Warren LeMay from Chicago, IL, United States · CC0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Punt Colonnade, Mortuary Temple of Hatshepsut, Luxor, LG, EGY (cropped)",
+      "license": "CC0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Punt_Colonnade%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010596273%29_%28cropped%29.jpg/500px-Punt_Colonnade%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010596273%29_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Punt_Colonnade%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010596273%29_%28cropped%29.jpg"
+    },
+    {
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "credit": "Warren LeMay from Chicago, IL, United States · CC0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Erased relief of Seth and Horus blessing Hatshepsut in the Anubis Chapel of the Mortuary Temple of Hatshepsut",
+      "license": "CC0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Erased_relief_of_Seth_and_Horus_blessing_Hatshepsut_in_the_Anubis_Chapel_of_the_Mortuary_Temple_of_Hatshepsut.jpg/500px-Erased_relief_of_Seth_and_Horus_blessing_Hatshepsut_in_the_Anubis_Chapel_of_the_Mortuary_Temple_of_Hatshepsut.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Erased_relief_of_Seth_and_Horus_blessing_Hatshepsut_in_the_Anubis_Chapel_of_the_Mortuary_Temple_of_Hatshepsut.jpg"
+    },
+    {
+      "author": "Warren LeMay from Chicago, IL, United States",
+      "credit": "Warren LeMay from Chicago, IL, United States · CC0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Anubis Chapel, Mortuary Temple of Hatshepsut, Luxor, LG, EGY (Thoth and Amun)",
+      "license": "CC0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010599421%29_%28Thoth_and_Amun%29.jpg/500px-Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010599421%29_%28Thoth_and_Amun%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Anubis_Chapel%2C_Mortuary_Temple_of_Hatshepsut%2C_Luxor%2C_LG%2C_EGY_%2848010599421%29_%28Thoth_and_Amun%29.jpg"
+    },
+    {
+      "author": "Hamerani",
+      "credit": "Hamerani · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Djeser-Djeseru.Hatshepsut's temple",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Djeser-Djeseru.Hatshepsut%27s_temple_%283%29.jpg/500px-Djeser-Djeseru.Hatshepsut%27s_temple_%283%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Djeser-Djeseru.Hatshepsut%27s_temple_%283%29.jpg"
+    },
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Ptolemaic portico of the festival courtyard",
+      "license": "CC BY 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hatschepsut-Tempel_26.JPG/500px-Hatschepsut-Tempel_26.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Hatschepsut-Tempel_26.JPG"
+    },
+    {
+      "author": "H. Grobe",
+      "credit": "H. Grobe · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Aegypten1959-038 hg",
+      "license": "CC BY-SA 3.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Aegypten1959-038_hg.jpg/500px-Aegypten1959-038_hg.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aegypten1959-038_hg.jpg"
+    },
+    {
+      "author": "Louis Ausquichoury",
+      "credit": "Louis Ausquichoury · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Il va falloir construire une éthique touristique",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Il_va_falloir_construire_une_%C3%A9thique_touristique.jpg/500px-Il_va_falloir_construire_une_%C3%A9thique_touristique.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Il_va_falloir_construire_une_%C3%A9thique_touristique.jpg"
+    },
+    {
+      "author": "Carl Malamud",
+      "credit": "Carl Malamud · CC BY 2.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Temple of Hatshepsut, not yet fully reconstructed",
+      "license": "CC BY 2.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Temple_of_Hatshepsut%2C_not_yet_fully_reconstructed.jpg/500px-Temple_of_Hatshepsut%2C_not_yet_fully_reconstructed.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut%2C_not_yet_fully_reconstructed.jpg"
+    },
+    {
+      "author": "LBM1948",
+      "credit": "LBM1948 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Deir el-Bahari 1999",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Deir_el-Bahari_1999_05.jpg/500px-Deir_el-Bahari_1999_05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Deir_el-Bahari_1999_05.jpg"
+    },
+    {
+      "author": "MusikAnimal",
+      "credit": "MusikAnimal · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Mortuary Temple of Hatshepsut in Luxor 2015 2 (cropped)",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Mortuary_Temple_of_Hatshepsut_in_Luxor_2015_2_%28cropped%29.JPG/500px-Mortuary_Temple_of_Hatshepsut_in_Luxor_2015_2_%28cropped%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Mortuary_Temple_of_Hatshepsut_in_Luxor_2015_2_%28cropped%29.JPG"
+    },
+    {
+      "author": "Nabbegat",
+      "credit": "Nabbegat · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Temple of Hatshepsut · Hatshepsut temple in 2025 01 (cropped)",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Hatshepsut",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Hatshepsut_temple_in_2025_01_%28cropped%29.jpg/500px-Hatshepsut_temple_in_2025_01_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hatshepsut_temple_in_2025_01_%28cropped%29.jpg"
+    }
+  ],
   "site": "Temple of Hatshepsut"
 }

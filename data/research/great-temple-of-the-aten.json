@@ -129,5 +129,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Jean-Pierre Dalbéra",
+      "credit": "Jean-Pierre Dalbéra · CC BY 2.0",
+      "kind": "Images",
+      "label": "Great Temple of the Aten · Stela of the Great temple of Aten at Akhetaten",
+      "license": "CC BY 2.0",
+      "place": "Great Temple of the Aten",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Stela_of_the_Great_temple_of_Aten_at_Akhetaten2008.jpg/500px-Stela_of_the_Great_temple_of_Aten_at_Akhetaten2008.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Stela_of_the_Great_temple_of_Aten_at_Akhetaten2008.jpg"
+    },
+    {
+      "author": "Neoclassicism Enthusiast",
+      "credit": "Neoclassicism Enthusiast · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Great Temple of the Aten · Relief depicting Amenhotep IV and Nefertiti with three of their daughters under the rays of Aten",
+      "license": "CC BY-SA 4.0",
+      "place": "Great Temple of the Aten",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Relief_depicting_Akhenaton_and_Nefertiti_with_three_of_their_daughters_under_the_rays_of_Aton_01_%28cropped%29.jpg/500px-Relief_depicting_Akhenaton_and_Nefertiti_with_three_of_their_daughters_under_the_rays_of_Aton_01_%28cropped%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Relief_depicting_Akhenaton_and_Nefertiti_with_three_of_their_daughters_under_the_rays_of_Aton_01_%28cropped%29.jpg"
+    }
+  ],
   "site": "Great Temple of the Aten"
 }

@@ -145,5 +145,17 @@
       "young": 3500
     }
   ],
+  "images": [
+    {
+      "author": "Sylvain2803",
+      "credit": "Sylvain2803 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sechín Bajo · Sechin casma valley",
+      "license": "CC BY-SA 3.0",
+      "place": "Sechín Bajo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Sechin_casma_valley.JPG/500px-Sechin_casma_valley.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sechin_casma_valley.JPG"
+    }
+  ],
   "site": "Sechín Bajo"
 }

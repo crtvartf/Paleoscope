@@ -58,5 +58,27 @@
       "young": -1
     }
   ],
+  "images": [
+    {
+      "author": "Vislupus",
+      "credit": "Vislupus · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Boncuklu Höyük · Boncuklu Höyük",
+      "license": "CC BY-SA 4.0",
+      "place": "Boncuklu Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Boncuklu_H%C3%B6y%C3%BCk_022.jpg/500px-Boncuklu_H%C3%B6y%C3%BCk_022.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Boncuklu_H%C3%B6y%C3%BCk_022.jpg"
+    },
+    {
+      "author": "DEMIS Mapserver, पाटलिपुत्र",
+      "credit": "DEMIS Mapserver, पाटलिपुत्र · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Boncuklu Höyük · West Asia non political with water system",
+      "license": "CC BY-SA 3.0",
+      "place": "Boncuklu Höyük",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/West_Asia_non_political_with_water_system.jpg/500px-West_Asia_non_political_with_water_system.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:West_Asia_non_political_with_water_system.jpg"
+    }
+  ],
   "site": "Boncuklu Höyük"
 }

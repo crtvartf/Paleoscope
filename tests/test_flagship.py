@@ -71,3 +71,77 @@ class V3Overlay(unittest.TestCase):
             f.write(home / 'Derinkuyu.v3.result', {'sourceDocuments': [], 'accepted': [], 'photos': []})
             (home / 'paused').touch()
             self.assertEqual(f.records('Derinkuyu'), ([], []))
+
+
+class PictureRights(unittest.TestCase):
+    """Commons licences are checked in batches and cached; only reusable photos with a named author pass."""
+
+    def setUp(self):
+        import json, tempfile
+        from pathlib import Path
+        from unittest.mock import patch
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.home = Path(tmp.name)
+        self.frames = {'a/ab/Stone_%281%29.jpg': 'A carved stone.', 'c/cd/Wall.jpg': 'The wall.',
+                       'e/ef/Nobody.jpg': 'Unknown maker.', 'f/f0/Plan.png': 'A plan.'}
+        (self.home / 'Site.json').write_text(json.dumps([dict(images=self.frames)]))
+        self.calls = []
+
+        def fetch(url):
+            self.calls.append(url)
+            meta = lambda lic, artist: dict(imageinfo=[dict(extmetadata=dict(
+                LicenseShortName=dict(value=lic), Artist=dict(value=artist)))])
+            return json.dumps(dict(query=dict(
+                normalized=[dict(**{'from': 'File:Stone_(1).jpg', 'to': 'File:Stone (1).jpg'})],
+                pages={'1': dict(title='File:Stone (1).jpg', **meta('CC BY-SA 4.0', '<a href="x">Ann Lee</a>')),
+                       '2': dict(title='File:Wall.jpg', **meta('All rights reserved', 'Bo')),
+                       '3': dict(title='File:Nobody.jpg', **meta('Public domain', 'Unknown author'))}))).encode()
+        patch.object(f, 'HOME', self.home).start()
+        patch.object(f, 'fetch', fetch).start()
+        self.addCleanup(patch.stopall)
+
+    def test_reusable_photo_is_cached_with_credit_and_others_are_refused(self):
+        import json, hashlib
+        self.assertEqual(f.check_pictures('Site'), 3)
+        def cached(frame):
+            return json.loads((self.home / 'images' / (hashlib.sha256(frame.encode()).hexdigest() + '.json')).read_text())
+        stone = cached('a/ab/Stone_%281%29.jpg')
+        self.assertEqual((stone['author'], stone['license'], stone['credit']), ('Ann Lee', 'CC BY-SA 4.0', 'Ann Lee · CC BY-SA 4.0'))
+        self.assertEqual(stone['url'], 'https://commons.wikimedia.org/wiki/File:Stone_%281%29.jpg')
+        self.assertEqual(stone['thumbnail'], 'https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Stone_%281%29.jpg/500px-Stone_%281%29.jpg')
+        self.assertEqual(stone['caption'], 'A carved stone.')
+        self.assertEqual(cached('c/cd/Wall.jpg'), {})
+        self.assertEqual(cached('e/ef/Nobody.jpg'), {})
+        self.assertFalse((self.home / 'images' / (hashlib.sha256(b'f/f0/Plan.png').hexdigest() + '.json')).exists())
+        self.assertEqual(len(self.calls), 1)
+        self.assertTrue(self.calls[0].startswith('https://commons.wikimedia.org/w/api.php?'))
+
+    def test_checked_photos_are_not_asked_again(self):
+        f.check_pictures('Site')
+        self.assertEqual(f.check_pictures('Site'), 0)
+        self.assertEqual(len(self.calls), 1)
+
+    def test_unreachable_commons_checks_nothing_and_caches_nothing(self):
+        def down(url):
+            raise OSError('offline')
+        f.fetch = down
+        self.assertEqual(f.check_pictures('Site'), 0)
+        self.assertFalse((self.home / 'images').exists() and any((self.home / 'images').iterdir()))
+
+    def test_site_without_packet_checks_nothing(self):
+        self.assertEqual(f.check_pictures('Elsewhere'), 0)
+        self.assertEqual(self.calls, [])
+
+
+class PictureCleanup(unittest.TestCase):
+    def test_author_credit_drops_commons_boilerplate(self):
+        self.assertEqual(f._author('No machine-readable author provided. Xauxa assumed (based on copyright claims).'), 'Xauxa')
+        self.assertEqual(f._author('<a href="u">Uwe Dedering</a> ( talk )'), 'Uwe Dedering')
+        self.assertIsNone(f._author('Unknown author'))
+
+    def test_location_maps_are_not_site_photos(self):
+        self.assertTrue(f.MAP_FILE.search('Turkey_location_map.svg.jpg'))
+        self.assertTrue(f.MAP_FILE.search('Carte-lepsius-hawara.jpg'))
+        self.assertFalse(f.MAP_FILE.search('Hawara-plan-complexe.jpg'))
+        self.assertFalse(f.MAP_FILE.search('Planet_rock.jpg'))
