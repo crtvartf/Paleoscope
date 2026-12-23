@@ -1,0 +1,138 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-athribis-04cfbf99",
+      "kind": "interpretation",
+      "note": "Swelim and Stadelmann link the Athribis pyramid to a group of seven small step pyramids built at the end of the 3rd Dynasty, but Wikipedia says its inclusion is not firmly demonstrated.",
+      "old": -1,
+      "part": "proposed group of seven step pyramids",
+      "place": "Pyramid of Athribis",
+      "quote": "which were built at the end of the 3rd Dynasty",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Athribis",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Athribis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-athribis-282cdedf",
+      "kind": "observation",
+      "note": "The LU team noted the significance of the pyramid being the most northerly pyramid in Egypt and the only known example located in the Nile Delta.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Athribis",
+      "quote": "they did note the significance of it being the most northerly pyramid in Egypt and the only known example located in the Nile Delta",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pyramid of Athribis",
+        "title": "The Lost Pyramid of Athribis",
+        "url": "https://www.heritagedaily.com/2022/12/the-lost-pyramid-of-athribis/145545"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "pyramid-of-athribis-3c37f35d",
+      "kind": "observation",
+      "note": "A small mudstone pyramid at a crossroads in the city centre was briefly noted by Napoleon's savants and recorded in the Description de l'Egypte.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Athribis",
+      "quote": "At the intersection of two main roads running through the city centre, they briefly noted a small mudstone pyramid, documented in the Description de l’Égypte in Vol 5: Antiquités V : No.27.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pyramid of Athribis",
+        "title": "The Lost Pyramid of Athribis",
+        "url": "https://www.heritagedaily.com/2022/12/the-lost-pyramid-of-athribis/145545"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "pyramid-of-athribis-6c6ed664",
+      "kind": "observation",
+      "note": "Modern scholars estimate that the pyramid measured about 20 metres with an incline of 50° on each side, and reached a height of just under 16 metres.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Athribis",
+      "quote": "modern scholars estimate that the pyramid measured about 20 metres with an incline of 50° on each side, and reached a height of just under 16 metres",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pyramid of Athribis",
+        "title": "The Lost Pyramid of Athribis",
+        "url": "https://www.heritagedaily.com/2022/12/the-lost-pyramid-of-athribis/145545"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-athribis-78e73efa",
+      "kind": "observation",
+      "note": "Athribis (Tell Atrib) was an ancient city in Lower Egypt, just northeast of Benha on the hill of Kom Sidi Yusuf.",
+      "old": -1,
+      "part": "location",
+      "place": "Pyramid of Athribis",
+      "quote": "Athribis (Tell Atrib), was an ancient city in Lower Egypt, just northeast of Benha on the hill of Kom Sidi Yusuf.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pyramid of Athribis",
+        "title": "The Lost Pyramid of Athribis",
+        "url": "https://www.heritagedaily.com/2022/12/the-lost-pyramid-of-athribis/145545"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-athribis-9fe79645",
+      "kind": "observation",
+      "note": "By the time of the 1990s search, the ruins of Athribis had largely been built over by modern Banha, probably destroying the archaeology and making the pyramid's position nearly impossible to determine.",
+      "old": -1,
+      "part": "state of preservation",
+      "place": "Pyramid of Athribis",
+      "quote": "by this time the ruins of Athribis had mostly been built over to construct the modern city of Banha, likely destroying the underlying archaeology and determining the position of the pyramid now virtually impossible",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pyramid of Athribis",
+        "title": "The Lost Pyramid of Athribis",
+        "url": "https://www.heritagedaily.com/2022/12/the-lost-pyramid-of-athribis/145545"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramid-of-athribis-d41fdb7d",
+      "kind": "observation",
+      "note": "Polish Egyptologist Andrzej Ćwiek made further attempts to locate the pyramid in 1993.",
+      "old": -1,
+      "part": "research history",
+      "place": "Pyramid of Athribis",
+      "quote": "Further attempts to locate the pyramid were conducted in 1993 by Polish Egyptologist, Andrzej Ćwiekm",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Pyramid of Athribis",
+        "title": "The Lost Pyramid of Athribis",
+        "url": "https://www.heritagedaily.com/2022/12/the-lost-pyramid-of-athribis/145545"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Pyramid of Athribis"
+}

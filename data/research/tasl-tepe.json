@@ -1,0 +1,177 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead"
+      ],
+      "id": "tasl-tepe-02b830b5",
+      "kind": "observation",
+      "note": "A green river-stone bead in the shape of a bull's head was found, alongside grinding stones and a stone plate.",
+      "old": -1,
+      "part": "",
+      "place": "Taşlıtepe",
+      "quote": "boğa başı şeklinde yeşil dere taşından yapılmış bir boncuk da bulunmuştur",
+      "source": {
+        "class": "curated",
+        "credit": "Çelik, Güler and Güler · Anadolu/Anatolia 37 (2011)",
+        "title": "Türkiye’nin Güneydoğusunda Yeni Bir Çanak Çömleksiz Neolitik Yerleşim: Taşlı Tepe",
+        "url": "https://dergipark.org.tr/tr/download/article-file/779114"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "tasl-tepe-3a340881",
+      "kind": "observation",
+      "note": "Flaked stone finds, mostly naviform cores, flakes and blades, include no pottery.",
+      "old": -1,
+      "part": "",
+      "place": "Taşlıtepe",
+      "quote": "Taşlı Tepe yerleşim yerinde gözlemlenen küçük buluntuların pek çoğu çakmaktaşından yapılmış naviform çekirdekler, yonga, dilgi ve üretim artıklarından oluşmaktadır. Bu buluntular içerisinde seramik yoktur.",
+      "source": {
+        "class": "curated",
+        "credit": "Çelik, Güler and Güler · Anadolu/Anatolia 37 (2011)",
+        "title": "Türkiye’nin Güneydoğusunda Yeni Bir Çanak Çömleksiz Neolitik Yerleşim: Taşlı Tepe",
+        "url": "https://dergipark.org.tr/tr/download/article-file/779114"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tasl-tepe-3c157f3b",
+      "kind": "interpretation",
+      "note": "Çelik later calls it a small cult centre of about 12 decares and says that, with no excavation, civil buildings are unknown.",
+      "old": -1,
+      "part": "",
+      "place": "Taşlıtepe",
+      "quote": "Kazısı yapılmadığı için yerleşim içinde sivil yapıların olup olmadığı bilinmemektedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Bahattin Çelik · Türk Tarih Kurumu",
+        "title": "Şanlıurfa İli Neolitik Dönem Yüzey Araştırması Sonucunda Ortaya Çıkan Yeni Bilgi ve Bulgular",
+        "url": "https://www.ttk.gov.tr/wp-content/uploads/2022/03/03-BahattinCelik.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "tasl-tepe-3cbb8d81",
+      "kind": "observation",
+      "note": "It stands at 740 m, covers about 12 decares and rises about 4 m above bedrock; farmland covers it now.",
+      "old": -1,
+      "part": "",
+      "place": "Taşlıtepe",
+      "quote": "Taşlı Tepe yerleşiminin deniz seviyesinden yüksekliği 740 m olup yaklaşık 12 dekarlık bir alana sahiptir. Ana kayadan itibaren yaklaşık 4 m yüksekliktedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Çelik, Güler and Güler · Anadolu/Anatolia 37 (2011)",
+        "title": "Türkiye’nin Güneydoğusunda Yeni Bir Çanak Çömleksiz Neolitik Yerleşim: Taşlı Tepe",
+        "url": "https://dergipark.org.tr/tr/download/article-file/779114"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tasl-tepe-40fc374e",
+      "kind": "phase",
+      "note": "The discovery paper dates the site probably to early or middle PPNB because of its likeness to Göbekli Tepe level II.",
+      "old": -1,
+      "part": "",
+      "place": "Taşlıtepe",
+      "quote": "Taşlı Tepe yerleşimi, Göbekli Tepe’nin II. tabakası ile benzer özellikler taşıdığı için olasılıkla Erken veya Orta PPNB evresine tarihlendirilmelidir.",
+      "source": {
+        "class": "curated",
+        "credit": "Çelik, Güler and Güler · Anadolu/Anatolia 37 (2011)",
+        "title": "Türkiye’nin Güneydoğusunda Yeni Bir Çanak Çömleksiz Neolitik Yerleşim: Taşlı Tepe",
+        "url": "https://dergipark.org.tr/tr/download/article-file/779114"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "tasl-tepe-478110c7",
+      "kind": "observation",
+      "note": "One reassembled pillar is 152 cm long and 93 cm wide at the head, with no relief or incision, and a piece of terrazzo floor came from the same place.",
+      "old": -1,
+      "part": "",
+      "place": "Taşlıtepe",
+      "quote": "Taşlı Tepe payelerinin üzerinde herhangi bir kabartma veya kazıma izine rastlanmamıştır. Aynı yerden bir parça terazzo taban örneği de bulunmuştur",
+      "source": {
+        "class": "curated",
+        "credit": "Çelik, Güler and Güler · Anadolu/Anatolia 37 (2011)",
+        "title": "Türkiye’nin Güneydoğusunda Yeni Bir Çanak Çömleksiz Neolitik Yerleşim: Taşlı Tepe",
+        "url": "https://dergipark.org.tr/tr/download/article-file/779114"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tasl-tepe-97af5822",
+      "kind": "interpretation",
+      "note": "The discovery paper notes similar distances from Taşlı Tepe to Sefer Tepe, Karahan Tepe and Göbekli Tepe and reads this as a logic behind pillar-site spacing.",
+      "old": -1,
+      "part": "",
+      "place": "Taşlıtepe",
+      "quote": "Taşlı Tepe yerleşiminin Sefer Tepe, Karahan Tepe ve Göbekli Tepe’ye yaklaşık aynı mesafede olması, “T” şeklinde payelerin yer aldığı yerleşimlerin arasındaki mesafenin belli bir mantığa dayandığını göstermektedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Çelik, Güler and Güler · Anadolu/Anatolia 37 (2011)",
+        "title": "Türkiye’nin Güneydoğusunda Yeni Bir Çanak Çömleksiz Neolitik Yerleşim: Taşlı Tepe",
+        "url": "https://dergipark.org.tr/tr/download/article-file/779114"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tpillar"
+      ],
+      "id": "tasl-tepe-c1cdbf2c",
+      "kind": "observation",
+      "note": "Four T-shaped pillars came out in pieces from a pit dug for irrigation on the south-east slope, per the discovery paper.",
+      "old": -1,
+      "part": "",
+      "place": "Taşlıtepe",
+      "quote": "sulama için yapılan bir hafriyat sırasında, yaklaşık 7x8 m boyutlarında ve 1 m derinliğindeki bir çukurdan 4 adet “T” şeklinde paye, parçalar halinde ortaya çıkartılmıştır.",
+      "source": {
+        "class": "curated",
+        "credit": "Çelik, Güler and Güler · Anadolu/Anatolia 37 (2011)",
+        "title": "Türkiye’nin Güneydoğusunda Yeni Bir Çanak Çömleksiz Neolitik Yerleşim: Taşlı Tepe",
+        "url": "https://dergipark.org.tr/tr/download/article-file/779114"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tasl-tepe-ef90e6e1",
+      "kind": "observation",
+      "note": "The site lies about 65 km north-east of Şanlıurfa and 1 km north of Başbük village, found in 2011 during a cultural inventory.",
+      "old": -1,
+      "part": "",
+      "place": "Taşlıtepe",
+      "quote": "Bu yerleşim yeri ilk kez 2011 yılında yapılan çalışmalarda keşfedilmiştir.",
+      "source": {
+        "class": "curated",
+        "credit": "Çelik, Güler and Güler · Anadolu/Anatolia 37 (2011)",
+        "title": "Türkiye’nin Güneydoğusunda Yeni Bir Çanak Çömleksiz Neolitik Yerleşim: Taşlı Tepe",
+        "url": "https://dergipark.org.tr/tr/download/article-file/779114"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Taşlıtepe"
+}

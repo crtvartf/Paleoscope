@@ -1,0 +1,175 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dulkadirli-underground-city-257d82eb",
+      "kind": "observation",
+      "note": "The entrance is a barrel-vaulted tunnel 22 m long opening into an unroofed courtyard about 30 by 50 m and 20 m high.",
+      "old": -1,
+      "part": "courtyard",
+      "place": "Dulkadirli Underground City",
+      "quote": "yaklaşık 20 m yüksekliğinde üstü açık bir avluya açılır.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Kırşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Dulkadirli Yeraltı Şehri",
+        "url": "https://kirsehir.ktb.gov.tr/TR-195660/dulkadirli-yeralti-sehri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dulkadirli-underground-city-40005747",
+      "kind": "interpretation",
+      "note": "The directorate says the plan resembles Seljuk-period caravanserais, unlike other underground cities; it gives no construction date.",
+      "old": -1,
+      "part": "",
+      "place": "Dulkadirli Underground City",
+      "quote": "Mimari yapısı ve plan olarak Selçuklu dönemine ait kervansarayları andıran yeraltı şehri",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Kırşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Dulkadirli Yeraltı Şehri",
+        "url": "https://kirsehir.ktb.gov.tr/TR-195660/dulkadirli-yeralti-sehri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "facade"
+      ],
+      "id": "dulkadirli-underground-city-4d4e7922",
+      "kind": "observation",
+      "note": "Five halls and eight rooms are cut into the east, west and north sides of the courtyard.",
+      "old": -1,
+      "part": "",
+      "place": "Dulkadirli Underground City",
+      "quote": "Avlunun doğu, batı ve kuzey cephelerinde kaya oyma tipinde oluşturulmuş 5 salon ve 8 oda bulunmaktadır.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Kırşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Dulkadirli Yeraltı Şehri",
+        "url": "https://kirsehir.ktb.gov.tr/TR-195660/dulkadirli-yeralti-sehri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "shaft"
+      ],
+      "id": "dulkadirli-underground-city-57af1b1b",
+      "kind": "observation",
+      "note": "A fan-shaped stair from room 5, which also holds a water well, is the only way to the lower level.",
+      "old": -1,
+      "part": "lower level",
+      "place": "Dulkadirli Underground City",
+      "quote": "Alt kata sadece 5 nolu odadan yelpaze biçiminde bir merdivenle inilmektedir.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Kırşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Dulkadirli Yeraltı Şehri",
+        "url": "https://kirsehir.ktb.gov.tr/TR-195660/dulkadirli-yeralti-sehri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dulkadirli-underground-city-70032e77",
+      "kind": "interpretation",
+      "note": "The directorate's Mucur page groups Dulkadirli among Kırşehir's refuge cities made by Christians in the 3rd-4th century, which sits against its Seljuk caravanserai comparison.",
+      "old": -1,
+      "part": "",
+      "place": "Dulkadirli Underground City",
+      "quote": "Kapadokya bölgesinde 3. ve 4. yüzyıllara ait Hristiyanların korunmak, sığınmak ve ibadet etmek amacıyla yaptığı pek çok yeraltı şehri, bu sebeple ortaya çıkmıştır.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Kırşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Mucur Yeraltı Şehri",
+        "url": "https://kirsehir.ktb.gov.tr/tr-195658/mucur-yeralti-sehri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dulkadirli-underground-city-8365e1a3",
+      "kind": "observation",
+      "note": "A second settlement with two courtyards lies 130 m to the east as a continuation of the underground city.",
+      "old": -1,
+      "part": "eastern settlement",
+      "place": "Dulkadirli Underground City",
+      "quote": "Yeraltı şehrinin 130 m doğusunda, devamı niteliğinde olan iki avlulu bir yerleşim yeri daha bulunmaktadır.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Kırşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Dulkadirli Yeraltı Şehri",
+        "url": "https://kirsehir.ktb.gov.tr/TR-195660/dulkadirli-yeralti-sehri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dulkadirli-underground-city-8db43fde",
+      "kind": "interpretation",
+      "note": "Showcaves agrees the architecture resembles Seljuk caravanserais and calls the site different from other underground cities.",
+      "old": -1,
+      "part": "",
+      "place": "Dulkadirli Underground City",
+      "quote": "Its architecture resembles caravanserais from the Seljuk period.",
+      "source": {
+        "class": "independent",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Subterranea of Turkey: Dulkadirli Yeraltı Şehri",
+        "url": "https://showcaves.com/english/tr/subterranea/Dulkadirli.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dulkadirli-underground-city-97e26a3b",
+      "kind": "interpretation",
+      "note": "A small room with niches cut in the rock is thought to have been a Christian place of worship.",
+      "old": -1,
+      "part": "prayer room",
+      "place": "Dulkadirli Underground City",
+      "quote": "Hristiyanlarca kullanıldığı tahmin edilen küçük bir ibadethane de mevcuttur.",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Kırşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Dulkadirli Yeraltı Şehri",
+        "url": "https://kirsehir.ktb.gov.tr/TR-195660/dulkadirli-yeralti-sehri.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dulkadirli-underground-city-a5d34da5",
+      "kind": "interpretation",
+      "note": "Two stone masses in the gallery are thought to be millstones, though the directorate says they may also have closed round-arched doors.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Dulkadirli Underground City",
+      "quote": "Galeri bölümünde değirmen taşı olduğu tahmin edilen iki adet taş kütlesi bulunmakta",
+      "source": {
+        "class": "curated",
+        "credit": "T.C. Kırşehir İl Kültür ve Turizm Müdürlüğü",
+        "title": "Dulkadirli Yeraltı Şehri",
+        "url": "https://kirsehir.ktb.gov.tr/TR-195660/dulkadirli-yeralti-sehri.html"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Dulkadirli Underground City"
+}

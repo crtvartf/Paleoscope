@@ -1,0 +1,264 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hoshigato-obsidian-mine-site-072b82dd",
+      "kind": "observation",
+      "note": "It has been protected as a National Historic Site since 2015.",
+      "old": -1,
+      "part": "general",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "It has been protected as a National Historic Site since 2015.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hoshigatō obsidian mine site",
+        "url": "https://en.wikipedia.org/wiki/Hoshigat%C5%8D_obsidian_mine_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "hole"
+      ],
+      "id": "hoshigato-obsidian-mine-site-0984e196",
+      "kind": "observation",
+      "note": "Japanese Wikipedia places Hoshigatō in Shimosuwa town, Suwa district, Nagano, and counts 193 mining traces over 35,000 square metres.",
+      "old": -1,
+      "part": "",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "長野県 諏訪郡 下諏訪町 に所在する 縄文時代 の 黒曜石 採掘 遺跡 。35,000平方メートルの範囲に193の黒曜石採掘跡が確認されている。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "星ヶ塔黒曜石原産地遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E3%83%B6%E5%A1%94%E9%BB%92%E6%9B%9C%E7%9F%B3%E5%8E%9F%E7%94%A3%E5%9C%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "hoshigato-obsidian-mine-site-0f02138a",
+      "kind": "observation",
+      "note": "English Wikipedia's lead places the site in the town of Nagawa, while its own body places it in Shimosuwa; the Japanese Wikipedia article places it in Shimosuwa.",
+      "old": -1,
+      "part": "",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "located in what is now part of the town of Nagawa in the Chūbu region Japan",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hoshigatō obsidian mine site (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Hoshigat%C5%8D_obsidian_mine_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "hole"
+      ],
+      "id": "hoshigato-obsidian-mine-site-2f08afca",
+      "kind": "observation",
+      "note": "Spoil heaped around the mining pits forms crater-like hollows with deposits over 5 m thick, and a wooden fence built about 3,500 years ago to stop landslides was found intact below.",
+      "old": -1,
+      "part": "",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "地下からは3500年前に構築された土砂崩れを防ぐための木柵がそのままの形で発見されている",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "星ヶ塔黒曜石原産地遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E3%83%B6%E5%A1%94%E9%BB%92%E6%9B%9C%E7%9F%B3%E5%8E%9F%E7%94%A3%E5%9C%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "hoshigato-obsidian-mine-site-383e29c4",
+      "kind": "observation",
+      "note": "Torii Ryūzō's 1920 survey showed it was an obsidian source; Fujimori Eiichi's 1959-61 work showed Jōmon mining traces.",
+      "old": -1,
+      "part": "",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "1959年から1961年にかけて 藤森栄一 による調査により、縄文時代の採掘跡であることが明らかになった。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "星ヶ塔黒曜石原産地遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E3%83%B6%E5%A1%94%E9%BB%92%E6%9B%9C%E7%9F%B3%E5%8E%9F%E7%94%A3%E5%9C%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "hole"
+      ],
+      "id": "hoshigato-obsidian-mine-site-4ef9fe24",
+      "kind": "observation",
+      "note": "The site consists of 193 shallow interconnected pits over a 35,000 square meter area, from which obsidian had been mined.",
+      "old": -1,
+      "part": "general",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "193 shallow interconnected pits over a 35,000 square meter area, from which obsidian had been mined",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hoshigatō obsidian mine site",
+        "url": "https://en.wikipedia.org/wiki/Hoshigat%C5%8D_obsidian_mine_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "hoshigato-obsidian-mine-site-5b3cb522",
+      "kind": "observation",
+      "note": "The Hoshigatō site is located northwest of slope of Mount Kirigamine at an elevation of 1500 meters, within the Higashimata National Forest in the northeastern part of Shimosuwa.",
+      "old": -1,
+      "part": "general",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "The Hoshigatō site is located northwest of slope of Mount Kirigamine at an elevation of 1500 meters, within the Higashimata National Forest in the northeastern part of Shimosuwa.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hoshigatō obsidian mine site",
+        "url": "https://en.wikipedia.org/wiki/Hoshigat%C5%8D_obsidian_mine_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "hoshigato-obsidian-mine-site-9c8cfccc",
+      "kind": "observation",
+      "note": "The site lies at 1,500 m on the north-west slope of Kirigamine, in the Higashimata national forest.",
+      "old": -1,
+      "part": "",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "下諏訪町北東部の東俣国有林内、 霧ヶ峰 の北西斜面（標高1500メートル）に位置する",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "星ヶ塔黒曜石原産地遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E3%83%B6%E5%A1%94%E9%BB%92%E6%9B%9C%E7%9F%B3%E5%8E%9F%E7%94%A3%E5%9C%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "hoshigato-obsidian-mine-site-a1270a87",
+      "kind": "observation",
+      "note": "The site was excavated from 1959-1961, and again in 1997.",
+      "old": -1,
+      "part": "general",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "The site was discovered in 1920, and was excavated from 1959-1961, and again in 1997.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hoshigatō obsidian mine site",
+        "url": "https://en.wikipedia.org/wiki/Hoshigat%C5%8D_obsidian_mine_site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "hoshigato-obsidian-mine-site-a35615d1",
+      "kind": "observation",
+      "note": "Chemical analysis shows the obsidian reached settlements from Tōhoku to Tōkai, which indicates long-distance exchange.",
+      "old": -1,
+      "part": "",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "この地の黒曜石は東北地方から東海地方にかけての極めて広い範囲の集落に供給されていたことが判明し、遠隔地との交易が行われていたことも明らかになった",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "星ヶ塔黒曜石原産地遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E3%83%B6%E5%A1%94%E9%BB%92%E6%9B%9C%E7%9F%B3%E5%8E%9F%E7%94%A3%E5%9C%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "hoshigato-obsidian-mine-site-d30efb31",
+      "kind": "phase",
+      "note": "Archaeological excavations have found that obsidian was extracted from this location from the early Jōmon period (about 5700 years ago) through the late Jōmon period (2000–1000 BCE).",
+      "old": 5750,
+      "part": "general",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "Archaeological excavations have found that obsidian was extracted from this location from the early Jōmon period (about 5700 years ago) through the late Jōmon period (2000–1000 BCE).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hoshigatō obsidian mine site",
+        "url": "https://en.wikipedia.org/wiki/Hoshigat%C5%8D_obsidian_mine_site"
+      },
+      "young": 3000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "hoshigato-obsidian-mine-site-e55d2ccc",
+      "kind": "phase",
+      "note": "Mining is dated from the Early Jōmon (about 5,700 years ago) to the Final Jōmon (3,000 years ago).",
+      "old": 5750,
+      "part": "",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "縄文時代前期（約5700年前）から縄文時代晩期（3000年前）にかけて、この場所から黒曜石が採掘された",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "星ヶ塔黒曜石原産地遺跡 (Japanese Wikipedia)",
+        "url": "https://ja.wikipedia.org/wiki/%E6%98%9F%E3%83%B6%E5%A1%94%E9%BB%92%E6%9B%9C%E7%9F%B3%E5%8E%9F%E7%94%A3%E5%9C%B0%E9%81%BA%E8%B7%A1"
+      },
+      "young": 3000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hoshigato-obsidian-mine-site-f0ee8b29",
+      "kind": "observation",
+      "note": "The site was discovered in 1920.",
+      "old": -1,
+      "part": "general",
+      "place": "Hoshigatō Obsidian Mine Site",
+      "quote": "The site was discovered in 1920, and was excavated from 1959-1961, and again in 1997.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Hoshigatō obsidian mine site",
+        "url": "https://en.wikipedia.org/wiki/Hoshigat%C5%8D_obsidian_mine_site"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Hoshigatō Obsidian Mine Site"
+}

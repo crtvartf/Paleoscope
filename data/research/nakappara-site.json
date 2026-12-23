@@ -1,0 +1,190 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "ceramic"
+      ],
+      "id": "nakappara-site-21cb064a",
+      "kind": "observation",
+      "note": "Finds include many stone tools and pots, obsidian, jade and amber.",
+      "old": -1,
+      "part": "",
+      "place": "Nakappara Site",
+      "quote": "Finds include a large quantity of stone tools and earthenware, obsidian , jade , and amber .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Masked Goddess (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Masked_Goddess"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "nakappara-site-51bb2807",
+      "kind": "observation",
+      "note": "The Masked Goddess is a 34 cm hollow dogū of the Late Jōmon (about 2000 to 1000 BCE), found at the Nakappara Site and shown at the Togariishi Museum.",
+      "old": -1,
+      "part": "",
+      "place": "Nakappara Site",
+      "quote": "Excavated from the Nakappara Site in Chino , Nagano Prefecture , it is exhibited at the nearby Togariishi Museum of Jōmon Archaeology .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Masked Goddess (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Masked_Goddess"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "nakappara-site-58dda2d8",
+      "kind": "observation",
+      "note": "It lay on its left side, and its right leg had been intentionally broken, possibly relating to a misfortune afflicting the deceased.",
+      "old": -1,
+      "part": "",
+      "place": "Nakappara Site",
+      "quote": "Its right leg had been intentionally broken, possibly relating to some misfortune afflicting the deceased",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Masked Goddess (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Masked_Goddess"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "remains"
+      ],
+      "id": "nakappara-site-64400c65",
+      "kind": "interpretation",
+      "note": "It was likely buried with the dead as a funerary offering.",
+      "old": -1,
+      "part": "",
+      "place": "Nakappara Site",
+      "quote": "It was likely interred alongside the deceased as a funerary offering.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Masked Goddess (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Masked_Goddess"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "nakappara-site-751e8213",
+      "kind": "observation",
+      "note": "The figure is named for a tilted triangular mask over the face; it is hollow, 34 cm tall and about 2.7 kg.",
+      "old": -1,
+      "part": "",
+      "place": "Nakappara Site",
+      "quote": "The figurine is 34 centimetres (13 in) in height and weighs some 2.7 kilograms (6.0 lb)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Masked Goddess (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Masked_Goddess"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "nakappara-site-e1030116",
+      "kind": "observation",
+      "note": "Eight pots found near the pit are included in the National Treasure designation.",
+      "old": -1,
+      "part": "",
+      "place": "Nakappara Site",
+      "quote": "Eight ceramic vessels found near the pit in which the dogū was excavated are included within the National Treasure designation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Masked Goddess (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Masked_Goddess"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "nakappara-site-f64f77dc",
+      "kind": "observation",
+      "note": "The Masked Goddess is one of five dogū designated National Treasures, alongside the hollow dogū, the Gasshō dogū, the Jōmon Goddess and the Jōmon Venus.",
+      "old": -1,
+      "part": "",
+      "place": "Nakappara Site",
+      "quote": "it is one of five dogū that have been designated National Treasures .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Masked Goddess (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Masked_Goddess"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "remains"
+      ],
+      "id": "nakappara-site-feb4584e",
+      "kind": "observation",
+      "note": "Excavation in 1992-2001 uncovered over 200 pit dwellings and 3,300 post holes, burial pits and storage areas.",
+      "old": -1,
+      "part": "",
+      "place": "Nakappara Site",
+      "quote": "Further excavation between 1992 and 2001 uncovered over two hundred pit-dwellings and 3,300 post-holes , burial pits, and storage areas.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Masked Goddess (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/Masked_Goddess"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Nakappara Site · Masked Goddess figurine found here, Togariishi Museum",
+      "license": "Public domain",
+      "place": "Nakappara Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/%E4%B8%AD%E3%83%83%E5%8E%9F%E9%81%BA%E8%B7%A1_%E5%9C%9F%E5%81%B6_%28%E4%BB%AE%E9%9D%A2%E3%81%AE%E5%A5%B3%E7%A5%9E%29-1.JPG/500px-%E4%B8%AD%E3%83%83%E5%8E%9F%E9%81%BA%E8%B7%A1_%E5%9C%9F%E5%81%B6_%28%E4%BB%AE%E9%9D%A2%E3%81%AE%E5%A5%B3%E7%A5%9E%29-1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E3%83%83%E5%8E%9F%E9%81%BA%E8%B7%A1_%E5%9C%9F%E5%81%B6_%28%E4%BB%AE%E9%9D%A2%E3%81%AE%E5%A5%B3%E7%A5%9E%29-1.JPG"
+    },
+    {
+      "author": "Saigen Jiro",
+      "credit": "Saigen Jiro · Public domain",
+      "kind": "Images",
+      "label": "Nakappara Site · Masked Goddess figurine found here, Togariishi Museum",
+      "license": "Public domain",
+      "place": "Nakappara Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/%E4%B8%AD%E3%83%83%E5%8E%9F%E9%81%BA%E8%B7%A1_%E5%9C%9F%E5%81%B6_%28%E4%BB%AE%E9%9D%A2%E3%81%AE%E5%A5%B3%E7%A5%9E%29-3.JPG/500px-%E4%B8%AD%E3%83%83%E5%8E%9F%E9%81%BA%E8%B7%A1_%E5%9C%9F%E5%81%B6_%28%E4%BB%AE%E9%9D%A2%E3%81%AE%E5%A5%B3%E7%A5%9E%29-3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E3%83%83%E5%8E%9F%E9%81%BA%E8%B7%A1_%E5%9C%9F%E5%81%B6_%28%E4%BB%AE%E9%9D%A2%E3%81%AE%E5%A5%B3%E7%A5%9E%29-3.JPG"
+    }
+  ],
+  "site": "Nakappara Site"
+}

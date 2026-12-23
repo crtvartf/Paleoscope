@@ -111,6 +111,9 @@ URL_MAX = 2000
 SUMMARY_MAX = 600
 
 
+THUMBNAIL_HOST = 'https://upload.wikimedia.org/'
+
+
 def validate_image(i):
     """Return the first problem with an image row as text, or None."""
     if not isinstance(i, dict):
@@ -123,6 +126,9 @@ def validate_image(i):
             v = i.get(key)
             if not isinstance(v, str) or not v.startswith('https://') or len(v) <= 8 or len(v) > URL_MAX:
                 return f'image {key} must be an https URL'
+    # The atlas CSP admits images only from upload.wikimedia.org, so any other thumbnail host would never load.
+    if 'thumbnail' in i and not i['thumbnail'].startswith(THUMBNAIL_HOST):
+        return f'image thumbnail must start with {THUMBNAIL_HOST}'
     for key, v in i.items():
         if key not in ('url', 'thumbnail') and (not isinstance(v, str) or len(v) > QUOTE_MAX):
             return f'image {key} must be text of at most {QUOTE_MAX} characters'

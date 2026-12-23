@@ -1,0 +1,198 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "washinoki-stone-circle-21e57b78",
+      "kind": "observation",
+      "note": "Volcanic ash from Mt Komagatake's 1640 eruption covered the site and is credited with its good preservation.",
+      "old": -1,
+      "part": "",
+      "place": "Washinoki Stone Circle",
+      "quote": "The entire archaeological site is well-preserved because it was covered by volcanic ash from Mt. Komagatake, which erupted in 1640.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Washinoki Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/washinoki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "menhir"
+      ],
+      "id": "washinoki-stone-circle-2b04e43e",
+      "kind": "observation",
+      "note": "It has 602 stones, mostly flat and cylindrical, 30 to 40 cm long; many are buried upright or tilted.",
+      "old": -1,
+      "part": "",
+      "place": "Washinoki Stone Circle",
+      "quote": "The stones number 602, and most of them have a flat, cylindrical shape and an average length of 30 to 40 centimeters.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Washinoki Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/washinoki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "washinoki-stone-circle-38d55779",
+      "kind": "observation",
+      "note": "The stone circle has double outer rings and an oval setting at the centre, one of the largest in Hokkaido; the outermost ring measures 36.9 by 33.8 m.",
+      "old": -1,
+      "part": "",
+      "place": "Washinoki Stone Circle",
+      "quote": "It consists of double outer rings and an oval stone arrangement at the center. The outermost ring is roughly circular, with a major axis of 36.9 meters and a minor axis of 33.8 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Washinoki Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/washinoki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "washinoki-stone-circle-3b0d1d24",
+      "kind": "phase",
+      "note": "Official stage date is Stage IIIa, about 2,000 BCE, and the Historic Site designation of 2006 gives the same date.",
+      "old": 4000,
+      "part": "",
+      "place": "Washinoki Stone Circle",
+      "quote": "Stage IIIa (ca. 2,000 BCE) ( Historic Site: ca. 2,000 BCE )",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Washinoki Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/washinoki"
+      },
+      "young": 4000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "washinoki-stone-circle-55c15de4",
+      "kind": "observation",
+      "note": "A pit burial area of 11.6 by 9.2 m lies five metres south of the circle, with pit graves and pits thought to hold offerings and tombstones.",
+      "old": -1,
+      "part": "",
+      "place": "Washinoki Stone Circle",
+      "quote": "A pit burial area lies five meters south of the stone circle. This burial area, measuring 11.6 meters by 9.2 meters, has pit graves and pits that are thought to have been used for placing offerings and tombstones.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Washinoki Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/washinoki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "washinoki-stone-circle-6b0f8486",
+      "kind": "observation",
+      "note": "The outer ring is laid long-axis along the ring, the inner ring has stones pointing at the centre.",
+      "old": -1,
+      "part": "",
+      "place": "Washinoki Stone Circle",
+      "quote": "The outer ring is made by aligning the stones on their long axis, whereas the inner ring is arranged with the long axes oriented toward the center of the stone circle.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Washinoki Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/washinoki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "washinoki-stone-circle-7930e7af",
+      "kind": "interpretation",
+      "note": "The nearest likely source of the stones is the mouth of the Katsura River, about a kilometre away.",
+      "old": -1,
+      "part": "",
+      "place": "Washinoki Stone Circle",
+      "quote": "The nearest source of the stones is probably the mouth of the Katsura River, about a kilometer from the site.",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Washinoki Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/washinoki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "washinoki-stone-circle-b34d43fb",
+      "kind": "observation",
+      "note": "Bell-shaped clay objects from the site are described as tools for worship and ceremony.",
+      "old": -1,
+      "part": "",
+      "place": "Washinoki Stone Circle",
+      "quote": "Tools for worship and ceremony (bell-shaped clay objects)",
+      "source": {
+        "class": "curated",
+        "credit": "JOMON JAPAN (Jomon Prehistoric Sites World Heritage Promotion Office)",
+        "title": "Washinoki Stone Circle (World Heritage Jomon Prehistoric Sites)",
+        "url": "https://jomon-japan.jp/en/learn/jomon-sites/washinoki"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Kiirosan",
+      "credit": "Kiirosan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Washinoki Stone Circle · stone circle (Commons: Washinoki_saito_kanjoresseki01)",
+      "license": "CC BY-SA 4.0",
+      "place": "Washinoki Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Washinoki_saito_kanjoresseki01.JPG/500px-Washinoki_saito_kanjoresseki01.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Washinoki_saito_kanjoresseki01.JPG"
+    },
+    {
+      "author": "Kiirosan",
+      "credit": "Kiirosan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Washinoki Stone Circle · stone circle (Commons: Washinoki_site_FullSizeRender)",
+      "license": "CC BY-SA 4.0",
+      "place": "Washinoki Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Washinoki_site_FullSizeRender.jpg/500px-Washinoki_site_FullSizeRender.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Washinoki_site_FullSizeRender.jpg"
+    },
+    {
+      "author": "Kiirosan",
+      "credit": "Kiirosan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Washinoki Stone Circle · stone circle (Commons: Washinoki_site_model)",
+      "license": "CC BY-SA 4.0",
+      "place": "Washinoki Stone Circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Washinoki_site_model.JPG/500px-Washinoki_site_model.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Washinoki_site_model.JPG"
+    }
+  ],
+  "site": "Washinoki Stone Circle"
+}

@@ -3,6 +3,47 @@
     {
       "author": "researcher",
       "glyphs": [
+        "layers",
+        "midden"
+      ],
+      "id": "sannai-maruyama-023e3e84",
+      "kind": "observation",
+      "note": "Only one section of the North Mound is displayed, as it was when excavated; a mound is usually covered by several layers of such remains.",
+      "old": -1,
+      "part": "",
+      "place": "Sannai-Maruyama North Mound",
+      "quote": "Although only one section is exhibited, a mound is usually covered with several layers of such remains.",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Mounds",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/mounds/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "sannai-maruyama-04af1ad3",
+      "kind": "interpretation",
+      "note": "The north and south mounds may have been ritual sites, because many clay figures were found in them.",
+      "old": -1,
+      "part": "",
+      "place": "Sannai-Maruyama North Mound",
+      "quote": "The north and south mounds may have been ritual sites because a large number of clay figures have been discovered during the excavation.",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Mounds",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/mounds/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "ceramic"
       ],
       "id": "sannai-maruyama-07ef4e38",
@@ -43,6 +84,27 @@
     {
       "author": "researcher",
       "glyphs": [
+        "house",
+        "hole"
+      ],
+      "id": "sannai-maruyama-3c45d0a7",
+      "kind": "interpretation",
+      "note": "Pillar marks outside the excavated dwelling are taken to suggest it may have been rebuilt.",
+      "old": -1,
+      "part": "",
+      "place": "Sannai-Maruyama Large Pit Dwelling",
+      "quote": "The existence of pillar marks on the outside of the structure suggests that the house may have been rebuilt.",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Remains and reconstructed models of large pit-dwellings",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/remains-dwellings/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "carbon"
       ],
       "id": "sannai-maruyama-3e78670e",
@@ -62,6 +124,47 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "layers"
+      ],
+      "id": "sannai-maruyama-597fb29b",
+      "kind": "phase",
+      "note": "Pot pieces covering the displayed North Mound surface are from the middle Jōmon, about 5,000 years ago.",
+      "old": 5050,
+      "part": "",
+      "place": "Sannai-Maruyama North Mound",
+      "quote": "The pieces of clay pot that cover the mound surface are of the middle of the Jomon period (approximately 5,000 years ago).",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Mounds",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/mounds/"
+      },
+      "young": 5050
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "sannai-maruyama-5d788df9",
+      "kind": "phase",
+      "note": "The excavated example, about 18 m long, was built in the Early Jōmon about 5,900 years ago.",
+      "old": 5950,
+      "part": "",
+      "place": "Sannai-Maruyama Large Pit Dwelling",
+      "quote": "This area shows how a large pit-dwelling built in the Early Jomon period (approximately 5,900 years ago) was excavated. It is an approximately 18-meter long structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Remains and reconstructed models of large pit-dwellings",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/remains-dwellings/"
+      },
+      "young": 5950
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "sannai-maruyama-75598f6f",
       "kind": "observation",
@@ -75,6 +178,149 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Sannai-Maruyama Site",
         "url": "https://en.wikipedia.org/wiki/Sannai-Maruyama_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole",
+        "column"
+      ],
+      "id": "sannai-maruyama-7e9ff451",
+      "kind": "observation",
+      "note": "Two lines of three pillar holes, about 2 m across and deep, were set 4.2 m apart, with chestnut columns about 1 m thick still standing in them.",
+      "old": -1,
+      "part": "",
+      "place": "Sannai-Maruyama Large Pillar-Supported Building",
+      "quote": "we have found two lines of 3-pillar holes with a diameter and depth of approximately 2 meters. The holes were neatly arranged at intervals of approximately 4.2 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Remains and reconstructed models of large pillar-supported buildings",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/remains-structures/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "sannai-maruyama-82b774b1",
+      "kind": "observation",
+      "note": "The reconstruction is 32 m by 9.8 m, about 250 square metres, based on a late Middle Jōmon dwelling of about 4,800 years ago, and is called the largest in Japan.",
+      "old": -1,
+      "part": "",
+      "place": "Sannai-Maruyama Large Pit Dwelling",
+      "quote": "This restored model is the largest in Japan; it is approximately 32 meters long and 9.8 meters wide, resulting in a floor area of approximately 250 m2.",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Remains and reconstructed models of large pit-dwellings",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/remains-dwellings/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "sannai-maruyama-83c4f89e",
+      "kind": "observation",
+      "note": "A pit dwelling over 10 m long is called a large pit dwelling; several lie near the settlement centre.",
+      "old": -1,
+      "part": "",
+      "place": "Sannai-Maruyama Large Pit Dwelling",
+      "quote": "A pit-dwelling longer than 10 meters in length is called large pit-dwellings. A number of large pit-dwellings have been found around the center of the settlement.",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Remains and reconstructed models of large pit-dwellings",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/remains-dwellings/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "sannai-maruyama-83c9f4e0",
+      "kind": "interpretation",
+      "note": "The site says such a structure has been theorised to have served as a gathering space or as a communal workshop.",
+      "old": -1,
+      "part": "",
+      "place": "Sannai-Maruyama Large Pit Dwelling",
+      "quote": "It has been theorized that this structure served as a gathering space or as communal workshop.",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Remains and reconstructed models of large pit-dwellings",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/remains-dwellings/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden",
+        "layers"
+      ],
+      "id": "sannai-maruyama-b2a68c35",
+      "kind": "observation",
+      "note": "A mound is raised ground built up by long disposal of soil and waste; mounds have been found to the north, south and west of the settlement.",
+      "old": -1,
+      "part": "",
+      "place": "Sannai-Maruyama North Mound",
+      "quote": "mounds have been found to the north, south, and west.",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Mounds",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/mounds/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "sannai-maruyama-b41b4427",
+      "kind": "phase",
+      "note": "The chestnut columns are believed to date to the end of the middle Jōmon, about 4,600 years ago.",
+      "old": 4650,
+      "part": "",
+      "place": "Sannai-Maruyama Large Pillar-Supported Building",
+      "quote": "These columns are believed to be from the end of the middle of the Jomon period (approximately 4,600 years ago).",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Remains and reconstructed models of large pillar-supported buildings",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/remains-structures/"
+      },
+      "young": 4650
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "tower"
+      ],
+      "id": "sannai-maruyama-bf472fe3",
+      "kind": "interpretation",
+      "note": "The three-storey reconstruction rests on excavated dimensions and soil-pressure analysis at the bottom of the pillar holes; the roof was left unreconstructed because several theories exist.",
+      "old": -1,
+      "part": "",
+      "place": "Sannai-Maruyama Large Pillar-Supported Building",
+      "quote": "The roof has not been reconstructed since there are several possible theories as to its form",
+      "source": {
+        "class": "curated",
+        "credit": "Sannai Maruyama Jomon Culture Center (Aomori Prefecture)",
+        "title": "Remains and reconstructed models of large pillar-supported buildings",
+        "url": "https://sannaimaruyama.pref.aomori.jp/english/about-sannai-maruyama-site/remains-structures/"
       },
       "young": -1
     },
@@ -147,6 +393,56 @@
       "place": "Sannai-Maruyama",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Shiki_no_Fuji%2C_%C5%8Cmuro_fukin_by_Takahashi_Sh%C5%8Dtei.jpg/500px-Shiki_no_Fuji%2C_%C5%8Cmuro_fukin_by_Takahashi_Sh%C5%8Dtei.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Shiki_no_Fuji%2C_%C5%8Cmuro_fukin_by_Takahashi_Sh%C5%8Dtei.jpg"
+    },
+    {
+      "author": "Abasaa",
+      "credit": "Abasaa · Public domain",
+      "kind": "Images",
+      "label": "Sannai-Maruyama Large Pit Dwelling · remains and reconstruction",
+      "license": "Public domain",
+      "place": "Sannai-Maruyama Large Pit Dwelling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Remains_of_large_pit-dwelling_%28Sannai_Maruyama_Site%29.JPG/500px-Remains_of_large_pit-dwelling_%28Sannai_Maruyama_Site%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Remains_of_large_pit-dwelling_%28Sannai_Maruyama_Site%29.JPG"
+    },
+    {
+      "author": "小池 隆",
+      "credit": "小池 隆 · CC BY 4.0",
+      "kind": "Images",
+      "label": "Sannai-Maruyama Large Pit Dwelling · remains and reconstruction",
+      "license": "CC BY 4.0",
+      "place": "Sannai-Maruyama Large Pit Dwelling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1%E3%81%AE%E5%A4%A7%E5%9E%8B%E7%AB%AA%E7%A9%B4%E5%BB%BA%E7%89%A9.jpg/500px-%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1%E3%81%AE%E5%A4%A7%E5%9E%8B%E7%AB%AA%E7%A9%B4%E5%BB%BA%E7%89%A9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1%E3%81%AE%E5%A4%A7%E5%9E%8B%E7%AB%AA%E7%A9%B4%E5%BB%BA%E7%89%A9.jpg"
+    },
+    {
+      "author": "Wandaba",
+      "credit": "Wandaba · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sannai-Maruyama Large Pit Dwelling · remains and reconstruction",
+      "license": "CC BY-SA 3.0",
+      "place": "Sannai-Maruyama Large Pit Dwelling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1%E3%81%AE%E5%BE%A9%E5%85%83%E5%A4%A7%E5%9E%8B%E7%AB%AA%E7%A9%B4%E5%BB%BA%E7%89%A9.jpg/500px-%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1%E3%81%AE%E5%BE%A9%E5%85%83%E5%A4%A7%E5%9E%8B%E7%AB%AA%E7%A9%B4%E5%BB%BA%E7%89%A9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1%E3%81%AE%E5%BE%A9%E5%85%83%E5%A4%A7%E5%9E%8B%E7%AB%AA%E7%A9%B4%E5%BB%BA%E7%89%A9.jpg"
+    },
+    {
+      "author": "Teser~commonswiki",
+      "credit": "Teser~commonswiki · CC BY 2.5",
+      "kind": "Images",
+      "label": "Sannai-Maruyama Large Pillar-Supported Building · remains and reconstruction",
+      "license": "CC BY 2.5",
+      "place": "Sannai-Maruyama Large Pillar-Supported Building",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/MG_1750s.jpg/500px-MG_1750s.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MG_1750s.jpg"
+    },
+    {
+      "author": "小池 隆",
+      "credit": "小池 隆 · CC BY 4.0",
+      "kind": "Images",
+      "label": "Sannai-Maruyama Large Pillar-Supported Building · remains and reconstruction",
+      "license": "CC BY 4.0",
+      "place": "Sannai-Maruyama Large Pillar-Supported Building",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%A4%A7%E5%9E%8B%E6%8E%98%E7%AB%8B%E6%9F%B1%E5%BB%BA%E7%89%A9.JPG/500px-%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%A4%A7%E5%9E%8B%E6%8E%98%E7%AB%8B%E6%9F%B1%E5%BB%BA%E7%89%A9.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E5%86%85%E4%B8%B8%E5%B1%B1%E9%81%BA%E8%B7%A1%E5%A4%A7%E5%9E%8B%E6%8E%98%E7%AB%8B%E6%9F%B1%E5%BB%BA%E7%89%A9.JPG"
     }
   ],
   "site": "Sannai-Maruyama"

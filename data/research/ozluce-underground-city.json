@@ -1,0 +1,126 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ozluce-underground-city-0cb39102",
+      "kind": "observation",
+      "note": "Unlike nearby cities it has a single level, and the varied rock colours give it a distinct look.",
+      "old": -1,
+      "part": "",
+      "place": "Özlüce Underground City",
+      "quote": "It has only one level and the different rocks give the city a different colour.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Özlüce Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/Ozluce.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ozluce-underground-city-58608d69",
+      "kind": "interpretation",
+      "note": "Showcaves reads the whole entrance area as younger than the rest of the city and added later to make it safer; no calendar date is given.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Özlüce Underground City",
+      "quote": "The whole entrance area is younger than the rest of the underground city, it seems it was later added to make the city safer.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Özlüce Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/Ozluce.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor"
+      ],
+      "id": "ozluce-underground-city-e667a058",
+      "kind": "observation",
+      "note": "A granite millstone 1.75 m across is reported at the entrance, used to close the city in an emergency.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Özlüce Underground City",
+      "quote": "The entrance has a huge millstone with a diameter of 1.75 m, made of granite. It was used to close the entrance in case of emergency.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Özlüce Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/Ozluce.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ozluce-underground-city-ea6ff31c",
+      "kind": "observation",
+      "note": "Long corridors with cell-like rooms on both sides start from the central chamber and carry several traps against intruders.",
+      "old": -1,
+      "part": "corridors",
+      "place": "Özlüce Underground City",
+      "quote": "It is also the starting point of long corridors with cell-like rooms on both sides. There are several traps in the main corridors in case of enemies entering the city.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Özlüce Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/Ozluce.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "ozluce-underground-city-ebfe377e",
+      "kind": "observation",
+      "note": "Past the entrance lies a central chamber, the largest in the city, with storage rooms on one side and living rooms on the other.",
+      "old": -1,
+      "part": "central chamber",
+      "place": "Özlüce Underground City",
+      "quote": "Behind the entrance is a sort of central place, which is the biggest chamber of the city. To the right are storage rooms and to the left are living rooms.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Özlüce Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/Ozluce.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "masonry"
+      ],
+      "id": "ozluce-underground-city-fcba138a",
+      "kind": "observation",
+      "note": "The entrance is a 15 m passage built of boulders, ending in a double arch made of basalt rather than cut from the rock.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Özlüce Underground City",
+      "quote": "A 15 m long passage which was built of boulders leads to the entrance. Quite exceptional is the double arch of the entrance which was made of basalt instead of being cut into the rock.",
+      "source": {
+        "class": "curated",
+        "credit": "Jochen Duckeck · showcaves.com",
+        "title": "Özlüce Yeraltı Şehri (Subterranea of Turkey)",
+        "url": "https://showcaves.com/english/tr/subterranea/Ozluce.html"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Özlüce Underground City"
+}

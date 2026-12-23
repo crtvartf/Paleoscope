@@ -234,8 +234,11 @@ class Attach(unittest.TestCase):
         self.assertEqual([m['url'] for m in site['places'][0]['media']], [photo['url']])
 
     def test_research_keeps_no_place_named_after_a_renamed_site(self):
-        # Photos and claims bind to monuments by name: an old site name matches nothing after a rename.
-        renamed = {atlas.folded(r['old']) for r in json.loads((atlas.BASE / 'data/retired.json').read_text()).get('renamed', [])}
+        # Photos and claims bind to monuments by name: an old site name matches nothing after a rename,
+        # unless the old site became a monument of the new one (a pyramid within its necropolis).
+        monuments = {atlas.folded(p['name']) for p in atlas.PLACES}
+        renamed = {atlas.folded(r['old']) for r in json.loads((atlas.BASE / 'data/retired.json').read_text()).get('renamed', [])
+                   } - monuments
         stale = []
         for path in sorted(dataset.DATA.glob('*.json')):
             doc = dataset.read(path)
@@ -460,7 +463,7 @@ class Contributions(unittest.TestCase):
             dataset.merge(f)
 
     def test_merge_writes_valid_record_and_image(self):
-        img = dict(url='https://example.org/i.jpg', thumbnail='https://example.org/t.jpg', credit='C', place='Hall')
+        img = dict(url='https://example.org/i.jpg', thumbnail='https://upload.wikimedia.org/t.jpg', credit='C', place='Hall')
         rec = dict(country='Lebanon', lat=34.0, lon=36.2, summary='A temple site.')
         dataset.merge(self.sent(claim(), record=rec, images=[img]), seeds=False)
         doc = dataset.read(self.data / 'baalbek.json')
@@ -482,6 +485,8 @@ class Contributions(unittest.TestCase):
             dict(images=[dict(url='http://example.org/i.jpg')]),
             dict(images=[dict(ok, caption='x' * 301)]),
             dict(images=[dict(ok, thumbnail='ftp://x')]),
+            # The atlas CSP loads images only from upload.wikimedia.org; Commons now hands out thumb.wikimedia.org.
+            dict(images=[dict(ok, thumbnail='https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/X.jpg/500px-X.jpg')]),
             dict(record=dict(country='X', lat='x', lon=1, summary='s')),
             dict(record=dict(country='X', lat=True, lon=1, summary='s')),
             dict(record=dict(country='X', lat=95, lon=1, summary='s')),

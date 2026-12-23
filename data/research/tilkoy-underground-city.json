@@ -1,0 +1,65 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "tilkoy-underground-city-da7d6901",
+      "kind": "interpretation",
+      "note": "The article says the builders of the underground city are unknown and gives no date.",
+      "old": -1,
+      "part": "",
+      "place": "Tilköy Underground City",
+      "quote": "Yeraltı Şehri: Kimler tarafından yapıldığı bilinmemektedir.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tilköy",
+        "url": "https://tr.wikipedia.org/wiki/Tilk%C3%B6y"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "tilkoy-underground-city-e9dfbb38",
+      "kind": "observation",
+      "note": "The article says the passages were first used as potato stores, and their entrances were later gradually filled with earth.",
+      "old": -1,
+      "part": "",
+      "place": "Tilköy Underground City",
+      "quote": "Maalesef Turizme açılmayınca buralar önce patates depoları olarak kullanılmaya başlanmış, sonra da yavaş yavaş giriş ağızları toprakla doldurulmuştur.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tilköy",
+        "url": "https://tr.wikipedia.org/wiki/Tilk%C3%B6y"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "tilkoy-underground-city-ea9c704e",
+      "kind": "observation",
+      "note": "The village article says the underground city is longer, differently built and larger than nearby underground cities.",
+      "old": -1,
+      "part": "",
+      "place": "Tilköy Underground City",
+      "quote": "Fakat herkes de bilmektedir ki Köydeki yer altı şehrinin uzunluğu ve yapısı çevredeki yer altı şehirlerinden daha farklı ve büyüktür.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tilköy",
+        "url": "https://tr.wikipedia.org/wiki/Tilk%C3%B6y"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Tilköy Underground City"
+}

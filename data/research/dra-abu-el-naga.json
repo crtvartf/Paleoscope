@@ -1,0 +1,459 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "dra-abu-el-naga-045e6851",
+      "kind": "observation",
+      "note": "A mud brick pyramid of king Nub-Kheper-Re Intef was newly discovered at the site; its preliminary report was excluded from the current report for technical reasons and was to appear as a separate volume.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Nubkheperre Intef",
+      "quote": "For technical reasons the preliminary report on the newly discovered mud brick pyramid of king Nub-Kheper-Re Intef was excluded from the current report and will appear as vol.",
+      "source": {
+        "class": "curated",
+        "credit": "Daniel Polz · 2014",
+        "title": "Bericht über die 2. und 3. Grabungskampagne in der Nekropole von Dra' Abu el-Naga/Theben-West",
+        "url": "https://doi.org/10.11588/propylaeumdok.00002182"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "under"
+      ],
+      "id": "dra-abu-el-naga-0e9786b8",
+      "kind": "observation",
+      "note": "The tomb is a rock-cut corridor and burial chamber (a hemispeos) with a pyramid built above it, at the foot of the Dra' Abu el-Naga cliffs.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Nubkheperre Intef",
+      "quote": "The tomb is a hemispeos consisting of a corridor and a burial chamber cut into the rock, with a pyramid built above it.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nubkheperre Intef - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nubkheperre_Intef"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dra-abu-el-naga-10ff076d",
+      "kind": "observation",
+      "note": "The necropolis of Draʻ Abu el-Naga ( Arabic : دراع ابو النجا ) is located on the West Bank of the Nile at Thebes, Egypt , just by the entrance of the dry bay that leads up to Deir el-Bahari and north of the necropolis of el-Assasif .",
+      "old": -1,
+      "part": "location",
+      "place": "Dra' Abu el-Naga",
+      "quote": "The necropolis of Draʻ Abu el-Naga ( Arabic : دراع ابو النجا ) is located on the West Bank of the Nile at Thebes, Egypt , just by the entrance of the dry bay that leads up to Deir el-Bahari and north of the necropolis of el-Assasif .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dra' Abu el-Naga",
+        "url": "https://en.wikipedia.org/wiki/Dra%27_Abu_el-Naga"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dra-abu-el-naga-2560f1ec",
+      "kind": "observation",
+      "note": "Two small sandstone obelisks, 3.50 m and 3.70 m high, belonged to the complex; both are lost.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Nubkheperre Intef",
+      "quote": "The funerary complex also included two small obelisks made of sandstone (now lost), one measuring 3.50 metres in height and the other 3.70 metres.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nubkheperre Intef - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nubkheperre_Intef"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "dra-abu-el-naga-3702fd7d",
+      "kind": "observation",
+      "note": "It stood in a roughly square courtyard about 20 m across, enclosed by a mudbrick wall with well-preserved white plaster.",
+      "old": -1,
+      "part": "courtyard",
+      "place": "Pyramid of Nubkheperre Intef",
+      "quote": "The courtyard was enclosed by a mudbrick wall covered with fairly well-preserved white plaster.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nubkheperre Intef - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nubkheperre_Intef"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dra-abu-el-naga-4f697913",
+      "kind": "observation",
+      "note": "The Abbott Papyrus recorded the tomb intact in the Twentieth Dynasty; it was found and looted by locals in 1827, and only the coffin and a silver diadem were recovered.",
+      "old": -1,
+      "part": "finds",
+      "place": "Pyramid of Nubkheperre Intef",
+      "quote": "egyptologists were able to recover only the pharaoh's coffin (sold to the British Museum in 1835 by Henry Salt through Giovanni d'Athanasi) and a diadem made of silver",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nubkheperre Intef - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nubkheperre_Intef"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dra-abu-el-naga-534b00fc",
+      "kind": "observation",
+      "note": "The Spanish mission discovered an 11th/early 12th Dynasty burial three feet (one meter) below the floor of the open courtyard of the tomb-chapel of Djehuty (TT 11), including a wooden coffin painted in red with a polychrome inscription along its four sides and the lid.",
+      "old": -1,
+      "part": "tomb-chapel of Djehuty (TT 11)",
+      "place": "Dra' Abu el-Naga",
+      "quote": "in 2008 the Spanish mission discovered an 11th/early 12th Dynasty burial three feet (one meter) below the floor of the open courtyard of the tomb-chapel of Djehuty (TT 11), including a wooden coffin painted in red with a polychrome inscription along its four sides and the lid",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dra' Abu el-Naga",
+        "url": "https://en.wikipedia.org/wiki/Dra%27_Abu_el-Naga"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dra-abu-el-naga-57c450fa",
+      "kind": "interpretation",
+      "note": "Since there is no evidence whatsoever that K93.II served as the tomb for Ramsesnakht, a different interpretation seems to be more likely: Ramsesnakht erected his building as a chapel in connection with the cult for the Theban Triad - including the hmt ntr Ahmes Nefertari as several indications (like the Hathor capitals) imply - and the numerous festival processions which passed Dra' Abu el-Naga on their way to the temple at De",
+      "old": -1,
+      "part": "chapel K93.II",
+      "place": "Dra' Abu el-Naga",
+      "quote": "Since there is no evidence whatsoever that K93.II served as the tomb for Ramsesnakht, a different interpretation seems to be more likely: Ramsesnakht erected his building as a chapel in connection with the cult for the Theban Triad - including the hmt ntr Ahmes Nefertari as several indications (like",
+      "source": {
+        "class": "curated",
+        "credit": "Daniel Polz · 2014",
+        "title": "Bericht über die 2. und 3. Grabungskampagne in der Nekropole von Dra' Abu el-Naga/Theben-West",
+        "url": "https://doi.org/10.11588/propylaeumdok.00002182"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "mudbrick",
+        "remains"
+      ],
+      "id": "dra-abu-el-naga-680c9299",
+      "kind": "observation",
+      "note": "The mummy of its owner, called Iqer, was resting on his left side, with three staves and two bows placed along his body.\" 20 funerary shafts, four mudbrick offering chapels, four more rock-cut tombs from the 11th/early 12th dynasty, and a 9x7 (3 meters x 2.2.meters) funerary garden have been unearthed since 2011.",
+      "old": -1,
+      "part": "11th/early 12th Dynasty tombs",
+      "place": "Dra' Abu el-Naga",
+      "quote": "The mummy of its owner, called Iqer, was resting on his left side, with three staves and two bows placed along his body.\" 20 funerary shafts, four mudbrick offering chapels, four more rock-cut tombs from the 11th/early 12th dynasty, and a 9x7 (3 meters x 2.2.meters) funerary garden have been",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dra' Abu el-Naga",
+        "url": "https://en.wikipedia.org/wiki/Dra%27_Abu_el-Naga"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dra-abu-el-naga-71ce6571",
+      "kind": "observation",
+      "note": "Grave robbers found three royal coffins of the Second Intermediate Period at Dra' Abu el-Naga, one belonging to Nubkheperre Intef.",
+      "old": -1,
+      "part": "royal coffins",
+      "place": "Dra' Abu el-Naga",
+      "quote": "three royal coffins of the Second Intermediate Period, one of which belonged to Nubkheperre Intef , which had been found by grave robbers in 1827",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dra' Abu el-Naga",
+        "url": "https://en.wikipedia.org/wiki/Dra%27_Abu_el-Naga"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "dra-abu-el-naga-7364683f",
+      "kind": "observation",
+      "note": "The pyramid was a mudbrick shell 1 to 1.5 m thick around a core of limestone pieces, about 10 m a side and 11 m high.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Nubkheperre Intef",
+      "quote": "The pyramid originally measured 10 metres on each side and 11 metres in height, giving it a slope of 66°.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nubkheperre Intef - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nubkheperre_Intef"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "dra-abu-el-naga-7590c181",
+      "kind": "observation",
+      "note": "The first significant and to some extent documented excavations were undertaken by Joseph Passalacqua between 1822 and 1825 and concentrated on a number of shaft graves.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Dra' Abu el-Naga",
+      "quote": "The first significant and to some extent documented excavations were undertaken by Joseph Passalacqua between 1822 and 1825 and concentrated on a number of shaft graves.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dra' Abu el-Naga",
+        "url": "https://en.wikipedia.org/wiki/Dra%27_Abu_el-Naga"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dra-abu-el-naga-80927eb6",
+      "kind": "observation",
+      "note": "Clarence Fisher of the University of Pennsylvania Museum led an excavation effort from 1921–1923.",
+      "old": -1,
+      "part": "reports and local archives",
+      "place": "Dra' Abu el-Naga",
+      "quote": "Clarence Fisher of the University of Pennsylvania Museum led an excavation effort from 1921–1923.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dra' Abu el-Naga",
+        "url": "https://en.wikipedia.org/wiki/Dra%27_Abu_el-Naga"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "dra-abu-el-naga-83c0ddba",
+      "kind": "observation",
+      "note": "Kings and their families were interred here in small pyramid tombs such as Nubkheperre Intef, Sekhemre-Wepmaat Intef, Sobekemsaf I (strongly suspected), Ahhotep II and quite possibly both Amenhotep I and Ahmose-Nefertari in Tomb Tomb ANB.",
+      "old": -1,
+      "part": "general",
+      "place": "Dra' Abu el-Naga",
+      "quote": "During the Seventeenth Dynasty and early 18th dynasty, kings and their families were interred here in small pyramid tombs such as Nubkheperre Intef , Sekhemre-Wepmaat Intef , Sobekemsaf I (strongly suspected), Ahhotep II and quite possibly both Amenhotep I and Ahmose-Nefertari in Tomb Tomb ANB .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dra' Abu el-Naga",
+        "url": "https://en.wikipedia.org/wiki/Dra%27_Abu_el-Naga"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "dra-abu-el-naga-8e142064",
+      "kind": "observation",
+      "note": "One block shows a depiction of Ramesses VI and thus provides an exact date of Ramsesnakht's chapel.",
+      "old": -1,
+      "part": "chapel of Ramsesnakht",
+      "place": "Dra' Abu el-Naga",
+      "quote": "One block shows a depiction of Ramesses VI and thus provides an exact date of Ramsesnakht's chapel.",
+      "source": {
+        "class": "curated",
+        "credit": "Daniel Polz · 2014",
+        "title": "Bericht über die 2. und 3. Grabungskampagne in der Nekropole von Dra' Abu el-Naga/Theben-West",
+        "url": "https://doi.org/10.11588/propylaeumdok.00002182"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "reuse"
+      ],
+      "id": "dra-abu-el-naga-935cddca",
+      "kind": "observation",
+      "note": "By that point, many of the pharonic pyramids had been dismantled by stone robbers, leaving only the tombs behind.",
+      "old": -1,
+      "part": "general",
+      "place": "Dra' Abu el-Naga",
+      "quote": "By that point, many of the pharonic pyramids had been dismantled by stone robbers, leaving only the tombs behind.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dra' Abu el-Naga",
+        "url": "https://en.wikipedia.org/wiki/Dra%27_Abu_el-Naga"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dra-abu-el-naga-935f7fac",
+      "kind": "phase",
+      "note": "The decorated rock-cut tombs recorded and conserved from 1967 are of Dynasty 19, dated 1292-1190 BCE.",
+      "old": 3292,
+      "part": "Dynasty 19 rock-cut tombs",
+      "place": "Dra' Abu el-Naga",
+      "quote": "Lanny Bell continued work at this site in 1967 concentrating on \"the epigraphic recording and conservation of the decorated rock-cut tombs of Dynasty 19 (1292–1190 B.C.).\"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dra' Abu el-Naga",
+        "url": "https://en.wikipedia.org/wiki/Dra%27_Abu_el-Naga"
+      },
+      "young": 3190
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "mudbrick"
+      ],
+      "id": "dra-abu-el-naga-97310a2b",
+      "kind": "observation",
+      "note": "His work in front of Khawi el-Alamat uncovered tomb structures comparable to the lost tomb of Tetiky (TT15) in the plain of El-Mandara: a trapezoidal, mudbrick-walled courtyard with a central shaft and a small mudbrick cult chapel built inside the courtyard, west of the shaft.",
+      "old": -1,
+      "part": "Khawi el-Alamat",
+      "place": "Dra' Abu el-Naga",
+      "quote": "His work in front of Khawi el-Alamat uncovered tomb structures comparable to the lost tomb of Tetiky (TT15) in the plain of El-Mandara: a trapezoidal, mudbrick-walled courtyard with a central shaft and a small mudbrick cult chapel built inside the courtyard, west of the shaft.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Dra' Abu el-Naga",
+        "title": "Dra' Abu el-Naga, Luxor: 2,500 Years of Burials",
+        "url": "https://exploreluxor.org/dra-abu-el-naga"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dra-abu-el-naga-c2c5c5e1",
+      "kind": "phase",
+      "note": "Built for a Seventeenth Dynasty king, placed in the 16th century BCE.",
+      "old": 3600,
+      "part": "",
+      "place": "Pyramid of Nubkheperre Intef",
+      "quote": "It was built during the Seventeenth Dynasty ( 16th century BC ) for pharaoh Nubkheperre Intef .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nubkheperre Intef - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nubkheperre_Intef"
+      },
+      "young": 3500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dra-abu-el-naga-c924c92e",
+      "kind": "observation",
+      "note": "The project combined archaeological research and survey, archival cartographic research, micro-topographical, geomorphological and geological survey to construct a DEM of Dra Abu el-Naga (south) and model the evolving topography from the original ground surface to the present day.",
+      "old": -1,
+      "part": "survey project",
+      "place": "Dra' Abu el-Naga",
+      "quote": "This interdisciplinary project combined archaeological research and survey, archival car‑ tographic research, micro­ ‑topographical, geomorphological and geological survey to con‑ struct a DEM of Dra Abu el­ ‑Naga (south) and model the evolving Dra Abu el­ ‑Naga topography from the original ground",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Dra' Abu el-Naga",
+        "title": "KEYWORDS archaeological survey – Differential­ ‑GPS – Dra Abu el­ ‑Naga – landscape modelling – Geographic Information Systems نموذج متكامل للمشهد الجيومورفولوجى والطبوغرافى لجبانة",
+        "url": "https://discovery.ucl.ac.uk/10193492/1/Jones_Angeles_Jimenez%E2%80%91Higueras_et_al_42-72.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dra-abu-el-naga-edb63bf7",
+      "kind": "phase",
+      "note": "Amenhotep I, whose mortuary complex at the site was investigated with New Kingdom official tombs, is dated 1525-1504 BCE (reign).",
+      "old": 3525,
+      "part": "mortuary complex of Amenhotep I",
+      "place": "Dra' Abu el-Naga",
+      "quote": "in the tombs of New Kingdom officials and the mortuary complex of the 18th Dynasty king Amenhotep I and his wife Nefertari (1525–1504 B.C.)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dra' Abu el-Naga",
+        "url": "https://en.wikipedia.org/wiki/Dra%27_Abu_el-Naga"
+      },
+      "young": 3504
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "shaft"
+      ],
+      "id": "dra-abu-el-naga-f5fb99f6",
+      "kind": "observation",
+      "note": "The pyramid was apparently built deliberately over an older Thirteenth Dynasty shaft (K02.2) of unknown owner, sealing it.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Nubkheperre Intef",
+      "quote": "The pyramid appears to have been deliberately built over the K02.2 shaft, making it completely inaccessible.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nubkheperre Intef - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nubkheperre_Intef"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dra-abu-el-naga-fddf599e",
+      "kind": "observation",
+      "note": "Mariette located the tomb in 1860 using the Abbott Papyrus; its position was later lost, and Daniel Polz's German Archaeological Institute team refound the pyramid in 2001.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Nubkheperre Intef",
+      "quote": "The pyramid of Nubkheperre Intef was finally rediscovered in 2001 by the team of Daniel Polz of the German Archaeological Institute .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Nubkheperre Intef - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Nubkheperre_Intef"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Dra' Abu el-Naga"
+}

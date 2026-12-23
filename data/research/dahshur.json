@@ -1,0 +1,2657 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "bent-pyramid-0517330d",
+      "kind": "observation",
+      "note": "Two chambers about 4,600 years old can be reached through a 79 m narrow tunnel from the pyramid's northern entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "Tourists are able to reach two 4,600-year-old chambers through a 79-metre (259 ft) narrow tunnel built from the northern entrance of the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "bent-pyramid-0f5b9a0f",
+      "kind": "observation",
+      "note": "The burial chamber is reached by a descending corridor whose entrance lies 1.10 m above the ground in the middle of the north face.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "The burial chamber is accessible from a descending corridor with its entrance located 1.10 metres (3 ft 7 in) above the ground in the middle of the north face.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "bent-pyramid-5e0bd888",
+      "kind": "interpretation",
+      "note": "The corridor leads up to the burial chamber, which is called this although it most probably never contained a sarcophagus.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "The corridor leads up to the burial chamber (called this despite that it most probably never contained any sarcophagus).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "bent-pyramid-84548cd8",
+      "kind": "observation",
+      "note": "A hole in the roof of the northern chamber leads via a rough connecting passage to the passage from the western entrance.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "A hole in the roof of the northern chamber (accessed today by a high and rickety ladder 15 m (50 ft) long) leads via a rough connecting passage to the passage from the western entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "under"
+      ],
+      "id": "bent-pyramid-86c6da5c",
+      "kind": "observation",
+      "note": "The central chamber has a corbel vault ceiling and a four-metre-deep shaft in its southeast part, probably dug by treasure hunters.",
+      "old": -1,
+      "part": "shafts and ventilation",
+      "place": "Bent Pyramid",
+      "quote": "The chamber, located in the center of the pyramid, has a corbel vault ceiling and contains a four metres deep shaft, probably dug by treasure hunters, in the southeast part of the chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor",
+        "under"
+      ],
+      "id": "bent-pyramid-8a7cf418",
+      "kind": "observation",
+      "note": "A 67.66 m descending passage ends in a horizontal section blocked by two stone blocks that slid down 45-degree ramps rather than being lowered vertically as in other pyramids.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "A passage of 67.66 m leads down ending in a horizontal section blocked by two stone blocks which were not lowered vertically, as in other pyramids, but slid down 45° ramps to block the passage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "bent-pyramid-98993053",
+      "kind": "interpretation",
+      "note": "The garden enclosure and water basins are counterparts of funeral rites, which indicates a regular practice of rituals at Dahshur.",
+      "old": -1,
+      "part": "garden enclosure and water basins",
+      "place": "Bent Pyramid",
+      "quote": "Based on available evidence, the garden enclosure and water basins are both counterparts of funeral rites, which indicates a regular practice of rituals at Dahshur.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "bent-pyramid-a1b8857f",
+      "kind": "observation",
+      "note": "The Bent Pyramid has two entrances connected with two separate chamber systems.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "The Bent Pyramid has two entrances connected with two separate chamber systems.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "bent-pyramid-ba167207",
+      "kind": "observation",
+      "note": "A short corridor leads to a burial chamber of 4.96 by 4.30 m, covered by a corbelled roof 17.20 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "a short corridor leads to the burial chamber of 4.96 by 4.30 m, covered by a corbelled roof of 17.20",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "bent-pyramid-c736b4ec",
+      "kind": "observation",
+      "note": "A 74 m passage sloping at 25 degrees, 1.05 m high and 1.10 m wide, leads downward to a partly subterranean antechamber 12.60 m high and 5.40 m long, as wide as the corridor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "A 74 m long passage with a slope of 25°, 1.05 m high and 1.10 m wide, is leading downward to a partly subterranean antechamber of 12.60 m height and 5.40 length, with the width of the corridor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "bent-pyramid-e59de4b3",
+      "kind": "observation",
+      "note": "Drill sondages in the valley east of the Bent Pyramid confirmed the existence of an eastern harbor wall.",
+      "old": -1,
+      "part": "eastern harbour wall",
+      "place": "Bent Pyramid",
+      "quote": "Drill sondages in the valley to the east of the Bent Pyramid confirmed the existence of an eastern harbor wall.",
+      "source": {
+        "class": "curated",
+        "credit": "Nicole Alexanian, Félix Arnold, Tomasz Herbich, Müller, Sandra · 2017",
+        "title": "Dahschur, Ägypten: Die Arbeiten der Jahre 2014 und 2015",
+        "url": "https://doi.org/10.34780/7alp-78ai"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "under"
+      ],
+      "id": "bent-pyramid-ef183fb7",
+      "kind": "observation",
+      "note": "A short corridor leads to a shaft, mostly called the chimney, on the pyramid's axis; both corridor and shaft are covered by another corbelled roof.",
+      "old": -1,
+      "part": "shafts and ventilation, tunnels and passages",
+      "place": "Bent Pyramid",
+      "quote": "A short corridor leads to a shaft, mostly called \"chimney\", right at the pyramid axis; both corridor and shaft are covered by another corbelled roof.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "dahshur-034bf514",
+      "kind": "observation",
+      "note": "A multi-author NMR study reports that the casing stones are Tura limestone bound with an artificial calcium-silicate cement, which would make them an early concrete rather than dressed stone.",
+      "old": -1,
+      "part": "casing",
+      "place": "Bent Pyramid",
+      "quote": "cemented with an artificial calcium-silicate binder , probably using diatomaceous earth from Fayium",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dahshur-05712439",
+      "kind": "observation",
+      "note": "Two chambers for queens lay beneath the pyramid; one was for Queen Aat, and both were looted in antiquity.",
+      "old": -1,
+      "part": "queens' section",
+      "place": "Black Pyramid",
+      "quote": "Burial chambers for two of his queens were created beneath the pyramid",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Black Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Black_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dahshur-05f37d8d",
+      "kind": "interpretation",
+      "note": "Josef Wegner proposed that Senusret III was buried at Abydos, making the Dahshur sarcophagus a cenotaph; Verner calls this unproven.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret III",
+      "quote": "Miroslav Verner reports Josef Wegner's proposal that Senusret III was buried in this underground tomb at Abydos rather than beneath the Dahshur pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "under"
+      ],
+      "id": "dahshur-065505ee",
+      "kind": "interpretation",
+      "note": "Wikipedia states the pyramid was built on clay that could not bear its weight and began to sink, crushing chambers below, and was abandoned.",
+      "old": -1,
+      "part": "",
+      "place": "Black Pyramid",
+      "quote": "The pyramid was, however, built on clay that was incapable of supporting its weight and it began to sink",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Black Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Black_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-0a1333df",
+      "kind": "observation",
+      "note": "A team led by Charles Arthur Muses rediscovered the pyramid in 1957.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Ameny Qemau",
+      "quote": "was rediscovered in 1957 by a team led by Charles Arthur Musès",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ameny Qemau - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ameny_Qemau"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "dahshur-0ce04cea",
+      "kind": "observation",
+      "note": "New Kingdom hieratic ink-written labels were added to the Middle Kingdom relief figures of offering bearers in the North Chapel of the pyramid precinct of King Senwosret III of the 12th Dynasty at Dahshur.",
+      "old": -1,
+      "part": "north chapel",
+      "place": "Pyramid of Senusret III",
+      "quote": "New Kingdom hieratic ink-written labels added to the Middle Kingdom relief figures of offering bearers in the North Chapel of the pyramid precinct of King Senwosret III of the 12 th Dynasty at Dahshur",
+      "source": {
+        "class": "curated",
+        "credit": "Hana Navrátilová · 2024",
+        "title": "Choice Cuts for Khakaura: New Kingdom Captions in the North Chapel of Senwosret III, Dahshur",
+        "url": "https://doi.org/10.1177/03075133241285913"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-0d88bb10",
+      "kind": "interpretation",
+      "note": "Another explanation links the lower angle to ramp construction, since working space for ramps becomes very tight near the top of a steep pyramid.",
+      "old": -1,
+      "part": "",
+      "place": "Bent Pyramid",
+      "quote": "Another explanation for the reduction of the slope is the building process with the utilization of ramps.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-104ad476",
+      "kind": "observation",
+      "note": "Wikipedia states that, of the 13th Dynasty pyramids at Dahshur, only the Pyramid of Ameny Qemau has been excavated, by Ahmad Fakhri.",
+      "old": -1,
+      "part": "excavation history",
+      "place": "Pyramid of Ameny Qemau",
+      "quote": "Only the Pyramid of Ameny Qemau has been excavated so far by Ahmad Fakhri, the archaeologist who excavated this site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dahshur",
+        "url": "https://en.wikipedia.org/wiki/Dahshur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-175d4585",
+      "kind": "phase",
+      "note": "Senusret III, owner of the northernmost Dahshur pyramid, reigned about 1878-1839 BCE; this dates the reign, not a sample from the pyramid.",
+      "old": 3878,
+      "part": "",
+      "place": "Pyramid of Senusret III",
+      "quote": "Reign 19/39 regnal years c. 1878 - c. 1839 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Senusret_III"
+      },
+      "young": 3839
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "dahshur-1adda7c3",
+      "kind": "observation",
+      "note": "The northern tombs yielded the treasures of princesses Sithathor and Mereret, including pectorals now in the Cairo Museum.",
+      "old": -1,
+      "part": "",
+      "place": "Queens' pyramids of Senusret III",
+      "quote": "led to the discovery of the treasures of princesses Sithathor and Mereret",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "under"
+      ],
+      "id": "dahshur-1c8cca03",
+      "kind": "observation",
+      "note": "The upper structure has been entirely robbed, leaving only damaged substructures.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Ameny Qemau",
+      "quote": "The stone constituting its upper structure has been entirely robbed but the damaged substructures remain.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ameny Qemau - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ameny_Qemau"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "dahshur-1ca46613",
+      "kind": "observation",
+      "note": "The adobe pyramid of Amenemhet III is built from mud bricks that make the shape of pyramid to be black.",
+      "old": -1,
+      "part": "construction material",
+      "place": "Black Pyramid",
+      "quote": "as it is built from mud bricks that make the shape of pyramid to be black",
+      "source": {
+        "class": "curated",
+        "credit": "Mahmoud Abd El-Hafez, Abdelrhman Fahmy · 2018",
+        "title": "Adobe Pyramid of Amenemhet III at Dahshur – Egypt Risk Study, Conservation Strategy and Development of the Surrounding Area",
+        "url": "https://doi.org/10.21608/ijmsac.2018.181914"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-20eabae6",
+      "kind": "phase",
+      "note": "Amenemhat II, the pyramid's owner, is dated to about 1926-1895 BCE; this dates the reign, not a sample from the pyramid.",
+      "old": 3926,
+      "part": "",
+      "place": "White Pyramid",
+      "quote": "Reign 35 regnal years high. att. c. 1926 – c. 1895 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Amenemhat II - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amenemhat_II"
+      },
+      "young": 3895
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-237b1a9d",
+      "kind": "interpretation",
+      "note": "The pyramid has not been excavated, so its owner, size and whether it was ever completed remain unknown.",
+      "old": -1,
+      "part": "",
+      "place": "South Dahshur Pyramid B",
+      "quote": "Da die Pyramide bisher nicht ausgegraben wurde, ist weder der Besitzer bekannt, noch kann gesagt werden, ob der Bau jemals vollendet wurde.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Süddahschur-B-Pyramide - Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/S%C3%BCddahschur-B-Pyramide"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-2590f87b",
+      "kind": "interpretation",
+      "note": "Reconstructed fragments are displayed as the Red Pyramid's capstone, but it is unclear they belonged to a pyramidion because the reconstructed angle differs from the pyramid's.",
+      "old": -1,
+      "part": "",
+      "place": "Red Pyramid",
+      "quote": "whether the fragments were actually ever part of a pyramidion is unclear, as the reconstruction's angle of inclination differs from that of the pyramid for which it was apparently intended.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dahshur-270c35cd",
+      "kind": "interpretation",
+      "note": "A visitor guide attributes the ammonia smell in the Red Pyramid's third chamber to bat guano accumulated over centuries.",
+      "old": -1,
+      "part": "third chamber",
+      "place": "Red Pyramid",
+      "quote": "still retains a strong smell of ammonia from bat guano accumulated over centuries",
+      "source": {
+        "class": "curated",
+        "credit": "redpyramiddahshur.com visitor guide",
+        "title": "The Red Pyramid at Dahshur",
+        "url": "https://redpyramiddahshur.com/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-289a80ff",
+      "kind": "observation",
+      "note": "Seven tombs of Senusret III's queens and princesses lay outside the inner enclosure wall.",
+      "old": -1,
+      "part": "",
+      "place": "Queens' pyramids of Senusret III",
+      "quote": "Outside this enclosure were seven tombs belonging to Senusret's queens and princesses",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick",
+        "ceramic"
+      ],
+      "id": "dahshur-3076b199",
+      "kind": "observation",
+      "note": "Stadelmann's 1986 excavation found limestone blocks for a substructure, a mudbrick construction ramp and Fourth Dynasty pottery.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius L",
+      "quote": "Stadelmann discovered large limestone blocks that are presumed to have been intended for the pyramid's substructure, a mudbrick construction ramp, and the remains of Fourth Dynasty era pottery.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius L - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_L"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "dahshur-325545bf",
+      "kind": "interpretation",
+      "note": "Adela Oppenheim read solar themes, such as Ra as divine father and sed-festival imagery, in the pyramid temple, south temple and causeway.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret III",
+      "quote": "Adela Oppenheim identified solar themes in the pyramid temple, south temple, and causeway",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-36adb5d2",
+      "kind": "observation",
+      "note": "Casing fragments show Nefret-henut's small pyramid had an inclination of 62 to 62.5 degrees.",
+      "old": -1,
+      "part": "",
+      "place": "Queens' pyramids of Senusret III",
+      "quote": "surviving casing fragments established that the pyramid had an inclination of 62 to 62.5 degrees.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "ceramic"
+      ],
+      "id": "dahshur-38e38f25",
+      "kind": "observation",
+      "note": "Excavations in the pyramid town beside the Red Pyramid since 2022 have exposed houses, pottery and inscriptions naming workers, including women and Nubians.",
+      "old": -1,
+      "part": "pyramid town",
+      "place": "Red Pyramid",
+      "quote": "recent excavations from the 2022 onward have uncovered several homes, pieces of pottery, and even inscriptions depicting the names and images of people from that time.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dahshur-3a3a9635",
+      "kind": "observation",
+      "note": "De Morgan found an unopened granite canopic chest in Itakayet's tomb holding alabaster jars with human-headed lids.",
+      "old": -1,
+      "part": "",
+      "place": "Queens' pyramids of Senusret III",
+      "quote": "the chest held two ordinary alabaster canopic jars and two unusual oval containers with human-headed lids.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-3b7176d7",
+      "kind": "observation",
+      "note": "Lepsius noted a path toward the Red Pyramid that may have been a causeway, and a necropolis adjoining the pyramid on the north.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius L",
+      "quote": "Lepsius further identified a path leading towards the Red Pyramid which may have been the pyramid's causeway.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius L - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_L"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-3c650a8d",
+      "kind": "interpretation",
+      "note": "Some Egyptologists propose that satellite pyramids housed the king's ka.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "quote": "suggested by some Egyptologists to have been built to house the pharaoh's ka",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "dahshur-400c9228",
+      "kind": "observation",
+      "note": "The pyramid stood on levelled ground with a mudbrick core and a casing of white Tura limestone blocks on foundations.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret III",
+      "quote": "It was erected on leveled ground and composed of a mudbricks core covered with a casing of white Tura limestone blocks resting on foundations.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-435a07c5",
+      "kind": "interpretation",
+      "note": "Egyptologists differ on the building time: Stadelmann reads the quarry marks as about 17 years, while Krauss, from the same marks, proposes 10-11 years.",
+      "old": -1,
+      "part": "",
+      "place": "Red Pyramid",
+      "quote": "while Rolf Krauss, based on this same graffiti, suggests a period of construction of 10–11 years",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "dahshur-43e76013",
+      "kind": "observation",
+      "note": "The tombs of Ita and Khnumet held a large quantity of jewellery.",
+      "old": -1,
+      "part": "",
+      "place": "White Pyramid",
+      "quote": "There was also a large quantity of beautiful jewellery in the tombs of Ita and Khnumet.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "White Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/White_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-44ce8635",
+      "kind": "observation",
+      "note": "Lepsius described a ruined stone pyramid east of the Red Pyramid; his base of about 85 m differs from Stadelmann's measurement of about 40 m.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius L",
+      "quote": "Lepsius measured the base of the pyramid as being 85 m (279 ft; 162 cu) square",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius L - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_L"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-45a6c429",
+      "kind": "observation",
+      "note": "The pyramid originally stood 35 m high on a 52 m base.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Ameny Qemau",
+      "quote": "The pyramid originally stood 35 metres (115 ft) high with a base length of 52 metres (171 ft) .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ameny Qemau - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ameny_Qemau"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "remains"
+      ],
+      "id": "dahshur-4687217a",
+      "kind": "observation",
+      "note": "Between the enclosure walls lie ten shaft tombs, two of which held King Hor and a princess in the 13th Dynasty.",
+      "old": -1,
+      "part": "",
+      "place": "Black Pyramid",
+      "quote": "King Auibre Hor and his princess Nubhetepti-khered were buried in two of the 10 shaft tombs on the northern side of the outer enclosure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Black Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Black_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "dahshur-47ecc440",
+      "kind": "observation",
+      "note": "Weather caused sand to erode from the pyramid, but the limestone was taken intentionally for use on other pyramids, allowing the pyramid to collapse and ultimately desecrating the tomb of King Amenemhat II.",
+      "old": -1,
+      "part": "collapse and stone removal",
+      "place": "White Pyramid",
+      "quote": "The weather caused the sand to erode from it, but the limestone was taken intentionally for use on other pyramids allowing the pyramid to collapse and ultimately desecrating the tomb of King Amenemhat II.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dahshur",
+        "url": "https://en.wikipedia.org/wiki/Dahshur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "ceramic"
+      ],
+      "id": "dahshur-48b34ff3",
+      "kind": "phase",
+      "note": "Pottery fragments date the pyramid with some probability to the 13th Dynasty, about 1750 BCE.",
+      "old": 3750,
+      "part": "",
+      "place": "South Dahshur Pyramid A",
+      "quote": "Sie kann durch Keramikbruchstücken mit einiger Wahrscheinlichkeit in die 13. Dynastie (um 1750 v. Chr.) datiert werden.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Süddahschur-A-Pyramide - Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/S%C3%BCddahschur-A-Pyramide"
+      },
+      "young": 3750
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-4b6ce8ad",
+      "kind": "interpretation",
+      "note": "A counter-argument holds that the Bent Pyramid shows no deformation and that its interior was left unfinished while the upper part went on, which does not fit a stability precaution.",
+      "old": -1,
+      "part": "",
+      "place": "Bent Pyramid",
+      "quote": "This hypothesis contradicts the fact that there are no signs for deformations at this pyramid",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-4e984b39",
+      "kind": "interpretation",
+      "note": "One explanation for the change from 54 to 43 degrees is that the builders reacted to the collapse of the Meidum Pyramid, as Kurt Mendelssohn proposed in 1974.",
+      "old": -1,
+      "part": "",
+      "place": "Bent Pyramid",
+      "quote": "In 1974, Kurt Mendelssohn suggested the change of the angle to have been made as a stability precaution in reaction to a catastrophic collapse of the Meidum Pyramid while it was still under construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-4f46f6ea",
+      "kind": "observation",
+      "note": "The pyramid of Senusret III was part of a huge complex, with several smaller pyramids of royal women, along with another pyramid to the south.",
+      "old": -1,
+      "part": "complex",
+      "place": "Pyramid of Senusret III",
+      "quote": "The pyramid of Senusret III was part of a huge complex, with several smaller pyramids of royal women, along with another pyramid to the south.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dahshur",
+        "url": "https://en.wikipedia.org/wiki/Dahshur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dahshur-50f42695",
+      "kind": "observation",
+      "note": "The burial chamber was cut from a single quartzite block like that of Amenemhat III, with hollows for sarcophagus and canopic jars.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Pyramid of Ameny Qemau",
+      "quote": "The burial chamber comprised from a single colossal block of quartzite similar to that of Amenemhat III",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ameny Qemau - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ameny_Qemau"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "under",
+        "shaft"
+      ],
+      "id": "dahshur-50f712b1",
+      "kind": "observation",
+      "note": "Arnold showed in 1997 that shafts once thought topped by mastabas were rock-cut hypogea of seven small pyramids.",
+      "old": -1,
+      "part": "",
+      "place": "Queens' pyramids of Senusret III",
+      "quote": "until Arnold in 1997 demonstrated that these consisted in the intricated rock-cut hypogea of seven small pyramids",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "trapdoor"
+      ],
+      "id": "dahshur-5188e102",
+      "kind": "interpretation",
+      "note": "Arnold suggested the entrance passage was never sealed because the decision was made to bury the king elsewhere.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Pyramid of Senusret III",
+      "quote": "leading Arnold to suggest that the passage may have never been sealed because the decision was made to bury King Senusret III elsewhere.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-57e75b00",
+      "kind": "interpretation",
+      "note": "The owner is unknown; Borchardt and Stadelmann ascribed it to Menkauhor, a Fifth Dynasty king, but the identification is contested.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius L",
+      "quote": "though this identification is contested.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius L - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_L"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-5b15dad7",
+      "kind": "interpretation",
+      "note": "A visible causeway suggests the pyramid may once have been finished, but its destruction prevents proof.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Central Dahshur",
+      "quote": "Da der Pyramidenbezirk erkennbar mit einem Aufweg versehen war, könnte es sich um einen ehemals vollendeten Bau handeln",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramide von Zentral-Dahschur - Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Pyramide_von_Zentral-Dahschur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-5be14536",
+      "kind": "observation",
+      "note": "Like the main pyramid, the satellite had its own offering altar flanked by two stelae on the east side.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "quote": "Like the main pyramid, the satellite had its own altar with two stelae located at the eastern side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "dahshur-5db5e501",
+      "kind": "observation",
+      "note": "A German Archaeological Institute team under Rainer Stadelmann found this mudbrick pyramid in South Dahshur.",
+      "old": -1,
+      "part": "",
+      "place": "South Dahshur Pyramid B",
+      "quote": "die von einem Team des Deutschen Archäologischen Instituts unter Rainer Stadelmann in Dahschur -Süd gefunden wurde.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Süddahschur-B-Pyramide - Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/S%C3%BCddahschur-B-Pyramide"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "dahshur-5fce9a44",
+      "kind": "observation",
+      "note": "The Egyptian Expedition of the Metropolitan Museum of Art to the pyramid complex of Senwosret III, Dahshur, found a number of Ramesside dockets on blocks destined apparently for re-use.",
+      "old": -1,
+      "part": "Ramesside dockets",
+      "place": "Pyramid of Senusret III",
+      "quote": "The Egyptian Expedition of the Metropolitan Museum of Art to the pyramid complex of Senwosret III, Dahshur, found a number of Ramesside dockets on blocks destined apparently for re-use.",
+      "source": {
+        "class": "curated",
+        "credit": "Hana Navratilova · 2015 · via Crossref",
+        "title": "Ramesside Dockets on Blocks from the Pyramid Complex of Senwosret III in Dahshur *",
+        "url": "https://doi.org/10.1177/030751331510100105"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-624f590e",
+      "kind": "phase",
+      "note": "Wikipedia dates the reign of Senusret III, who had his pyramid built at Dahshur, to 1878-1839 BC.",
+      "old": 3878,
+      "part": "reign",
+      "place": "Pyramid of Senusret III",
+      "quote": "King Senusret III (1878–1839 BC) had his pyramid built within Dahshur.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dahshur",
+        "url": "https://en.wikipedia.org/wiki/Dahshur"
+      },
+      "young": 3839
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "dahshur-6417628a",
+      "kind": "interpretation",
+      "note": "A relief fragment bearing the name Amenemhat could come from the neighbouring Amenemhat II pyramid or point to Amenemhat IV as builder.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Central Dahshur",
+      "quote": "Eines der gefundenen Stücke trug den Namen Amenemhet und könnte von der benachbarten Amenemhet-II.-Pyramide stammen.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramide von Zentral-Dahschur - Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Pyramide_von_Zentral-Dahschur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-6633cd16",
+      "kind": "observation",
+      "note": "In spring 2006, the excavation team of the Free University of Berlin in cooperation with the German Institute of Archaeology, Cairo continued its work in the Old Kingdom cemetery areas east of the Red Pyramid.",
+      "old": -1,
+      "part": "Old Kingdom cemetery east of the Red Pyramid",
+      "place": "Dahshur",
+      "quote": "In spring 2006, the excavation team of the Free University of Berlin in cooperation with the German Institute of Archaeology, Cairo continued its work in the Old Kingdom cemetery areas east of the Red Pyramid.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Dahshur",
+        "title": "Figure 9 - from The Necropolis of Dahshur Third Excavation",
+        "url": "https://www.academia.edu/figures/2348683/figure-9-the-necropolis-of-dahshur-third-excavation-report"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-69c51c7a",
+      "kind": "interpretation",
+      "note": "Researchers read the scratched-off inscriptions on the capstone as showing it was either never used or was defaced under Akhenaten.",
+      "old": -1,
+      "part": "pyramidion",
+      "place": "Black Pyramid",
+      "quote": "leading researchers to conclude the pyramidion was either never used or was defaced during Akhenaten 's rule.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Black Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Black_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-6eb893f6",
+      "kind": "observation",
+      "note": "Jacques de Morgan dug here in 1894-1895, concentrating on the royal graves; a full-scale investigation of the complex has not been undertaken.",
+      "old": -1,
+      "part": "",
+      "place": "White Pyramid",
+      "quote": "A full-scale investigation of the whole complex has yet to be undertaken.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "White Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/White_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-71df50bf",
+      "kind": "phase",
+      "note": "Wikipedia gives about 1790 BCE for construction, citing Ryholt's study of the Second Intermediate Period.",
+      "old": 3790,
+      "part": "",
+      "place": "Pyramid of Ameny Qemau",
+      "quote": "Constructed c. 1790 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ameny Qemau - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ameny_Qemau"
+      },
+      "young": 3790
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-73fc01c2",
+      "kind": "interpretation",
+      "note": "The pyramid is largely destroyed and its owner unknown; German Wikipedia places the king in the 12th or 13th Dynasty.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Central Dahshur",
+      "quote": "Die Pyramide von Zentral-Dahschur ist die weitgehend zerstörte Pyramide eines unbekannten Königs, der vermutlich in der 12. oder 13. Dynastie regierte.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramide von Zentral-Dahschur - Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Pyramide_von_Zentral-Dahschur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-76829014",
+      "kind": "interpretation",
+      "note": "A different reading assigns the small pyramid to Sneferu's wife Hetepheres rather than to a ka cult.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "quote": "which is assumed to have been built for Sneferu's wife Hetepheres",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-7851bfe7",
+      "kind": "observation",
+      "note": "Inscriptions identified Queen Nefret-henut and Princess Itakayet as owners of northern pyramids 2 and 3.",
+      "old": -1,
+      "part": "",
+      "place": "Queens' pyramids of Senusret III",
+      "quote": "Queen Nefret-henut and Princess Itakayet were identified as the owners of northern pyramids 2 and 3 respectively .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dahshur-78ad27a0",
+      "kind": "observation",
+      "note": "De Morgan reached the burial chamber in 1894 by following a tunnel dug by ancient tomb robbers.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret III",
+      "quote": "who managed to reach the burial chamber after discovering a tunnel dug by ancient tomb robbers .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "quarry"
+      ],
+      "id": "dahshur-79df42f3",
+      "kind": "observation",
+      "note": "The White Pyramid of Amenemhat II is now a rubble heap, heavily quarried for stone, whose limestone debris gave it its modern name.",
+      "old": -1,
+      "part": "",
+      "place": "White Pyramid",
+      "quote": "is now nothing more than a pile of rubble , having been heavily quarried for stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "White Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/White_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-7ad8b434",
+      "kind": "observation",
+      "note": "Maragioglio and Rinaldi studied the architecture in 1968; Swelim and Dodson later published the king's funerary equipment.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Ameny Qemau",
+      "quote": "In 1968, Vito Maragioglio and Celeste Rinaldi investigated the architecture of the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ameny Qemau - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ameny_Qemau"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "dahshur-80a5bd89",
+      "kind": "observation",
+      "note": "The main burial DAM 8/17-8 contained a pottery plate and a dozen model pottery offering dishes.",
+      "old": -1,
+      "part": "burial DAM 8/17-8",
+      "place": "Dahshur",
+      "quote": "The main burial DAM 8/17-8 contained a pottery plate and a dozen model pottery offering dishes.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Dahshur",
+        "title": "Figure 9 - from The Necropolis of Dahshur Third Excavation",
+        "url": "https://www.academia.edu/figures/2348683/figure-9-the-necropolis-of-dahshur-third-excavation-report"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dahshur-86a0749a",
+      "kind": "interpretation",
+      "note": "De Morgan attributed the robbers' tunnels and an unusual graffito of a head to Semitic grave robbers of the Hyksos period.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Senusret III",
+      "quote": "De Morgan argued that the tunnels and the graffiti were made by Semitic grave robbers during the Hyksos occupation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-92f56483",
+      "kind": "interpretation",
+      "note": "Dieter Arnold concluded from a reused block that Menkauhor's pyramid is neither Lepsius L nor the Headless Pyramid and probably lies at South Saqqara.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius L",
+      "quote": "Dieter Arnold after examining a re-used block from Amenemhat I 's pyramid believed to originate from Menkauhor's pyramid determined that it originated from neither Lepsius XXIX nor Lepsius L and concluded that Menkauhor's pyramid was yet to be uncovered, probably in South Saqqara.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius L - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_L"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-95def818",
+      "kind": "observation",
+      "note": "Funerary furniture recovered from the princesses' tombs included wooden coffins, alabaster perfume jars and canopic chests.",
+      "old": -1,
+      "part": "",
+      "place": "White Pyramid",
+      "quote": "A wide variety of funerary furniture was recovered from these tombs including wooden coffins, alabaster perfume jars, and canopic chests .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "White Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/White_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "dahshur-95e5c8a5",
+      "kind": "observation",
+      "note": "The pyramid is a mudbrick and clay mass cased in limestone, unlike stone-built Old Kingdom pyramids.",
+      "old": -1,
+      "part": "",
+      "place": "Black Pyramid",
+      "quote": "the Black Pyramid, although encased in limestone, is made of mud brick and clay instead of stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Black Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Black_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-96163908",
+      "kind": "phase",
+      "note": "Wikipedia dates the building of Sneferu's third pyramid, the Red Pyramid, to 2575-2563 BCE; the estimate rests on the reign chronology and quarry marks.",
+      "old": 4575,
+      "part": "",
+      "place": "Red Pyramid",
+      "quote": "The Red Pyramid was the third pyramid built by Old Kingdom Pharaoh Sneferu , and was built 2575–2563 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": 4563
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-96af22cc",
+      "kind": "observation",
+      "note": "The satellite pyramid was excavated in 1956 and, per Wikipedia, opened to the public in 2019 for the first time since then.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "quote": "It is the first time this adjacent pyramid has been opened to the public since its excavation in 1956.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-9a00e0b1",
+      "kind": "observation",
+      "note": "The institute of Egyptology of Waseda University newly uncovered a tomb-chapel of the high official named Pashedw at the New Kingdom cemetery of the north Dahshur in the spring of 2002.",
+      "old": -1,
+      "part": "tomb-chapel of Pashedw, north Dahshur",
+      "place": "Church",
+      "quote": "The institute of Egyptology of Waseda University newly uncovered a tomb-chapel of the high official named Pashedw at the New Kingdom cemetery of the north Dahshur in the spring of 2002.",
+      "source": {
+        "class": "curated",
+        "credit": "Masaki KOIWA, Sakuji Yoshimura, Jiro Kondo, So Hasegawa et al. · 2003",
+        "title": "THE TOMB-CHAPEL OF PASHEDW FOUND AT THE NORTH DAHSHUR, EGYPT",
+        "url": "https://doi.org/10.3130/aija.68.223_1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-9f0f8d81",
+      "kind": "observation",
+      "note": "In AD 1894, the original excavator reported finding five or six boats; however, only four “Dahshur boats” are known in museum collections today.",
+      "old": -1,
+      "part": "Dahshur boats",
+      "place": "Dahshur",
+      "quote": "In AD 1894, the original excavator reported finding five or six boats; however, only four “Dahshur boats” are known in museum collections today.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Dahshur",
+        "title": "Ground-penetrating radar survey at the pyramid complex of Senwosret III at Dahshur, Egypt, 2008: search for the lost boat of a Pharaoh",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S030544030900380X"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-9f131843",
+      "kind": "interpretation",
+      "note": "The pyramid has not been excavated, so its owner, size and whether it was ever completed remain unknown.",
+      "old": -1,
+      "part": "",
+      "place": "South Dahshur Pyramid A",
+      "quote": "Da die Pyramide bisher nicht ausgegraben wurde, ist weder der Besitzer bekannt, noch kann gesagt werden, ob der Bau jemals vollendet wurde.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Süddahschur-A-Pyramide - Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/S%C3%BCddahschur-A-Pyramide"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dahshur-9f5bdd86",
+      "kind": "observation",
+      "note": "Above the granite burial chamber Arnold found three relieving vaults, of granite, limestone and mudbrick from bottom to top.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Pyramid of Senusret III",
+      "quote": "Above the chamber Arnold found three relieving vaults made from granite (the bottom one), limestone (the middle one) and mudbricks (the top one)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Senusret III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Senusret_III"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "dahshur-a36a6ddb",
+      "kind": "observation",
+      "note": "A German Archaeological Institute team under Rainer Stadelmann found this mudbrick pyramid in South Dahshur.",
+      "old": -1,
+      "part": "",
+      "place": "South Dahshur Pyramid A",
+      "quote": "die von einem Team des Deutschen Archäologischen Instituts unter Rainer Stadelmann in Dahschur -Süd gefunden wurde.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Süddahschur-A-Pyramide - Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/S%C3%BCddahschur-A-Pyramide"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dahshur-b176218e",
+      "kind": "observation",
+      "note": "The king's section has a sarcophagus and canopic jar but is described as not used for the king's burial.",
+      "old": -1,
+      "part": "king's section",
+      "place": "Black Pyramid",
+      "quote": "however, the king was not buried there.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Black Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Black_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "ceramic"
+      ],
+      "id": "dahshur-b3526269",
+      "kind": "phase",
+      "note": "Pottery fragments date the pyramid with some probability to the 13th Dynasty, about 1750 BCE.",
+      "old": 3750,
+      "part": "",
+      "place": "South Dahshur Pyramid B",
+      "quote": "Sie kann durch Keramikbruchstücke mit einiger Wahrscheinlichkeit in die 13. Dynastie (um 1750 v. Chr.) datiert werden.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Süddahschur-B-Pyramide - Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/S%C3%BCddahschur-B-Pyramide"
+      },
+      "young": 3750
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-ba90f8ed",
+      "kind": "observation",
+      "note": "Geophysical data at the pyramid complex of Senwosret III indicated geological activity and unexcavated archaeological remains, but no definitive traces of boat burials.",
+      "old": -1,
+      "part": "geophysical survey",
+      "place": "Pyramid of Senusret III",
+      "quote": "Data indicated areas of geological activity as well as unexcavated archaeological remains, though no definitive traces of boat burials.",
+      "source": {
+        "class": "curated",
+        "credit": "Pearce Paul Creasman, Benjamin R. Vining, Samuel Koepnick, Noreen Doyle · 2009",
+        "title": "An Exploratory Geophysical Survey at the Pyramid Complex of Senwosret III at Dahshur, Egypt, in Search of Boats",
+        "url": "https://doi.org/10.1111/j.1095-9270.2008.00214.x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "dahshur-bc38b6d6",
+      "kind": "observation",
+      "note": "On the narrow ridges of hills reaching the edge of the cultivated land shafts were documented (Dahshur South 49, 50/1- 7 , 5 1, 5 2).",
+      "old": -1,
+      "part": "Dahshur South ridges",
+      "place": "Dahshur",
+      "quote": "On the narrow ridges of hills reaching the edge of the cultivated land shafts were documented (Dahshur South 49, 50/1- 7 , 5 1, 5 2).",
+      "source": {
+        "class": "curated",
+        "credit": "Robert H. Schiestl · 2008",
+        "title": "Dahschur in der 13. Dynastie. Bericht über den im Frühjahr 2006 durchgeführten Survey",
+        "url": "https://epub.ub.uni-muenchen.de/28073/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-bfbb8162",
+      "kind": "phase",
+      "note": "The White Pyramid at Dahshur is that of Amenemhat II, whose reign Wikipedia dates to 1929-1895 BC.",
+      "old": 3929,
+      "part": "reign",
+      "place": "White Pyramid",
+      "quote": "Another pyramid, the White Pyramid , located within Dahshur is that of the 12th Dynasty King Amenemhat II (1929–1895 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dahshur",
+        "url": "https://en.wikipedia.org/wiki/Dahshur"
+      },
+      "young": 3895
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-cfb21ea7",
+      "kind": "phase",
+      "note": "Wikipedia dates the Bent Pyramid, built under Sneferu, to 2613-2589 BC.",
+      "old": 4613,
+      "part": "construction",
+      "place": "Bent Pyramid",
+      "quote": "The first of the Dahshur pyramids was the Bent Pyramid (2613–2589 BC), built under the rule of King Sneferu .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dahshur",
+        "url": "https://en.wikipedia.org/wiki/Dahshur"
+      },
+      "young": 4589
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "dahshur-d4a82998",
+      "kind": "observation",
+      "note": "King Senusret III had tombs and galleries built underneath his pyramid for two princesses, Sit-Hathor and Merit.",
+      "old": -1,
+      "part": "princesses tombs",
+      "place": "Pyramid of Senusret III",
+      "quote": "King Senusret III had tombs and galleries built underneath it for two princesses; Sit-Hathor and Merit.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Dahshur",
+        "url": "https://en.wikipedia.org/wiki/Dahshur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-e0235005",
+      "kind": "observation",
+      "note": "The structure is completely dismantled, has never been fully investigated and was further damaged by a pipeline in 1975.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Central Dahshur",
+      "quote": "Das Bauwerk ist völlig abgetragen, eine umfassende Untersuchung hat nie stattgefunden und der Bau einer Pipeline im Jahr 1975 sorgte für weitere Zerstörung.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramide von Zentral-Dahschur - Wikipedia",
+        "url": "https://de.wikipedia.org/wiki/Pyramide_von_Zentral-Dahschur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-e0d9a9b5",
+      "kind": "observation",
+      "note": "A survey was conducted in 2006 in the area of Saqqara South/Dahshur North, around the two 13th Dynasty pyramids (Khendjer and the anonymous unfinished pyramid), and in the very south of Dahshur, in the region between the pyramid of Ameny-Qemau and the pyramids of Mazghuna.",
+      "old": -1,
+      "part": "2006 survey",
+      "place": "Dahshur",
+      "quote": "This report presents the results of a survey conducted in 2006 in the area of Saqqara South/ Dahshur North, around the two 13 th Dynasty pyramids (Khendjer and the anonymous unfinished pyramid), and in the very south of Dahshur, in the region between the pyramid of Ameny-Qemau and the pyramids of",
+      "source": {
+        "class": "curated",
+        "credit": "Robert H. Schiestl · 2008",
+        "title": "Dahschur in der 13. Dynastie. Bericht über den im Frühjahr 2006 durchgeführten Survey",
+        "url": "https://epub.ub.uni-muenchen.de/28073/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "shaft"
+      ],
+      "id": "dahshur-e3a0eb3d",
+      "kind": "observation",
+      "note": "The close observation of the remaining stone pavement and numerous incised preliminary lines on it revealed the whole superstructure consisted of an impressive portico at the front with four columns, a pylon gateway, a courtyard with tomb-shaft, a tripartite offering-chapel at the rear and a small pyramid at the western end, and that the plan is basically determined in multiples of the royal cubit (ca. 52.5cm).",
+      "old": -1,
+      "part": "tomb of Pashedw, north Dahshur",
+      "place": "Church",
+      "quote": "The close observation of the remaining stone pavement and numerous incised preliminary lines on it revealed the whole superstructure consisted of an impressive portico at the front with four columns, a pylon gateway, a courtyard with tomb-shaft, a tripartite offering-chapel at the rear and a small",
+      "source": {
+        "class": "curated",
+        "credit": "Masaki KOIWA, Sakuji Yoshimura, Jiro Kondo, So Hasegawa et al. · 2003",
+        "title": "THE TOMB-CHAPEL OF PASHEDW FOUND AT THE NORTH DAHSHUR, EGYPT",
+        "url": "https://doi.org/10.3130/aija.68.223_1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "dahshur-e3f59104",
+      "kind": "observation",
+      "note": "Intact tombs of Amenemhat II's relatives lay inside the enclosure wall, including prince Amenemhatankh and princesses Ita, Khnumet, Itaweret and Sithathormeret.",
+      "old": -1,
+      "part": "",
+      "place": "White Pyramid",
+      "quote": "A number of intact tombs were found inside this enclosure wall belonging to the relatives of Amenemhat II",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "White Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/White_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-e6d58d30",
+      "kind": "observation",
+      "note": "Jacques de Morgan began excavating the Dahshur pyramids in 1892.",
+      "old": -1,
+      "part": "",
+      "place": "Black Pyramid",
+      "quote": "Jacques de Morgan , on a French mission, began the excavation on the pyramids at Dahshur in 1892.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Black Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Black_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-f1fce89d",
+      "kind": "phase",
+      "note": "Proposed dates for the reign of Amenemhat III, owner of the Black Pyramid, include c. 1859-1813 BCE; other chronologies differ by several decades.",
+      "old": 3859,
+      "part": "",
+      "place": "Black Pyramid",
+      "quote": "Proposed dates for the reign of Amenemhat III: c. 1859–1813 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Amenemhat III - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Amenemhat_III"
+      },
+      "young": 3813
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dahshur-f5ab2708",
+      "kind": "observation",
+      "note": "The Bent Pyramid underwent a mid-construction slope change from 54° to 43°.",
+      "old": -1,
+      "part": "slope change",
+      "place": "Bent Pyramid",
+      "quote": "the mid-construction slope change of the Bent Pyramid (54° to 43°)",
+      "source": {
+        "class": "curated",
+        "credit": "Wojciech Sobieściak · 2026",
+        "title": "Optical Sightlines, Triangulation Baselines, and Iterative Elevation Calibration Across the Memphite Necropolis (Giza, Saqqara, and Dahshur)",
+        "url": "https://doi.org/10.5281/zenodo.24777890"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-f8ee8cf2",
+      "kind": "interpretation",
+      "note": "The ascription rests on a decree of Pepi I, found in the Red Pyramid's pyramid town, which forbids digging at the temple of the pyramid Divine are the places of Ikauhor.",
+      "old": -1,
+      "part": "",
+      "place": "Lepsius L",
+      "quote": "My Majesty commands that no one shall be sent to dig in the temple of the pyramid 'Divine are the place of Ikauhor'",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Lepsius L - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Lepsius_L"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "dahshur-fcae0f10",
+      "kind": "interpretation",
+      "note": "Depressions situated in a semicircular form around the Bent Pyramid are interpreted as quarries and give evidence of this activity.",
+      "old": -1,
+      "part": "quarries",
+      "place": "Bent Pyramid",
+      "quote": "Depressions situated in a semicircularform around the Bent Pyramid are interpreted as quarries and give evidence of this activity.",
+      "source": {
+        "class": "curated",
+        "credit": "Wiebke Bebermeier, Nicole Alexanian, Dirk Blaschta, Arne Ramisch et al. · 2011",
+        "title": "Analysis of Past and Present Landscapes Surrounding the Necropolis of Dahshur",
+        "url": "https://doi.org/10.12854/erde-142-38"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "dahshur-fdc5f849",
+      "kind": "observation",
+      "note": "The satellite pyramid south of the Bent Pyramid was about 26 m high and 52.8 m long, with faces inclined at 44 degrees 30 minutes.",
+      "old": -1,
+      "part": "",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "quote": "The satellite pyramid originally measured 26 metres (85 ft) in height and 52.80 metres (173.2 ft) in length, with faces inclining 44°30'.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Bent Pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bent_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "red-pyramid-0f7f79a6",
+      "kind": "observation",
+      "note": "The floor of the third chamber is very rough and sunk below the level of the access passage, unlike the fine smooth floors of the first two chambers.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Red Pyramid",
+      "quote": "Unlike the first two chambers, which have fine smooth floors on the same level as the passages, the floor of the third chamber is very rough and sunk below the level of the access passage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "red-pyramid-28a6a175",
+      "kind": "interpretation",
+      "note": "The dam's closeness to the Red Pyramid and the nearby diversion canal point to a possible use of water resources during construction.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Red Pyramid",
+      "quote": "The dam’s proximity to the Red Pyramid and the nearby diversion canal point to a possible use of water resources during its construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Xavier Landreau, Guillaume Piton, Sayed Hemeda · 2026",
+        "title": "Two possible ancient dams near the Red Pyramid on the Dahshur Plateau, Egypt",
+        "url": "https://doi.org/10.1038/s40494-026-02833-9"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "red-pyramid-3a041f8e",
+      "kind": "interpretation",
+      "note": "The eastern structure likely served as the main water-retention dam, while the western one, with a duckbill weir, may have acted as a check dam, trapping sediment and regulating flow into the diversion channel.",
+      "old": -1,
+      "part": "Wadi Dahshur dams",
+      "place": "Dahshur",
+      "quote": "The eastern structure likely served as the main water-retention dam, whereas the western structure, equipped with a duckbill weir, may have acted as a check dam, trapping sediment and regulating flow into the diversion channel.",
+      "source": {
+        "class": "curated",
+        "credit": "Xavier Landreau, Guillaume Piton, Sayed Hemeda · 2026",
+        "title": "Two possible ancient dams near the Red Pyramid on the Dahshur Plateau, Egypt",
+        "url": "https://doi.org/10.1038/s40494-026-02833-9"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "red-pyramid-3d524034",
+      "kind": "observation",
+      "note": "At the southern end of the first chamber, offset to the west, another short horizontal passage leads into the second chamber.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Red Pyramid",
+      "quote": "At the southern end of the chamber, but offset to the west, another short horizontal passage leads into the second chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "red-pyramid-49db1701",
+      "kind": "interpretation",
+      "note": "The ceiling and walls are blackened with soot, possibly from torches and possibly from tomb robbers heating and smashing the sarcophagus and limestone floor.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Red Pyramid",
+      "quote": "The ceiling and walls are also blackened with soot which may have been caused by torches and possibly by the heating and smashing of the sarcophagus and limestone floor by the tomb robbers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-5a4321ae",
+      "kind": "observation",
+      "note": "Geoffrey Drumm reports an intense ammonia smell and chemical staining on the walls of the Red Pyramid's inner chambers.",
+      "old": -1,
+      "part": "general",
+      "place": "Red Pyramid",
+      "quote": "Geoffrey Drumm reports encountering an intense ammonia smell and chemical staining on the walls of the Red Pyramid’s inner chambers.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · Red Pyramid",
+        "title": "Ammonia smell and wall staining reported inside Red Pyramid chambers | Ancient Nerds",
+        "url": "https://ancientnerds.com/news-archive/ammonia-smell-and-wall-staining-reported-inside-red-pyramid-chambers-7281"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "red-pyramid-70fb5a99",
+      "kind": "interpretation",
+      "note": "Rainer Stadelmann estimates from quarry marks at various phases of construction that the pyramid took about 17 years to complete.",
+      "old": -1,
+      "part": "tool marks and cutting",
+      "place": "Red Pyramid",
+      "quote": "Based on quarry marks found at various phases of construction, Rainer Stadelmann estimates the time of completion to be approximately 17 years",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Red Pyramid",
+        "title": "Red Pyramid - Wikipedia",
+        "url": "https://he.wikivoyage.org/wiki/en:w:Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "red-pyramid-c0d65db5",
+      "kind": "observation",
+      "note": "A passage 0.91 m high and 1.2 m wide slopes down at 27 degrees for 61 m to a short horizontal passage and a large hole in the floor about 1.3 m deep.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Red Pyramid",
+      "quote": "A passage, 3 feet (0.91 m) in height and 4 feet (1.2 m) wide, slopes down at 27° for 200 feet (61 m) to the start of a short horizontal passage, and a large hole in the floor about 1.3m deep.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "red-pyramid-c44bf907",
+      "kind": "observation",
+      "note": "A short horizontal passage leads to the third and final chamber, which has a corbelled roof 15 m high.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Red Pyramid",
+      "quote": "This gives onto a short horizontal passage that leads to the third and final chamber with a corbelled roof 50 feet (15 m) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "red-pyramid-d85d8062",
+      "kind": "observation",
+      "note": "The second chamber has a corbelled roof 12 m high that rises in eleven steps.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Red Pyramid",
+      "quote": "The short horizontal passage continues after this, leading into a chamber whose corbelled roof is 40 feet (12 m) high and rises in eleven steps.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "red-pyramid-eb19cb7a",
+      "kind": "observation",
+      "note": "Visitors climb steps cut in or built over the pyramid's stones to an entrance high on the north side.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Red Pyramid",
+      "quote": "Visitors climb steps cut in or built over the stones of the pyramid to an entrance high on the north side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "red-pyramid-f2bb6e30",
+      "kind": "interpretation",
+      "note": "This passage was probably closed at one time, and the offset may have been meant to confuse tomb robbers.",
+      "old": -1,
+      "part": "tunnels and passages",
+      "place": "Red Pyramid",
+      "quote": "This passage was probably closed at one time and the offset was a measure intended to confuse potential tomb robbers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Red Pyramid",
+        "url": "https://en.wikipedia.org/wiki/Red_Pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "red-pyramid-fe477daf",
+      "kind": "observation",
+      "note": "Satellite imagery and watershed mapping show that two long structures, previously read as stone transport ramps, have the technical signature of dams, each 600-700 m long and anchored to the valley flanks.",
+      "old": -1,
+      "part": "Wadi Dahshur dams",
+      "place": "Dahshur",
+      "quote": "Satellite imagery and watershed mapping show that the two long structures, previously interpreted as stone transport ramps, exhibit the technical signature of dams, each extending 600–700 m and anchored to the valley flanks.",
+      "source": {
+        "class": "curated",
+        "credit": "Xavier Landreau, Guillaume Piton, Sayed Hemeda · 2026",
+        "title": "Two possible ancient dams near the Red Pyramid on the Dahshur Plateau, Egypt",
+        "url": "https://doi.org/10.1038/s40494-026-02833-9"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Olaf Tausch",
+      "credit": "Olaf Tausch · CC BY 3.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Rote Pyramide (Dahschur)",
+      "license": "CC BY 3.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Rote_Pyramide_%28Dahschur%29_04.jpg/500px-Rote_Pyramide_%28Dahschur%29_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Rote_Pyramide_%28Dahschur%29_04.jpg"
+    },
+    {
+      "author": "Daniel Csörföly",
+      "credit": "Daniel Csörföly · Public domain",
+      "kind": "Images",
+      "label": "Red Pyramid · The Red Pyramid, picture taken around February 2007.",
+      "license": "Public domain",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Dahshur_RedPyramid_Egypt_2007feb1-22_byDanielCsorfoly.JPG/500px-Dahshur_RedPyramid_Egypt_2007feb1-22_byDanielCsorfoly.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahshur_RedPyramid_Egypt_2007feb1-22_byDanielCsorfoly.JPG"
+    },
+    {
+      "author": "Sturm58 at English Wikipedia",
+      "credit": "Sturm58 at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Red-pyramid - entry",
+      "license": "CC BY-SA 3.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Red-pyramid_-_entry.jpg/500px-Red-pyramid_-_entry.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Red-pyramid_-_entry.jpg"
+    },
+    {
+      "author": "jokertrekker",
+      "credit": "jokertrekker · CC BY 3.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Inside the Red Pyramid - panoramio",
+      "license": "CC BY 3.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Inside_the_Red_Pyramid_-_panoramio.jpg/500px-Inside_the_Red_Pyramid_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Inside_the_Red_Pyramid_-_panoramio.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Red pyramid in Egypt",
+      "license": "CC BY-SA 4.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Red_pyramid_in_Egypt_2.jpg/500px-Red_pyramid_in_Egypt_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_pyramid_in_Egypt_2.jpg"
+    },
+    {
+      "author": "Jorge Láscar from Melbourne, Australia",
+      "credit": "Jorge Láscar from Melbourne, Australia · CC BY 2.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Massive corbel-vaulted ceiling of the Red Pyramid's Main burial chamber",
+      "license": "CC BY 2.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Massive_corbel-vaulted_ceiling_of_the_Red_Pyramid%27s_Main_burial_chamber_%2814609359948%29.jpg/500px-Massive_corbel-vaulted_ceiling_of_the_Red_Pyramid%27s_Main_burial_chamber_%2814609359948%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Massive_corbel-vaulted_ceiling_of_the_Red_Pyramid%27s_Main_burial_chamber_%2814609359948%29.jpg"
+    },
+    {
+      "author": "Roland Unger",
+      "credit": "Roland Unger · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Red Pyramid · DahshurRedPyrChamber",
+      "license": "CC BY-SA 3.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/DahshurRedPyrChamber.jpg/500px-DahshurRedPyrChamber.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:DahshurRedPyrChamber.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Red Pyramid · Dahchour",
+      "license": "CC BY-SA 3.0",
+      "place": "Red Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Dahchour0019.jpg/500px-Dahchour0019.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahchour0019.jpg"
+    },
+    {
+      "author": "lienyuan lee",
+      "credit": "lienyuan lee · CC BY 3.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Bent Pyramid 曲折金字塔 - panoramio",
+      "license": "CC BY 3.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Bent_Pyramid_%E6%9B%B2%E6%8A%98%E9%87%91%E5%AD%97%E5%A1%94_-_panoramio.jpg/500px-Bent_Pyramid_%E6%9B%B2%E6%8A%98%E9%87%91%E5%AD%97%E5%A1%94_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bent_Pyramid_%E6%9B%B2%E6%8A%98%E9%87%91%E5%AD%97%E5%A1%94_-_panoramio.jpg"
+    },
+    {
+      "author": "BrendonJH",
+      "credit": "BrendonJH · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · The Bent pyramid with its satellite pyramid, 2021",
+      "license": "CC BY-SA 4.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Bent_pyramid_with_its_Satellite_pyramid.jpg/500px-Bent_pyramid_with_its_Satellite_pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bent_pyramid_with_its_Satellite_pyramid.jpg"
+    },
+    {
+      "author": "timsdad",
+      "credit": "timsdad · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Bent Pyramid angle",
+      "license": "CC BY-SA 3.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Bent_Pyramid_angle.jpg/500px-Bent_Pyramid_angle.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bent_Pyramid_angle.jpg"
+    },
+    {
+      "author": "Ivrienen at English Wikipedia",
+      "credit": "Ivrienen at English Wikipedia · CC BY 3.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Wooden bars in the Bent Pyramid",
+      "license": "CC BY 3.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Wooden_bars_in_the_Bent_Pyramid.jpg/500px-Wooden_bars_in_the_Bent_Pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Wooden_bars_in_the_Bent_Pyramid.jpg"
+    },
+    {
+      "author": "Neithsabes",
+      "credit": "Neithsabes · Public domain",
+      "kind": "Images",
+      "label": "Bent Pyramid · Pyramide rhomboidale",
+      "license": "Public domain",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Pyramide_rhomboidale_04.JPG/500px-Pyramide_rhomboidale_04.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramide_rhomboidale_04.JPG"
+    },
+    {
+      "author": "BrendonJH",
+      "credit": "BrendonJH · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Descending passageway of the Bent Pyramid's Satellite pyramid",
+      "license": "CC BY-SA 4.0",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Descending_passageway_of_the_Bent_Pyramid%27s_Satellite_pyramid.jpg/500px-Descending_passageway_of_the_Bent_Pyramid%27s_Satellite_pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Descending_passageway_of_the_Bent_Pyramid%27s_Satellite_pyramid.jpg"
+    },
+    {
+      "author": "Ivrienen at English Wikipedia",
+      "credit": "Ivrienen at English Wikipedia · CC BY 3.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Entrance of Snofrus Bent Pyramid in Dahshur",
+      "license": "CC BY 3.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Entrance_of_Snofrus_Bent_Pyramid_in_Dahshur.JPG/500px-Entrance_of_Snofrus_Bent_Pyramid_in_Dahshur.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_of_Snofrus_Bent_Pyramid_in_Dahshur.JPG"
+    },
+    {
+      "author": "Ivrienen at English Wikipedia",
+      "credit": "Ivrienen at English Wikipedia · CC BY 3.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · View of the outer door at the Bent Pyramid in Dahshur",
+      "license": "CC BY 3.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/View_of_the_outer_door_at_the_Bent_Pyramid_in_Dahshur.jpg/500px-View_of_the_outer_door_at_the_Bent_Pyramid_in_Dahshur.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_the_outer_door_at_the_Bent_Pyramid_in_Dahshur.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Bent Pyramid",
+      "license": "CC BY-SA 4.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Bent_Pyramid_1.jpg/500px-Bent_Pyramid_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bent_Pyramid_1.jpg"
+    },
+    {
+      "author": "Ivrienen at English Wikipedia",
+      "credit": "Ivrienen at English Wikipedia · CC BY 3.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Inside Snofrus Bent Pyramid",
+      "license": "CC BY 3.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Inside_Snofrus_Bent_Pyramid_%282%29.JPG/500px-Inside_Snofrus_Bent_Pyramid_%282%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Inside_Snofrus_Bent_Pyramid_%282%29.JPG"
+    },
+    {
+      "author": "BrendonJH",
+      "credit": "BrendonJH · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Descending Passageway of the Bent Pyramid",
+      "license": "CC BY-SA 4.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Descending_Passageway_of_the_Bent_Pyramid.jpg/500px-Descending_Passageway_of_the_Bent_Pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Descending_Passageway_of_the_Bent_Pyramid.jpg"
+    },
+    {
+      "author": "BrendonJH",
+      "credit": "BrendonJH · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Bent pyramid and Black pyramid",
+      "license": "CC BY-SA 4.0",
+      "place": "Dahshur",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Bent_pyramid_and_Black_pyramid.jpg/500px-Bent_pyramid_and_Black_pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bent_pyramid_and_Black_pyramid.jpg"
+    },
+    {
+      "author": "Darer101",
+      "credit": "Darer101 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · 11-degree angle change of the Bent Pyramid at Dahshur",
+      "license": "CC BY-SA 4.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/11-degree_angle_change_of_the_Bent_Pyramid_at_Dahshur.jpg/500px-11-degree_angle_change_of_the_Bent_Pyramid_at_Dahshur.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:11-degree_angle_change_of_the_Bent_Pyramid_at_Dahshur.jpg"
+    },
+    {
+      "author": "Darer101",
+      "credit": "Darer101 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Bent Pyramid of Snofru",
+      "license": "CC BY-SA 4.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Bent_Pyramid_of_Snofru.jpg/500px-Bent_Pyramid_of_Snofru.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bent_Pyramid_of_Snofru.jpg"
+    },
+    {
+      "author": "Darer101",
+      "credit": "Darer101 · CC BY 4.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Passageway leading up to the tomb of Sneferu",
+      "license": "CC BY 4.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Passageway_leading_up_to_the_tomb_of_Sneferu.jpg/500px-Passageway_leading_up_to_the_tomb_of_Sneferu.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Passageway_leading_up_to_the_tomb_of_Sneferu.jpg"
+    },
+    {
+      "author": "Kristina from Magdeburg, Germany",
+      "credit": "Kristina from Magdeburg, Germany · CC BY 2.0",
+      "kind": "Images",
+      "label": "Bent Pyramid · Sneferu's Bent Pyramid",
+      "license": "CC BY 2.0",
+      "place": "Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Bent_Pyramid_%28I_love_Naples%29.jpg/500px-Bent_Pyramid_%28I_love_Naples%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bent_Pyramid_%28I_love_Naples%29.jpg"
+    },
+    {
+      "author": "Tekisch",
+      "credit": "Tekisch · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Black Pyramid · The Black Pyramid of Amenemhat III",
+      "license": "CC BY-SA 3.0",
+      "place": "Black Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Black_Pyramid_of_Amenemhat_III..JPG/500px-Black_Pyramid_of_Amenemhat_III..JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Black_Pyramid_of_Amenemhat_III..JPG"
+    },
+    {
+      "author": "Francis Frith (English, 1822 - 1898) (1822 - 1898) – photographer (English) Details on Google Art Project",
+      "credit": "Francis Frith (English, 1822 - 1898) (1822 - 1898) – photographer (English) Details on Google Art Project · Public domain",
+      "kind": "Images",
+      "label": "Dahshur · The Pyramids of Dahshur, From the East (black pyramid left, bent pyramid right) by Francis Frith (1857)",
+      "license": "Public domain",
+      "place": "Dahshur",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Francis_Frith_%28English%29_-_The_Pyramids_of_Dahshoor%2C_From_the_East_-_Google_Art_Project.jpg/500px-Francis_Frith_%28English%29_-_The_Pyramids_of_Dahshoor%2C_From_the_East_-_Google_Art_Project.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Francis_Frith_%28English%29_-_The_Pyramids_of_Dahshoor%2C_From_the_East_-_Google_Art_Project.jpg"
+    },
+    {
+      "author": "Vincent Brown",
+      "credit": "Vincent Brown · CC BY 2.0",
+      "kind": "Images",
+      "label": "Black Pyramid · ruined pyramid mound",
+      "license": "CC BY 2.0",
+      "place": "Black Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/%27Black%27_Pyramid_of_Amenemhet_III_%284886074473%29.jpg/500px-%27Black%27_Pyramid_of_Amenemhet_III_%284886074473%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%27Black%27_Pyramid_of_Amenemhet_III_%284886074473%29.jpg"
+    },
+    {
+      "author": "Chipdawes",
+      "credit": "Chipdawes · Public domain",
+      "kind": "Images",
+      "label": "Black Pyramid · remains of the pyramid",
+      "license": "Public domain",
+      "place": "Black Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/BlackPyramid.JPG/500px-BlackPyramid.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:BlackPyramid.JPG"
+    },
+    {
+      "author": "Djehouty",
+      "credit": "Djehouty · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Black Pyramid · the ruined pyramid in 2019",
+      "license": "CC BY-SA 4.0",
+      "place": "Black Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Dahschur_-_Schwarze_Pyramide_2019-11-10a.jpg/500px-Dahschur_-_Schwarze_Pyramide_2019-11-10a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahschur_-_Schwarze_Pyramide_2019-11-10a.jpg"
+    },
+    {
+      "author": "Sailko",
+      "credit": "Sailko · CC BY 3.0",
+      "kind": "Images",
+      "label": "Black Pyramid · eroded mudbrick core",
+      "license": "CC BY 3.0",
+      "place": "Black Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Dahshur%2C_resti_della_piramide_nera.JPG/500px-Dahshur%2C_resti_della_piramide_nera.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahshur%2C_resti_della_piramide_nera.JPG"
+    },
+    {
+      "author": "Daniel Mayer",
+      "credit": "Daniel Mayer · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Black Pyramid · pyramid mound",
+      "license": "CC BY-SA 4.0",
+      "place": "Black Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Dahshur_-_Pyramid_of_Amenemhet_III.JPG/500px-Dahshur_-_Pyramid_of_Amenemhet_III.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahshur_-_Pyramid_of_Amenemhet_III.JPG"
+    },
+    {
+      "author": "lumoplank",
+      "credit": "lumoplank · CC0",
+      "kind": "Images",
+      "label": "Black Pyramid · seen across the desert plain",
+      "license": "CC0",
+      "place": "Black Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Giza%2C_Dahshur_and_Saqqara_-_Giza8255.jpg/500px-Giza%2C_Dahshur_and_Saqqara_-_Giza8255.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Giza%2C_Dahshur_and_Saqqara_-_Giza8255.jpg"
+    },
+    {
+      "author": "Vincent Brown",
+      "credit": "Vincent Brown · CC BY 2.0",
+      "kind": "Images",
+      "label": "Black Pyramid · pyramid and its surroundings",
+      "license": "CC BY 2.0",
+      "place": "Black Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Pyramid_of_Amenemhet_III_%284883819048%29.jpg/500px-Pyramid_of_Amenemhet_III_%284883819048%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Amenemhet_III_%284883819048%29.jpg"
+    },
+    {
+      "author": "Lodo27 from Moscow, Russia",
+      "credit": "Lodo27 from Moscow, Russia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret III · the pyramid mound",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Senusret III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Pyramid_of_Senusret_III_01.jpg/500px-Pyramid_of_Senusret_III_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Senusret_III_01.jpg"
+    },
+    {
+      "author": "Lodo27 from Moscow, Russia",
+      "credit": "Lodo27 from Moscow, Russia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret III · the pyramid mound",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Senusret III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Pyramid_of_Senusret_III_05.jpg/500px-Pyramid_of_Senusret_III_05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Senusret_III_05.jpg"
+    },
+    {
+      "author": "Lodo27 from Moscow, Russia",
+      "credit": "Lodo27 from Moscow, Russia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret III · the pyramid mound",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Senusret III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Pyramid_of_Senusret_III_10.jpg/500px-Pyramid_of_Senusret_III_10.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Senusret_III_10.jpg"
+    },
+    {
+      "author": "Lodo27 from Moscow, Russia",
+      "credit": "Lodo27 from Moscow, Russia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret III · main corridor cased in limestone",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Senusret III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Pyramid_of_Senusret_III_60_Main_corridor.jpg/500px-Pyramid_of_Senusret_III_60_Main_corridor.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Senusret_III_60_Main_corridor.jpg"
+    },
+    {
+      "author": "Lodo27 from Moscow, Russia",
+      "credit": "Lodo27 from Moscow, Russia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret III · antechamber",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Senusret III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Pyramid_of_Senusret_III_70_Antechamber.jpg/500px-Pyramid_of_Senusret_III_70_Antechamber.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Senusret_III_70_Antechamber.jpg"
+    },
+    {
+      "author": "Lodo27 from Moscow, Russia",
+      "credit": "Lodo27 from Moscow, Russia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret III · granite burial chamber",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Senusret III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Pyramid_of_Senusret_III_80_Crypt.jpg/500px-Pyramid_of_Senusret_III_80_Crypt.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Senusret_III_80_Crypt.jpg"
+    },
+    {
+      "author": "Lodo27 from Moscow, Russia",
+      "credit": "Lodo27 from Moscow, Russia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret III · serdab",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Senusret III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Pyramid_of_Senusret_III_90_Serdab.jpg/500px-Pyramid_of_Senusret_III_90_Serdab.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Senusret_III_90_Serdab.jpg"
+    },
+    {
+      "author": "Lodo27 from Moscow, Russia",
+      "credit": "Lodo27 from Moscow, Russia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pyramid of Senusret III · red granite sarcophagus",
+      "license": "CC BY-SA 4.0",
+      "place": "Pyramid of Senusret III",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Pyramid_of_Senusret_III_83_Sarcophagus.jpg/500px-Pyramid_of_Senusret_III_83_Sarcophagus.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Senusret_III_83_Sarcophagus.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Satellite pyramid of the Bent Pyramid · satellite pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Dahchour0010.jpg/500px-Dahchour0010.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahchour0010.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Satellite pyramid of the Bent Pyramid · with the Bent Pyramid behind",
+      "license": "CC BY-SA 3.0",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Dahchour0012.jpg/500px-Dahchour0012.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahchour0012.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Satellite pyramid of the Bent Pyramid · satellite pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Dahchour008.jpg/500px-Dahchour008.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahchour008.jpg"
+    },
+    {
+      "author": "Kurohito",
+      "credit": "Kurohito · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Satellite pyramid of the Bent Pyramid · satellite pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Dahchour009.jpg/500px-Dahchour009.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahchour009.jpg"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Satellite pyramid of the Bent Pyramid · south of the Bent Pyramid",
+      "license": "CC BY-SA 3.0",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Dahschur_Satellite_Pyramid_02.jpg/500px-Dahschur_Satellite_Pyramid_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahschur_Satellite_Pyramid_02.jpg"
+    },
+    {
+      "author": "Einsamer Schütze",
+      "credit": "Einsamer Schütze · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Satellite pyramid of the Bent Pyramid · limestone casing",
+      "license": "CC BY-SA 3.0",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Dahschur_Sattelite_Pyramid_01.JPG/500px-Dahschur_Sattelite_Pyramid_01.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dahschur_Sattelite_Pyramid_01.JPG"
+    },
+    {
+      "author": "Lexie",
+      "credit": "Lexie · CC BY 2.0",
+      "kind": "Images",
+      "label": "Satellite pyramid of the Bent Pyramid · the ruined small pyramid",
+      "license": "CC BY 2.0",
+      "place": "Satellite pyramid of the Bent Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Satellite_pyramid_of_the_Bent_Pyramid.jpg/500px-Satellite_pyramid_of_the_Bent_Pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Satellite_pyramid_of_the_Bent_Pyramid.jpg"
+    }
+  ],
+  "site": "Dahshur"
+}

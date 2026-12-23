@@ -1,0 +1,312 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "bead",
+        "tool"
+      ],
+      "id": "gurcutepe-152543a0",
+      "kind": "observation",
+      "note": "Layer 1 finds include limestone figurines, phalluses, stone weights, bracelets, beads, vessels, palettes, axes, mortars and pestles.",
+      "old": -1,
+      "part": "Gürcütepe III, layer 1",
+      "place": "Gürcütepe",
+      "quote": "Limestone figurines, phalluses, weights made of different stones, bracelets, beads, vessels, flaked discs, palettes, axes, mortars, and pestles, as well as flaked stone objects have been found in this area",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gurcutepe-249d7fe4",
+      "kind": "observation",
+      "note": "English Wikipedia reports that all four hills were settled in the Pre-Pottery Neolithic B, with the easternmost hill from the later Pre-Pottery Neolithic C, against an earlier assumed sequence.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "However, the excavations have indicated that all four hills were settled during the Pre-Pottery Neolithic B period; the easternmost hill is from the later Pre-Pottery Neolithic C period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gürcütepe",
+        "url": "https://en.wikipedia.org/wiki/G%C3%BCrc%C3%BCtepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gurcutepe-441601b8",
+      "kind": "interpretation",
+      "note": "The excavators describe a transitional period of smaller buildings than the monumental architecture of other Taş Tepeler sites, with a prominent female element in symbolic life.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "is characterized by smaller buildings compared to the monumental architecture of the other early settlements",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "gurcutepe-4608d1ce",
+      "kind": "observation",
+      "note": "New work since 2021 on the west of Gürcütepe III found stone-founded buildings with large rooms just below the plough soil, from the upper of two layers.",
+      "old": -1,
+      "part": "Gürcütepe III, layer 1",
+      "place": "Gürcütepe",
+      "quote": "Just below the agricultural soil, Layer 1 yielded partially preserved evidence of stone-founded buildings with large rooms.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gurcutepe-4e5ccc03",
+      "kind": "observation",
+      "note": "A joint German-Turkish project studied Gürcütepe with Göbeklitepe from 1995 to 1999, concentrating on the two large mounds, Gürcütepe I and II.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "Between the years of 1995-99, it was studied together with Göbeklitepe within a joint project of the German Archaeological Institute in Istanbul and the Şanlıurfa Archaeological Museum",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "mudbrick"
+      ],
+      "id": "gurcutepe-50561a94",
+      "kind": "observation",
+      "note": "Layer 2 consists of rectangular, probably multi-room houses with stone foundations, pisé walls and hearths, with a similar open space outside.",
+      "old": -1,
+      "part": "Gürcütepe III, layer 2",
+      "place": "Gürcütepe",
+      "quote": "Layer 2, which has only been identified in the southernmost trench, consists of rectangular houses with stone foundations, pisé walls, and hearths, probably with several rooms.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "gurcutepe-6398525f",
+      "kind": "observation",
+      "note": "Large Byblos and Palmyra arrowheads in the chipped stone assemblage are typical of the Pre-Pottery Neolithic B.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "are characteristic of Pre-Pottery Neolithic B.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gurcutepe-7d08cb13",
+      "kind": "phase",
+      "note": "The mounds were first settled at the end of the Pre-Pottery Neolithic B, per Turkish Wikipedia, which gives the date as 7500 BCE; the project page says occupation ran on into the Pottery Neolithic.",
+      "old": 9500,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "Gürcütepe höyükleri, çanak çömleksiz Cilalı Taş Devri B evresinin sonundan (M.Ö. 7500) itibaren yerleşime açılmıştır.",
+      "source": {
+        "class": "curated",
+        "credit": "Vikipedi katkıda bulunanlar · CC BY-SA 4.0",
+        "title": "Gürcütepe",
+        "url": "https://tr.wikipedia.org/wiki/G%C3%BCrc%C3%BCtepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gurcutepe-8142770f",
+      "kind": "observation",
+      "note": "About 6 m of cultural fill held Late Pre-Pottery Neolithic building layers, and the uppermost layers of mound I carry Hellenistic-Roman tombs and isolated building remains.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "In the cultural fill, which is about 6 m high, building layers and settlements of the Late Pre-Pottery Neolithic have been unearthed.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "gurcutepe-969ad42c",
+      "kind": "observation",
+      "note": "Limestone figurines of female, male and gender-neutral form were found, mostly cubic, with two overweight female figures that differ from the regional norm.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "The symbolic objects consist of a series of female, male, and sometimes gender-neutral figurines carved out of limestone.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gurcutepe-974614fa",
+      "kind": "observation",
+      "note": "Modern housing has covered the site since the early 2000s; only a small agricultural patch on Gürcütepe III remains open.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "Since the early 2000s, the site has been occupied by modern settlements and only a small area used as agricultural land at Gürcütepe III has been preserved.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gurcutepe-bdb6a042",
+      "kind": "interpretation",
+      "note": "English Wikipedia, summarising the German excavators, reads the site as a rural settlement markedly younger than Göbekli Tepe, not a contemporary monumental centre.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "Overall, the Gürcütepe gives the impression of a rural settlement which was significantly younger than Göbekli Tepe.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Gürcütepe",
+        "url": "https://en.wikipedia.org/wiki/G%C3%BCrc%C3%BCtepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "gurcutepe-d2c807d4",
+      "kind": "observation",
+      "note": "Hearths, middens and firing pits with burnt stones lay in open spaces between the houses and were reused over a long time as workshop areas.",
+      "old": -1,
+      "part": "Gürcütepe III, layer 1",
+      "place": "Gürcütepe",
+      "quote": "In the open spaces between the houses, also close to the houses, there are hearths, middens, and firing pits with burnt stones on the lower side",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gurcutepe-e16853c2",
+      "kind": "interpretation",
+      "note": "The project attributes the shift away from monumental building to climate change and altered lifestyle, while stating the reasons are not yet fully understood.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "Although the reasons for these changes are not yet fully understood, they are attributed to climatic changes and the resulting changes in lifestyle.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gurcutepe-e5e3c5ee",
+      "kind": "observation",
+      "note": "Preliminary study of layer 1 bones shows mainly sheep and goat were eaten, then pig and cattle, with few wild animals such as gazelle, fox and deer.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "Preliminary analysis of the animal bones recovered from Layer 1 indicates that sheep ( Ovis aries ) and goat ( Capra hircus ) were consumed primarily.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "gurcutepe-f4b109be",
+      "kind": "observation",
+      "note": "The site spreads over about 1200 by 800 m near springs and comprises eight settlement areas, four of them mounds and four flat.",
+      "old": -1,
+      "part": "",
+      "place": "Gürcütepe",
+      "quote": "it covers an area of about 1200 x 800 m and consists of eight settlements (Gürcütepe I-VIII), four of which are mounds and four of which are flat.",
+      "source": {
+        "class": "curated",
+        "credit": "Türkiye Ministry of Culture and Tourism · Taş Tepeler project",
+        "title": "Taş Tepeler: Gürcütepe",
+        "url": "https://tastepeler.org/en/yerlesmeler/gurcutepe"
+      },
+      "young": -1
+    }
+  ],
+  "site": "Gürcütepe"
+}

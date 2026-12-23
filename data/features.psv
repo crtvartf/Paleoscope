@@ -101,10 +101,10 @@ Troy|ceramic|Changes to pottery manufacture in Troy IIb include the use of a pot
 Beycesultan|ceramic|The excavations produced a stratified sequence of pottery used in studies of the second millennium BCE.|https://doi.org/10.2307/3642588
 Yumuktepe|ceramic|A comparative materials study examines pottery sherds from Yumuktepe and Arslantepe. The two sites must be kept separate when assigning individual samples.|https://doi.org/10.4236/ad.2015.31002
 Abu Simbel|facade statue|Four seated colossi frame the entrance cut into the cliff.|https://en.wikipedia.org/wiki/Abu_Simbel
-Pyramid of Djoser|steppyr|The limestone superstructure rises in six steps inside a recessed enclosure wall.|https://en.wikipedia.org/wiki/Pyramid_of_Djoser
-Red Pyramid|pyramid|Sloping stone faces meet above a square base at Dahshur.|https://en.wikipedia.org/wiki/Red_Pyramid
-Bent Pyramid|pyramid|The angle of the casing changes partway up the pyramid.|https://en.wikipedia.org/wiki/Bent_Pyramid
-Pyramid of Senusret II|pyramid mudbrick|A mudbrick pyramid core incorporates a natural limestone rise.|https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II
+Saqqara|steppyr|The limestone superstructure rises in six steps inside a recessed enclosure wall.|https://en.wikipedia.org/wiki/Pyramid_of_Djoser
+Dahshur|pyramid|Sloping stone faces meet above a square base at Dahshur.|https://en.wikipedia.org/wiki/Red_Pyramid
+Dahshur|pyramid|The angle of the casing changes partway up the pyramid.|https://en.wikipedia.org/wiki/Bent_Pyramid
+El Lahun|pyramid mudbrick|A mudbrick pyramid core incorporates a natural limestone rise.|https://en.wikipedia.org/wiki/Pyramid_of_Senusret_II
 Temple of Edfu|column|The approach to the sanctuary passes through a columned hall.|https://en.wikipedia.org/wiki/Temple_of_Edfu
 Temple of Kom Ombo|relief|Carved scenes survive on the inner face of the rear temple wall.|https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo
 Luxor Temple|statue column|Seated colossi stand by the entrance and columns line the approach through the temple.|https://en.wikipedia.org/wiki/Luxor_Temple
@@ -122,10 +122,10 @@ Serabit el-Khadim|column|Inscribed pillars cluster around the temple in the mini
 Great Temple of the Aten|column mudbrick|Column bases and mudbrick enclosure walls mark different parts of the complex.|https://en.wikipedia.org/wiki/Great_Temple_of_the_Aten
 Dendera|relief|One carved panel depicts a serpent emerging from a lotus.|https://en.wikipedia.org/wiki/Dendera_Temple_complex
 Aswan Quarry|quarry|The unfinished shaft remains attached to bedrock in the Aswan granite quarry.|https://en.wikipedia.org/wiki/Unfinished_obelisk
-Pyramid of Sahure|pyramid relief|Fragments of carved wall reliefs survive in the buildings of the pyramid complex.|https://en.wikipedia.org/wiki/Pyramid_of_Sahure
-Pyramid of Senusret I|pyramid|Radial walls divide the pyramid core into compartments.|https://en.wikipedia.org/wiki/Pyramid_of_Senusret_I
-Pyramid of Teti|pyramid|The pyramid contains inscribed chambers below the superstructure.|https://en.wikipedia.org/wiki/Pyramid_of_Teti
-Pyramid of Unas|pyramid column|A quartzite column stood in a small room of the pyramid's adjoining temple.|https://en.wikipedia.org/wiki/Pyramid_of_Unas
+Abusir|pyramid relief|Fragments of carved wall reliefs survive in the buildings of the pyramid complex.|https://en.wikipedia.org/wiki/Pyramid_of_Sahure
+Lisht|pyramid|Radial walls divide the pyramid core into compartments.|https://en.wikipedia.org/wiki/Pyramid_of_Senusret_I
+Saqqara|pyramid|The pyramid contains inscribed chambers below the superstructure.|https://en.wikipedia.org/wiki/Pyramid_of_Teti
+Saqqara|pyramid column|A quartzite column stood in a small room of the pyramid's adjoining temple.|https://en.wikipedia.org/wiki/Pyramid_of_Unas
 Hattusa|relief|Carved lions and a warrior mark separate gates through the defences.|https://en.wikipedia.org/wiki/Hattusa
 Gordion|layers tell|Clay deposits sealed a burnt occupation horizon within the mound.|https://en.wikipedia.org/wiki/Gordion
 Yeşilova Höyük|tell layers|Excavators distinguished Neolithic and Chalcolithic layers in the settlement mound.|https://en.wikipedia.org/wiki/Ye%C5%9Filova_H%C3%B6y%C3%BCk
@@ -244,3 +244,157 @@ Giza|quarry|South of the Great Pyramid, a large quarry cuts into the plateau bed
 Giza|core|Petrie recorded a granite drill core from Giza as specimen 7. Its findspot does not identify a particular monument.|https://www.gizapyramids.org/pdf_library/petrie_gizeh.pdf#page=89
 Giza|sawcut|Petrie describes abandoned saw cuts on basalt from the pavement east of the Great Pyramid.|https://www.gizapyramids.org/pdf_library/petrie_gizeh.pdf#page=89
 Giza|arcsaw|Comparison only. Petrie describes parallel arcs on diorite specimen 6 and proposes a circular saw. The passage does not establish a precise findspot or prove which tool made the marks.|https://www.gizapyramids.org/pdf_library/petrie_gizeh.pdf#page=89
+Gürcütepe|house|Rectangular houses with stone foundations, pisé walls and hearths stand in the upper layer, with larger stone-founded buildings below.|https://tastepeler.org/en/yerlesmeler/gurcutepe
+Gürcütepe|midden|Open spaces between the buildings contain hearths, middens and firing pits with burnt stones.|https://tastepeler.org/en/yerlesmeler/gurcutepe
+Çakmaktepe|house|Small dwellings with floors of about 3 to 5 m across were cut into the bedrock, with conical pits carved inside.|https://tastepeler.org/en/yerlesmeler/cakmaktepe
+Çakmaktepe|house|A circular communal building about 16 m across was cut into the bedrock and has a bench wall and post holes.|https://tastepeler.org/en/yerlesmeler/cakmaktepe
+Harbetsuvan Tepesi|house|A rectangular building about 5.3 by 5.0 m has a pair of stone pillars and interior wall buttresses.|https://tastepeler.org/en/yerlesmeler/harbetsuvan
+Harbetsuvan Tepesi|statue|A seated male stone sculpture was recovered, which the project page compares with sculptures from Göbekli Tepe and Karahan Tepe.|https://tastepeler.org/en/yerlesmeler/harbetsuvan
+Harbetsuvan Tepesi|relief|Turkish Wikipedia reports a standing stone pillar with carved arm and finger reliefs.|https://tr.wikipedia.org/wiki/Harbetsuvan_Tepesi
+Ayanlar Höyük|tell|The site is a flat mound about 10 m high, with a village against its southern and eastern sides.|https://goturkiye.com/tastepeler/ayanlar
+Ayanlar Höyük|tool|Surface finds include flint blades, points and scrapers, basalt grinding stones and pestles, and stone vessel fragments.|https://goturkiye.com/tastepeler/ayanlar
+Yeni Mahalle|statue|A life-size stone statue, now in Şanlıurfa Museum, is attributed to this area, though its exact findspot was not recorded.|https://en.wikipedia.org/wiki/Urfa_Man
+Söğüt Tarlası|layers|Four layers of silty alluvial deposit alternate with pebble levels in the 2022 survey area.|https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi
+Söğüt Tarlası|tool|Finds include polished stone pestles with modelled heads, greenstone axes, grooved smoothers and limestone cups.|https://tastepeler.org/en/yerlesmeler/sogut-tarlasi-biris-mezarligi
+Hamzan Tepe|house|Looters exposed two round-plan buildings, which Çelik describes as the first round civic architecture reported in the Urfa region.|https://journals.uni-lj.si/DocumentaPraehistorica/article/view/37.22
+Kurt Tepesi|tpillar|A looters’ pit shows the negative impression of a T-shaped pillar, and similar pillars were recovered at Kösecik village.|https://dergipark.org.tr/en/download/article-file/3272386
+Kurt Tepesi|quarry|A press summary reports quarries near the mound and a pool carved into the limestone bedrock.|https://arkeonews.net/kurt-tepesi-the-silent-sentinel-in-the-shadows-of-gobeklitepe-and-karahan-tepe-unearthing-the-forgotten-sister/
+Taşlıtepe|tpillar|Cleaning of the farmland revealed a planted T-shaped stone.|https://goturkiye.com/tastepeler/taslitepe
+Taşlıtepe|tool|The surface survey recorded flint points, blades, scrapers and drills and no pottery.|https://goturkiye.com/tastepeler/taslitepe
+Mazı Underground City|under|Four entrances, extensive stables and a church reached by a short corridor.|https://nevsehir.ktb.gov.tr/TR-225524/nevsehir-muze-mudurlugune-bagli-muze-ve-oren-yerleri.html
+Mazı Underground City|trapdoor|A large rolling stone controls the main entrance corridor, and the church has its own rolling-stone door.|https://nevsehir.ktb.gov.tr/TR-225524/nevsehir-muze-mudurlugune-bagli-muze-ve-oren-yerleri.html
+Mazı Underground City|shaft|Ceiling openings above a cellar, closed with rocks, are described as grape drops for wine storage.|https://showcaves.com/english/tr/subterranea/Mazi.html
+Matiate|under|Galleries, storage areas, residences, worship areas and a winery in a catacomb-style plan.|https://mardin.ktb.gov.tr/TR-312250/matiate-yeralti-sehri-estel--magaralari.html
+Matiate|shaft|Water wells and silos are reported among the excavated spaces.|https://en.wikipedia.org/wiki/Matiate
+Aydıntepe Underground City|under|Barrel-vaulted galleries about 1 m wide open into nearly square rooms cut into tuff.|https://bayburt.ktb.gov.tr/TR-235183/aydintepe.html
+Aydıntepe Underground City|shaft|Conical holes in the vaults serve as ventilation and lighting shafts.|https://bayburt.ktb.gov.tr/TR-235183/aydintepe.html
+Aydıntepe Underground City|trapdoor|A round stone door about 1.5 m across is recorded for sealing the entrance.|https://en.wikipedia.org/wiki/Ayd%C4%B1ntepe_underground_City
+Kayaşehir Underground City|under|Rock-cut rooms, tunnels and living spaces were cleared on the slopes below the castle.|https://basin.ktb.gov.tr/TR-269822/nevsehir39de-tesadufen-ortaya-cikarilan-kayasehir-turizme-acildi.html
+Kayaşehir Underground City|channel|Water channels and rock-cut tombs are among the features reported from the cleaned area.|https://basin.ktb.gov.tr/TR-269822/nevsehir39de-tesadufen-ortaya-cikarilan-kayasehir-turizme-acildi.html
+Saratlı Kırkgöz Underground City|under|Three cleared levels hold about 40 rooms, toilets, storerooms and a ventilation system.|https://aksaray.ktb.gov.tr/TR-63663/yeralti-sehirleri.html
+Saratlı Kırkgöz Underground City|trapdoor|Millstone doors open from inside only.|https://aksaray.ktb.gov.tr/TR-63663/yeralti-sehirleri.html
+Saratlı Kırkgöz Underground City|shaft|A well on the second level, about 10 m deep, also acts as a ventilation shaft.|https://aksaray.ktb.gov.tr/TR-63663/yeralti-sehirleri.html
+Aziz Mercurius Underground City|under|Rooms and corridors lead down from the entrance inside the Develik caravanserai, with seven levels reported.|https://aksaray.ktb.gov.tr/TR-63663/yeralti-sehirleri.html
+Aziz Mercurius Underground City|remains|Excavation found graves of children and adults with skeletal remains, one holding a man above a woman.|https://showcaves.com/english/tr/subterranea/StMercurius.html
+Aziz Mercurius Underground City|relief|A room beside the vow corner has a duck or swan carved into its wall.|https://aksaray.ktb.gov.tr/TR-63663/yeralti-sehirleri.html
+Tatlarin Underground City|under|Two levels are open, with storerooms, toilets reached by an L-shaped corridor and pits dug across corridors.|https://nevsehir.ktb.gov.tr/TR-225524/nevsehir-muze-mudurlugune-bagli-muze-ve-oren-yerleri.html
+Tatlarin Underground City|trapdoor|A large rolling stone closes the entrance to the main hall and opens only from inside.|https://www.turkishmuseums.com/museum/detail/2210-nevsehir-tatlarin-underground-city/2210/4
+Tatlarin Underground City|shaft|The hall has ventilation holes.|https://www.turkishmuseums.com/museum/detail/2210-nevsehir-tatlarin-underground-city/2210/4
+Gaziemir Underground City|under|A central square with rooms around it recalls a caravanserai, with animal shelters, storerooms and hearths.|https://aksaray.ktb.gov.tr/TR-63663/yeralti-sehirleri.html
+Gaziemir Underground City|masonry|The entrance corridor is built of stone.|https://aksaray.ktb.gov.tr/TR-63663/yeralti-sehirleri.html
+Ağırnas Underground City|under|Passages lead to living quarters, a chapel and a communal dining hall.|https://showcaves.com/english/tr/subterranea/Agirnas.html
+Ağırnas Underground City|trapdoor|Round millstones used to block entrances are well preserved.|https://showcaves.com/english/tr/subterranea/Agirnas.html
+Mucur Underground City|under|Narrow passages link stables and worship spaces about 7–8 m below ground.|https://kirsehir.ktb.gov.tr/tr-195658/mucur-yeralti-sehri.html
+Mucur Underground City|trapdoor|Large round stone doors divide passages or seal rooms.|https://kirsehir.ktb.gov.tr/tr-195658/mucur-yeralti-sehri.html
+Mucur Underground City|shaft|Ventilation shafts open to the surface.|https://kirsehir.ktb.gov.tr/tr-195658/mucur-yeralti-sehri.html
+Kepez Underground City|under|Rectangular halls in groups of three are linked by galleries and tunnels.|https://kirsehir.ktb.gov.tr/TR-195659/kepez-yeralti-sehri.html
+Kepez Underground City|layers|The city is cut through two differently coloured soil layers.|https://kirsehir.ktb.gov.tr/TR-195659/kepez-yeralti-sehri.html
+Kepez Underground City|trapdoor|Fourteen entrances around the hill are each closed by a rolled round stone.|https://showcaves.com/english/tr/subterranea/Kepez.html
+Dulkadirli Underground City|under|A 22 m tunnel opens into a walled courtyard with five halls and eight rooms around it.|https://kirsehir.ktb.gov.tr/TR-195660/dulkadirli-yeralti-sehri.html
+Dulkadirli Underground City|shaft|A room holds a water well, and a fan-shaped stair descends to a lower level.|https://kirsehir.ktb.gov.tr/TR-195660/dulkadirli-yeralti-sehri.html
+Ersele Underground City|under|Storage rooms, rock tombs and a store with 22 pits lie within seven recorded entrances.|https://tr.wikipedia.org/wiki/Ersele_Yeralt%C4%B1_%C5%9Eehri
+Ersele Underground City|channel|Water channels are recorded in the tuff.|https://tr.wikipedia.org/wiki/Ersele_Yeralt%C4%B1_%C5%9Eehri
+Özlüce Underground City|under|A large central chamber has storerooms, living rooms and cell-like rooms along corridors.|https://showcaves.com/english/tr/subterranea/Ozluce.html
+Özlüce Underground City|trapdoor|A granite millstone about 1.75 m across closes the entrance passage.|https://showcaves.com/english/tr/subterranea/Ozluce.html
+Özlüce Underground City|masonry|The entrance passage is built of boulders with a basalt double arch rather than cut into rock.|https://showcaves.com/english/tr/subterranea/Ozluce.html
+Sivasa Gökçetoprak Underground City|under|Large irregular rooms are joined by narrow corridors on two levels.|https://showcaves.com/english/tr/subterranea/SivasaGokcetoprak.html
+Sivasa Gökçetoprak Underground City|shaft|A well about 25 m deep lies on the lower level.|https://showcaves.com/english/tr/subterranea/SivasaGokcetoprak.html
+Çeşka Kalesi Underground City|under|Barrel-vaulted galleries about 1.3 m high lead to a large hall with two big doorways and small rooms.|https://yozgat.ktb.gov.tr/TR-92283/arkeolojik-sit-alanlari.html
+Çeşka Kalesi Underground City|shaft|A ventilation shaft is recorded in a room of the southern part.|https://yozgat.ktb.gov.tr/TR-92283/arkeolojik-sit-alanlari.html
+Çeşka Kalesi Underground City|ceramic|Plain and painted pottery of Roman, Byzantine and Phrygian type lay in rubble at the foot of the hill.|https://yozgat.ktb.gov.tr/TR-92283/arkeolojik-sit-alanlari.html
+Horon Underground City|under|Three corridors on three levels link halls, small rooms and a small shrine.|https://tokat.ktb.gov.tr/TR-231603/antik-kentler.html
+Han Underground City|under|Several levels of rooms are joined by corridors, with a burial chamber of three rooms.|https://eskisehir.ktb.gov.tr/TR-347611/han-yeralti-yerlesimi-han.html
+Han Underground City|channel|The lowest level joins a fresh-water channel coming from the north.|https://eskisehir.ktb.gov.tr/TR-347611/han-yeralti-yerlesimi-han.html
+Çardak Underground City|under|Photo titles list a storeroom, living room, stable, church room and connecting passages with a stair.|https://commons.wikimedia.org/wiki/Category:Underground_City_of_%C3%87ardak
+Çardak Underground City|trapdoor|Several photos are titled as access closures, one of the church entrance.|https://commons.wikimedia.org/wiki/Category:Underground_City_of_%C3%87ardak
+Çardak Underground City|shaft|One photo is titled as an access closure with an air shaft, another as a stable with a ceiling vent.|https://commons.wikimedia.org/wiki/Category:Underground_City_of_%C3%87ardak
+Tilköy Underground City|under|The village article describes an underground city, larger and differently built than nearby ones, later used for potato storage.|https://tr.wikipedia.org/wiki/Tilk%C3%B6y
+Büyükbürüngüz Underground City|under|A system about 1,300 m long with 26 entrances, wells and rooms is reported.|https://cnnturk.com/turkiye/kayseride-bulundu-1300-metre-uzunlugunda-1272159
+Büyükbürüngüz Underground City|shaft|Wells are reported inside the system.|https://cnnturk.com/turkiye/kayseride-bulundu-1300-metre-uzunlugunda-1272159
+Belağası Underground City|under|Fifty-two chambers extend horizontally for more than 260 feet.|https://archaeology.org/news/2017/06/05/170605-turkey-kayseri-belagasi
+Güzelöz Underground City|under|A main tunnel about 54 m long runs down to an upper level of seven rooms.|https://kulturenvanteri.com/en/yer/guzeloz-yeralti-sehri/
+Güzelöz Underground City|trapdoor|A twin tunnel is guarded by two door stones 1.92 m across.|https://kulturenvanteri.com/en/yer/guzeloz-yeralti-sehri/
+Güzelöz Underground City|shaft|The main tunnel ends in a shaft about 6.5 m deep.|https://kulturenvanteri.com/en/yer/guzeloz-yeralti-sehri/
+Keşlik Underground City|under|Narrow corridors lead to several rooms, some now blocked.|https://en.yenisafak.com/life/hidden-underground-city-in-kayseri-awaits-protection-3711179
+Keşlik Underground City|shaft|Ventilation shafts are still visible, according to residents quoted.|https://en.yenisafak.com/life/hidden-underground-city-in-kayseri-awaits-protection-3711179
+Keşlik Underground City|trapdoor|Heavy stone doors are said to be operable only from inside.|https://en.yenisafak.com/life/hidden-underground-city-in-kayseri-awaits-protection-3711179
+Fertek Underground City|under|The article records an underground city but does not describe its rooms.|https://en.wikipedia.org/wiki/Fertek
+Doğanlı Underground City|under|The village article reports living areas in an underground city on the hill, with rock tombs around it.|https://tr.wikipedia.org/wiki/Do%C4%9Fanl%C4%B1,_Ye%C5%9Filhisar
+Ülke Deresi Underground City|under|Galleries, single-room gallery rows and grave niches are cut into the ridge and valley sides.|https://tr.wikipedia.org/wiki/Bozk%C3%B6y,_%C3%87iftlik
+Ülke Deresi Underground City|facade|A three-aisled rock-cut church has a largely collapsed eastern apse.|https://tr.wikipedia.org/wiki/Bozk%C3%B6y,_%C3%87iftlik
+Saqqara|steppyr pyramid|Royal pyramids range from the Step Pyramid of Djoser to rubble-cored Fifth and Sixth Dynasty pyramids that survive less well than those at Giza.|https://en.wikipedia.org/wiki/Saqqara
+Saqqara|under|Underground galleries occur in early royal burials and in the Serapeum, which held Apis bull burials.|https://en.wikipedia.org/wiki/Saqqara
+Saqqara|relief|Private tombs of several periods preserve carved reliefs and statuary, for example those of Horemheb, Maya and Merit.|https://en.wikipedia.org/wiki/Saqqara
+Saqqara|shaft|Late Period shaft tombs of officials form part of the cemetery.|https://en.wikipedia.org/wiki/Saqqara
+Abu Rawash|pyramid|Djedefre’s pyramid is largely ruined, with a natural hillock forming part of its core and only a few stone courses left after quarrying.|https://en.wikipedia.org/wiki/Abu_Rawash
+Abu Rawash|masonry|Most of the roughly fifty mastabas have outer walls of large blocks around a bedrock core, with loose masonry filling the upper parts.|https://en.wikipedia.org/wiki/Abu_Rawash
+Zawyet El Aryan|steppyr|The Layer Pyramid was planned as a step pyramid of about five to seven steps; no casing stones were found.|https://en.wikipedia.org/wiki/Zawyet_El_Aryan
+Zawyet El Aryan|mudbrick|The late Third Dynasty cemetery has four large mudbrick mastabas, the only large tombs among the five cemeteries.|https://en.wikipedia.org/wiki/Zawyet_El_Aryan
+Zawyet El Aryan|under|A corridor in the Layer Pyramid leads to about 32 side chambers meant for burial equipment.|https://en.wikipedia.org/wiki/Zawyet_El_Aryan
+Dahshur|pyramid|Several pyramids stand on the plateau, one with a visibly broken profile, others badly eroded.|https://egymonuments.gov.eg/archaeological-sites/dahshur/
+Dahshur|mudbrick|The Black Pyramid has a mudbrick core that was once covered by a limestone veneer, and its core has crumbled since the veneer was removed.|https://en.wikipedia.org/wiki/Black_Pyramid
+Dahshur|jewel|Tombs of princesses inside the White Pyramid’s enclosure, including those of Ita and Khnumet, held a large quantity of jewellery.|https://en.wikipedia.org/wiki/White_Pyramid
+Abusir|pyramid steppyr|Neferirkare’s pyramid began as a six-step limestone core and was later extended and given two more steps.|https://en.wikipedia.org/wiki/Pyramid_of_Neferirkare
+Abusir|statue|Excavation of Neferefre’s temple recovered fragments of royal statues, including a seated figure with a Horus-wing motif.|https://en.wikipedia.org/wiki/Pyramid_of_Neferefre
+Abusir|pyramid|Nyuserre’s smooth-sided pyramid has a seven-step core, a small cult pyramid at its south-east corner and a causeway about 368 m long.|https://en.wikipedia.org/wiki/Pyramid_of_Nyuserre
+Lisht|reuse|Blocks from the pyramids of Khufu, Khafre, Unas and Pepi (II or possibly I) have been found in the core of Amenemhat I’s pyramid.|https://en.wikipedia.org/wiki/Pyramid_of_Amenemhat_I
+Lisht|statue|Gautier and Jéquier found many statues of Senusret I at his pyramid complex in 1894–1895.|https://en.wikipedia.org/wiki/Pyramid_of_Senusret_I
+Lisht|jewel|Tomb 758, belonging to a vizier named Senusret, held an undisturbed burial of Senebtisi with a set of jewellery.|https://en.wikipedia.org/wiki/Lisht
+El Lahun|mudbrick|The pyramid is mudbrick, but its core is a network of stone walls with mudbrick filling, standing on an artificial terrace.|https://en.wikipedia.org/wiki/El_Lahun
+El Lahun|house|The planned town had mansions of about 2,700 square metres, medium houses of 100–168 square metres and small houses of about 50 square metres or less.|https://en.wikipedia.org/wiki/El_Lahun
+El Lahun|jewel|The tomb of Princess Sithathor-yunet held a crown, pectorals, bracelets, necklaces and cowrie shells.|https://en.wikipedia.org/wiki/El_Lahun
+Meidum|steppyr|The pyramid appears as a three-step structure rising from a mound of rubble, built in stages from a seven-step pyramid.|https://egymonuments.gov.eg/monuments/the-pyramid-of-meidum/
+Meidum|under|A descending passage from the north entrance leads to a horizontal passage, a shaft and a small corbelled burial chamber.|https://en.wikipedia.org/wiki/Meidum
+Mazghuna|mudbrick under|The southern pyramid has a 52.5 m mudbrick base and a quartzite vault in its burial chamber, but it was never completed.|https://en.wikipedia.org/wiki/Southern_Mazghuna_pyramid
+Dra' Abu el-Naga|pyramid mudbrick|The tomb of Nubkheperre Intef was capped by a small mudbrick pyramid about 10 m on each side, over a rock-cut tomb.|https://en.wikipedia.org/wiki/Pyramid_of_Nubkheperre_Intef
+South Abydos|pyramid|Ahmose I’s pyramid is now a rubble mound about 10 m high and has no substructure.|https://en.wikipedia.org/wiki/Pyramid_of_Ahmose
+South Abydos|relief|The pyramid temple yielded over 2,000 relief fragments showing Ahmose fighting the Hyksos.|https://en.wikipedia.org/wiki/Pyramid_of_Ahmose
+Pyramid of Seila|steppyr|The limestone pyramid was built in four steps in three layers around an inner core, with Nile-mud-and-sand mortar.|https://en.wikipedia.org/wiki/Pyramid_of_Seila
+Pyramid of Athribis|mudbrick|A small mudbrick pyramid is shown in the French expedition’s engraving and map, with a base of roughly 20 m estimated from the map.|https://en.wikipedia.org/wiki/Pyramid_of_Athribis
+Pyramid of Elephantine|steppyr|It was built of local pink granite, in three steps, around a core wrapped in two stone layers, and has no chamber system.|https://en.wikipedia.org/wiki/Pyramid_of_Elephantine
+Edfu South Pyramid|steppyr|The core is wrapped in two courses of locally quarried sandstone blocks, and the pyramid may originally have had three steps.|https://en.wikipedia.org/wiki/Edfu_South_pyramid
+Pyramid of el-Kula|steppyr|Three steps of limestone blocks surround a core about 10.2 m a side, with an unusual corner-first orientation.|https://en.wikipedia.org/wiki/Pyramid_of_el-Kula
+Pyramid of Naqada|steppyr|Roughly hewn limestone is laid in three layers around a small core, and the pyramid may once have had three steps.|https://en.wikipedia.org/wiki/Pyramid_of_Naqada
+Pyramid of Sinki|layered mudbrick|Three layers of rough limestone were built on sand with mudbrick ramps and brick markers for alignment.|https://en.wikipedia.org/wiki/Pyramid_of_Sinki
+Pyramid of Sinki|megablock|The article reports large blocks beneath the pyramid, which it says may mean underground structures needing further exploration.|https://en.wikipedia.org/wiki/Pyramid_of_Sinki
+Pyramid of Zawyet el-Maiyitin|steppyr|The monument is a limestone step pyramid on the east bank of the Nile, south of Minya.|https://en.wikipedia.org/wiki/Pyramid_of_Zawyet_el-Maiyitin
+Pyramid of Khui|mudbrick under|Mudbrick walls up to 35 m thick surround a hollow core, and a corridor leads to a limestone-lined gallery with eleven arches and a chamber 8.8 m below ground.|https://en.wikipedia.org/wiki/Pyramid_of_Khui
+Kitakogane Shell Mound|midden|Shell mounds yielded oriental clam, oyster and scallop shells with tuna, flounder and fur seal bones, and a modern shell cover marks the extent of the buried mound.|https://jomon-japan.jp/en/learn/jomon-sites/kitakogane
+Tagoyano Site|midden|Shell mounds with brackish-water shells, fish and bird bones sit beside pit graves and a dumping ground where whale and dolphin bone tools were found.|https://jomon-japan.jp/en/learn/jomon-sites/tagoyano
+Tagoyano Site|bead|Dog-cockle shell bracelets, all unfinished or damaged, point to a shell-working area at the settlement.|https://jomon-japan.jp/en/learn/jomon-sites/tagoyano
+Futatsumori Site|midden|Shell mounds on the northern and southern slopes hold saltwater shells in the lower layers and brackish-water shells in the upper ones.|https://jomon-japan.jp/en/learn/jomon-sites/futatsumori
+Futatsumori Site|house|Remains of pit dwellings and storage pits indicate a large settlement of about 150 dwellings.|https://jomon-japan.jp/en/learn/jomon-sites/futatsumori
+Irie Site|midden|Shell mounds at the terrace edge and on its slopes yielded short-necked clam and mussel shells, herring and sea bass bones, and bone and antler fishhooks and harpoons.|https://jomon-japan.jp/en/learn/jomon-sites/irie
+Irie Site|remains|A pit grave in the burial area held the bones of an adult with muscular atrophy, who the official text says was cared for over at least ten years.|https://jomon-japan.jp/en/learn/jomon-sites/irie
+Kiusu Earthwork Burial Circles|circle|Nine earthwork burial circles survive, eight still recognisable and each at least 30 metres across, with pit graves inside the banks.|https://jomon-japan.jp/en/learn/jomon-sites/kiusu
+Kiusu Earthwork Burial Circles|pigment|Many pit graves inside the circles carry traces of powdered red iron-oxide pigment, and some held standing stones.|https://jomon-japan.jp/en/learn/jomon-sites/kiusu
+Ōmori Katsuyama Stone Circle|circle|An oval of 77 stone assemblages from river stones surrounds an artificially built round mound.|https://jomon-japan.jp/en/learn/jomon-sites/omori-katsuyama
+Takasago Burial Site|pigment|Powdered red iron-oxide pigment was sprinkled in all the pit graves, which also held pots and stone tools.|https://jomon-japan.jp/en/learn/jomon-sites/takasago
+Takasago Burial Site|midden|Shell mounds beside the burial area yielded short-necked clam shells and flatfish bones.|https://jomon-japan.jp/en/learn/jomon-sites/takasago
+Chōshichiyachi Site|midden|A shell mound of inland-bay shells with Japanese sea bass and black porgy bones lay at the foot of a hill beside the former Oirase Bay.|https://jomon-japan.jp/en/learn/jomon-sites/choshichiyachi
+Chōshichiyachi Site|tool|Fishhooks combined with shafts and open-socketed harpoon heads were made from bone and antler.|https://jomon-japan.jp/en/learn/jomon-sites/choshichiyachi
+Washinoki Stone Circle|circle|Double outer rings of 602 mostly flat, cylindrical stones surround an oval setting, with long axes aligned in the outer ring and pointing to the centre in the inner ring.|https://jomon-japan.jp/en/learn/jomon-sites/washinoki
+Uenohara Site|house|The lowest layer held 46 pit dwellings, 39 stone-steaming cooking features, 15 tunnel-shaped fire pits and two tracks, with roughly 125 other pits.|https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%87%8E%E5%8E%9F%E9%81%BA%E8%B7%A1
+Idojiri Site|house|Excavation found foundations of over 200 pit dwellings, including one where 43 chipped stone hoes and 10 concave stones lay together.|https://en.wikipedia.org/wiki/Idojiri_ruins
+Umataka Site|ceramic|Flame-style pottery with four large rim projections and ridged decoration was first identified here and later restored vessels were listed as Important Cultural Properties.|https://en.wikipedia.org/wiki/Umataka-Sanj%C5%ABinaba_Site
+Togariishi Site|house|Excavations at the two sites recorded 33 and 28 pit dwellings, arranged in a U shape about 170 by 90 metres around an open centre.|https://ja.wikipedia.org/wiki/%E5%B0%96%E7%9F%B3%E3%83%BB%E4%B8%8E%E5%8A%A9%E5%B0%BE%E6%A0%B9%E9%81%BA%E8%B7%A1
+Higashimyō Site|midden|Six shell mounds lie on a slope between 0.5 and 2 metres below present sea level, next to a burial area of eight skeletons and a stone-cooking area.|https://kunishitei.bunka.go.jp/heritage/detail/401/00003955
+Chobonaino Site|circle|A double-ringed stone setting about 6 metres across was found with grave pits around it in the 2006 re-excavation.|https://ja.wikipedia.org/wiki/%E8%91%97%E4%BF%9D%E5%86%85%E9%87%8E%E9%81%BA%E8%B7%A1
+Kamikuroiwa Iwakage Site|cave|Deposits under a 30-metre limestone outcrop span the Incipient to the Late Jōmon, and the layers are hardened so the section can be viewed.|https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%BB%92%E5%B2%A9%E5%B2%A9%E9%99%B0%E9%81%BA%E8%B7%A1
+Kamikuroiwa Iwakage Site|remains|Burials included a hip bone of a woman with a projectile point stuck in it, which the article reads as a possible post-mortem rite.|https://ja.wikipedia.org/wiki/%E4%B8%8A%E9%BB%92%E5%B2%A9%E5%B2%A9%E9%99%B0%E9%81%BA%E8%B7%A1
+Hoshigatō Obsidian Mine Site|quarry|The mine consists of 193 shallow pits linked together across about 35,000 square metres at roughly 1,500 metres altitude.|https://en.wikipedia.org/wiki/Hoshigat%C5%8D_obsidian_mine_site
+Kasori Shell Mound|midden|A ring-shaped northern shell mound about 140 metres across and a horseshoe-shaped southern mound about 190 metres long mark the Middle and Late Jōmon phases of the settlement.|https://kunishitei.bunka.go.jp/heritage/detail/401/00003988
+Torihama Shell Mound|midden|The shell midden lies between 3 and 7 metres below ground in a former lake-edge dump, with layers of nut seeds, fish bones and freshwater shells.|https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A
+Torihama Shell Mound|tool|Stone net weights from the Incipient Jōmon, a logboat of about 6 metres and red-lacquered combs are among the preserved items.|https://ja.wikipedia.org/wiki/%E9%B3%A5%E6%B5%9C%E8%B2%9D%E5%A1%9A
+Karinba Site|bead|Communal burials held beads, magatama and shark teeth alongside lacquered items and pottery.|https://en.wikipedia.org/wiki/Karinba_site
+Sasayama Site|ceramic|A National Treasure group of 57 deep-bowl pots, including 14 flame-type and 3 crown-type vessels, came from the settlement and is held by the Tōkamachi City Museum.|https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1
+Sasayama Site|house|Seven pit dwellings, over a hundred hearths and 36 buried pots form a ring or horseshoe layout, with a medieval settlement overlying part of the site.|https://ja.wikipedia.org/wiki/%E7%AC%B9%E5%B1%B1%E9%81%BA%E8%B7%A1
+Tanabatake Site|house|Excavation found traces of 149 houses, 146 of them Middle Jōmon, together with obsidian that suggests a trading settlement.|https://en.wikipedia.org/wiki/J%C5%8Dmon_Venus
+Tanabatake Site|statue|A 27-centimetre clay figurine, complete with all its limbs, lay among the burial pits at the centre of the dig.|https://en.wikipedia.org/wiki/J%C5%8Dmon_Venus
+Nakappara Site|house|Excavations between 1992 and 2001 recorded over 200 pit dwellings and 3,300 post holes on a ridge about 320 metres long.|https://en.wikipedia.org/wiki/Masked_Goddess
+Nakappara Site|statue|A hollow clay figurine 34 centimetres tall was found in a burial pit near the centre of the settlement.|https://en.wikipedia.org/wiki/Masked_Goddess
+Kazahari I Site|house|The Late Jōmon settlement took the form of a large ring of pit dwellings, storage pits and posted buildings around two groups of graves.|https://en.wikipedia.org/wiki/Kazahari_1_Site
+Kazahari I Site|statue|A complete seated figurine with hands clasped, 19.8 centimetres high, was found against the inner wall of pit dwelling 15.|https://en.wikipedia.org/wiki/Kazahari_1_Site
+Nishinomae Site|statue|A pale reddish-brown figurine 45 centimetres tall, with a fan-shaped face and no modelled eyes or nose, was found broken into five pieces.|https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E3%81%AE%E5%A5%B3%E7%A5%9E
+Nishinomae Site|ceramic|Daigi 8a style pottery from around the findspot dates the settlement to the Middle Jōmon.|https://ja.wikipedia.org/wiki/%E7%B8%84%E6%96%87%E3%81%AE%E5%A5%B3%E7%A5%9E
+Yoğunburç|bead|The first 2026 season at the mound reports Neolithic beads, flint tools and wild boar teeth, as told to the press by the excavation head.|https://www.dailysabah.com/life/history/chinese-team-uncovers-neolithic-traces-in-turkiyes-sanliurfa

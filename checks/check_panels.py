@@ -26,7 +26,7 @@ with sync_playwright() as pw:
         p.click('#countries summary')
         for country in ['Egypt','Türkiye']:
             p.get_by_label(country,exact=True).check()
-        assert p.inner_text('#counts')=='78 sites'
+        assert p.inner_text('#counts')=='127 sites'
         assert p.locator('#selectedCountries button').count()==2
         p.wait_for_timeout(600)
         p.evaluate('''() => {
@@ -36,12 +36,12 @@ with sync_playwright() as pw:
           ctx.fillRect=(...args)=>{window.repaints++;fill(...args)}
         }''')
         p.click('#featurePicker')
-        assert p.inner_text('[data-glyph=carbon] small')=='38'
+        assert p.inner_text('[data-glyph=carbon] small')=='40'
         assert p.is_enabled('[data-glyph=submerged]')
         assert not p.locator('#siteStatus,#form').count()
         p.fill('#glyphQuery','Radiocarbon')
         p.click('[data-glyph=carbon]')
-        assert p.inner_text('#counts')=='19 sites'
+        assert p.inner_text('#counts')=='20 sites'
         assert p.evaluate('window.repaints')==0
         p.click('#doneFeatures')
         p.fill('#query','Giza')
@@ -52,7 +52,7 @@ with sync_playwright() as pw:
         assert p.locator('#photoStrip img').count()==3
         assert p.eval_on_selector('#detail','el=>el.scrollWidth<=el.clientWidth')
         p.get_by_role('tab',name='Monuments').click()
-        assert p.locator('#monuments .placeLink').count()==7
+        assert p.locator('#monuments .placeLink').count()==16
         p.locator('.placeLink',has_text='Great Sphinx').click()
         assert p.inner_text('#detail h2')=='Great Sphinx'
         assert p.is_visible('#openLibrary')
@@ -96,7 +96,7 @@ with sync_playwright() as pw:
         p.keyboard.press('Escape')
         p.keyboard.press('Escape')
         p.click('#brand')
-        assert p.inner_text('#counts')=='209 sites'
+        assert p.inner_text('#counts')=='283 sites'
         p.fill('#query','Hawara')
         p.click('.row')
         images=p.request.get(URL+'/api/library?site=Hawara&kind=Images').json()['items']

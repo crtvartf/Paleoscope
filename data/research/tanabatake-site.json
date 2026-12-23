@@ -1,0 +1,148 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tanabatake-site-33416aa6",
+      "kind": "observation",
+      "note": "The figurine was found in 1986 during excavations before an industrial park in Chino; it is 27 cm tall, weighs 2.14 kg and has been a National Treasure since 1995, the first Jōmon artefact so designated.",
+      "old": -1,
+      "part": "",
+      "place": "Tanabatake Site",
+      "quote": "It was designated a National Treasure in 1995, the first Jōmon-period artifact to be so designated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Jōmon Venus (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/J%C5%8Dmon_Venus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "tanabatake-site-3b9fadc6",
+      "kind": "observation",
+      "note": "The Tanabatake dig revealed a village of 149 houses, 146 of them Middle Jōmon, with obsidian suggesting a trading centre.",
+      "old": -1,
+      "part": "",
+      "place": "Tanabatake Site",
+      "quote": "revealed the vestiges of a village of 149 houses, 146 of which date from the middle Jōmon period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Jōmon Venus (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/J%C5%8Dmon_Venus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tanabatake-site-9c44f448",
+      "kind": "observation",
+      "note": "Unlike most of the roughly 20,000 dogū found in Japan, which were fragmented, the Venus is complete with all limbs.",
+      "old": -1,
+      "part": "",
+      "place": "Tanabatake Site",
+      "quote": "In contrast to the overwhelming majority of the 20,000 dogū found in Japan, which were fragmented, the Venus of Jōmon is complete and has all its limbs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Jōmon Venus (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/J%C5%8Dmon_Venus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tanabatake-site-a5eae4fe",
+      "kind": "phase",
+      "note": "The Jōmon Venus is dated to about 2500 BCE, the Middle Jōmon.",
+      "old": 4500,
+      "part": "",
+      "place": "Tanabatake Site",
+      "quote": "a humanoid clay female figurine from the Middle Jōmon period (c. 2500 BC)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Jōmon Venus (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/J%C5%8Dmon_Venus"
+      },
+      "young": 4500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tanabatake-site-b81749c3",
+      "kind": "interpretation",
+      "note": "The figure is thought to resemble a pregnant woman, with broad hips, prominent breasts and a swollen belly.",
+      "old": -1,
+      "part": "",
+      "place": "Tanabatake Site",
+      "quote": "Its shape is thought to resemble a pregnant woman: broad hips, a pronounced gluteal arch, prominent breasts and an enlarged belly.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Jōmon Venus (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/J%C5%8Dmon_Venus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "remains"
+      ],
+      "id": "tanabatake-site-fa3ab1aa",
+      "kind": "observation",
+      "note": "The figurine was found among burial pits at the centre of the excavation site.",
+      "old": -1,
+      "part": "",
+      "place": "Tanabatake Site",
+      "quote": "The figurine was found among the burial pits at the center of the excavation site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Jōmon Venus (Wikipedia)",
+        "url": "https://en.wikipedia.org/wiki/J%C5%8Dmon_Venus"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Takuma-sa",
+      "credit": "Takuma-sa · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tanabatake Site · Jōmon Venus figurine found here, Togariishi Museum",
+      "license": "CC BY-SA 3.0",
+      "place": "Tanabatake Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Dog%C5%AB_of_J%C5%8Dmon_Venus.JPG/500px-Dog%C5%AB_of_J%C5%8Dmon_Venus.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dog%C5%AB_of_J%C5%8Dmon_Venus.JPG"
+    },
+    {
+      "author": "Takuma-sa",
+      "credit": "Takuma-sa · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tanabatake Site · Jōmon Venus figurine found here, Togariishi Museum",
+      "license": "CC BY-SA 3.0",
+      "place": "Tanabatake Site",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Tanabatake_Venus._Middle_J%C5%8Dmon.JPG/500px-Tanabatake_Venus._Middle_J%C5%8Dmon.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Tanabatake_Venus._Middle_J%C5%8Dmon.JPG"
+    }
+  ],
+  "site": "Tanabatake Site"
+}

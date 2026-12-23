@@ -1,0 +1,602 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "mazghuna-0a772034",
+      "kind": "observation",
+      "note": "A U-shaped passage led to the burial chamber, which contains another monolithic burial vault.",
+      "old": -1,
+      "part": "passage to burial chamber",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "There was a U-shaped passage leading to the burial chamber which contains another monolithic burial vault.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mazghuna",
+        "url": "https://en.wikipedia.org/wiki/Mazghuna"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "mazghuna-0b02252d",
+      "kind": "observation",
+      "note": "A wavy enclosure wall surrounds the complex and incorporates the remains of a chapel in the middle of the east side.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Southern Mazghuna pyramid",
+      "quote": "The complex is surrounded by a wavy wall, which incorporate the remains of the chapel in the middle of the east side",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Southern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Southern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mazghuna-19b41145",
+      "kind": "interpretation",
+      "note": "Structural similarity to Amenemhat III's Hawara pyramid is the usual basis for attributing this pyramid to Amenemhat IV.",
+      "old": -1,
+      "part": "",
+      "place": "Southern Mazghuna pyramid",
+      "quote": "For this reason it is usually attributed to Amenemhat IV , while the northern Mazghuna pyramid is attributed to Sobekneferu .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Southern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Southern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mazghuna-1b8084a8",
+      "kind": "interpretation",
+      "note": "Hayes (1953) argued for a Thirteenth Dynasty date from similarities to Khendjer's pyramid, leaving the owner as one of many Thirteenth Dynasty kings.",
+      "old": -1,
+      "part": "",
+      "place": "Southern Mazghuna pyramid",
+      "quote": "William C. Hayes (1953) believed that the southern pyramid was built during the 13th Dynasty, on the basis of some similarities with the pyramid of Khendjer .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Southern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Southern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mazghuna-215d6660",
+      "kind": "interpretation",
+      "note": "Because it is unexcavated, neither the owner nor whether it was ever completed is known.",
+      "old": -1,
+      "part": "",
+      "place": "DAS 53",
+      "quote": "Da die Pyramide bisher nicht ausgegraben wurde, ist weder der Besitzer bekannt, noch kann gesagt werden, ob der Bau jemals vollendet wurde.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "DAS 53 - Wikipedia (German)",
+        "url": "https://de.wikipedia.org/wiki/DAS_53"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "mazghuna-37698327",
+      "kind": "observation",
+      "note": "The pyramid was rediscovered by Ernest Mackay in 1910 and excavated by Flinders Petrie the following year.",
+      "old": -1,
+      "part": "",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "The pyramid was rediscovered in 1910 by Ernest Mackay and excavated in the following year by Flinders Petrie .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Northern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Northern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "mazghuna-3f05ec4a",
+      "kind": "interpretation",
+      "note": "Mackay read the missing superstructure as a limestone casing later dismantled, whereas Lehner suggests construction above ground never began.",
+      "old": -1,
+      "part": "",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "Ernest Mackay interpreted the lack of any remains to mean that the superstructure had been built entirely of limestone",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Northern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Northern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mazghuna-44384f33",
+      "kind": "observation",
+      "note": "Flinders Petrie's expedition explored the Mazghuneh pyramids in the 1910–11 season.",
+      "old": -1,
+      "part": "excavation history",
+      "place": "Mazghuna",
+      "quote": "Flinders Petrie's expedition explored the Mazghuneh pyramids in the 1910–11 season.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Mazghuna",
+        "title": "Northern Mazghuna pyramid — Edgepedia",
+        "url": "https://www.edgepedia.org/northern-mazghuna-pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "mazghuna-44b6bc68",
+      "kind": "observation",
+      "note": "Excavators found a section of the workers' causeway and a stray stone block but no temples or enclosure wall.",
+      "old": -1,
+      "part": "causeway",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "There are no traces of a valley or mortuary temple, or of the enclosure walls",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Northern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Northern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "mazghuna-44f78a8e",
+      "kind": "observation",
+      "note": "What remains is mainly a pit about 20 m across and 4 m deep, surrounded by spoil heaps of mudbrick and limestone debris.",
+      "old": -1,
+      "part": "",
+      "place": "DAS 53",
+      "quote": "Sie hat einen Durchmesser von etwa 20 m und eine Tiefe von 4 m, was auf Bauvorbereitungen einer größeren Pyramide hindeutet.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "DAS 53 - Wikipedia (German)",
+        "url": "https://de.wikipedia.org/wiki/DAS_53"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mazghuna-45f1c2c7",
+      "kind": "observation",
+      "note": "Robert Schiestl extended the survey towards Mazghunah in the south and Saqqara-South in the north.",
+      "old": -1,
+      "part": "survey history",
+      "place": "Mazghuna",
+      "quote": "in 2006 Robert Schiestl extended the survey towards Mazghunah in the south and Saqqara-South in the north",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Mazghuna",
+        "title": "Northern Mazghuna pyramid — Edgepedia",
+        "url": "https://www.edgepedia.org/northern-mazghuna-pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "mazghuna-470e6d54",
+      "kind": "observation",
+      "note": "A 2006 German Archaeological Institute survey found this pyramid about 200 m north-east of the Northern Mazghuna pyramid.",
+      "old": -1,
+      "part": "",
+      "place": "DAS 53",
+      "quote": "Sie liegt etwa 200 m nordöstlich der Nördlichen Pyramide von Masghuna .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "DAS 53 - Wikipedia (German)",
+        "url": "https://de.wikipedia.org/wiki/DAS_53"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "ceramic"
+      ],
+      "id": "mazghuna-48016c52",
+      "kind": "phase",
+      "note": "Beer-jug sherds date the pyramid fairly confidently to the Thirteenth Dynasty, about 1750 BCE.",
+      "old": 3750,
+      "part": "",
+      "place": "DAS 53",
+      "quote": "Sie datiert mit einiger Sicherheit aufgrund von Keramikbruchstücken von Bierkrügen in die 13. Dynastie (um 1750 v. Chr.).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "DAS 53 - Wikipedia (German)",
+        "url": "https://de.wikipedia.org/wiki/DAS_53"
+      },
+      "young": 3750
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mazghuna-62ce6744",
+      "kind": "observation",
+      "note": "Mazghuna is the site of several mudbrick pyramids dating from the 12th Dynasty.",
+      "old": -1,
+      "part": "general",
+      "place": "Mazghuna",
+      "quote": "is the site of several mudbrick pyramids dating from the 12th Dynasty",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mazghuna",
+        "url": "https://en.wikipedia.org/wiki/Mazghuna"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "mazghuna-86284e1c",
+      "kind": "phase",
+      "note": "Dated broadly to the late Twelfth or Thirteenth Dynasty because no inscription names its owner (late Twelfth to mid Thirteenth Dynasty, c. 1800-1650 BCE per Penn Museum dates).",
+      "old": 3800,
+      "part": "",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "The northern Mazghuna pyramid is the funerary monument built for an undetermined Egyptian pharaoh of the 12th or 13th Dynasty",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Northern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Northern_Mazghuna_pyramid"
+      },
+      "young": 3650
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "mazghuna-998ab403",
+      "kind": "observation",
+      "note": "The mudbrick core, 52.5 m a side, survives only one or two courses high, and no casing stones were found to show the planned slope.",
+      "old": -1,
+      "part": "",
+      "place": "Southern Mazghuna pyramid",
+      "quote": "The core masonry consists of mudbricks and only reaches a height of one to two layers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Southern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Southern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "mazghuna-b962026f",
+      "kind": "observation",
+      "note": "A recent study of \"late\" pottery, meaning New Kingdom and Late Period ceramics, from Mazghunah and the neighboring 13th Dynasty pyramid complexes attests to later activities ranging from visits of passing travelers and purposeful investigators to",
+      "old": -1,
+      "part": "later activity",
+      "place": "Mazghuna",
+      "quote": "A recent study of \"late\" pottery, meaning New Kingdom and Late Period ceramics, from Mazghunah and the neighboring 13th Dynasty pyramid complexes attests to later activities ranging from visits of passing travelers and purposeful investigators to",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Mazghuna",
+        "title": "Northern Mazghuna pyramid — Edgepedia",
+        "url": "https://www.edgepedia.org/northern-mazghuna-pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "mazghuna-bd2aa407",
+      "kind": "observation",
+      "note": "There was a 38-tonne (42-short-ton) quartzite slab waiting to be slid over the burial chamber.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "There was a 38-tonne (42-short-ton) quartzite slab waiting to be slid over the burial chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mazghuna",
+        "url": "https://en.wikipedia.org/wiki/Mazghuna"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "mazghuna-cae87468",
+      "kind": "observation",
+      "note": "The 42-ton quartzite lid of the sarcophagus-vault was never fitted, and exposed quartzite was painted red, sometimes with black stripes.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "The never-used sarcophagus lid, a 42-ton quartzite slab, still awaits to be fitted in the chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Northern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Northern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "mazghuna-ceacfbd5",
+      "kind": "interpretation",
+      "note": "Only the substructures and lower masonry remain, while the superstructures were never built—likely due to political instability or abrupt dynastic transitions.",
+      "old": -1,
+      "part": "unfinished superstructures",
+      "place": "Mazghuna",
+      "quote": "Only the substructures and lower masonry remain, while the superstructures were never built—likely due to political instability or abrupt dynastic transitions.",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Mazghuna",
+        "title": "Mazghuna Egypt: Self-Guided Audio Tour",
+        "url": "https://audiala.com/en/egypt/giza-governorate/mazghuna"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mazghuna-d28e30cd",
+      "kind": "observation",
+      "note": "The Southern Mazghuna pyramid is about 4.8 kilometres (3 miles) from Sneferu's Bent pyramid.",
+      "old": -1,
+      "part": "location",
+      "place": "Southern Mazghuna pyramid",
+      "quote": "The Southern Mazghuna pyramid is about 4.8 kilometres (3 miles) from Sneferu 's Bent pyramid .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mazghuna",
+        "url": "https://en.wikipedia.org/wiki/Mazghuna"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "mazghuna-dbce1271",
+      "kind": "observation",
+      "note": "No trace of a superstructure survives, so the pyramid's size is known only indirectly; it seems to have been planned larger than its southern neighbour.",
+      "old": -1,
+      "part": "",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "There are no remains evidencing the existence of a superstructure, with the only information that can be gleaned from the site being that the northern pyramid was planned on a larger scale than its southern neighbour",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Northern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Northern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mazghuna-dc763c8b",
+      "kind": "observation",
+      "note": "The Northern Mazghuna pyramid was planned even larger than this one but the superstructure was never begun.",
+      "old": -1,
+      "part": "superstructure",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "The Northern Mazghuna pyramid was planned even larger than this one but the superstructure was never begun.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Mazghuna",
+        "url": "https://en.wikipedia.org/wiki/Mazghuna"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mazghuna-dcd721dd",
+      "kind": "observation",
+      "note": "Excavated by Petrie in 1911 after Mackay's rediscovery, the pyramid was never finished and no inscription identifies its owner.",
+      "old": -1,
+      "part": "",
+      "place": "Southern Mazghuna pyramid",
+      "quote": "The building was never finished, and is still unknown which pharaoh was the owner, since no appropriate inscription have been found.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Southern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Southern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "trapdoor"
+      ],
+      "id": "mazghuna-de8d1ecb",
+      "kind": "observation",
+      "note": "The entrance on the north side leads through stairways, chambers and blockings that change direction six times, ending in a burial chamber filled by a single-block quartzite vault.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "The hypogeum is similar to that of the southern pyramid but much more tortuous, changing direction six times. The entrance is on the north side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Northern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Northern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "mazghuna-e574ca37",
+      "kind": "observation",
+      "note": "The 2006 season documented extensive new 13th Dynasty features in the region between the pyramid of Ameny-Qemau and the pyramids of Mazghuna, including shaft funerary monuments on hill ridges associated with 13th Dynasty pottery.",
+      "old": -1,
+      "part": "13th Dynasty shaft monuments",
+      "place": "Mazghuna",
+      "quote": "The 2006 season documented extensive new 13th Dynasty features in the region between the pyramid of Ameny-Qemau and the pyramids of Mazghuna, including shaft funerary monuments on hill ridges associated with 13th Dynasty pottery",
+      "source": {
+        "class": "independent",
+        "credit": "Tavily lead · Mazghuna",
+        "title": "Northern Mazghuna pyramid — Edgepedia",
+        "url": "https://www.edgepedia.org/northern-mazghuna-pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "trapdoor"
+      ],
+      "id": "mazghuna-fd470940",
+      "kind": "observation",
+      "note": "A staircase, a blocking stone pushed into its passage, and U-shaped chambers lead to a gable-roofed burial chamber holding a used but empty quartzite sarcophagus.",
+      "old": -1,
+      "part": "substructure",
+      "place": "Southern Mazghuna pyramid",
+      "quote": "There was an empty – but used – quartzite sarcophagus and some few grave goods",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Southern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Southern_Mazghuna_pyramid"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mazghuna-fee6db44",
+      "kind": "interpretation",
+      "note": "Early scholars gave the northern pyramid to Sobekneferu, but Hayes and others placed both Mazghuna pyramids in the Thirteenth Dynasty by comparison with Khendjer's pyramid.",
+      "old": -1,
+      "part": "",
+      "place": "Northern Mazghuna pyramid",
+      "quote": "the northern pyramid was attributed to the female-pharaoh Sobekneferu , sister of Amenemhat IV and last ruler of the 12th Dynasty.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Northern Mazghuna pyramid - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Northern_Mazghuna_pyramid"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Petrie",
+      "credit": "Petrie · Public domain",
+      "kind": "Images",
+      "label": "Mazghuna · corrugated enclosure wall of the southern pyramid, early excavation photograph",
+      "license": "Public domain",
+      "place": "Mazghuna",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Mazghouna-sud-mur.jpg/500px-Mazghouna-sud-mur.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mazghouna-sud-mur.jpg"
+    },
+    {
+      "author": "Petrie",
+      "credit": "Petrie · Public domain",
+      "kind": "Images",
+      "label": "Southern Mazghuna pyramid · crater over the discharge vault, early excavation photograph",
+      "license": "Public domain",
+      "place": "Southern Mazghuna pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Mazghouna-sud-crat%C3%A8re.jpg/500px-Mazghouna-sud-crat%C3%A8re.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mazghouna-sud-crat%C3%A8re.jpg"
+    },
+    {
+      "author": "Petrie",
+      "credit": "Petrie · Public domain",
+      "kind": "Images",
+      "label": "Southern Mazghuna pyramid · east staircase in the antechamber, early excavation photograph",
+      "license": "Public domain",
+      "place": "Southern Mazghuna pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Mazghouna-sud-escalier.jpg/500px-Mazghouna-sud-escalier.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mazghouna-sud-escalier.jpg"
+    },
+    {
+      "author": "Petrie",
+      "credit": "Petrie · Public domain",
+      "kind": "Images",
+      "label": "Southern Mazghuna pyramid · staircase to the cellar, early excavation photograph",
+      "license": "Public domain",
+      "place": "Southern Mazghuna pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Mazghouna-sud-escalier2.jpg/500px-Mazghouna-sud-escalier2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mazghouna-sud-escalier2.jpg"
+    },
+    {
+      "author": "Petrie",
+      "credit": "Petrie · Public domain",
+      "kind": "Images",
+      "label": "Southern Mazghuna pyramid · sarcophagus lid in the chamber, early excavation photograph",
+      "license": "Public domain",
+      "place": "Southern Mazghuna pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Mazghouna-sud-sarcophage.jpg/500px-Mazghouna-sud-sarcophage.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mazghouna-sud-sarcophage.jpg"
+    }
+  ],
+  "site": "Mazghuna"
+}

@@ -1,0 +1,695 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "south-abydos-01e72caf",
+      "kind": "observation",
+      "note": "Excavation west of the pyramid in 2023 found an elite cemetery of about 40 burials, oriented east-west toward the pyramid, from the late 17th to early 18th Dynasty.",
+      "old": -1,
+      "part": "Ahmose North Cemetery",
+      "place": "Pyramid of Ahmose",
+      "quote": "All of the superstructures, as well as 36 out of the 40 tombs examined across the site, were constructed in an east-west orientation, seemingly referencing the Pyramid of Ahmose as the anchoring structure on the landscape.",
+      "source": {
+        "class": "curated",
+        "credit": "Emily Smith-Sangster · Penn Museum Expedition Magazine",
+        "title": "An Elite Necropolis in South Abydos",
+        "url": "https://www.penn.museum/sites/expedition/an-elite-necropolis-in-south-abydos/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "south-abydos-04d11361",
+      "kind": "phase",
+      "note": "The cult complex was erected by Ahmose I, whose reign is given as ca. 1550-1525 BCE.",
+      "old": 3550,
+      "part": "cult complex",
+      "place": "Pyramid of Ahmose",
+      "quote": "erected by pharaoh Ahmose I (ca. 1550-1525 B.C.)",
+      "source": {
+        "class": "curated",
+        "credit": "Stephen Harvey · 1998",
+        "title": "The cults of King Ahmose at Abydos",
+        "url": "https://repository.upenn.edu/dissertations/AAI9829912"
+      },
+      "young": 3525
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "south-abydos-093db29c",
+      "kind": "observation",
+      "note": "Pyramidion fragments imply a slope like Ahmose's, and a 90 by 70 m mudbrick enclosure wall with small interior buildings of unknown purpose surrounds it.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Pyramid of Tetisheri",
+      "quote": "Traces of a mud-brick enclosure wall around the pyramid, measuring 90 x 70 metres, were also detected.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ahmose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ahmose"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "south-abydos-0df6a65e",
+      "kind": "interpretation",
+      "note": "McCormack found no current evidence for a pyramid on S 9 but asked whether it used the Mountain of Anubis as a symbolic cap, as Senwosret III's tomb did.",
+      "old": -1,
+      "part": "",
+      "place": "S 9 (Abydos)",
+      "quote": "no current evidence suggests that S9 had a pyramid. Could it be that the tomb simply used the natural pyramid of the Mountain-of-Anubis",
+      "source": {
+        "class": "curated",
+        "credit": "Dawn McCormack · Penn Museum Expedition Magazine",
+        "title": "Borrowed Legacy: Royal Tombs S9 and S10 at South Abydos",
+        "url": "https://www.penn.museum/sites/expedition/borrowed-legacy/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "under"
+      ],
+      "id": "south-abydos-1ca0c3c6",
+      "kind": "observation",
+      "note": "The complex is unusual: pyramid temples, a Tomb of Osiris with an 18-pillar hall, and a terrace temple at the cliff, aligned along one axis.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Ahmose",
+      "quote": "The pyramid complex has a unique layout that was not used for any previous pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ahmose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ahmose"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "south-abydos-20bdb1eb",
+      "kind": "observation",
+      "note": "Now a ruined rubble mound about 10 m high, it has no substructure; Mace's 1902 tunnel and later work found no entrance or chamber.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Ahmose",
+      "quote": "The pyramid is the only one of the large Egyptian pyramids which has no substructure, which indicates that it did not serve as an actual tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ahmose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ahmose"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "south-abydos-2341e284",
+      "kind": "interpretation",
+      "note": "Wegner tentatively assigns S 9 to Neferhotep I, brother and predecessor of Sobekhotep IV, the likely owner of S 10; no inscription names the S 9 owner.",
+      "old": -1,
+      "part": "",
+      "place": "S 9 (Abydos)",
+      "quote": "S9 has been tentatively attributed by the Egyptologist Josef Wegner to Sobekhotep IV's predecessor and brother, Neferhotep I .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "S 9 (Abydos) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S_9_(Abydos)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "south-abydos-49c3e027",
+      "kind": "observation",
+      "note": "A monumental cult complex at South Abydos was initially identified by Mace and Currelly between 1899 and 1902.",
+      "old": -1,
+      "part": "cult complex",
+      "place": "Pyramid of Ahmose",
+      "quote": "was initially identified by Mace and Currelly between 1899 and 1902",
+      "source": {
+        "class": "curated",
+        "credit": "Stephen Harvey · 1998",
+        "title": "The cults of King Ahmose at Abydos",
+        "url": "https://repository.upenn.edu/dissertations/AAI9829912"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "south-abydos-4f082edd",
+      "kind": "interpretation",
+      "note": "Early readers took the stela's pyramid as symbolic; Harvey's work showed a real pyramid on brick casemates filled with rubble.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Tetisheri",
+      "quote": "Newer work by Harvey proves that the structure was an actual pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ahmose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ahmose"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "south-abydos-53dd7f53",
+      "kind": "observation",
+      "note": "A 52.5 m square rubble-and-sand core under fine limestone casing; casing stones found in place gave a 60 degree slope and a calculated height of 45 m.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Ahmose",
+      "quote": "Based on this slope, the pyramid would have been 45 metres tall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ahmose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ahmose"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "south-abydos-566988fc",
+      "kind": "interpretation",
+      "note": "Ayrton, Weigall and Petrie read S 9 as a mastaba; Wegner suggests a pyramid; Dodson says it is unclear which; McCormack raised the natural Mountain of Anubis as its cap.",
+      "old": -1,
+      "part": "",
+      "place": "S 9 (Abydos)",
+      "quote": "Ayrton, Weigall and Petrie believed S9 was a mastaba, because of the enclosing wall which they thought would have held the sand packed on top of the substructures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "S 9 (Abydos) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S_9_(Abydos)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "south-abydos-5fd65b12",
+      "kind": "observation",
+      "note": "Mace and Currelly worked here from 1899 to 1902-04; Stephen Harvey's Ahmose and Tetisheri Project ran from 1993, and the Abydos South Project since 2018.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Ahmose",
+      "quote": "The complex was first investigated and identified as a pyramid by Arthur Mace and Charles Trick Currelly between 1899 and 1902 on behalf of the Egypt Exploration Fund .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ahmose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ahmose"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick",
+        "under"
+      ],
+      "id": "south-abydos-61e71074",
+      "kind": "observation",
+      "note": "A mudbrick inner enclosure over 45 by 60 m, an outer wavy wall and a tiny chapel front a substructure dug into sand and lined with limestone.",
+      "old": -1,
+      "part": "",
+      "place": "S 9 (Abydos)",
+      "quote": "Tomb S9 comprises the remains of a mudbrick inner enclosure wall",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "S 9 (Abydos) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S_9_(Abydos)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "south-abydos-6f0ebb5d",
+      "kind": "observation",
+      "note": "Work at South Abydos during the past decade has included investigation of the interior of the subterranean tomb of Senwosret III.",
+      "old": -1,
+      "part": "tomb of Senwosret III",
+      "place": "South Abydos",
+      "quote": "investigation of the interior of the subterranean tomb of Senwosret III",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · South Abydos",
+        "title": "Full article: A Royal Boat Burial and Watercraft Tableau of Egypt's 12th Dynasty (c.1850 BCE) at South Abydos",
+        "url": "https://www.tandfonline.com/doi/full/10.1111/1095-9270.12203"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "south-abydos-77c33c97",
+      "kind": "observation",
+      "note": "A 60-ton red quartzite sarcophagus likely made for S 10 was found reused in a later royal tomb (CS6) in the same necropolis.",
+      "old": -1,
+      "part": "",
+      "place": "S 10 (Abydos)",
+      "quote": "most likely originally located in this tomb, was found in a later royal tomb in the same necropolis",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "S 10 (Abydos) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S_10_(Abydos)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "south-abydos-799f4d08",
+      "kind": "phase",
+      "note": "Built about 1730 BCE in the mid Thirteenth Dynasty, then robbed by state-sanctioned stone and grave robbing a few decades later.",
+      "old": 3730,
+      "part": "",
+      "place": "S 10 (Abydos)",
+      "quote": "S10 suffered extensive state-sanctioned stone and grave robbing during the Second Intermediate Period , only a few decades after its construction",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "S 10 (Abydos) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S_10_(Abydos)"
+      },
+      "young": 3730
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "south-abydos-80e78998",
+      "kind": "observation",
+      "note": "A brick structure 21 by 23 m lies between Ahmose's pyramid and the terrace temple; a 1902 stela (CG 34002) mentions a pyramid and temple for Tetisheri.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Tetisheri",
+      "quote": "a brick structure, measuring 21 metres by 23 metres, which was originally identified as a shrine of Ahmose's grandmother Tetisheri",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ahmose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ahmose"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "south-abydos-8af7053a",
+      "kind": "observation",
+      "note": "The site of South Abydos was home to royal mortuary complexes of both the late Middle, and New Kingdoms, belonging to Senwosret III and Ahmose.",
+      "old": -1,
+      "part": "general",
+      "place": "South Abydos",
+      "quote": "The site of South Abydos was home to royal mortuary complexes of both the late Middle, and New Kingdoms, belonging to Senwosret III and Ahmose.",
+      "source": {
+        "class": "curated",
+        "credit": "Kevin M. Cahail · 2014",
+        "title": "In the shadow of Osiris: Non-royal mortuary landscapes at South Abydos during the late Middle and New Kingdoms",
+        "url": "https://repository.upenn.edu/edissertations/1222"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "trapdoor"
+      ],
+      "id": "south-abydos-94f7247e",
+      "kind": "observation",
+      "note": "A passage with a quartzite portcullis, then a second passage blocked by limestone and quartzite portcullises, leads to a chamber with a three-block quartzite sarcophagus.",
+      "old": -1,
+      "part": "substructure",
+      "place": "S 9 (Abydos)",
+      "quote": "a massive sarcophagus built from three blocks of quartzite sandstone, roughly hewn on the outside, but well polished on the inside.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "S 9 (Abydos) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S_9_(Abydos)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "south-abydos-950b4197",
+      "kind": "phase",
+      "note": "Built in the reign of Ahmose I, about 1550-1525 BCE (von Beckerath), with older scholarship giving slightly different dates.",
+      "old": 3550,
+      "part": "",
+      "place": "Pyramid of Ahmose",
+      "quote": "The pyramid of Ahmose is a pyramid erected in the reign of the Ancient Egyptian king Ahmose I , ca. 1550-1525 BC,",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ahmose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ahmose"
+      },
+      "young": 3525
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse",
+        "under",
+        "masonry"
+      ],
+      "id": "south-abydos-9557025a",
+      "kind": "observation",
+      "note": "The discovery of the tomb of Useribre Senebkay in January 2014 revealed numerous inscribed late Middle Kingdom chapel blocks, which had been reused to construct the Abydene Dynast's burial chamber.",
+      "old": -1,
+      "part": "tomb of Useribre Senebkay",
+      "place": "South Abydos",
+      "quote": "The discovery of the tomb of Useribre Senebkay in January 2014 revealed numerous inscribed late Middle Kingdom chapel blocks, which had been reused to construct the Abydene Dynast's burial chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Kevin M. Cahail · 2014",
+        "title": "In the shadow of Osiris: Non-royal mortuary landscapes at South Abydos during the late Middle and New Kingdoms",
+        "url": "https://repository.upenn.edu/edissertations/1222"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "south-abydos-9a447a3a",
+      "kind": "observation",
+      "note": "A 2014 stela fragment naming a king Sobek[hotep], and coffin planks reused by Senebkay, show S 10 was a royal tomb used for a burial.",
+      "old": -1,
+      "part": "",
+      "place": "S 10 (Abydos)",
+      "quote": "a fragment of a funerary tomb stela bearing a relief naming a king Sobek[hotep] was found inside the enclosure",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "S 10 (Abydos) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S_10_(Abydos)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "south-abydos-9c47ba4a",
+      "kind": "observation",
+      "note": "Surviving elements of planking appear to derive from a nearly 20 m-long boat that was buried intact but later dismantled for reuse of the wood.",
+      "old": -1,
+      "part": "buried boat",
+      "place": "South Abydos",
+      "quote": "Surviving elements of planking appear to derive from a nearly 20 m‐long boat that was buried intact but later dismantled for reuse of the wood.",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · South Abydos",
+        "title": "Full article: A Royal Boat Burial and Watercraft Tableau of Egypt's 12th Dynasty (c.1850 BCE) at South Abydos",
+        "url": "https://www.tandfonline.com/doi/full/10.1111/1095-9270.12203"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick",
+        "under"
+      ],
+      "id": "south-abydos-9e7df488",
+      "kind": "observation",
+      "note": "A rectangular brick-walled structure of about 40 by 30 m has a north entrance to limestone-paved corridors and a heavily destroyed burial chamber.",
+      "old": -1,
+      "part": "",
+      "place": "S 10 (Abydos)",
+      "quote": "At the north side there is an entrance to a system of underground and limestone paved corridors leading to the burial chamber that was found heavily destroyed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "S 10 (Abydos) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S_10_(Abydos)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "south-abydos-a848162c",
+      "kind": "observation",
+      "note": "Harvey's team found over 2000 painted relief fragments in the temple area showing Ahmose fighting the Hyksos, including the oldest known Egyptian horses with chariots.",
+      "old": -1,
+      "part": "pyramid temple",
+      "place": "Pyramid of Ahmose",
+      "quote": "Harvey found over 2000 painted relief fragments in the temple area, which depict Ahmose fighting the Hyksos",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ahmose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ahmose"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "south-abydos-ad23da31",
+      "kind": "observation",
+      "note": "A brief, exploratory phase of work at the site was conducted in 1901–1903 by Arthur Weigall and Charles Currelly on behalf of the Egypt Exploration Fund.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "South Abydos",
+      "quote": "a brief, exploratory phase of work conducted in 1901–1903 by Arthur Weigall and Charles Currelly on behalf of the Egypt Exploration Fund",
+      "source": {
+        "class": "curated",
+        "credit": "Tavily lead · South Abydos",
+        "title": "Full article: A Royal Boat Burial and Watercraft Tableau of Egypt's 12th Dynasty (c.1850 BCE) at South Abydos",
+        "url": "https://www.tandfonline.com/doi/full/10.1111/1095-9270.12203"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "south-abydos-afb68d6e",
+      "kind": "observation",
+      "note": "The complex was found to consist of the last known royal pyramid complex constructed in Egypt, as well as a variety of other contemporary structures.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of Ahmose",
+      "quote": "was found to consist of the last known royal pyramid complex constructed in Egypt, as well as a variety of other contemporary structures",
+      "source": {
+        "class": "curated",
+        "credit": "Stephen Harvey · 1998",
+        "title": "The cults of King Ahmose at Abydos",
+        "url": "https://repository.upenn.edu/dissertations/AAI9829912"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "south-abydos-b28ba81d",
+      "kind": "observation",
+      "note": "The settlement at South Abydos is dated to Naqada III A2 – Naqada III B / C periods.",
+      "old": -1,
+      "part": "settlement",
+      "place": "South Abydos",
+      "quote": "dated to Naqada III A2 – Naqada III B / C periods",
+      "source": {
+        "class": "curated",
+        "credit": "Alaa Shams · 2022",
+        "title": "Preliminary Archaeobotanical Report on Plant Remains from South Abydos Settlement",
+        "url": "https://doi.org/10.71067/aepvii-2022-7-19"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "south-abydos-b953ede0",
+      "kind": "interpretation",
+      "note": "Early press reports named Sobekhotep I; later analysis by size and reign length favours Sobekhotep IV over III or VI.",
+      "old": -1,
+      "part": "",
+      "place": "S 10 (Abydos)",
+      "quote": "with Sobekhotep IV being the most likely as he enjoyed the longest reign of these three kings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "S 10 (Abydos) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S_10_(Abydos)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "south-abydos-df05bf31",
+      "kind": "observation",
+      "note": "The author undertook selective re-excavation of previously documented portions of the South Abydos pyramid complex, as well as extensive survey and excavation in hitherto unexplored parts of the site.",
+      "old": -1,
+      "part": "re-excavation",
+      "place": "Pyramid of Ahmose",
+      "quote": "selective re-excavation of previously documented portions of the South Abydos pyramid complex, as well as extensive survey and excavation in hitherto unexplored parts of the site",
+      "source": {
+        "class": "curated",
+        "credit": "Stephen Harvey · 1998",
+        "title": "The cults of King Ahmose at Abydos",
+        "url": "https://repository.upenn.edu/dissertations/AAI9829912"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "south-abydos-e0a70cef",
+      "kind": "interpretation",
+      "note": "The first excavators called it a mastaba without evidence; Wegner suggests a pyramid, while Dodson regards the type as unclear.",
+      "old": -1,
+      "part": "",
+      "place": "S 10 (Abydos)",
+      "quote": "Aidan Dodson states that it is still unclear whether S10 was a pyramid or a mastaba.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "S 10 (Abydos) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/S_10_(Abydos)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "south-abydos-e46dd9e2",
+      "kind": "interpretation",
+      "note": "Treated as the only royal pyramid built from the start as a cenotaph, with Ahmose's real tomb thought to lie at Dra' Abu el-Naga, though that attribution is debated.",
+      "old": -1,
+      "part": "",
+      "place": "Pyramid of Ahmose",
+      "quote": "The pyramid was a cenotaph; the actual grave of Ahmose, whose location was long unknown, was probably located in Dra' Abu el-Naga' .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Pyramid of Ahmose - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_Ahmose"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "south-abydos-f5c6eb46",
+      "kind": "observation",
+      "note": "Re-excavation in 2003 showed deliberate destruction: the body and furnishings were smashed and burned bandages and gilded mask plaster lay outside the enclosure wall.",
+      "old": -1,
+      "part": "",
+      "place": "S 9 (Abydos)",
+      "quote": "One thing that did become clear during our excavations was the deliberate nature of the tomb’s destruction.",
+      "source": {
+        "class": "curated",
+        "credit": "Dawn McCormack · Penn Museum Expedition Magazine",
+        "title": "Borrowed Legacy: Royal Tombs S9 and S10 at South Abydos",
+        "url": "https://www.penn.museum/sites/expedition/borrowed-legacy/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "south-abydos-f7a5663a",
+      "kind": "observation",
+      "note": "Three seasons of field work in and around the Senwosret III mortuary complex, and the associated town of Wah-sut, uncovered a previously unexplored New Kingdom cemetery.",
+      "old": -1,
+      "part": "New Kingdom cemetery",
+      "place": "South Abydos",
+      "quote": "Three seasons of field work in and around the Senwosret III mortuary complex, and the associated town of Wah-sut, uncovered a previously unexplored New Kingdom cemetery.",
+      "source": {
+        "class": "curated",
+        "credit": "Kevin M. Cahail · 2014",
+        "title": "In the shadow of Osiris: Non-royal mortuary landscapes at South Abydos during the late Middle and New Kingdoms",
+        "url": "https://repository.upenn.edu/edissertations/1222"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "south-abydos-fb20da15",
+      "kind": "interpretation",
+      "note": "Neighbouring Second Intermediate Period royal tombs such as Senebkay's are read by some as an Abydos Dynasty, while Ilin-Tomich suggests Senebkay may be a Theban Sixteenth Dynasty king.",
+      "old": -1,
+      "part": "",
+      "place": "S 10 (Abydos)",
+      "quote": "Instead, he wonders whether Senebkay might be a king of the Theban 16th Dynasty .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Abydos Dynasty - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Abydos_Dynasty"
+      },
+      "young": -1
+    }
+  ],
+  "site": "South Abydos"
+}
