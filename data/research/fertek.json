@@ -5,12 +5,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "fertek-underground-city-5b1dc452",
+      "id": "fertek-5b1dc452",
       "kind": "phase",
       "note": "Wikipedia estimates the underground city to date to the second half of the 3rd century, without stating a basis.",
       "old": 1750,
       "part": "",
-      "place": "Fertek Underground City",
+      "place": "Fertek",
       "quote": "It is estimated to have been built in the second half of the 3rd century.",
       "source": {
         "class": "curated",
@@ -25,12 +25,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "fertek-underground-city-659d4218",
+      "id": "fertek-659d4218",
       "kind": "interpretation",
       "note": "The article also says there is no strong evidence for when Fertek was settled and dates its beginnings from the existence of the underground city.",
       "old": -1,
       "part": "",
-      "place": "Fertek Underground City",
+      "place": "Fertek",
       "quote": "From the existence of the \"underground city\", the beginnings are traced to 3rd and 4th centuries, when the town started as an underground city like the ones in Capadocia to the north.",
       "source": {
         "class": "curated",
@@ -45,13 +45,31 @@
       "glyphs": [
         "under"
       ],
-      "id": "fertek-underground-city-6af44f7f",
+      "id": "fertek-6af44f7f",
       "kind": "interpretation",
       "note": "The article reads it as a refuge built for early Christians fleeing Roman persecution.",
       "old": -1,
       "part": "",
-      "place": "Fertek Underground City",
+      "place": "Fertek",
       "quote": "It was built as a sanctuary place to provide protection fort the early Christians, running away from the persecutions of the Roman Empire.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Fertek",
+        "url": "https://en.wikipedia.org/wiki/Fertek"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "fertek-c14ef159",
+      "kind": "interpretation",
+      "note": "The article says the name Mandilmos comes from St. Pandeleimon.",
+      "old": -1,
+      "part": "",
+      "place": "Fertek",
+      "quote": "The name Mandilmos, comes from St. Pandeleimon",
       "source": {
         "class": "curated",
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
@@ -65,31 +83,13 @@
       "glyphs": [
         "under"
       ],
-      "id": "fertek-underground-city-7bbf0976",
+      "id": "fertek-cfbed06a",
       "kind": "observation",
       "note": "Wikipedia describes the two-storey city as having large rooms, ovens, wine rooms, storage jars, small chapels and grain stores.",
       "old": -1,
       "part": "",
-      "place": "Fertek Underground City",
+      "place": "Fertek",
       "quote": "In the two-storied \"Fertek Underground City\", there are large rooms, tandoors, ovens, wine houses, earthen jars in the warehouses, small churches (parekklisyon) and grain warehouses called \"Hocere\".",
-      "source": {
-        "class": "curated",
-        "credit": "Wikipedia contributors · CC BY-SA 4.0",
-        "title": "Fertek",
-        "url": "https://en.wikipedia.org/wiki/Fertek"
-      },
-      "young": -1
-    },
-    {
-      "author": "researcher",
-      "glyphs": [],
-      "id": "fertek-underground-city-c14ef159",
-      "kind": "interpretation",
-      "note": "The article says the name Mandilmos comes from St. Pandeleimon.",
-      "old": -1,
-      "part": "",
-      "place": "Fertek Underground City",
-      "quote": "The name Mandilmos, comes from St. Pandeleimon",
       "source": {
         "class": "curated",
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
@@ -104,12 +104,12 @@
         "under",
         "trapdoor"
       ],
-      "id": "fertek-underground-city-ea2efa1b",
+      "id": "fertek-ea2efa1b",
       "kind": "observation",
       "note": "The entrance is a narrow, short path needing stooping, and large millstone-like round stones at entrance and exit points are thought to have closed the doors.",
       "old": -1,
       "part": "entrance",
-      "place": "Fertek Underground City",
+      "place": "Fertek",
       "quote": "At the entrance and exit points there are large round stones called \"Shaving Stone\" or \"Keystone\" in the form of millstones, which are thought to be used to close and lock the doors to stop the intruders.",
       "source": {
         "class": "curated",
@@ -124,12 +124,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "fertek-underground-city-fb42e6c3",
+      "id": "fertek-fb42e6c3",
       "kind": "observation",
       "note": "The article says the city has a separate ventilation system and is closed today.",
       "old": -1,
       "part": "",
-      "place": "Fertek Underground City",
+      "place": "Fertek",
       "quote": "It has a separate ventilation system. The Under Ground City is closed today.",
       "source": {
         "class": "curated",
@@ -140,5 +140,5 @@
       "young": -1
     }
   ],
-  "site": "Fertek Underground City"
+  "site": "Fertek"
 }

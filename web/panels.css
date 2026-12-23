@@ -10,6 +10,7 @@
 #detail:has(.siteBody)>:not(.siteBody){flex:none}
 .siteHeading h2{margin:0 auto 0 0;overflow-wrap:anywhere;font-size:30px}
 .siteHeading button{flex:none;width:28px;height:28px}
+.siteHeading #parentSite{flex:0 1 auto;width:auto;height:auto;margin-right:auto;text-align:left}
 .siteHeading .save[aria-pressed=true] svg{fill:currentColor}
 .siteMeta{margin:7px 0 3px;color:#e3d8c6}
 #detail [role=tablist]{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);margin-top:6px;gap:3px;overflow:auto;scrollbar-width:thin}

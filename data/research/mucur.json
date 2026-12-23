@@ -5,12 +5,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "mucur-underground-city-250fe312",
+      "id": "mucur-250fe312",
       "kind": "interpretation",
       "note": "The ministry page says corridors only 1.5 m high and 0.5-1 m wide were meant to hinder attackers.",
       "old": -1,
       "part": "corridors",
-      "place": "Mucur Underground City",
+      "place": "Mucur",
       "quote": "The purpose of making corridors low and narrow in this way should be to prevent these attacks in case of a possible attacks.",
       "source": {
         "class": "curated",
@@ -23,12 +23,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "mucur-underground-city-25d01d35",
+      "id": "mucur-25d01d35",
       "kind": "interpretation",
       "note": "The ministry page reads a circular room with many niches as possibly a small place of worship.",
       "old": -1,
       "part": "niche room",
-      "place": "Mucur Underground City",
+      "place": "Mucur",
       "quote": "The presence of a large number of niches in one of the rooms, especially in a circular plan, strengthens the possibility of this place being a small place of worship.",
       "source": {
         "class": "curated",
@@ -41,12 +41,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "mucur-underground-city-379c6571",
+      "id": "mucur-379c6571",
       "kind": "phase",
       "note": "Turkish Wikipedia, citing the governorate, says the city is thought to date to the 4th or 5th century AD, Early Christian times.",
       "old": 1700,
       "part": "",
-      "place": "Mucur Underground City",
+      "place": "Mucur",
       "quote": "şehrin yapım tarihinin M.S. 4. ya da 5. yüzyıl Erken Hristiyanlık döneminde yerleşimlerin olduğu düşünülmektedir",
       "source": {
         "class": "curated",
@@ -61,12 +61,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "mucur-underground-city-5fcc4be4",
+      "id": "mucur-5fcc4be4",
       "kind": "observation",
       "note": "The directorate says the city is cut into soft rock 7-8 m below ground and is guessed to run as far as the Aşık Paşa tomb in Kırşehir.",
       "old": -1,
       "part": "",
-      "place": "Mucur Underground City",
+      "place": "Mucur",
       "quote": "Yumuşak kayalara oyularak yapılan yeraltı şehri, yerden 7-8 m derinliktedir.",
       "source": {
         "class": "curated",
@@ -79,12 +79,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "mucur-underground-city-93d807a3",
+      "id": "mucur-93d807a3",
       "kind": "phase",
       "note": "The ministry page says such underground cities are accepted as Early Christian refuges of the 3rd-4th century AD; it does not date Mucur by an excavation.",
       "old": 1700,
       "part": "",
-      "place": "Mucur Underground City",
+      "place": "Mucur",
       "quote": "Although it is accepted that such underground cities were built by Christians to protect them from pagan kaisers during the Early Christian Period (3rd-4th century AD)",
       "source": {
         "class": "curated",
@@ -100,12 +100,12 @@
         "trapdoor",
         "shaft"
       ],
-      "id": "mucur-underground-city-b01355c1",
+      "id": "mucur-b01355c1",
       "kind": "observation",
       "note": "Large round stone slabs, thought to have divided corridors or closed rooms, are listed; the page also lists ventilation chimneys to the surface.",
       "old": -1,
       "part": "",
-      "place": "Mucur Underground City",
+      "place": "Mucur",
       "quote": "dehlizleri bölmek, odaları kapatabilmek amacıyla yapıldığı tahmin edilen büyük hacimli ve dairesel şekilli taş kütleler olan kapak taşları",
       "source": {
         "class": "curated",
@@ -118,12 +118,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "mucur-underground-city-d60418df",
+      "id": "mucur-d60418df",
       "kind": "phase",
       "note": "The same sentence adds that they are also known to have been built in the Middle Byzantine period (8th-9th centuries AD) against Arab raids, a later alternative.",
       "old": 1300,
       "part": "",
-      "place": "Mucur Underground City",
+      "place": "Mucur",
       "quote": "it is also known that they were built in the Middle Byzantine Period (8th-9th centuries AD) to protect them from Arab raids.",
       "source": {
         "class": "curated",
@@ -136,12 +136,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "mucur-underground-city-e20b35ca",
+      "id": "mucur-e20b35ca",
       "kind": "phase",
       "note": "Showcaves gives a 4th or 5th century construction date without a named excavation.",
       "old": 1700,
       "part": "",
-      "place": "Mucur Underground City",
+      "place": "Mucur",
       "quote": "4th or 5th century underground city built.",
       "source": {
         "class": "independent",
@@ -157,12 +157,12 @@
         "under",
         "ceramic"
       ],
-      "id": "mucur-underground-city-e646560c",
+      "id": "mucur-e646560c",
       "kind": "observation",
       "note": "42 rooms are open, and almost every one has large storage and water jars buried in the floor.",
       "old": -1,
       "part": "",
-      "place": "Mucur Underground City",
+      "place": "Mucur",
       "quote": "As of today, 42 rooms of the underground city are open to visitors, and almost every room draws attention to the large supply and water jars buried in the ground.",
       "source": {
         "class": "curated",
@@ -175,12 +175,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "mucur-underground-city-f1b7e798",
+      "id": "mucur-f1b7e798",
       "kind": "observation",
       "note": "The ministry page says the site closed to visitors from 24 April 2024 for reinforcement and restoration work.",
       "old": -1,
       "part": "",
-      "place": "Mucur Underground City",
+      "place": "Mucur",
       "quote": "Due to reinforcement and restoration works, it will be closed to visitors from April 24, 2024 until the works are completed.",
       "source": {
         "class": "curated",
@@ -191,5 +191,5 @@
       "young": -1
     }
   ],
-  "site": "Mucur Underground City"
+  "site": "Mucur"
 }

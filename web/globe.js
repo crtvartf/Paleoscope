@@ -1,7 +1,7 @@
 import {drawDoggerland,inspectSurvey} from './doggerland.js'
 import {setupAreas} from './areas.js'
 import {drawImpact} from './impacts.js'
-import {glyph,names as symbols} from './glyphs.js'
+import {glyph,names as symbols,kind} from './glyphs.js'
 import {coastlines} from './coast.js'
 import * as region from './region.js?v=2'
 import {terrainRenderer} from './terrain.js?v=2'
@@ -290,7 +290,7 @@ export function update(list,features,labels,active,open,group,placeCard){
   wrap.replaceChildren()
   for(const s of sites){
     const el=s.el=document.createElement('button')
-    el.className='pin'+(s.site?' landmark':'')+(s.form?' megalith':'')+(s.match?.label?' uncertain':'')+(s===active?' chosen':'')
+    el.className='pin'+(s.site?' landmark':'')+(s.form?' megalith':'')+(s===active?' chosen':'')
     const label=document.createElement('span');label.textContent=s.name;el.append(label)
     if(s.tags.length){
       el.classList.add('engraved')
@@ -305,7 +305,7 @@ export function update(list,features,labels,active,open,group,placeCard){
     }else if(features.size&&s.site)el.classList.add('context')
     const tip=document.createElement('div')
     tip.className='pinInfo'
-    tip.textContent=s.site?s.site+" · "+symbols[s.tags[0]]:[s.country,symbols[s.tags[0]]||s.finds.split(', ')[0],s.match.display+(s.match.phase.old==null?'':' BP'),s.match.label].filter(Boolean).join(' · ')
+    tip.textContent=s.site?s.site+" · "+symbols[s.tags[0]]:[s.country,symbols[s.tags[0]]||kind(s),s.match.display+(s.match.phase.old==null?'':' BP'),s.match.label].filter(Boolean).join(' · ')
     if(matches.length)tip.textContent+=' · Matches '+matches.map(k=>symbols[k]).join(', ')
     label.append(tip)
     el.setAttribute('aria-label',s.name);el.onclick=s.site?()=>placeCard(parents.get(s),s):()=>open(s)
