@@ -399,7 +399,7 @@ def attach(sites, docs):
     existing = {s['name']: s for s in sites}
     for name, doc in docs.items():
         rows = doc.get('claims') or []
-        if not rows:
+        if not rows and not doc.get('images'):   # a photo-only file still gives its monuments their pictures
             continue
         s = existing.get(name)
         if s is None:
