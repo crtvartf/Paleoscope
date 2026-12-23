@@ -6,12 +6,13 @@ const el=id=>document.getElementById(id)
 const switches=['coasts','glaciers','labels','markers','limitAge','satellite']
 const emit=(id,type='change')=>el(id).dispatchEvent(new Event(type,{bubbles:true}))
 
-export function setupSharing({sites,site,selected,historyPanel,chosen,render,any}){
+export function setupSharing({sites,site,placeCard,selected,place,historyPanel,chosen,render,any}){
   const published=new Map(sites.filter(s=>!s.local).map(s=>[s.name,s]))
   function link(){
     const p=new URLSearchParams({bp:el('sea').value})
     const s=selected()
     if(s&&!s.local)p.set('site',s.name)
+    if(s&&!s.local&&place())p.set('place',place().name)
     if(!s?.local){
       const [lat,lon,z,aspect,region]=camera()
       p.set('map',[lat,lon,z,aspect].filter(Number.isFinite).map(n=>+n.toFixed(6)).join(','))
@@ -97,7 +98,9 @@ export function setupSharing({sites,site,selected,historyPanel,chosen,render,any
   if(globe)move(lat,lon,z)
   render()
   const s=published.get(p.get('site'))
-  if(s)site(s,!globe&&!region)
+  const monument=s?.places?.find(m=>m.name===p.get('place'))
+  if(monument)placeCard(s,monument)
+  else if(s)site(s,!globe&&!region)
   for(const name of p.getAll('compare').slice(0,50).reverse())if(published.has(name))historyPanel.open(published.get(name))
 }
 

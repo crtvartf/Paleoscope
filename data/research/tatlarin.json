@@ -5,12 +5,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "tatlarin-underground-city-0fe6c570",
+      "id": "tatlarin-0fe6c570",
       "kind": "observation",
       "note": "The city covers a large area but only a small part has been cleaned; two levels can be visited.",
       "old": -1,
       "part": "",
-      "place": "Tatlarin Underground City",
+      "place": "Tatlarin",
       "quote": "Yer altı şehri oldukça geniş bir alana yayılmış ancak küçük bir kısmı temizlenebilmiş olup 2 katı gezilebilmektedir.",
       "source": {
         "class": "curated",
@@ -25,12 +25,12 @@
       "glyphs": [
         "painting"
       ],
-      "id": "tatlarin-underground-city-16a490f1",
+      "id": "tatlarin-16a490f1",
       "kind": "phase",
       "note": "A two-nave, barrel-vaulted church on the same hill is dated to the early 13th century by its painting programme; it dates that church, not the underground rooms.",
       "old": 800,
       "part": "Tatlarin church on the hill slope",
-      "place": "Tatlarin Underground City",
+      "place": "Tatlarin",
       "quote": "Kilise resim programına göre 13. yüzyıl başlarına tarihlenmektedir.",
       "source": {
         "class": "curated",
@@ -43,12 +43,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "tatlarin-underground-city-47d56664",
+      "id": "tatlarin-47d56664",
       "kind": "observation",
       "note": "The directorate says the city was first identified in 1975 and opened to visitors in 1991.",
       "old": -1,
       "part": "",
-      "place": "Tatlarin Underground City",
+      "place": "Tatlarin",
       "quote": "Tatlarin Yer Altı Şehri ilk olarak l975 yılında tespit edilmiş, 1991 yılında ziyarete açılmıştır.",
       "source": {
         "class": "curated",
@@ -61,12 +61,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "tatlarin-underground-city-5c2afc8b",
+      "id": "tatlarin-5c2afc8b",
       "kind": "interpretation",
       "note": "The ministry text suggests a military garrison or monastery complex rather than an ordinary underground settlement, citing large chambers, toilets, many storerooms and churches.",
       "old": -1,
       "part": "",
-      "place": "Tatlarin Underground City",
+      "place": "Tatlarin",
       "quote": "normal bir yeraltı yerleşiminden ziyade askeri garnizon ya da manastır kompleksini akla getirmektedir",
       "source": {
         "class": "curated",
@@ -81,12 +81,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "tatlarin-underground-city-7423493b",
+      "id": "tatlarin-7423493b",
       "kind": "observation",
       "note": "The toilet is reached by an L-shaped corridor, probably to keep smells from other rooms.",
       "old": -1,
       "part": "toilet corridor",
-      "place": "Tatlarin Underground City",
+      "place": "Tatlarin",
       "quote": "Tatlarin Yer Altı Şehrinin diğer yeraltı şehirlerin en önemli farkı ‘L’ biçimli bir koridorla ulaşılan tuvaletidir.",
       "source": {
         "class": "curated",
@@ -99,12 +99,12 @@
     {
       "author": "researcher",
       "glyphs": [],
-      "id": "tatlarin-underground-city-d9c75234",
+      "id": "tatlarin-d9c75234",
       "kind": "interpretation",
       "note": "Showcaves says the site may have been a garrison or monastic complex and notes toilets are extremely rare in Cappadocian underground cities.",
       "old": -1,
       "part": "",
-      "place": "Tatlarin Underground City",
+      "place": "Tatlarin",
       "quote": "There are theories that this was no typical village, but a garrison or a monastic complex.",
       "source": {
         "class": "independent",
@@ -119,12 +119,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "tatlarin-underground-city-f4a49199",
+      "id": "tatlarin-f4a49199",
       "kind": "observation",
       "note": "Pits 2-3 m deep were dug in the middle of corridors, which the text reads as traps against attackers.",
       "old": -1,
       "part": "corridor pits",
-      "place": "Tatlarin Underground City",
+      "place": "Tatlarin",
       "quote": "Yer altı şehrinin bir diğer özelliği de saldırılara karşı koridorların ortasına yapılan 2-3 m derinliğinde yapılan tuzaklardır.",
       "source": {
         "class": "curated",
@@ -140,12 +140,12 @@
       "author": "Katpatuka at Turkish Wikipedia",
       "credit": "Katpatuka at Turkish Wikipedia · Public domain",
       "kind": "Images",
-      "label": "Tatlarin Underground City · rock-cut cliff face with many openings on the Kale hill",
+      "label": "Tatlarin · rock-cut cliff face with many openings on the Kale hill",
       "license": "Public domain",
-      "place": "Tatlarin Underground City",
+      "place": "Tatlarin",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Tatlarin_01.jpg/500px-Tatlarin_01.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Tatlarin_01.jpg"
     }
   ],
-  "site": "Tatlarin Underground City"
+  "site": "Tatlarin"
 }

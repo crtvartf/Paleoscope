@@ -5,12 +5,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "horon-underground-city-02a6af30",
+      "id": "horon-02a6af30",
       "kind": "observation",
       "note": "It has three corridors on three levels, with halls, small rooms and a small shrine.",
       "old": -1,
       "part": "",
-      "place": "Horon Underground City",
+      "place": "Horon",
       "quote": "Bu yeraltı yerleşimi üç koridorlu ve üç katlı olup, salonlar, küçük odalar ve küçük bir tapınaktan oluşmaktadır.",
       "source": {
         "class": "curated",
@@ -25,12 +25,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "horon-underground-city-25cf65e2",
+      "id": "horon-25cf65e2",
       "kind": "interpretation",
       "note": "The directorate assigns the settlement to the Early Christian period without stating a basis.",
       "old": -1,
       "part": "",
-      "place": "Horon Underground City",
+      "place": "Horon",
       "quote": "Erken Hıristiyanlık dönemine ait bu yeraltı yerleşimi",
       "source": {
         "class": "curated",
@@ -45,12 +45,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "horon-underground-city-2df0daeb",
+      "id": "horon-2df0daeb",
       "kind": "observation",
       "note": "A researcher of Gaziosmanpaşa University, quoted in 2021, says the settlement is known to have three halls but only the first two are visible, the third being rubble-filled.",
       "old": -1,
       "part": "",
-      "place": "Horon Underground City",
+      "place": "Horon",
       "quote": "Bu yerleşim yerinin 3 salonu olduğu biliniyor. Ama şu anda 1'inci ve 2'nci salonları görebiliyoruz. 3'üncü salon tamamen molozlarla doldurulmuş.",
       "source": {
         "class": "curated",
@@ -65,12 +65,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "horon-underground-city-37326999",
+      "id": "horon-37326999",
       "kind": "interpretation",
       "note": "A 2021 news report says the settlement dates to the 3rd millennium BCE, a very different date from the directorate's, with no stated basis.",
       "old": -1,
       "part": "",
-      "place": "Horon Underground City",
+      "place": "Horon",
       "quote": "tarihi M.Ö. 3 binli yıllara uzanan ve kayalar oyularak yapılan 2 katlı yer altı yerleşim yeri",
       "source": {
         "class": "curated",
@@ -85,12 +85,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "horon-underground-city-61b81158",
+      "id": "horon-61b81158",
       "kind": "observation",
       "note": "The directorate says the settlement is cut into a bedrock block at Özündürük, 500 m north of Boyunpınar village.",
       "old": -1,
       "part": "",
-      "place": "Horon Underground City",
+      "place": "Horon",
       "quote": "Artova ilçesine bağlı Boyunpınar köyünün 500 m. kuzeyindeki Özündürük mevkiinde ana kaya blokuna oyularak yapılmıştır.",
       "source": {
         "class": "curated",
@@ -105,12 +105,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "horon-underground-city-7d849977",
+      "id": "horon-7d849977",
       "kind": "observation",
       "note": "A 2021 news report says the entrance is 70 cm wide, reached by a 1.3 m corridor, and that parts are filled with rubble.",
       "old": -1,
       "part": "entrance",
-      "place": "Horon Underground City",
+      "place": "Horon",
       "quote": "70 santimlik dar girişe sahip olan ve 1 metre 30 santimlik koridordan geçilerek girilen yer, define avcılarının tahribatına uğrayarak, hasar gördü.",
       "source": {
         "class": "curated",
@@ -125,12 +125,12 @@
       "glyphs": [
         "under"
       ],
-      "id": "horon-underground-city-b1b146c1",
+      "id": "horon-b1b146c1",
       "kind": "observation",
       "note": "Tokat Museum opened it in 1995 through a cleaning excavation.",
       "old": -1,
       "part": "",
-      "place": "Horon Underground City",
+      "place": "Horon",
       "quote": "1995 yılında Tokat Müzesi tarafından yapılan temizlik kazısı ile açılmış ve hizmete sunulmuştur.",
       "source": {
         "class": "curated",
@@ -141,5 +141,5 @@
       "young": -1
     }
   ],
-  "site": "Horon Underground City"
+  "site": "Horon"
 }

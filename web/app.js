@@ -4,7 +4,7 @@ import {setupImpacts} from './impacts.js'
 import {setupHistory} from './history.js'
 import {setupSites,editSite,cancelPlacement} from './sites.js'
 import {applyFinds,symbols,proposals,editFinds,compareSources} from "./finds.js"
-import {names,buildKey,glyph} from './glyphs.js'
+import {names,buildKey,glyph,kind} from './glyphs.js'
 import {openLibrary,librarySites} from './library.js'
 import {match,chronology,evidenceText} from './dates.js'
 import {card,gallery,syncLayers,resetLayers} from './panels.js'
@@ -35,8 +35,23 @@ const icons={
 const icon=k=>'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[k]+'"/></svg>'
 document.querySelectorAll('i').forEach(el=>el.innerHTML=icon(el.dataset.icon))
 const results=$('#results'),detail=$('#detail'),query=$('#query'),limit=$('#limitAge')
-let historyPanel,sites=[],filtered=[],tab='atlas',selected,age=0
+let historyPanel,sites=[],filtered=[],tab='atlas',selected,selectedPlace,age=0
+// Saved keys are site names, or 'site › monument' for a monument saved on its own.
 const saved=new Set(JSON.parse(localStorage.getItem('paleoscope.saved')||'[]'))
+const placeKey=(s,p)=>s.name+' › '+p.name
+const savedPlaces=s=>(s.places||[]).filter(p=>saved.has(placeKey(s,p)))
+function saveButton(button,key,noun){
+  function caption(){
+    button.innerHTML=icon('bookmark')
+    button.setAttribute('aria-pressed',String(saved.has(key)))
+    button.ariaLabel=button.title=saved.has(key)?'Remove from saved':'Save '+noun
+  }
+  caption()
+  button.onclick=()=>{
+    if(saved.has(key))saved.delete(key);else saved.add(key)
+    localStorage.setItem('paleoscope.saved',JSON.stringify([...saved]));caption()
+  }
+}
 const num=n=>n.toLocaleString('en-US')
 const fold=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('ı','i').replaceAll('turkiye','turkey').replace(/\s+tepe\b/g,'tepe')
 const escapeText=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
@@ -108,8 +123,8 @@ function markMatches(){
 }
 function placeCard(s,p){
   if(innerWidth<=740)closePanels()
-  selected=s;results.hidden=true;detail.hidden=false
-  detail.innerHTML=`<div class="top"><button id="parentSite">← ${escapeText(s.name)}</button>${close}</div>
+  selected=s;selectedPlace=p;results.hidden=true;detail.hidden=false
+  detail.innerHTML=`<div class="top siteHeading"><button id="parentSite">← ${escapeText(s.name)}</button>${s.local?'':'<button id="share" title="Share monument" aria-label="Share monument">'+icon('share')+'</button>'}<button class="save"></button>${close}</div>
     <h2>${escapeText(p.name)}</h2><div class="siteGlyphs"></div>
     <div id="photoStrip"></div><p>${escapeText(p.summary)}</p>
     <div id="placeParts"></div>
@@ -145,6 +160,7 @@ function placeCard(s,p){
   }
   $('#openLibrary').onclick=()=>openLibrary(p.name,'References','',null,records)
   mountFinds(s,p)
+  saveButton($('.save'),placeKey(s,p),'monument')
   $('#parentSite').onclick=()=>site(s,false)
   $('#detail .close').onclick=()=>{detail.hidden=true;selected=null;showMap()}
   $('#explorePlaces').onclick=()=>{site(s,false);$('#siteTab1').click()}
@@ -158,7 +174,7 @@ function explore(s){
 function site(s,focus=true){
   const mapped=s.places?.filter(p=>!p.unmapped).length
   if(innerWidth<=740)closePanels()
-  selected=s;results.hidden=true;detail.hidden=false
+  selected=s;selectedPlace=null;results.hidden=true;detail.hidden=false
   detail.innerHTML=`<div class="top siteHeading"><h2>${escapeText(s.name)}</h2>${s.local?'':'<button id="share" title="Share site" aria-label="Share site">'+icon('share')+'</button>'}<button class="save"></button>${close}</div>
     <div class="siteMeta"><span>${escapeText(s.country)}${s.form?' · '+escapeText(s.form):''}</span>
       <button id="match" class="meta" aria-haspopup="dialog" title="Dating evidence"></button></div>
@@ -226,17 +242,7 @@ function site(s,focus=true){
     })
   }
   detail.scrollTop=0
-  const save=$('.save')
-  function caption(){
-    save.innerHTML=icon('bookmark')
-    save.setAttribute('aria-pressed',String(saved.has(s.name)))
-    save.ariaLabel=save.title=saved.has(s.name)?'Remove from saved':'Save site'
-  }
-  caption()
-  save.onclick=()=>{
-    if(saved.has(s.name))saved.delete(s.name);else saved.add(s.name)
-    localStorage.setItem('paleoscope.saved',JSON.stringify([...saved]));caption()
-  }
+  saveButton($('.save'),s.name,'site')
   $('#detail .close').onclick=()=>switchTab(tab)
   showMap()
   if(focus&&!focusSite(s))move(s.lat,s.lon,2.4)
@@ -255,7 +261,7 @@ function render(){
   const eligible=sites.filter(s=>{
     s.match=match(s,age,!limit.checked)
     return s.match&&(!selectedCountries.size||selectedCountries.has(countryName(s.country)))&&
-      (tab!=='saved'||saved.has(s.name))&&
+      (tab!=='saved'||saved.has(s.name)||savedPlaces(s).length)&&
       (term&&videoMatches.has(s.name)||fold([s.name,s.country,s.finds,s.findText,s.summary,s.form,s.form?"megaliths megalithic":"",evidenceText(s)].join(' ')).includes(term))
   })
   const keys=[...chosen]
@@ -268,13 +274,19 @@ function render(){
   if(results.hidden)return
   const rows=nearby?filtered.filter(s=>nearby.includes(s)):filtered
   const outside=rows.filter(s=>s.match.outside).length
-  results.innerHTML=`<div class="top"><h2>${nearby?'Nearby sites':tab==='saved'?'Saved':'Search results'} · ${rows.length}</h2>${close}</div>
+  // The Saved tab lists saved sites, then each saved monument under its site.
+  const entries=rows.flatMap(s=>[...tab!=='saved'||saved.has(s.name)?[{s}]:[],...tab==='saved'?savedPlaces(s).map(p=>({s,p})):[]])
+  const row=({s,p})=>p?
+    `<button class="row">${p.tags?.length?glyph(p.tags[0]):''}<b class="dot"></b><span>${escapeText(p.name)}<em>${escapeText(s.name+' · '+s.country)}</em></span><time></time></button>`:
+    `<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="dot"></b><span>${escapeText(s.name)}<em>${escapeText([s.country,kind(s)].filter(Boolean).join(' · '))}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`
+  results.innerHTML=`<div class="top"><h2>${nearby?'Nearby sites':tab==='saved'?'Saved':'Search results'} · ${entries.length}</h2>${close}</div>
   ${outside?'<small>'+outside+' outside the age filter or undated</small>':''}
-  ${rows.map(s=>`<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="dot"></b><span>${escapeText(s.name)}<em>${escapeText(s.country)} · ${escapeText(s.form||s.finds.split(', ')[0])}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`).join('')||
-  '<p>'+(tab==='saved'&&!saved.size?'Open a site and choose Save to keep it here.':'No matches. Check search, age and map layers.')+'</p>'}`
+  ${entries.map(row).join('')||
+  '<p>'+(tab==='saved'&&!saved.size?'Open a site or monument and choose Save to keep it here.':'No matches. Check search, age and map layers.')+'</p>'}`
   $('#results .close').onclick=()=>switchTab(nearby?tab:'atlas')
   results.querySelectorAll('.row').forEach((el,i)=>{
-    const s=rows[i]
+    const {s,p}=entries[i]
+    if(p){el.onclick=()=>placeCard(s,p);return}
     if(s.match.proposed&&s.match.phase.subject!==s.name){
       el.querySelector('span em').textContent=s.country+' · '+s.match.phase.subject
     }
@@ -453,4 +465,4 @@ try{
   render();$('#loading').hidden=true
 }catch(error){$('#loading').textContent='Unable to load the atlas. Reload to try again.';console.error(error)}
 
-if(historyPanel)setupSharing({sites,site,selected:()=>selected,historyPanel,chosen,render,any:()=>matchAny})
+if(historyPanel)setupSharing({sites,site,placeCard,selected:()=>selected,place:()=>detail.hidden?null:selectedPlace,historyPanel,chosen,render,any:()=>matchAny})

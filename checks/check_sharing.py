@@ -31,6 +31,28 @@ with sync_playwright() as pw, TemporaryDirectory() as tmp:
     assert other.inner_text('#detail h2')=='Giza' and other.input_value('#sea')=='12500'
     assert not page.locator('#sharing #passphrase').count()
     page.click('#sharing .close')
+    # A monument card has its own Share and Save: the link reopens that monument, and a saved
+    # monument is listed under Saved without saving its whole site.
+    page.click('#siteTab1')
+    page.locator('#sitePane1 button',has_text='Pyramid of Khafre').click()
+    page.wait_for_selector('#detail h2:text-is("Pyramid of Khafre")')
+    page.click('#detail .save')
+    assert page.get_attribute('#detail .save','aria-pressed')=='true'
+    page.click('#share')
+    monument = page.input_value('#viewLink')
+    assert 'site=Giza' in monument and 'place=Pyramid+of+Khafre' in monument
+    page.click('#sharing .close')
+    other.goto(monument)
+    other.reload()
+    other.wait_for_selector('#detail h2:text-is("Pyramid of Khafre")')
+    page.click('nav [data-tab=saved]')
+    assert page.locator('#results .row').all_inner_texts()==['Pyramid of Khafre\nGiza · Egypt'],page.locator('#results .row').all_inner_texts()
+    page.locator('#results .row').click()
+    page.wait_for_selector('#detail h2:text-is("Pyramid of Khafre")')
+    page.click('#detail .save')
+    page.click('nav [data-tab=atlas]')
+    # Every pin is drawn alike: no dashed ring marks undated or filtered sites.
+    assert not page.locator('.pin.uncertain').count()
     page.click('#backup')
     page.fill('#passphrase','long test passphrase')
     with page.expect_download() as download:
