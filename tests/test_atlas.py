@@ -7,7 +7,7 @@ class Atlas(unittest.TestCase):
             sites = catalogue(db)
             self.assertGreaterEqual(len(sites), 24)
             self.assertEqual(len({s['name'] for s in sites}),len(sites))
-            self.assertTrue(any(s['debated'] for s in sites))
+            self.assertFalse(any('debated' in s for s in sites))
             for s in sites:
                 if s['age'] is None:
                     self.assertEqual(s['scope'],'lead')
@@ -37,7 +37,8 @@ class Atlas(unittest.TestCase):
             sites = {s['name']:s for s in catalogue(db)}
         self.assertEqual(sites['Giza']['age'],4550)
         claims = sites['Giza']['phases']
-        early = [c for c in claims if c['status']=='hypothesis']
+        self.assertFalse(any(c['status']=='hypothesis' for c in claims))
+        early = [c for c in claims if 'Schoch' in c['subject']]
         self.assertEqual(len(early),1)
         self.assertIn('Sphinx',early[0]['subject'])
         self.assertTrue(early[0]['counter'])
