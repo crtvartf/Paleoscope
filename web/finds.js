@@ -1,6 +1,6 @@
 import {citation} from './notebook.js'
 import {openLibrary} from './library.js'
-import {glyph,names,tags} from './glyphs.js'
+import {glyph,glyphOption,names,tags} from './glyphs.js'
 
 const dialog=document.querySelector('#finds')
 const form=dialog.querySelector('form')
@@ -11,7 +11,7 @@ const mine=dialog.querySelector('#myFinds')
 const storage='paleoscope.finds.v1'
 const saved=JSON.parse(localStorage.getItem(storage)||'{}')
 for(const key of Object.keys(names).sort((a,b)=>names[a].localeCompare(names[b])))
-  type.add(new Option(names[key],key))
+  type.add(glyphOption(key))
 dialog.querySelector('.close').onclick=()=>dialog.close()
 
 const id=s=>s.site?s.site+'/'+s.name:s.name

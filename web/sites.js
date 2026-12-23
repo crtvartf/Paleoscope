@@ -1,5 +1,5 @@
 import {citation} from './notebook.js'
-import {names} from './glyphs.js'
+import {glyphOption,names} from './glyphs.js'
 import {countryAt} from './region.js?v=2'
 
 const storage='paleoscope.sites.v1'
@@ -58,7 +58,7 @@ export function setupSites(sites,fold,changed){
     }
   }catch{console.warn('Could not read personal sites.')}
   for(const key of Object.keys(names).sort((a,b)=>names[a].localeCompare(names[b])))
-    fields.siteFeature.add(new Option(names[key],key))
+    fields.siteFeature.add(glyphOption(key))
   document.querySelector('header').addEventListener('click',e=>{
     if(!e.target.closest('#addSite'))cancelPlacement()
   },true)

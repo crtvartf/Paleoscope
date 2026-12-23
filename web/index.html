@@ -146,7 +146,7 @@
 <label>Country or area<input id="siteCountry" name="country" required maxlength="90"></label>
 <label>Age (BP)<input type="number" name="age" id="siteAge" min="1" max="10000000" placeholder="Unknown"></label>
 </div>
-<label>Feature<select id="siteFeature" name="feature"><option value="">Unclassified</option></select></label>
+<label>Feature<select id="siteFeature" class="glyphSelect" name="feature"><button><selectedcontent></selectedcontent></button><option value="">Unclassified</option></select></label>
 <label>Observation<textarea required name="summary" id="siteSummary" maxlength="1200" rows="2" placeholder="What can you identify here?"></textarea></label>
 <label>Source<input required type="url" name="source" id="siteUrl" maxlength="1600" placeholder="https://…"></label>
 <output role="alert"></output>
@@ -166,7 +166,7 @@
 <small>Feature evidence</small><h2 id="findTitle"></h2>
 <p id="recorded"></p>
 <form id="findForm">
-<label>Feature<select id="findType" required></select></label>
+<label>Feature<select id="findType" class="glyphSelect" required><button><selectedcontent></selectedcontent></button></select></label>
 <details id="chooseClaim"><summary>Link an existing claim</summary>
 <input type="search" id="claimLookup" placeholder="Search site claims and sources…" aria-label="Search site claims">
 <div id="claimMatches"></div></details>
@@ -238,7 +238,7 @@
 <div class="vtTools"><h3 id="shotTime"></h3><button type="button" id="cancelShot" aria-label="Cancel edit">×</button></div>
 <label>Site<select id="shotSite"></select></label>
 <label id="placeLabel">Monument<select id="shotPlace"></select></label>
-<label>Feature<select id="shotGlyph"></select></label>
+<label>Feature<select id="shotGlyph" class="glyphSelect"><button><selectedcontent></selectedcontent></button></select></label>
 <label>What’s visible<textarea id="shotVisible" maxlength="1200" rows="2" placeholder="Only what you can see"></textarea></label>
 <details id="quoteDetails"><summary>Transcript excerpt</summary><p id="shotQuote"></p>
 <button type="button" id="draftShot">Draft narration with AI</button><span id="draftStatus"></span></details>
@@ -385,7 +385,7 @@
 <dialog id="claimEdit">
 <form id="claimForm"><div class="top"><h2 id="claimHeading"></h2><button type="button" class="close" aria-label="Close editor"><i data-icon="x"></i></button></div>
 <label>Name<input id="claimName" placeholder="Optional short title" maxlength="120"></label>
-<label>Glyph<select id="claimSymbol"></select></label>
+<label>Glyph<select id="claimSymbol" class="glyphSelect"><button><selectedcontent></selectedcontent></button></select></label>
 <label>Text<textarea id="claimText" autofocus rows="5" required maxlength="2000"></textarea></label>
 <label id="urlLabel">Source · optional<input id="claimURL" type="url" maxlength="1600" placeholder="https://…"></label>
 <p id="editHint"></p>

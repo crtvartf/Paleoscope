@@ -111,7 +111,7 @@ Coordinates and ages are for exploration. Some entries describe broad regions, a
 
 `features.psv`, `places.psv`, `parts.psv` and research claims use these keys, defined in `web/glyphs.js`:
 
-`arcsaw ashlar bead boss carbon cave ceramic channel chisel circle column core cyclopean dolmen facade fieldstone hole house jewel layered layers masonry megablock menhir midden mudbrick outcrop painting petro pigment point pound pyramid quarry relief remains reuse sawcut shaft shipwreck sky statue steppyr submerged tell tool tower tpillar track trapdoor tumulus under waterworks`
+`arcsaw ashlar bead boss carbon cave ceramic channel chisel circle column core cyclopean dolmen facade fieldstone hole house jewel layered layers masonry megablock menhir metal midden mudbrick outcrop painting petro pigment point pound pyramid quarry relief remains reuse sawcut shaft shipwreck sky statue steppyr stonetype submerged tell tool tower tpillar track trapdoor tumulus under waterworks`
 
 Use a glyph only when the cited observation shows that feature. The keys describe recorded forms and finds, not an original purpose.
 
