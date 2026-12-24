@@ -1,7 +1,7 @@
 """The open research dataset: JSON files per site, plus a private local layer."""
 import hashlib, json, logging, re, sqlite3, sys, tempfile, unicodedata
 from pathlib import Path
-from . import atlas, eras
+from . import atlas, description_rules, eras
 
 log = logging.getLogger('paleoscope.dataset')
 
@@ -398,10 +398,9 @@ def _site_row(name, doc):
     wiki = rec.get('wikipedia')
     source = 'https://en.wikipedia.org/wiki/' + str(wiki).replace(' ', '_') if wiki else \
         (doc['claims'][0]['source']['url'] if doc['claims'] else '')
-    notes = [c['note'] for c in doc['claims'] if c['kind'] == 'observation']
     return dict(name=name, country=rec.get('country', ''), lat=lat, lon=lon, source=source,
                 age=None, scope='lead', form='', finds='Research lead', note='',
-                summary=rec.get('summary') or ' '.join(notes[:2]), evidence=[], phases=[],
+                summary=rec.get('summary') or description_rules.fallback(doc['claims']), evidence=[], phases=[],
                 researchOnly=True, areaOnly=rec.get('area') is True)
 
 
@@ -642,6 +641,9 @@ def _checked(doc, where):
         raise ValueError(f"{where}: claims must be a list")
     record, images = doc.get('record'), doc.get('images', [])
     problem = validate_record(record) if record is not None else None
+    if problem is None and isinstance(record, dict) and record.get('summary'):
+        errors = description_rules.check(record['summary'])['errors']
+        problem = errors and 'record summary: ' + '; '.join(errors)
     if problem:
         raise ValueError(f'{where}: {problem}')
     if not isinstance(images, list):

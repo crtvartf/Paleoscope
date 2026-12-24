@@ -188,7 +188,7 @@
       },
       "scope": "global",
       "source": "https://www.nature.com/articles/nature10902",
-      "summary": "Corals from Tahiti record rapid sea-level rise during deglaciation. The global curve smooths over this short pulse.",
+      "summary": "Fossil reef corals cored off Tahiti and Barbados, which grow only close to the sea surface, step upward by tens of metres in a few centuries around 14,600 years ago, recording a sudden rise in sea level. The global sea-level curve used on this map smooths over that short step. Its exact timing, and which ice sheets supplied the water, are disputed.",
       "title": "Meltwater pulse 1A"
     },
     {
@@ -399,7 +399,7 @@
       },
       "scope": "global",
       "source": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=noaa-lake-9717",
-      "summary": "A sharp return to colder conditions affected much of the Northern Hemisphere. This marks the approximate onset of cooling.",
+      "summary": "Ice cores from Greenland, lake sediments and pollen across the Northern Hemisphere record a sharp return to near-glacial cold about 12,900 years ago, lasting about 1,200 years. This marks the approximate start of that cold layer. Its cause is disputed: a flood of meltwater into the North Atlantic is the leading explanation, and a comet airburst is a contested alternative.",
       "title": "Younger Dryas onset"
     },
     {
@@ -540,7 +540,7 @@
       },
       "scope": "global",
       "source": "https://en.wikipedia.org/wiki/Meltwater_pulse_1B",
-      "summary": "A second burst of sea-level rise at the end of the Younger Dryas. Barbados corals record about 14 metres of rise between roughly 11,450 and 11,100 years ago. Tahiti and the Great Barrier Reef show a smaller or gradual rise, so its size is disputed.",
+      "summary": "Reef-crest corals off Barbados record about 14 m of sea-level rise between roughly 11,450 and 11,100 years ago, at the end of the Younger Dryas cold. Corals from Tahiti and the Great Barrier Reef show a smaller or gradual rise, so its size is disputed.",
       "title": "Meltwater pulse 1B"
     },
     {
@@ -757,7 +757,7 @@
       },
       "scope": "regional",
       "source": "https://www.cambridge.org/core/journals/antiquity/article/great-wave-the-storegga-tsunami-and-the-end-of-doggerland/CB2E132445086D868BF508041CC1B827",
-      "summary": "A submarine landslide off Norway sent a tsunami across the North Atlantic. Low ground flooded, but some Doggerland islands may have survived until around 5500 BCE. The global shoreline estimate cannot resolve their extent.",
+      "summary": "A layer of marine sand laid inside coastal peat and lake beds around the North Sea, from Shetland and Scotland to Norway and the drowned Dogger Bank, marks a tsunami about 8,200 years ago. It came from one of the largest known underwater landslides, 2,400 to 3,200 cubic kilometres of sediment that slid off the Norwegian margin. Low ground flooded, but some Doggerland islands may have survived until around 5500 BCE; the global shoreline estimate cannot resolve their extent.",
       "title": "Storegga tsunami"
     },
     {
@@ -977,7 +977,7 @@
       },
       "scope": "regional",
       "source": "https://www.usgs.gov/volcanoes/crater-lake/science/eruption-history-mount-mazama-and-crater-lake-caldera",
-      "summary": "A major eruption in present-day Oregon left the caldera that now holds Crater Lake. Ash spread across much of western North America.",
+      "summary": "A collapse caldera 8 by 10 km across and more than 1 km deep, now partly filled by Crater Lake in Oregon, formed when Mount Mazama erupted about 7,700 years ago. Its ash forms a distinct layer in soils, lakes and glacier moraines across much of western North America, and was carried 600 to 700 km along the Pacific seafloor.",
       "title": "Mount Mazama eruption"
     },
     {
@@ -1244,7 +1244,7 @@
       },
       "scope": "regional",
       "source": "https://en.wikipedia.org/wiki/Burckle_Crater",
-      "summary": "A proposed comet or asteroid impact in the southern Indian Ocean around 2800 BC. The Holocene Impact Working Group links a 29 km seafloor crater to giant wedge-shaped sand ridges in Madagascar, which it reads as megatsunami deposits. The crater has never been sampled and the impact is not confirmed. Critics argue the ridges are wind-blown dunes.",
+      "summary": "A depression about 29 km across lies 3.8 km deep on the floor of the southern Indian Ocean. Giant wedge-shaped sand ridges in southern Madagascar, reaching 205 m above sea level and 45 km inland, point toward it and hold coarse grains and marine microfossils. A research group reads the depression as an impact crater about 2800 BC and the ridges as megatsunami deposits; the crater has never been sampled, and critics argue the ridges are wind-blown dunes.",
       "title": "Burckle impact"
     }
   ]
