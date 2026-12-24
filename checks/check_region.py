@@ -83,10 +83,22 @@ def check(page):
     for _ in range(10):
         page.mouse.wheel(0,150)
     page.wait_for_selector('#region',state='hidden',timeout=3000)
+    # Zooming out with the cursor near a corner must not carry the view to another continent.
+    page.evaluate("async name=>(await import('./region.js?v=2')).select(name)",'Egypt')
+    page.wait_for_selector('#region:not([hidden])')
+    page.mouse.move(1240,90)
+    for _ in range(40):
+        page.mouse.wheel(0,120)
+        page.wait_for_timeout(20)
+        if page.is_hidden('#region'):
+            break
+    page.wait_for_selector('#region',state='hidden',timeout=3000)
+    lat,lon,_=page.evaluate("async()=>(await import('./globe.js?v=2')).camera()")
+    assert abs(lat-26.8)<25 and abs(lon-30.8)<25,(lat,lon)
     page.evaluate("async name=>(await import('./region.js?v=2')).select(name)",'Egypt')
     page.mouse.click(640,420,button='right')
     assert page.inner_text('#regionName')=='World'
-    assert page.inner_text('#counts')=='283 sites'
+    assert page.inner_text('#counts')=='430 sites'
     assert not page.is_visible('#region')
     page.set_viewport_size(dict(width=390,height=820))
     page.reload()
