@@ -291,6 +291,33 @@ class ExploreSite(unittest.TestCase):
         self.assertIn('Pottery and glass beads', doc['record']['summary'])
         self.assertIsNone(dataset.validate_record(doc['record']))
 
+    def test_paid_run_describes_a_new_site_with_the_writer(self):
+        fetch = wiki_fetch(QARAMEL_PAGES, QARAMEL_ENTITIES, search={'tell qaramel': ['Tell Qaramel']})
+        text = 'A low mound holds round stone towers and a sealed hearth below a wall.'
+        with patch.object(explore.describe, 'draft', return_value=dict(text=text, problems=[], input={})) as draft:
+            explore.explore_site('Tell Qaramel', send=True, fetch=fetch)
+        self.assertEqual(dataset.read(self.local / 'tell-qaramel.json')['record']['summary'], text)
+        self.assertTrue(draft.call_args.kwargs['send'])
+        self.assertTrue(draft.call_args.kwargs['claims'])
+
+    def test_failed_draft_keeps_one_clean_observation_sentence(self):
+        fetch = wiki_fetch(QARAMEL_PAGES, QARAMEL_ENTITIES, search={'tell qaramel': ['Tell Qaramel']})
+        with patch.object(explore.describe, 'draft', return_value=dict(text=None, problems=['x'], input={})):
+            explore.explore_site('Tell Qaramel', send=True, fetch=fetch)
+        doc = dataset.read(self.local / 'tell-qaramel.json')
+        notes = [c['note'] for c in doc['claims'] if c['kind'] == 'observation']
+        self.assertIn(doc['record']['summary'], notes)
+        self.assertEqual(explore.describe.check(doc['record']['summary'])['errors'], [])
+
+    def test_replaying_a_report_never_calls_the_writer(self):
+        fetch = wiki_fetch(QARAMEL_PAGES, QARAMEL_ENTITIES, search={'tell qaramel': ['Tell Qaramel']})
+        explore.explore_site('Tell Qaramel', send=True, fetch=fetch)
+        with patch.object(explore.describe, 'draft', side_effect=AssertionError('model call')):
+            kept = sorted(self.reports.glob('*.report.json'))[-1]
+            (self.local / 'tell-qaramel.json').unlink()
+            explore.replay_report(kept, fetch=fetch)
+        self.assertTrue(dataset.read(self.local / 'tell-qaramel.json')['record']['summary'])
+
     def test_packet_for_another_article_is_prepared_again(self):
         (self.home / 'Baalbek.json').write_text(json.dumps([dict(
             url=flagship.wiki('Baalbek_District'), title='Baalbek District', body=BODY, kind='article')]))
@@ -825,6 +852,14 @@ class ExploreEvent(unittest.TestCase):
             explore.explore_event('Younger Dryas', send=True)
         dated = [e for e in self.local_events() if e['id'] == 'younger-dryas'][0]
         self.assertEqual((dated['bp'], [c['topic'] for c in dated['claims']]), (13000, ['date']))
+
+    def test_new_event_is_described_by_the_writer_in_event_mode(self):
+        text = 'A volcano blew out and collapsed into a caldera now filled by a lake.'
+        with patch.object(explore.describe, 'draft', return_value=dict(text=text, problems=[], input={})) as draft:
+            explore.explore_event('Laacher See', send=True)
+        new = [e for e in self.local_events() if e['id'] == 'laacher-see'][0]
+        self.assertEqual(new['summary'], text)
+        self.assertEqual(draft.call_args.kwargs['kind'], 'event')
 
     def test_event_queries_cover_all_sides(self):
         out = explore.explore_event('Younger Dryas', topic='impact')

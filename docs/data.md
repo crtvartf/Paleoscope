@@ -68,7 +68,7 @@ Your own research goes to `local/research/<slug>.json` in the same format. Local
 
 - **`bp`** is a whole number of years before present from 0 to 24,000. Events outside that range are refused. Event years count back from 1950, the radiocarbon convention (cal BP), because event dates come from calibrated radiocarbon and infobox dates. Site claims and the catalogue count back from 2000 CE (`REFERENCE_YEAR` in `paleoscope/eras.py`), so the same calendar year is 50 years more in a claim than in an event. The bridge is in `paleoscope/explore.py`: `new_event_bp` subtracts `REFERENCE_YEAR - 1950` from the researcher's phase years when it dates a new event, and `date_bp` reads infobox dates in the 1950 convention.
 - **`scope`** is `regional` or `global`.
-- **Events have no hypothesis or status field.** An event is normally an observed catastrophe whose occurrence is not in dispute, and the arguments about it are claims. When the occurrence itself is argued, as with the proposed Burckle impact, the summary says so plainly and the evidence for and against is still claims.
+- **Events have no hypothesis or status field.** An event is normally an observed catastrophe whose occurrence is not in dispute, and the arguments about it are claims. When the occurrence itself is argued, the summary says so plainly and the evidence for and against is still claims.
 - **Claims** follow the site claim rules and add a `topic` and a `stance`. The topic is `cause`, `effect`, `date` or `extent`. The stance is `supports`, `disputes` or `alternative`, relative to the claim's own proposition. For example, on the Younger Dryas a paper arguing for an impact cause `supports` a `cause` claim, a critique `disputes` it, and a meltwater cause is an `alternative`.
 - **`map`** is optional. `view` is `[latitude, longitude, zoom]` and `origin` is `[latitude, longitude]`. `zone` is an outline of at least three `[latitude, longitude]` points and needs a `caption` and a `credit`. `evidence_view` frames the evidence points. An event without `map` geometry still opens with its summary and claims.
 - **`evidence`** lists `[latitude, longitude, label, https URL]` research locations.
@@ -95,7 +95,7 @@ All `.psv` files are UTF-8, pipe-delimited, one record per line with a header ro
 
 - **`name`, `country`, `lat`, `lon`.** One distinct site per row, at a public representative location in decimal WGS84 degrees.
 - **`age`** is an approximate age in years for one phase or claim. Leave it empty for an undated lead.
-- **`finds`, `summary`, `note`.** Comma-separated physical finds, an original description and an editorial observation or caveat.
+- **`finds`, `summary`, `note`.** Comma-separated physical finds, an original description and an editorial observation or caveat. The `summary` is the first text a visitor reads; it follows [Writing a description](#writing-a-description).
 - **`source`** is a direct `https` URL, or a number that refers to the [UNESCO World Heritage List](https://whc.unesco.org/en/list/).
 - **`scope`** is `prehistoric`, `historic` or `lead`. **`form`** is a megalithic form filter such as `Stone circle`, or empty.
 - **`rank`** is an optional positive integer. Lower ranks claim globe label space first.
@@ -106,6 +106,22 @@ All `.psv` files are UTF-8, pipe-delimited, one record per line with a header ro
 Site traits such as label priority, aliases and confusable neighbours live in these columns, never in code. Nothing in `paleoscope/` or `web/` may branch on a named site.
 
 Coordinates and ages are for exploration. Some entries describe broad regions, and the linked overviews do not independently substantiate every field. The 134 sites added in the six-country expansion and 33 existing sites have Wikidata items in `gazetteer.psv`. Their dates and physical descriptions have separate editorial citations, often secondary overviews. Positions for the twenty Türkiye additions are approximate reference points, mostly following p3k14c. Coordinate compilations disagree for Üçağızlı and Beycesultan. Consult excavation reports and survey plans before relying on a date or position.
+
+### Writing a description
+
+A site or catastrophe description (`summary` in `sites.psv`, a research file's `record.summary`, an event's `summary`) says what a visitor would find and could measure there, at any point of the site's timeline. Purpose, builders and dates live in claims and the dating panel, where they are cited and can be disputed.
+
+- **Lead with the most striking physical feature**, then form, material, size, count, layout and surface. Up to five sentences and 600 characters.
+- **Catastrophe traces are features.** A burnt layer, flood or tsunami deposit, ash, collapse or ground now under water belongs in the description. Name the trace; the event behind it stays in the claims.
+- **A word for a use must pass the fittings test.** What is physically there shows the use, or the building was built for it: burials found make a tomb or cemetery (and a large necropolis is stated plainly), mangers make a stable, a measurable solar alignment makes an observatory, a building built as a palace or temple stays one. A use read from shape alone, a later reuse or a disputed use stays out: write "a stone box", not "a sarcophagus".
+- **Finds belong to the monument they came from.**
+- **No culture, period or builder labels**, research process, sources, museums or praise. Proper names stay.
+- **Present state only when it limits access or changes what is there**, such as a military zone, a reservoir or a collapse.
+- **Every number comes from the site's own claims, monuments or features.**
+
+A **catastrophe** description works differently: it says what changed on Earth, not what records show it. Give the kind of change (sea-level rise, cooling, tsunami, eruption, impact), its size and speed in the claims' own numbers, where it reached and what it did to land and coasts. Leave out corals, ice cores, boreholes, sand layers and the places they were taken from, because the card's Evidence and Claims tabs show them. Leave out the date too, because the card prints it in front of the text. A disputed size, cause or existence gets one short clause.
+
+`data/descriptions.json` holds the writer instructions (`rules` for sites, `event_rules` for catastrophes) and word lists. `python3 -m paleoscope.describe check` reports every description: errors (research-process wording, length, empty) block `dataset merge`, and warnings (use words without evidence, labels, praise, numbers not in the site data) are for review. A research run drafts a new site's description from its claims with one model call; `python3 -m paleoscope.describe draft "Site name" --send` (or `draft EVENT_ID --event --send`) redrafts one by hand, and `python3 -m paleoscope.describe apply FILE` writes a reviewed batch of `{"site" or "event", "text"}` entries, adding the `retired.json` entries and hashes.
 
 ### Feature glyphs
 
@@ -120,6 +136,7 @@ Use a glyph only when the cited observation shows that feature. The keys describ
 - **`topics.json`** holds research vocabulary, so the researcher's code names no site, region or period.
   - `sites` maps a site name to curated campaign topics. Each topic has `topic`, `query`, an optional `followup` query and a `match` regular expression. Sites without curated topics use their monuments and generic themes.
   - `research` maps a country (as written in `sites.psv`) or a site name to terms for `explore`. A site's entry overlays its country's, key by key. `periods` names periods and cultures that mark chronology, such as `Byzantine`. `terms` are topic or local-language words that make a found paper relevant, such as `tuff`. `stop` lists words never searched alone, such as a region name. `queries` replaces the generic web search for a research gap (`local_archives`, `chronology_reuse`, `geology_formation` and so on) with the site's own wording, with `{site}` for the name. `fallback_queries` run when the other web searches find nothing, for example in the local language. `thematic_places` lists place values, such as a region or an institution, that never become a monument on the map.
+- **`descriptions.json`** holds the description writer's instructions and the word lists its checker uses (see [Writing a description](#writing-a-description)).
 - **`areas.json`** defines the map areas in **Countries & areas → Areas**. Each area has `key`, `name`, `lat`, `lon`, `zoom`, a search `radius` in km and an optional `layer`. `"layer": "survey"` marks an area with its own survey overlay, such as Doggerland.
 - **`retired.json`** lists site values and phase rows that later seed files replaced. On every start the server swaps a site field that still holds the retired text for the new text. It drops a phase row that still matches every listed field. Local edits stay.
 - **`blocked-domains.txt`** lists hosts and URL fragments that the researcher drops from web search leads. Each line is one case-insensitive regular expression. Blank lines and lines starting with `#` are ignored.

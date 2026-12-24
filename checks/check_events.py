@@ -12,9 +12,9 @@ with sync_playwright() as pw:
     p.set_default_timeout(5000)
     buttons=p.locator('#eventMarks button')
     assert not p.locator('#events,#chrono,#chooseEvents,#impactView').count()
-    assert buttons.count()==6
+    assert buttons.count()==5
     paths=buttons.locator('svg path').evaluate_all("list=>list.map(x=>x.getAttribute('d'))")
-    assert len(set(paths))==5   # both meltwater pulses share the melt glyph
+    assert len(set(paths))==4   # both meltwater pulses share the melt glyph
     for width in [1920,1280,961,740,390,320]:
         p.set_viewport_size(dict(width=width,height=820))
         wait_until(p,"""() => {
@@ -25,14 +25,14 @@ with sync_playwright() as pw:
         }""",timeout=2500)
         if width>=1280:
             strip=p.locator('#eventMarks').bounding_box()
-            icons=[buttons.nth(i).locator('svg').bounding_box() for i in range(6)]
+            icons=[buttons.nth(i).locator('svg').bounding_box() for i in range(5)]
             assert max(b['y']+b['height']/2 for b in icons)-min(b['y']+b['height']/2 for b in icons)<1
             assert 0<icons[4]['x']-icons[3]['x']-icons[3]['width']<6
-            for i,age in enumerate([14600,12900,11300,8150,7700,4750]):
+            for i,age in enumerate([14600,12900,11300,8150,7700]):
                 icon=buttons.nth(i).locator('svg').bounding_box()
                 assert abs(icon['x']+icon['width']/2-strip['x']-strip['width']*(1-age/24000))<(6 if age in (8150,7700) else 1)
         if width in (1280,390):
-            for i,age in enumerate(['14600','12900','11300','8150','7700','4750']):
+            for i,age in enumerate(['14600','12900','11300','8150','7700']):
                 b=buttons.nth(i)
                 b.hover()
                 assert b.locator('span').is_visible()
@@ -102,7 +102,7 @@ with sync_playwright() as pw:
         assert choices.nth(i).locator('button').count()==3
         choices.nth(i).locator('button').nth(i%2+1).click()
     alternatives=choices.locator('[aria-pressed=true] .largeIcon path').evaluate_all("list=>list.slice(0,4).map(x=>x.getAttribute('d'))")
-    assert len(set(paths+alternatives))==9
+    assert len(set(paths+alternatives))==8
     # Events sharing a glyph share one row: both meltwater pulses, so six rows for six glyph types.
     assert 'Meltwater pulse 1B' in choices.first.locator('legend').inner_text()
     p.locator('#eventOptions fieldset[data-type=shipwreck] button').nth(1).click()
@@ -111,7 +111,7 @@ with sync_playwright() as pw:
     p.goto(URL)
     p.reload()
     p.wait_for_selector('.pin:visible')
-    assert buttons.locator('svg path').evaluate_all("list=>list.map(x=>x.getAttribute('d'))")==[alternatives[0],alternatives[1],alternatives[0],alternatives[2],alternatives[3],paths[5]]
+    assert buttons.locator('svg path').evaluate_all("list=>list.map(x=>x.getAttribute('d'))")==[alternatives[0],alternatives[1],alternatives[0],alternatives[2],alternatives[3]]
     p.evaluate("location.hash='event-glyphs'")
     p.wait_for_selector('#eventPicker[open]')
     choices.first.locator('button').first.click()
@@ -144,7 +144,7 @@ with sync_playwright() as pw:
         data['events'].append(dict(id='bare',bp=4000,title='Bare',scope='global',glyph='melt',
             summary='Nothing else.',source='https://example.org/bare',claims=[]))
     served(add_claims)
-    assert buttons.count()==8
+    assert buttons.count()==7
     buttons.nth(4).click()
     assert p.is_visible('#claimsView') and p.is_visible('#affectedView') and p.is_visible('#evidenceView')
     p.click('#claimsView')
@@ -170,7 +170,7 @@ with sync_playwright() as pw:
     p.click('#claimsView')
     assert 'Argued cause' in p.inner_text('#eventData') and p.locator('#eventData h3').evaluate_all('l=>l.map(x=>x.textContent)')==['Supports']
     # An event with neither map nor claims shows just its summary.
-    buttons.nth(7).click()
+    buttons.nth(6).click()
     assert not p.is_visible('#eventViews') and 'Nothing else' in p.inner_text('#eventSummary')
     # Every catalogue event now carries researched claims, so each offers its Claims view beside the evidence.
     buttons.nth(0).click()
@@ -180,10 +180,10 @@ with sync_playwright() as pw:
         data['events']+=[dict(id=f'test-{year}',bp=year,title=f'Test {year}',scope='global',glyph='cold',
             summary='Test',source='https://example.org',claims=[]) for year in range(16000,15000,-25)]
     served(crowd)
-    assert buttons.count()==46
+    assert buttons.count()==45
     assert buttons.last.locator('svg').bounding_box()['width']<=5
     buttons.last.click()
     assert buttons.last.locator('svg').bounding_box()['width']>=14
-    assert p.input_value('#sea')=='4750'
+    assert p.input_value('#sea')=='7700'
     assert not errors,errors
-    print('Right-side card, six widths, Claims view, map-less events, 46-event overflow, keyboard, glyph picker and scrub passed')
+    print('Right-side card, six widths, Claims view, map-less events, 45-event overflow, keyboard, glyph picker and scrub passed')
