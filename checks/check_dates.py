@@ -63,7 +63,7 @@ def check(page):
     page.keyboard.press('Escape')
     page.click('#brand')
     page.fill('#query','Tas Tepeler')
-    assert page.locator('.row').count()==9
+    assert page.locator('.row').count()==8
     page.fill('#query','Turkey')
     assert not page.is_checked('#limitAge')
     assert page.locator('.row').count()==85
@@ -85,7 +85,7 @@ def check(page):
     page.click('#featurePicker')
     page.click('[data-glyph=pyramid]')
     page.click('#doneFeatures')
-    assert page.inner_text('#counts')=='28 sites'
+    assert page.inner_text('#counts')=='60 sites'
     page.fill('#query','Giza')
     assert 'Giza' in page.inner_text('#results')
     assert 'Burial' not in page.inner_text('#results')

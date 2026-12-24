@@ -1,0 +1,322 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "copan-242e902a",
+      "kind": "interpretation",
+      "note": "Wikipedia attributes the end of elaborate stucco after Rosalila to deforestation of the valley.",
+      "old": -1,
+      "part": "environment",
+      "place": "Copán",
+      "quote": "Due to the deforestation of the Copán valley, the Rosalila building was the last structure at the site to use such elaborate stucco decoration",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Copán",
+        "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "copan-275a01df",
+      "kind": "observation",
+      "note": "The earliest Acropolis levels hold a small talud-tablero platform and a vaulted tomb.",
+      "old": -1,
+      "part": "Acropolis",
+      "place": "Copán",
+      "quote": "Beginning at the time of the historically identified dynastic founder, the earliest levels include the first royal compound, centered on a small talud-tablero platform, a vaulted tomb that may be that of the founder",
+      "source": {
+        "class": "curated",
+        "credit": "Sharer, Traxler, Sedat, Bell · 1999",
+        "title": "Early Classic Architecture beneath the Copan Acropolis: A research update",
+        "url": "https://doi.org/10.1017/s0956536199101056"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "statue"
+      ],
+      "id": "copan-335e5b39",
+      "kind": "observation",
+      "note": "The Hieroglyphic Stairway is 10 meters wide with 62 steps; a large sculpted figure sits in the centre of every 12th step.",
+      "old": -1,
+      "part": "Hieroglyphic Stairway",
+      "place": "Copán",
+      "quote": "It is 10 meters (33 ft) wide and has a total of 62 steps. Stela M and its associated altar are at its base and a large sculpted figure is located in the centre of every 12th step.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Copán",
+        "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "copan-3967990d",
+      "kind": "observation",
+      "note": "The stairway carries about 2200 glyphs, scrambled when the temple facade collapsed.",
+      "old": -1,
+      "part": "Hieroglyphic Stairway",
+      "place": "Copán",
+      "quote": "The stairway takes its name from the 2200 glyphs that together form the longest known Maya hieroglyphic text. The text is still being reconstructed, having been scrambled by the collapse of the glyphic blocks when the façade of the temple collapsed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Copán",
+        "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "copan-7a1ca497",
+      "kind": "observation",
+      "note": "River erosion cut through the eastern edge of the Acropolis, exposing all major construction levels.",
+      "old": -1,
+      "part": "Acropolis",
+      "place": "Copán",
+      "quote": "The dramatic erosion cut through the eastern Acropolis edge allows ready access to all major construction levels and presents a rare opportunity for extensive exposure of superimposed architectural plans.",
+      "source": {
+        "class": "curated",
+        "credit": "Sharer, Miller, Traxler · 1992",
+        "title": "Evolution of Classic Period Architecture in the Eastern Acropolis, Copan: A progress report",
+        "url": "https://doi.org/10.1017/s0956536100002364"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "copan-7ae6da33",
+      "kind": "observation",
+      "note": "The Acropolis is a mass of superimposed pyramids, terraces and temples rising some 30 meters; the Great Plaza is a levelled, originally paved area of three hectares.",
+      "old": -1,
+      "part": "Acropolis",
+      "place": "Copán",
+      "quote": "The construction of the Great Plaza and the Acropolis reflects a prodigious amount of effort because of the size of its levelled and originally paved expanse of three hectares and the latter because of the enormous volume of its elevated mass, which rises some 30 meters from the ground.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Maya Site of Copan",
+        "url": "https://whc.unesco.org/en/list/129/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "copan-900c6189",
+      "kind": "phase",
+      "note": "A date of AD 571 is deciphered on the inscribed stone step of Rosalila.",
+      "old": 1429,
+      "part": "Temple 16",
+      "place": "Copán",
+      "quote": "The stone step is less well preserved than the rest of the building, but a date in AD 571 has been deciphered.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Copán",
+        "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n"
+      },
+      "young": 1429
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "relief"
+      ],
+      "id": "copan-99a91980",
+      "kind": "observation",
+      "note": "The Rosalila phase of Temple 16 was built over five earlier versions and survives intact with painted stucco decoration up to its roof comb.",
+      "old": -1,
+      "part": "Temple 16",
+      "place": "Copán",
+      "quote": "Rosalila is notable for its excellent state of preservation, including the entire building from the base platform up to the roof comb, including its highly elaborate painted stucco decoration.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Copán",
+        "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "copan-a0c5f813",
+      "kind": "observation",
+      "note": "UNESCO gives the stairway as 100 m wide with more than 1,800 individual glyphs on its risers.",
+      "old": -1,
+      "part": "Hieroglyphic Stairway",
+      "place": "Copán",
+      "quote": "On the risers of this 100 m wide stairway are more than 1,800 individual glyphs which constitute the longest known Mayan inscription.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Maya Site of Copan",
+        "url": "https://whc.unesco.org/en/list/129/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers",
+        "channel"
+      ],
+      "id": "copan-a44dd8a4",
+      "kind": "observation",
+      "note": "A large cut runs through the Acropolis, showing earlier plaza floors and covered water outlets in its walls.",
+      "old": -1,
+      "part": "Acropolis",
+      "place": "Copán",
+      "quote": "The world's largest archaeological cut runs through the Acropolis. In the walls of the cut, it is possible to distinguish floor levels of previous plazas and covered water outlets.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Maya Site of Copan",
+        "url": "https://whc.unesco.org/en/list/129/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "copan-a8af9de1",
+      "kind": "observation",
+      "note": "Altar Q has the first 16 kings of the dynasty carved around its sides and was dedicated in AD 776.",
+      "old": -1,
+      "part": "Altar Q",
+      "place": "Copán",
+      "quote": "It was dedicated by king Yax Pasaj Chan Yopaat in AD 776 and has each of the first 16 kings of the Copán dynasty carved around its side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Copán",
+        "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "copan-a90e0bc6",
+      "kind": "interpretation",
+      "note": "McNeil and colleagues find from a pollen core that forest cover increased from AD 400 to 900, disputing deforestation as the cause of Copán's collapse.",
+      "old": -1,
+      "part": "environment",
+      "place": "Copán",
+      "quote": "By contrast, in the work presented here, the authors' analysis of a longer sediment core demonstrates that forest cover increased from A.D. 400 to A.D. 900",
+      "source": {
+        "class": "curated",
+        "credit": "McNeil, Burney, Burney · 2010",
+        "title": "Evidence disputing deforestation as the cause for the collapse of the ancient Maya polity of Copan, Honduras",
+        "url": "https://doi.org/10.1073/pnas.0904760107"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "copan-ad4c655d",
+      "kind": "phase",
+      "note": "The buildings beneath the Acropolis span about AD 420 to 650.",
+      "old": 1580,
+      "part": "Acropolis",
+      "place": "Copán",
+      "quote": "Excavations beneath the Copan Acropolis provide the most complete record known for the origins and development of an Early Classic Maya royal complex (ca. a.d. 420–650).",
+      "source": {
+        "class": "curated",
+        "credit": "Sharer, Traxler, Sedat, Bell · 1999",
+        "title": "Early Classic Architecture beneath the Copan Acropolis: A research update",
+        "url": "https://doi.org/10.1017/s0956536199101056"
+      },
+      "young": 1350
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "copan-e9833c90",
+      "kind": "observation",
+      "note": "Temples 10L-20 and 10L-21 were lost to the Copán River in the early 20th century.",
+      "old": -1,
+      "part": "Acropolis",
+      "place": "Copán",
+      "quote": "Temples 10L-20 and 10L-21 were probably both built by Uaxaclajuun Ub'aah K'awiil. They were lost to the Copán River in the early 20th century.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Copán",
+        "url": "https://en.wikipedia.org/wiki/Cop%C3%A1n"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Adalberto Hernandez Vega from Copan Ruinas, Honduras",
+      "credit": "Adalberto Hernandez Vega from Copan Ruinas, Honduras · CC BY 2.0",
+      "kind": "Images",
+      "label": "Copán · World Heritage Site of Copan. Altar Q",
+      "license": "CC BY 2.0",
+      "place": "Copán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Altar_Q_at_Cop%C3%A1n%2C_Honduras.jpg/500px-Altar_Q_at_Cop%C3%A1n%2C_Honduras.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Altar_Q_at_Cop%C3%A1n,_Honduras.jpg"
+    },
+    {
+      "author": "Talk2winik",
+      "credit": "Talk2winik · Public domain",
+      "kind": "Images",
+      "label": "Copán · A view of the Great Plaza of Copan",
+      "license": "Public domain",
+      "place": "Copán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/CPN_GREAT_PLAZA_03.jpg/500px-CPN_GREAT_PLAZA_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CPN_GREAT_PLAZA_03.jpg"
+    },
+    {
+      "author": "talk2winik",
+      "credit": "talk2winik · Public domain",
+      "kind": "Images",
+      "label": "Copán · Rosalila. Copan, Honduras",
+      "license": "Public domain",
+      "place": "Copán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/CPN_Rosalila_01.jpg/500px-CPN_Rosalila_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CPN_Rosalila_01.jpg"
+    },
+    {
+      "author": "Arjuno3",
+      "credit": "Arjuno3 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Copán · Centre of Copán, with English legend",
+      "license": "CC BY-SA 3.0",
+      "place": "Copán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/CPN_SITE_PLAN_01_en.jpg/500px-CPN_SITE_PLAN_01_en.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CPN_SITE_PLAN_01_en.jpg"
+    }
+  ],
+  "site": "Copán"
+}

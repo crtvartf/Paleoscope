@@ -1,0 +1,322 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting"
+      ],
+      "id": "ajanta-caves-192ebb01",
+      "kind": "observation",
+      "note": "The paintings were laid with a binding agent on dry plaster, so they are not frescoes.",
+      "old": -1,
+      "part": "painting technique",
+      "place": "Ajanta Caves",
+      "quote": "The paintings at Ajanta are not frescoes, as they were executed using a binding agent.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ajanta Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageAjantaCaves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "ajanta-caves-1d288a07",
+      "kind": "observation",
+      "note": "Cave 9 measures 18.24 m by 8.04 m and Cave 10 measures 30.5 m by 12.2 m.",
+      "old": -1,
+      "part": "Caves 9 and 10",
+      "place": "Ajanta Caves",
+      "quote": "Cave 9 (18.24 m × 8.04 m) is smaller than Cave 10 (30.5 m × 12.2 m), but more complex.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ajanta Caves",
+        "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "ajanta-caves-2da00a74",
+      "kind": "observation",
+      "note": "The caves are cut into a horseshoe-shaped bend of a rock face nearly 76 m high above the Waghora stream.",
+      "old": -1,
+      "part": "general",
+      "place": "Ajanta Caves",
+      "quote": "These caves are excavated in a horseshoe-shaped bend of a rock surface nearly 76 m high, overlooking a narrow stream known as the Waghora.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ajanta Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageAjantaCaves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "painting"
+      ],
+      "id": "ajanta-caves-41837fcf",
+      "kind": "observation",
+      "note": "The painters used red and yellow ochre, terra verte, lime, kaolin, gypsum, lamp black and lapis lazuli.",
+      "old": -1,
+      "part": "painting technique",
+      "place": "Ajanta Caves",
+      "quote": "The colours used included red and yellow ochre, terra verte, lime, kaolin, gypsum, lamp black, and lapis lazuli.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ajanta Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageAjantaCaves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ajanta-caves-5843eef3",
+      "kind": "phase",
+      "note": "Walter Spink argues that most of the later work took place in 460-480 CE.",
+      "old": 1540,
+      "part": "dating",
+      "place": "Ajanta Caves",
+      "quote": "have argued that most of the work took place over the very brief period from 460 to 480 CE",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ajanta Caves",
+        "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+      },
+      "young": 1520
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "ajanta-caves-65c5686b",
+      "kind": "observation",
+      "note": "Cave 4 is the largest hall, nearly 970 square metres (35 m by 28 m).",
+      "old": -1,
+      "part": "Cave 4",
+      "place": "Ajanta Caves",
+      "quote": "This monastery is the largest among the Ajanta caves and it measures nearly 970 square metres (10,400 sq ft) (35 m × 28 m).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ajanta Caves",
+        "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "ajanta-caves-730cb05c",
+      "kind": "observation",
+      "note": "In the early halls a stupa is the focus, and timber building is copied so closely that rafters and beams are carved in stone, though they carry nothing.",
+      "old": -1,
+      "part": "early halls",
+      "place": "Ajanta Caves",
+      "quote": "The object of worship is a stupa, and these caves exhibit an imitation of wooden construction to such an extent that even the rafters and beams are sculpted, although they are non-functional.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ajanta Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageAjantaCaves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "ajanta-caves-749d309b",
+      "kind": "observation",
+      "note": "Unfinished caves show that each excavation began as a narrow tunnel at roof level that was widened downwards and outwards.",
+      "old": -1,
+      "part": "construction technique",
+      "place": "Ajanta Caves",
+      "quote": "Excavation began by cutting a narrow tunnel at roof level, which was expanded downwards and outwards; as evidenced by some of the incomplete caves such as the partially-built vihara caves 21 through 24 and the abandoned incomplete cave 28.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ajanta Caves",
+        "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "chisel"
+      ],
+      "id": "ajanta-caves-7deb1657",
+      "kind": "observation",
+      "note": "The rock was left with chisel marks and grooves so that the plaster would hold.",
+      "old": -1,
+      "part": "painting technique",
+      "place": "Ajanta Caves",
+      "quote": "Initially, the rock surface was left with chisel marks and grooves so that the plaster layer could adhere effectively.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ajanta Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageAjantaCaves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "ajanta-caves-8d1f9517",
+      "kind": "observation",
+      "note": "Blue lapis lazuli is absent from the 1st-century BCE paintings and appears in the 5th-century paintings, sparingly in Caves 16 and 17 and more heavily in Caves 1, 2 and 26.",
+      "old": -1,
+      "part": "pigments",
+      "place": "Ajanta Caves",
+      "quote": "Blue is completely absent in the paintings of the 1st century BCE. Among the paintings of the 5th century CE, it was sparingly used for small details in the centrally located caves (Caves XVI and XVII), while applied in larger amounts in the peripheral caves of Ajanta (Caves I, II and XXVI).",
+      "source": {
+        "class": "curated",
+        "credit": "Mercedes Tortorici · 2025",
+        "title": "The Use of Blue in the Ajanta Paintings",
+        "url": "https://aav.iksio.pan.pl/en/numer/2025-38/237272/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ajanta-caves-903f0637",
+      "kind": "phase",
+      "note": "Cave 10, the earliest, dates to the 2nd century BCE.",
+      "old": 2200,
+      "part": "dating",
+      "place": "Ajanta Caves",
+      "quote": "These caves date to the pre-Christian era, with Cave 10 being the earliest, dating back to the 2nd century B.C.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ajanta Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageAjantaCaves"
+      },
+      "young": 2101
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "ajanta-caves-a2ac67da",
+      "kind": "observation",
+      "note": "The rock under the paintings is a weathered amygdaloidal trap whose rough surface holds the plaster.",
+      "old": -1,
+      "part": "host rock",
+      "place": "Ajanta Caves",
+      "quote": "They are of amygdaloidal trap, which is much weathered. The rough surface provides the tooth for the plaster to adhere firmly to the walls and ceilings.",
+      "source": {
+        "class": "curated",
+        "credit": "Shrikant Dabhade · Indira Gandhi National Centre for the Arts",
+        "title": "Materials, Technique and Conservation",
+        "url": "https://ignca.gov.in/ajanta/html/Materials.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "ajanta-caves-dbb82a06",
+      "kind": "observation",
+      "note": "Thirty excavations were cut, one unfinished; five (Caves 9, 10, 19, 26 and 29) are chaitya halls and the rest are vihara halls.",
+      "old": -1,
+      "part": "layout",
+      "place": "Ajanta Caves",
+      "quote": "In all, a total of 30 excavations were hewn out of the rock, including one unfinished cave. Out of these, five (Caves 9, 10, 19, 26, and 29) are Chaityagrihas, and the remaining are Viharas.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ajanta Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageAjantaCaves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ajanta-caves-f6db6b62",
+      "kind": "observation",
+      "note": "The ceiling of the central hall of Cave 4 collapsed, probably in the 6th century, through the size of the hall and flaws in the rock.",
+      "old": -1,
+      "part": "Cave 4",
+      "place": "Ajanta Caves",
+      "quote": "Cave 4 shows evidence of a dramatic collapse of its ceiling in the central hall, likely in the 6th century, something caused by the vastness of the cave and geological flaws in the rock.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ajanta Caves",
+        "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Photo Dharma from Sadao, Thailand",
+      "credit": "Photo Dharma from Sadao, Thailand · CC BY 2.0",
+      "kind": "Images",
+      "label": "Ajanta Caves · Ajanta Caves, Aurangabad, India",
+      "license": "CC BY 2.0",
+      "place": "Ajanta Caves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/003_Cave_16%2C_Main_Shrine_%2834298723855%29.jpg/500px-003_Cave_16%2C_Main_Shrine_%2834298723855%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:003_Cave_16,_Main_Shrine_(34298723855).jpg"
+    },
+    {
+      "author": "Photo Dharma from Sadao, Thailand",
+      "credit": "Photo Dharma from Sadao, Thailand · CC BY 2.0",
+      "kind": "Images",
+      "label": "Ajanta Caves · Ajanta Caves, Aurangabad, India",
+      "license": "CC BY 2.0",
+      "place": "Ajanta Caves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/008_Cave_1%2C_In_the_Forest_%2834239644366%29.jpg/500px-008_Cave_1%2C_In_the_Forest_%2834239644366%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:008_Cave_1,_In_the_Forest_(34239644366).jpg"
+    },
+    {
+      "author": "Photo Dharma from Sadao, Thailand",
+      "credit": "Photo Dharma from Sadao, Thailand · CC BY 2.0",
+      "kind": "Images",
+      "label": "Ajanta Caves · Ajanta Caves, Aurangabad, India",
+      "license": "CC BY 2.0",
+      "place": "Ajanta Caves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/013_Cave_19%2C_Buddha_Meditating_%2833535639164%29.jpg/500px-013_Cave_19%2C_Buddha_Meditating_%2833535639164%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:013_Cave_19,_Buddha_Meditating_(33535639164).jpg"
+    },
+    {
+      "author": "Photo Dharma from Sadao, Thailand",
+      "credit": "Photo Dharma from Sadao, Thailand · CC BY 2.0",
+      "kind": "Images",
+      "label": "Ajanta Caves · Ajanta Caves, Aurangabad, India",
+      "license": "CC BY 2.0",
+      "place": "Ajanta Caves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/015_Cave_1%2C_Main_Shrine_and_Paintings_%2833470082003%29.jpg/500px-015_Cave_1%2C_Main_Shrine_and_Paintings_%2833470082003%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:015_Cave_1,_Main_Shrine_and_Paintings_(33470082003).jpg"
+    }
+  ],
+  "site": "Ajanta Caves"
+}

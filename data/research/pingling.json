@@ -1,0 +1,308 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-032816d5",
+      "kind": "observation",
+      "note": "Coring located 46 pits around the eastern mound holding animal bones, plank ash and red lacquer.",
+      "old": -1,
+      "part": "pits",
+      "place": "Emperor Zhao mound",
+      "quote": "Outside the tomb chamber on all four sides, there are 46 Imperial Storehouse Pits containing animal bones, plank ash, and red lacquer skin.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Pingling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Pingling%20Mausoleum/53463"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-084dc741",
+      "kind": "observation",
+      "note": "The second mound lies northwest of the central one; each has its own complex of building foundations, and a square building foundation lies in the southeast of the precinct.",
+      "old": -1,
+      "part": "layout",
+      "place": "Pingling",
+      "quote": "陵园中心为昭帝陵，其西北为上官皇后陵。帝后陵旁皆发现有独立的寝殿建筑群，陵园内东南部发现有平面方形的陵庙遗址。",
+      "source": {
+        "class": "independent",
+        "credit": "The Paper (澎湃新闻), Sichuan University Han-Tang workshop summary · 2021",
+        "title": "研习会︱汉唐陵墓有哪些考古新发现？",
+        "url": "https://m.thepaper.cn/newsDetail_forward_12218104"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "pingling-1f0963e7",
+      "kind": "observation",
+      "note": "Chinese Wikipedia gives the mound as 160 m at the base, 49 m at the top and 29 m high, with a ledge 4 m wide on the east and west and 3 m on the north and south; the Shaanxi gazetteer assigns these older survey figures to the western mound.",
+      "old": -1,
+      "part": "mound",
+      "place": "Pingling",
+      "quote": "陵墓底边长160米，顶部边长49米，高29米；为二层台，东西台宽4米，南北台宽3米。",
+      "source": {
+        "class": "curated",
+        "credit": "中文维基百科 contributors",
+        "title": "漢平陵",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E5%B9%B3%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-223521a0",
+      "kind": "observation",
+      "note": "The eastern mound stands in a square enclosure of rammed-earth walls 422 m a side.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Emperor Zhao mound",
+      "quote": "The enclosure is square in plan, with rammed-earth walls on all four sides, each side measuring 422 meters in length.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Pingling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Pingling%20Mausoleum/53463"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-28b480f4",
+      "kind": "phase",
+      "note": "Empress Shangguan died in 37 BC and was buried with Emperor Zhao.",
+      "old": 2037,
+      "part": "construction sequence and reuse",
+      "place": "Empress Shangguan mound",
+      "quote": "She died in 37 BC, during the reign of Emperor Xuan's son Emperor Yuan, and she was buried with her husband Emperor Zhao.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Grand Empress Dowager Shangguan",
+        "url": "https://en.wikipedia.org/wiki/Grand_Empress_Dowager_Shangguan"
+      },
+      "young": 2037
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "pingling-2dfde3f7",
+      "kind": "observation",
+      "note": "The western mound is a truncated pyramid 159 to 163 m along the base, 45 to 48 m across the top and 30 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Empress Shangguan mound",
+      "quote": "The truncated pyramid-shaped burial mound is located in the center of the enclosure, with a base side length of 159 to 163 meters, a top side length of 45 to 48 meters, and a height of 30 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Pingling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Pingling%20Mausoleum/53463"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-6e1c2125",
+      "kind": "observation",
+      "note": "The complex covers about 6,500 by 6,500 m: the walled mound precinct, a walled town and a field of satellite tombs.",
+      "old": -1,
+      "part": "layout",
+      "place": "Pingling",
+      "quote": "平陵陵区由平陵陵园、平陵邑、陪葬墓区三部分组成，东西约6500米，南北约6500米。",
+      "source": {
+        "class": "independent",
+        "credit": "The Paper (澎湃新闻), Sichuan University Han-Tang workshop summary · 2021",
+        "title": "研习会︱汉唐陵墓有哪些考古新发现？",
+        "url": "https://m.thepaper.cn/newsDetail_forward_12218104"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-ae2239c7",
+      "kind": "phase",
+      "note": "Emperor Zhao was buried at Pingling in 74 BC.",
+      "old": 2074,
+      "part": "construction sequence and reuse",
+      "place": "Emperor Zhao mound",
+      "quote": "On the Renshen day of the sixth month (July 21), Emperor Zhao of Han was buried in the Pingling Mausoleum and given the posthumous title 'Emperor Xiaozhao'.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Pingling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Pingling%20Mausoleum/53463"
+      },
+      "young": 2074
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "pingling-b67e2e53",
+      "kind": "observation",
+      "note": "The eastern mound is a truncated pyramid with a 159 m base, a 28 to 30 m top and a height of 33 m; its south and east faces have sunken depressions.",
+      "old": -1,
+      "part": "mound",
+      "place": "Emperor Zhao mound",
+      "quote": "Its shape is that of a truncated pyramid (fudou shape), with a base side length of 159 meters, a top side length of 28 to 30 meters, and a height of 33 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Pingling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Pingling%20Mausoleum/53463"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-ba97dcc4",
+      "kind": "observation",
+      "note": "Farmland works in the 1960s and 1970s badly damaged the gate-tower ruins of both enclosures and the western mound.",
+      "old": -1,
+      "part": "damage",
+      "place": "Pingling",
+      "quote": "During the 1960s and 1970s, in the course of farmland capital construction, the gate tower ruins of the emperor's mausoleum and the empress's mausoleum within the Pingling Mausoleum complex, as well as the burial mound of the empress's mausoleum, suffered large-scale destruction.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Pingling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Pingling%20Mausoleum/53463"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-bb972839",
+      "kind": "observation",
+      "note": "An east-west road about 100 m long and 5 m wide runs between the two enclosures, with rows of jade objects along both sides.",
+      "old": -1,
+      "part": "road and jade",
+      "place": "Pingling",
+      "quote": "Between the emperor's and empress's mausoleums, there is an east-west road about 100 meters long and 5 meters wide. On both sides of this road, groups of jade artifacts arranged in east-west rows have been discovered.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Pingling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Pingling%20Mausoleum/53463"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-c11a7ba8",
+      "kind": "interpretation",
+      "note": "The English Wikipedia overview says the Western Han mounds are identified mainly from the steles set in front of them; for Pingling the Shaanxi gazetteer rejects the stele and places the name on this pair of mounds from texts and distances.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Pingling",
+      "quote": "The identification of the burial mounds is mainly based on texts from the stele erected in front of each grave.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Han dynasty imperial tombs",
+        "url": "https://en.wikipedia.org/wiki/Western_Han_dynasty_imperial_tombs"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-cd6560de",
+      "kind": "phase",
+      "note": "The texts record that Red Eyebrow troops dug into the Han mausoleums in AD 26, damaging Pingling.",
+      "old": 1974,
+      "part": "construction sequence and reuse",
+      "place": "Pingling",
+      "quote": "In the second year of Jianwu of the Eastern Han Dynasty, after the Red Eyebrows captured Chang'an and overthrew the Xuan Han regime, they wantonly excavated the mausoleums of the Han Dynasty, causing damage to the Pingling Mausoleum.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Pingling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Pingling%20Mausoleum/53463"
+      },
+      "young": 1974
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pingling-d1c8397d",
+      "kind": "observation",
+      "note": "Chinese Wikipedia instead places the second mound 665 m southeast of the main one, which conflicts with the survey summaries that put it to the west.",
+      "old": -1,
+      "part": "layout",
+      "place": "Pingling",
+      "quote": "墓东南665米为上官皇后陵。",
+      "source": {
+        "class": "curated",
+        "credit": "中文维基百科 contributors",
+        "title": "漢平陵",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E5%B9%B3%E9%99%B5"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Pingling · Pingling - Grab des Kaisers",
+      "license": "CC0",
+      "place": "Pingling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Pingling_1.jpg/500px-Pingling_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pingling_1.jpg"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Pingling · Pingling - Gräber von Kaiser und Kaiserin",
+      "license": "CC0",
+      "place": "Pingling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Pingling_2.jpg/500px-Pingling_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pingling_2.jpg"
+    },
+    {
+      "author": "申威隆",
+      "credit": "申威隆 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pingling · 位于陕西省咸阳市秦都区西北，西侧是上官皇后墓",
+      "license": "CC BY-SA 3.0",
+      "place": "Pingling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E6%B1%89%E6%98%AD%E5%B8%9D%E5%88%98%E5%BC%97%E9%99%B5%E5%B9%B3%E9%99%B5.png/500px-%E6%B1%89%E6%98%AD%E5%B8%9D%E5%88%98%E5%BC%97%E9%99%B5%E5%B9%B3%E9%99%B5.png",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E6%98%AD%E5%B8%9D%E5%88%98%E5%BC%97%E9%99%B5%E5%B9%B3%E9%99%B5.png"
+    },
+    {
+      "author": "申威隆",
+      "credit": "申威隆 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pingling · 位于陕西省咸阳市秦都区西北，东面是汉昭帝刘弗陵平陵",
+      "license": "CC BY-SA 3.0",
+      "place": "Pingling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/%E4%B8%8A%E5%AE%98%E7%9A%87%E5%90%8E%E5%A2%93.png/500px-%E4%B8%8A%E5%AE%98%E7%9A%87%E5%90%8E%E5%A2%93.png",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E5%AE%98%E7%9A%87%E5%90%8E%E5%A2%93.png"
+    }
+  ],
+  "site": "Pingling"
+}

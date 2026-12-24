@@ -1,0 +1,295 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ek-balam-004d6f40",
+      "kind": "observation",
+      "note": "Urban Ek Balam covers at least 12 km2.",
+      "old": -1,
+      "part": "general",
+      "place": "Ek' Balam",
+      "quote": "The survey included both urban Ek Balam, the largest regional center during the Late Classic period (a.d.600–900), covering a minimum of 12 km2, and its rural hinterland.",
+      "source": {
+        "class": "curated",
+        "credit": "George J. Bey, Tara M. Bond, William M. Ringle, Craig A. Hanson · 1998",
+        "title": "The Ceramic Chronology of Ek Balam, Yucatan, Mexico",
+        "url": "https://doi.org/10.1017/s0956536100001887"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ek-balam-02dc0e31",
+      "kind": "interpretation",
+      "note": "A rubble wall under 1 m wide bisects the Great Plaza; it is read as a hasty last defence.",
+      "old": -1,
+      "part": "walls",
+      "place": "Ek' Balam",
+      "quote": "at less than a meter wide and made of poorly constructed rubble, it was clearly built as a last ditch effort at protection",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ekʼ Balam",
+        "url": "https://en.wikipedia.org/wiki/Ek%CA%BC_Balam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ek-balam-308537e6",
+      "kind": "observation",
+      "note": "Structure GS-12-sub was razed and built over by GS-12-1, a C-shaped building.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ek' Balam",
+      "quote": "GS-12-sub was a Late Classic (Pure Florescent) building razed during the construction of GS-12-1, a C-shaped structure of a form generally identified with Postclassic occupations on the Yucatán Peninsula.",
+      "source": {
+        "class": "curated",
+        "credit": "George J. Bey, Craig A. Hanson, William M. Ringle · 1997",
+        "title": "Classic to Postclassic at Ek Balam, Yucatan: Architectural and Ceramic Evidence for Defining the Transition",
+        "url": "https://doi.org/10.2307/971654"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ek-balam-5e26c099",
+      "kind": "observation",
+      "note": "Three concentric walls surround the central precinct (Wikipedia gives two).",
+      "old": -1,
+      "part": "walls",
+      "place": "Ek' Balam",
+      "quote": "The central precinct of Ek Balam was surrounded by three concentric walls, used apparently for defense as well as to restrict ceremonial access.",
+      "source": {
+        "class": "independent",
+        "credit": "Mesoweb",
+        "title": "Ek Balam: a photo tour",
+        "url": "https://www.mesoweb.com/features/ek_balam/text.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "ek-balam-64705dc3",
+      "kind": "observation",
+      "note": "The Acropolis measures 160 m long, 70 m wide and 31 m high.",
+      "old": -1,
+      "part": "Acropolis",
+      "place": "Ek' Balam",
+      "quote": "The Acroposis measures 160m long by 70m wide and 31m high.",
+      "source": {
+        "class": "independent",
+        "credit": "UC Berkeley Space Sciences Laboratory, Multiverse",
+        "title": "The Acropolis at Ek Balam",
+        "url": "https://multiverse.ssl.berkeley.edu/Calendar-in-the-Sky/Images/Photos/Places/The-Acropolis-at-Ek-Balam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "ek-balam-9f2390dd",
+      "kind": "phase",
+      "note": "Ceramics show occupation from about 600 BCE to 1600 CE.",
+      "old": 2600,
+      "part": "general",
+      "place": "Ek' Balam",
+      "quote": "Evidence supports a sequence of occupations extending from the Middle Preclassic through the Hispanic period (600b.c.–a.d.1600).",
+      "source": {
+        "class": "curated",
+        "credit": "George J. Bey, Tara M. Bond, William M. Ringle, Craig A. Hanson · 1998",
+        "title": "The Ceramic Chronology of Ek Balam, Yucatan, Mexico",
+        "url": "https://doi.org/10.1017/s0956536100001887"
+      },
+      "young": 400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ek-balam-a0696c96",
+      "kind": "observation",
+      "note": "The formal entrance passes through a structure with arches on all four sides on Sacbé 2.",
+      "old": -1,
+      "part": "entrance arch",
+      "place": "Ek' Balam",
+      "quote": "The formal entrance was probably via Sacbé 2, where it passed through this structure with arches on all four sides.",
+      "source": {
+        "class": "independent",
+        "credit": "Mesoweb",
+        "title": "Ek Balam: a photo tour",
+        "url": "https://www.mesoweb.com/features/ek_balam/text.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "ek-balam-b8c325b5",
+      "kind": "observation",
+      "note": "The tomb building was filled with powdered limestone and rocks and its facade covered, so the stucco needed no restoration.",
+      "old": -1,
+      "part": "Acropolis",
+      "place": "Ek' Balam",
+      "quote": "The ancient Maya preserved the stucco so well that no modern restoration was required. Not long after Ukit Kan Le'k Tok' was buried inside the building, it was carefully filled with powdered limestone and rocks and then the entire facade was covered with the same material.",
+      "source": {
+        "class": "independent",
+        "credit": "Mesoweb",
+        "title": "Ek Balam: a photo tour",
+        "url": "https://www.mesoweb.com/features/ek_balam/text.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ek-balam-c79e0eb1",
+      "kind": "observation",
+      "note": "Rooms of the Acropolis hold wall paintings of texts, among them the Mural of the 96 Glyphs.",
+      "old": -1,
+      "part": "Acropolis",
+      "place": "Ek' Balam",
+      "quote": "In rooms of the Acropolis, wall paintings consisting of texts have been found, amongst these the 'Mural of the 96 Glyphs', a masterwork of calligraphy comparable to the 'Tablet of the 96 Glyphs' from Palenque.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ekʼ Balam",
+        "url": "https://en.wikipedia.org/wiki/Ek%CA%BC_Balam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "ek-balam-df4e9f69",
+      "kind": "observation",
+      "note": "The modelled stucco facade over the tomb shows a huge monster whose jaws are lined with teeth.",
+      "old": -1,
+      "part": "Acropolis",
+      "place": "Ek' Balam",
+      "quote": "The central motif is a huge monster whose looming jaws are lined with teeth.",
+      "source": {
+        "class": "independent",
+        "credit": "Mesoweb",
+        "title": "Ek Balam: a photo tour",
+        "url": "https://www.mesoweb.com/features/ek_balam/text.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "metal",
+        "jewel",
+        "bead",
+        "ceramic"
+      ],
+      "id": "ek-balam-e2aa4df7",
+      "kind": "observation",
+      "note": "Offerings interred with the ruler's body include a gold frog pendant, pearls, decorated vessels and more than 7,000 jadeite, shell, bone and pyrite pieces.",
+      "old": -1,
+      "part": "Acropolis tomb",
+      "place": "Ek' Balam",
+      "quote": "burial site contained rich offerings, including a rare frog-figured golden pendant, pearls, decorated vessels and more than 7,000 jadeite, shell, bone and pyrite pieces.",
+      "source": {
+        "class": "independent",
+        "credit": "Barbara McKenzie, mayaruins.com",
+        "title": "Stucco Platform of Chenes Lvl 4 Tomb",
+        "url": "https://mayaruins.com/ekbalam/j1_1545.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ek-balam-fc234a12",
+      "kind": "observation",
+      "note": "The inner wall encloses 9.55 ha; its carved stone is 2 m tall, 3 m wide and plastered.",
+      "old": -1,
+      "part": "walls",
+      "place": "Ek' Balam",
+      "quote": "The inner wall encompasses an area of 9.55 hectares (23.6 acres). The carved stone of the inner wall, 2 metres (6.6 ft) tall and 3 metres (9.8 ft) wide, is covered in plaster",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ekʼ Balam",
+        "url": "https://en.wikipedia.org/wiki/Ek%CA%BC_Balam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ek-balam-ffb6921d",
+      "kind": "phase",
+      "note": "Ukit Kan Lek Tok commissioned the massive Acropolis at the end of the 8th century CE.",
+      "old": 1230,
+      "part": "Acropolis",
+      "place": "Ek' Balam",
+      "quote": "Ek’ Balam reached its apogee at the end of the Late Classic under the ruler Ukit Kan Lek Tok’, who commissioned the construction of the massive Acropolis at the end of the 8th century and imported Chenes-style architectural decoration",
+      "source": {
+        "class": "curated",
+        "credit": "Leticia Vargas de la Peña, Alejandra Alonso Olvera, Víctor R. Castillo Borges, Alfonso Lacadena · 2020",
+        "title": "Ek’ Balam: A Maya city in the urban landscape of Yucatan",
+        "url": "https://doi.org/10.4324/9781351029582-23"
+      },
+      "young": 1200
+    }
+  ],
+  "images": [
+    {
+      "author": "Luis Miguel Bugallo Sánchez",
+      "credit": "Luis Miguel Bugallo Sánchez · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ek' Balam · Head of serpent with Mayan writing, Ek' balam",
+      "license": "CC BY-SA 3.0",
+      "place": "Ek' Balam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/2010._Ek%27_balam._Quintana_Roo._M%C3%A9xico.-20.jpg/500px-2010._Ek%27_balam._Quintana_Roo._M%C3%A9xico.-20.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2010._Ek%27_balam._Quintana_Roo._M%C3%A9xico.-20.jpg"
+    },
+    {
+      "author": "Adam Jones, Ph.D.",
+      "credit": "Adam Jones, Ph.D. · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ek' Balam · Acropolis - Ek Balam Archaeological Site - Near Valladolid - Yucatan - Mexico - 01",
+      "license": "CC BY-SA 3.0",
+      "place": "Ek' Balam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Acropolis_-_Ek_Balam_Archaeological_Site_-_Near_Valladolid_-_Yucatan_-_Mexico_-_01.jpg/500px-Acropolis_-_Ek_Balam_Archaeological_Site_-_Near_Valladolid_-_Yucatan_-_Mexico_-_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Acropolis_-_Ek_Balam_Archaeological_Site_-_Near_Valladolid_-_Yucatan_-_Mexico_-_01.jpg"
+    },
+    {
+      "author": "Maurice Marcellin",
+      "credit": "Maurice Marcellin · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ek' Balam · Entrance Arch, Ek'Balam or Ek Balam, Yucatán, Mexico",
+      "license": "CC BY-SA 4.0",
+      "place": "Ek' Balam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Arco_de_Entrada_Ek_Balam_Yucat%C3%A1n_2008.jpg/500px-Arco_de_Entrada_Ek_Balam_Yucat%C3%A1n_2008.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Arco_de_Entrada_Ek_Balam_Yucat%C3%A1n_2008.jpg"
+    },
+    {
+      "author": "J&P Voelkel",
+      "credit": "J&P Voelkel · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ek' Balam · Detail of Maya stucco work at Ek' Balam, Yucatan",
+      "license": "CC BY-SA 3.0",
+      "place": "Ek' Balam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Detail_EkBalam_facade.jpg/500px-Detail_EkBalam_facade.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Detail_EkBalam_facade.jpg"
+    }
+  ],
+  "site": "Ek' Balam"
+}

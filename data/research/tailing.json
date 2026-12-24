@@ -1,0 +1,314 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "tailing-00b9b564",
+      "kind": "observation",
+      "note": "Each ramp has 7 shafts and 7 tunnels; the western ramp is 78.7 m long and 3.5 to 5.6 m wide, the eastern slightly shorter and narrower.",
+      "old": -1,
+      "part": "burial chambers",
+      "place": "Tailing",
+      "quote": "均为7个天井、7个过洞，两条墓道间距23.8米。其中西侧墓道南北长78.7、宽3.5～5.6米，东侧墓道略短稍窄。",
+      "source": {
+        "class": "curated",
+        "credit": "冉万里 Ran Wanli · 2021",
+        "title": "隋代帝陵制度研究 (Kaogu yu Wenwu 2021-1, reprinted on Sohu)",
+        "url": "https://www.sohu.com/a/829548359_121124392"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "tailing-2a7d9216",
+      "kind": "observation",
+      "note": "About 18 m south of the 25 by 13 m south gate stand two trapezoidal gate-tower bases about 42 m apart, each about 10 m long and 4 to 5 m wide.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Tailing",
+      "quote": "南门门址南部约18米处有门阙一对，东、西两阙相距约42米。东西两阙平面均呈梯形，东西长约10、内端南北宽约4、外端南北宽约5米。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "tailing-37573f65",
+      "kind": "observation",
+      "note": "The mound is rammed earth built directly on the old ground surface, a truncated pyramid about 155 m east-west by 153 m north-south at the base and 25.1 m high today.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tailing",
+      "quote": "泰陵封土位于陵园内中心略偏东南部，夯土结构，在原地表上直接夯筑而成。现存封土呈覆斗形，底部东西约155、南北宽153、现高25.1米。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tailing-4b5b2028",
+      "kind": "observation",
+      "note": "The enclosure is a rectangle 628.9 by 592.7 m with mound, ramps, four gates, gate towers, wall and ditch; the east and north walls lie mostly under roads and the south and west walls are poorly preserved.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Tailing",
+      "quote": "陵园平面呈长方形，南北628.9、东西592.7米。现已探明的迹象有封土、玄宫墓道、四门门址、门阙、垣墙和围沟。经勘探发现，陵园夯筑墙垣的东墙址和北墙址大部分压于公路下，南墙址和西墙址保存状况较差。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tailing-4e4b91a8",
+      "kind": "interpretation",
+      "note": "Ran Wanli reads the south-east compound instead as a shrine, sleeping garden and Buddhist temple combined, following Western Han models.",
+      "old": -1,
+      "part": "walled compound",
+      "place": "Tailing",
+      "quote": "可能是受西汉帝陵的影响，并结合了佛教因素，从而将祠庙、寝园及寺院合三为一了。",
+      "source": {
+        "class": "curated",
+        "credit": "冉万里 Ran Wanli · 2021",
+        "title": "隋代帝陵制度研究 (Kaogu yu Wenwu 2021-1, reprinted on Sohu)",
+        "url": "https://www.sohu.com/a/829548359_121124392"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tailing-8d83d5a1",
+      "kind": "observation",
+      "note": "South-east of the enclosure is a rammed-earth walled compound about 384 by 354 m with walls 9.8 to 16.4 m thick and bastions, 4 on the south wall and 2 on the north.",
+      "old": -1,
+      "part": "walled compound",
+      "place": "Tailing",
+      "quote": "所谓“隋文帝祠”遗址为一夯土构筑的城址，平面呈长方形，南北长约384、东西宽约354米。西墙宽约10.9～12.8、南墙宽约10.1、东墙宽约16.4、北墙墙址宽约9.8米，南墙外侧有4处马面，北墙外侧有2处马面。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "tailing-8e6ddc0d",
+      "kind": "observation",
+      "note": "The mound has a flat top 42 m east-west by 33 m north-south, and its base widens into a projecting shape on the south.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tailing",
+      "quote": "封土现高25.1米，位于陵园中部略偏东南，呈长方形覆斗状，夯筑而成，顶部平坦，底部基础部分呈“凸”字形。顶部东西长42、南北宽33米",
+      "source": {
+        "class": "curated",
+        "credit": "冉万里 Ran Wanli · 2021",
+        "title": "隋代帝陵制度研究 (Kaogu yu Wenwu 2021-1, reprinted on Sohu)",
+        "url": "https://www.sohu.com/a/829548359_121124392"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tailing-8f6b606e",
+      "kind": "observation",
+      "note": "Neither survey nor texts record companion tombs around the mound.",
+      "old": -1,
+      "part": "surroundings",
+      "place": "Tailing",
+      "quote": "关于泰陵的陪葬墓问题，调查资料和文献资料均未见有描述。",
+      "source": {
+        "class": "curated",
+        "credit": "冉万里 Ran Wanli · 2021",
+        "title": "隋代帝陵制度研究 (Kaogu yu Wenwu 2021-1, reprinted on Sohu)",
+        "url": "https://www.sohu.com/a/829548359_121124392"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tailing-9ad57fc5",
+      "kind": "interpretation",
+      "note": "Zhang Jianlin dates the walled compound to the Song: its bricks and tiles are mostly Song and no Sui material was found, so he calls it a temple built on an older walled site.",
+      "old": -1,
+      "part": "walled compound",
+      "place": "Tailing",
+      "quote": "城址中出土砖瓦、瓦当多为宋代，未发现隋代砖瓦，很可能是宋代建造隋文帝庙利用以前的城址所为，当称“隋文帝庙”遗址为宜。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tailing-9cff7094",
+      "kind": "observation",
+      "note": "About 750 m south-west of the enclosure, at Xizhao village, a ruined temple site yielded Sui-Tang bricks and tiles and a Guanyin figure.",
+      "old": -1,
+      "part": "surroundings",
+      "place": "Tailing",
+      "quote": "在陵园西南约750米的西赵村曾经发现古代寺院遗址，其中发现隋唐时期的砖瓦、观音菩萨像等，被推测是炀帝在泰陵所修建的寺院遗址。",
+      "source": {
+        "class": "curated",
+        "credit": "冉万里 Ran Wanli · 2021",
+        "title": "隋代帝陵制度研究 (Kaogu yu Wenwu 2021-1, reprinted on Sohu)",
+        "url": "https://www.sohu.com/a/829548359_121124392"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "tailing-aa922660",
+      "kind": "observation",
+      "note": "An earlier measurement gives the enclosure as 652 by 756 m and the truncated mound as 166 by 152 m at the base and 48 by 38 m at the top.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tailing",
+      "quote": "据残基测量，南北长652米，东西宽756米。呈覆斗形。陵底部东西长166米，南北宽152米；顶部东西长48米，南北宽38米。",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia",
+        "title": "泰陵 (隋朝)",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E9%99%B5_(%E9%9A%8B%E6%9C%9D)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tailing-ac08a87c",
+      "kind": "observation",
+      "note": "A stone stele carved with the name of the mausoleum stands in front of the mound.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tailing",
+      "quote": "陵前有刻“隋文帝泰陵”石碑一通。",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia",
+        "title": "泰陵 (隋朝)",
+        "url": "https://zh.wikipedia.org/wiki/%E6%B3%B0%E9%99%B5_(%E9%9A%8B%E6%9C%9D)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "tailing-f1f5f32f",
+      "kind": "observation",
+      "note": "Two parallel ramps 23.8 m apart lie under the south side; the base of the mound spreads south over them, so the mound was rammed after the burials.",
+      "old": -1,
+      "part": "burial chambers",
+      "place": "Tailing",
+      "quote": "在封土南部发现两条东西并列的墓道，形制和结构相同，东西间距23.8米。封土底部呈不规则的凸字形，向南延伸覆压墓道，表明封土是在墓主入葬后夯筑。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tailing-f49ebbed",
+      "kind": "phase",
+      "note": "The empress was buried in the mound in 602 CE and the emperor in 604 CE.",
+      "old": 1398,
+      "part": "construction sequence and reuse",
+      "place": "Tailing",
+      "quote": "独孤皇后崩于仁寿二年八月，当年闰十月葬于太陵，当时任命尚书左仆射杨素“营建山陵”，事成之后曾获褒赏。两年后的仁寿四年七月隋文帝崩，十月葬于太陵。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": 1396
+    }
+  ],
+  "images": [
+    {
+      "author": "Kcx36",
+      "credit": "Kcx36 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tailing · 隋泰陵，咸阳市杨陵区",
+      "license": "CC BY-SA 4.0",
+      "place": "Tailing",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_01.jpg/500px-%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_01.jpg"
+    },
+    {
+      "author": "Kcx36",
+      "credit": "Kcx36 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tailing · 隋泰陵，咸阳市杨陵区",
+      "license": "CC BY-SA 4.0",
+      "place": "Tailing",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_06.jpg/500px-%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_06.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_06.jpg"
+    },
+    {
+      "author": "Kcx36",
+      "credit": "Kcx36 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tailing · 隋泰陵，咸阳市杨陵区",
+      "license": "CC BY-SA 4.0",
+      "place": "Tailing",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_05.jpg/500px-%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_05.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_05.jpg"
+    },
+    {
+      "author": "Kcx36",
+      "credit": "Kcx36 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tailing · 隋泰陵，咸阳市杨陵区",
+      "license": "CC BY-SA 4.0",
+      "place": "Tailing",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_02.jpg/500px-%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E9%9A%8B%E6%B3%B0%E9%99%B5_2024-11-24_02.jpg"
+    }
+  ],
+  "site": "Tailing"
+}

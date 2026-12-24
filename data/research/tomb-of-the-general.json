@@ -1,0 +1,207 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tomb-of-the-general-16e7bb39",
+      "kind": "observation",
+      "note": "The tomb held no artifacts when examined, like most tombs of its type, whose entrances eased robbery.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Tomb of the General",
+      "quote": "like most Goguryeo and Baekje tombs, the General's Tomb contains no archaeological artifacts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tomb of the General",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_the_General"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "stonetype"
+      ],
+      "id": "tomb-of-the-general-17b7b02a",
+      "kind": "observation",
+      "note": "Chinese heritage sources give each side as 31.58 m and the height as 12.4 m, built as a 7-step structure of granite slabs.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Tomb of the General",
+      "quote": "with each side being 31.58m in length and 12.4m in height, with a 7-step altar made of granite slabs.",
+      "source": {
+        "class": "independent",
+        "credit": "China Daily · 2014",
+        "title": "Relics of the Koguryo Kingdom",
+        "url": "https://web.archive.org/web/20200617035944/https://www.chinadaily.com.cn/m/jilin/2014-08/07/content_18276249.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar",
+        "steppyr"
+      ],
+      "id": "tomb-of-the-general-27512089",
+      "kind": "observation",
+      "note": "The pyramid is built of about 1,100 dressed stone blocks.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Tomb of the General",
+      "quote": "The pyramid is composed of 1,100 dressed stone blocks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tomb of the General",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_the_General"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tomb-of-the-general-2e0a0380",
+      "kind": "interpretation",
+      "note": "Korea JoongAng Daily reports that about 1,200 stones were moved from the Onyeobong Peak quarries over 15 years to build it.",
+      "old": -1,
+      "part": "construction",
+      "place": "Tomb of the General",
+      "quote": "To build it, some 1,200 stones were moved from the Onyeobong Peak quarries over the course of 15 years.",
+      "source": {
+        "class": "independent",
+        "credit": "Kwon Hyuk-jae · 2015",
+        "title": "Of tombs and posthumous names",
+        "url": "https://www.koreajoongangdaily.com/korea/of-tombs-and-posthumous-names/10100060"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "tomb-of-the-general-4fc8c691",
+      "kind": "observation",
+      "note": "Large stones of about 3 × 5 meters were set around the base of the pyramid and are still visible.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Tomb of the General",
+      "quote": "Large stones, each measure approximately 3 × 5 meters were placed around the base of the pyramid and can still be seen today.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tomb of the General",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_the_General"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tomb-of-the-general-7a65a392",
+      "kind": "interpretation",
+      "note": "Korea JoongAng Daily notes that the attribution to King Jangsu is not supported by actual records.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Tomb of the General",
+      "quote": "Janggunchong is believed to be the tomb of King Jangsu, and though this story is not supported by actual records",
+      "source": {
+        "class": "independent",
+        "credit": "Kwon Hyuk-jae · 2015",
+        "title": "Of tombs and posthumous names",
+        "url": "https://www.koreajoongangdaily.com/korea/of-tombs-and-posthumous-names/10100060"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tomb-of-the-general-832e3d30",
+      "kind": "observation",
+      "note": "English Wikipedia gives the base as about 75 meters a side and the height as eleven meters.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Tomb of the General",
+      "quote": "The base of the pyramid measures approximately 75 meters on each side, about half the size of the Egyptian pyramids and is eleven meters in height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tomb of the General",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_the_General"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tomb-of-the-general-d03d2f14",
+      "kind": "interpretation",
+      "note": "Wikipedia states the tomb is thought to belong to King Gwanggaeto or his son King Jangsu.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Tomb of the General",
+      "quote": "The pyramid is thought to be the burial tomb of King Gwanggaeto or his son King Jangsu, both former Kings of Goguryeo.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tomb of the General",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_the_General"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tomb-of-the-general-e7c92012",
+      "kind": "phase",
+      "note": "A China Daily heritage guide captions the pyramid as the stone tomb of the ruler who reigned 413 to 491 CE.",
+      "old": 1587,
+      "part": "attribution",
+      "place": "Tomb of the General",
+      "quote": "The pyramid structure of the stone tomb of emperor Gaolian (r. 413-91) of the Koguryo Dynasty",
+      "source": {
+        "class": "independent",
+        "credit": "China Daily · 2021",
+        "title": "Ji'an Koguryo National Archaeological Site Park",
+        "url": "https://www.chinaservicesinfo.com/s/202106/07/WS60bd7f7a498e082fcaef709a/jian-koguryo-national-archaeological-site-park.html"
+      },
+      "young": 1509
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "tomb-of-the-general-fc6c6c06",
+      "kind": "observation",
+      "note": "Dolmens were placed at the corners of the pyramid.",
+      "old": -1,
+      "part": "surroundings",
+      "place": "Tomb of the General",
+      "quote": "Four dolmen tombs were also placed on each corner of the pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tomb of the General",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_the_General"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Prcshaw",
+      "credit": "Prcshaw · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tomb of the General · 将军坟南侧",
+      "license": "CC BY-SA 4.0",
+      "place": "Tomb of the General",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/South_of_Tomb_of_the_General.jpg/500px-South_of_Tomb_of_the_General.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:South_of_Tomb_of_the_General.jpg"
+    }
+  ],
+  "site": "Tomb of the General"
+}

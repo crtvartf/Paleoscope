@@ -1,0 +1,323 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "stonetype"
+      ],
+      "id": "kerma-003d8d07",
+      "kind": "observation",
+      "note": "Early graves are marked by low circles of black sandstone slabs set in concentric rings and reinforced with white quartz pebbles.",
+      "old": 4500,
+      "part": "cemetery",
+      "place": "Kerma",
+      "quote": "In the Early Kerma period, 2500-2050 BC, burials are marked by a low, circular superstructure of slabs of black sandstone, stuck into the ground in concentric circles. White quartz pebbles reinforce the structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kerma",
+        "url": "https://en.wikipedia.org/wiki/Kerma"
+      },
+      "young": 4050
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "track"
+      ],
+      "id": "kerma-037bb29e",
+      "kind": "observation",
+      "note": "Footprints of people and oxen and thousands of cattle hoofprints are preserved in hardened mud.",
+      "old": -1,
+      "part": "fields",
+      "place": "Kerma",
+      "quote": "the footprints of both people and of oxen teams, along with thousands of domesticated cattle prints pressed into the hardened mud as if they had been made only a few weeks before.",
+      "source": {
+        "class": "independent",
+        "credit": "Matt Stirn, Archaeology Magazine · 2020",
+        "title": "A Nubian Kingdom Rises",
+        "url": "https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kerma-1540cd1f",
+      "kind": "interpretation",
+      "note": "Bonnet's study of its building stages reads the Deffufa as a chapel enlarged into a multistory temple; Reisner had taken it for a fort.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Western Deffufa",
+      "quote": "Bonnet's analysis of the multiple building stages of the Deffufa shows that it was enlarged from a chapel into a multistory temple and became the city's religious center.",
+      "source": {
+        "class": "independent",
+        "credit": "Matt Stirn, Archaeology Magazine · 2020",
+        "title": "A Nubian Kingdom Rises",
+        "url": "https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "kerma-1c7f92fe",
+      "kind": "interpretation",
+      "note": "Bioarchaeologists dispute the reading of the accompanying burials in the tumuli as sacrificed wives.",
+      "old": -1,
+      "part": "cemetery",
+      "place": "Kerma",
+      "quote": "Accompanying individuals in the tumuli at Kerma have been interpreted as wives sacrificed upon the death of the husband, but the bioarchaeological evidence does not support this conclusion.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kerma",
+        "url": "https://en.wikipedia.org/wiki/Kerma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "kerma-3b377400",
+      "kind": "observation",
+      "note": "The Deffufa has several levels, an interior staircase to a roof platform and a series of chambers below ground.",
+      "old": -1,
+      "part": "interior",
+      "place": "Western Deffufa",
+      "quote": "Consisting of multiple levels, an interior staircase leading to a rooftop platform, and a series of subterranean chambers, the Deffufa once functioned as a temple and the religious center of a Nubian city",
+      "source": {
+        "class": "independent",
+        "credit": "Matt Stirn, Archaeology Magazine · 2020",
+        "title": "A Nubian Kingdom Rises",
+        "url": "https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "kerma-408d2664",
+      "kind": "observation",
+      "note": "The Western Deffufa rises about 20 m and is built entirely of sun-dried mudbrick.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Western Deffufa",
+      "quote": "Rising about 20 meters (65 feet) high, it was built entirely from sun-dried mudbricks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Deffufa",
+        "url": "https://en.wikipedia.org/wiki/Western_Deffufa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "kerma-6ca206a3",
+      "kind": "observation",
+      "note": "The cemetery holds over 30,000 graves.",
+      "old": -1,
+      "part": "cemetery",
+      "place": "Kerma",
+      "quote": "Kerma contains a cemetery with over 30,000 graves.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kerma",
+        "url": "https://en.wikipedia.org/wiki/Kerma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kerma-6fa062b6",
+      "kind": "observation",
+      "note": "The base of the Western Deffufa measures 52.3 m by 26.7 m.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Western Deffufa",
+      "quote": "Reisner saw many links to ancient Egyptian culture through his architectural techniques and the dimensions of the Lower/Western Deffufa's base (52.3 m × 26.7 m, or 150 × 100 Egyptian cubits).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kerma",
+        "url": "https://en.wikipedia.org/wiki/Kerma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "kerma-715c000b",
+      "kind": "observation",
+      "note": "Hundreds of cattle skulls once lined one of the large tombs in the cemetery.",
+      "old": -1,
+      "part": "cemetery",
+      "place": "Kerma",
+      "quote": "Hundreds of cattle skulls once lined a royal tomb in the Kerma necropolis.",
+      "source": {
+        "class": "independent",
+        "credit": "Matt Stirn, Archaeology Magazine · 2020",
+        "title": "A Nubian Kingdom Rises",
+        "url": "https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "tumulus"
+      ],
+      "id": "kerma-7a783fc3",
+      "kind": "observation",
+      "note": "One excavated tomb is 50 feet across and about 18 feet deep and held the human remains of one of the last rulers.",
+      "old": -1,
+      "part": "cemetery",
+      "place": "Kerma",
+      "quote": "It measures 50 feet in diameter and about 18 feet deep and held the remains of one of Kerma's last kings.",
+      "source": {
+        "class": "independent",
+        "credit": "Matt Stirn, Archaeology Magazine · 2020",
+        "title": "A Nubian Kingdom Rises",
+        "url": "https://archaeology.org/issues/september-october-2020/features/sudan-kerma-nubian-kingdom/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "kerma-9a900c33",
+      "kind": "observation",
+      "note": "Four burial mounds at the southern edge of the cemetery exceed 90 m in diameter.",
+      "old": -1,
+      "part": "cemetery",
+      "place": "Kerma",
+      "quote": "The site includes at its southern boundary burial mounds, with four extending upwards of 90 metres (300 feet) in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kerma",
+        "url": "https://en.wikipedia.org/wiki/Kerma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kerma-9f1c9ed7",
+      "kind": "phase",
+      "note": "Early Kerma runs from about 2500 to 2050 BC.",
+      "old": 4500,
+      "part": "chronology",
+      "place": "Kerma",
+      "quote": "Early Kerma (c. 2500–2050 BC) C-Group Phase Ia–Ib",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kerma",
+        "url": "https://en.wikipedia.org/wiki/Kerma"
+      },
+      "young": 4050
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "kerma-af9e127c",
+      "kind": "observation",
+      "note": "A bronze workshop with several forges was built inside the walls of the central temple quarter.",
+      "old": -1,
+      "part": "workshops",
+      "place": "Kerma",
+      "quote": "It is within the walls of the religious center that a bronze workshop was built. The workshop consisted of multiple forges and the artisans' techniques appear to have been quite elaborate.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kerma",
+        "url": "https://en.wikipedia.org/wiki/Kerma"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "kerma-b8a96fa3",
+      "kind": "phase",
+      "note": "The Western Deffufa was built after 1750 BC, in the Classic Kerma period.",
+      "old": 3750,
+      "part": "construction sequence and reuse",
+      "place": "Western Deffufa",
+      "quote": "Kerma later developed into a large urban center that was built around a large adobe temple known as the Western Deffufa, which was built after 1750 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kerma",
+        "url": "https://en.wikipedia.org/wiki/Kerma"
+      },
+      "young": 3580
+    }
+  ],
+  "images": [
+    {
+      "author": "Jac Strijbos8",
+      "credit": "Jac Strijbos8 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kerma · Statues found at Kerma. Identification of pharaohs : 1 and 3. Tanoutamon (664-656), 25th dynasty, H. 196 and 213 cm; 2. Taharqo (or Taharqa, 690-664), 25th dynasty, H 255 cm; 4. Anlamani, king of…",
+      "license": "CC BY-SA 3.0",
+      "place": "Kerma",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Beelden_van_Kerma.jpg/500px-Beelden_van_Kerma.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Beelden_van_Kerma.jpg"
+    },
+    {
+      "author": "Lassi",
+      "credit": "Lassi · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kerma · Kerma ancient city, Sudan",
+      "license": "CC BY-SA 4.0",
+      "place": "Kerma",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Kerma_city.JPG/500px-Kerma_city.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Kerma_city.JPG"
+    },
+    {
+      "author": "Matthias Gehricke",
+      "credit": "Matthias Gehricke · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Kerma · In the middle the Deffufa, religious power centre; above left the circular “hut” (14 m diameter) that must have served as audience chamber or stateroom for the king. More information on the site of…",
+      "license": "CC BY-SA 4.0",
+      "place": "Kerma",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Model_Kerma_capital.jpg/500px-Model_Kerma_capital.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Model_Kerma_capital.jpg"
+    },
+    {
+      "author": "Tumbler12",
+      "credit": "Tumbler12 · CC0",
+      "kind": "Images",
+      "label": "Kerma · Illustration from \"Excavations at Kerma\" by George A. Reisner, printed in 1923.",
+      "license": "CC0",
+      "place": "Kerma",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/ReisnerKerma.jpg/500px-ReisnerKerma.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:ReisnerKerma.jpg"
+    }
+  ],
+  "site": "Kerma"
+}

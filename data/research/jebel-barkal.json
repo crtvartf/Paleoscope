@@ -1,0 +1,318 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "jebel-barkal-29981b2d",
+      "kind": "observation",
+      "note": "The earliest occupation is known only from scattered potsherds.",
+      "old": -1,
+      "part": "general",
+      "place": "Jebel Barkal",
+      "quote": "(This occupation is so far known only from scattered potsherds.)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jebel Barkal",
+        "url": "https://en.wikipedia.org/wiki/Jebel_Barkal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "jebel-barkal-3c6616e6",
+      "kind": "observation",
+      "note": "The hill is 104 m tall with a flat top.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Jebel Barkal",
+      "quote": "The Jebel is 104 meters tall, has a flat top, and came to have religious significance for both ancient Kush and ancient Egyptian occupiers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jebel Barkal",
+        "url": "https://en.wikipedia.org/wiki/Jebel_Barkal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jebel-barkal-42e70c64",
+      "kind": "observation",
+      "note": "The Amun temple complex grew to over 150 m long.",
+      "old": -1,
+      "part": "temple plan",
+      "place": "Temple of Amun, Jebel Barkal",
+      "quote": "The whole temple complex became over 150 metres (490 ft) long.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple of Amun, Jebel Barkal",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Amun,_Jebel_Barkal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "mudbrick"
+      ],
+      "id": "jebel-barkal-4b048a4f",
+      "kind": "observation",
+      "note": "A hall of 50 columns has sandstone pillars, foundations and entrances, with the other walls of unbaked brick.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Temple of Amun, Jebel Barkal",
+      "quote": "For the second step, a large hall with 50 columns, was built. Only the pillars, foundation walls, and entrances were made of sandstone, the remaining walls were of unbaked bricks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple of Amun, Jebel Barkal",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Amun,_Jebel_Barkal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "jebel-barkal-579f7cfc",
+      "kind": "observation",
+      "note": "A palace (B1500) has a kitchen compound in its western part and a foundation system under its central part.",
+      "old": -1,
+      "part": "palace",
+      "place": "Jebel Barkal",
+      "quote": "Presentation of the results from the seasons 2016 and 2017 by the Italian Archaeological Mission in Sudan - Jebel Barkal, with two main 'foci': the kitchen compound in the western sector of the palace, and the foundations system in the monumental central part of the same building.",
+      "source": {
+        "class": "curated",
+        "credit": "Ciampini EM · 2024",
+        "title": "Natakamani Palace at Jebel Barkal. Old information and news on B1500",
+        "url": "https://doi.org/10.2307/jj.21275883.28"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "jebel-barkal-61945bb0",
+      "kind": "observation",
+      "note": "A cache of colossal statues of Nubian kings was found at the site.",
+      "old": -1,
+      "part": "statues",
+      "place": "Jebel Barkal",
+      "quote": "at Gebel Barkal Reisner unearthed a cache of colossal statues of Nubian kings.",
+      "source": {
+        "class": "curated",
+        "credit": "Der Manuelian P · 2022",
+        "title": "A Mystery Solved: The Nubian Pyramids of Gebel Barkal and Nuri",
+        "url": "https://doi.org/10.1093/oso/9780197628935.003.0015"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "jebel-barkal-aa365e37",
+      "kind": "observation",
+      "note": "The carved and painted chambers of the temple of Mut are well preserved.",
+      "old": -1,
+      "part": "temples",
+      "place": "Jebel Barkal",
+      "quote": "The carved wall painted chambers of the Temple of Mut are well preserved.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jebel Barkal",
+        "url": "https://en.wikipedia.org/wiki/Jebel_Barkal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "jebel-barkal-aaf376c2",
+      "kind": "observation",
+      "note": "25 pyramids stand beside the hill in two groups.",
+      "old": -1,
+      "part": "pyramids",
+      "place": "Jebel Barkal",
+      "quote": "The pyramids here are located beside the mountain of Jebel Barkal and consist of 25 pyramids that are split into 2 areas.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nubian pyramids",
+        "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jebel-barkal-c3a28e26",
+      "kind": "interpretation",
+      "note": "Kendall and Mohamed argue that Egyptians saw the hill as a home of a primeval form of Amun of Karnak.",
+      "old": -1,
+      "part": "general",
+      "place": "Jebel Barkal",
+      "quote": "Following their conquest of Kush, the Egyptians identified this hill as a residence of a primeval aspect (“ka”) of Amun of Karnak, whom they depicted locally as a ram-headed man but who is revealed here to be a form of Kamutef.",
+      "source": {
+        "class": "curated",
+        "credit": "Kendall T, Mohamed EHA · 2021",
+        "title": "Jebel Barkal: \"Karnak\" of Kush",
+        "url": "https://doi.org/10.1093/oxfordhb/9780190496272.013.22"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "jebel-barkal-ca1e70d3",
+      "kind": "observation",
+      "note": "An earlier stone phase of the temple is built of talatat, small brick-like stone blocks.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Temple of Amun, Jebel Barkal",
+      "quote": "The use of brick-like stone blocks called talatat, help date this expansion to Amenhotep IV as he invented the bricks and was mainly used during his reign.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple of Amun, Jebel Barkal",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Amun,_Jebel_Barkal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "jebel-barkal-d78ade4d",
+      "kind": "observation",
+      "note": "Green glazed tiles were laid on the roof and floor under the portico before the pylon.",
+      "old": -1,
+      "part": "surfaces",
+      "place": "Temple of Amun, Jebel Barkal",
+      "quote": "Another notable improvement to the temple was the green glazed titles that were added to the roof and floor under the portico in front of the pylon.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple of Amun, Jebel Barkal",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Amun,_Jebel_Barkal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jebel-barkal-d98d8395",
+      "kind": "phase",
+      "note": "Thutmose III took the site around 1450 BCE and built a fortified settlement there.",
+      "old": 3450,
+      "part": "construction sequence and reuse",
+      "place": "Jebel Barkal",
+      "quote": "Around 1450 BCE, the Egyptian pharaoh Thutmose III conquered Jebel Barkal and built a fortified settlement (Egyptian menenu) there as the southern limit of the Egyptian empire.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jebel Barkal",
+        "url": "https://en.wikipedia.org/wiki/Jebel_Barkal"
+      },
+      "young": 3450
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jebel-barkal-df25a063",
+      "kind": "observation",
+      "note": "At least 13 temples stand around the hill, built and rebuilt over more than 1,500 years.",
+      "old": -1,
+      "part": "temples",
+      "place": "Jebel Barkal",
+      "quote": "The ruins around Jebel Barkal include at least 13 temples that were built, renovated, and expanded over a period of over 1,500 years.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jebel Barkal",
+        "url": "https://en.wikipedia.org/wiki/Jebel_Barkal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jebel-barkal-e9438ed2",
+      "kind": "phase",
+      "note": "Piye enlarged the Amun temple around 740 BCE.",
+      "old": 2740,
+      "part": "construction sequence and reuse",
+      "place": "Temple of Amun, Jebel Barkal",
+      "quote": "The expansion of the temple was to show the success of his conquest of Egypt around 740 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple of Amun, Jebel Barkal",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_Amun,_Jebel_Barkal"
+      },
+      "young": 2740
+    }
+  ],
+  "images": [
+    {
+      "author": "LassiHU",
+      "credit": "LassiHU · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Jebel Barkal · Pyramids in Gebel Barkal Southern group",
+      "license": "CC BY-SA 4.0",
+      "place": "Jebel Barkal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Barkal_pyramids_south.jpg/500px-Barkal_pyramids_south.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Barkal_pyramids_south.jpg"
+    },
+    {
+      "author": "Tangopaso",
+      "credit": "Tangopaso · Public domain",
+      "kind": "Images",
+      "label": "Jebel Barkal · Djed amulet, Gebel Barkal, 25th Dynasty. Ânkh-Djed-Ouas (British Museum, EA 54412)",
+      "license": "Public domain",
+      "place": "Jebel Barkal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Djed_amulet%2C_Gebel_Barkal%2C_25th_Dynasty._%C3%82nkh-Djed-Ouas_%28British_Museum%2C_EA_54412%29.jpg/500px-Djed_amulet%2C_Gebel_Barkal%2C_25th_Dynasty._%C3%82nkh-Djed-Ouas_%28British_Museum%2C_EA_54412%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Djed_amulet,_Gebel_Barkal,_25th_Dynasty._%C3%82nkh-Djed-Ouas_(British_Museum,_EA_54412).jpg"
+    },
+    {
+      "author": "Hans Ollermann",
+      "credit": "Hans Ollermann · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Jebel Barkal · Exhibition Nubia, Land of the Black Pharaohs – Golden Bracelet found in the tomb of a member of the Royal Family in Gebel Barkal Exhibition NUBIA Land of the Black Pharaohs - Drents Museum, Assen,…",
+      "license": "CC BY-SA 2.0",
+      "place": "Jebel Barkal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Exhibition_Nubia%2C_Land_of_the_Black_Pharaohs_%E2%80%93_Golden_Bracelet_found_in_the_tomb_of_a_member_of_the_Royal_Family_in_Gebel_Barkal.jpg/500px-Exhibition_Nubia%2C_Land_of_the_Black_Pharaohs_%E2%80%93_Golden_Bracelet_found_in_the_tomb_of_a_member_of_the_Royal_Family_in_Gebel_Barkal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Exhibition_Nubia,_Land_of_the_Black_Pharaohs_%E2%80%93_Golden_Bracelet_found_in_the_tomb_of_a_member_of_the_Royal_Family_in_Gebel_Barkal.jpg"
+    },
+    {
+      "author": "LassiHU",
+      "credit": "LassiHU · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Jebel Barkal · Gebel Barkal in Nubia (Sudan)",
+      "license": "CC BY-SA 4.0",
+      "place": "Jebel Barkal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Gebel_Barkal.jpg/500px-Gebel_Barkal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gebel_Barkal.jpg"
+    }
+  ],
+  "site": "Jebel Barkal"
+}

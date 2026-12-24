@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tzintzuntzan-16676f0c",
+      "kind": "observation",
+      "note": "Stone taken from the five yácatas went into the colonial monastery complex.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Tzintzuntzan",
+      "quote": "Their monastery complex was built in part from stones taken five yácata pyramids of the ceremonial center.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tzintzuntzan (Mesoamerican site) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "tzintzuntzan-182a18d5",
+      "kind": "observation",
+      "note": "About sixty burials have been found in the yácatas; three of the yácatas remain unreconstructed.",
+      "old": -1,
+      "part": "yácatas",
+      "place": "Tzintzuntzan",
+      "quote": "of which about sixty have been found. The burials that have been excavated contain rich grave goods and are probably of kings and high priests. Three of the yácatas remain unreconstructed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tzintzuntzan (Mesoamerican site) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "tzintzuntzan-2653e37b",
+      "kind": "phase",
+      "note": "Charcoal from a burned floor at the site is radiocarbon-dated to A.D. 1294–1426.",
+      "old": 706,
+      "part": "Great Platform",
+      "place": "Tzintzuntzan",
+      "quote": "This is younger than 14C‐dated charcoal from the same burned floor (A.D. 1294–1426).",
+      "source": {
+        "class": "curated",
+        "credit": "Juan Morales, Avto Goguitchaichvili et al. · 2012",
+        "title": "Rock-Magnetic and Archaeointensity Investigation of Pottery and a Burned Floor at the Tzintzuntzan Archaeological Site, Western Mexico",
+        "url": "https://doi.org/10.1002/gea.21426"
+      },
+      "young": 574
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "tzintzuntzan-615f9feb",
+      "kind": "observation",
+      "note": "Each yácata has a core of piled-up rubble faced with stone slabs carved with spirals, circles and other geometric designs.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Tzintzuntzan",
+      "quote": "The core of each of these structures is piled-up rubble which was then faced with stone slabs decorated with spirals, circles and other geometric designs and petroglyphs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tzintzuntzan (Mesoamerican site) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tzintzuntzan-73ec136f",
+      "kind": "phase",
+      "note": "The city's founding is put most likely at 1450.",
+      "old": 550,
+      "part": "general",
+      "place": "Tzintzuntzan",
+      "quote": "The founding date of the city of Tzintzuntzan is most likely 1450, during the late post-classic period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tzintzuntzan (Mesoamerican site) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+      },
+      "young": 550
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tzintzuntzan-870dcb30",
+      "kind": "observation",
+      "note": "The ceremonial centre sits on a large artificial platform cut into Yahuarato hill above the northeast shore of Lake Pátzcuaro.",
+      "old": -1,
+      "part": "Great Platform",
+      "place": "Tzintzuntzan",
+      "quote": "It is situated on a large artificial platform excavated into Yahuarato hill overlooking Lake Pátzcuaro from the northeast shore.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tzintzuntzan (Mesoamerican site) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tzintzuntzan-8767bd9c",
+      "kind": "observation",
+      "note": "No trace of stucco has been found on the yácatas.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Tzintzuntzan",
+      "quote": "Another distinction of this and other Purépecha architecture is that no indication of stucco has ever been found.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tzintzuntzan (Mesoamerican site) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "point",
+        "tool"
+      ],
+      "id": "tzintzuntzan-8a7e1e3c",
+      "kind": "observation",
+      "note": "Excavations at Yácata 3 recovered bifacial arrowheads and obsidian bloodletters.",
+      "old": -1,
+      "part": "yácatas",
+      "place": "Tzintzuntzan",
+      "quote": "Excavations at Yacata 3 recovered bifacial arrowheads and obsidian bloodletters associated with disturbed offerings.",
+      "source": {
+        "class": "curated",
+        "credit": "David P. Walton · 2017",
+        "title": "Lithic Production and Consumption Patterns from the Great Platform at Late Postclassic (A.D. 1350–1525) Tzintzuntzan, Mexico",
+        "url": "https://doi.org/10.1080/00934690.2017.1286720"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "tzintzuntzan-8fce8c0e",
+      "kind": "observation",
+      "note": "The five yácatas are roughly keyhole-shaped and joined at the back by stepped pyramidal platforms.",
+      "old": -1,
+      "part": "yácatas",
+      "place": "Tzintzuntzan",
+      "quote": "The five structures are roughly keyhole shaped, linked together at the back by stepped pyramidal platforms.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tzintzuntzan (Mesoamerican site) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "tzintzuntzan-9cecb840",
+      "kind": "interpretation",
+      "note": "Punzo Díaz proposes a construction sequence for the Great Platform from survey and new radiocarbon dates.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Tzintzuntzan",
+      "quote": "Relying on various technologies and new radiocarbon dates, this paper proposes how and when the construction of this important group of buildings in the ancient city of Tzintzuntzan (Michoacan, Mexico) was carried out.",
+      "source": {
+        "class": "curated",
+        "credit": "José Luis Punzo Díaz · 2020",
+        "title": "La construcción de la Gran Plataforma de Tzintzuntzan, México: primeras fechas y una propuesta constructiva",
+        "url": "https://doi.org/10.5281/zenodo.4383666"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tzintzuntzan-c58384c6",
+      "kind": "interpretation",
+      "note": "Wikipedia compares the fitted facing slabs to Inca masonry.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Tzintzuntzan",
+      "quote": "These fitted stone slabs are similar to the masonry used by the Incas in South America.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tzintzuntzan (Mesoamerican site) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro",
+        "reuse"
+      ],
+      "id": "tzintzuntzan-c9d48d04",
+      "kind": "observation",
+      "note": "The engraved facing slabs (janamus) were used as wall facing at the site and were later reused in the Franciscan convent.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Tzintzuntzan",
+      "quote": "En este trabajo se estudian las losas —en purépecha janamus— con motivos grabados empleadas por los tarascos como revestimiento arquitectónico en dos espacios de carácter ceremonial ubicados en Tzintzuntzan",
+      "source": {
+        "class": "curated",
+        "credit": "Verónica Hernández Díaz · 2010",
+        "title": "El reúso colonial de los janamus en Tzintzuntzan, Michoacán",
+        "url": "https://doi.org/10.22201/iie.18703062e.2010.96.2305"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layered"
+      ],
+      "id": "tzintzuntzan-e9c15f54",
+      "kind": "observation",
+      "note": "Openings between Yácatas 3 and 4 expose older buried structures: three sets of stairs and part of a circular wall.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Tzintzuntzan",
+      "quote": "Between Yácatas 3 and 4, openings into the Grand Platform have been dug to reveal some of these structures, which include three sets of stairs and part of a circular wall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tzintzuntzan (Mesoamerican site) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tzintzuntzan-f6838e5e",
+      "kind": "observation",
+      "note": "The Great Platform is a flat surface of 450m by 250m cut into the hillside.",
+      "old": -1,
+      "part": "Great Platform",
+      "place": "Tzintzuntzan",
+      "quote": "The Grand Platform is a large flat surface of 450m by 250m excavated into the side of the hill on which the yácata pyramids and other structures rest.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tzintzuntzan (Mesoamerican site) - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tzintzuntzan_(Mesoamerican_site)"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tzintzuntzan · Fourth yacata pyramid on the south end of the line in Tzintzuntzan",
+      "license": "CC BY-SA 3.0",
+      "place": "Tzintzuntzan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/4thYacatatztztz.JPG/500px-4thYacatatztztz.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:4thYacatatztztz.JPG"
+    },
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tzintzuntzan · Bronze tools and bells on display at the site museum of Tzintzuntzan",
+      "license": "CC BY-SA 3.0",
+      "place": "Tzintzuntzan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/BronzeTztztz.JPG/500px-BronzeTztztz.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:BronzeTztztz.JPG"
+    },
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tzintzuntzan · Yacata pyramid showing some of the facing. The pyramids were built of basalt slabs covered in red volcanic rock. At Tzintzuntzan",
+      "license": "CC BY-SA 3.0",
+      "place": "Tzintzuntzan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/FacingYacatatztztz.JPG/500px-FacingYacatatztztz.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:FacingYacatatztztz.JPG"
+    },
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tzintzuntzan · View of Lake Patzcuaro from the Tzintzuntzan archeological site",
+      "license": "CC BY-SA 3.0",
+      "place": "Tzintzuntzan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/LakePatztztztz.JPG/500px-LakePatztztztz.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:LakePatztztztz.JPG"
+    }
+  ],
+  "site": "Tzintzuntzan"
+}

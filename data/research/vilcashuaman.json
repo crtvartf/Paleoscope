@@ -1,0 +1,291 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "vilcashuaman-02095eab",
+      "kind": "observation",
+      "note": "The ushnu has four platforms, but five can be seen from the west side.",
+      "old": -1,
+      "part": "ushnu",
+      "place": "Vilcashuamán",
+      "quote": "Being the tallest known ushnu it has 4 platforms, but observed form the west side one can see 5 platforms.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ushnu",
+        "url": "https://en.wikipedia.org/wiki/Ushnu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "vilcashuaman-15c8b4d0",
+      "kind": "observation",
+      "note": "The ushnu sector covers 3.0033 ha and the Templo del Sol y de la Luna sector 1.0027 ha.",
+      "old": -1,
+      "part": "general",
+      "place": "Vilcashuamán",
+      "quote": "Ushnu, con un área total de 3.0033 hectáreas; Templo del Sol y de la Luna, con una extensión de 1.0027 hectáreas",
+      "source": {
+        "class": "independent",
+        "credit": "El Peruano",
+        "title": "Sunarp inscribió cuatro sectores del complejo arqueológico de Vilcashuamán",
+        "url": "https://elperuano.pe/noticia/124748-sunarp-inscribio-cuatro-sectores-del-complejo-arqueologico-de-vilcashuaman"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "vilcashuaman-18a8affc",
+      "kind": "observation",
+      "note": "The top stone, the Seat of the Inca, carries carvings; Cieza de León says it was once covered with gold leaf.",
+      "old": -1,
+      "part": "ushnu",
+      "place": "Vilcashuamán",
+      "quote": "In its upper platform is a large stone with unique carvings that is known as the Seat of the Inca (Asiento del Inca); this seat, according to Cieza de León, was once covered with gold leaf.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Vilcashuamán",
+        "url": "https://en.wikipedia.org/wiki/Vilcashuamán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "vilcashuaman-418e8349",
+      "kind": "interpretation",
+      "note": "Cavero attributes the extra platform seen from the west to past restoration.",
+      "old": -1,
+      "part": "ushnu",
+      "place": "Vilcashuamán",
+      "quote": "According to Cavero this may be due to restoration works carried out in the past.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ushnu",
+        "url": "https://en.wikipedia.org/wiki/Ushnu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "vilcashuaman-4f555359",
+      "kind": "observation",
+      "note": "Water pockets inside the ushnu and the Templo del Sol have shifted and collapsed some walls.",
+      "old": -1,
+      "part": "present state",
+      "place": "Vilcashuamán",
+      "quote": "tanto el Ushnu como el Templo del Sol y la Luna presentan bolsones de agua en su interior, lo que ha ocasionado desplazamientos y colapsos en algunos de sus muros.",
+      "source": {
+        "class": "curated",
+        "credit": "Comisión de Cultura, Congreso de la República del Perú · 2025",
+        "title": "Visita al Ushnu ceremonial de Vilcas Huamán",
+        "url": "https://www3.congreso.gob.pe/comisiones2025/cultura/81632-visita-al-ushnu-ceremonial-de-vilcas-huaman/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "vilcashuaman-5385345c",
+      "kind": "observation",
+      "note": "The site lies at 3,490 m on the eastern slopes of the Andes.",
+      "old": -1,
+      "part": "setting",
+      "place": "Vilcashuamán",
+      "quote": "It is located at an altitude of 3,490 m on the eastern slopes of the Andes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Vilcashuamán",
+        "url": "https://en.wikipedia.org/wiki/Vilcashuamán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "vilcashuaman-6e41012b",
+      "kind": "interpretation",
+      "note": "The congressional visit report links the ushnu to sun worship and territorial administration.",
+      "old": -1,
+      "part": "ushnu",
+      "place": "Vilcashuamán",
+      "quote": "constituye un antiguo centro de poder inca, vinculado al culto al sol y a la administración territorial",
+      "source": {
+        "class": "curated",
+        "credit": "Comisión de Cultura, Congreso de la República del Perú · 2025",
+        "title": "Visita al Ushnu ceremonial de Vilcas Huamán",
+        "url": "https://www3.congreso.gob.pe/comisiones2025/cultura/81632-visita-al-ushnu-ceremonial-de-vilcas-huaman/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "vilcashuaman-6ee0903c",
+      "kind": "observation",
+      "note": "The ushnu is sinking because water collects at its base.",
+      "old": -1,
+      "part": "present state",
+      "place": "Vilcashuamán",
+      "quote": "El Ushnu, una construcción piramidal trunca única en el Perú, presenta hundimientos debido a la acumulación de agua en su base",
+      "source": {
+        "class": "curated",
+        "credit": "Comisión de Cultura, Congreso de la República del Perú · 2025",
+        "title": "Visita al Ushnu ceremonial de Vilcas Huamán",
+        "url": "https://www3.congreso.gob.pe/comisiones2025/cultura/81632-visita-al-ushnu-ceremonial-de-vilcas-huaman/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "vilcashuaman-75309139",
+      "kind": "observation",
+      "note": "The Templo del Sol is of polished, dressed stone in three stepped terraces, and a colonial church stands on its base.",
+      "old": -1,
+      "part": "Templo del Sol",
+      "place": "Vilcashuamán",
+      "quote": "El primero, es una construcción en piedra pulida y labrada y presenta tres terrazas escalonadas. Sobre sus bases se construyó el templo de San Juan Bautista, durante la colonia.",
+      "source": {
+        "class": "independent",
+        "credit": "El Peruano",
+        "title": "Sunarp inscribió cuatro sectores del complejo arqueológico de Vilcashuamán",
+        "url": "https://elperuano.pe/noticia/124748-sunarp-inscribio-cuatro-sectores-del-complejo-arqueologico-de-vilcashuaman"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "vilcashuaman-8306778c",
+      "kind": "interpretation",
+      "note": "Wikipedia describes Vilcashuamán as an Inca administrative centre founded after the conquest of the Chankas and Pocras.",
+      "old": -1,
+      "part": "general",
+      "place": "Vilcashuamán",
+      "quote": "Vilcashuamán was an Inca administrative center, established after the Incas conquered the Chankas and the Pocras.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Vilcashuamán",
+        "url": "https://en.wikipedia.org/wiki/Vilcashuamán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "vilcashuaman-ac56e53f",
+      "kind": "observation",
+      "note": "El Peruano describes five superimposed platforms of precisely cut and fitted stones.",
+      "old": -1,
+      "part": "ushnu",
+      "place": "Vilcashuamán",
+      "quote": "El Ushno es una pirámide trunca escalonada de cinco plataformas superpuestas. Las piedras que componen la construcción fueron talladas y ensambladas con gran precisión.",
+      "source": {
+        "class": "independent",
+        "credit": "El Peruano",
+        "title": "Sunarp inscribió cuatro sectores del complejo arqueológico de Vilcashuamán",
+        "url": "https://elperuano.pe/noticia/124748-sunarp-inscribio-cuatro-sectores-del-complejo-arqueologico-de-vilcashuaman"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "vilcashuaman-d253fe8d",
+      "kind": "observation",
+      "note": "Original ushnu stones were taken by earlier townspeople for their own buildings.",
+      "old": -1,
+      "part": "present state",
+      "place": "Vilcashuamán",
+      "quote": "se contempla la devolución de piedras originales del Ushnu que fueron utilizadas por antiguos pobladores para sus construcciones.",
+      "source": {
+        "class": "curated",
+        "credit": "Comisión de Cultura, Congreso de la República del Perú · 2025",
+        "title": "Visita al Ushnu ceremonial de Vilcas Huamán",
+        "url": "https://www3.congreso.gob.pe/comisiones2025/cultura/81632-visita-al-ushnu-ceremonial-de-vilcas-huaman/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "vilcashuaman-e01ed832",
+      "kind": "observation",
+      "note": "The ushnu base measures 24 by 26 m and it is 8 m high.",
+      "old": -1,
+      "part": "ushnu",
+      "place": "Vilcashuamán",
+      "quote": "Its base is 24 by 26 metres (79 by 85 ft) and its height is 8 metres (26 ft).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ushnu",
+        "url": "https://en.wikipedia.org/wiki/Ushnu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "vilcashuaman-fe5c8ae3",
+      "kind": "observation",
+      "note": "A double-jamb gate on the east leads to a stair up to a finely carved double-seat monolith.",
+      "old": -1,
+      "part": "ushnu",
+      "place": "Vilcashuamán",
+      "quote": "On the East side there is a double jamb entrance gate with a stairway leading to the top where a finely carved double seat monolith is found.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ushnu",
+        "url": "https://en.wikipedia.org/wiki/Ushnu"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "manuel machuca saavedra",
+      "credit": "manuel machuca saavedra · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Vilcashuamán · Vilcashuamán was an Inca administrative center, established after the Incas conquered the Chancas and the Pocras. According to chroniclers, Vilcashuamán was home to 40,000 people. The city was…",
+      "license": "CC BY-SA 4.0",
+      "place": "Vilcashuamán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Ayacucho54719.jpg/500px-Ayacucho54719.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ayacucho54719.jpg"
+    },
+    {
+      "author": "Marco Antonio Ochante Martínez",
+      "credit": "Marco Antonio Ochante Martínez · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Vilcashuamán · Vilcashuamán 02 - Ayacucho - Perú",
+      "license": "CC BY-SA 4.0",
+      "place": "Vilcashuamán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Vilcashuam%C3%A1n_02_-_Ayacucho_-_Per%C3%BA.jpg/500px-Vilcashuam%C3%A1n_02_-_Ayacucho_-_Per%C3%BA.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Vilcashuam%C3%A1n_02_-_Ayacucho_-_Per%C3%BA.jpg"
+    }
+  ],
+  "site": "Vilcashuamán"
+}

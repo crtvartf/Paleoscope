@@ -1,0 +1,320 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "mahabalipuram-14b6daca",
+      "kind": "observation",
+      "note": "The Shore Temple is 60 feet (18 m) high, a stepped tower of five tiers.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Shore Temple",
+      "quote": "The 60-foot (18 m)-high temple has a 50-square-foot (4.6 m2) plan. It is a stepped pyramidal tower, arranged in five tiers with Shiva iconography.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Group of Monuments at Mahabalipuram",
+        "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "mahabalipuram-14e03ab4",
+      "kind": "observation",
+      "note": "The Dharmaraja Ratha has a square plan in a 26.75 by 20.67 ft frame and is 35.67 feet high.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pancha Rathas",
+      "quote": "The Dharmaraja ratha has a square floor plan within a rectangular frame (26.75 ft x 20.67 ft), and is 35.67 feet high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Group of Monuments at Mahabalipuram",
+        "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mahabalipuram-3a7558c0",
+      "kind": "phase",
+      "note": "The ratha temples were built between 630 and 668 CE.",
+      "old": 1370,
+      "part": "dating",
+      "place": "Pancha Rathas",
+      "quote": "ratha temples with monolithic processional chariots, built between 630 and 668",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Group of Monuments at Mahabalipuram",
+        "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+      },
+      "young": 1332
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "mahabalipuram-497fae1a",
+      "kind": "observation",
+      "note": "Remains show the rock-cut halls were once plastered and painted.",
+      "old": -1,
+      "part": "surface",
+      "place": "Mahabalipuram",
+      "quote": "The caves here were once plastered and painted as indicated by the remains.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Group of Monuments Mahabalipuram (1984), Tamil Nadu",
+        "url": "https://asi.nic.in/pages/WorldHeritageMahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "chisel",
+        "cave"
+      ],
+      "id": "mahabalipuram-54a88784",
+      "kind": "observation",
+      "note": "Unfinished halls show grooves cut deep into the rock to rough out the colonnade before the hanging rock was cut away.",
+      "old": -1,
+      "part": "construction technique",
+      "place": "Mahabalipuram",
+      "quote": "Segments of the caves indicate that artisans worked with architects to mark off the colonnade, cutting deep grooves into the rock to create rough-hewn protuberances with margins.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Group of Monuments at Mahabalipuram",
+        "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "mahabalipuram-578f4875",
+      "kind": "observation",
+      "note": "The relief is carved across two granite boulders 27 m long and 9 m high.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Descent of the Ganges",
+      "quote": "The relief, consisting of Hindu mythology, is carved on two 27-metre-long (89 ft), 9-metre-high (30 ft) boulders.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Group of Monuments at Mahabalipuram",
+        "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "mahabalipuram-69b32eb3",
+      "kind": "observation",
+      "note": "The rathas are each carved out of a single rock, in a range of plans and elevations.",
+      "old": -1,
+      "part": "general",
+      "place": "Pancha Rathas",
+      "quote": "These monuments are carved out a single rock with choice of all known forms of plan and elevations.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Group of Monuments Mahabalipuram (1984), Tamil Nadu",
+        "url": "https://asi.nic.in/pages/WorldHeritageMahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged",
+        "chisel"
+      ],
+      "id": "mahabalipuram-6c34bf5f",
+      "kind": "observation",
+      "note": "Divers found a 10 m wall, a short flight of steps and chiselled stone blocks on the seabed 800 m from shore, about 27 feet deep.",
+      "old": -1,
+      "part": "submerged structures",
+      "place": "Mahabalipuram",
+      "quote": "found ruins of one of the six shore temples which, according to legend, were submerged, a 10-meter-long wall, a short flight of stairs, and chiselled stone blocks on the seabed, 800 meters from the shoreline, about 27 feet deep.",
+      "source": {
+        "class": "independent",
+        "credit": "Archaeology Wiki · 2016",
+        "title": "Sunken town found near Mamallapuram, India",
+        "url": "https://www.archaeology.wiki/blog/2016/03/23/sunken-town-found-mamallapuram-india"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mahabalipuram-70b960ad",
+      "kind": "interpretation",
+      "note": "Badrinarayanan dated the beach structures exposed in 2004 to the 9th century and suggested a 13th-century tsunami destroyed them.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Mahabalipuram",
+      "quote": "Badrinarayanan said in a BBC report that they dated to the 9th century and may have been destroyed by a 13th-century tsunami.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Group of Monuments at Mahabalipuram",
+        "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mahabalipuram-74c6986a",
+      "kind": "observation",
+      "note": "The December 2004 tsunami briefly exposed inscriptions and structures on the beach near Saluvankuppam.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Mahabalipuram",
+      "quote": "The December 2004 tsunami briefly exposed the beachfront near Saluvankuppam (now north of Mahabalipuram), revealing inscriptions and structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Group of Monuments at Mahabalipuram",
+        "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mahabalipuram-8d3783b4",
+      "kind": "observation",
+      "note": "A stepped ghat facing the sea was exposed south of the Shore Temple.",
+      "old": -1,
+      "part": "excavated structures",
+      "place": "Shore Temple",
+      "quote": "To the south of the Shore Temple was exposed a stepped ghat facing the sea.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Group of Monuments Mahabalipuram (1984), Tamil Nadu",
+        "url": "https://asi.nic.in/pages/WorldHeritageMahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "outcrop"
+      ],
+      "id": "mahabalipuram-9d84087a",
+      "kind": "observation",
+      "note": "The rathas were carved from natural boulders of diorite and granite lying in the sand.",
+      "old": -1,
+      "part": "stone",
+      "place": "Pancha Rathas",
+      "quote": "Their artists used naturally occurring blocks of diorite and granite in sand, carving legends in stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Group of Monuments at Mahabalipuram",
+        "url": "https://en.wikipedia.org/wiki/Group_of_Monuments_at_Mahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "mahabalipuram-c01a8757",
+      "kind": "observation",
+      "note": "The Dharmaraja, Arjuna and Draupadi rathas are square in plan, the Bhima and Ganesa rathas rectangular and the Sahadeva ratha apsidal.",
+      "old": -1,
+      "part": "plans",
+      "place": "Pancha Rathas",
+      "quote": "While the Dharmaraja, Arjuna and Draupadi rathas are square on plan, the Bhima and Ganesa rathas are rectangular and Sahadeva ratha apsidal.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Group of Monuments Mahabalipuram (1984), Tamil Nadu",
+        "url": "https://asi.nic.in/pages/WorldHeritageMahabalipuram"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mahabalipuram-d1df3fc8",
+      "kind": "phase",
+      "note": "The structural Shore Temple was built under Rajasimha, 700-728 CE.",
+      "old": 1300,
+      "part": "dating",
+      "place": "Shore Temple",
+      "quote": "the structural architecture was introduced on a grand scale by Pallava Rajasimha (AD 700-28), culminating in erection of the world famous Shore temple.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Group of Monuments Mahabalipuram (1984), Tamil Nadu",
+        "url": "https://asi.nic.in/pages/WorldHeritageMahabalipuram"
+      },
+      "young": 1272
+    }
+  ],
+  "images": [
+    {
+      "author": "Thurika",
+      "credit": "Thurika · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Mahabalipuram · The famous Shore Temple in Mahabalipuram which is a UNESCO World Heritage Site.",
+      "license": "CC BY-SA 2.0",
+      "place": "Mahabalipuram",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/01MahabalipuramShoreTemple.jpg/500px-01MahabalipuramShoreTemple.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:01MahabalipuramShoreTemple.jpg"
+    },
+    {
+      "author": "J.A.D. LLoyd",
+      "credit": "J.A.D. LLoyd · Public domain",
+      "kind": "Images",
+      "label": "Mahabalipuram · Raths Seven Pagodas",
+      "license": "Public domain",
+      "place": "Mahabalipuram",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/09Raths_Seven_Pagodas.jpg/500px-09Raths_Seven_Pagodas.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:09Raths_Seven_Pagodas.jpg"
+    },
+    {
+      "author": "Dibdin, Thomas Colman (1810-1893)",
+      "credit": "Dibdin, Thomas Colman (1810-1893) · Public domain",
+      "kind": "Images",
+      "label": "Mahabalipuram · Below: Mahishamardini cave temple On top of the rock: Olakkanesvara temple From the source, This is plate 20 from James Fergusson's 'Illustrations of the Rock Cut Temples of India'. Mamallapuram is…",
+      "license": "Public domain",
+      "place": "Mahabalipuram",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/1839_lithograph_of_a_structural_temple_on_top_of_a_cave_temple_in_Mamallapuram%2C_Tamil_Nadu_India.jpg/500px-1839_lithograph_of_a_structural_temple_on_top_of_a_cave_temple_in_Mamallapuram%2C_Tamil_Nadu_India.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1839_lithograph_of_a_structural_temple_on_top_of_a_cave_temple_in_Mamallapuram,_Tamil_Nadu_India.jpg"
+    },
+    {
+      "author": "Ms Sarah Welch",
+      "credit": "Ms Sarah Welch · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Mahabalipuram · Derivative work on the following wikimedia commons files: 19th century sketch of relief at a ratha Mamallapuram monument, Tamil Nadu India.jpg 19th century sketch of lion at Durga ratha Mamallapuram…",
+      "license": "CC BY-SA 4.0",
+      "place": "Mahabalipuram",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/19th_century_sketches_Mahabalipuram.jpg/500px-19th_century_sketches_Mahabalipuram.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:19th_century_sketches_Mahabalipuram.jpg"
+    }
+  ],
+  "site": "Mahabalipuram"
+}

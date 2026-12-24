@@ -1,0 +1,323 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "stonetype"
+      ],
+      "id": "quirigua-00f3cbf6",
+      "kind": "observation",
+      "note": "The stelae are carved from single blocks of red sandstone brought from quarries 5 km away.",
+      "old": -1,
+      "part": "monuments",
+      "place": "Quiriguá",
+      "quote": "The monuments at Quiriguá include unusually large stelae elaborately carved from single blocks of red sandstone, brought from quarries 5 kilometres (3 mi) away.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "relief"
+      ],
+      "id": "quirigua-3031fc9c",
+      "kind": "observation",
+      "note": "Zoomorph P weighs around 20 tons.",
+      "old": -1,
+      "part": "zoomorphs",
+      "place": "Quiriguá",
+      "quote": "Zoomorph P (which explorer Maudslay nicknamed The Great Turtle) was dedicated in 795 by \"Sky Xul\" and is a masterpiece of Mesoamerican art. It weighs around 20 tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "relief"
+      ],
+      "id": "quirigua-4b34a3cc",
+      "kind": "observation",
+      "note": "Stela E has a 10.6 m shaft including a buried butt of just under 3 m and weighs about 65 tons.",
+      "old": -1,
+      "part": "Stela E",
+      "place": "Quiriguá",
+      "quote": "Its total shaft measures 10.6 metres (35 ft) in height, including the buried portion holding it in place, which measures just under 3 metres (10 ft). This enormous monolith is the largest stone ever quarried by the ancient Maya and weighs approximately 65 tons",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "quirigua-546ce487",
+      "kind": "observation",
+      "note": "A flood buried the site surface under a deep layer of silt in the 6th or early 7th century.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Quiriguá",
+      "quote": "In the 6th or early 7th century a natural disaster caused a devastating flood of the Motagua Valley and buried the surface of the site under a deep layer of silt, completely changing the landscape.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "quirigua-62c2858c",
+      "kind": "observation",
+      "note": "The Great Plaza measures 325 m from north to south.",
+      "old": -1,
+      "part": "Great Plaza",
+      "place": "Quiriguá",
+      "quote": "This plaza measures 325 m (1,066 ft) from north to south and is the largest plaza in the whole Maya region.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "stonetype"
+      ],
+      "id": "quirigua-691d8b33",
+      "kind": "observation",
+      "note": "The stelae and zoomorphs are carved in sandstone without metal tools.",
+      "old": -1,
+      "part": "monuments",
+      "place": "Quiriguá",
+      "quote": "The artful production of monolithic stone monuments, carved in sandstone without the use of metal tools, is outstanding.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Archaeological Park and Ruins of Quirigua",
+        "url": "https://whc.unesco.org/en/list/149/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "quirigua-74a9bbaa",
+      "kind": "observation",
+      "note": "Platform 1A-1 is built of river cobbles and paved with stone slabs.",
+      "old": -1,
+      "part": "Great Plaza",
+      "place": "Quiriguá",
+      "quote": "The platform was built from river cobbles and was paved with stone slabs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "quirigua-82a149bc",
+      "kind": "observation",
+      "note": "Platform 3C-1, more than 32 m by more than 24 m, has rhyolite-block steps on its north and west sides.",
+      "old": -1,
+      "part": "Platform 3C-1",
+      "place": "Quiriguá",
+      "quote": "Platform 3C-1 itself turned out to be more than 32 m. north-south by more than 24 m. east-west, with rhyolite-block steps along both north and west sides.",
+      "source": {
+        "class": "curated",
+        "credit": "Wendy Ashmore · Expedition 23(1) · 1980",
+        "title": "Discovering Early Classic Quirigua",
+        "url": "https://www.penn.museum/sites/expedition/discovering-early-classic-quirigua/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "quirigua-88b61f2d",
+      "kind": "observation",
+      "note": "Ten centuries of flood silts bury and conceal most of the archaeological remains.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Quiriguá",
+      "quote": "the burial and effective concealment of the bulk of the archaeological remains by ten centuries’ worth of flood silts",
+      "source": {
+        "class": "curated",
+        "credit": "Wendy Ashmore · Expedition 23(1) · 1980",
+        "title": "Discovering Early Classic Quirigua",
+        "url": "https://www.penn.museum/sites/expedition/discovering-early-classic-quirigua/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "relief"
+      ],
+      "id": "quirigua-b661e8d7",
+      "kind": "observation",
+      "note": "Stela F is a 7.3 m high sandstone monolith.",
+      "old": -1,
+      "part": "Stela F",
+      "place": "Quiriguá",
+      "quote": "Stela F is an enormous 7.3-metre (24 ft) high monolith carved from sandstone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "quirigua-c59a92f9",
+      "kind": "observation",
+      "note": "Platform 1A-1 measures 100 by 85 m and rises 0.5 m above the southern part of the plaza.",
+      "old": -1,
+      "part": "Great Plaza",
+      "place": "Quiriguá",
+      "quote": "1A-1 is an enormous platform forming the northern part of the Great Plaza. It measures 100 by 85 metres (328 by 279 ft) and rises 0.5 metres (20 in) above the level of the southern part of the plaza.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "pigment"
+      ],
+      "id": "quirigua-d98f5377",
+      "kind": "observation",
+      "note": "Zoomorph B is a multi-ton boulder carved as a half-crocodile half-mountain beast, 4 m long, with traces of red pigment.",
+      "old": -1,
+      "part": "zoomorphs",
+      "place": "Quiriguá",
+      "quote": "it is a multi-ton boulder sculptured into a half-crocodile half-mountain beast. The hieroglyphic text on this monument consists entirely of full-figure glyphs. Traces of red pigment have been found on this zoomorph, which is 4 metres (13 ft) long.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "quirigua-edf6f793",
+      "kind": "interpretation",
+      "note": "Wikipedia attributes ancient damage at the city to major earthquakes on the Motagua Fault beneath it.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Quiriguá",
+      "quote": "Quiriguá was built directly over the Motagua Fault and the city suffered damage in ancient times as a result of major earthquakes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "quirigua-f3357ce5",
+      "kind": "phase",
+      "note": "Acropolis construction had begun by about 550 and all construction stopped by about 850.",
+      "old": 1450,
+      "part": "construction sequence and reuse",
+      "place": "Quiriguá",
+      "quote": "The site was occupied by 200, construction on the acropolis had begun by about 550, and an explosion of grander construction started in the 8th century. All construction had halted by about 850",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Quiriguá",
+        "url": "https://en.wikipedia.org/wiki/Quirigu%C3%A1"
+      },
+      "young": 1150
+    }
+  ],
+  "images": [
+    {
+      "author": "Jan Pešula",
+      "credit": "Jan Pešula · CC BY 2.5",
+      "kind": "Images",
+      "label": "Quiriguá · Stela E in Quiriguá, Guatemala, is 12 meters tall, making it the highest in Maya culture. It was erected on January 22, 771.",
+      "license": "CC BY 2.5",
+      "place": "Quiriguá",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/GT_Quirigua_StelaE.JPG/500px-GT_Quirigua_StelaE.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:GT_Quirigua_StelaE.JPG"
+    },
+    {
+      "author": "Ymblanter",
+      "credit": "Ymblanter · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Quiriguá · Stela depicting a maya queen trampling a captive, Quirigua, Guatemala. Late classic period (ca 653 CE). MUNAE, photo taken at the Maya exhibition at the Royal British Columbia Museum, Victoria,…",
+      "license": "CC BY-SA 4.0",
+      "place": "Quiriguá",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/MUNAE_Stela_depicting_a_maya_queen_trampling_a_captive.jpg/500px-MUNAE_Stela_depicting_a_maya_queen_trampling_a_captive.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MUNAE_Stela_depicting_a_maya_queen_trampling_a_captive.jpg"
+    },
+    {
+      "author": "Stuardo Herrera from Guatemala, Guatemala",
+      "credit": "Stuardo Herrera from Guatemala, Guatemala · CC BY 2.0",
+      "kind": "Images",
+      "label": "Quiriguá · View of the Acropolis across the Ballcourt Plaza, Quiriguá.",
+      "license": "CC BY 2.0",
+      "place": "Quiriguá",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/QuiriguaAcropolis.jpg/500px-QuiriguaAcropolis.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:QuiriguaAcropolis.jpg"
+    },
+    {
+      "author": "Stuardo Herrera from Guatemala, Guatemala",
+      "credit": "Stuardo Herrera from Guatemala, Guatemala · CC BY 2.0",
+      "kind": "Images",
+      "label": "Quiriguá · View of the Great Plaza of Quirigua looking north from the Acropolis.",
+      "license": "CC BY 2.0",
+      "place": "Quiriguá",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/QuiriguaGreatPlaza1.jpg/500px-QuiriguaGreatPlaza1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:QuiriguaGreatPlaza1.jpg"
+    }
+  ],
+  "site": "Quiriguá"
+}

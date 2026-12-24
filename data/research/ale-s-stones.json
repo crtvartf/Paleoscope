@@ -1,0 +1,314 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "ale-s-stones-03e38032",
+      "kind": "observation",
+      "note": "The ship setting is oval, 67 m long, of 59 large boulders weighing up to 5 tonnes each, the stones at each end markedly larger than the rest.",
+      "old": -1,
+      "part": "general",
+      "place": "Ale's Stones",
+      "quote": "It is a stone ship, oval in outline, with the stones at each end markedly larger than the rest. It is 67 m (220 ft) long formed by 59 large boulders, weighing up to 5 tonnes each.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ale's Stones",
+        "url": "https://en.wikipedia.org/wiki/Ale%27s_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "ale-s-stones-295a980b",
+      "kind": "phase",
+      "note": "Birch charcoal under an undisturbed boulder dates to 540-650 CE.",
+      "old": 1460,
+      "part": "construction sequence and reuse",
+      "place": "Ale's Stones",
+      "quote": "The archaeologists working on the project also found birch charcoal remains from 540 to 650 CE underneath an undisturbed boulder.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ale's Stones",
+        "url": "https://en.wikipedia.org/wiki/Ale%27s_Stones"
+      },
+      "young": 1350
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "ale-s-stones-3821a132",
+      "kind": "observation",
+      "note": "The one older sample, about 3500 BCE, came from soot-covered stones of an older hearth close to the ship setting.",
+      "old": -1,
+      "part": "surroundings",
+      "place": "Ale's Stones",
+      "quote": "The diverging sample came from soot-covered stones that are believed to be the remnants of an older hearth, found close to the ship setting.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ale's Stones",
+        "url": "https://en.wikipedia.org/wiki/Ale%27s_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ale-s-stones-3c2a7d0e",
+      "kind": "interpretation",
+      "note": "Its purpose is disputed: generally read as a grave monument or cult centre, by others as a sun calendar.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Ale's Stones",
+      "quote": "The function and purpose of Ale's stones is much disputed, and there are many different theories. It is generally believed to be a grave monument or a cult center, but another theory is that it is a sun calendar.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ale's Stones",
+        "url": "https://en.wikipedia.org/wiki/Ale%27s_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ale-s-stones-547f6b01",
+      "kind": "interpretation",
+      "note": "Howard Crowhurst proposes alignments of the ship to the summer solstice sunset and to lunar standstill moonsets.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Ale's Stones",
+      "quote": "Here we show the well-known alignment of this ship along the sunset direction on summer solstice. We propose also alignments of the stones along the northern possible moonset on major and minor lunar standstills.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ale's Stones",
+        "url": "https://en.wikipedia.org/wiki/Ale%27s_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ale-s-stones-57b38800",
+      "kind": "observation",
+      "note": "It is the largest preserved ship-setting in Sweden, on the Kåseberga ridge.",
+      "old": -1,
+      "part": "general",
+      "place": "Ale's Stones",
+      "quote": "This article deals with the largest preserved ship-setting in Sweden, Ale’s Stones, situated on the Kåseberga ridge in the south-eastern part of the province of Skåne.",
+      "source": {
+        "class": "curated",
+        "credit": "Bengt Söderberg, Annika Knarrström · 2015",
+        "title": "New light on Ale's Stones: A monumental ship-setting in the province of Skåne, Sweden",
+        "url": "https://journals.lub.lu.se/lar/article/view/21629"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ale-s-stones-5c5ee1ea",
+      "kind": "interpretation",
+      "note": "Mörner's team argues the setting is about 2,500 years old and an astronomical calendar.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Ale's Stones",
+      "quote": "But a team of researchers now argues it's really 2,500 years old, dating from the Scandinavian Bronze Age, and was built as an astronomical calendar with the same underlying geometry as England's Stonehenge.",
+      "source": {
+        "class": "independent",
+        "credit": "Live Science · 2012",
+        "title": "Is Sweden's 'Stonehenge' an astronomical calendar?",
+        "url": "https://www.livescience.com/19747-stonehenge-ales-stenar-astronomical-calendar.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "ale-s-stones-63fd1e4c",
+      "kind": "observation",
+      "note": "Of seven radiocarbon results, one is about 5,500 years old and six about 1,400 years old.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ale's Stones",
+      "quote": "The carbon-14 dating system for organic remains has provided seven results at the site. One indicates that the material is around 5,500 years old, whereas the remaining six indicate a date about 1,400 years ago.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ale's Stones",
+        "url": "https://en.wikipedia.org/wiki/Ale%27s_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ale-s-stones-7855e240",
+      "kind": "interpretation",
+      "note": "Strömberg suggests the boulders were taken from older monuments such as Neolithic passage tombs.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ale's Stones",
+      "quote": "they may have been taken from ancient monuments such as Neolithic passage tombs, cemeteries or cult places presumably from the Bronze Age",
+      "source": {
+        "class": "curated",
+        "credit": "Märta Strömberg · 2001",
+        "title": "Ale's Stones: A Monument of Recycled Boulders?",
+        "url": "https://journals.lub.lu.se/lar/article/view/21742"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "remains"
+      ],
+      "id": "ale-s-stones-82046bf3",
+      "kind": "observation",
+      "note": "A decorated clay pot with burned human bones lay inside the ship setting.",
+      "old": -1,
+      "part": "interior",
+      "place": "Ale's Stones",
+      "quote": "archaeologists found a decorated clay pot with burned human bones inside the ship setting.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ale's Stones",
+        "url": "https://en.wikipedia.org/wiki/Ale%27s_Stones"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "ale-s-stones-ccabeb33",
+      "kind": "phase",
+      "note": "The Swedish National Heritage Board sets construction at 1,400 BP, about 550 CE.",
+      "old": 1450,
+      "part": "construction sequence and reuse",
+      "place": "Ale's Stones",
+      "quote": "the Swedish National Heritage Board has set a suggested date of creation for Ale's Stones to 1,400 BP, which is the year 550 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ale's Stones",
+        "url": "https://en.wikipedia.org/wiki/Ale%27s_Stones"
+      },
+      "young": 1450
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "ale-s-stones-d5215579",
+      "kind": "observation",
+      "note": "Cup-marks occur on many stones, some near the bottom of boulders far below the surface.",
+      "old": -1,
+      "part": "boulders",
+      "place": "Ale's Stones",
+      "quote": "On many stones we noticed cupmarks in quire different positions. Most remarkable and surprising, however, was the discovery of cupmarks quite near the bottom of several boulders, far below the surface.",
+      "source": {
+        "class": "curated",
+        "credit": "Märta Strömberg · 2001",
+        "title": "Ale's Stones: A Monument of Recycled Boulders?",
+        "url": "https://journals.lub.lu.se/lar/article/view/21742"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ale-s-stones-d878f9f7",
+      "kind": "interpretation",
+      "note": "Archaeologist Martin Rundkvist says the calendar idea has no support among academic archaeologists.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Ale's Stones",
+      "quote": "The idea that the stone ship might have been an astronomical calendar has no supporters among academic archaeologists,",
+      "source": {
+        "class": "independent",
+        "credit": "Live Science · 2012",
+        "title": "Is Sweden's 'Stonehenge' an astronomical calendar?",
+        "url": "https://www.livescience.com/19747-stonehenge-ales-stenar-astronomical-calendar.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ale-s-stones-eab3be62",
+      "kind": "observation",
+      "note": "The ship setting has been restored on two occasions.",
+      "old": -1,
+      "part": "present state",
+      "place": "Ale's Stones",
+      "quote": "There are some complications as the ship-setting has been restored on two different occasions.",
+      "source": {
+        "class": "curated",
+        "credit": "Märta Strömberg · 2001",
+        "title": "Ale's Stones: A Monument of Recycled Boulders?",
+        "url": "https://journals.lub.lu.se/lar/article/view/21742"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Viswanth05",
+      "credit": "Viswanth05 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ale's Stones · This is a picture of an archaeological site or a monument in Sweden, number 08cd3afe-c7e8-43ea-bfc4-ef8c051e2168 in the RAÄ Fornsök database.",
+      "license": "CC BY-SA 4.0",
+      "place": "Ale's Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Ale_Stenar.jpg/500px-Ale_Stenar.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ale_Stenar.jpg"
+    },
+    {
+      "author": "Wikimalte",
+      "credit": "Wikimalte · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ale's Stones · Ales Stenar seen from about 4 m above ground Image taken using a monopod-mounted camera.",
+      "license": "CC BY-SA 4.0",
+      "place": "Ale's Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Ales_Stenar_from_pole_camera.jpg/500px-Ales_Stenar_from_pole_camera.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ales_Stenar_from_pole_camera.jpg"
+    },
+    {
+      "author": "Photo: David Castor",
+      "credit": "Photo: David Castor · CC BY 4.0",
+      "kind": "Images",
+      "label": "Ale's Stones · Ales stenar 29 maj 2021.",
+      "license": "CC BY 4.0",
+      "place": "Ale's Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Ales_stenar_-_Ale%27s_Stones_-_2021_05_29.jpg/500px-Ales_stenar_-_Ale%27s_Stones_-_2021_05_29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ales_stenar_-_Ale%27s_Stones_-_2021_05_29.jpg"
+    },
+    {
+      "author": "Bengt A. Lundberg",
+      "credit": "Bengt A. Lundberg · CC BY 2.5",
+      "kind": "Images",
+      "label": "Ale's Stones · Note For documentation reasons, the original description from the National Heritage Board has been retained. Adjustments and alternative descriptions should be entered separately from the…",
+      "license": "CC BY 2.5",
+      "place": "Ale's Stones",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Ales_stenar_-_KMB_-_16000300016275.jpg/500px-Ales_stenar_-_KMB_-_16000300016275.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ales_stenar_-_KMB_-_16000300016275.jpg"
+    }
+  ],
+  "site": "Ale's Stones"
+}

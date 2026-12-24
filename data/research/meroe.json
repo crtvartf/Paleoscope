@@ -1,0 +1,344 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal",
+        "carbon"
+      ],
+      "id": "meroe-178ebd08",
+      "kind": "phase",
+      "note": "Iron was produced at Meroe from perhaps the seventh century BC to the sixth century AD.",
+      "old": 2700,
+      "part": "iron production",
+      "place": "Meroë",
+      "quote": "Potentially from as early as the seventh century BC to as late as the sixth century AD, a significant quantity of iron was produced at Meroe, while Hamadab appears to have started producing iron during the latter stages of this time-frame.",
+      "source": {
+        "class": "curated",
+        "credit": "Humphris J, Bussert R, Alshishani F, Scheibner T · 2018",
+        "title": "The ancient iron mines of Meroe",
+        "url": "https://doi.org/10.1080/0067270x.2018.1515922"
+      },
+      "young": 1400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "meroe-207c0a14",
+      "kind": "observation",
+      "note": "Most pyramid faces are stepped rather than smooth and the tops are slightly flattened.",
+      "old": -1,
+      "part": "form",
+      "place": "Pyramids of Meroë",
+      "quote": "Most were not faced smooth but stepped, and they apparently had no pointed apex; instead, they were slightly flattened at the top, perhaps crowned with a small, flat cylinder.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Meroë",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Mero%C3%AB"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "meroe-316be6a6",
+      "kind": "observation",
+      "note": "The largest slag mound, MIS4, east of the city, is about 60 m across north to south and preserved up to 5 m high.",
+      "old": -1,
+      "part": "iron production",
+      "place": "Meroë",
+      "quote": "The diameter of MIS4 measures c. 60 m N-S. According to the results of the excavations, the maximum height preserved above natural ground is c. 5 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Humphris J, Scheibner T · 2017",
+        "title": "A New Radiocarbon Chronology for Ancient Iron Production in the Meroe Region of Sudan",
+        "url": "https://doi.org/10.1007/s10437-017-9267-x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "stonetype"
+      ],
+      "id": "meroe-3495fbd6",
+      "kind": "observation",
+      "note": "The pyramids are mostly of local sandstone, later of brick, and under 30 m high.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Pyramids of Meroë",
+      "quote": "The pyramids, mostly built of local sandstone (and in later periods of brick), are under 30 metres (98 ft) in height—significantly smaller than the well-known ancient Egyptian pyramids.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Meroë",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Mero%C3%AB"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "meroe-5e976a78",
+      "kind": "observation",
+      "note": "More than 1000 ornamented blocks found out of place around the north and south cemeteries have been inventoried.",
+      "old": -1,
+      "part": "chapels",
+      "place": "Pyramids of Meroë",
+      "quote": "the collection, inventory, and preliminary documentation of more than 1000 ornamented blocks that were found out of their original context have been achieved.",
+      "source": {
+        "class": "curated",
+        "credit": "Wolf P, Riedel A · 2019",
+        "title": "Meroe, Sudan. Fieldwork at the Royal Cemeteries of Meroe – A Progress report of the Qatari Mission for the Pyramids of Sudan. The years 2017 and 2018",
+        "url": "https://doi.org/10.34780/ja1u-r1dj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "metal"
+      ],
+      "id": "meroe-6060f18d",
+      "kind": "observation",
+      "note": "Ancient iron-ore mining has been identified near the city.",
+      "old": -1,
+      "part": "iron production",
+      "place": "Meroë",
+      "quote": "This paper presents the results of archaeological and geological research that has, for the first time, identified ancient iron mining activity in the area.",
+      "source": {
+        "class": "curated",
+        "credit": "Humphris J, Bussert R, Alshishani F, Scheibner T · 2018",
+        "title": "The ancient iron mines of Meroe",
+        "url": "https://doi.org/10.1080/0067270x.2018.1515922"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "meroe-60f20a56",
+      "kind": "observation",
+      "note": "The northern cemetery holds 41 known pyramids over graves of 30 kings, eight ruling queens and three others.",
+      "old": -1,
+      "part": "north cemetery",
+      "place": "Pyramids of Meroë",
+      "quote": "The northern cemetery contains 41 known pyramids, from 30 kings, eight queens regnant, and three other individuals (crown princes?).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Meroë",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Mero%C3%AB"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "meroe-68a92869",
+      "kind": "observation",
+      "note": "A small sandstone chapel with relief carving stands against each pyramid.",
+      "old": -1,
+      "part": "chapels",
+      "place": "Pyramids of Meroë",
+      "quote": "In front of the pyramid stands a small mortuary temple, usually richly decorated with reliefs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Meroë",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Mero%C3%AB"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "meroe-7a30dd8f",
+      "kind": "observation",
+      "note": "More than two hundred pyramids stand in three groups near the city, many of them in ruins.",
+      "old": -1,
+      "part": "general",
+      "place": "Meroë",
+      "quote": "The site of the city of Meroë is marked by more than two hundred pyramids in three groups, of which many are in ruins.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Meroë",
+        "url": "https://en.wikipedia.org/wiki/Mero%C3%AB"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meroe-8428b2db",
+      "kind": "observation",
+      "note": "The underground chambers lie beneath each pyramid with the entrance in front of the chapel; there are no chambers inside the pyramid; burials lay in the last chamber.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Pyramids of Meroë",
+      "quote": "The actual burial chambers lie beneath the pyramid. The entrance is located in front of the temple; there are never chambers within the pyramid structure itself.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Meroë",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Mero%C3%AB"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meroe-84626791",
+      "kind": "observation",
+      "note": "Sand dunes forming around the pyramids stress their masonry, and flooding threatens the site.",
+      "old": -1,
+      "part": "condition",
+      "place": "Pyramids of Meroë",
+      "quote": "The pyramids of Meroe are suffering from different kinds of damaging factors such as sand dunes formation around the pyramids causing mechanical stresses and instability for the construction elements of the pyramids",
+      "source": {
+        "class": "curated",
+        "credit": "Ahmed AMFS · 2021",
+        "title": "Geo-hazards assessment for the pyramids of Meroe, Al Bagrawiya archaeological site, Sudan",
+        "url": "https://doi.org/10.26226/morressier.611bcec9bc981037240feb21"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "meroe-9f414f1d",
+      "kind": "interpretation",
+      "note": "Archibald Sayce called Meroe \"the Birmingham of Africa\" for its iron industry; the scale of that production is debated.",
+      "old": -1,
+      "part": "iron production",
+      "place": "Meroë",
+      "quote": "Archibald Sayce reportedly referred to it as \"the Birmingham of Africa\", because of perceived vast production and trade of iron (a contention that is a matter of debate in modern scholarship).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Meroë",
+        "url": "https://en.wikipedia.org/wiki/Mero%C3%AB"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "meroe-a1be4c34",
+      "kind": "observation",
+      "note": "Earlier royal pyramids average 18 m a side; later ones only 6.6 m.",
+      "old": -1,
+      "part": "form",
+      "place": "Pyramids of Meroë",
+      "quote": "The first group dates from Ergamenes (c. 280 BC) to Amanishakheto (end of the 1st century BC), with an average side length of 18 metres (59 ft). In the second group (from Natakamani, c. 50 CE onwards), the average side length is only 6.6 metres (22 ft).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Meroë",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Mero%C3%AB"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "meroe-bdf96a37",
+      "kind": "phase",
+      "note": "Pyramid building at Meroë ran from about 300 BC to about 300 AD; the first securely attributed pyramid is that of Arakamani, about 280 BC.",
+      "old": 2300,
+      "part": "construction sequence and reuse",
+      "place": "Pyramids of Meroë",
+      "quote": "Their construction spans from approximately 300 BC to around 300 AD. The first pyramid at Meroë that can be securely attributed to a ruler belongs to Ergamenes (Arakamani), who reigned around 280 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Meroë",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Mero%C3%AB"
+      },
+      "young": 1700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "meroe-c6ad1f93",
+      "kind": "observation",
+      "note": "The pyramids rise at a steep 72 degrees, against about 54 degrees for Egyptian pyramids.",
+      "old": -1,
+      "part": "form",
+      "place": "Pyramids of Meroë",
+      "quote": "The pyramids at Meroë are distinguished by their steep angle of 72 degrees (compared to the approximately 54-degree angle of Egyptian pyramids), and they are considerably smaller.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Meroë",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Mero%C3%AB"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Hans Ollermann",
+      "credit": "Hans Ollermann · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Meroë · Lamp met handvat in de vorm van een paard uit de piramide van Koningin Amanikhatashan te Meroë. MFA, Boston. Tentoonstelling NUBIË, Land van de Zwarte Farao’s, Drents Museum, Assen ©Hans Ollermann…",
+      "license": "CC BY-SA 2.0",
+      "place": "Meroë",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Lamp_met_handvat_in_de_vorm_van_een_paard_uit_de_piramide_van_Koningin_Amanikhatashan_te_Mero%C3%AB._MFA%2C_Boston.jpg/500px-Lamp_met_handvat_in_de_vorm_van_een_paard_uit_de_piramide_van_Koningin_Amanikhatashan_te_Mero%C3%AB._MFA%2C_Boston.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamp_met_handvat_in_de_vorm_van_een_paard_uit_de_piramide_van_Koningin_Amanikhatashan_te_Mero%C3%AB._MFA,_Boston.jpg"
+    },
+    {
+      "author": "NASA",
+      "credit": "NASA · Public domain",
+      "kind": "Images",
+      "label": "Meroë · Meroe 9 October 2020",
+      "license": "Public domain",
+      "place": "Meroë",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Meroe_9_October_2020.jpg/500px-Meroe_9_October_2020.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Meroe_9_October_2020.jpg"
+    },
+    {
+      "author": "Hans Ollermann",
+      "credit": "Hans Ollermann · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Meroë · Necklace from Meroë. 50-320 AD. Museum of Fine Arts, Boston. ©Hans Ollermann In the years between 1907 and 1928 the American Egyptologist George Reisner carried out various excavations in Nubia,…",
+      "license": "CC BY-SA 2.0",
+      "place": "Meroë",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Necklace_from_Mero%C3%AB._50-320_AD._Museum_of_Fine_Arts%2C_Boston._%C2%A9Hans_Ollermann.jpg/500px-Necklace_from_Mero%C3%AB._50-320_AD._Museum_of_Fine_Arts%2C_Boston._%C2%A9Hans_Ollermann.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Necklace_from_Mero%C3%AB._50-320_AD._Museum_of_Fine_Arts,_Boston._%C2%A9Hans_Ollermann.jpg"
+    },
+    {
+      "author": "Hans Ollermann",
+      "credit": "Hans Ollermann · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Meroë · Necklace made of 54 composite human head and ram’s head gold pendants with a small carnelian bead between each. Meroitic Period From Meroe. Excavated by the Harvard University–Boston Museum of Fine…",
+      "license": "CC BY-SA 2.0",
+      "place": "Meroë",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Necklace_made_of_54_composite_human_head_and_ram%E2%80%99s_head_gold_pendants_with_a_small_carnelian_bead_between_each._Meroitic_Period.jpg/500px-Necklace_made_of_54_composite_human_head_and_ram%E2%80%99s_head_gold_pendants_with_a_small_carnelian_bead_between_each._Meroitic_Period.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Necklace_made_of_54_composite_human_head_and_ram%E2%80%99s_head_gold_pendants_with_a_small_carnelian_bead_between_each._Meroitic_Period.jpg"
+    }
+  ],
+  "site": "Meroë"
+}

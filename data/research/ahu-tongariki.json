@@ -1,0 +1,315 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ahu-tongariki-0313c135",
+      "kind": "observation",
+      "note": "The 1960 wave in Hanga Nui bay is estimated at over 10 meters high and ran more than 500 meters inland.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Ahu Tongariki",
+      "quote": "the gigantic wave that reached the bay of Hanga Nui exceeded 10 meters in height and entered more than 500 meters inland",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Ahu Tongariki, the largest ceremonial platform of Easter Island",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/ahu-tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ahu-tongariki-07ebe9e6",
+      "kind": "interpretation",
+      "note": "Wikipedia calls Ahu Tongariki the main centre of the Hotu-iti clan, the eastern confederation of the Rapa Nui.",
+      "old": -1,
+      "part": "general",
+      "place": "Ahu Tongariki",
+      "quote": "Ahu Tongariki was the main centre and capital of the Hotu-iti clan, the eastern confederation of the Rapa Nui people.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ahu Tongariki",
+        "url": "https://en.wikipedia.org/wiki/Ahu_Tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "ahu-tongariki-0ec1d72b",
+      "kind": "observation",
+      "note": "Ahu Tongariki is one of several platforms built of blocks of black basalt.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Ahu Tongariki",
+      "quote": "Ahu Tahiri, Ahu Tongariki, and many more platforms were constructed from blocks of black basalt of a similar type.",
+      "source": {
+        "class": "independent",
+        "credit": "David Pratt",
+        "title": "Easter Island: land of mystery (3)",
+        "url": "https://davidpratt.info/easter3.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "petro"
+      ],
+      "id": "ahu-tongariki-13baa0ca",
+      "kind": "observation",
+      "note": "The plain in front of the platform holds remains of boat-shaped houses (hare paenga), old earth ovens (umu pae) and hundreds of petroglyphs.",
+      "old": -1,
+      "part": "plaza",
+      "place": "Ahu Tongariki",
+      "quote": "In the large esplanade that extends in front of the ahu, there have been remains of boat-houses or hare paenga, old hearths or umu pae and hundreds of petroglyphs engraved in the volcanic rock",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Ahu Tongariki, the largest ceremonial platform of Easter Island",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/ahu-tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "ahu-tongariki-1cffa6a6",
+      "kind": "observation",
+      "note": "All the moai are carved in volcanic tuff from the Rano Raraku quarries, one kilometer to the northwest.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Ahu Tongariki",
+      "quote": "All the moai statues were carved in volcanic tuff from the quarries of the Rano Raraku volcano, located one kilometer northwest.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Ahu Tongariki, the largest ceremonial platform of Easter Island",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/ahu-tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "ahu-tongariki-3078ad55",
+      "kind": "observation",
+      "note": "All the moai of the platform face sunset at the winter solstice.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Ahu Tongariki",
+      "quote": "All the moai here face sunset during the winter solstice.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ahu Tongariki",
+        "url": "https://en.wikipedia.org/wiki/Ahu_Tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "ahu-tongariki-38f18d72",
+      "kind": "observation",
+      "note": "After the wave the area was strewn with coastal boulders, platform stones and statue pieces mixed with human bones and skulls from tombs under the platform.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Ahu Tongariki",
+      "quote": "The whole area was covered with boulders from the coast, stones from the ahu and remains of statues, mixed with human bones and skulls from the tombs that had been under the platform",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Ahu Tongariki, the largest ceremonial platform of Easter Island",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/ahu-tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "megablock"
+      ],
+      "id": "ahu-tongariki-397237c8",
+      "kind": "observation",
+      "note": "The moai are 5.6 to 8.7 meters tall; the tallest and heaviest, 86 tons, is the fifth from the right.",
+      "old": -1,
+      "part": "statues",
+      "place": "Ahu Tongariki",
+      "quote": "measure between 5.6 and 8.7 meters, being the highest and heaviest (86 tons) the fifth on the right.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Ahu Tongariki, the largest ceremonial platform of Easter Island",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/ahu-tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "megablock"
+      ],
+      "id": "ahu-tongariki-66e9ff13",
+      "kind": "observation",
+      "note": "The restored platform carries fifteen moai; one weighs 86 tonnes, the heaviest ever erected on the island.",
+      "old": -1,
+      "part": "statues",
+      "place": "Ahu Tongariki",
+      "quote": "It has since been restored and has fifteen moai, including one that weighs eighty-six tonnes, the heaviest ever erected on the island.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ahu Tongariki",
+        "url": "https://en.wikipedia.org/wiki/Ahu_Tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ahu-tongariki-7f743ead",
+      "kind": "observation",
+      "note": "The sea pushed some of the statues more than 100 meters inland.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Ahu Tongariki",
+      "quote": "The force of the sea pushed some of the statues more than 100 meters inland",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Ahu Tongariki, the largest ceremonial platform of Easter Island",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/ahu-tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "ahu-tongariki-8f997c0e",
+      "kind": "observation",
+      "note": "Seven red scoria pukao (cylindrical headdresses) from Puna Pau lie on the right side of the platform.",
+      "old": -1,
+      "part": "pukao",
+      "place": "Ahu Tongariki",
+      "quote": "On the right side of the platform you can see seven of these huge cylinders carved in red scoria extracted from the Puna Pau volcano.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Ahu Tongariki, the largest ceremonial platform of Easter Island",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/ahu-tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "ahu-tongariki-a52e4d60",
+      "kind": "observation",
+      "note": "The central platform is almost 100 meters long and reached 200 meters with its wings; its axis points to the summer solstice sunrise.",
+      "old": -1,
+      "part": "platform",
+      "place": "Ahu Tongariki",
+      "quote": "The central platform, whose axis is oriented to the rising sun of the summer solstice, measures almost 100 meters long and with its wings or original lateral extensions reached a total length of 200 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Ahu Tongariki, the largest ceremonial platform of Easter Island",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/ahu-tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse",
+        "statue"
+      ],
+      "id": "ahu-tongariki-d564caf0",
+      "kind": "observation",
+      "note": "Excavation found the remains of 17 more destroyed moai reused as building material in the old platform.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ahu Tongariki",
+      "quote": "Also during the excavations remains of another 17 destroyed moai were found that had been reused as constructive elements of the old platform",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Ahu Tongariki, the largest ceremonial platform of Easter Island",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/ahu-tongariki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ahu-tongariki-fa0cb04c",
+      "kind": "observation",
+      "note": "In 1960 a tsunami from an earthquake off Chile swept the platform inland.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Ahu Tongariki",
+      "quote": "In 1960, a tsunami caused by an earthquake off the coast of Chile swept the ahu inland.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ahu Tongariki",
+        "url": "https://en.wikipedia.org/wiki/Ahu_Tongariki"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Bjørn Christian Tørrissen",
+      "credit": "Bjørn Christian Tørrissen · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ahu Tongariki · All the fifteen standing moai of Ahu Tongariki.",
+      "license": "CC BY-SA 3.0",
+      "place": "Ahu Tongariki",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Ahu-Tongariki-2013.jpg/500px-Ahu-Tongariki-2013.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ahu-Tongariki-2013.jpg"
+    },
+    {
+      "author": "Bjørn Christian Tørrissen",
+      "credit": "Bjørn Christian Tørrissen · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ahu Tongariki · At the Ahu Tongariki you are welcomed by The Traveling Moai (A Vere moai) in the foreground here. It received its name because he has traveled more than most moai. The explorer Thor Heyerdahl used…",
+      "license": "CC BY-SA 3.0",
+      "place": "Ahu Tongariki",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Ahu-Tongariki-and-Traveling-Moai.jpg/500px-Ahu-Tongariki-and-Traveling-Moai.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ahu-Tongariki-and-Traveling-Moai.jpg"
+    },
+    {
+      "author": "Bjørn Christian Tørrissen",
+      "credit": "Bjørn Christian Tørrissen · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ahu Tongariki · The moai at Ahu Tongariki lined up from the south. It's a rowdy bunch. Only one of them wears a \"hat\"/pukao, and the tallest one is the largest moai ever to stand. It weighs 86 tonnes, which is…",
+      "license": "CC BY-SA 3.0",
+      "place": "Ahu Tongariki",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Ahu-Tongariki-from-south-west-2013.jpg/500px-Ahu-Tongariki-from-south-west-2013.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ahu-Tongariki-from-south-west-2013.jpg"
+    }
+  ],
+  "site": "Ahu Tongariki"
+}

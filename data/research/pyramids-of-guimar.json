@@ -1,0 +1,293 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramids-of-guimar-26378927",
+      "kind": "interpretation",
+      "note": "Thor Heyerdahl argued the structures were not random stone heaps and linked them to the Guanches.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramids of Güímar",
+      "quote": "Heyerdahl suggested that the structures were not haphazardly piled-up stones. Heyerdahl maintained a belief in the hypothesis that the pyramids were connected with Guanches until his death.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Güímar",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Güímar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "pyramids-of-guimar-51725a8e",
+      "kind": "observation",
+      "note": "A walled-up natural lava cave lies under the edge of one structure and held earlier artifacts.",
+      "old": -1,
+      "part": "cave",
+      "place": "Pyramids of Güímar",
+      "quote": "Furthermore, under the border edge of one of the pyramids, a natural lava cave was discovered. It had been walled up and yielded artifacts from the time of the Guanches.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Güímar",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Güímar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "pyramids-of-guimar-520c1178",
+      "kind": "observation",
+      "note": "The stepped lava-stone structures reach up to 12 m high.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pyramids of Güímar",
+      "quote": "The stepped lava-stone pyramids of Güímar, up to 12 m high",
+      "source": {
+        "class": "independent",
+        "credit": "Okonkwo · 2026",
+        "title": "Pyramids of Güímar Solstice Alignment: What Is Proven",
+        "url": "https://www.darkskiesatlas.com/articles/pyramids-of-guimar-solstice-archaeoastronomy"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "pyramids-of-guimar-605040bd",
+      "kind": "observation",
+      "note": "Six rectangular terraced structures are built of lava stone without mortar.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramids of Güímar",
+      "quote": "The Pyramids of Güímar are six rectangular pyramid-shaped, terraced structures built from lava stone without the use of mortar",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Güímar",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Güímar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramids-of-guimar-6b95be75",
+      "kind": "interpretation",
+      "note": "Aparicio and Esteban suggest the solstice orientation reflects Masonic symbolism of the landowner.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Pyramids of Güímar",
+      "quote": "Aparicio and Esteban suggest that the solstitial orientations of the pyramids were potentially motivated by the Masonic symbolism.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Güímar",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Güímar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramids-of-guimar-7442f3c9",
+      "kind": "interpretation",
+      "note": "Molinero Polo argues the cairns follow the edge of a lava flow, so any astronomical orientation is accidental.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Pyramids of Güímar",
+      "quote": "los majanos que nos ocupan se han construido siguiendo el borde de la colada volcánica que atraviesa la finca y, por tanto, cualquier orientación astronómica es accidental",
+      "source": {
+        "class": "curated",
+        "credit": "Molinero Polo · 2006",
+        "title": "\"Pirámides\" de Güimar, solsticios, masonería y Egipto Antiguo",
+        "url": "https://portalciencia.ull.es/documentos/5ea21bef2999521f7d5218d4"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramids-of-guimar-7f041eb7",
+      "kind": "phase",
+      "note": "Construction is placed very probably between 1854 and 1881.",
+      "old": 146,
+      "part": "construction sequence and reuse",
+      "place": "Pyramids of Güímar",
+      "quote": "and Aparicio and Esteban put construction very probably between 1854 and 1881",
+      "source": {
+        "class": "independent",
+        "credit": "Okonkwo · 2026",
+        "title": "Pyramids of Güímar Solstice Alignment: What Is Proven",
+        "url": "https://www.darkskiesatlas.com/articles/pyramids-of-guimar-solstice-archaeoastronomy"
+      },
+      "young": 119
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramids-of-guimar-b4cac90a",
+      "kind": "phase",
+      "note": "The 1854 deeds do not mention the structures, the 1872 will does.",
+      "old": 146,
+      "part": "construction sequence and reuse",
+      "place": "Pyramids of Güímar",
+      "quote": "the 1854 deeds for the land do not mention the stepped structures, and the owner's 1872 will does",
+      "source": {
+        "class": "independent",
+        "credit": "Okonkwo · 2026",
+        "title": "Pyramids of Güímar Solstice Alignment: What Is Proven",
+        "url": "https://www.darkskiesatlas.com/articles/pyramids-of-guimar-solstice-archaeoastronomy"
+      },
+      "young": 128
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "pyramids-of-guimar-b5ad6cae",
+      "kind": "observation",
+      "note": "The main limiting wall points to the summer-solstice sunset and the western stairs face the winter-solstice sunrise.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Pyramids of Güímar",
+      "quote": "The main limiting wall points to the sunset in the Summer solstice and the pyramids have stairs on their western side which face the direction of the rising sun on the Winter solstice.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Güímar",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Güímar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "pyramids-of-guimar-be03f713",
+      "kind": "observation",
+      "note": "From the platform of the largest structure the summer-solstice sun sets twice behind neighbouring peaks.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Pyramids of Güímar",
+      "quote": "Also, standing on the platform of the largest pyramid on the day of the Summer solstice it is possible to experience a double sunset",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Güímar",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Güímar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "pyramids-of-guimar-c1d2c8fd",
+      "kind": "observation",
+      "note": "The structures lie stratigraphically above the cave, so its finds of 600-1000 AD date only the cave use.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Pyramids of Güímar",
+      "quote": "Since the pyramids lie stratigraphically above the cave, the Guanche finds from between 600 and 1000 AD can only support conclusions on the date of human use of the cave.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Güímar",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Güímar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramids-of-guimar-c2b67c6c",
+      "kind": "interpretation",
+      "note": "The excavating archaeologists hold that 19th-century farmers built the terraces from stone cleared off their fields.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramids of Güímar",
+      "quote": "The archaeologists involved maintain that the creation of the terrace structures followed from the practices of the 19th century rural population",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Güímar",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Güímar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pyramids-of-guimar-cf5173d8",
+      "kind": "observation",
+      "note": "Nine such structures stood at Güímar; six survive.",
+      "old": -1,
+      "part": "present state",
+      "place": "Pyramids of Güímar",
+      "quote": "In Güímar itself there were nine pyramids, only six of which survive.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramids of Güímar",
+        "url": "https://en.wikipedia.org/wiki/Pyramids_of_Güímar"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Berthold Werner",
+      "credit": "Berthold Werner · Public domain",
+      "kind": "Images",
+      "label": "Pyramids of Güímar · Pyramids in Güímar, Tenerife",
+      "license": "Public domain",
+      "place": "Pyramids of Güímar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/G%C3%BC%C3%ADmar_BW_1.JPG/500px-G%C3%BC%C3%ADmar_BW_1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:G%C3%BC%C3%ADmar_BW_1.JPG"
+    },
+    {
+      "author": "Berthold Werner",
+      "credit": "Berthold Werner · Public domain",
+      "kind": "Images",
+      "label": "Pyramids of Güímar · Pyramids of Güímar, Tenerife",
+      "license": "Public domain",
+      "place": "Pyramids of Güímar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/G%C3%BC%C3%ADmar_BW_2.JPG/500px-G%C3%BC%C3%ADmar_BW_2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:G%C3%BC%C3%ADmar_BW_2.JPG"
+    },
+    {
+      "author": "Berthold Werner",
+      "credit": "Berthold Werner · Public domain",
+      "kind": "Images",
+      "label": "Pyramids of Güímar · Pyramide in Güímar, Teneriffa",
+      "license": "Public domain",
+      "place": "Pyramids of Güímar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/G%C3%BC%C3%ADmar_BW_3.JPG/500px-G%C3%BC%C3%ADmar_BW_3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:G%C3%BC%C3%ADmar_BW_3.JPG"
+    },
+    {
+      "author": "Berthold Werner",
+      "credit": "Berthold Werner · Public domain",
+      "kind": "Images",
+      "label": "Pyramids of Güímar · Pyramids of Güímar, Tenerife",
+      "license": "Public domain",
+      "place": "Pyramids of Güímar",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/G%C3%BC%C3%ADmar_BW_4.JPG/500px-G%C3%BC%C3%ADmar_BW_4.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:G%C3%BC%C3%ADmar_BW_4.JPG"
+    }
+  ],
+  "site": "Pyramids of Güímar"
+}

@@ -1,0 +1,315 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "moundville-28aa1bfe",
+      "kind": "observation",
+      "note": "The plaza was artificially filled and levelled, with the 29 mounds placed around it.",
+      "old": -1,
+      "part": "plaza",
+      "place": "Moundville",
+      "quote": "The huge plaza was artificially filled and leveled, and the 29 mounds were placed deliberately around it.",
+      "source": {
+        "class": "curated",
+        "credit": "Blitz · Encyclopedia of Alabama · 2007",
+        "title": "Moundville Archaeological Park",
+        "url": "https://encyclopediaofalabama.org/article/moundville-archaeological-park/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "metal"
+      ],
+      "id": "moundville-2c8e17f6",
+      "kind": "observation",
+      "note": "Adult skeletons in the northernmost burial mounds had copper axes found nowhere else on the site.",
+      "old": -1,
+      "part": "burials",
+      "place": "Moundville",
+      "quote": "Several adult skeletons found in the northernmost burial mounds were interred with copper axes found nowhere else on the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Blitz · Encyclopedia of Alabama · 2007",
+        "title": "Moundville Archaeological Park",
+        "url": "https://encyclopediaofalabama.org/article/moundville-archaeological-park/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "moundville-315b26f5",
+      "kind": "observation",
+      "note": "A finely carved diorite bowl depicting a crested wood duck was found.",
+      "old": -1,
+      "part": "finds",
+      "place": "Moundville",
+      "quote": "One of his many discoveries was a finely carved diorite bowl depicting a crested wood duck.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Moundville Archaeological Site",
+        "url": "https://en.wikipedia.org/wiki/Moundville_Archaeological_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "house"
+      ],
+      "id": "moundville-31b379c0",
+      "kind": "observation",
+      "note": "Excavations covered 500,000 square feet and recovered more than 2,000 burials and 75 house remains.",
+      "old": -1,
+      "part": "burials",
+      "place": "Moundville",
+      "quote": "excavating 500,000 square feet of the site, and more than 2,000 burials, 75 house remains, and thousands of artifacts",
+      "source": {
+        "class": "curated",
+        "credit": "Blitz · Encyclopedia of Alabama · 2007",
+        "title": "Moundville Archaeological Park",
+        "url": "https://encyclopediaofalabama.org/article/moundville-archaeological-park/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "moundville-57a2d638",
+      "kind": "observation",
+      "note": "The mounds range from three to 57 feet high.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Moundville",
+      "quote": "The mounds range from three to 57 feet high.",
+      "source": {
+        "class": "curated",
+        "credit": "Blitz · Encyclopedia of Alabama · 2007",
+        "title": "Moundville Archaeological Park",
+        "url": "https://encyclopediaofalabama.org/article/moundville-archaeological-park/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "moundville-6cd11b28",
+      "kind": "observation",
+      "note": "A log-walled palisade and earthwork went up early in construction.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Moundville",
+      "quote": "A log-walled palisade and earthwork was erected early in the site's construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Blitz · Encyclopedia of Alabama · 2007",
+        "title": "Moundville Archaeological Park",
+        "url": "https://encyclopediaofalabama.org/article/moundville-archaeological-park/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "moundville-7339e1d0",
+      "kind": "observation",
+      "note": "Remote sensing and excavation found the remains of hundreds of buildings under the plaza.",
+      "old": -1,
+      "part": "plaza",
+      "place": "Moundville",
+      "quote": "Remote sensing and excavations discovered that the plaza was not an empty space but contained the remains of hundreds of buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Moundville Archaeological Site",
+        "url": "https://en.wikipedia.org/wiki/Moundville_Archaeological_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "moundville-7d88c025",
+      "kind": "observation",
+      "note": "The largest platform mounds stand on the northern edge of the plaza and get smaller toward the south.",
+      "old": -1,
+      "part": "layout",
+      "place": "Moundville",
+      "quote": "The largest platform mounds were built on the northern edge of the plaza; they become increasingly smaller going either clockwise or counter clockwise around the plaza to the south.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Moundville Archaeological Site",
+        "url": "https://en.wikipedia.org/wiki/Moundville_Archaeological_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "moundville-7e44db54",
+      "kind": "observation",
+      "note": "The park holds 29 platform mounds around a rectangular plaza.",
+      "old": -1,
+      "part": "layout",
+      "place": "Moundville",
+      "quote": "consisting of 29 platform mounds around a rectangular plaza",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Moundville Archaeological Site",
+        "url": "https://en.wikipedia.org/wiki/Moundville_Archaeological_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "moundville-a22b3c75",
+      "kind": "observation",
+      "note": "The mounds were piled from basketloads of soil dug from nearby pits, now small lakes.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Moundville",
+      "quote": "Mounds were constructed by piling up basketloads of soil dug from nearby pits (now small lakes).",
+      "source": {
+        "class": "curated",
+        "credit": "Blitz · Encyclopedia of Alabama · 2007",
+        "title": "Moundville Archaeological Park",
+        "url": "https://encyclopediaofalabama.org/article/moundville-archaeological-park/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "moundville-a5edbc78",
+      "kind": "phase",
+      "note": "The mound plan, plaza and mile-long wooden palisade date to the early 13th century.",
+      "old": 800,
+      "part": "construction sequence and reuse",
+      "place": "Moundville",
+      "quote": "An accurate chronology of the site's history was created, revealing that the mound plan, plaza, and mile-long wooden palisade fortification were constructed in the early 13th century.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Moundville Archaeological Site",
+        "url": "https://en.wikipedia.org/wiki/Moundville_Archaeological_Site"
+      },
+      "young": 750
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "moundville-bd43fac6",
+      "kind": "observation",
+      "note": "Mound A stands near the centre of the plaza and Mound B, the other of the two largest, just to the north.",
+      "old": -1,
+      "part": "layout",
+      "place": "Moundville",
+      "quote": "Of the two largest mounds in the group, Mound A occupies a central position in the great plaza, and Mound B lies just to the north.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Moundville Archaeological Site",
+        "url": "https://en.wikipedia.org/wiki/Moundville_Archaeological_Site"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "moundville-dbafe3e1",
+      "kind": "phase",
+      "note": "Between 1300 and 1450 the mounds fell out of use and most inhabitants left.",
+      "old": 700,
+      "part": "construction sequence and reuse",
+      "place": "Moundville",
+      "quote": "Between 1300 and 1450, the mounds gradually fell out of use, and most of Moundville's inhabitants left the great town.",
+      "source": {
+        "class": "curated",
+        "credit": "Blitz · Encyclopedia of Alabama · 2007",
+        "title": "Moundville Archaeological Park",
+        "url": "https://encyclopediaofalabama.org/article/moundville-archaeological-park/"
+      },
+      "young": 550
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "moundville-e9122846",
+      "kind": "interpretation",
+      "note": "Blitz reads the soft copper axes as ceremonial, marking chiefly status.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Moundville",
+      "quote": "The fact that the axes were made from copper, which made them too soft to function as tools or weapons, indicates that they were probably ceremonial and that these people likely had a leadership or chiefly status.",
+      "source": {
+        "class": "curated",
+        "credit": "Blitz · Encyclopedia of Alabama · 2007",
+        "title": "Moundville Archaeological Park",
+        "url": "https://encyclopediaofalabama.org/article/moundville-archaeological-park/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "User:Altairisfar (Jeffrey Reed)",
+      "credit": "User:Altairisfar (Jeffrey Reed) · CC BY 3.0",
+      "kind": "Images",
+      "label": "Moundville · Cropped version, of \"Feline statuette excavated at the Moundville Archaeological Park in Moundville, Hale County, Alabama, United States. Housed onsite in the Jones Archaeological Museum. Possibly…",
+      "license": "CC BY 3.0",
+      "place": "Moundville",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Feline_statuette_Moundville_Altairisfar_2010.jpg/500px-Feline_statuette_Moundville_Altairisfar_2010.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Feline_statuette_Moundville_Altairisfar_2010.jpg"
+    },
+    {
+      "author": "Altairisfar (Jeffrey Reed)",
+      "credit": "Altairisfar (Jeffrey Reed) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Moundville · Pottery excavated at the Moundville Archaeological Park in Moundville, Hale County, Alabama, United States. Housed onsite in the Jones Archaeological Museum.",
+      "license": "CC BY-SA 3.0",
+      "place": "Moundville",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Moundville_Archaeological_Park_42.JPG/500px-Moundville_Archaeological_Park_42.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Moundville_Archaeological_Park_42.JPG"
+    },
+    {
+      "author": "Altairisfar (Jeffrey Reed)",
+      "credit": "Altairisfar (Jeffrey Reed) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Moundville · The Rattlesnake Disk. A ceremonial stone palette plowed up by a 19th century farmer in Moundville, Hale County, Alabama, United States. Housed in the Jones Archaeological Museum at the Moundville…",
+      "license": "CC BY-SA 3.0",
+      "place": "Moundville",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Moundville_Archaeological_Park_64.JPG/500px-Moundville_Archaeological_Park_64.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Moundville_Archaeological_Park_64.JPG"
+    },
+    {
+      "author": "Altairisfar",
+      "credit": "Altairisfar · Public domain",
+      "kind": "Images",
+      "label": "Moundville · en:Moundville Archaeological Site in en:Moundville, Alabama . View of site from top of mound B, the tallest mound.",
+      "license": "Public domain",
+      "place": "Moundville",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Moundville_Archaeological_Site_Alabama.jpg/500px-Moundville_Archaeological_Site_Alabama.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Moundville_Archaeological_Site_Alabama.jpg"
+    }
+  ],
+  "site": "Moundville"
+}

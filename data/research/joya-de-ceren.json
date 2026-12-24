@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "joya-de-ceren-09089525",
+      "kind": "observation",
+      "note": "The Loma Caldera eruption left 10 m of pyroclastic debris over the site.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Joya de Cerén",
+      "quote": "The eruption of the Loma Caldera volcano caused 10 meters of pyroclastic debris to settle over the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Joya de Cerén - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joya_de_Cerén"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "joya-de-ceren-124d5e0a",
+      "kind": "observation",
+      "note": "Hollows left in the ash by decomposed plants were cast in dental plaster and identified as manioc tubers.",
+      "old": -1,
+      "part": "fields",
+      "place": "Joya de Cerén",
+      "quote": "Ash hollows in the planting beds left by decomposed plant material were cast with dental plaster to preserve their shapes and subsequently were identified as manioc tubers, an important, high-carbohydrate food source for Latin Americans today, said Sheets.",
+      "source": {
+        "class": "independent",
+        "credit": "University of Colorado Boulder · 2007",
+        "title": "CU-Boulder Archaeology Team Discovers First Ancient Manioc Fields In Americas",
+        "url": "https://www.colorado.edu/today/2007/08/19/cu-boulder-archaeology-team-discovers-first-ancient-manioc-fields-americas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "joya-de-ceren-2cc0691c",
+      "kind": "observation",
+      "note": "Several dozen further structures found by ground-penetrating radar lie under up to 17 feet of ash.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Joya de Cerén",
+      "quote": "Several dozen other structures located with ground-penetrating radar remain buried under up to 17 feet of ash, said Sheets.",
+      "source": {
+        "class": "independent",
+        "credit": "University of Colorado Boulder · 2007",
+        "title": "CU-Boulder Archaeology Team Discovers First Ancient Manioc Fields In Americas",
+        "url": "https://www.colorado.edu/today/2007/08/19/cu-boulder-archaeology-team-discovers-first-ancient-manioc-fields-americas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "joya-de-ceren-3413c2fd",
+      "kind": "phase",
+      "note": "Wikipedia dates the burial of the village by Loma Caldera ash to around AD 600.",
+      "old": 1400,
+      "part": "catastrophe",
+      "place": "Joya de Cerén",
+      "quote": "This site is notable for the exceptional preservation of a Classic period settlement, which was rapidly buried by ash from an eruption of the Loma Caldera around AD 600.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Joya de Cerén - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joya_de_Cerén"
+      },
+      "young": 1400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "joya-de-ceren-4d6de0c3",
+      "kind": "phase",
+      "note": "Sheets (2023) dates the Loma Caldera eruption that buried the village of about 200 people to about AD 660.",
+      "old": 1340,
+      "part": "catastrophe",
+      "place": "Joya de Cerén",
+      "quote": "About 200 people lived there until a nearby volcanic vent erupted – the Loma Caldera event of ca. AD 660 – and buried it deeply under layers of volcanic ash.",
+      "source": {
+        "class": "curated",
+        "credit": "Sheets · 2023",
+        "title": "Cerén, El Salvador - Encyclopedia of Geoarchaeology",
+        "url": "https://link.springer.com/rwe/10.1007/978-3-030-44600-0_75-1"
+      },
+      "young": 1340
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "joya-de-ceren-52357878",
+      "kind": "observation",
+      "note": "The excavated structures include a large building on a plaza, two houses, three storehouses, a kitchen and a sweat bath.",
+      "old": -1,
+      "part": "layout",
+      "place": "Joya de Cerén",
+      "quote": "The excavated structures include a large community (public) building on the side of a plaza, two houses of habitation that were part of domiciles, three storehouses (one was in the process of being remodeled), one kitchen, and a sweat bath.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Joya de Cerén Archaeological Site - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/675/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "joya-de-ceren-57713cdd",
+      "kind": "interpretation",
+      "note": "Scholars read crack patterns in the wattle-and-daub walls and adobe columns as the trace of a magnitude 4.0 earthquake shortly before the eruption.",
+      "old": -1,
+      "part": "catastrophe",
+      "place": "Joya de Cerén",
+      "quote": "Based on crack patterns observed from the relatively earthquake-resistant wattle-and-daub walls and adobe columns at Joya de Cerén, scholars suggest that an earthquake measuring 4.0 on the Richter scale preceded the eruption, giving residents time to flee the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Joya de Cerén - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joya_de_Cerén"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "joya-de-ceren-5e581857",
+      "kind": "observation",
+      "note": "No human remains have been found at the site.",
+      "old": -1,
+      "part": "general",
+      "place": "Joya de Cerén",
+      "quote": "No human remains have been discovered at the ancient Maya site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Joya de Cerén - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joya_de_Cerén"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "joya-de-ceren-728ce132",
+      "kind": "observation",
+      "note": "Manioc planting beds outside the village are about three feet wide and two feet high.",
+      "old": -1,
+      "part": "fields",
+      "place": "Joya de Cerén",
+      "quote": "Each hand-shaped planting bed was about three feet wide and two feet high -- about 10 times larger than traditional planting beds for corn -- although the lengths of the rows are still unknown, he said.",
+      "source": {
+        "class": "independent",
+        "credit": "University of Colorado Boulder · 2007",
+        "title": "CU-Boulder Archaeology Team Discovers First Ancient Manioc Fields In Americas",
+        "url": "https://www.colorado.edu/today/2007/08/19/cu-boulder-archaeology-team-discovers-first-ancient-manioc-fields-americas"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "joya-de-ceren-7ff7b1b9",
+      "kind": "observation",
+      "note": "An ash layer 4 to 8 m thick fell over the village within a few hours, at low temperature.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Joya de Cerén",
+      "quote": "The site was remarkably well preserved due to the low temperature of ash and very fast ashfall, a 4 - 8 meter thick layer having blanketed the town in the space of a few hours.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Joya de Cerén - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joya_de_Cerén"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "joya-de-ceren-baf9386b",
+      "kind": "observation",
+      "note": "18 structures have been identified and 10 fully or partly excavated; all are made of earth, with thatch roofs preserved.",
+      "old": -1,
+      "part": "general",
+      "place": "Joya de Cerén",
+      "quote": "To date, a total of 18 structures have been identified and 10 have been completely or partially excavated. All structures are made of earth and important features like thatch roofs and artefacts found in-situ have been recovered.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Joya de Cerén Archaeological Site - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/675/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "joya-de-ceren-db354e7d",
+      "kind": "observation",
+      "note": "Soil chemistry shows each household stored about 70 vessels for cooking and serving.",
+      "old": -1,
+      "part": "households",
+      "place": "Joya de Cerén",
+      "quote": "The combination of phosphorus detection and heavy metal extraction within the site have allowed archaeologists to discover that each household stored about 70 vessels for cooking, plus serving food and drinks conducted in kitchen and midden areas in comparison to other areas.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Joya de Cerén - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joya_de_Cerén"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "joya-de-ceren-dc8e87ad",
+      "kind": "phase",
+      "note": "UNESCO: around AD 500 thick ash from the Ilopango volcano buried central and western El Salvador; the village was founded later on the weathered ash.",
+      "old": 1500,
+      "part": "host rock and sediment",
+      "place": "Joya de Cerén",
+      "quote": "Around AD 500, the central and western parts of the territory of the modern Republic of El Salvador were buried beneath thick layers of volcanic ash from the Ilopango volcano.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Joya de Cerén Archaeological Site - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/675/"
+      },
+      "young": 1500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "joya-de-ceren-f71f2b26",
+      "kind": "interpretation",
+      "note": "Archaeologists read Structure 10 as a building for community festivals from its fittings.",
+      "old": -1,
+      "part": "Structure 10",
+      "place": "Joya de Cerén",
+      "quote": "Archaeologists interpret Structure 10 as being used for community festivals in the Classic Maya period, based on features associated with ceremonial activities.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Joya de Cerén - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Joya_de_Cerén"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Mariordo (Mario Roberto Duran Ortiz)",
+      "credit": "Mariordo (Mario Roberto Duran Ortiz) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Joya de Cerén · Structure 12 at Area 1, Joya de Cerén archaeological site, El Salvador.",
+      "license": "CC BY-SA 3.0",
+      "place": "Joya de Cerén",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/ES_Estructura_1_Area_1_Joya_Ceren_05_2012_1513.jpg/500px-ES_Estructura_1_Area_1_Joya_Ceren_05_2012_1513.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:ES_Estructura_1_Area_1_Joya_Ceren_05_2012_1513.jpg"
+    },
+    {
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "credit": "Mariordo (Mario Roberto Durán Ortiz) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Joya de Cerén · Structure 3 at area 3, part of the remains of the maya village of Joya de Cerén buried by volcano eruption around A.D. 600. Joya de Cerén Archaeological Site, El Salvador.",
+      "license": "CC BY-SA 3.0",
+      "place": "Joya de Cerén",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg/500px-ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_3_Area_3_1470.jpg"
+    },
+    {
+      "author": "Mariordo (Mario Roberto Duran Ortiz)",
+      "credit": "Mariordo (Mario Roberto Duran Ortiz) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Joya de Cerén · Tamazcal (Structure 9) excavated at Area 2. Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvador).",
+      "license": "CC BY-SA 3.0",
+      "place": "Joya de Cerén",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_1478.JPG/500px-ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_1478.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_1478.JPG"
+    },
+    {
+      "author": "Mariordo (Mario Roberto Duran Ortiz)",
+      "credit": "Mariordo (Mario Roberto Duran Ortiz) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Joya de Cerén · Panoramic view of the Tamazcal (Structure 9) excavated at Area 2. Remains of maya village of Joya de Cerén buried by volcano eruption around A.D. 600 (El Salvador).",
+      "license": "CC BY-SA 3.0",
+      "place": "Joya de Cerén",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG/500px-ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:ES_Joya_Ceren_05_2012_Estructura_9_Area_2_Tamazcal_wide_angle_1479.JPG"
+    }
+  ],
+  "site": "Joya de Cerén"
+}

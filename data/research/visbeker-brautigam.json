@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "menhir"
+      ],
+      "id": "visbeker-brautigam-09ed34b8",
+      "kind": "observation",
+      "note": "The Braut chamber, 5.5 x 1.5 m, has ten uprights and four capstones and lies in a bed about 80 m long and nine metres wide once framed by 105 stones.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Visbeker Braut",
+      "quote": "Die zugangslose 5,5 × 1,5 m große Kammer ist ein Bauwerk der Nordischen Megalitharchitektur aus zehn Trag- und vier Decksteinen und liegt in einem etwa 80 m langen und neun Meter breiten, von ehemals 105 Randsteinen gefassten Hünenbett.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Visbeker Braut (de)",
+        "url": "https://de.wikipedia.org/wiki/Visbeker_Braut"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "visbeker-brautigam-375f1578",
+      "kind": "observation",
+      "note": "The 104 x 9 metre enclosure is the longest in Lower Saxony, and its chamber in the western part looks small beside it.",
+      "old": -1,
+      "part": "stone frame",
+      "place": "Visbeker Bräutigam",
+      "quote": "The enclosure, 104 x 9 metres, a rectangular barrow is the longest in Lower Saxony. The grave chamber itself situated in the western part of the enclosure seems rather minute in comparison.",
+      "source": {
+        "class": "independent",
+        "credit": "Straße der Megalithkultur · Emsland Tourismus GmbH",
+        "title": "Site 24: Visbek Bridegroom",
+        "url": "https://strassedermegalithkultur.de/en/site-24-visbek-bridegroom"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "visbeker-brautigam-6b8cab53",
+      "kind": "observation",
+      "note": "The stone frame is 104 metres long and 8-9 metres wide.",
+      "old": -1,
+      "part": "stone frame",
+      "place": "Visbeker Bräutigam",
+      "quote": "Das Hünengrab ist mit seiner Umfassung (dem sogenannten Hünenbett) 104 Meter lang und 8–9 Meter breit.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Visbeker Bräutigam (de)",
+        "url": "https://de.wikipedia.org/wiki/Visbeker_Br%C3%A4utigam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "visbeker-brautigam-6d22a180",
+      "kind": "interpretation",
+      "note": "The slightly raised ground suggests the bed was once filled with earth as a long mound.",
+      "old": -1,
+      "part": "stone frame",
+      "place": "Visbeker Bräutigam",
+      "quote": "Die etwas erhöhte Lage des gesamten Großsteingrabes weist noch darauf hin, dass das Innere des Hünenbettes einmal mit Erde aufgefüllt war und so einen langgestreckten Hügel bildete.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Visbeker Bräutigam (de)",
+        "url": "https://de.wikipedia.org/wiki/Visbeker_Br%C3%A4utigam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "dolmen"
+      ],
+      "id": "visbeker-brautigam-6f644a9a",
+      "kind": "observation",
+      "note": "Four stones at the south-western end are about 2.5 metres high; the chamber at that end is 5.5 x 1.5 metres.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Visbeker Braut",
+      "quote": "Four stones at the south-western small side are very impressive; they are about 2.5 metres high each. The chamber at the south-western end of the barrow is rather modest in comparison though, just 5.5 x 1.5 metres.",
+      "source": {
+        "class": "independent",
+        "credit": "Straße der Megalithkultur · Emsland Tourismus GmbH",
+        "title": "Site 28: Visbek Bride",
+        "url": "https://strassedermegalithkultur.de/en/site-28-visbek-bride"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "visbeker-brautigam-7aa2a0dd",
+      "kind": "interpretation",
+      "note": "The monument runs east-west, which the article reads as an alignment to equinox sunrise and sunset.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Visbeker Bräutigam",
+      "quote": "ist in Ost-West-Richtung und damit auf den Sonnenauf- und -untergang zur Tagundnachtgleiche ausgerichtet",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Visbeker Bräutigam (de)",
+        "url": "https://de.wikipedia.org/wiki/Visbeker_Br%C3%A4utigam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "visbeker-brautigam-7af958c0",
+      "kind": "observation",
+      "note": "Visbeker Braut lies about 4 km east-northeast of the Bräutigam.",
+      "old": -1,
+      "part": "general",
+      "place": "Visbeker Bräutigam",
+      "quote": "Das Gegenstück zum Visbeker Bräutigam – das Großsteingrab Visbeker Braut – findet sich in etwa vier Kilometern ostnordöstlicher Entfernung.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Visbeker Bräutigam (de)",
+        "url": "https://de.wikipedia.org/wiki/Visbeker_Br%C3%A4utigam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "visbeker-brautigam-8223b0a3",
+      "kind": "phase",
+      "note": "The tombs date to the Funnel Beaker period, about 3400-2800 BC.",
+      "old": 5400,
+      "part": "construction sequence",
+      "place": "Visbeker Bräutigam",
+      "quote": "Die Anlage stammt aus der Zeit der jungsteinzeitlichen Trichterbecherkultur (ca. 3400 – 2800 v. Chr.).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Visbeker Bräutigam (de)",
+        "url": "https://de.wikipedia.org/wiki/Visbeker_Br%C3%A4utigam"
+      },
+      "young": 4800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "visbeker-brautigam-90b116fb",
+      "kind": "observation",
+      "note": "The chamber lies at the west of the bed, has five capstones and is about 10 metres long; its uprights probably sit deep in the ground.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Visbeker Bräutigam",
+      "quote": "Die Grabkammer liegt im Westen des Hünenbetts. Sie weist fünf Decksteine auf und ist etwa 10 Meter lang. Die Tragsteine stecken wahrscheinlich noch tief im Boden.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Visbeker Bräutigam (de)",
+        "url": "https://de.wikipedia.org/wiki/Visbeker_Br%C3%A4utigam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "visbeker-brautigam-91902a07",
+      "kind": "observation",
+      "note": "Of about 170 frame stones, 130 remain.",
+      "old": -1,
+      "part": "stone frame",
+      "place": "Visbeker Bräutigam",
+      "quote": "Von den ursprünglich etwa 170 Steinen der Umfassung sind 130 noch vorhanden.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Visbeker Bräutigam (de)",
+        "url": "https://de.wikipedia.org/wiki/Visbeker_Br%C3%A4utigam"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "visbeker-brautigam-98d35e8a",
+      "kind": "observation",
+      "note": "Visbeker Braut is a long rectangular 80 x 7 metre stone enclosure.",
+      "old": -1,
+      "part": "stone frame",
+      "place": "Visbeker Braut",
+      "quote": "The “Visbek Bride” is a mighty barrow with a long, rectangular 80 x 7 metre enclosure.",
+      "source": {
+        "class": "independent",
+        "credit": "Straße der Megalithkultur · Emsland Tourismus GmbH",
+        "title": "Site 28: Visbek Bride",
+        "url": "https://strassedermegalithkultur.de/en/site-28-visbek-bride"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "visbeker-brautigam-a1a21c7f",
+      "kind": "interpretation",
+      "note": "A local legend links the Bride and Bridegroom as a wedding party turned to stone.",
+      "old": -1,
+      "part": "legend",
+      "place": "Visbeker Bräutigam",
+      "quote": "Both monuments are not only interlinked because of the name and the connecting path, but also because of a legend",
+      "source": {
+        "class": "independent",
+        "credit": "Straße der Megalithkultur · Emsland Tourismus GmbH",
+        "title": "Site 24: Visbek Bridegroom",
+        "url": "https://strassedermegalithkultur.de/en/site-24-visbek-bridegroom"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "visbeker-brautigam-bad46c07",
+      "kind": "observation",
+      "note": "Four further megalithic tombs survive near the frame; the Brautwagen, a four-bay chamber, has no enclosure.",
+      "old": -1,
+      "part": "neighbouring chambers",
+      "place": "Visbeker Bräutigam",
+      "quote": "Four more Neolithic megalithic graves are preserved in the near vicinity of this monumental alignment.",
+      "source": {
+        "class": "independent",
+        "credit": "Straße der Megalithkultur · Emsland Tourismus GmbH",
+        "title": "Site 24: Visbek Bridegroom",
+        "url": "https://strassedermegalithkultur.de/en/site-24-visbek-bridegroom"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "visbeker-brautigam-d9e228ee",
+      "kind": "observation",
+      "note": "The Brautwagen chamber is completely preserved, 7.20 by 1.50 m inside, with 11 uprights and 4 capstones, in the remains of an earth mound.",
+      "old": -1,
+      "part": "Brautwagen chamber",
+      "place": "Visbeker Bräutigam",
+      "quote": "Der Brautwagen ist eine ursprünglich in einem, in Resten noch erhaltenen, Erdhügel gelegene und vollständig erhaltene Grabkammer (Innenmaße 7,20 × 1,50 m) mit 11 Trag- und 4 Decksteinen.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Visbeker Bräutigam (de)",
+        "url": "https://de.wikipedia.org/wiki/Visbeker_Br%C3%A4utigam"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Corradox",
+      "credit": "Corradox · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Visbeker Bräutigam · Kokenmühle im Naturschutzgebiet \"Bäken der Endeler und Holzhauser Heide\" bei Endel (Gemeinde Visbek, Landkreis Vechta, Niedersachsen)",
+      "license": "CC BY-SA 3.0",
+      "place": "Visbeker Bräutigam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Endel_Kokenm%C3%BChle_2.jpg/500px-Endel_Kokenm%C3%BChle_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Endel_Kokenm%C3%BChle_2.jpg"
+    },
+    {
+      "author": "Corradox",
+      "credit": "Corradox · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Visbeker Bräutigam · Wassermühle \"Neumühle\" in Endel (Gemeinde Visbek )",
+      "license": "CC BY-SA 3.0",
+      "place": "Visbeker Bräutigam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Endel_Neum%C3%BChle.jpg/500px-Endel_Neum%C3%BChle.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Endel_Neum%C3%BChle.jpg"
+    },
+    {
+      "author": "Lucas95",
+      "credit": "Lucas95 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Visbeker Bräutigam · Die Gerbertschule in Visbek",
+      "license": "CC BY-SA 3.0",
+      "place": "Visbeker Bräutigam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Gerbertschule.jpg/500px-Gerbertschule.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gerbertschule.jpg"
+    },
+    {
+      "author": "Lucas95",
+      "credit": "Lucas95 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Visbeker Bräutigam · Die St. Vitus Kirche in Visbek",
+      "license": "CC BY-SA 3.0",
+      "place": "Visbeker Bräutigam",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/St._vitus.jpg/500px-St._vitus.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:St._vitus.jpg"
+    }
+  ],
+  "site": "Visbeker Bräutigam"
+}

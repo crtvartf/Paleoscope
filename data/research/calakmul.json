@@ -1,0 +1,326 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "stonetype"
+      ],
+      "id": "calakmul-06ed5160",
+      "kind": "observation",
+      "note": "The site has 117 stelae, mostly eroded because they are carved in soft limestone.",
+      "old": -1,
+      "part": "stelae",
+      "place": "Calakmul",
+      "quote": "The site contains 117 stelae, the largest total in the region. Most are in paired sets representing rulers and their wives. However, because these carved stelae were produced in soft limestone, most of these stelae have been eroded beyond interpretation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Calakmul",
+        "url": "https://en.wikipedia.org/wiki/Calakmul"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "calakmul-1eda8676",
+      "kind": "observation",
+      "note": "The city sits on a natural limestone dome 35 metres high that was artificially levelled.",
+      "old": -1,
+      "part": "host rock",
+      "place": "Calakmul",
+      "quote": "The city is situated on a promontory formed by a natural 35-metre (115 ft) high limestone dome rising above the surrounding lowlands. This dome was artificially levelled by the Maya.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Calakmul",
+        "url": "https://en.wikipedia.org/wiki/Calakmul"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "calakmul-52b37ee2",
+      "kind": "observation",
+      "note": "Structure 1 is a pyramid 50 metres high east of the site core.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Calakmul",
+      "quote": "Structure 1 (or Structure I) is a 50-metre-high (160 ft) pyramid to the east of the site core.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Calakmul",
+        "url": "https://en.wikipedia.org/wiki/Calakmul"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "calakmul-5b80b9ff",
+      "kind": "observation",
+      "note": "On the vernal equinox the sun was observed rising behind Structure 4b as seen from Structure 6.",
+      "old": -1,
+      "part": "E-Group",
+      "place": "Calakmul",
+      "quote": "In 1989 observations verified that on March 21, the vernal equinox, the sun rose behind Structure 4b as seen from Structure 6.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Calakmul",
+        "url": "https://en.wikipedia.org/wiki/Calakmul"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "calakmul-5dcc64b9",
+      "kind": "observation",
+      "note": "Five major reservoirs surround the site, the largest measuring 242 by 212 metres; thirteen reservoirs are known in all.",
+      "old": -1,
+      "part": "water management",
+      "place": "Calakmul",
+      "quote": "There are five major reservoirs, including the largest example in the Maya world, measuring 242 by 212 metres (794 by 696 ft).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Calakmul",
+        "url": "https://en.wikipedia.org/wiki/Calakmul"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "calakmul-7da7eedb",
+      "kind": "observation",
+      "note": "The innermost zone has 975 mapped structures, about 300 of them of vaulted stone masonry.",
+      "old": -1,
+      "part": "general",
+      "place": "Calakmul",
+      "quote": "It contains most of the monumental architecture and has 975 mapped structures, about 300 of which are built from vaulted stone masonry.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Calakmul",
+        "url": "https://en.wikipedia.org/wiki/Calakmul"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "jewel",
+        "bead",
+        "ceramic"
+      ],
+      "id": "calakmul-87686584",
+      "kind": "observation",
+      "note": "Tomb 4 in Structure 2B held a male skeleton with jade ear ornaments, a jade mosaic mask, shell and bone beads, obsidian blades and fine ceramics.",
+      "old": -1,
+      "part": "Tomb 4",
+      "place": "Calakmul",
+      "quote": "The tomb contained rich offerings that included jade ear ornaments handed down from the Early Classic, a jade mosaic mask, shell and bone beads, spiny oyster shells, eccentric obsidian blades, fine ceramics and the remains of wooden objects.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Calakmul",
+        "url": "https://en.wikipedia.org/wiki/Calakmul"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "calakmul-96f71c04",
+      "kind": "interpretation",
+      "note": "Carrasco Vargas and colleagues read a plate bearing the name Jaguar Paw (Yuknoom Yich'aak K'ak') as evidence that the tomb is that ruler's.",
+      "old": -1,
+      "part": "Tomb 4",
+      "place": "Calakmul",
+      "quote": "However, new data suggest that this recently discovered tomb at Calakmul was his final resting place.",
+      "source": {
+        "class": "curated",
+        "credit": "Carrasco Vargas, Boucher, Alvarez González, Tiesler Blos · 1999",
+        "title": "A Dynastic Tomb from Campeche, Mexico: New Evidence on Jaguar Paw, a Ruler of Calakmul",
+        "url": "https://doi.org/10.2307/972210"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "calakmul-aebd9e7a",
+      "kind": "phase",
+      "note": "Calakmul was a major regional centre from 600 BC until the end of the 9th century AD.",
+      "old": 2600,
+      "part": "general",
+      "place": "Calakmul",
+      "quote": "Calakmul formaba una de las más grandes centros regionales en el área maya desde 600 a.C. hasta los fines del siglo IX",
+      "source": {
+        "class": "curated",
+        "credit": "Folan, May Hau, Marcus, Miller · 2001",
+        "title": "Los caminos de Calakmul, Campeche",
+        "url": "https://doi.org/10.1017/s0956536101122017"
+      },
+      "young": 1100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "calakmul-d8b266df",
+      "kind": "observation",
+      "note": "UNESCO counts 120 commemorative stelae with relief carvings and hieroglyphic inscriptions at Calakmul.",
+      "old": -1,
+      "part": "stelae",
+      "place": "Calakmul",
+      "quote": "While Calakmul, the largest site in the area, displays 120 commemorative stelae with relief carvings, including hieroglyphic inscriptions with important information on regional political history and territorial organization",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Ancient Maya City and Protected Tropical Forests of Calakmul, Campeche",
+        "url": "https://whc.unesco.org/en/list/1061/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "calakmul-e00d1577",
+      "kind": "observation",
+      "note": "A structure at Calakmul is decorated with murals showing people giving, receiving and consuming foods, many with hieroglyphic captions.",
+      "old": -1,
+      "part": "Chiik Nahb murals",
+      "place": "Calakmul",
+      "quote": "Our excavations at the ancient Maya site of Calakmul, Mexico, have uncovered a \"painted pyramid:\" a structure decorated with murals depicting scenes of its inhabitants giving, receiving, and consuming diverse foods",
+      "source": {
+        "class": "curated",
+        "credit": "Carrasco Vargas, Vázquez López, Martin · 2009",
+        "title": "Daily life of the ancient Maya recorded on murals at Calakmul, Mexico",
+        "url": "https://doi.org/10.1073/pnas.0904374106"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "calakmul-ebe7eccc",
+      "kind": "observation",
+      "note": "Structure 2 has a base 120 metres square and stands over 45 metres high.",
+      "old": -1,
+      "part": "Structure 2",
+      "place": "Calakmul",
+      "quote": "Structure 2 (or Structure II) is a massive north-facing pyramid temple, one of the largest in the Maya world. Its base measures 120 metres (390 ft) square and it stands over 45 metres (148 ft) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Calakmul",
+        "url": "https://en.wikipedia.org/wiki/Calakmul"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "calakmul-fb7bd11f",
+      "kind": "observation",
+      "note": "Six large masks were set on the facade of Structure 2 between its stairways, three on each side of the central stairway.",
+      "old": -1,
+      "part": "Structure 2",
+      "place": "Calakmul",
+      "quote": "The facade possessed six large masks set between these stairways, three arranged vertically on each side of the central stairway.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Calakmul",
+        "url": "https://en.wikipedia.org/wiki/Calakmul"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "calakmul-ffe5dbb6",
+      "kind": "observation",
+      "note": "The core of Structure 2 is an older triadic pyramid (Structure 2A) that still forms its highest point.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Calakmul",
+      "quote": "The core of the building (Structure 2A) is a triadic pyramid dating to the Late Preclassic period, with this ancient building still forming the highest point of the structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Calakmul",
+        "url": "https://en.wikipedia.org/wiki/Calakmul"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Pete Fordham",
+      "credit": "Pete Fordham · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Calakmul · Zona arqueológica de Calakmul.",
+      "license": "CC BY-SA 2.0",
+      "place": "Calakmul",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Calakmul6.jpg/500px-Calakmul6.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Calakmul6.jpg"
+    },
+    {
+      "author": "ant_mela",
+      "credit": "ant_mela · CC BY 2.0",
+      "kind": "Images",
+      "label": "Calakmul · Zona arqueológica de Calakmul.",
+      "license": "CC BY 2.0",
+      "place": "Calakmul",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Calakmul95.jpg/500px-Calakmul95.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Calakmul95.jpg"
+    },
+    {
+      "author": "PhilippN",
+      "credit": "PhilippN · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Calakmul · Stele 43 on Base of Structure II, Site of Calakmul, Mexico. Estela 43 en la base de la Estructura 2, en la zona arqueológica de Calakmul, México.",
+      "license": "CC BY-SA 3.0",
+      "place": "Calakmul",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Calakmul_-_Stele_on_Base_of_Structure_II.jpg/500px-Calakmul_-_Stele_on_Base_of_Structure_II.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Calakmul_-_Stele_on_Base_of_Structure_II.jpg"
+    },
+    {
+      "author": "Roberto LIebig from Cancun, Mexico",
+      "credit": "Roberto LIebig from Cancun, Mexico · CC BY 2.0",
+      "kind": "Images",
+      "label": "Calakmul · Structure 13 with Stela 88 at the Classic Period Maya ruins of Calakmul, Campeche state, Mexico.",
+      "license": "CC BY 2.0",
+      "place": "Calakmul",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Calakmul_Structure_13.jpg/500px-Calakmul_Structure_13.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Calakmul_Structure_13.jpg"
+    }
+  ],
+  "site": "Calakmul"
+}

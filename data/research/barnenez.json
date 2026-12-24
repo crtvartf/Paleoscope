@@ -1,0 +1,324 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "barnenez-09cc1a3c",
+      "kind": "observation",
+      "note": "Two monoliths framing one tomb were once a single block of an estimated 15 to 20 tonnes.",
+      "old": -1,
+      "part": "chambers",
+      "place": "Barnenez",
+      "quote": "It should be noted that two monoliths used to surround this tomb formed a single block in the Neolithic period, weighing an estimated 15/20 tonnes.",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "The quarry",
+        "url": "https://www.barnenez.fr/en/discover/the-quarry"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "barnenez-3d11500e",
+      "kind": "observation",
+      "note": "A pillar in the passage of tomb A carries a U-shaped sign six times.",
+      "old": -1,
+      "part": "engravings",
+      "place": "Barnenez",
+      "quote": "In the corridor of tomb A , a pillar is decorated six times with a U-shaped sign",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "Megalithic art",
+        "url": "https://www.barnenez.fr/en/discover/megalithic-art"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "barnenez-5030cc65",
+      "kind": "observation",
+      "note": "The cairn is 72 m long, 13 to 28 m wide and 6 m high, and was probably 8 to 9 m high originally.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Barnenez",
+      "quote": "this mausoleum is 72 m long, 13 m to 28 m wide and 6 m high, although it must originally have been around 8 m to 9 m high",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "Monumental architecture",
+        "url": "https://www.barnenez.fr/en/discover/monumental-architecture"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "barnenez-5b391db0",
+      "kind": "observation",
+      "note": "The two long mounds differ in colour: mostly dark dolerite on the west and mostly light granite on the east.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Barnenez",
+      "quote": "with a darker predominance (mostly dolerite) on the west side, and a lighter predominance (mostly granite) on the east side.",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "History of the Barnenez cairn",
+        "url": "https://www.barnenez.fr/en/discover/history-of-the-barnenez-cairn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "barnenez-657cd322",
+      "kind": "phase",
+      "note": "Radiocarbon dates place the first phase at 4850-4250 BC and the second at 4450-4000 BC.",
+      "old": 6850,
+      "part": "construction sequence and reuse",
+      "place": "Barnenez",
+      "quote": "Radiocarbon dates indicate that the first phase of the monument was erected between 4850 and 4250 BC, and the second phase between 4450 and 4000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Barnenez",
+        "url": "https://en.wikipedia.org/wiki/Barnenez"
+      },
+      "young": 6000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "barnenez-7cd73eef",
+      "kind": "observation",
+      "note": "Quarrying exposed the back of four chambers on the west side.",
+      "old": -1,
+      "part": "damage",
+      "place": "Barnenez",
+      "quote": "when quarrying revealed the back of four burial chambers to the west of the monument.",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "History of the Barnenez cairn",
+        "url": "https://www.barnenez.fr/en/discover/history-of-the-barnenez-cairn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "barnenez-880f4348",
+      "kind": "observation",
+      "note": "It is built of 13,000 to 14,000 tons of stone and holds 11 chambers with separate passages.",
+      "old": -1,
+      "part": "general",
+      "place": "Barnenez",
+      "quote": "It is built of 13,000 to 14,000 tons of stone. It contains 11 chambers entered by separate passages.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Barnenez",
+        "url": "https://en.wikipedia.org/wiki/Barnenez"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "barnenez-8d220adf",
+      "kind": "observation",
+      "note": "The first mound was slightly trapezoidal, 32 m by 9 to 13 m, with 5 chambers, a double kerb and mostly dolerite.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Barnenez",
+      "quote": "In a first phase, a slightly trapezoidal mound of 32 m by 9 to 13 m was erected. It contained 5 chambers and was surrounded by a double kerb. The first phase favoured the use of dolerite.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Barnenez",
+        "url": "https://en.wikipedia.org/wiki/Barnenez"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "barnenez-b9ba9a39",
+      "kind": "observation",
+      "note": "Each chamber is reached from the south-east by a narrow passage 7 to 12 m long.",
+      "old": -1,
+      "part": "passages",
+      "place": "Barnenez",
+      "quote": "Each of the 11 chambers is reached from the southeast via a long narrow passage (7–12 m long).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Barnenez",
+        "url": "https://en.wikipedia.org/wiki/Barnenez"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "barnenez-c1668a6d",
+      "kind": "interpretation",
+      "note": "Building-archaeology studies now see three phases, starting with small separate round cairns, rather than two.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Barnenez",
+      "quote": "New studies based on building archaeology methods are now revealing a more complex history, which can be summed up in three main phases",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "History of the Barnenez cairn",
+        "url": "https://www.barnenez.fr/en/discover/history-of-the-barnenez-cairn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "barnenez-d2dbca86",
+      "kind": "interpretation",
+      "note": "Painted decoration is reported only in tomb H, and its existence is still debated.",
+      "old": -1,
+      "part": "paint",
+      "place": "Barnenez",
+      "quote": "Lastly, this tomb is the only one on the cairn to have benefited from painted decoration. Their existence at Barnenez is still widely debated.",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "Megalithic art",
+        "url": "https://www.barnenez.fr/en/discover/megalithic-art"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "tool",
+        "point"
+      ],
+      "id": "barnenez-e228792f",
+      "kind": "observation",
+      "note": "Chambers A, C and D held pottery, polished dolerite axes, flint blades and arrowheads.",
+      "old": -1,
+      "part": "finds",
+      "place": "Barnenez",
+      "quote": "Only Cairn 2, namely chambers A, C and D, contained Neolithic finds at the time of excavation. They included pottery, polished stone axes (of dolerite), flint blades and arrowheads.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Barnenez",
+        "url": "https://en.wikipedia.org/wiki/Barnenez"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "barnenez-ecdfdad0",
+      "kind": "observation",
+      "note": "Nine chambers are corbel-vaulted on upright slabs; in one the vault starts from the ground as a true tholos.",
+      "old": -1,
+      "part": "chambers",
+      "place": "Barnenez",
+      "quote": "In nine cases, narrow passages lead to corbelled chambers. Normally, the corbel vault rests on orthostats, in one chamber it actually sits on the ground, forming a true tholos.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Barnenez",
+        "url": "https://en.wikipedia.org/wiki/Barnenez"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "quarry"
+      ],
+      "id": "barnenez-edef21c7",
+      "kind": "observation",
+      "note": "Granite came from the islet of Stérec, 1.2 km away and not an island then.",
+      "old": -1,
+      "part": "stone sources",
+      "place": "Barnenez",
+      "quote": "The latter material came from the islet of Stérec, which was not an island in Neolithic times, 1.2 km from the site, for 2 types of granite.",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "Monumental architecture",
+        "url": "https://www.barnenez.fr/en/discover/monumental-architecture"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Kenny Arne Lang Antonsen",
+      "credit": "Kenny Arne Lang Antonsen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Barnenez · Barnenez cairn in Brittany, France.",
+      "license": "CC BY-SA 4.0",
+      "place": "Barnenez",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Barnenez_cairn.jpg/500px-Barnenez_cairn.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Barnenez_cairn.jpg"
+    },
+    {
+      "author": "NewPapillon",
+      "credit": "NewPapillon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Barnenez · Uno degli ingressi",
+      "license": "CC BY-SA 3.0",
+      "place": "Barnenez",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Barnenez_entrance.jpg/500px-Barnenez_entrance.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Barnenez_entrance.jpg"
+    },
+    {
+      "author": "NewPapillon",
+      "credit": "NewPapillon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Barnenez · Front of the Cairn de Barnenez",
+      "license": "CC BY-SA 3.0",
+      "place": "Barnenez",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Barnenez_front2.jpg/500px-Barnenez_front2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Barnenez_front2.jpg"
+    },
+    {
+      "author": "The original uploader was Athinaios at English Wikipedia .",
+      "credit": "The original uploader was Athinaios at English Wikipedia . · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Barnenez · source: German wiki, slightly altered (translation) there: Bild:Megawal9.JPG submitted by user JEW, J.E. Walkowith, 2006",
+      "license": "CC BY-SA 3.0",
+      "place": "Barnenez",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Barnenez_plan.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Barnenez_plan.JPG"
+    }
+  ],
+  "site": "Barnenez"
+}

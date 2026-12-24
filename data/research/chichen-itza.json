@@ -1,0 +1,323 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "chichen-itza-05eb122e",
+      "kind": "observation",
+      "note": "El Castillo stands about 30 meters high in nine square terraces, each about 2.57 meters high, with a 6-meter temple on the summit.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "El Castillo",
+      "quote": "This step pyramid stands about 30 meters (98 ft) high and consists of a series of nine square terraces, each approximately 2.57 meters (8.4 ft) high, with a 6-meter (20 ft) high temple upon the summit.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "chichen-itza-0f2e284f",
+      "kind": "observation",
+      "note": "Around the equinoxes, in late afternoon, the northwest corner casts triangular shadows on the north stair balustrade.",
+      "old": -1,
+      "part": "light effect",
+      "place": "El Castillo",
+      "quote": "Around the Spring and Autumn equinoxes, in the late afternoon, the northwest corner of the pyramid casts a series of triangular shadows against the western balustrade on the north side that evokes the appearance of a serpent wriggling down the staircase",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "chichen-itza-10d634d5",
+      "kind": "observation",
+      "note": "Resistivity data indicate a cavity in the limestone under El Castillo reaching 20 m deep and partly filled with fresh water.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "El Castillo",
+      "quote": "suggests the existence of a cavity (karst) carved in the limestone rock beneath the temple, extending to a depth of 20 m, and partially filled with sweet water, and open wide towards the surface",
+      "source": {
+        "class": "curated",
+        "credit": "Chávez, Tejero-Andrade et al. · 2018",
+        "title": "Karst Detection Beneath the Pyramid of El Castillo, Chichen Itza, Mexico, by Non-Invasive ERT-3D Methods",
+        "url": "https://doi.org/10.1038/s41598-018-33888-9"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "chichen-itza-1a20b9ed",
+      "kind": "observation",
+      "note": "Its sides measure about 55.3 meters at the base and rise at an angle of 53°.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "El Castillo",
+      "quote": "The sides of the pyramid are approximately 55.3 meters (181 ft) at the base and rise at an angle of 53°, although that varies slightly for each side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chichen-itza-1b54975c",
+      "kind": "interpretation",
+      "note": "The shadow effect is visible for several weeks around the equinoxes, so the reading that it was designed to mark them is considered highly unlikely.",
+      "old": -1,
+      "part": "light effect",
+      "place": "El Castillo",
+      "quote": "It is a widespread belief that this light-and-shadow effect was achieved on purpose to record the equinoxes, but the idea is highly unlikely",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "chichen-itza-80c7b767",
+      "kind": "observation",
+      "note": "The ball court walls stand 8 meters high, each with a ring carved with intertwined serpents.",
+      "old": -1,
+      "part": "Great Ball Court",
+      "place": "Chichen Itza",
+      "quote": "The walls of these platforms stand 8 meters (26 ft) high; set high up in the center of each of these walls are rings carved with intertwined feathered serpents.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "chichen-itza-8f0c0048",
+      "kind": "observation",
+      "note": "El Castillo has 9 bodies and four staircases of 91 steps each.",
+      "old": -1,
+      "part": "stairways",
+      "place": "El Castillo",
+      "quote": "It is composed of 9 bodies, a temple at the top of the pyramid and four staircases with 91 steps each (including the platform at the top, adding up to 365 steps, the number of days in our solar year)",
+      "source": {
+        "class": "curated",
+        "credit": "Chávez, Tejero-Andrade et al. · 2018",
+        "title": "Karst Detection Beneath the Pyramid of El Castillo, Chichen Itza, Mexico, by Non-Invasive ERT-3D Methods",
+        "url": "https://doi.org/10.1038/s41598-018-33888-9"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "carbon"
+      ],
+      "id": "chichen-itza-9d2f950d",
+      "kind": "phase",
+      "note": "Twenty-six radiocarbon dates show the underground chultun burial near the Sacred Cenote was used from the early 7th to the mid-12th century AD.",
+      "old": 1400,
+      "part": "chultun burial",
+      "place": "Chichen Itza",
+      "quote": "Radiocarbon dating ( n = 26) showed that the chultún was in use for at least 500 years from the initial florescence of the site in the early seventh century ad to its height during the tenth century ad until the mid-twelfth century",
+      "source": {
+        "class": "curated",
+        "credit": "Barquera, Del Castillo-Chávez et al. · 2024",
+        "title": "Ancient genomes reveal insights into ritual life at Chichén Itzá",
+        "url": "https://doi.org/10.1038/s41586-024-07509-7"
+      },
+      "young": 850
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "chichen-itza-a034c6b0",
+      "kind": "observation",
+      "note": "A tunnel from the base of the north staircase leads up the stairway of an earlier pyramid enclosed inside El Castillo.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "El Castillo",
+      "quote": "The Mexican government excavated a tunnel from the base of the north staircase, up the earlier pyramid's stairway to the hidden temple, and opened it to tourists.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chichen-itza-bfca1867",
+      "kind": "observation",
+      "note": "The Great Ball Court measures 168 by 70 meters, flanked by platforms 95 meters long.",
+      "old": -1,
+      "part": "Great Ball Court",
+      "place": "Chichen Itza",
+      "quote": "It measures 168 by 70 meters (551 by 230 ft). The parallel platforms flanking the main playing area are each 95 meters (312 ft) long.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "chichen-itza-c3597865",
+      "kind": "observation",
+      "note": "A channel carries rainwater from the colonnade complex some 40 meters to a former cenote.",
+      "old": -1,
+      "part": "water management",
+      "place": "Chichen Itza",
+      "quote": "a channel that funnels all the rainwater from the complex some 40 meters (130 ft) away to a rejollada, a former cenote.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal",
+        "jewel",
+        "ceramic",
+        "remains"
+      ],
+      "id": "chichen-itza-d1f95e94",
+      "kind": "observation",
+      "note": "Gold, carved jade, copal, pottery, flint, obsidian, shell, wood, rubber, cloth and skeletons of children, men and women came from the bottom of the cenote.",
+      "old": -1,
+      "part": "Cenote Sagrado",
+      "place": "Chichen Itza",
+      "quote": "thousands of objects have been removed from the bottom of the cenote, including material such as gold, carved jade, copal, pottery, flint, obsidian, shell, wood, rubber, cloth, as well as skeletons of children, men, and women.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chichen-itza-d643079a",
+      "kind": "phase",
+      "note": "Hieroglyphic dates at the site run from 832 AD to 998 AD.",
+      "old": 1168,
+      "part": "inscriptions",
+      "place": "Chichen Itza",
+      "quote": "The earliest hieroglyphic date discovered at Chichen Itza is equivalent to 832 AD, while the last known date was recorded in the Osario temple in 998.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": 1002
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chichen-itza-e5b4b074",
+      "kind": "observation",
+      "note": "The Cenote Sagrado is 60 meters across with sheer walls dropping some 27 meters to the water table.",
+      "old": -1,
+      "part": "Cenote Sagrado",
+      "place": "Chichen Itza",
+      "quote": "One of the most impressive of these is the Cenote Sagrado, which is 60 meters (200 ft) in diameter and surrounded by sheer cliffs that drop to the water table some 27 meters (89 ft) below.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chichen Itza",
+        "url": "https://en.wikipedia.org/wiki/Chichen_Itza"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Manuel de Corselas",
+      "credit": "Manuel de Corselas · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Chichen Itza · El Castillo o templo de Kukulkan. Chichén Itzá, México. Cultura maya.",
+      "license": "CC BY-SA 3.0",
+      "place": "Chichen Itza",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1%2C_M%C3%A9xico._MPLC.jpg/500px-001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1%2C_M%C3%A9xico._MPLC.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1,_M%C3%A9xico._MPLC.jpg"
+    },
+    {
+      "author": "Canuckle",
+      "credit": "Canuckle · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Chichen Itza · Archaelogists began excavating in 2009 adjacent to El Castillo Chichen Itza",
+      "license": "CC BY-SA 3.0",
+      "place": "Chichen Itza",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/2009_excavation_ChichenItza.JPG/500px-2009_excavation_ChichenItza.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:2009_excavation_ChichenItza.JPG"
+    },
+    {
+      "author": "Anagoria",
+      "credit": "Anagoria · CC BY 3.0",
+      "kind": "Images",
+      "label": "Chichen Itza · Tzompantli (skull rack) relief in Chichén Itzá, Mexico",
+      "license": "CC BY 3.0",
+      "place": "Chichen Itza",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/2014-01-03_Tzompantli_in_Chich%C3%A9n_Itz%C3%A1_anagoria.jpg/500px-2014-01-03_Tzompantli_in_Chich%C3%A9n_Itz%C3%A1_anagoria.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2014-01-03_Tzompantli_in_Chich%C3%A9n_Itz%C3%A1_anagoria.jpg"
+    },
+    {
+      "author": "Adela Breton",
+      "credit": "Adela Breton · Public domain",
+      "kind": "Images",
+      "label": "Chichen Itza · Ruins at Chichen Itza, Yucatan, Mexico c. 1902; watercolor by Adela Breton. Depicts east facade of Building A (Monjas Complex) and Iglesia",
+      "license": "Public domain",
+      "place": "Chichen Itza",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Adela_Breton_-_Ruins_at_Chichen_Itza_Yucatan_Mexico_Depicts_east_facade_of_Monjas_-_%28MeisterDrucke-1020179%29.jpg/500px-Adela_Breton_-_Ruins_at_Chichen_Itza_Yucatan_Mexico_Depicts_east_facade_of_Monjas_-_%28MeisterDrucke-1020179%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Adela_Breton_-_Ruins_at_Chichen_Itza_Yucatan_Mexico_Depicts_east_facade_of_Monjas_-_(MeisterDrucke-1020179).jpg"
+    }
+  ],
+  "site": "Chichen Itza"
+}

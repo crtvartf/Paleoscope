@@ -1,0 +1,320 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "knowth-12fc3ab0",
+      "kind": "observation",
+      "note": "The eastern passage is about 35 m long and leads to a cruciform chamber, giving the tomb a total length of over 40 m.",
+      "old": -1,
+      "part": "eastern tomb",
+      "place": "Knowth",
+      "quote": "eastern passage of the Great Mound at Knowth is approximately 35 metres (115 feet) (115 feet) long and leads into a cruciform chamber, bringing the tomb's total length to over 40 metres (131 feet).",
+      "source": {
+        "class": "independent",
+        "credit": "knowth.com",
+        "title": "Knowth Megalithic Passage Tomb",
+        "url": "https://www.knowth.com/knowth.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "knowth-1cbd1d15",
+      "kind": "observation",
+      "note": "The western passage ends in an undifferentiated chamber separated from the passage by a sill stone; its basin stone now lies about two-thirds of the way down the passage.",
+      "old": -1,
+      "part": "western tomb",
+      "place": "Knowth",
+      "quote": "The western passage ends in an undifferentiated chamber, which is separated from the passage by a sill stone. The chamber seems to have also contained a basin stone which was later removed and is now located about two-thirds down the passageway.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Knowth",
+        "url": "https://en.wikipedia.org/wiki/Knowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "knowth-1cc3cb90",
+      "kind": "observation",
+      "note": "Surveyed passage axes point to azimuths of about 85° 08' (east) and 258° 34' (west), away from the equinox sunrise and sunset.",
+      "old": -1,
+      "part": "alignment",
+      "place": "Knowth",
+      "quote": "The western outer passage points to an azimuth of about 258° 34' (looking out), which is well south of due west at the equinox,",
+      "source": {
+        "class": "independent",
+        "credit": "knowth.com, summarising Frank Prendergast and Tom Ray",
+        "title": "Knowth alignments",
+        "url": "https://www.knowth.com/knowth-alignments.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "knowth-2998fb90",
+      "kind": "phase",
+      "note": "The large Boyne passage tombs, Knowth among them, were built towards the end of the 4th millennium BC.",
+      "old": 5200,
+      "part": "construction",
+      "place": "Knowth",
+      "quote": "especially the large developed tombs of Knowth, Dowth, and Newgrange, which were constructed towards the end of the 4th millennium bc",
+      "source": {
+        "class": "curated",
+        "credit": "Stephen Davis, Knut Rassmann · 2021",
+        "title": "Beyond Newgrange: Brú na Bóinne in the later Neolithic",
+        "url": "https://doi.org/10.1017/ppr.2021.6"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "knowth-39ab6bd0",
+      "kind": "interpretation",
+      "note": "Wikipedia contributors read the east-west orientation of the passages as an intended equinox alignment, which the surveys above do not support.",
+      "old": -1,
+      "part": "alignment",
+      "place": "Knowth",
+      "quote": "The east–west orientation of the passages at Knowth suggests astronomical alignment with the equinoxes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Knowth",
+        "url": "https://en.wikipedia.org/wiki/Knowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "layers"
+      ],
+      "id": "knowth-3c229b3c",
+      "kind": "observation",
+      "note": "The mound over the western passage is built of small rounded loose stones, many water-rolled, with some quarried angular limestone, over a basal layer of sods and shale about 1 m thick.",
+      "old": -1,
+      "part": "mound construction",
+      "place": "Knowth",
+      "quote": "The overlying mound consisted entirely of smallish, rounded loose stones; a number were water-rolled and would have originated in a post-glacial landscape or possibly from the bed of the Boyne. There were also some angular stones, mainly limestone, and these appear to have been quarried.",
+      "source": {
+        "class": "curated",
+        "credit": "George Eogan · Excavations.ie 1998",
+        "title": "1998:511 - KNOWTH, Meath",
+        "url": "https://excavations.ie/?p=13688"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "knowth-5df62d58",
+      "kind": "observation",
+      "note": "Another account gives the mound as about 12 m high and 67 m in diameter, covering roughly a hectare; the two size figures disagree.",
+      "old": -1,
+      "part": "mound",
+      "place": "Knowth",
+      "quote": "The mound is about 12 metres (40 ft) high and 67 metres (220 ft) in diameter, covering roughly a hectare.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Knowth",
+        "url": "https://en.wikipedia.org/wiki/Knowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "knowth-8782921d",
+      "kind": "observation",
+      "note": "The cruciform chamber of the eastern tomb is roofed by a corbelled vault of overlapping stone layers.",
+      "old": -1,
+      "part": "eastern tomb",
+      "place": "Knowth",
+      "quote": "The chamber is capped by a corbelled roof that rises in overlapping layers of stone",
+      "source": {
+        "class": "independent",
+        "credit": "knowth.com",
+        "title": "Knowth Megalithic Passage Tomb",
+        "url": "https://www.knowth.com/knowth.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "knowth-9f0c660b",
+      "kind": "observation",
+      "note": "The back of Orthostat 5 in the western passage, hidden in the structure, carries large spirals.",
+      "old": -1,
+      "part": "western tomb",
+      "place": "Knowth",
+      "quote": "The back of Orthostat 5 had megalithic art, consisting of large spirals.",
+      "source": {
+        "class": "curated",
+        "credit": "George Eogan · Excavations.ie 1998",
+        "title": "1998:511 - KNOWTH, Meath",
+        "url": "https://excavations.ie/?p=13688"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "knowth-9f1bf24f",
+      "kind": "observation",
+      "note": "One account gives the mound as about 10 m high and 95 m across, covering about 0.6 hectares.",
+      "old": -1,
+      "part": "mound",
+      "place": "Knowth",
+      "quote": "It is about 10 metres (33 feet) high and 95 metres (312 feet) across at its widest point, covering about 0.6 hectares (1.5 acres).",
+      "source": {
+        "class": "independent",
+        "credit": "knowth.com",
+        "title": "Knowth Megalithic Passage Tomb",
+        "url": "https://www.knowth.com/knowth.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "knowth-a1435f83",
+      "kind": "observation",
+      "note": "Much of the carving is on the backs of stones, where it would have been hidden once built.",
+      "old": -1,
+      "part": "megalithic art",
+      "place": "Knowth",
+      "quote": "Much of this artwork was carved on the backs of the stones; a type of megalithic art known as hidden art.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Knowth",
+        "url": "https://en.wikipedia.org/wiki/Knowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "knowth-ad46a5d5",
+      "kind": "observation",
+      "note": "The mound later slipped and its cairn material covered the entrances of both passages.",
+      "old": -1,
+      "part": "mound",
+      "place": "Knowth",
+      "quote": "the mound or cairn slipped, causing the entrances to both passages to be covered.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Knowth",
+        "url": "https://en.wikipedia.org/wiki/Knowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "knowth-c6c8f02a",
+      "kind": "observation",
+      "note": "About 400 decorated stones are known at Knowth.",
+      "old": -1,
+      "part": "megalithic art",
+      "place": "Knowth",
+      "quote": "c . 400 decorated stones at Knowth alone",
+      "source": {
+        "class": "curated",
+        "credit": "Stephen Davis, Knut Rassmann · 2021",
+        "title": "Beyond Newgrange: Brú na Bóinne in the later Neolithic",
+        "url": "https://doi.org/10.1017/ppr.2021.6"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "knowth-df0ec690",
+      "kind": "observation",
+      "note": "The mound is ringed by 127 kerbstones, three of them missing and four badly damaged.",
+      "old": -1,
+      "part": "kerb",
+      "place": "Knowth",
+      "quote": "It contains two passages placed along an east–west line and is encircled by 127 kerbstones, of which three are missing, and four badly damaged.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Knowth",
+        "url": "https://en.wikipedia.org/wiki/Knowth"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "XeresNelro",
+      "credit": "XeresNelro · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Knowth · Ireland",
+      "license": "CC BY-SA 4.0",
+      "place": "Knowth",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/181_Knowth%2C_Coutny_Meath.jpg/500px-181_Knowth%2C_Coutny_Meath.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:181_Knowth,_Coutny_Meath.jpg"
+    },
+    {
+      "author": "Markiemcg1",
+      "credit": "Markiemcg1 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Knowth · County Meath, Knowth.",
+      "license": "CC BY-SA 4.0",
+      "place": "Knowth",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/County_Meath_-_Knowth_-_20210930145613.jpg/500px-County_Meath_-_Knowth_-_20210930145613.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:County_Meath_-_Knowth_-_20210930145613.jpg"
+    },
+    {
+      "author": "jemartin03",
+      "credit": "jemartin03 · CC BY 2.0",
+      "kind": "Images",
+      "label": "Knowth · Knowth",
+      "license": "CC BY 2.0",
+      "place": "Knowth",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Detail_of_the_neolithic_art_at_Knowth.jpg/500px-Detail_of_the_neolithic_art_at_Knowth.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Detail_of_the_neolithic_art_at_Knowth.jpg"
+    },
+    {
+      "author": "Raemond Carolan",
+      "credit": "Raemond Carolan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Knowth · Knowth Passage Tomb Cemetery",
+      "license": "CC BY-SA 4.0",
+      "place": "Knowth",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Dowth_Passage_Tomb_3.JPG/500px-Dowth_Passage_Tomb_3.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dowth_Passage_Tomb_3.JPG"
+    }
+  ],
+  "site": "Knowth"
+}

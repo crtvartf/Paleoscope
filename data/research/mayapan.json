@@ -1,0 +1,316 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mayapan-0ce8c809",
+      "kind": "observation",
+      "note": "Most or all of the vaulted roofs at the site have collapsed.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Mayapan",
+      "quote": "For example, most or all of the vaulted roofs in Mayapan have collapsed, while many of the better-built buildings at Chichen Itza remain intact.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mayapan",
+        "url": "https://en.wikipedia.org/wiki/Mayapan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "remains"
+      ],
+      "id": "mayapan-0eeb5fe5",
+      "kind": "phase",
+      "note": "Radiocarbon dates on six of these individuals point to a single killing event in 1440-1460 cal CE.",
+      "old": 560,
+      "part": "mass graves",
+      "place": "El Castillo (Temple of Kukulcan)",
+      "quote": "Radiocarbon dates for six of these individuals are statistically indistinguishable and suggest a single massacre between 1440 and 1460 cal. CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Douglas J. Kennett, Marilyn A. Masson, Carlos Peraza Lope, Stanley Serafin et al. · 2022",
+        "title": "Drought-Induced Civil Conflict Among the Ancient Maya",
+        "url": "https://doi.org/10.1038/s41467-022-31522-x"
+      },
+      "young": 540
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "mayapan-164665d8",
+      "kind": "phase",
+      "note": "Radiocarbon dates put most of the later architecture in the 13th and 14th centuries CE.",
+      "old": 800,
+      "part": "construction sequence",
+      "place": "Mayapan",
+      "quote": "Additional dates help to assign much of the city's later architecture to the thirteenth and fourteenth centuriesa.d., and provide hints of violence, conflict, and abandonment events prior to the final collapse.",
+      "source": {
+        "class": "curated",
+        "credit": "Carlos Peraza Lope, Marilyn A. Masson, Timothy S. Hare, Pedro Delgado Kú · 2006",
+        "title": "The Chronology of Mayapan: New Radiocarbon Evidence",
+        "url": "https://doi.org/10.1017/s0956536106060135"
+      },
+      "young": 600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "mayapan-484e580d",
+      "kind": "observation",
+      "note": "In mass grave MB2 the bones of about 20 people were chopped into pieces and burned.",
+      "old": -1,
+      "part": "mass graves",
+      "place": "Mayapan",
+      "quote": "The bones of ~20 individuals in MB2 were chopped into pieces and burned.",
+      "source": {
+        "class": "curated",
+        "credit": "Douglas J. Kennett, Marilyn A. Masson, Carlos Peraza Lope, Stanley Serafin et al. · 2022",
+        "title": "Drought-Induced Civil Conflict Among the Ancient Maya",
+        "url": "https://doi.org/10.1038/s41467-022-31522-x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "mayapan-56fd4a6b",
+      "kind": "observation",
+      "note": "Metal artifacts and debris from lost-wax casting were found in excavations at the city.",
+      "old": -1,
+      "part": "metalwork",
+      "place": "Mayapan",
+      "quote": "I perform a stylistic and typological analysis of metal artifacts and debris from lost-wax casting from recent excavations at Mayapan",
+      "source": {
+        "class": "curated",
+        "credit": "Elizabeth H. Paris · 2008",
+        "title": "Metallurgy, Mayapan, and the Postclassic Mesoamerican World System",
+        "url": "https://doi.org/10.1017/s0956536108000291"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "mayapan-6f531ae6",
+      "kind": "observation",
+      "note": "The walled area is 4.2 km2 and holds over 4,000 structures, mostly houses.",
+      "old": -1,
+      "part": "residential zone",
+      "place": "Mayapan",
+      "quote": "Mayapan is 4.2 square kilometers (about 1.6 square miles) and has over 4000 structures, most of them residences, packed into this compound within the city walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mayapan",
+        "url": "https://en.wikipedia.org/wiki/Mayapan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "mayapan-79a51981",
+      "kind": "observation",
+      "note": "The Temple of Kukulcan (Q-162) is a radial pyramid with four staircases and nine terraces.",
+      "old": -1,
+      "part": "pyramid",
+      "place": "El Castillo (Temple of Kukulcan)",
+      "quote": "In form, the Temple of Kukulcan (Structure Q-162 on the site map) is a radial four-staircase temple with nine terraces; it is generally similar to the Temple of Kukulcan at the earlier site of Chichen Itza.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mayapan",
+        "url": "https://en.wikipedia.org/wiki/Mayapan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mayapan-7a05608f",
+      "kind": "observation",
+      "note": "Burnt roof beams lie in several major buildings of the center, which was burned at the end of occupation.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Mayapan",
+      "quote": "Archaeological evidence indicates that at least the ceremonial center was burned at the end of the occupation. Excavation has revealed burnt roof beams in several of the major buildings in the site center.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mayapan",
+        "url": "https://en.wikipedia.org/wiki/Mayapan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mayapan-7cf0cf85",
+      "kind": "observation",
+      "note": "The stone city wall is 9.1 km long, roughly oval with a pointed northeast corner, and has twelve gates, seven of them vaulted.",
+      "old": -1,
+      "part": "city wall",
+      "place": "Mayapan",
+      "quote": "The stone perimeter wall has twelve gates, including seven major gates with vaulted entrances. The wall is 9.1 km (about 5.65 miles) long and is roughly ovate with a pointed northeast corner.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mayapan",
+        "url": "https://en.wikipedia.org/wiki/Mayapan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mayapan-870ce1da",
+      "kind": "interpretation",
+      "note": "Russell reads the gate design as defensive by comparison with fortifications elsewhere.",
+      "old": -1,
+      "part": "city wall",
+      "place": "Mayapan",
+      "quote": "I correlate the form of the gates with cross-culturally derived and unambiguously defensive features, finding that the design of the gates strongly suggests that they are indeed defensive.",
+      "source": {
+        "class": "curated",
+        "credit": "Bradley W. Russell · 2013",
+        "title": "Fortress Mayapan: Defensive Features and Secondary Functions of a Postclassic Maya Fortification",
+        "url": "https://doi.org/10.1017/s0956536113000217"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "mayapan-8e7c6f2b",
+      "kind": "observation",
+      "note": "In mass grave MB1 four people have stone knives embedded in the scapula, rib cage or pelvis.",
+      "old": -1,
+      "part": "mass graves",
+      "place": "Mayapan",
+      "quote": "Four of the individuals in MB1 suffered violent deaths, as indicated by stone knives embedded in their scapula, rib cage, or pelvis",
+      "source": {
+        "class": "curated",
+        "credit": "Douglas J. Kennett, Marilyn A. Masson, Carlos Peraza Lope, Stanley Serafin et al. · 2022",
+        "title": "Drought-Induced Civil Conflict Among the Ancient Maya",
+        "url": "https://doi.org/10.1038/s41467-022-31522-x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "mayapan-9f8db03f",
+      "kind": "observation",
+      "note": "Skulls and limbs of nine people, seven of them children, lie mixed with building-collapse debris beside the north stair of the Temple of Kukulcan.",
+      "old": -1,
+      "part": "mass graves",
+      "place": "El Castillo (Temple of Kukulcan)",
+      "quote": "The skulls and isolated limbs of nine individuals, many of them children (n = 7), were found mixed with debris from building collapse",
+      "source": {
+        "class": "curated",
+        "credit": "Douglas J. Kennett, Marilyn A. Masson, Carlos Peraza Lope, Stanley Serafin et al. · 2022",
+        "title": "Drought-Induced Civil Conflict Among the Ancient Maya",
+        "url": "https://doi.org/10.1038/s41467-022-31522-x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mayapan-acd3dd2e",
+      "kind": "interpretation",
+      "note": "Kennett and colleagues correlate the rise in violent deaths with drought between 1400 and 1450 CE.",
+      "old": 600,
+      "part": "abandonment",
+      "place": "Mayapan",
+      "quote": "Multiple data sources indicate that civil conflict increased significantly and generalized linear modeling correlates strife in the city with drought conditions between 1400 and 1450 cal. CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Douglas J. Kennett, Marilyn A. Masson, Carlos Peraza Lope, Stanley Serafin et al. · 2022",
+        "title": "Drought-Induced Civil Conflict Among the Ancient Maya",
+        "url": "https://doi.org/10.1038/s41467-022-31522-x"
+      },
+      "young": 550
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mayapan-e0ebe277",
+      "kind": "observation",
+      "note": "The residential zone contains many cenotes, perhaps as many as 40.",
+      "old": -1,
+      "part": "residential zone",
+      "place": "Mayapan",
+      "quote": "The residential areas of the site contain many cenotes, perhaps as many as 40.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mayapan",
+        "url": "https://en.wikipedia.org/wiki/Mayapan"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Manuel de Corselas",
+      "credit": "Manuel de Corselas · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mayapan · El Castillo o templo de Kukulkan. Chichén Itzá, México. Cultura maya.",
+      "license": "CC BY-SA 3.0",
+      "place": "Mayapan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1%2C_M%C3%A9xico._MPLC.jpg/500px-001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1%2C_M%C3%A9xico._MPLC.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:001_El_Castillo_o_templo_de_Kukulkan._Chich%C3%A9n_Itz%C3%A1,_M%C3%A9xico._MPLC.jpg"
+    },
+    {
+      "author": "mediomundo",
+      "credit": "mediomundo · CC BY 2.0",
+      "kind": "Images",
+      "label": "Mayapan · Maya Ruins in Mayapan",
+      "license": "CC BY 2.0",
+      "place": "Mayapan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Mayapan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mayapan.jpg"
+    },
+    {
+      "author": "HJPD",
+      "credit": "HJPD · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mayapan · Mayapan, Yucatan, Mexico: Columned hall, seen from the Kukulkan pyramid.",
+      "license": "CC BY-SA 3.0",
+      "place": "Mayapan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Mayapan2.jpg/500px-Mayapan2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mayapan2.jpg"
+    },
+    {
+      "author": "Pavel Vorobiev",
+      "credit": "Pavel Vorobiev · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mayapan · This is a photo of a monument in Mexico, identified by ID",
+      "license": "CC BY-SA 3.0",
+      "place": "Mayapan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Mayapan_%272010_-_31.JPG/500px-Mayapan_%272010_-_31.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Mayapan_%272010_-_31.JPG"
+    }
+  ],
+  "site": "Mayapan"
+}

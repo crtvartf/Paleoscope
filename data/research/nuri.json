@@ -1,0 +1,343 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nuri-05967c8b",
+      "kind": "observation",
+      "note": "All pyramids were looted through holes dug through the ground; red ware pottery survives in several tombs.",
+      "old": -1,
+      "part": "condition",
+      "place": "Nuri",
+      "quote": "It is noted that looting was present in all of the pyramids as they were accessible by digging a hole through the ground.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nuri",
+        "url": "https://en.wikipedia.org/wiki/Nuri"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nuri-086246f3",
+      "kind": "observation",
+      "note": "A stair cut into the bedrock leads down to the chambers deep under one pyramid.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Nuri",
+      "quote": "In order to access the tomb of pharaoh Nastasen, archaeologists had to excavate the processional staircase that leads to the burial chambers deep below his pyramid at Nuri.",
+      "source": {
+        "class": "independent",
+        "credit": "Kristin Romey · National Geographic · 2019",
+        "title": "Dive beneath the pyramids of Sudan's black pharaohs",
+        "url": "https://www.nationalgeographic.com/culture/article/dive-ancient-pyramid-nuri-sudan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "nuri-1b632cb2",
+      "kind": "observation",
+      "note": "The entrance to one set of chambers is now completely underwater; the team blames rising groundwater from climate change, farming and Nile dams.",
+      "old": -1,
+      "part": "groundwater",
+      "place": "Nuri",
+      "quote": "discovered that the entrance was now completely underwater, most likely due likely due to rising groundwater caused by natural and human-induced climate change, intensive agriculture near the site, and the construction of modern dams along the Nile.",
+      "source": {
+        "class": "independent",
+        "credit": "Kristin Romey · National Geographic · 2019",
+        "title": "Dive beneath the pyramids of Sudan's black pharaohs",
+        "url": "https://www.nationalgeographic.com/culture/article/dive-ancient-pyramid-nuri-sudan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "nuri-23995bdb",
+      "kind": "phase",
+      "note": "The pyramids were built over more than three centuries, from about 670 BCE to about 310 BCE.",
+      "old": 2670,
+      "part": "construction sequence and reuse",
+      "place": "Nuri",
+      "quote": "The pyramids at Nuri were built over a period of more than three centuries, from circa 670 BCE for the oldest (pyramid of Taharqa), to around 310 BCE (pyramid of king Nastasen).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nuri",
+        "url": "https://en.wikipedia.org/wiki/Nuri"
+      },
+      "young": 2310
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "nuri-24537a33",
+      "kind": "observation",
+      "note": "Seen from the air, some 20 pyramids form an arc.",
+      "old": -1,
+      "part": "layout",
+      "place": "Nuri",
+      "quote": "Seen from the sky, its most commanding feature is an arc of some 20 pyramids built between 650 B.C. and 300 B.C. that appear strung together like gems on a delicate necklace.",
+      "source": {
+        "class": "independent",
+        "credit": "Kristin Romey · National Geographic · 2019",
+        "title": "Dive beneath the pyramids of Sudan's black pharaohs",
+        "url": "https://www.nationalgeographic.com/culture/article/dive-ancient-pyramid-nuri-sudan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "stonetype"
+      ],
+      "id": "nuri-3061be39",
+      "kind": "observation",
+      "note": "More than 80 burials are mapped, about a quarter of them under sandstone pyramids.",
+      "old": -1,
+      "part": "general",
+      "place": "Nuri",
+      "quote": "Reisner’s team also mapped Nuri’s funerary monuments, which include more than 80 royal Kushite burials—roughly a quarter of which are topped with their sandstone pyramids.",
+      "source": {
+        "class": "independent",
+        "credit": "Kristin Romey · National Geographic · 2019",
+        "title": "Dive beneath the pyramids of Sudan's black pharaohs",
+        "url": "https://www.nationalgeographic.com/culture/article/dive-ancient-pyramid-nuri-sudan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "nuri-3f2d06fd",
+      "kind": "observation",
+      "note": "The largest pyramid, Nu. 1, measures 51.75 m square at the base and is 40 or 50 m high.",
+      "old": -1,
+      "part": "pyramid",
+      "place": "Pyramid of Taharqa",
+      "quote": "The earliest known pyramid (Nu. 1) at Nuri belongs to king Taharqa which measures 51.75 meters square by 40 or by 50 metres high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nuri",
+        "url": "https://en.wikipedia.org/wiki/Nuri"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "nuri-3fdb78f9",
+      "kind": "observation",
+      "note": "Many chambers were already standing in groundwater from the Nile a century ago.",
+      "old": -1,
+      "part": "groundwater",
+      "place": "Nuri",
+      "quote": "His field notes show that many of the tombs he encountered were already inundated with groundwater percolating from the nearby Nile, making traditional dirt excavation unsafe or impossible.",
+      "source": {
+        "class": "independent",
+        "credit": "Kristin Romey · National Geographic · 2019",
+        "title": "Dive beneath the pyramids of Sudan's black pharaohs",
+        "url": "https://www.nationalgeographic.com/culture/article/dive-ancient-pyramid-nuri-sudan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "nuri-47e4415d",
+      "kind": "observation",
+      "note": "Inside, the first chamber is flooded to the ceiling and the ceiling of the second has collapsed.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Nuri",
+      "quote": "I feel my way around the bus-sized chamber, swimming in circles until I eventually surface in the second chamber. There, the ceiling has collapsed, creating space for a large air pocket.",
+      "source": {
+        "class": "independent",
+        "credit": "Kristin Romey · National Geographic · 2019",
+        "title": "Dive beneath the pyramids of Sudan's black pharaohs",
+        "url": "https://www.nationalgeographic.com/culture/article/dive-ancient-pyramid-nuri-sudan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nuri-81235233",
+      "kind": "interpretation",
+      "note": "Wikipedia states that the largest pyramid was placed so that, seen from Jebel Barkal at sunrise on Egyptian New Year's Day, the sun rose over its point; no measurement is given.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Pyramid of Taharqa",
+      "quote": "The pyramid of Taharqa was situated so that when observed from Jebel Barkal at sunrise on Egyptian New Year's Day, the beginning of the annual flooding of the Nile, the sun would rise from the horizon directly over its point.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nuri",
+        "url": "https://en.wikipedia.org/wiki/Nuri"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "nuri-c6df1abc",
+      "kind": "observation",
+      "note": "More than 20 pyramids still stand at Nuri.",
+      "old": -1,
+      "part": "general",
+      "place": "Nuri",
+      "quote": "More than 20 ancient pyramids belonging to Nubian kings and queens are still standing at Nuri, which served as a royal necropolis for the ancient city of Napata, the first capital of the Nubian Kingdom of Kush.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nuri",
+        "url": "https://en.wikipedia.org/wiki/Nuri"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "nuri-e2a3c652",
+      "kind": "observation",
+      "note": "A later church was built partly of reused pyramid stones, including chapel stelae.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Nuri",
+      "quote": "The church was built at least in part from reused pyramid stones, including several stelae originally coming from the pyramid chapels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nuri",
+        "url": "https://en.wikipedia.org/wiki/Nuri"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "stonetype"
+      ],
+      "id": "nuri-f6bd9ab5",
+      "kind": "observation",
+      "note": "Huge granite stone boxes held the bodies of the kings; one weighs 15.5 tons and its lid four tons.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Nuri",
+      "quote": "The bodies of these kings were placed in huge granite sarcophagi. Aspelta's weighed 15.5 tons, and its lid weighed four tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nubian pyramids",
+        "url": "https://en.wikipedia.org/wiki/Nubian_pyramids"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "nuri-f7177538",
+      "kind": "observation",
+      "note": "Paper-thin gold foils survive in the water of the third chamber.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Nuri",
+      "quote": "we discover paper-thin foils of pure gold that likely once covered precious figurines that long ago dissolved in the water.",
+      "source": {
+        "class": "independent",
+        "credit": "Kristin Romey · National Geographic · 2019",
+        "title": "Dive beneath the pyramids of Sudan's black pharaohs",
+        "url": "https://www.nationalgeographic.com/culture/article/dive-ancient-pyramid-nuri-sudan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "nuri-ffac03f6",
+      "kind": "observation",
+      "note": "Painted tombs at Nuri include one with a green pigment.",
+      "old": -1,
+      "part": "paint",
+      "place": "Nuri",
+      "quote": "Conservation of pyramid masonry and painted tombs (e.g., Queen Yeturow’s tomb with “Nubian green” pigment).",
+      "source": {
+        "class": "curated",
+        "credit": "Lanier Center for Archaeology, Lipscomb University",
+        "title": "The Nuri Necropolis",
+        "url": "https://archaeology.lipscomb.edu/excavations/nuri-archaeological-expedition/nuri-necropolis"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Sue Fleckney",
+      "credit": "Sue Fleckney · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Nuri · Anlamani's pyramid, Nuri, Sudan, North-east Africa Pyramid Nu 6 (Anlamani: 623-593 BCE). Anlamani is particularly well known from a stela discovered in a temple at Kawa, which records his mother…",
+      "license": "CC BY-SA 2.0",
+      "place": "Nuri",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Anlamani%27s_pyramid%2C_Nuri%2C_Sudan%2C_North-east_Africa.jpg/500px-Anlamani%27s_pyramid%2C_Nuri%2C_Sudan%2C_North-east_Africa.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Anlamani%27s_pyramid,_Nuri,_Sudan,_North-east_Africa.jpg"
+    },
+    {
+      "author": "One dead president",
+      "credit": "One dead president · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Nuri · Funerary figurine of Kushite king Senkamanisken . Steatite. Napatan kingdom, reign of Senkamanisken, c. 643-623 BC. From the Nuri necropolis in Napata.",
+      "license": "CC BY-SA 3.0",
+      "place": "Nuri",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Funerary_figure_of_King_Senkamanisken.jpg/500px-Funerary_figure_of_King_Senkamanisken.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Funerary_figure_of_King_Senkamanisken.jpg"
+    },
+    {
+      "author": "Hans Ollermann",
+      "credit": "Hans Ollermann · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Nuri · Gold flower shaped Diadem, found in te Pyramid of King Talakhamani (435–431 B.C.) Gold flower shaped Diadem, found in te Pyramid of King Talakhamani (435–431 B.C.) at Nuri, Nubia. Napatan Period.…",
+      "license": "CC BY-SA 2.0",
+      "place": "Nuri",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Gold_flower_shaped_Diadem%2C_found_in_te_Pyramid_of_King_Talakhamani_%28435%E2%80%93431_B.C.%29.jpg/500px-Gold_flower_shaped_Diadem%2C_found_in_te_Pyramid_of_King_Talakhamani_%28435%E2%80%93431_B.C.%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gold_flower_shaped_Diadem,_found_in_te_Pyramid_of_King_Talakhamani_(435%E2%80%93431_B.C.).jpg"
+    },
+    {
+      "author": "Sue Fleckney",
+      "credit": "Sue Fleckney · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Nuri · Karkamani's pyramid, Nuri, Sudan, North-east Africa Pyramid Nu 7 (Karkamani: 513-503 BCE)",
+      "license": "CC BY-SA 2.0",
+      "place": "Nuri",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Karkamani%27s_pyramid%2C_Nuri%2C_Sudan%2C_North-east_Africa.jpg/500px-Karkamani%27s_pyramid%2C_Nuri%2C_Sudan%2C_North-east_Africa.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Karkamani%27s_pyramid,_Nuri,_Sudan,_North-east_Africa.jpg"
+    }
+  ],
+  "site": "Nuri"
+}

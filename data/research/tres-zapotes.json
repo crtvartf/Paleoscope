@@ -1,0 +1,308 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tres-zapotes-0d760a46",
+      "kind": "interpretation",
+      "note": "Wikipedia, following Pool, reads the equidistant spacing of the mound groups as separate factions sharing power.",
+      "old": -1,
+      "part": "layout",
+      "place": "Tres Zapotes",
+      "quote": "This equidistant spacing likely reflects a decentralized political structure, each mound group the creation of a separate faction within Tres Zapotes society.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tres Zapotes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tres_Zapotes"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype"
+      ],
+      "id": "tres-zapotes-3a54bd6e",
+      "kind": "observation",
+      "note": "Colossal Head No. 2 weighs about 8.5 short tons and is made of olivine- and augite-rich basalt from Cerro el Vigia, not more than 5 mi away.",
+      "old": -1,
+      "part": "colossal heads",
+      "place": "Tres Zapotes",
+      "quote": "The sculpture weighs about 8.5 short tons and is made of a distinctive olivine-and augite-rich basalt from the Cerro el Vigia not more than 5 mi. away.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert F. Heizer, Tillie Smith, Howel Williams · 1965",
+        "title": "Notes on Colossal Head No. 2 from Tres Zapotes",
+        "url": "https://doi.org/10.2307/2694027"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "tres-zapotes-42c04272",
+      "kind": "observation",
+      "note": "Groups 2 and 3 have mounds up to 12 m high and plazas of 4 hectares; the Nestepe group's mounds are under 3 m.",
+      "old": -1,
+      "part": "layout",
+      "place": "Tres Zapotes",
+      "quote": "The relatively simple Nestepe group's mounds were under 3 m (10 ft) tall and the plaza covered about 1½ hectares (3½ acres).  On the other hand, Groups 2 and 3 featured mounds up to 12 m (39 ft) high with plazas covering 4 hectares.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tres Zapotes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tres_Zapotes"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tres-zapotes-4323710d",
+      "kind": "interpretation",
+      "note": "Heizer and colleagues considered Head No. 2 probably not directly associated with the Tres Zapotes site that produced Head No. 1.",
+      "old": -1,
+      "part": "colossal heads",
+      "place": "Tres Zapotes",
+      "quote": "It is designated as Tres Zapotes Colossal Head No. 2, even though it is probably not associated directly with the Tres Zapotes site which produced Tres Zapotes Colossal Head No. 1.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert F. Heizer, Tillie Smith, Howel Williams · 1965",
+        "title": "Notes on Colossal Head No. 2 from Tres Zapotes",
+        "url": "https://doi.org/10.2307/2694027"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tres-zapotes-56b9ee87",
+      "kind": "observation",
+      "note": "Group 2 lies in the centre of the residential core; the other three groups are spaced almost 1 km from it and from each other.",
+      "old": -1,
+      "part": "layout",
+      "place": "Tres Zapotes",
+      "quote": "Group 2 is more or less in the center of the residential core with the other three spaced almost 1 km (1 mi) away from Group 2 and from each other.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tres Zapotes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tres_Zapotes"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "tres-zapotes-61e9b9a1",
+      "kind": "observation",
+      "note": "Each of the four mound groups is a large plaza ringed by mounds, with a pyramidal or conical mound on the west end and a long mound on the north.",
+      "old": -1,
+      "part": "layout",
+      "place": "Tres Zapotes",
+      "quote": "featuring a large plaza surrounded by several mounds, including a pyramidal or conical mound on the west end and a long mound on the north.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tres Zapotes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tres_Zapotes"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tres-zapotes-709eae23",
+      "kind": "observation",
+      "note": "Monument A is 1.47 metres tall, 1.5 metres wide and 1.45 metres deep, estimated at 7.8 tons.",
+      "old": -1,
+      "part": "colossal heads",
+      "place": "Tres Zapotes",
+      "quote": "Monument A stands 1.47 metres (4.8 ft) tall; it measures 1.5 metres (4.9 ft) wide by 1.45 metres (4.8 ft) deep, and is estimated to weigh 7.8 tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Olmec colossal heads - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olmec_colossal_heads"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tres-zapotes-8043f945",
+      "kind": "phase",
+      "note": "Tres Zapotes grew into an Olmec regional centre in 1000–400 BC and flourished as an Epi-Olmec centre in 400 BC–AD 300.",
+      "old": 3000,
+      "part": "general",
+      "place": "Tres Zapotes",
+      "quote": "its growth into an independent Olmec regional center during the Middle Formative period (1000 BC–400 BC), its fluorescence as an Epi-Olmec regional center in the Late and Terminal Formative period (400 BC–AD 300), and its ultimate decline.",
+      "source": {
+        "class": "curated",
+        "credit": "Christopher A. Pool · 2025",
+        "title": "Tres Zapotes: A Resilient Center in Western Olman",
+        "url": "https://doi.org/10.1093/oxfordhb/9780190900304.013.0022"
+      },
+      "young": 1700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tres-zapotes-8f06f0ad",
+      "kind": "observation",
+      "note": "Monument Q (Nestape Head) is 1.45 metres high, 1.34 metres wide and 1.26 metres deep and weighs 8.5 tons.",
+      "old": -1,
+      "part": "colossal heads",
+      "place": "Tres Zapotes",
+      "quote": "Tres Zapotes Monument Q (also known as the Nestape Head and Tres Zapotes Colossal Head 2) measures 1.45 metres (4.8 ft) high by 1.34 metres (4.4 ft) wide by 1.26 metres (4.1 ft) deep and weighs 8.5 tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Olmec colossal heads - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Olmec_colossal_heads"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "quarry"
+      ],
+      "id": "tres-zapotes-b1e6a369",
+      "kind": "observation",
+      "note": "Most basalt stonework was carved from smooth spheroid boulders at the summit of Cerro El Vigía, some more than 3 meters in diameter.",
+      "old": -1,
+      "part": "stone source",
+      "place": "Tres Zapotes",
+      "quote": "most of the basalt stonework at Tres Zapotes was crafted from the colossal, \"spheroid\", smooth-faced boulders found even today at the summit of Cerro El Vigía.  Some of these boulders are more than 3 meters in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tres Zapotes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tres_Zapotes"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tres-zapotes-c35e7531",
+      "kind": "interpretation",
+      "note": "Christopher Pool proposes that power at Tres Zapotes was shared among several factions, which may explain its long life.",
+      "old": -1,
+      "part": "layout",
+      "place": "Tres Zapotes",
+      "quote": "We now believe that the citizens of Tres Zapotes may have shared the power, not among each individual in that society — as in a democracy, but at least among several different factions within the city.",
+      "source": {
+        "class": "independent",
+        "credit": "University of Kentucky UKNow",
+        "title": "Pool Finds Evidence for Shared Governance in Ancient Mexico",
+        "url": "https://uknow.uky.edu/node/78991"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "stonetype"
+      ],
+      "id": "tres-zapotes-c85e7b6e",
+      "kind": "observation",
+      "note": "Stela C is a basalt stela with an engraved figure on one side and a Long Count date on the other.",
+      "old": -1,
+      "part": "stelae",
+      "place": "Tres Zapotes",
+      "quote": "This stela was carved from basalt, with one side showing an Olmec-style engraving that has been variously characterized as an abstract were-jaguar or a ruler on a throne.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tres Zapotes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tres_Zapotes"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tres-zapotes-e93f1b3d",
+      "kind": "observation",
+      "note": "Over 160 mounds, platforms and similar structures are recorded, most of them low platforms.",
+      "old": -1,
+      "part": "general",
+      "place": "Tres Zapotes",
+      "quote": "Over 160 mounds, platforms, and similar structures have been identified at Tres Zapotes, most of these being low residential platforms.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tres Zapotes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tres_Zapotes"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tres-zapotes-f83c306e",
+      "kind": "phase",
+      "note": "The Long Count date 7.16.6.16.18 on Stela C corresponds to 3 September 32 BCE.",
+      "old": 2032,
+      "part": "stelae",
+      "place": "Tres Zapotes",
+      "quote": "This date, 7.16.6.16.18, correlates in the Gregorian calendar to September 3, 32 BCE, although there was some controversy over the missing baktun, the first digit",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tres Zapotes - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Tres_Zapotes"
+      },
+      "young": 2032
+    }
+  ],
+  "images": [
+    {
+      "author": "Sorry, I dont understand the original text in japanse",
+      "credit": "Sorry, I dont understand the original text in japanse · Public domain",
+      "kind": "Images",
+      "label": "Tres Zapotes · Estela C de Tres Zapotes (encontrada en el Cerro de las Mesas al oeste de las montañas de Tuxtla, Veracruz) Es uno de los primeros documentos escritos de América. Concretamente data del periodo…",
+      "license": "Public domain",
+      "place": "Tres Zapotes",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/59/Estela_C_de_Tres_Zapotes.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Estela_C_de_Tres_Zapotes.jpg"
+    },
+    {
+      "author": "Gary Todd",
+      "credit": "Gary Todd · CC0",
+      "kind": "Images",
+      "label": "Tres Zapotes · Olmec and Gulf Coast Gallery, INAH, National Museum of Anthropology, Mexico City. Complete indexed photo collection at WorldHistoryPics.com.",
+      "license": "CC0",
+      "place": "Tres Zapotes",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Olmec_Stele_C_with_Numbers%2C_Tres_Zapotes%2C_Veracruz%2C_600-100_BC.jpg/500px-Olmec_Stele_C_with_Numbers%2C_Tres_Zapotes%2C_Veracruz%2C_600-100_BC.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Olmec_Stele_C_with_Numbers,_Tres_Zapotes,_Veracruz,_600-100_BC.jpg"
+    },
+    {
+      "author": "Madman2001",
+      "credit": "Madman2001 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tres Zapotes · A vessel from the Mesoamerican site of Tres Zapotes, 300 BC to 250 AD.",
+      "license": "CC BY-SA 3.0",
+      "place": "Tres Zapotes",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Tres_Zapotes_vessel_1.jpg/500px-Tres_Zapotes_vessel_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tres_Zapotes_vessel_1.jpg"
+    }
+  ],
+  "site": "Tres Zapotes"
+}

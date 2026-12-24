@@ -1,0 +1,313 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft",
+        "metal",
+        "ceramic"
+      ],
+      "id": "yinxu-078d9b51",
+      "kind": "observation",
+      "note": "Tomb M793 is a vertical earthen pit tomb with one coffin, one chamber and a waist pit, holding pottery, bronze, jade, stone, bone and shell.",
+      "old": -1,
+      "part": "burials",
+      "place": "Yinxu",
+      "quote": "It is a vertical earthen pit tomb equipped with one coffin, one burial chamber, and a waist pit. Pottery, bronze, jade, stone, bone, and shell artifacts were unearthed.",
+      "source": {
+        "class": "curated",
+        "credit": "Anyang Team, Institute of Archaeology CASS · 2023",
+        "title": "The excavation of M793 at Liujiazhuang North in Yinxu, Anyang, Henan",
+        "url": "https://doi.org/10.1515/char-2023-0007"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yinxu-21e68b24",
+      "kind": "interpretation",
+      "note": "Childs-Johnson distinguishes palace, administrative and offering buildings, and altars shaped as truncated pyramids.",
+      "old": -1,
+      "part": "interpretation",
+      "place": "Yinxu",
+      "quote": "The chapter distinguishes several architectural types related to palace, administrative, ritual, and sacrificial centers, in addition to altars in the shape of truncated pyramids and burials with superstructures.",
+      "source": {
+        "class": "curated",
+        "credit": "Elizabeth Childs-Johnson · 2020",
+        "title": "Late Shang Ritual and Residential Architecture at Great City Shang, Yinxu in Anyang, Henan",
+        "url": "https://doi.org/10.1093/oxfordhb/9780199328369.013.16"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yinxu-2a71b80c",
+      "kind": "phase",
+      "note": "The Tomb of Fu Hao is dated to 1250 BCE.",
+      "old": 3250,
+      "part": "chronology",
+      "place": "Tomb of Fu Hao",
+      "quote": "The tomb was discovered in 1976 by Zheng Zhenxiang and has been dated to 1250 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yinxu",
+        "url": "https://en.wikipedia.org/wiki/Yinxu"
+      },
+      "young": 3250
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "yinxu-43093eb1",
+      "kind": "observation",
+      "note": "A round pit held 293 lead ingots weighing 3404 kg in all, each 10 to 70 cm long and shaped like a turtle shell.",
+      "old": -1,
+      "part": "bronze casting",
+      "place": "Yinxu",
+      "quote": "The round pit yielded an assemblage of 293 lead ingots weighed 3404kg. The ingots are shaped like turtle shells with broader fronts and narrower rears. Their full length measured from 10cm to 70cm.",
+      "source": {
+        "class": "curated",
+        "credit": "Anyang Team, Institute of Archaeology CASS · 2021",
+        "title": "The excavation of a cache of lead ingots in Liujiazhuang Locus North of Yinxu, Anyang, Henan",
+        "url": "https://doi.org/10.1515/char-2021-0008"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yinxu-75e675a4",
+      "kind": "observation",
+      "note": "Chariot pits with animal-drawn carts are displayed in place.",
+      "old": -1,
+      "part": "chariot pits",
+      "place": "Yinxu",
+      "quote": "The exhibition hall also features chariot pits where the earliest samples of animal-driven carts discovered by Chinese archaeology are on display.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yinxu",
+        "url": "https://en.wikipedia.org/wiki/Yinxu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "yinxu-79382b53",
+      "kind": "observation",
+      "note": "In a pit dated to the last two reigns, human bones are 67% fewer than in earlier pits and cattle and sheep bones more common.",
+      "old": -1,
+      "part": "pits",
+      "place": "Yinxu",
+      "quote": "In a sacrificial pit excavated in 2023 dating to the reigns of Di Yi and Di Xin, close to the time of the Battle of Muye that would end the Shang dynasty, the number of human bones decreased by 67% compared to earlier periods, and more cow and sheep bones were used.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yinxu",
+        "url": "https://en.wikipedia.org/wiki/Yinxu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yinxu-93119516",
+      "kind": "observation",
+      "note": "More than 80 rammed-earth foundations have been uncovered, read as palaces, shrines, tombs and workshops.",
+      "old": -1,
+      "part": "rammed-earth foundations",
+      "place": "Yinxu",
+      "quote": "Excavations have uncovered over 80 rammed-earth foundation sites including palaces, shrines, tombs and workshops.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yinxu",
+        "url": "https://en.wikipedia.org/wiki/Yinxu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yinxu-9d089768",
+      "kind": "observation",
+      "note": "Survey found two moats around the royal cemetery area and more than 470 pits.",
+      "old": -1,
+      "part": "royal cemetery",
+      "place": "Yinxu",
+      "quote": "Two moats encircling the boundary of the mausoleum area and more than 470 sacrificial pits were discovered.",
+      "source": {
+        "class": "curated",
+        "credit": "Anyang Team, Institute of Archaeology CASS · 2024",
+        "title": "Shang royal mausoleum area and its surroundings at Yinxu in Anyang, Henan",
+        "url": "https://doi.org/10.1515/char-2024-0004"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yinxu-a9fa1a00",
+      "kind": "observation",
+      "note": "The first excavations found a large palace foundation, several large tombs and more than 100,000 oracle bones.",
+      "old": -1,
+      "part": "inscriptions",
+      "place": "Yinxu",
+      "quote": "They uncovered the remains of a royal palace, several royal tombs, and more than 100,000 oracle bones that show the Shang had a well-structured script with a complete system of written signs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yinxu",
+        "url": "https://en.wikipedia.org/wiki/Yinxu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yinxu-aec07c30",
+      "kind": "phase",
+      "note": "The site was the capital in the Late Shang period, about 1250 to 1046 BCE.",
+      "old": 3250,
+      "part": "chronology",
+      "place": "Yinxu",
+      "quote": "Yin served as the capital during the Late Shang period (c. 1250 – c. 1046 BCE) which spanned the reigns of 12 Shang kings and saw the emergence of oracle bone script, the earliest known Chinese writing.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yinxu",
+        "url": "https://en.wikipedia.org/wiki/Yinxu"
+      },
+      "young": 3046
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "yinxu-b9557c2a",
+      "kind": "observation",
+      "note": "The Tomb of Fu Hao was found intact, with six dog skeletons and 16 human skeletons besides its occupant.",
+      "old": -1,
+      "part": "burial",
+      "place": "Tomb of Fu Hao",
+      "quote": "It was completely undisturbed, having escaped the looting that had damaged the other tombs on the site, and in addition to the remains of the Queen the tomb was discovered to contain six dog skeletons, 16 human slave skeletons, and numerous grave goods of huge archaeological value.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yinxu",
+        "url": "https://en.wikipedia.org/wiki/Yinxu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yinxu-b9c5becc",
+      "kind": "observation",
+      "note": "The site covers 30 square kilometers.",
+      "old": -1,
+      "part": "general",
+      "place": "Yinxu",
+      "quote": "At 30 square kilometers, Yinxu is the largest archaeological site in China.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yinxu",
+        "url": "https://en.wikipedia.org/wiki/Yinxu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "yinxu-e82d06d0",
+      "kind": "observation",
+      "note": "Large bronze vessels such as the Houmuwu ding were cast in section molds.",
+      "old": -1,
+      "part": "bronze casting",
+      "place": "Yinxu",
+      "quote": "Large-scale bronzeware excavated at the site like the Houmuwu ding were cast by an elaborate section-mold process.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yinxu",
+        "url": "https://en.wikipedia.org/wiki/Yinxu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "yinxu-f9e88b27",
+      "kind": "observation",
+      "note": "About 150,000 inscribed oracle bones have been recovered.",
+      "old": -1,
+      "part": "inscriptions",
+      "place": "Yinxu",
+      "quote": "The 150,000 oracle bones unearthed at Yinxu comprise much of the earliest evidence of written Chinese.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yinxu",
+        "url": "https://en.wikipedia.org/wiki/Yinxu"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Tim Wu",
+      "credit": "Tim Wu · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yinxu · 殷墟博物馆新馆",
+      "license": "CC BY-SA 4.0",
+      "place": "Yinxu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Exterior%2C_Yinxu_Museum_20241002-B.jpg/500px-Exterior%2C_Yinxu_Museum_20241002-B.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Exterior,_Yinxu_Museum_20241002-B.jpg"
+    },
+    {
+      "author": "Chris Gyford",
+      "credit": "Chris Gyford · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Yinxu · Tomb of Lady Fu Hao , Yinxu , Henan , China",
+      "license": "CC BY-SA 3.0",
+      "place": "Yinxu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Tomb_Fu_Hao_YinXu.jpg/500px-Tomb_Fu_Hao_YinXu.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tomb_Fu_Hao_YinXu.jpg"
+    },
+    {
+      "author": "The original uploader was Shizhao at Chinese Wikipedia .",
+      "credit": "The original uploader was Shizhao at Chinese Wikipedia . · Public domain",
+      "kind": "Images",
+      "label": "Yinxu · 1930年 殷墟发掘现场 照片来自《中国大百科全书》（简明版）金山词霸版",
+      "license": "Public domain",
+      "place": "Yinxu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/33/Yinxu-1930.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Yinxu-1930.JPG"
+    },
+    {
+      "author": "tak.wing",
+      "credit": "tak.wing · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Yinxu · Yinxu / 殷墟",
+      "license": "CC BY-SA 2.0",
+      "place": "Yinxu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Yinxu_-_%E6%AE%B7%E5%A2%9F_%285066622415%29.jpg/500px-Yinxu_-_%E6%AE%B7%E5%A2%9F_%285066622415%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yinxu_-_%E6%AE%B7%E5%A2%9F_(5066622415).jpg"
+    }
+  ],
+  "site": "Yinxu"
+}

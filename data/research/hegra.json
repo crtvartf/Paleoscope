@@ -1,0 +1,324 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "hegra-12fa5a96",
+      "kind": "observation",
+      "note": "Tomb façades range from modest fronts to monuments over twenty metres high; the largest is al-Farid.",
+      "old": -1,
+      "part": "necropolis",
+      "place": "Hegra",
+      "quote": "Tomb size varies greatly, from modest façades to monumental examples over twenty metres high, the largest of which is called al-Farid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Hegra",
+        "url": "https://en.wikipedia.org/wiki/Hegra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "hegra-30552cb6",
+      "kind": "observation",
+      "note": "The Qasr al-Farid façade has four carved pilasters, two on each side of the entrance.",
+      "old": -1,
+      "part": "Qasr al-Farid",
+      "place": "Hegra",
+      "quote": "the style of Qasr al-Farid's facade—four carved pilasters with two on either side of its entrance, a departure from conventional Nabataean design—is a hint that things were different on the frontier.",
+      "source": {
+        "class": "curated",
+        "credit": "Eric A. Powell, Archaeology Magazine · 2010",
+        "title": "Petra's Sister City",
+        "url": "https://archive.archaeology.org/1007/abstracts/hegra.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hegra-30fb9fe4",
+      "kind": "observation",
+      "note": "Inside, the tombs hold several graves cut into walls or floors and added over time.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Hegra",
+      "quote": "Internally, tombs were collective family burial chambers containing multiple graves cut into walls or floors and added over time, reflecting prolonged and repeated use across generations.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Hegra",
+        "url": "https://en.wikipedia.org/wiki/Hegra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick",
+        "tower"
+      ],
+      "id": "hegra-411d45db",
+      "kind": "observation",
+      "note": "The residential area covers 52 hectares and is surrounded by a 3-km mud-brick rampart with several gates, one flanked by towers.",
+      "old": -1,
+      "part": "town wall",
+      "place": "Hegra",
+      "quote": "It spread over an area of 52 hectares in a wide plain located roughly at the centre of the site, and was surrounded by a 3-km mud-brick rampart with several gates, including a monumental door flanked by towers.",
+      "source": {
+        "class": "curated",
+        "credit": "Philippe Testard-Vaillant, CNRS News · 2018",
+        "title": "Hegra's Splendor Revealed (interview with Laïla Nehmé)",
+        "url": "https://news.cnrs.fr/articles/hegras-splendor-revealed"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade",
+        "outcrop"
+      ],
+      "id": "hegra-491eabf5",
+      "kind": "observation",
+      "note": "Hegra has more than 110 well-preserved tombs carved into sandstone outcrops.",
+      "old": -1,
+      "part": "necropolis",
+      "place": "Hegra",
+      "quote": "The site features more than 110 well-preserved Nabataean tombs carved into sandstone outcrops.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Hegra",
+        "url": "https://en.wikipedia.org/wiki/Hegra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade",
+        "outcrop"
+      ],
+      "id": "hegra-5a710c79",
+      "kind": "observation",
+      "note": "Qasr al-Farid is an unfinished tomb cut from a sandstone outcrop in the first century AD.",
+      "old": -1,
+      "part": "Qasr al-Farid",
+      "place": "Hegra",
+      "quote": "Despite its fanciful modern name, Qasr al-Farid is a tomb, albeit an unfinished one, cut out of a sandstone outcrop sometime in the first century A.D.",
+      "source": {
+        "class": "curated",
+        "credit": "Eric A. Powell, Archaeology Magazine · 2010",
+        "title": "Petra's Sister City",
+        "url": "https://archive.archaeology.org/1007/abstracts/hegra.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hegra-6106036b",
+      "kind": "observation",
+      "note": "Many tombs carry Nabataean inscriptions above the entrance recording ownership, burial rights and dates by royal reign.",
+      "old": -1,
+      "part": "inscriptions",
+      "place": "Hegra",
+      "quote": "Unlike most tombs at Petra, many Hegra tombs bear Nabataean inscriptions carved above the entrance. These functioned as legal documents recording ownership, burial rights, prohibitions, and dates based on the reigns of Nabataean kings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Hegra",
+        "url": "https://en.wikipedia.org/wiki/Hegra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "hegra-63d894e6",
+      "kind": "observation",
+      "note": "A narrow corridor 40 m long between high rocks leads to the rock-cut hall called the Diwan.",
+      "old": -1,
+      "part": "Jabal Ithlib",
+      "place": "Hegra",
+      "quote": "A narrow corridor, 40 metres (131 ft) long between the high rocks and reminiscent of the Siq in Petra, leads to the hall of the Diwan, a Muslim's council-chamber or law-court.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Hegra",
+        "url": "https://en.wikipedia.org/wiki/Hegra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "hegra-918637f3",
+      "kind": "observation",
+      "note": "Archaeology magazine counts 93 monumental tombs, a lower figure than other sources.",
+      "old": -1,
+      "part": "necropolis",
+      "place": "Hegra",
+      "quote": "It is one of 93 such monumental tombs carved here during the heyday of the Nabataeans.",
+      "source": {
+        "class": "curated",
+        "credit": "Eric A. Powell, Archaeology Magazine · 2010",
+        "title": "Petra's Sister City",
+        "url": "https://archive.archaeology.org/1007/abstracts/hegra.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "hegra-bf3ce6dd",
+      "kind": "observation",
+      "note": "130 wells 4-7 m in diameter were cut into the rock where the water table lay 20 m down; some in loose ground were reinforced with sandstone.",
+      "old": -1,
+      "part": "water management",
+      "place": "Hegra",
+      "quote": "Water is supplied by 130 wells, situated in the western and north-western part of the site, where the water table was at a depth of only 20 m (66 ft). The wells, with diameters ranging 4–7 m (13–23 ft), were cut into the rock, although some, dug in loose ground, had to be reinforced with sandstone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Hegra",
+        "url": "https://en.wikipedia.org/wiki/Hegra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "hegra-c0183bab",
+      "kind": "interpretation",
+      "note": "Nehmé reports that the tombs were cut from the top downwards without scaffolding, which she links to a shortage of wood.",
+      "old": -1,
+      "part": "carving method",
+      "place": "Hegra",
+      "quote": "We showed that these rock tombs, whose cut area varies from 1 to 60, were systematically constructed from the top downwards, and without scaffolding due to the shortage of wood.",
+      "source": {
+        "class": "curated",
+        "credit": "Philippe Testard-Vaillant, CNRS News · 2018",
+        "title": "Hegra's Splendor Revealed (interview with Laïla Nehmé)",
+        "url": "https://news.cnrs.fr/articles/hegras-splendor-revealed"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "hegra-c5822a05",
+      "kind": "observation",
+      "note": "Around a hundred monumental tombs are carved into the sandstone cliffs.",
+      "old": -1,
+      "part": "necropolis",
+      "place": "Hegra",
+      "quote": "The hundred or so monumental tombs carved into the sandstone cliffs are one of the most spectacular features left by the Nabataean civilization in Hegra.",
+      "source": {
+        "class": "curated",
+        "credit": "Philippe Testard-Vaillant, CNRS News · 2018",
+        "title": "Hegra's Splendor Revealed (interview with Laïla Nehmé)",
+        "url": "https://news.cnrs.fr/articles/hegras-splendor-revealed"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "hegra-d5715728",
+      "kind": "observation",
+      "note": "Four necropolis areas hold 131 monumental rock-cut tombs spread over 13.4 km.",
+      "old": -1,
+      "part": "necropolis",
+      "place": "Hegra",
+      "quote": "A total of four necropolis sites have survived, which featured 131 monumental rock-cut tombs spread out over 13.4 km (8.3 miles), many with inscribed Nabataean epigraphs on their façades:",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Hegra",
+        "url": "https://en.wikipedia.org/wiki/Hegra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hegra-e90330a0",
+      "kind": "phase",
+      "note": "The site, over 1000 hectares, was inhabited mainly between the first century BC and the early second century AD.",
+      "old": 2100,
+      "part": "occupation",
+      "place": "Hegra",
+      "quote": "The site, which covers more than 1 000 hectares, was inhabited by the Nabataeans mainly between the first century BC and the beginning of the second century AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Philippe Testard-Vaillant, CNRS News · 2018",
+        "title": "Hegra's Splendor Revealed (interview with Laïla Nehmé)",
+        "url": "https://news.cnrs.fr/articles/hegras-splendor-revealed"
+      },
+      "young": 1900
+    }
+  ],
+  "images": [
+    {
+      "author": "archive.aramcoworld.com",
+      "credit": "archive.aramcoworld.com · CC0",
+      "kind": "Images",
+      "label": "Hegra · Hegra (Mada’in Salih) monumental inscription dedicated to Imperator Marcus Aurelius in the Roman province of Arabia.",
+      "license": "CC0",
+      "place": "Hegra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Hegra_Inscription_Marcus_Aurelius.jpg/500px-Hegra_Inscription_Marcus_Aurelius.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hegra_Inscription_Marcus_Aurelius.jpg"
+    },
+    {
+      "author": "Saudipics",
+      "credit": "Saudipics · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Hegra · مدائن صالح في العلا",
+      "license": "CC BY-SA 4.0",
+      "place": "Hegra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/MDAEN_SALEH.jpg/500px-MDAEN_SALEH.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:MDAEN_SALEH.jpg"
+    },
+    {
+      "author": "Ahmad AlHasanat",
+      "credit": "Ahmad AlHasanat · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Hegra · Mada'in Saleh is an archaeological site located in the Sector of Al-`Ula within the Province of Al-Madinah, the Hejaz, Saudi Arabia. A majority of the vestiges date from the Nabatean kingdom (1st…",
+      "license": "CC BY-SA 4.0",
+      "place": "Hegra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Mada%27in_Saleh_2017.jpg/500px-Mada%27in_Saleh_2017.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mada%27in_Saleh_2017.jpg"
+    },
+    {
+      "author": "A. Jaussen and R. Savignac (photographers)",
+      "credit": "A. Jaussen and R. Savignac (photographers) · Public domain",
+      "kind": "Images",
+      "label": "Hegra · The Ottoman Hajj fort at Mada'in Salih",
+      "license": "Public domain",
+      "place": "Hegra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/3/32/Mada%27in_Salih_Ottoman_fort.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mada%27in_Salih_Ottoman_fort.jpg"
+    }
+  ],
+  "site": "Hegra"
+}

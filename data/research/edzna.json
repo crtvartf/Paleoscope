@@ -1,0 +1,277 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "edzna-19f0e112",
+      "kind": "observation",
+      "note": "Each level of the stepped building is girded by rows of rooms on the fill below, their roofs forming the next terrace.",
+      "old": -1,
+      "part": "Temple of Five Stories",
+      "place": "Edzná",
+      "quote": "For one thing, the high stepped pyramid seems to be girded in all its exterior perimeter by rows of chambers that rest upon the filling of the lower level, their roofs serving as a terrace for the following level.",
+      "source": {
+        "class": "independent",
+        "credit": "Barbara McKenzie, mayaruins.com",
+        "title": "Maya Ruins of Edzná",
+        "url": "https://mayaruins.com/edzna.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "edzna-20f729e3",
+      "kind": "phase",
+      "note": "Stela 18, dated 692 CE, names a captive from Cobá.",
+      "old": 1308,
+      "part": "stelae",
+      "place": "Edzná",
+      "quote": "the presence of an aj koba’—a “Coba person”—recorded as a captive on Edzna stela 18 from 692",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": 1308
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "edzna-50ac1322",
+      "kind": "observation",
+      "note": "A system of canals and reservoirs surrounds the site, and a moat encloses a square, fortress-like structure.",
+      "old": -1,
+      "part": "water management",
+      "place": "Edzná",
+      "quote": "Aerial reconnaissance has disclosed that Etzna is surrounded by a complex system of canals and reservoirs, and that a square, fortress-like structure is encompassed by a moat.",
+      "source": {
+        "class": "independent",
+        "credit": "Barbara McKenzie, mayaruins.com",
+        "title": "Maya Ruins of Edzná",
+        "url": "https://mayaruins.com/edzna.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "edzna-6b39f413",
+      "kind": "observation",
+      "note": "The Temple of Five Stories, crowned by a ruined roof comb, is the tallest structure at about 100 feet.",
+      "old": -1,
+      "part": "Temple of Five Stories",
+      "place": "Edzná",
+      "quote": "Beyond a central square altar stands the beautiful Temple of Five Stories, crowned by the impressive ruins of a roof comb. It is the tallest structure on the site, with a height of 100 feet.",
+      "source": {
+        "class": "independent",
+        "credit": "Barbara McKenzie, mayaruins.com",
+        "title": "Maya Ruins of Edzná",
+        "url": "https://mayaruins.com/edzna.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "edzna-7c8fd972",
+      "kind": "observation",
+      "note": "The Temple of Five Stories encases an earlier pyramid whose fill is exposed.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Edzná",
+      "quote": "The Temple of Five Stories was built over an earlier Petén style Early Classic pyramid, the fill of which is visible in the upper right side of the photo.",
+      "source": {
+        "class": "independent",
+        "credit": "Barbara McKenzie, mayaruins.com",
+        "title": "Maya Ruins of Edzná",
+        "url": "https://mayaruins.com/edzna.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "edzna-9129645d",
+      "kind": "phase",
+      "note": "The hydraulic system was built when the center was largest, about 150 BCE to 200 CE.",
+      "old": 2150,
+      "part": "water management",
+      "place": "Edzná",
+      "quote": "Edzná functioned as a major center from about 150 b.c. to a.d. 200, possibly the period of its greatest extent and population. An ancient, complex hydraulic system was constructed during that time.",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopedia of Latin American History and Culture (Gale), via Encyclopedia.com",
+        "title": "Edzná",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/edzna"
+      },
+      "young": 1800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "edzna-98298fc3",
+      "kind": "interpretation",
+      "note": "The building is said to face west so that the setting sun shines into its rooms on May 1 and August 13; no measurement is given.",
+      "old": -1,
+      "part": "Temple of Five Stories",
+      "place": "Edzná",
+      "quote": "faces west and is aligned so that on May 1st and August 13 -- when the sun reaches its zenith at this location -- the setting sun blazes directly into its rooms.",
+      "source": {
+        "class": "independent",
+        "credit": "Barbara McKenzie, mayaruins.com",
+        "title": "Maya Ruins of Edzná",
+        "url": "https://mayaruins.com/edzna.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "edzna-99ac48d6",
+      "kind": "phase",
+      "note": "Glyphs on the stairway of the Temple of Five Stories give a date equal to 652 CE.",
+      "old": 1348,
+      "part": "Temple of Five Stories",
+      "place": "Edzná",
+      "quote": "glyphs at Edzná refer to a date equivalent to 652 A.D. and may refer to the dedication date of the building or some other historical event that the ruler wanted to commemorate.",
+      "source": {
+        "class": "independent",
+        "credit": "Barbara McKenzie, mayaruins.com",
+        "title": "Maya Ruins of Edzná",
+        "url": "https://mayaruins.com/edzna.html"
+      },
+      "young": 1348
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "edzna-ae6f46f2",
+      "kind": "observation",
+      "note": "Earlier Petén-style buildings are replaced or covered by Chenes and Puuc architecture.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Edzná",
+      "quote": "Los inmuebles Petén son reemplazados o cubiertos por arquitectura Chenes y Puuc, con los cambios cerámicos y escultóricos correspondientes.",
+      "source": {
+        "class": "curated",
+        "credit": "Antonio Benavides C. · Estudios de Cultura Maya 22",
+        "title": "Secuencia arquitectónica y papel político de Edzná, Campeche",
+        "url": "https://revistas-filologicas.unam.mx/estudios-cultura-maya/index.php/ecm/article/view/407"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "edzna-ba358189",
+      "kind": "observation",
+      "note": "Thirty-one canals and twenty-five reservoirs held more than 71 million cubic feet of rainwater.",
+      "old": -1,
+      "part": "water management",
+      "place": "Edzná",
+      "quote": "Thirty-one canals and twenty-five reservoirs made possible collection of rainwater and had a storage potential of more than 71 million cubic feet.",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopedia of Latin American History and Culture (Gale), via Encyclopedia.com",
+        "title": "Edzná",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/edzna"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "edzna-cd25caad",
+      "kind": "phase",
+      "note": "Another account gives occupation from 400 BCE to about 1500 CE.",
+      "old": 2400,
+      "part": "abandonment",
+      "place": "Edzná",
+      "quote": "Edzná was already inhabited by 400 BC, and was abandoned c. 1500 AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Edzna",
+        "url": "https://en.wikipedia.org/wiki/Edzna"
+      },
+      "young": 500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "edzna-d5b6ae03",
+      "kind": "observation",
+      "note": "The stucco masks of the Temple of the Masks are painted blue, black, burgundy and ochre, mostly red.",
+      "old": -1,
+      "part": "Temple of the Masks",
+      "place": "Edzná",
+      "quote": "The masks were painted in several colors (blue, black, burgundy, ochre), but with a predominance of red.",
+      "source": {
+        "class": "independent",
+        "credit": "Barbara McKenzie, mayaruins.com",
+        "title": "Maya Ruins of Edzná",
+        "url": "https://mayaruins.com/edzna.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "edzna-e2cf4192",
+      "kind": "observation",
+      "note": "A large modelled stucco mask sits on a structure buried inside a later building of the Small Acropolis.",
+      "old": -1,
+      "part": "Small Acropolis",
+      "place": "Edzná",
+      "quote": "Of particular interest is a large modeled stucco mask associated with a structure buried inside a later building on the Small Acropolis.",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopedia of Latin American History and Culture (Gale), via Encyclopedia.com",
+        "title": "Edzná",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/edzna"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "edzna-f46bede5",
+      "kind": "phase",
+      "note": "One reference work ends occupation about 900 CE.",
+      "old": 1150,
+      "part": "abandonment",
+      "place": "Edzná",
+      "quote": "Its final period of occupation, during the Terminal Classic period, ended by approximately 900.",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopedia of Latin American History and Culture (Gale), via Encyclopedia.com",
+        "title": "Edzná",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/edzna"
+      },
+      "young": 1100
+    }
+  ],
+  "images": [],
+  "site": "Edzná"
+}

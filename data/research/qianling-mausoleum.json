@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "qianling-mausoleum-015e253f",
+      "kind": "phase",
+      "note": "Built in 684 with further construction until 706.",
+      "old": 1316,
+      "part": "construction sequence and reuse",
+      "place": "Qianling Mausoleum",
+      "quote": "Built in 684 (with additional construction until 706), the tombs of the mausoleum complex house the remains of various members of the House of Li, the imperial family of the Tang dynasty.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Qianling Mausoleum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qianling_Mausoleum"
+      },
+      "young": 1294
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "qianling-mausoleum-1003f9b9",
+      "kind": "observation",
+      "note": "There are 124 stone sculptures in all.",
+      "old": -1,
+      "part": "spirit way",
+      "place": "Qianling Mausoleum",
+      "quote": "In all there are 124 stone sculptures",
+      "source": {
+        "class": "independent",
+        "credit": "Travel China Guide",
+        "title": "Xian Qianling Mausoleum, Qian Ling",
+        "url": "https://www.travelchinaguide.com/attraction/shaanxi/xian/qianling/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "qianling-mausoleum-18c455d4",
+      "kind": "observation",
+      "note": "The spirit-way statues include horses, winged horses, horses with grooms, lions, ostriches, officials and foreign envoys.",
+      "old": -1,
+      "part": "spirit way",
+      "place": "Qianling Mausoleum",
+      "quote": "The Qianling statues include horses, winged horses, horses with grooms, lions, ostriches, officials, and foreign envoys.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Qianling Mausoleum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qianling_Mausoleum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "qianling-mausoleum-3fe1f563",
+      "kind": "observation",
+      "note": "The site lies on Mount Liang at 1,049 m above sea level.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Qianling Mausoleum",
+      "quote": "The mausoleum is located on Mount Liang, north of the Wei River, and 1,049 metres (3,442 ft) above sea level.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Qianling Mausoleum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qianling_Mausoleum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "qianling-mausoleum-4e314920",
+      "kind": "observation",
+      "note": "A tunnel 61 m long and 4 m wide was cut into the rock halfway up the northern peak toward the tomb chambers inside the mountain.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Qianling Mausoleum",
+      "quote": "Halfway up this northern peak, the builders of the site dug a 61-metre-long (200 ft) and 4-metre-wide (13 ft) tunnel into the rock of the mountain that leads to the inner tomb chambers located deep within the mountain.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Qianling Mausoleum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qianling_Mausoleum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "qianling-mausoleum-527322fd",
+      "kind": "interpretation",
+      "note": "A Tang history records that the tomb chamber was closed with a stone gate sealed with iron; the chamber is unexcavated.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Qianling Mausoleum",
+      "quote": "The above mentioned history book recorded \"the tomb chamber of Qianling was closed up with a stone gate sealed with iron to make it secure.\"",
+      "source": {
+        "class": "independent",
+        "credit": "China Internet Information Center",
+        "title": "Qianling Mausoleum of the Tang Dynasty - China.org.cn",
+        "url": "https://web.archive.org/web/20201105231935/http://www.china.org.cn/english/features/atam/115372.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "pyramid",
+        "shaft"
+      ],
+      "id": "qianling-mausoleum-6b176c8a",
+      "kind": "observation",
+      "note": "Attendant tombs have truncated pyramid mounds over underground chambers reached by sloping ramps with six vertical shafts each.",
+      "old": -1,
+      "part": "attendant tombs",
+      "place": "Qianling Mausoleum",
+      "quote": "The attendant tombs feature truncated pyramid mounds above underground chambers that are approached by declining diagonal ramps with ground-level entrances. There are six vertical shafts for the ramps of each of these tombs which allowed goods to be lowered into the side niches of the ramps.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Qianling Mausoleum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qianling_Mausoleum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "qianling-mausoleum-712b399d",
+      "kind": "observation",
+      "note": "The blank stele is 6.3 m high, 2.1 m wide and 1.5 m thick.",
+      "old": -1,
+      "part": "spirit way",
+      "place": "Qianling Mausoleum",
+      "quote": "This blank tablet was 6.3 meters high, 2.1 meters wide and 1.5 meters thick.",
+      "source": {
+        "class": "independent",
+        "credit": "China Internet Information Center",
+        "title": "Qianling Mausoleum of the Tang Dynasty - China.org.cn",
+        "url": "https://web.archive.org/web/20201105231935/http://www.china.org.cn/english/features/atam/115372.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "qianling-mausoleum-89e6cced",
+      "kind": "observation",
+      "note": "The inner wall sides measure 1,450 m (north and south), 1,582 m (east) and 2,438 m (west), with four gates 2.7 m wide.",
+      "old": -1,
+      "part": "layout",
+      "place": "Qianling Mausoleum",
+      "quote": "The north and south segments were each 1,450 meters long, the east wall was 1,582 and the west wall 2,438. Four gates were each 2.7 meters wide.",
+      "source": {
+        "class": "independent",
+        "credit": "China Internet Information Center",
+        "title": "Qianling Mausoleum of the Tang Dynasty - China.org.cn",
+        "url": "https://web.archive.org/web/20201105231935/http://www.china.org.cn/english/features/atam/115372.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "qianling-mausoleum-92a55735",
+      "kind": "observation",
+      "note": "The tomb of Li Xianhui has a flattened pyramid 12 m high and a sloping frescoed tunnel to a domed chamber 12 m below ground.",
+      "old": -1,
+      "part": "attendant tombs",
+      "place": "Qianling Mausoleum",
+      "quote": "The tomb had a flattened pyramid rising 12 metres above ground, and a long sloping entrance tunnel lined with frescos, leading to an antechamber and the tomb chamber itself, 12 metres below ground level with a high domed roof.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Qianling Mausoleum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qianling_Mausoleum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "relief"
+      ],
+      "id": "qianling-mausoleum-aa03a86f",
+      "kind": "observation",
+      "note": "The first pair of carved stones are octagonal pillars with line carvings on shaft, plinth and crown.",
+      "old": -1,
+      "part": "spirit way",
+      "place": "Qianling Mausoleum",
+      "quote": "The first carved stones are a pair of ornamental pillars. Symbol of the tombs, they are octaprismatic and their shafts, plinths and crown were all decorated with line carvings.",
+      "source": {
+        "class": "independent",
+        "credit": "China Internet Information Center",
+        "title": "Qianling Mausoleum of the Tang Dynasty - China.org.cn",
+        "url": "https://web.archive.org/web/20201105231935/http://www.china.org.cn/english/features/atam/115372.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "qianling-mausoleum-afcb981b",
+      "kind": "observation",
+      "note": "Of the 61 stone figures, more than half have defaced heads.",
+      "old": -1,
+      "part": "spirit way",
+      "place": "Qianling Mausoleum",
+      "quote": "More than half of them had their heads defaced, but the only two, in the western row, whose heads are complete, have prominent noses and deep eyes, and were clearly from the Western Regions or Central Asia.",
+      "source": {
+        "class": "independent",
+        "credit": "China Internet Information Center",
+        "title": "Qianling Mausoleum of the Tang Dynasty - China.org.cn",
+        "url": "https://web.archive.org/web/20201105231935/http://www.china.org.cn/english/features/atam/115372.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "qianling-mausoleum-d3c294e6",
+      "kind": "observation",
+      "note": "The inner wall is 2.4 m thick, with a perimeter of 5,920 m enclosing a trapezoidal 240,000 square metres.",
+      "old": -1,
+      "part": "layout",
+      "place": "Qianling Mausoleum",
+      "quote": "The inner wall was 2.4 metres (7 ft 10 in) thick, with a total perimeter of 5,920 metres (19,420 ft) enclosing a trapezoidal area of 240,000 square metres (2,600,000 sq ft).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Qianling Mausoleum - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Qianling_Mausoleum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "qianling-mausoleum-f07ac620",
+      "kind": "observation",
+      "note": "The seven-tiered stele is 6.3 m high and 1.9 m wide and carries an inscription of more than 8,000 characters.",
+      "old": -1,
+      "part": "spirit way",
+      "place": "Qianling Mausoleum",
+      "quote": "It was 6.3 meters high and 1.9 meters wide. Written by Wu Zetian and carved in the handwriting of Emperor Zhong Zong, the inscription, totaling more than 8,000 characters, sang the praises of Emperor Gao Zong for his military and administrative achievements.",
+      "source": {
+        "class": "independent",
+        "credit": "China Internet Information Center",
+        "title": "Qianling Mausoleum of the Tang Dynasty - China.org.cn",
+        "url": "https://web.archive.org/web/20201105231935/http://www.china.org.cn/english/features/atam/115372.htm"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Anonymous mural painter of the Tang Dynasty",
+      "credit": "Anonymous mural painter of the Tang Dynasty · Public domain",
+      "kind": "Images",
+      "label": "Qianling Mausoleum · Tang court ladies from the tomb of Princess Yongtai in the Qianling Mausoleum , near Xi'an in Shaanxi, China.",
+      "license": "Public domain",
+      "place": "Qianling Mausoleum",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Court_Ladies_of_the_Tang.jpg/500px-Court_Ladies_of_the_Tang.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Court_Ladies_of_the_Tang.jpg"
+    },
+    {
+      "author": "Tang Chinese tomb artist",
+      "credit": "Tang Chinese tomb artist · Public domain",
+      "kind": "Images",
+      "label": "Qianling Mausoleum · Figures in a cortege, from a wall mural in the Tang Dynasty Chinese tomb of Li Xian, also known as Crown Prince Zhanghuai (653–684 AD), who was not interred at the Qianling Mausoleum in Shaanxi…",
+      "license": "Public domain",
+      "place": "Qianling Mausoleum",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Figures_in_a_cortege%2C_tomb_of_Li_Xian%2C_Tang_Dynasty.jpg/500px-Figures_in_a_cortege%2C_tomb_of_Li_Xian%2C_Tang_Dynasty.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Figures_in_a_cortege,_tomb_of_Li_Xian,_Tang_Dynasty.jpg"
+    },
+    {
+      "author": "Bairuilong",
+      "credit": "Bairuilong · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Qianling Mausoleum · Naitou-topparna sedda söderut.",
+      "license": "CC BY-SA 4.0",
+      "place": "Qianling Mausoleum",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Naitou-topparna.JPG/500px-Naitou-topparna.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Naitou-topparna.JPG"
+    },
+    {
+      "author": "国家公园网(GJGY.com)",
+      "credit": "国家公园网(GJGY.com) · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Qianling Mausoleum · Located to the east of Phoenix Gate within the Qianling Mausoleum–built near Xi'an in 706 to house the remains of Emperor Gaozong, Empress Wu, and other royal members of the Chinese Tang Dynasty–is…",
+      "license": "CC BY-SA 2.5",
+      "place": "Qianling Mausoleum",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/75/Qianling.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Qianling.jpg"
+    }
+  ],
+  "site": "Qianling Mausoleum"
+}

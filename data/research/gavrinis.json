@@ -1,0 +1,320 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gavrinis-4937b474",
+      "kind": "observation",
+      "note": "A layer of windblown sand turned the monument into a hillock.",
+      "old": -1,
+      "part": "closure",
+      "place": "Gavrinis",
+      "quote": "A layer of windblown sand transformed the monument into a simple hillock.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro",
+        "megablock"
+      ],
+      "id": "gavrinis-6c4431ed",
+      "kind": "observation",
+      "note": "The upper face of the roof slab shows a bull, the horns of another animal and an axe-like motif.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Gavrinis",
+      "quote": "Most strikingly, the top of the chamber ceiling slab bore the depiction of a bull, the horns of a further animal, and a motif known from other monuments that has often been interpreted as an axe",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "gavrinis-76a17ca7",
+      "kind": "phase",
+      "note": "Around 3000 BC the entrance was sealed, the wooden structures at the entrance burnt and part of the mound collapsed over the passage.",
+      "old": 5000,
+      "part": "closure",
+      "place": "Gavrinis",
+      "quote": "Its use ceased around 3000 BC, when the entrance was sealed. At that time, the light wooden structures cladding its entrance were burnt, after which part of the mound collapsed, obscuring and blocking the passage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gavrinis-87f39450",
+      "kind": "observation",
+      "note": "The stone mound is about 50 m in diameter.",
+      "old": -1,
+      "part": "cairn",
+      "place": "Gavrinis",
+      "quote": "The stone mound has a diameter of about 50 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "gavrinis-98467383",
+      "kind": "observation",
+      "note": "A 14 m passage leads to the chamber; 23 of its 29 side slabs are carved.",
+      "old": -1,
+      "part": "passage",
+      "place": "Gavrinis",
+      "quote": "The chamber is reached from outside by a 14 m-long corridor or passage. Of the 29 orthostat slabs that form the sides of the passage, 23 are decorated with carved symbols and patterns.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gavrinis-9847da5d",
+      "kind": "observation",
+      "note": "The cairn is 8 m high and over 50 m across, of stones and sand.",
+      "old": -1,
+      "part": "cairn",
+      "place": "Gavrinis",
+      "quote": "Cet assemblage de pierres et de sable fait 8 m de haut et plus de 50 m de diamètre.",
+      "source": {
+        "class": "independent",
+        "credit": "Tourisme Bretagne",
+        "title": "Gavrinis",
+        "url": "https://www.tourismebretagne.com/destinations/les-10-destinations/bretagne-sud-golfe-du-morbihan/gavrinis/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "gavrinis-a90338a3",
+      "kind": "observation",
+      "note": "A single near-square slab-built chamber about 2.5 m across sits at the centre of the mound.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Gavrinis",
+      "quote": "The mound covers a single rectangular (nearly square) slab-built burial chamber, located at the centre of the mound and measuring about 2.5 m across.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "gavrinis-ba1a2887",
+      "kind": "observation",
+      "note": "Carved motifs include axes, croziers, horn shapes, zigzags, lozenges and snake-like lines.",
+      "old": -1,
+      "part": "passage",
+      "place": "Gavrinis",
+      "quote": "More abstract motifs include zigzag lines, lozenges, and snake-like lines.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "gavrinis-becbcc66",
+      "kind": "interpretation",
+      "note": "Archaeologists read the roof slab and two Locmariaquer roof slabs as pieces of one 14 m standing stone that broke or was broken.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Gavrinis",
+      "quote": "The three slabs appear to have once formed a massive 14 m standing stone, similar to the great broken menhir of Locmariaquer, which broke or was broken, to be reused as three ceiling slabs, its decorations deliberately obscured.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "megablock"
+      ],
+      "id": "gavrinis-c3883f36",
+      "kind": "observation",
+      "note": "The chamber uses about 50 slabs; the roof slab weighs nearly 17 tons.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Gavrinis",
+      "quote": "The chamber is built of about 50 carefully placed slabs. The biggest of these is the ceiling slab which weighs nearly 17 tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro",
+        "reuse"
+      ],
+      "id": "gavrinis-c5c6dbf5",
+      "kind": "observation",
+      "note": "The outer faces of some slabs, hidden in the cairn, are carved in a different style from their inner faces.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Gavrinis",
+      "quote": "it was discovered that the external side of some slabs, now covered by cairn material, is also decorated, but in a different style from their internal face.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gavrinis-c9cdafbc",
+      "kind": "phase",
+      "note": "Another passage of the same article puts construction around 3500 BC, when the island was still joined to the mainland.",
+      "old": 5500,
+      "part": "construction",
+      "place": "Gavrinis",
+      "quote": "At the time of its construction, c. 3500 BC, the island was still connected with the mainland.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": 5500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gavrinis-d05d6b3a",
+      "kind": "observation",
+      "note": "Another description gives a flattened dome 50 m across and 6 m high.",
+      "old": -1,
+      "part": "cairn",
+      "place": "Gavrinis",
+      "quote": "L’édifice en forme de dôme aplati mesure 50 mètres de diamètre sur 6 mètres de hauteur.",
+      "source": {
+        "class": "independent",
+        "credit": "Hominides.com",
+        "title": "La Cairn de Gavrinis",
+        "url": "https://www.hominides.com/musees-et-sites/la-cairn-de-gavrinis/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gavrinis-d1c8f051",
+      "kind": "phase",
+      "note": "The tomb was built around 4200-4000 BC.",
+      "old": 6200,
+      "part": "construction",
+      "place": "Gavrinis",
+      "quote": "The tomb was built c. 4200–4000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gavrinis",
+        "url": "https://en.wikipedia.org/wiki/Gavrinis"
+      },
+      "young": 6000
+    }
+  ],
+  "images": [
+    {
+      "author": "calaeco",
+      "credit": "calaeco · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Gavrinis · Gavriniz, gant he c'harn brudet, savet war-dro -3500.",
+      "license": "CC BY-SA 2.0",
+      "place": "Gavrinis",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Cairn_Gavrinis.jpg/500px-Cairn_Gavrinis.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cairn_Gavrinis.jpg"
+    },
+    {
+      "author": "Myrabella",
+      "credit": "Myrabella · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Gavrinis · The entrance of the Gavrinis cairn, on Gavrinis Island in the Gulf of Morbihan (Brittany, France).",
+      "license": "CC BY-SA 3.0",
+      "place": "Gavrinis",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Cairn_Gavrinis_entrance.jpg/500px-Cairn_Gavrinis_entrance.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cairn_Gavrinis_entrance.jpg"
+    },
+    {
+      "author": "Pierre F631",
+      "credit": "Pierre F631 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Gavrinis · Face sud du cairn de Gavrinis.",
+      "license": "CC BY-SA 4.0",
+      "place": "Gavrinis",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Cairn_de_Gavrinis_par_drone_-_vue_2.jpg/500px-Cairn_de_Gavrinis_par_drone_-_vue_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cairn_de_Gavrinis_par_drone_-_vue_2.jpg"
+    },
+    {
+      "author": "Pierre F631",
+      "credit": "Pierre F631 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Gavrinis · L'îlot d'Er Lannic et son cromlech vu du sud. En arrière-plan l'île de Gavrinis et son cairn, puis le port de Larmor-Baden.",
+      "license": "CC BY-SA 4.0",
+      "place": "Gavrinis",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Cromlech_d%27Er_Lannic_et_cairn_de_Gavrinis_par_drone_-_vue_1.jpg/500px-Cromlech_d%27Er_Lannic_et_cairn_de_Gavrinis_par_drone_-_vue_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cromlech_d%27Er_Lannic_et_cairn_de_Gavrinis_par_drone_-_vue_1.jpg"
+    }
+  ],
+  "site": "Gavrinis"
+}

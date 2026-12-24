@@ -1,0 +1,313 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "monte-d-accoddi-02b5d06f",
+      "kind": "observation",
+      "note": "On top of the earlier terrace stood a rectangular room of 12.85 by 7.20 m plastered with ochre.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Monte d'Accoddi",
+      "quote": "On top of the terrace was the rectangular chapel (m 12.85 x m 7.20) plastered with ochre (the “red temple”)",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaCultura, Regione Autonoma della Sardegna",
+        "title": "The altar-temple of Monte d'Accoddi",
+        "url": "https://www.sardegnacultura.it/en/articles/il-tempio-altare-di-monte-daccoddi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-d-accoddi-246e8de7",
+      "kind": "observation",
+      "note": "The outer masonry is irregular rows of large, roughly shaped limestone blocks around a layered fill of earth and stones.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Monte d'Accoddi",
+      "quote": "The outer masonry consists of irregular rows of large, summarily sketched limestone blocks. The structure contains a layered filling of earth and stones.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaCultura, Regione Autonoma della Sardegna",
+        "title": "The altar-temple of Monte d'Accoddi",
+        "url": "https://www.sardegnacultura.it/en/articles/il-tempio-altare-di-monte-daccoddi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "monte-d-accoddi-34444e8f",
+      "kind": "observation",
+      "note": "The terrace measures 36 by 29 m and 5.40 m high, with a trapezoidal ramp 41.80 m long, 7.00 to 13.50 m wide and 9.00 m high.",
+      "old": -1,
+      "part": "terrace and ramp",
+      "place": "Monte d'Accoddi",
+      "quote": "It consists of a large trunk-pyramidal terrace (m 36 x 29; height 5.40 m) and a long trapezoidal access ramp (length 41.80 m; width 7.00/13.50 m; height 9.00 m).",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaCultura, Regione Autonoma della Sardegna",
+        "title": "The altar-temple of Monte d'Accoddi",
+        "url": "https://www.sardegnacultura.it/en/articles/il-tempio-altare-di-monte-daccoddi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-d-accoddi-60667b4e",
+      "kind": "interpretation",
+      "note": "G. and M. Webster read the monument as the product of a migration from Mesopotamia in the first half of the 4th millennium BC.",
+      "old": -1,
+      "part": "origin",
+      "place": "Monte d'Accoddi",
+      "quote": "G. and M. Webster argued, in 2017 & 2019, for the monument's status as a product of a migration event (probably exilic) initiated from Mesopotamia, during the first half of the 4th millennium BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monte d'Accoddi",
+        "url": "https://en.wikipedia.org/wiki/Monte_d%27Accoddi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "monte-d-accoddi-6bf5d01f",
+      "kind": "phase",
+      "note": "A sperm whale tooth from the upper levels of trench XII-NE dates to 3638-3436 BC.",
+      "old": 5638,
+      "part": "finds",
+      "place": "Monte d'Accoddi",
+      "quote": "Radiocarbon-dating of the tooth (LTL 20016A; 4755±40 BP, 3638–3436 BC, at 2σ)",
+      "source": {
+        "class": "curated",
+        "credit": "Melis, Zedda · 2021",
+        "title": "Sperm whales in the Neolithic Mediterranean: a tooth from the sanctuary of Monte d'Accoddi (Sardinia, Italy)",
+        "url": "https://doi.org/10.15184/aqy.2021.115"
+      },
+      "young": 5436
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-d-accoddi-742414ee",
+      "kind": "observation",
+      "note": "No chambers or entrances have been found inside the mound.",
+      "old": -1,
+      "part": "general",
+      "place": "Monte d'Accoddi",
+      "quote": "No chambers or entrances to the mound have been found, leading to the presumption it was an altar, a temple or a step pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monte d'Accoddi",
+        "url": "https://en.wikipedia.org/wiki/Monte_d%27Accoddi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-d-accoddi-7a4c09d5",
+      "kind": "observation",
+      "note": "Eight multi-room chambers with carved bull heads are cut into the limestone 500 m from the terrace.",
+      "old": -1,
+      "part": "surroundings",
+      "place": "Monte d'Accoddi",
+      "quote": "The necropolis is carved into the limestone wall overlooking the course of the Ottava River, 500 m from the altar. It consists of eight multicellular hypogeums often decorated with bovine protomes and architectural elements.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaCultura, Regione Autonoma della Sardegna",
+        "title": "The altar-temple of Monte d'Accoddi",
+        "url": "https://www.sardegnacultura.it/en/articles/il-tempio-altare-di-monte-daccoddi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-d-accoddi-8c51fbe3",
+      "kind": "phase",
+      "note": "The heritage text dates the first altar to 3200-2800 BC.",
+      "old": 5200,
+      "part": "construction sequence and reuse",
+      "place": "Monte d'Accoddi",
+      "quote": "This first altar was built in an evolved phase of Ozieri culture (3200-2800 BC)",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaCultura, Regione Autonoma della Sardegna",
+        "title": "The altar-temple of Monte d'Accoddi",
+        "url": "https://www.sardegnacultura.it/en/articles/il-tempio-altare-di-monte-daccoddi"
+      },
+      "young": 4800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "monte-d-accoddi-8ddd62e2",
+      "kind": "phase",
+      "note": "Radiocarbon dating places the first monument at 4000-3650 cal BC and the second at 3500-3000 cal BC.",
+      "old": 6000,
+      "part": "construction sequence and reuse",
+      "place": "Monte d'Accoddi",
+      "quote": "allow us to date the building of the first monument (4000–3650 calBC) to the Ozieri facies, with the second shrine dating to the Sub Ozieri (3500–3000 calBC) facies",
+      "source": {
+        "class": "curated",
+        "credit": "Melis · 2011",
+        "title": "Monte d’Accoddi and the end of the Neolithic in Sardinia (Italy)",
+        "url": "https://doi.org/10.4312/dp.38.16"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "monte-d-accoddi-bd247e30",
+      "kind": "observation",
+      "note": "The first building was a truncated pyramidal core, later encased in a larger building with a central, possibly stepped core.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Monte d'Accoddi",
+      "quote": "In its earliest phase, attributable to the first half of the 4th millennium cal. BC, the edifice consisted of a truncated pyramidal core.",
+      "source": {
+        "class": "curated",
+        "credit": "Melis · 2023",
+        "title": "The Chronology of Monte d’Accoddi (Sardinia, Italy) – New Radiocarbon Dates",
+        "url": "https://doi.org/10.24916/iansa.2023.1.2"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-d-accoddi-d4e49cfd",
+      "kind": "observation",
+      "note": "A trapezoidal limestone slab of 3.15 by 3.20 m rests on three stone bases near the ramp and has seven holes at its edges.",
+      "old": -1,
+      "part": "surroundings",
+      "place": "Monte d'Accoddi",
+      "quote": "Perhaps a trapezoidal calcareous slab (m 3.15 x m 3.20) - located near the ramp - resting on three stone bases and equipped with seven holes at the edges",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaCultura, Regione Autonoma della Sardegna",
+        "title": "The altar-temple of Monte d'Accoddi",
+        "url": "https://www.sardegnacultura.it/en/articles/il-tempio-altare-di-monte-daccoddi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "monte-d-accoddi-d5952481",
+      "kind": "observation",
+      "note": "The present building covers an earlier terrace of 23.80 by 27.40 m and 5.50 m high with a ramp 25 m long and 5.5 m wide.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Monte d'Accoddi",
+      "quote": "The building is superimposed on a previous altar formed by a smaller quadrangular terrace (23.80 x 27.40 m; height 5.50 m) and a ramp (length 25 m; width 5.5 m).",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaCultura, Regione Autonoma della Sardegna",
+        "title": "The altar-temple of Monte d'Accoddi",
+        "url": "https://www.sardegnacultura.it/en/articles/il-tempio-altare-di-monte-daccoddi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "monte-d-accoddi-ee6837df",
+      "kind": "observation",
+      "note": "A menhir 4.44 m high stands on the south side.",
+      "old": -1,
+      "part": "surroundings",
+      "place": "Monte d'Accoddi",
+      "quote": "and a menhir (height 4.44 m) on the s side, raised in recent years",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaCultura, Regione Autonoma della Sardegna",
+        "title": "The altar-temple of Monte d'Accoddi",
+        "url": "https://www.sardegnacultura.it/en/articles/il-tempio-altare-di-monte-daccoddi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-d-accoddi-f854457f",
+      "kind": "observation",
+      "note": "The earlier structure burned, about 2800 BC by the heritage text, before the present building was raised.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Monte d'Accoddi",
+      "quote": "The burning of the altar, at the time of the Filigous culture (about 2800 BC), made it necessary to build a new structure, the one preserved today.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaCultura, Regione Autonoma della Sardegna",
+        "title": "The altar-temple of Monte d'Accoddi",
+        "url": "https://www.sardegnacultura.it/en/articles/il-tempio-altare-di-monte-daccoddi"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Cristiano Cani",
+      "credit": "Cristiano Cani · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Monte d'Accoddi · Monte D'Accoddi - MIBAC",
+      "license": "CC BY-SA 3.0",
+      "place": "Monte d'Accoddi",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Monte_D%27Accoddi_03.JPG/500px-Monte_D%27Accoddi_03.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Monte_D%27Accoddi_03.JPG"
+    },
+    {
+      "author": "Cristiano Cani",
+      "credit": "Cristiano Cani · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Monte d'Accoddi · Monte D'Accoddi - MIBAC",
+      "license": "CC BY-SA 3.0",
+      "place": "Monte d'Accoddi",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Monte_D%27Accoddi_05.JPG/500px-Monte_D%27Accoddi_05.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Monte_D%27Accoddi_05.JPG"
+    },
+    {
+      "author": "Cristiano Cani",
+      "credit": "Cristiano Cani · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Monte d'Accoddi · Monte D'Accoddi - MIBAC",
+      "license": "CC BY-SA 3.0",
+      "place": "Monte d'Accoddi",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Monte_D%27Accoddi_07.JPG/500px-Monte_D%27Accoddi_07.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Monte_D%27Accoddi_07.JPG"
+    },
+    {
+      "author": "Daniel Ventura",
+      "credit": "Daniel Ventura · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Monte d'Accoddi · Monte d'Accoddi, reconstruction",
+      "license": "CC BY-SA 4.0",
+      "place": "Monte d'Accoddi",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Monte_d%27Accoddi%2C_reconstruction_1.jpg/500px-Monte_d%27Accoddi%2C_reconstruction_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Monte_d%27Accoddi,_reconstruction_1.jpg"
+    }
+  ],
+  "site": "Monte d'Accoddi"
+}

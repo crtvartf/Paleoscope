@@ -1,0 +1,310 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "comalcalco-0971ba9d",
+      "kind": "phase",
+      "note": "EcuRed places the apogee between 800 and 1000 CE.",
+      "old": 1200,
+      "part": "chronology",
+      "place": "Comalcalco",
+      "quote": "tuvo su apogeo entre el año 800 y el 1000 d.C.",
+      "source": {
+        "class": "independent",
+        "credit": "EcuRed",
+        "title": "Comalcalco",
+        "url": "https://www.ecured.cu/Comalcalco"
+      },
+      "young": 1000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "comalcalco-243a35cc",
+      "kind": "observation",
+      "note": "A network of clay pipes drains the area.",
+      "old": -1,
+      "part": "water management",
+      "place": "Comalcalco",
+      "quote": "El gran desarrollo tecnológico de los arquitectos mayas es evidente con el descubrimiento de una intrincada red de tubos de barro para drenar el área.",
+      "source": {
+        "class": "independent",
+        "credit": "EcuRed",
+        "title": "Comalcalco",
+        "url": "https://www.ecured.cu/Comalcalco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "comalcalco-27c5b445",
+      "kind": "observation",
+      "note": "The walls of the tomb under Temple IX carry nine stucco figures, now badly eroded.",
+      "old": -1,
+      "part": "Great Acropolis",
+      "place": "Comalcalco",
+      "quote": "West of Temple V, Temple IX was built above the Tomb of the Nine Lords of the Night. The tomb's walls were decorated with nine stucco figures, now badly eroded.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Comalcalco (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "comalcalco-3bf774ee",
+      "kind": "interpretation",
+      "note": "Wikipedia places the peak around 500 CE, earlier than other accounts.",
+      "old": -1,
+      "part": "chronology",
+      "place": "Comalcalco",
+      "quote": "The site reached its peak during the classic period in around 500 CE, although the area had been inhabited long before this date.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Comalcalco (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "comalcalco-41b56454",
+      "kind": "observation",
+      "note": "260 glyphs are written on conch pendants and stingray barbs from an urn burial.",
+      "old": -1,
+      "part": "North Plaza",
+      "place": "Comalcalco",
+      "quote": "In total, 260 glyphs appear written on conch pendants and stingray barbs, covering 14 years of Ah Pakal Tan's life.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Comalcalco (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "comalcalco-609af432",
+      "kind": "observation",
+      "note": "The first buildings were compacted earth covered with stucco; the second stage was built in brick masonry.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Comalcalco",
+      "quote": "The initial architecture created by the Mayas used compacted earth covered with stucco, and the second stage was erected with brick masonry, a feature that makes it unique in Mesoamerica.",
+      "source": {
+        "class": "curated",
+        "credit": "Miriam Judith Gallegos Gómora, Ricardo Armijo Torres · Restauro Archeologico · 2017",
+        "title": "Comalcalco la ciudad Maya de Ladrillos: descubriendo su pasado y la conservación de su futuro",
+        "url": "https://oaj.fupress.net/index.php/ra/article/view/2000"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic"
+      ],
+      "id": "comalcalco-682cad1f",
+      "kind": "observation",
+      "note": "Three mounds 2.8 km north held 116 skeletons, 66 of them in urns, with cranial shaping and filed and inlaid teeth.",
+      "old": -1,
+      "part": "burial ground",
+      "place": "Comalcalco",
+      "quote": "Three mounds yielded 116 sets of skeletal remains, with 66 individuals found in urns showing signs of belonging to the Maya elite through features such as cranial deformation, teeth filing and tooth incrustations.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Comalcalco (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "comalcalco-95a0a9ca",
+      "kind": "observation",
+      "note": "The Palace, the largest building, is 80 m long and 9 m wide.",
+      "old": -1,
+      "part": "Palace",
+      "place": "Comalcalco",
+      "quote": "Es el edificio de mayores proporciones. Tiene 80 metros de longitud y 9 metros de ancho",
+      "source": {
+        "class": "independent",
+        "credit": "EcuRed",
+        "title": "Comalcalco",
+        "url": "https://www.ecured.cu/Comalcalco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "comalcalco-aa5bff0e",
+      "kind": "phase",
+      "note": "The last inscribed date is 814 CE; habitation continued until abandonment around 1000 CE.",
+      "old": 1186,
+      "part": "chronology",
+      "place": "Comalcalco",
+      "quote": "The last date found on inscriptions at the site is March 7, 814, although habitation continued into the post-classic period until the site was abandoned around 1000 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Comalcalco (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)"
+      },
+      "young": 1000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "comalcalco-ad8a5e99",
+      "kind": "observation",
+      "note": "The roofs of the two Palace galleries have collapsed; standing walls still show the corbel vault.",
+      "old": -1,
+      "part": "Palace",
+      "place": "Comalcalco",
+      "quote": "The roof of the two galleries of the palace has collapsed, but its corbel vault is still hinted at by some standing walls, as are window-like openings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Comalcalco (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "comalcalco-b987db77",
+      "kind": "observation",
+      "note": "Bricks of irregular sizes were cut from clay sections; many carry painted, printed or etched designs, and the mortar is of calcinated seashells and oysters.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Comalcalco",
+      "quote": "The bricks are of irregular sizes and seem to have been made by cutting longer sections of clay rather than with moulds. Many have designs and inscriptions painted, printed or etched into them. The bricks were joined by mortar made of calcinated seashells and oysters",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Comalcalco (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "comalcalco-e23126c3",
+      "kind": "observation",
+      "note": "The city is built with bricks rather than limestone masonry and covers 7 km2.",
+      "old": -1,
+      "part": "general",
+      "place": "Comalcalco",
+      "quote": "It is the only major Maya city built with bricks rather than limestone masonry and was the westernmost city of the Maya civilisation. Covering an area of 7 km2 (2.7 sq mi)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Comalcalco (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "comalcalco-ea3ca917",
+      "kind": "observation",
+      "note": "Temple I is a large brick pyramid whose stairway rises 20 m through ten tiers.",
+      "old": -1,
+      "part": "North Plaza",
+      "place": "Comalcalco",
+      "quote": "The western end of the North Plaza is Temple I, a large brick pyramid that dominates the complex. Its central stairway rises 20 m (66 ft) from the plaza floor, passing through ten tiers with slanted sides and narrow ledges.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Comalcalco (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "comalcalco-fd5da46e",
+      "kind": "observation",
+      "note": "The Great Acropolis is an artificial platform 35 m high with several buildings on top.",
+      "old": -1,
+      "part": "Great Acropolis",
+      "place": "Comalcalco",
+      "quote": "South of the Northern Plaza is a large artificial platform measuring 35 m (115 ft) in height with diverse buildings on top.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Comalcalco (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Comalcalco_(archaeological_site)"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Désiré Charnay",
+      "credit": "Désiré Charnay · Public domain",
+      "kind": "Images",
+      "label": "Comalcalco · Litografía realzada por el explorador francés Désiré Charnay en el apartado titulado: \"Descubrimiento de Comalcalco\" . Museo de Sto de la zona arqueológica maya de Comalcalco. Tabasco. México.",
+      "license": "Public domain",
+      "place": "Comalcalco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Comalcalco.D%C3%A9sir%C3%A9_Charnay_1.JPG/500px-Comalcalco.D%C3%A9sir%C3%A9_Charnay_1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Comalcalco.D%C3%A9sir%C3%A9_Charnay_1.JPG"
+    },
+    {
+      "author": "Alfonsobouchot",
+      "credit": "Alfonsobouchot · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Comalcalco · Pasillo en la cima de El Palacio, en la ciudad maya de Comalcalco, Tabasco, México.",
+      "license": "CC BY-SA 4.0",
+      "place": "Comalcalco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Comalcalco.El_Palacio_%283%29.jpg/500px-Comalcalco.El_Palacio_%283%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Comalcalco.El_Palacio_(3).jpg"
+    },
+    {
+      "author": "Alfonsobouchot",
+      "credit": "Alfonsobouchot · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Comalcalco · Mapa de la zona arqueológica de Comalcalco, Tabasco, México.",
+      "license": "CC BY-SA 3.0",
+      "place": "Comalcalco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Comalcalco.Mapa_de_zona_arqueol%C3%B3gica.jpg/500px-Comalcalco.Mapa_de_zona_arqueol%C3%B3gica.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Comalcalco.Mapa_de_zona_arqueol%C3%B3gica.jpg"
+    },
+    {
+      "author": "Alfonsobouchot",
+      "credit": "Alfonsobouchot · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Comalcalco · Grabado en estuco, ubicado en el Museo de Sitio de la ciudad maya de Comalcalco, Tabasco, México.",
+      "license": "CC BY-SA 4.0",
+      "place": "Comalcalco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Comalcalco.Museo_de_Sitio_3.jpg/500px-Comalcalco.Museo_de_Sitio_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Comalcalco.Museo_de_Sitio_3.jpg"
+    }
+  ],
+  "site": "Comalcalco"
+}

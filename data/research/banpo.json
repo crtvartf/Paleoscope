@@ -1,0 +1,321 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "banpo-1310c3dc",
+      "kind": "observation",
+      "note": "Graves and pottery kilns lie outside the enclosing ditch.",
+      "old": -1,
+      "part": "layout",
+      "place": "Banpo",
+      "quote": "The settlement was surrounded by a moat, with graves and pottery kilns located outside the moat perimeter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Banpo",
+        "url": "https://en.wikipedia.org/wiki/Banpo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "banpo-45f7ade5",
+      "kind": "observation",
+      "note": "Many houses are semi-subterranean, with floors about 1 m below the ground surface, and were carried on timber poles.",
+      "old": -1,
+      "part": "houses",
+      "place": "Banpo",
+      "quote": "Many of the houses were semi-subterranean with the floor typically 1 meter (3 ft) below the ground surface. The houses were supported by timber poles and had steeply pitched thatched roofs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Banpo",
+        "url": "https://en.wikipedia.org/wiki/Banpo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "banpo-50ad2b73",
+      "kind": "interpretation",
+      "note": "The excavators read the burials and layout as evidence of a matrilineal society; many later archaeologists criticise this reading.",
+      "old": -1,
+      "part": "interpretation",
+      "place": "Banpo",
+      "quote": "However, many modern archaeologists have criticized the weakness of these claims, pointing out that one cannot decipher the sex of such a young skeleton as that which was found in the rich burial",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Banpo",
+        "url": "https://en.wikipedia.org/wiki/Banpo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic"
+      ],
+      "id": "banpo-58a2817e",
+      "kind": "observation",
+      "note": "Adults lie in a separate cemetery north of the site, in individual pits 2 m deep, often with pottery.",
+      "old": -1,
+      "part": "burials",
+      "place": "Banpo",
+      "quote": "Adults had a distinct cemetery on the northern outskirts of the site and, with a few exceptions, were buried laying flat in individual, 2 meter deep pits, often interred with pottery.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Banpo",
+        "url": "https://en.wikipedia.org/wiki/Banpo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "banpo-595aa57d",
+      "kind": "observation",
+      "note": "Human bone collagen from Banpo has a mean δ13C of −14.8‰, a mixed C3 and C4 plant diet.",
+      "old": -1,
+      "part": "diet",
+      "place": "Banpo",
+      "quote": "In the Early Yangshao period, sites such as Gouwan (mean δ 13 C −14.4‰) and Banpo (mean δ 13 C −14.8‰), both in the broad Central Plains region, suggest a mixed C 3 and C 4 plant-based diet",
+      "source": {
+        "class": "curated",
+        "credit": "Evolutionary Human Sciences · 2024",
+        "title": "Millets, dogs, pigs and permanent settlement: productivity transitions in Neolithic northern China",
+        "url": "https://doi.org/10.1017/ehs.2024.31"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "banpo-5dd6d731",
+      "kind": "observation",
+      "note": "Of 6,347 tools found, 4,271 are gathering or farming tools.",
+      "old": -1,
+      "part": "tools",
+      "place": "Banpo",
+      "quote": "Of the 6,347 tools excavated at Banpo, 4,271 are believed to be gathering or agricultural tools.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Banpo",
+        "url": "https://en.wikipedia.org/wiki/Banpo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "banpo-6f15883f",
+      "kind": "observation",
+      "note": "Over 500,000 potsherds have been recovered and almost 1,000 vessels reassembled.",
+      "old": -1,
+      "part": "pottery",
+      "place": "Banpo",
+      "quote": "Over 500,000 pieces of ceramic potsherds have been recovered from the Banpo site, and almost 1,000 vessels have been reassembled.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Banpo",
+        "url": "https://en.wikipedia.org/wiki/Banpo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "banpo-737e9e36",
+      "kind": "observation",
+      "note": "The site covers 5 to 7 hectares with roughly 100 round and square houses; one area has five superimposed house floors.",
+      "old": -1,
+      "part": "houses",
+      "place": "Banpo",
+      "quote": "Banpo covers five to seven hectares (12.5 to 17.5 acres). Roughly 100 houses, both circular and square in shape, were surrounded by a defensive drainage ditch. The occupation at Ban-po was long and continuous.",
+      "source": {
+        "class": "independent",
+        "credit": "ibiblio Chinese art collection",
+        "title": "The Art and Images of China: Archaeological Sites, Excavations",
+        "url": "https://ibiblio.org/chineseart/contents/ache/c03s03.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic"
+      ],
+      "id": "banpo-873e12f7",
+      "kind": "observation",
+      "note": "There are 174 adult and 73 child burials; infants and small children lie in large red pottery jars.",
+      "old": -1,
+      "part": "burials",
+      "place": "Banpo",
+      "quote": "In total, 174 adult burials and 73 child burials have been excavated at Banpo. Deceased infants and small children were placed in large redware pottery jars and buried near the settlement.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Banpo",
+        "url": "https://en.wikipedia.org/wiki/Banpo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "banpo-88260e38",
+      "kind": "phase",
+      "note": "The Early Yangshao or Banpo phase, of which Banpo is the type site, dates to about 5000 to 4000 BC.",
+      "old": 7000,
+      "part": "chronology",
+      "place": "Banpo",
+      "quote": "The Early Yangshao period or Banpo phase (c. 5000–4000 BC) is represented by the Banpo, Jiangzhai, Beishouling and Dadiwan sites in the Wei River valley in Shaanxi.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yangshao culture",
+        "url": "https://en.wikipedia.org/wiki/Yangshao_culture"
+      },
+      "young": 6000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "ceramic"
+      ],
+      "id": "banpo-934ffca1",
+      "kind": "observation",
+      "note": "Pottery was fired at about 1010 °C; black paint is pyrolusite, red is hematite, cinnabar and ochre, white is calcite.",
+      "old": -1,
+      "part": "pottery",
+      "place": "Banpo",
+      "quote": "The typical black pigment used for designs on Banpo pottery was derived from pyrolusite; the red designs came from hematite, cinnabar, and ocher; the white designs came from calcite.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Banpo",
+        "url": "https://en.wikipedia.org/wiki/Banpo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "layers"
+      ],
+      "id": "banpo-dd986206",
+      "kind": "observation",
+      "note": "In one area five house floors lie one above the other.",
+      "old": -1,
+      "part": "houses",
+      "place": "Banpo",
+      "quote": "In one area, five superimposed house floors were uncovered suggesting continuous remodeling and rebuilding.",
+      "source": {
+        "class": "independent",
+        "credit": "ibiblio Chinese art collection",
+        "title": "The Art and Images of China: Archaeological Sites, Excavations",
+        "url": "https://ibiblio.org/chineseart/contents/ache/c03s03.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "banpo-e3d15d92",
+      "kind": "observation",
+      "note": "A ditch 5 to 6 m wide surrounds an area of 5 to 6 hectares.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Banpo",
+      "quote": "An area of 5 to 6 hectares (12 to 15 acres) was surrounded by a ditch, probably a defensive moat 5 to 6 meters (16 to 20 ft) wide.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Banpo",
+        "url": "https://en.wikipedia.org/wiki/Banpo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "banpo-ed2ee6e4",
+      "kind": "observation",
+      "note": "Animal pens dating to the Early Yangshao period are reported at Banpo and Jiangzhai.",
+      "old": -1,
+      "part": "animals",
+      "place": "Banpo",
+      "quote": "Some evidence of penning was also found dating to the Early-Yangshao period in the middle Yellow River region, such as at the Jiangzhai and Banpo sites on the Wei River plain",
+      "source": {
+        "class": "curated",
+        "credit": "PLOS ONE · 2021",
+        "title": "Stable isotopes reveal intensive pig husbandry practices in the middle Yellow River region by the Yangshao period",
+        "url": "https://doi.org/10.1371/journal.pone.0257524"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Scottswigart",
+      "credit": "Scottswigart · CC BY 3.0",
+      "kind": "Images",
+      "label": "Banpo · Closeup of a skull that's part of remains on display at the Xi'an Banpo Museum.",
+      "license": "CC BY 3.0",
+      "place": "Banpo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/BanpoSkull.jpg/500px-BanpoSkull.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:BanpoSkull.jpg"
+    },
+    {
+      "author": "Will Clayton from Blackburn, UK",
+      "credit": "Will Clayton from Blackburn, UK · CC BY 2.0",
+      "kind": "Images",
+      "label": "Banpo · Banpo - Neolithic Kiln",
+      "license": "CC BY 2.0",
+      "place": "Banpo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Banpo_-_Neolithic_kiln_%284535392749%29.jpg/500px-Banpo_-_Neolithic_kiln_%284535392749%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Banpo_-_Neolithic_kiln_(4535392749).jpg"
+    },
+    {
+      "author": "jensimon7",
+      "credit": "jensimon7 · CC BY 2.0",
+      "kind": "Images",
+      "label": "Banpo · Banpo Neolithic Village burial 6000 year old bones in Xi'an",
+      "license": "CC BY 2.0",
+      "place": "Banpo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Banpo_Neolithic_Village_burial.jpg/500px-Banpo_Neolithic_Village_burial.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Banpo_Neolithic_Village_burial.jpg"
+    },
+    {
+      "author": "Will Clayton from Blackburn, UK",
+      "credit": "Will Clayton from Blackburn, UK · CC BY 2.0",
+      "kind": "Images",
+      "label": "Banpo · Banpo Neolithic Pottery",
+      "license": "CC BY 2.0",
+      "place": "Banpo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Banpo_Neolithic_pottery_%284535389317%29.jpg/500px-Banpo_Neolithic_pottery_%284535389317%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Banpo_Neolithic_pottery_(4535389317).jpg"
+    }
+  ],
+  "site": "Banpo"
+}

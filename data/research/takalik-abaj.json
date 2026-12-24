@@ -1,0 +1,322 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype"
+      ],
+      "id": "takalik-abaj-11033a5b",
+      "kind": "observation",
+      "note": "Monument 23 is carved from andesite and is in the middle of the size range of Olmec colossal heads.",
+      "old": -1,
+      "part": "sculpture",
+      "place": "Takalik Abaj",
+      "quote": "Monument 23 is sculpted from andesite and falls in the middle of the size range for confirmed Olmec colossal heads.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "takalik-abaj-11cc5ba9",
+      "kind": "observation",
+      "note": "Structure 7A, 13 by 23 metres and almost 1 metre high, has its four sides dressed with standing stones and a surrounding pavement.",
+      "old": -1,
+      "part": "Structure 7",
+      "place": "Takalik Abaj",
+      "quote": "Structure 7A measures 13 by 23 metres (43 by 75 ft) and stands almost 1 metre (3.3 ft) high. Its four sides were dressed with standing stones surrounded by a pavement.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "takalik-abaj-36ba305f",
+      "kind": "observation",
+      "note": "Local-style sculptures are boulders carved into three-dimensional frogs, toads and crocodilians.",
+      "old": -1,
+      "part": "sculpture",
+      "place": "Takalik Abaj",
+      "quote": "Local style sculptures are generally boulders carved into zoomorphic shapes, including three-dimensional representations of frogs, toads and crocodilians.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "takalik-abaj-50751e5d",
+      "kind": "interpretation",
+      "note": "Lee Parsons disputed that Monument 23 is a recarved colossal head, reading its side ornaments as a monster's eyes.",
+      "old": -1,
+      "part": "sculpture",
+      "place": "Takalik Abaj",
+      "quote": "Lee Parsons contested John Graham's identification of Monument 23 as a recarved colossal head; he viewed the side ornaments that Graham identified as ears as instead being the scrolled eyes of an open-jawed monster gazing upwards.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "takalik-abaj-75ae87fe",
+      "kind": "observation",
+      "note": "The three main terraces are artificial, with over 10 metres of fill in places.",
+      "old": -1,
+      "part": "terraces",
+      "place": "Takalik Abaj",
+      "quote": "The three main terraces supporting the city are artificial, with over 10 metres (33 ft) of fill being used in places.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "takalik-abaj-7e47a0d6",
+      "kind": "observation",
+      "note": "Structure 7 is a platform 79 by 112 metres, begun in the Middle Preclassic and finished late in the Late Preclassic.",
+      "old": -1,
+      "part": "Structure 7",
+      "place": "Takalik Abaj",
+      "quote": "Structure 7 measures 79 by 112 metres (259 by 367 ft) and dates to the Middle Preclassic, although it did not attain its final form until the latter part of the Late Preclassic.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "takalik-abaj-80684cf6",
+      "kind": "observation",
+      "note": "Remains of 25 water channels are known; the larger ones measure 0.25 metres wide by 0.30 metres high.",
+      "old": -1,
+      "part": "water management",
+      "place": "Takalik Abaj",
+      "quote": "So far, the remains of 25 channels have been found at the site. The larger channels measure 0.25 metres (10 in) wide by 0.30 metres (12 in) high, secondary channels measure about half that.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "jewel"
+      ],
+      "id": "takalik-abaj-853ac9b4",
+      "kind": "phase",
+      "note": "Burial 1 in Structure 7A dates to the end of the Late Preclassic (AD 150) and held jadeite, hematite and pyrite pieces and four pyrite mosaics.",
+      "old": 1850,
+      "part": "Structure 7",
+      "place": "Takalik Abaj",
+      "quote": "Durante las excavaciones del Entierro 1 de la Estructura 7A, fechado para finales del preclásico tardío (150 d.C.), se recuperó un rico ajuar funerario compuesto por decenas de piezas de jadeitita, hematita, pirita y cuatro mosaicos “reflectores” de este mismo material.",
+      "source": {
+        "class": "curated",
+        "credit": "Christa Schieber de Lavarreda, Emiliano Melgar Tísoc et al. · 2023",
+        "title": "Análisis tecnológico de los mosaicos de pirita de Tak'alik Ab'aj",
+        "url": "https://doi.org/10.1017/s0956536121000663"
+      },
+      "young": 1850
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "reuse"
+      ],
+      "id": "takalik-abaj-8879988a",
+      "kind": "observation",
+      "note": "Late Classic water channels incorporate pieces of broken stone monuments.",
+      "old": -1,
+      "part": "water management",
+      "place": "Takalik Abaj",
+      "quote": "In the Late Classic pieces of broken stone monuments were reused in the construction of the water channels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "takalik-abaj-8998d534",
+      "kind": "observation",
+      "note": "The site spreads over nine terraces 140 to 220 metres wide with faces 4.6 to 9.4 metres high.",
+      "old": -1,
+      "part": "terraces",
+      "place": "Takalik Abaj",
+      "quote": "The site is spread over a series of nine terraces, which vary in width from 140 to 220 metres (460 to 720 ft) and have faces varying in height from 4.6 to 9.4 metres (15 to 31 ft).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "takalik-abaj-c131e51b",
+      "kind": "interpretation",
+      "note": "The three north–south rows of monuments on Structure 7 have been read as an astronomical observatory, with rows aligned to Ursa Major and Draco.",
+      "old": -1,
+      "part": "Structure 7",
+      "place": "Takalik Abaj",
+      "quote": "Structure 7 supports three rows of monuments aligned north–south that may have served as an astronomical observatory. One of these rows was aligned with the constellation Ursa Major in the Middle Preclassic, another aligned with Draco in the Late Preclassic",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "takalik-abaj-c978ef6a",
+      "kind": "observation",
+      "note": "The 1902 Santiaguito eruption covered the site with volcanic ash 40 to 50 centimetres thick.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Takalik Abaj",
+      "quote": "In 1902 the eruption of the nearby Santiaguito volcano covered the site in a layer of volcanic ash that varies between 40 and 50 centimetres (16 and 20 in) thick.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "takalik-abaj-cf5f1a36",
+      "kind": "phase",
+      "note": "Stela 5 carries a Long Count date of AD 126.",
+      "old": 1874,
+      "part": "sculpture",
+      "place": "Takalik Abaj",
+      "quote": "This was implemented in the second part of the Late Preclassic, of which a good example is Stela 5 (126 ad).",
+      "source": {
+        "class": "curated",
+        "credit": "Christa Schieber de Lavarreda, Miguel Orrego Corzo, Nikolai Grube et al. · 2022",
+        "title": "La Estela 87 de Tak’alik Ab’aj: ensayo de un estudio colaborativo",
+        "url": "https://doi.org/10.19130/iifl.ecm.60.23x00s701"
+      },
+      "young": 1874
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel",
+        "pigment",
+        "tool"
+      ],
+      "id": "takalik-abaj-e121091a",
+      "kind": "observation",
+      "note": "Burial 1 contained an 18-piece jade necklace, cinnabar-coated earspools, iron pyrite mosaic mirrors (one of more than 800 pieces), a jade mosaic mask and obsidian blades.",
+      "old": -1,
+      "part": "Structure 7",
+      "place": "Takalik Abaj",
+      "quote": "Grave goods include an 18-piece jade necklace, two earspools coated in cinnabar, various mosaic mirrors made from iron pyrite, one consisting of more than 800 pieces, a jade mosaic mask, two prismatic obsidian blades, a finely carved greenstone fish",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Takalik Abaj - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Takalik_Abaj"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Madman2001",
+      "credit": "Madman2001 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Takalik Abaj · Stela 5 from Abaj Takalik Taken from Japanese Wikipedia: [1] Thanks to Siyajkak ! Note: the original was flipped horizontally (or mirrored). See this drawing Other versions: File:Takalik Abaj Stela…",
+      "license": "CC BY-SA 3.0",
+      "place": "Takalik Abaj",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Abaj_Takalik_Stela_5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Abaj_Takalik_Stela_5.jpg"
+    },
+    {
+      "author": "Gobierno de Guatemala",
+      "credit": "Gobierno de Guatemala · Public domain",
+      "kind": "Images",
+      "label": "Takalik Abaj · ESTRUCTURA 12 MUSEO AL AIRE LIBRE ESQUINA NOROESTE -TAKALIK ABAJ",
+      "license": "Public domain",
+      "place": "Takalik Abaj",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/ESTRUCTURA_12_MUSEO_AL_AIRE_LIBRE_ESQUINA_NOROESTE_-TAKALIK_ABAJ.jpg/500px-ESTRUCTURA_12_MUSEO_AL_AIRE_LIBRE_ESQUINA_NOROESTE_-TAKALIK_ABAJ.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:ESTRUCTURA_12_MUSEO_AL_AIRE_LIBRE_ESQUINA_NOROESTE_-TAKALIK_ABAJ.jpg"
+    },
+    {
+      "author": "Simon Burchell",
+      "credit": "Simon Burchell · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Takalik Abaj · Monument 14 from Takalik Abaj.",
+      "license": "CC BY-SA 3.0",
+      "place": "Takalik Abaj",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Monument14TakalikAbaj.jpg/500px-Monument14TakalikAbaj.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Monument14TakalikAbaj.jpg"
+    },
+    {
+      "author": "Simon Burchell",
+      "credit": "Simon Burchell · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Takalik Abaj · Monument 67 from Takalik Abaj, in Olmec style.",
+      "license": "CC BY-SA 3.0",
+      "place": "Takalik Abaj",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Monument67TakalikAbaj.jpg/500px-Monument67TakalikAbaj.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Monument67TakalikAbaj.jpg"
+    }
+  ],
+  "site": "Takalik Abaj"
+}

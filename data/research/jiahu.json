@@ -1,0 +1,276 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "jiahu-2203ca89",
+      "kind": "observation",
+      "note": "Garbage pits and storage cellars have also been excavated.",
+      "old": -1,
+      "part": "houses",
+      "place": "Jiahu",
+      "quote": "Garbage pits and storage cellars have also been excavated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · 2026",
+        "title": "Jiahu",
+        "url": "https://en.wikipedia.org/wiki/Jiahu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jiahu-2246a78b",
+      "kind": "observation",
+      "note": "The settlement was surrounded by a moat and covered 55,000 square metres (5.5 ha).",
+      "old": -1,
+      "part": "general",
+      "place": "Jiahu",
+      "quote": "The settlement was surrounded by a moat and covered a relatively large area of 55,000 square metres (5.5 ha).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · 2026",
+        "title": "Jiahu",
+        "url": "https://en.wikipedia.org/wiki/Jiahu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "jiahu-22913b0a",
+      "kind": "observation",
+      "note": "In some graves the head was cut off, with cut marks made on fresh bone, and pointed to the northwest.",
+      "old": -1,
+      "part": "burials",
+      "place": "Jiahu",
+      "quote": "In some graves the heads were severed from the body and pointed toward the northwest. Cut marks made when the bones were fresh indicates the heads were cut off shortly after the person died.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · 2026",
+        "title": "Jiahu",
+        "url": "https://en.wikipedia.org/wiki/Jiahu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "jiahu-2681d6b1",
+      "kind": "observation",
+      "note": "Over 400 burials have been excavated, and many hundreds more are thought to remain.",
+      "old": -1,
+      "part": "burials",
+      "place": "Jiahu",
+      "quote": "Over 400 burials have been unearthed at Jiahu, and many hundreds more are believed to await excavation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · 2026",
+        "title": "Jiahu",
+        "url": "https://en.wikipedia.org/wiki/Jiahu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic"
+      ],
+      "id": "jiahu-58bbf457",
+      "kind": "observation",
+      "note": "Most burials are earthen pits; infants were buried in earthenware jars.",
+      "old": -1,
+      "part": "burials",
+      "place": "Jiahu",
+      "quote": "Most of the burials were earthen pits; infants were buried in earthenware jars.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · 2026",
+        "title": "Jiahu",
+        "url": "https://en.wikipedia.org/wiki/Jiahu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "pigment"
+      ],
+      "id": "jiahu-5a27aba8",
+      "kind": "observation",
+      "note": "Residues absorbed into pottery jars show a mixed fermented drink of rice, honey and fruit in the seventh millennium BC.",
+      "old": -1,
+      "part": "pottery residues",
+      "place": "Jiahu",
+      "quote": "Chemical analyses of ancient organics absorbed into pottery jars from the early Neolithic village of Jiahu in Henan province in China have revealed that a mixed fermented beverage of rice, honey, and fruit (hawthorn fruit and/or grape) was being produced",
+      "source": {
+        "class": "curated",
+        "credit": "McGovern, Zhang, Tang et al. · 2004",
+        "title": "Fermented beverages of pre- and proto-historic China",
+        "url": "https://doi.org/10.1073/pnas.0407921102"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "jiahu-620f9d3f",
+      "kind": "observation",
+      "note": "45 houses have been excavated, most measuring four to ten meters; most were partly dug into the earth with a single room, some later enlarged to several rooms.",
+      "old": -1,
+      "part": "houses",
+      "place": "Jiahu",
+      "quote": "To date, 45 residences have been excavated at Jiahu, with most measuring between four and ten meters. Most of these were partially dug into the earth and featured a single room, though some were later expanded to have multiple rooms.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · 2026",
+        "title": "Jiahu",
+        "url": "https://en.wikipedia.org/wiki/Jiahu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jiahu-636bef84",
+      "kind": "observation",
+      "note": "33 flutes have been found, about 20 intact, all 18 to 25 cm long.",
+      "old": -1,
+      "part": "bone flutes",
+      "place": "Jiahu",
+      "quote": "In total, 33 flutes have been found at Jiahu—around 20 are intact, with the rest being broken, fragmentary, and unfinished. All are between 18 and 25 cm (7 and 10 in) in length.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · 2026",
+        "title": "Jiahu",
+        "url": "https://en.wikipedia.org/wiki/Jiahu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jiahu-7ddb9681",
+      "kind": "observation",
+      "note": "A broken flute was mended by drilling fourteen tiny holes along the break and tying the pieces with hemp string.",
+      "old": -1,
+      "part": "bone flutes",
+      "place": "Jiahu",
+      "quote": "One of the broken flutes was repaired by drilling fourteen tiny holes along the breakage lines and then tying the sections together with hemp string.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · 2026",
+        "title": "Jiahu",
+        "url": "https://en.wikipedia.org/wiki/Jiahu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jiahu-866ae4ae",
+      "kind": "interpretation",
+      "note": "Li, Harbottle, Zhang and Wang judge the incised shell signs to be symbols tied to ritual rather than writing, though they foreshadow later sign use.",
+      "old": -1,
+      "part": "incised signs",
+      "place": "Jiahu",
+      "quote": "The authors decide rather that the signs in this very early period performed as symbols connected with ritual practice, but they presage a long period of sign use which led eventually to a writing system.",
+      "source": {
+        "class": "curated",
+        "credit": "Li, Harbottle, Zhang, Wang · 2003",
+        "title": "The earliest writing? Sign use in the seventh millennium BC at Jiahu, Henan Province, China",
+        "url": "https://doi.org/10.1017/S0003598X00061329"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jiahu-997a4fb3",
+      "kind": "observation",
+      "note": "Eleven incised signs were found, nine on tortoise shells and two on bone.",
+      "old": -1,
+      "part": "incised signs",
+      "place": "Jiahu",
+      "quote": "Eleven pictographic symbols were discovered at the site, with nine carved into tortoise shells, and two carved into bone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · 2026",
+        "title": "Jiahu",
+        "url": "https://en.wikipedia.org/wiki/Jiahu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "jiahu-b602b399",
+      "kind": "phase",
+      "note": "The site was occupied from 7000 BC to 5700 BC, dated by radiocarbon from the excavated layers.",
+      "old": 9000,
+      "part": "chronology",
+      "place": "Jiahu",
+      "quote": "Jiahu was occupied from 7000 BC to 5700 BC, considerably antedating the well known Peiligang culture.",
+      "source": {
+        "class": "curated",
+        "credit": "Zhang, Harbottle, Wang, Kong · 1999",
+        "title": "Oldest playable musical instruments found at Jiahu early Neolithic site in China",
+        "url": "https://doi.org/10.1038/43865"
+      },
+      "young": 7700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jiahu-bf85990f",
+      "kind": "observation",
+      "note": "The flutes are made from ulnae of the red-crowned crane and have 5, 6, 7 or 8 holes; six complete flutes came from radiocarbon-dated layers.",
+      "old": -1,
+      "part": "bone flutes",
+      "place": "Jiahu",
+      "quote": "The flutes are made from the ulnae of the red-crowned crane (Grus japonensis Millen) and have 5, 6, 7 and 8 holes.",
+      "source": {
+        "class": "curated",
+        "credit": "Zhang, Harbottle, Wang, Kong · 1999",
+        "title": "Oldest playable musical instruments found at Jiahu early Neolithic site in China",
+        "url": "https://doi.org/10.1038/43865"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "jiahu-c503482f",
+      "kind": "observation",
+      "note": "Silk fibroin peptides were detected in soil from 8,500-year-old tombs.",
+      "old": -1,
+      "part": "burials",
+      "place": "Jiahu",
+      "quote": "The direct biomolecular evidence reported here showed the existence of prehistoric silk fibroin, which was found in 8,500-year-old tombs.",
+      "source": {
+        "class": "curated",
+        "credit": "Gong, Li, Gong et al. · 2016",
+        "title": "Biomolecular Evidence of Silk from 8,500 Years Ago",
+        "url": "https://doi.org/10.1371/journal.pone.0168042"
+      },
+      "young": -1
+    }
+  ],
+  "images": [],
+  "site": "Jiahu"
+}

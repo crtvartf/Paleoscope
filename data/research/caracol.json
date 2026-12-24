@@ -1,0 +1,294 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caracol-06b0c5b1",
+      "kind": "observation",
+      "note": "An estimated 75 km of roads (causeways) run through the city.",
+      "old": -1,
+      "part": "causeways",
+      "place": "Caracol",
+      "quote": "An estimated 75 km of roads not only served intrasite communication and transport; they also affected the political and economic integration of this huge center.",
+      "source": {
+        "class": "curated",
+        "credit": "Arlen F. Chase, Diane Z. Chase · 2001",
+        "title": "Ancient Maya causeways and site organization at Caracol, Belize",
+        "url": "https://doi.org/10.1017/s0956536101121097"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caracol-0d7d0c96",
+      "kind": "phase",
+      "note": "Adrian Chase is reported as saying the city burned and emptied quickly in AD 895.",
+      "old": 1105,
+      "part": "abandonment",
+      "place": "Caracol",
+      "quote": "But in Caracol, it came abruptly: In 895 the city burned and quickly emptied, its secrets buried under centuries of overgrowth.",
+      "source": {
+        "class": "independent",
+        "credit": "Smithsonian Magazine",
+        "title": "Archaeologists at This Ancient Maya Metropolis in the Forest of Belize Are Debunking Long-Held Myths About the Mesoamerican Civilization",
+        "url": "https://www.smithsonianmag.com/history/archaeologists-ancient-maya-metropolist-forest-belize-debunking-long-held-myth-about-mesoamerican-civilization-180989648/"
+      },
+      "young": 1105
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "remains"
+      ],
+      "id": "caracol-0e8fa94c",
+      "kind": "observation",
+      "note": "The site has 53 carved stone monuments (25 stelae and 28 altars), more than 250 burials and 200 caches.",
+      "old": -1,
+      "part": "monuments",
+      "place": "Caracol",
+      "quote": "Caracol boasts 53 carved stone monuments (25 stelae and 28 altars), and more than 250 burials and 200 caches.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Caracol - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Caracol"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "caracol-0ef64ae6",
+      "kind": "observation",
+      "note": "Seen from the west, the sun rises directly over certain architectural elements of one plaza at the equinoxes and solstices.",
+      "old": -1,
+      "part": "plaza alignment",
+      "place": "Caracol",
+      "quote": "For someone standing to the west of these buildings, the sun appears to rise directly over certain architectural elements during equinoxes and solstices.",
+      "source": {
+        "class": "independent",
+        "credit": "Smithsonian Magazine",
+        "title": "Archaeologists at This Ancient Maya Metropolis in the Forest of Belize Are Debunking Long-Held Myths About the Mesoamerican Civilization",
+        "url": "https://www.smithsonianmag.com/history/archaeologists-ancient-maya-metropolist-forest-belize-debunking-long-held-myth-about-mesoamerican-civilization-180989648/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "caracol-12559c73",
+      "kind": "observation",
+      "note": "Caana, the central complex, rises 43.5 m above ground level.",
+      "old": -1,
+      "part": "Caana",
+      "place": "Caracol",
+      "quote": "Caana, the central architectural complex at Caracol, Belize, rising 43.5 m above ground level.",
+      "source": {
+        "class": "independent",
+        "credit": "University of Houston · 2025",
+        "title": "After 40 Years, UH Archaeologists Arlen and Diane Chase Uncover a Ruler’s Tomb in Caracol",
+        "url": "https://stories.uh.edu/2025-caracol-chase/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "jewel",
+        "ceramic"
+      ],
+      "id": "caracol-151adcb1",
+      "kind": "interpretation",
+      "note": "The excavators identify the man in the tomb as Te’ K’ab Chaak, who took the throne in AD 331, buried with eleven pottery vessels, carved bone tubes, jadeite jewellery and a mosaic jadeite mask.",
+      "old": -1,
+      "part": "founder tomb",
+      "place": "Caracol",
+      "quote": "Te K’ab Chaak, who acceded to the throne in 331 AD, was interred at the base of a royal family shrine along with eleven pottery vessels, carved bone tubes, jadeite jewelry, a mosaic jadeite mask, Pacific spondylus shells and other perishable materials.",
+      "source": {
+        "class": "independent",
+        "credit": "University of Houston · 2025",
+        "title": "After 40 Years, UH Archaeologists Arlen and Diane Chase Uncover a Ruler’s Tomb in Caracol",
+        "url": "https://stories.uh.edu/2025-caracol-chase/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "jewel"
+      ],
+      "id": "caracol-281633ad",
+      "kind": "observation",
+      "note": "The same tomb held 97 jade and 26 shell pieces of a mosaic mask.",
+      "old": -1,
+      "part": "founder tomb",
+      "place": "Caracol",
+      "quote": "Looking closely, Arlen also found 97 shards of jade and 26 shards of shell that he recognized as pieces of a mosaic death mask.",
+      "source": {
+        "class": "independent",
+        "credit": "Smithsonian Magazine",
+        "title": "Archaeologists at This Ancient Maya Metropolis in the Forest of Belize Are Debunking Long-Held Myths About the Mesoamerican Civilization",
+        "url": "https://www.smithsonianmag.com/history/archaeologists-ancient-maya-metropolist-forest-belize-debunking-long-held-myth-about-mesoamerican-civilization-180989648/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "jewel"
+      ],
+      "id": "caracol-4329c8cf",
+      "kind": "observation",
+      "note": "Below the floor of an earlier burial chamber, a deeper chamber held the skeletal remains of an old man with three pairs of large jadeite ear flares.",
+      "old": -1,
+      "part": "founder tomb",
+      "place": "Caracol",
+      "quote": "Below the floor of the burial chamber, they found a deeper and even older chamber holding the skeletal remains of a toothless old man and his luxuries: three pairs of large jadeite ear flares;",
+      "source": {
+        "class": "independent",
+        "credit": "Smithsonian Magazine",
+        "title": "Archaeologists at This Ancient Maya Metropolis in the Forest of Belize Are Debunking Long-Held Myths About the Mesoamerican Civilization",
+        "url": "https://www.smithsonianmag.com/history/archaeologists-ancient-maya-metropolist-forest-belize-debunking-long-held-myth-about-mesoamerican-civilization-180989648/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "caracol-5422da11",
+      "kind": "observation",
+      "note": "LiDAR mapping of 200 square kilometres counts at least 1590 reservoirs, more than 25 times the ground-survey count.",
+      "old": -1,
+      "part": "water management",
+      "place": "Caracol",
+      "quote": "Analysis of theLiDARdata reveals a conservative count of 1590 reservoirs at Caracol; this is more than 25 times the number of reservoirs identified by traditional ground survey methods.",
+      "source": {
+        "class": "curated",
+        "credit": "Adrian S. Z. Chase · 2016",
+        "title": "Beyond elite control: residential reservoirs at Caracol, Belize",
+        "url": "https://doi.org/10.1002/wat2.1171"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "caracol-606472ab",
+      "kind": "observation",
+      "note": "Rooms in Caana have C-shaped and L-shaped stone benches; walls carried white stucco and red paint, and the stairway is broad limestone.",
+      "old": -1,
+      "part": "Caana",
+      "place": "Caracol",
+      "quote": "Rooms with C-shaped stone benches were most likely formal meeting spaces, while L-shaped benches were most likely used for sleeping. The walls were bedecked in white stucco and red paint. I found Caana’s broad limestone stairway steep to the edge of treacherous",
+      "source": {
+        "class": "independent",
+        "credit": "Smithsonian Magazine",
+        "title": "Archaeologists at This Ancient Maya Metropolis in the Forest of Belize Are Debunking Long-Held Myths About the Mesoamerican Civilization",
+        "url": "https://www.smithsonianmag.com/history/archaeologists-ancient-maya-metropolist-forest-belize-debunking-long-held-myth-about-mesoamerican-civilization-180989648/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caracol-76a4c8ab",
+      "kind": "phase",
+      "note": "The epicentre was occupied from no earlier than 650 BC to no later than AD 950; the wider area from about 1200 BC.",
+      "old": 2650,
+      "part": "chronology",
+      "place": "Caracol",
+      "quote": "The Caracol area was occupied as early as 1200 BC, yet occupation in the epicentral area was no earlier than 650 BC and lasted no later than AD 950.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Caracol - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Caracol"
+      },
+      "young": 1050
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "caracol-956c2e26",
+      "kind": "observation",
+      "note": "The tomb walls carry red cinnabar and a large cross-shaped niche is carved into the back wall.",
+      "old": -1,
+      "part": "founder tomb",
+      "place": "Caracol",
+      "quote": "It was Arlen who first peered into the tomb and saw the red cinnabar on the walls, the large cross-shape niche carved into the back wall, and the elaborate vessels and jewelry that were buried with the ruler.",
+      "source": {
+        "class": "independent",
+        "credit": "University of Houston · 2025",
+        "title": "After 40 Years, UH Archaeologists Arlen and Diane Chase Uncover a Ruler’s Tomb in Caracol",
+        "url": "https://stories.uh.edu/2025-caracol-chase/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "caracol-f1609b61",
+      "kind": "observation",
+      "note": "Caana has a main building at the rear of its top terrace and two smaller ones facing each other at its flanks around a raised central plaza.",
+      "old": -1,
+      "part": "Caana",
+      "place": "Caracol",
+      "quote": "The complex was built in the triadic style, with a main temple at the rear of the top terrace and two smaller temples facing each other at its flanks, all surrounding a central, elevated plaza.",
+      "source": {
+        "class": "independent",
+        "credit": "Smithsonian Magazine",
+        "title": "Archaeologists at This Ancient Maya Metropolis in the Forest of Belize Are Debunking Long-Held Myths About the Mesoamerican Civilization",
+        "url": "https://www.smithsonianmag.com/history/archaeologists-ancient-maya-metropolist-forest-belize-debunking-long-held-myth-about-mesoamerican-civilization-180989648/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caracol-f572679b",
+      "kind": "observation",
+      "note": "Excavation covered a six-hectare zone of terraced hillslope and gave the first radiocarbon dates for Caracol.",
+      "old": -1,
+      "part": "agricultural terraces",
+      "place": "Caracol",
+      "quote": "Research concentrated upon a six-hectare zone of terraced hillslope and included detailed mapping and excavations.",
+      "source": {
+        "class": "curated",
+        "credit": "Paul F. Healy, John D. H. Lambert, John Thor Arnason, Richard J. Hebda · 1983",
+        "title": "Caracol, Belize: Evidence of Ancient Maya Agricultural Terraces",
+        "url": "https://doi.org/10.1179/009346983791504200"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Devon Jones",
+      "credit": "Devon Jones · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Caracol · Caana,largest structure at Caracol, Belize, believed to have served many functions ranging from palacial residence to ceremonial. (December 2005)",
+      "license": "CC BY-SA 3.0",
+      "place": "Caracol",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Caracol-Temple.jpg/500px-Caracol-Temple.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Caracol-Temple.jpg"
+    }
+  ],
+  "site": "Caracol"
+}

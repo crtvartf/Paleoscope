@@ -1,0 +1,321 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ellora-caves-1e9c692a",
+      "kind": "phase",
+      "note": "Malandra and others date a Buddhist phase to about 600-730 CE and a Hindu and Jain phase to about 730-950 CE.",
+      "old": 1400,
+      "part": "dating",
+      "place": "Ellora Caves",
+      "quote": "Geri Hockfield Malandra and other scholars have stated that the Ellora caves had three important building periods: a Buddhist phase (~600 to 730 CE) and a later Hindu and Jain phase (~730 to 950 CE).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ellora Caves",
+        "url": "https://en.wikipedia.org/wiki/Ellora_Caves"
+      },
+      "young": 1050
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "ellora-caves-3506a2c0",
+      "kind": "observation",
+      "note": "The Cave 10 hall is apsidal and divided into nave and aisles by 28 octagonal columns.",
+      "old": -1,
+      "part": "Cave 10",
+      "place": "Ellora Caves",
+      "quote": "The main hall of the Visvakarma cave is apsidal in plan and is divided into a central nave and side aisles by 28 octagonal columns with plain bracket capitals.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ellora Caves",
+        "url": "https://en.wikipedia.org/wiki/Ellora_Caves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "ellora-caves-5ab43082",
+      "kind": "observation",
+      "note": "The Kailasa courtyard measures 82 m by 46 m at the base and is 30 m high.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Kailasa (Cave 16)",
+      "quote": "The dimensions of the courtyard are 82 meters by 46 meters at the base, and 30 meters high (280 × 160 × 106 feet).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ellora Caves",
+        "url": "https://en.wikipedia.org/wiki/Ellora_Caves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "ellora-caves-661d89e2",
+      "kind": "observation",
+      "note": "The vaulted roof of the Cave 10 hall has ribs carved in the rock in imitation of timber.",
+      "old": -1,
+      "part": "Cave 10",
+      "place": "Ellora Caves",
+      "quote": "The hall has a vaulted roof in which ribs (known as triforium) have been carved in the rock imitating the wooden ones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ellora Caves",
+        "url": "https://en.wikipedia.org/wiki/Ellora_Caves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "ellora-caves-91c576a1",
+      "kind": "observation",
+      "note": "About 85,000 m3 of stone, some 200,000 t, was removed to free the Kailasa block.",
+      "old": -1,
+      "part": "construction",
+      "place": "Kailasa (Cave 16)",
+      "quote": "It is estimated that the artists removed 3,000,000 cu ft (85,000 m3) of stone, weighing approximately 200,000 t (220,000 tons), to excavate the temple.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ellora Caves",
+        "url": "https://en.wikipedia.org/wiki/Ellora_Caves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop",
+        "megablock"
+      ],
+      "id": "ellora-caves-960a62fa",
+      "kind": "observation",
+      "note": "Guinness gives the Kailasa block as about 50 m long, 33 m wide and 30 m high, with 150,000 to 200,000 tonnes of rock removed.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Kailasa (Cave 16)",
+      "quote": "It is approximately 50 m (164 ft) long, 33 m (108 ft) wide and 30 m (100 ft) high at its tallest point. Construction of the temple, which involved the removal of between 150,000 and 200,000 tonnes of rock, started in the 8th century.",
+      "source": {
+        "class": "independent",
+        "credit": "Guinness World Records",
+        "title": "Largest monolithic building",
+        "url": "https://www.guinnessworldrecords.com/world-records/83537-largest-monolithic-building"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ellora-caves-bd114f95",
+      "kind": "phase",
+      "note": "The only firm dating inscription is that of Dantidurga, about 753-757 CE, in Cave 15; Kailasa is attributed to his successor Krishna I, about 757-783 CE.",
+      "old": 1247,
+      "part": "dating",
+      "place": "Kailasa (Cave 16)",
+      "quote": "The only definite inscriptional evidence is that of Rashtrakuta Dantidurga (c. 753-57 A.D.) on the back wall of the front mandapa of Cave 15. The Great Kailasa (Cave 16) is attributed to Krishna I (c. 757-83 A.D.), the successor and uncle of Dantidurga.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ellora Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageElloraCaves"
+      },
+      "young": 1217
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "ellora-caves-cfde7720",
+      "kind": "observation",
+      "note": "The caves run along a semicircular scarp nearly 2 km long from north to south.",
+      "old": -1,
+      "part": "layout",
+      "place": "Ellora Caves",
+      "quote": "The caves are excavated in the scarp of a large plateau, running in a north-south direction for nearly 2 km",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ellora Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageElloraCaves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ellora-caves-d19fb3e2",
+      "kind": "interpretation",
+      "note": "The order of construction is disputed: whether the Buddhist or the Hindu caves were cut first.",
+      "old": -1,
+      "part": "dating",
+      "place": "Ellora Caves",
+      "quote": "The disputes generally concern: one, whether the Buddhist or Hindu caves were carved first and, two, the relative dating of caves within a particular tradition.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ellora Caves",
+        "url": "https://en.wikipedia.org/wiki/Ellora_Caves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "ellora-caves-ec763634",
+      "kind": "observation",
+      "note": "There are over 100 caves in the basalt cliffs, 34 of them open: 12 Buddhist, 17 Hindu and 5 Jain.",
+      "old": -1,
+      "part": "layout",
+      "place": "Ellora Caves",
+      "quote": "There are over 100 caves at the site, all excavated from the basalt cliffs in the Charanandri Hills, 34 of which are open to the public.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ellora Caves",
+        "url": "https://en.wikipedia.org/wiki/Ellora_Caves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ellora-caves-f0e1fdc2",
+      "kind": "phase",
+      "note": "Votive inscriptions dated 1235 CE show work on the Jain caves continuing into the 13th century.",
+      "old": 765,
+      "part": "Jain caves",
+      "place": "Ellora Caves",
+      "quote": "This is evidenced by votive inscriptions dated to 1235 CE, where the donor states to have \"converted Charanadri into a holy tirtha\" for Jains by gifting the excavation of lordly Jinas.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ellora Caves",
+        "url": "https://en.wikipedia.org/wiki/Ellora_Caves"
+      },
+      "young": 765
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "layers"
+      ],
+      "id": "ellora-caves-f225090c",
+      "kind": "observation",
+      "note": "The caves are cut into the basalt flows of the Deccan Trap.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Ellora Caves",
+      "quote": "The caves are hewn out of the volcanic basaltic formation of Maharasthra, known as ‘Deccan Trap’",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ellora Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageElloraCaves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "ellora-caves-fb5edb76",
+      "kind": "observation",
+      "note": "The carvers chose the fine-grained basalt flows and followed the horizontal and vertical joints of the rock.",
+      "old": -1,
+      "part": "construction technique",
+      "place": "Ellora Caves",
+      "quote": "In addition to this, the ancient builders also traced the horizontal and vertical joints in the rock formation to minimise the labour and time during excavation and rock splitting.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ellora Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageElloraCaves"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "ellora-caves-fca8c08d",
+      "kind": "observation",
+      "note": "Kailasa (Cave 16) is the largest single monolithic excavation at Ellora.",
+      "old": -1,
+      "part": "general",
+      "place": "Kailasa (Cave 16)",
+      "quote": "Ellora is also world famous for the largest single monolithic excavation in the world, the great Kailasa (Cave 16).",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Survey of India",
+        "title": "Ellora Caves",
+        "url": "https://asi.nic.in/pages/WorldHeritageElloraCaves"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "J. Johnston",
+      "credit": "J. Johnston · Public domain",
+      "kind": "Images",
+      "label": "Ellora Caves · The Sutar-ki-Jhonpri [Visvakarma] Cave, Ellora; a photo by Lala Deen Dayal, 1880's* (BL) Vishvakarma, also known as \"Sutar ki Jhompri,\" by Deen Dayal (Cave 10), c.1890 Source:…",
+      "license": "Public domain",
+      "place": "Ellora Caves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/%2AThe_Sutar-ki-Jhonpri_-Visvakarma-_Cave%2C_Ellora%3B_a_photo_by_Lala_Deen_Dayal%2C_1880%27s%2A_%28BL%29.1880.jpg/500px-%2AThe_Sutar-ki-Jhonpri_-Visvakarma-_Cave%2C_Ellora%3B_a_photo_by_Lala_Deen_Dayal%2C_1880%27s%2A_%28BL%29.1880.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:*The_Sutar-ki-Jhonpri_-Visvakarma-_Cave,_Ellora;_a_photo_by_Lala_Deen_Dayal,_1880%27s*_(BL).1880.jpg"
+    },
+    {
+      "author": "Ms Sarah Welch",
+      "credit": "Ms Sarah Welch · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ellora Caves · Ellora caves, Hindu Hinduism",
+      "license": "CC BY-SA 4.0",
+      "place": "Ellora Caves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/1_Dancing_Shiva%2C_Cave_21_at_Ellora.jpg/500px-1_Dancing_Shiva%2C_Cave_21_at_Ellora.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:1_Dancing_Shiva,_Cave_21_at_Ellora.jpg"
+    },
+    {
+      "author": "Ms Sarah Welch",
+      "credit": "Ms Sarah Welch · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ellora Caves · Ellora caves, Jain Jaina Jainism Digambara temples",
+      "license": "CC BY-SA 4.0",
+      "place": "Ellora Caves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/4_Painting_Jain_Ellora_Caves.jpg/500px-4_Painting_Jain_Ellora_Caves.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:4_Painting_Jain_Ellora_Caves.jpg"
+    },
+    {
+      "author": "Ms Sarah Welch",
+      "credit": "Ms Sarah Welch · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ellora Caves · Cave 16 of Ellora, Kailasha Kailasa Kailashanath Hindu temple",
+      "license": "CC BY-SA 4.0",
+      "place": "Ellora Caves",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Brahma_at_Kailasha_temple_of_Ellora.jpg/500px-Brahma_at_Kailasha_temple_of_Ellora.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Brahma_at_Kailasha_temple_of_Ellora.jpg"
+    }
+  ],
+  "site": "Ellora Caves"
+}

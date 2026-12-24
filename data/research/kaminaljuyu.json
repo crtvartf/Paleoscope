@@ -1,0 +1,314 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "kaminaljuyu-08b0d173",
+      "kind": "observation",
+      "note": "Mudbrick staircases and ramps form the Acropolis, built in successive phases over at least eight centuries, with a spring at its base.",
+      "old": -1,
+      "part": "Acropolis",
+      "place": "Kaminaljuyu",
+      "quote": "Mudbrick staircases and ramps were part of the architecture of a sprawling ceremonial complex known today as the Acropolis. Built in successive phases over at least eight centuries, the complex still has a trickling spring at its base",
+      "source": {
+        "class": "independent",
+        "credit": "Roger Atwood · Archaeology Magazine · 2016",
+        "title": "Maya Metropolis",
+        "url": "https://archaeology.org/issues/online/collection/maya-metropolis-kaminaljuyu-guatemala-kaminaljuyu/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "kaminaljuyu-122d2037",
+      "kind": "phase",
+      "note": "Bayesian analysis of radiocarbon dates with ceramic cross-dating shifts the Middle and Late Preclassic sequence about 300 years later, putting the Miraflores apogee at about 100 BC to AD 100.",
+      "old": 2100,
+      "part": "chronology",
+      "place": "Kaminaljuyu",
+      "quote": "indicate that the Middle and Late Preclassic portions of the Kaminaljuyú sequence need to be shifted forward in time by roughly 300 years",
+      "source": {
+        "class": "curated",
+        "credit": "Takeshi Inomata, Raúl Ortiz, Bárbara Arroyo, Eugenia J. Robinson · 2014",
+        "title": "Chronological Revision of Preclassic Kaminaljuyú, Guatemala: Implications for Social Processes in the Southern Maya Area",
+        "url": "https://doi.org/10.7183/1045-6635.25.4.377"
+      },
+      "young": 1900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "kaminaljuyu-222e2f18",
+      "kind": "observation",
+      "note": "Later buildings use the talud-tablero form of sloping walls with projecting ledges.",
+      "old": -1,
+      "part": "architecture",
+      "place": "Kaminaljuyu",
+      "quote": "A new style of architecture appeared, the talud-tablero style, typical of Mexican pyramids, with sloping walls and protruding ledges.",
+      "source": {
+        "class": "independent",
+        "credit": "Roger Atwood · Archaeology Magazine · 2016",
+        "title": "Maya Metropolis",
+        "url": "https://archaeology.org/issues/online/collection/maya-metropolis-kaminaljuyu-guatemala-kaminaljuyu/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "kaminaljuyu-2bd2e750",
+      "kind": "observation",
+      "note": "Canals range from narrow culverts to channels 30 feet wide, and clay pipe segments ran under the streets.",
+      "old": -1,
+      "part": "water management",
+      "place": "Kaminaljuyu",
+      "quote": "The canals ranged from narrow culverts to navigable channels 30 feet wide. Residents also installed plumbing and laid clay pipes, which Arroyo has found segments of, to carry water under the streets of the ancient city.",
+      "source": {
+        "class": "independent",
+        "credit": "Roger Atwood · Archaeology Magazine · 2016",
+        "title": "Maya Metropolis",
+        "url": "https://archaeology.org/issues/online/collection/maya-metropolis-kaminaljuyu-guatemala-kaminaljuyu/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "kaminaljuyu-39d9af1e",
+      "kind": "observation",
+      "note": "A three-mile earthen aqueduct ran into the city from a spring; a later Spanish aqueduct sits on top of it.",
+      "old": -1,
+      "part": "water management",
+      "place": "Kaminaljuyu",
+      "quote": "A three-mile earthen aqueduct brought fresh water into Kaminaljuyú from a spring. These waterworks were built to last. After the Spaniards arrived in the 1500s, they constructed their own aqueduct on top of the original Maya one.",
+      "source": {
+        "class": "independent",
+        "credit": "Roger Atwood · Archaeology Magazine · 2016",
+        "title": "Maya Metropolis",
+        "url": "https://archaeology.org/issues/online/collection/maya-metropolis-kaminaljuyu-guatemala-kaminaljuyu/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "kaminaljuyu-4edd4354",
+      "kind": "observation",
+      "note": "Mound E-III-3, the largest known mound, contains seven structures built one over and around another.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Kaminaljuyu",
+      "quote": "their report on Mound E-III-3, a \"Miraflores\" mound and the largest known thus far from the site, and which contained seven structures built onion-skin fashion over and around each other through time.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kaminaljuyu",
+        "url": "https://en.wikipedia.org/wiki/Kaminaljuyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "kaminaljuyu-52b9a1f2",
+      "kind": "observation",
+      "note": "Monument 65, a very large carved stone, shows three seated figures on thrones, each framed by two bound kneeling captives.",
+      "old": -1,
+      "part": "monuments",
+      "place": "Kaminaljuyu",
+      "quote": "The similarly gigantic Monument 65 is carved, on the front, with three seated, throned rulers, each one framed by two bound, kneeling, nude captives",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kaminaljuyu",
+        "url": "https://en.wikipedia.org/wiki/Kaminaljuyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "kaminaljuyu-5f516467",
+      "kind": "observation",
+      "note": "Carved stone monuments were broken and discarded, and carvings of water animals were smashed.",
+      "old": -1,
+      "part": "monuments",
+      "place": "Kaminaljuyu",
+      "quote": "They broke them and threw the pieces away like trash. Stone carvings of animals associated with water—mostly frogs and turtles—were smashed.",
+      "source": {
+        "class": "independent",
+        "credit": "Roger Atwood · Archaeology Magazine · 2016",
+        "title": "Maya Metropolis",
+        "url": "https://archaeology.org/issues/online/collection/maya-metropolis-kaminaljuyu-guatemala-kaminaljuyu/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "kaminaljuyu-602f8fd7",
+      "kind": "observation",
+      "note": "The mounds are built of hardened adobe and lie beneath the modern city.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Kaminaljuyu",
+      "quote": "This is due to their location beneath urbanization and because they were constructed of hardened adobe, weaker than the limestone used to build in the Maya Lowlands.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kaminaljuyu",
+        "url": "https://en.wikipedia.org/wiki/Kaminaljuyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "kaminaljuyu-898cb4b2",
+      "kind": "observation",
+      "note": "Mound E-III-3 had a volume of some 75,000 cu. m in its final stage, with about 15,000,000 sherds in its fill.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Kaminaljuyu",
+      "quote": "the mound] in its final stage [having] a volume of some 75,000 cu. m [yielding] the astounding total of approximately 15,000,000 fragments",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kaminaljuyu",
+        "url": "https://en.wikipedia.org/wiki/Kaminaljuyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kaminaljuyu-b9d01619",
+      "kind": "interpretation",
+      "note": "Excavator Bárbara Arroyo, as reported by Archaeology Magazine, reads the silted canals as a failed water supply after the lake retreated.",
+      "old": -1,
+      "part": "water management",
+      "place": "Kaminaljuyu",
+      "quote": "This complex system of hydraulic engineering was ultimately Kaminaljuyú’s undoing. The canals silted over and the water supply failed as the lake retreated due to drought, overuse, or both.",
+      "source": {
+        "class": "independent",
+        "credit": "Roger Atwood · Archaeology Magazine · 2016",
+        "title": "Maya Metropolis",
+        "url": "https://archaeology.org/issues/online/collection/maya-metropolis-kaminaljuyu-guatemala-kaminaljuyu/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kaminaljuyu-c94422a0",
+      "kind": "observation",
+      "note": "A 0.5 square km park preserves part of a ruin field of around 5 square km; the rest lies under the modern city.",
+      "old": -1,
+      "part": "present state",
+      "place": "Kaminaljuyu",
+      "quote": "A portion of the Classic Period center is preserved as a 0.5 square km park—a fraction of the original ruins field size of around 5 square km.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kaminaljuyu",
+        "url": "https://en.wikipedia.org/wiki/Kaminaljuyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "kaminaljuyu-cc37e6cd",
+      "kind": "observation",
+      "note": "When first mapped, the site had some 200 platforms and pyramidal mounds.",
+      "old": -1,
+      "part": "general",
+      "place": "Kaminaljuyu",
+      "quote": "Kaminaljuyu, when first mapped scientifically, comprised some 200 platforms and pyramidal mounds.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kaminaljuyu",
+        "url": "https://en.wikipedia.org/wiki/Kaminaljuyu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "kaminaljuyu-e795b81d",
+      "kind": "observation",
+      "note": "Two richly furnished tombs lay inside the structures of Mound E-III-3.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Kaminaljuyu",
+      "quote": "Two extraordinarily rich royal tombs were found within the edifices, probably representing consecutive rulers during the \"Miraflores\" Preclassic apogee of Kaminaljuyu.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kaminaljuyu",
+        "url": "https://en.wikipedia.org/wiki/Kaminaljuyu"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Authenticmaya~commonswiki",
+      "credit": "Authenticmaya~commonswiki · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Kaminaljuyu · Cabeza del Preclasico Tardio, 1995, ahora en museo Nacional de Guatemala",
+      "license": "CC BY-SA 2.5",
+      "place": "Kaminaljuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/df/KaminalJuyu.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:KaminalJuyu.jpg"
+    },
+    {
+      "author": "Alfred Percival Maudslay",
+      "credit": "Alfred Percival Maudslay · Public domain",
+      "kind": "Images",
+      "label": "Kaminaljuyu · Kaminaljuyu Maya site in the 1890s.",
+      "license": "Public domain",
+      "place": "Kaminaljuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Kaminaljuyu1890a.jpg/500px-Kaminaljuyu1890a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kaminaljuyu1890a.jpg"
+    },
+    {
+      "author": "User:Jonathan Kaplan1938",
+      "credit": "User:Jonathan Kaplan1938 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kaminaljuyu · Monument 65, Kaminaljuyu, Guatemala.",
+      "license": "CC BY-SA 3.0",
+      "place": "Kaminaljuyu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Monument_65.jpg/500px-Monument_65.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Monument_65.jpg"
+    }
+  ],
+  "site": "Kaminaljuyu"
+}
