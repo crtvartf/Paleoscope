@@ -1,0 +1,279 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "san-lorenzo-tenochtitlan-02cfac0e",
+      "kind": "interpretation",
+      "note": "Diehl, revising his and Coe's earlier reading of revolt or conquest, holds that the damaged monuments were part of routine recarving and reuse; changing river courses are another proposed factor in the decline.",
+      "old": -1,
+      "part": "sculpture",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "He now believes that the monuments were frequently recarved and reused before the collapse and the \"mutilation\" was simply the middle of that process.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "stonetype"
+      ],
+      "id": "san-lorenzo-tenochtitlan-28908a56",
+      "kind": "observation",
+      "note": "Basalt columns 4 m tall carried the roof of that building, with L-shaped basalt benches.",
+      "old": -1,
+      "part": "Red Palace",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "Massive columns that were 4 metres (13 ft) tall and carved out of basalt supported the structure's roof, and L-shaped basalt benches are thought to have been used as step coverings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "san-lorenzo-tenochtitlan-319260e2",
+      "kind": "phase",
+      "note": "The site was first occupied in 1800 BC and reached its height between 1200 and 1000 BC.",
+      "old": 3800,
+      "part": "chronology",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "It was first occupied in 1800 BC and rose to its height between 1200 and 1000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Carl J. Wendt · 2025",
+        "title": "San Lorenzo: The First Olmec Center",
+        "url": "https://doi.org/10.1093/oxfordhb/9780190900304.013.0015"
+      },
+      "young": 3000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "megablock",
+        "stonetype"
+      ],
+      "id": "san-lorenzo-tenochtitlan-3caca763",
+      "kind": "observation",
+      "note": "The colossal heads weigh up to 28 tons, and all the basalt of the sculptures comes from the Cerro Cintepec volcano in the Tuxtla mountains.",
+      "old": -1,
+      "part": "sculpture",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "The sculptures range in size, with the gigantic Colossal Heads weighing up to 28 tons. All the basalt used in this artwork originated at the Cerro Cintepec volcano in the Tuxtla mountains.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "san-lorenzo-tenochtitlan-456559b2",
+      "kind": "observation",
+      "note": "Up to 124 stone sculptures have been found, and more are thought to remain buried.",
+      "old": -1,
+      "part": "sculpture",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "Up to 124 stone sculptures have been discovered, and it is suspected that many more remain buried.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "san-lorenzo-tenochtitlan-4d3573ea",
+      "kind": "observation",
+      "note": "A building called the Red Palace had earthen walls and floors plastered with hematite-stained sand.",
+      "old": -1,
+      "part": "Red Palace",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "An elite residence named the \"Red Palace\" had earthen walls and floors, which were plastered with sand stained by hematite.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "san-lorenzo-tenochtitlan-5ed1612e",
+      "kind": "observation",
+      "note": "The colossal heads stand up to 340 cm tall.",
+      "old": -1,
+      "part": "sculpture",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "The colossal heads stand up to 340 centimetres (130 in) tall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "san-lorenzo-tenochtitlan-84bd00f0",
+      "kind": "observation",
+      "note": "The main site occupies the slopes and summit of a plateau rising 50 m above the Coatzacoalcos floodplain.",
+      "old": -1,
+      "part": "plateau",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "San Lorenzo proper occupies the slopes and summit of a plateau that rises 50 m above the floodplain of the Coatzacoalcos River.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "san-lorenzo-tenochtitlan-8d5dd806",
+      "kind": "observation",
+      "note": "One terrace on the plateau slope was held by a retaining wall 7 m high.",
+      "old": -1,
+      "part": "terraces",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "One of these terraces was held in place by a 7-metre (23 ft) high retaining wall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "san-lorenzo-tenochtitlan-8e271012",
+      "kind": "observation",
+      "note": "Investigations have recovered ten colossal heads, four large carved blocks called thrones and hundreds of stone monuments.",
+      "old": -1,
+      "part": "sculpture",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "Since the 1940s, archaeological investigations have revealed remarkable findings, including ten colossal heads, four thrones, and hundreds of stone monuments.",
+      "source": {
+        "class": "curated",
+        "credit": "Carl J. Wendt · 2025",
+        "title": "San Lorenzo: The First Olmec Center",
+        "url": "https://doi.org/10.1093/oxfordhb/9780190900304.013.0015"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "san-lorenzo-tenochtitlan-92d1d3de",
+      "kind": "observation",
+      "note": "A drainage system of buried, covered channel stones carried water like a pipe; lines of U-shaped drain stones run to the plateau edges.",
+      "old": -1,
+      "part": "water management",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "San Lorenzo also boasted an elaborate drainage system which used buried, covered, channeled stones as a type of \"pipe\".",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "san-lorenzo-tenochtitlan-978b654f",
+      "kind": "phase",
+      "note": "Five of six radiocarbon dates for the San Lorenzo phase fall between 1200 and 900 BC.",
+      "old": 3200,
+      "part": "chronology",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "Five of six radiocarbon dates for the San Lorenzo phase fall within the 1200-900 B.C. span.",
+      "source": {
+        "class": "curated",
+        "credit": "Michael D. Coe, Richard A. Diehl, Minze Stuiver · 1967",
+        "title": "Olmec Civilization, Veracruz, Mexico: Dating of the San Lorenzo Phase",
+        "url": "https://doi.org/10.1126/science.155.3768.1399"
+      },
+      "young": 2900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "san-lorenzo-tenochtitlan-b4624622",
+      "kind": "observation",
+      "note": "One estimate puts the earthen fill moved onto the plateau at 500,000 to 2,000,000 cubic metres.",
+      "old": -1,
+      "part": "plateau",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "by one estimate 500,000 to 2,000,000 cubic metres (18,000,000 to 71,000,000 cu ft) of earthen fill were needed, moved by the basketload.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "san-lorenzo-tenochtitlan-ec8cf77d",
+      "kind": "observation",
+      "note": "The site lies on some 700 hectares of high ground; its 55-hectare core was reshaped by extensive filling and leveling.",
+      "old": -1,
+      "part": "plateau",
+      "place": "San Lorenzo Tenochtitlán",
+      "quote": "Built on some 700 hectares (1,700 acres) of high ground between then-active tributaries, the core of San Lorenzo covers 55 hectares (140 acres) that were further modified through extensive filling and leveling",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "San Lorenzo Tenochtitlán - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/San_Lorenzo_Tenochtitlán"
+      },
+      "young": -1
+    }
+  ],
+  "images": [],
+  "site": "San Lorenzo Tenochtitlán"
+}

@@ -1,0 +1,300 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "orongo-0fca5f86",
+      "kind": "observation",
+      "note": "The village has 53 stone masonry houses; the first half were investigated and restored in 1974.",
+      "old": -1,
+      "part": "buildings",
+      "place": "Orongo",
+      "quote": "Under the supervision of William Mulloy, with the support of Rapanui archaeologist Sonia Haoa Cardinali, the first half of the ceremonial village's 53 stone masonry houses was investigated and restored in 1974.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Orongo",
+        "url": "https://en.wikipedia.org/wiki/Orongo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "orongo-3be96ba2",
+      "kind": "interpretation",
+      "note": "Wikipedia says the birdman petroglyphs may commemorate winners of the race.",
+      "old": -1,
+      "part": "petroglyphs",
+      "place": "Orongo",
+      "quote": "The site has numerous petroglyphs, mainly of tangata manu (birdmen), which may have been carved to commemorate some of the winners of this race.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Orongo",
+        "url": "https://en.wikipedia.org/wiki/Orongo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "orongo-4a8a8f86",
+      "kind": "phase",
+      "note": "MoeVarua places the first structures at Orongo around AD 1200, before the bird-man ritual.",
+      "old": 800,
+      "part": "dating",
+      "place": "Orongo",
+      "quote": "The first structures at Orongo, however, appear to have been built around 1200 A.D. for other purposes.",
+      "source": {
+        "class": "independent",
+        "credit": "MoeVarua",
+        "title": "Orongo, Easter Island: The Bird-Man Ceremonial Village",
+        "url": "https://moevarua.com/en/lugar/orongo"
+      },
+      "young": 800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "orongo-58b67db6",
+      "kind": "observation",
+      "note": "Roofs are longer slabs laid horizontally over the walls as a vault, covered with smaller slabs.",
+      "old": -1,
+      "part": "buildings",
+      "place": "Orongo",
+      "quote": "The roof is formed by longer slabs, placed horizontally on the walls as a vault. On these they put other smaller slabs.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Orongo, the village of the bird-man",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/orongo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "orongo-868329e0",
+      "kind": "observation",
+      "note": "The walls, up to 2 meters wide, are built of laminar basalt slabs (keho) from the crater edge.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Orongo",
+      "quote": "At the edges of the crater there are laminar basalt slabs, called keho. This was the material used to built the thick stuffed walls that reach 2 meters wide",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Orongo, the village of the bird-man",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/orongo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "orongo-9e3ef63a",
+      "kind": "observation",
+      "note": "On one side a 300-meter cliff drops to the ocean; on the other a steep slope leads to a freshwater marsh inside the caldera.",
+      "old": -1,
+      "part": "setting",
+      "place": "Orongo",
+      "quote": "Below Orongo on one side a 300-meter barren cliff face drops down to the ocean; on the other, a more gentle but still very steep grassy slope leads down to a freshwater marsh inside the high caldera.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Orongo",
+        "url": "https://en.wikipedia.org/wiki/Orongo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "petro"
+      ],
+      "id": "orongo-bbe91e05",
+      "kind": "observation",
+      "note": "UNESCO counts 54 semi-subterranean stone houses with elliptical plans, decorated with petroglyphs of the bird-man and fertility symbols.",
+      "old": -1,
+      "part": "buildings",
+      "place": "Orongo",
+      "quote": "Fifty-four semi-subterranean stone-houses of elliptical floor plans complement this sacred place, profusely decorated with petroglyphs alluding to both the man-bird and fertility.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Rapa Nui National Park",
+        "url": "https://whc.unesco.org/en/list/715/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "orongo-d2f4ebbb",
+      "kind": "phase",
+      "note": "Between the 18th and mid-19th centuries Orongo was the centre of the birdman ritual race for the first sooty tern egg from Motu Nui.",
+      "old": 300,
+      "part": "general",
+      "place": "Orongo",
+      "quote": "Between the 18th and mid-19th centuries Orongo was the centre of a birdman cult whose defining ritual was an annual race to bring the first manutara (sooty tern) egg back undamaged from the nearby islet of Motu Nui to Orongo.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Orongo",
+        "url": "https://en.wikipedia.org/wiki/Orongo"
+      },
+      "young": 140
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting",
+        "pigment"
+      ],
+      "id": "orongo-d69ad4b7",
+      "kind": "observation",
+      "note": "Large wall slabs opposite the entrances were painted with natural red, black and white pigments.",
+      "old": -1,
+      "part": "paintings",
+      "place": "Orongo",
+      "quote": "Generally the large vertical slabs on the wall opposite the entrance to the house were painted, so that they received the lighting from outside. Natural red, black and white pigments were used to represent different designs.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Orongo, the village of the bird-man",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/orongo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype"
+      ],
+      "id": "orongo-db6d992e",
+      "kind": "observation",
+      "note": "A basalt statue two and a half meters tall, Hoa Haka Nana Ia, was found in the house called Taura Renga.",
+      "old": -1,
+      "part": "statues",
+      "place": "Orongo",
+      "quote": "In one of the houses in the central area of the village, called Taura Renga, a basalt statue two and a half meters tall (8 feet) was found — known as Hoa Haka Nana Ia.",
+      "source": {
+        "class": "independent",
+        "credit": "MoeVarua",
+        "title": "Orongo, Easter Island: The Bird-Man Ceremonial Village",
+        "url": "https://moevarua.com/en/lugar/orongo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "orongo-ec3c6a34",
+      "kind": "observation",
+      "note": "The houses have oval floors 6 to 12 meters long and up to about 2 meters wide.",
+      "old": -1,
+      "part": "buildings",
+      "place": "Orongo",
+      "quote": "The houses have an oval floor with a variable length of between 6 to 12 meters and a maximum width of about 2 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Orongo, the village of the bird-man",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/orongo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "orongo-f0dc06fa",
+      "kind": "phase",
+      "note": "The first stone houses appear to date to around AD 1400.",
+      "old": 600,
+      "part": "dating",
+      "place": "Orongo",
+      "quote": "The first stone houses in Orongo seem to have been built around 1400 AD. from the outcrop of rocks that rises in what would now be the center of the village.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Orongo, the village of the bird-man",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/orongo"
+      },
+      "young": 600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "orongo-f55d9ce7",
+      "kind": "observation",
+      "note": "The rocks around the village carry more than 1,700 petroglyphs, the densest rock art on the island.",
+      "old": -1,
+      "part": "petroglyphs",
+      "place": "Orongo",
+      "quote": "The rocks around the village are covered with more than 1,700 petroglyphs, making Orongo the place with the highest concentration of rock art on the island.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Orongo, the village of the bird-man",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/orongo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "orongo-fe108f85",
+      "kind": "observation",
+      "note": "Orongo is a group of low, sod-covered, windowless, round-walled buildings with lower doors on the south-western tip of the Rano Kau caldera.",
+      "old": -1,
+      "part": "buildings",
+      "place": "Orongo",
+      "quote": "It consists of a collection of low, sod-covered, windowless, round-walled buildings with even lower doors positioned on the high south-westerly tip of the large volcanic caldera called Rano Kau.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Orongo",
+        "url": "https://en.wikipedia.org/wiki/Orongo"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "American at German Wikipedia",
+      "credit": "American at German Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Orongo · Restored stone houses at Orongo on Easter Island .",
+      "license": "CC BY-SA 3.0",
+      "place": "Orongo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Orongohaeuser.jpg/500px-Orongohaeuser.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Orongohaeuser.jpg"
+    },
+    {
+      "author": "American at German Wikipedia",
+      "credit": "American at German Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Orongo · Blick von der Kultstätte Orongo (Osterinsel) auf die vorgelagerten Motus (Motu Nui, Motu Iti und Motu Kao Kao)",
+      "license": "CC BY-SA 3.0",
+      "place": "Orongo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Orongomotus.jpg/500px-Orongomotus.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Orongomotus.jpg"
+    }
+  ],
+  "site": "Orongo"
+}

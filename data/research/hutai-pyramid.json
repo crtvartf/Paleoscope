@@ -1,0 +1,253 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "hutai-pyramid-18be1cb6",
+      "kind": "observation",
+      "note": "Tiles, Han-type brick and a column base were found on the top of the mound; the article reads them as traces of a Buddhist shrine.",
+      "old": -1,
+      "part": "mound top",
+      "place": "Hutai Pyramid",
+      "quote": "虎台顶部发现的阳瓦汉砖和柱子顶石。极有可能是南凉国军修建的供佛场所的痕迹。",
+      "source": {
+        "class": "independent",
+        "credit": "博物馆世界 (Sohu) · 2022",
+        "title": "虎台的前世今生",
+        "url": "https://www.sohu.com/a/530028871_121107011"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hutai-pyramid-43b62957",
+      "kind": "interpretation",
+      "note": "The Qing gazetteer records nine tiers and a tradition that a Southern Liang ruler built it, possibly the heir named Hutai, as a review platform.",
+      "old": -1,
+      "part": "general",
+      "place": "Hutai Pyramid",
+      "quote": "据《西宁府新志》记载，“虎台西去县治五里，有台九层，高九丈八尺”，“相传为凉王所筑，秃发傉檀子名虎台，或是其所筑，或曰将台，极盛时曾陈兵十万检阅”。",
+      "source": {
+        "class": "independent",
+        "credit": "驴窝户外网",
+        "title": "虎台遗址",
+        "url": "https://www.lvwo.com/dest/qinghai/xining/24220.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hutai-pyramid-60829a5c",
+      "kind": "interpretation",
+      "note": "Historical records describe the platform as nine tiers 9.8 zhang high with four smaller mounds 7 zhang high around it.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Hutai Pyramid",
+      "quote": "史料记载，最初的虎台为九层结构、高九丈八尺，台顶平台开阔平整，可容纳千军列阵。高台四周曾矗立四座七丈高的小土墩对称拱卫",
+      "source": {
+        "class": "independent",
+        "credit": "城市速递 (ifeng; also on xining.gov.cn) · 2026",
+        "title": "“虎台”的来历有几种说法？",
+        "url": "https://feng.ifeng.com/c/8xlxxC5i9Xn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "hutai-pyramid-7a3a52bd",
+      "kind": "observation",
+      "note": "The Hutai altar in Xining is listed among the Chinese pyramids at 36.6329 N 101.7461 E.",
+      "old": -1,
+      "part": "general",
+      "place": "Hutai Pyramid",
+      "quote": "The Hutai Altar of Southern Liang (凉虎台) 36.6329°N 101.7461°E",
+      "source": {
+        "class": "curated",
+        "credit": "English Wikipedia",
+        "title": "Chinese pyramids",
+        "url": "https://en.wikipedia.org/wiki/Chinese_pyramids"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hutai-pyramid-84a841fa",
+      "kind": "interpretation",
+      "note": "Its purpose is unresolved: a review platform, an altar and a royal tomb are all proposed.",
+      "old": -1,
+      "part": "general",
+      "place": "Hutai Pyramid",
+      "quote": "关于虎台的真实用途，民间传说、方志记载、学界考证始终未有定论，点将台、祭祀坛、帝王陵三种说法交织并存",
+      "source": {
+        "class": "independent",
+        "credit": "城市速递 (ifeng; also on xining.gov.cn) · 2026",
+        "title": "“虎台”的来历有几种说法？",
+        "url": "https://feng.ifeng.com/c/8xlxxC5i9Xn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "hutai-pyramid-adc82a26",
+      "kind": "observation",
+      "note": "The mound is square in plan, a truncated pyramid of rammed earth, 138 m a side at the base, 40 m a side at the top and 32 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Hutai Pyramid",
+      "quote": "虎台为正方体，复斗室夯土建筑，底边各长138米，顶边各长40米，高32米",
+      "source": {
+        "class": "independent",
+        "credit": "博物馆世界 (Sohu) · 2022",
+        "title": "虎台的前世今生",
+        "url": "https://www.sohu.com/a/530028871_121107011"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hutai-pyramid-b204afa0",
+      "kind": "phase",
+      "note": "Tradition dates the rammed-earth platform, nine tiers high, to 402 CE.",
+      "old": 1598,
+      "part": "construction sequence and reuse",
+      "place": "Hutai Pyramid",
+      "quote": "这个高大的土台是南凉王朝第三代君王溽檀于公元402年，高台由黄土夯成，共分九层，高九丈八尺，用他的太子“虎”的名字命名修建的阅兵台",
+      "source": {
+        "class": "independent",
+        "credit": "青海旅游网 via 闽南网 · 2016",
+        "title": "青海西宁虎台遗址旅游景点介绍",
+        "url": "https://m.mnw.cn/tour/guide/1317904.html"
+      },
+      "young": 1598
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "hutai-pyramid-b786a2cb",
+      "kind": "observation",
+      "note": "The truncated rammed-earth platform stands about 30 m high today with a circumference of 360 m.",
+      "old": -1,
+      "part": "mound",
+      "place": "Hutai Pyramid",
+      "quote": "巨大的覆斗形土台气势沉稳、巍峨厚重。历经千年风雨侵蚀，这座高台依旧保持着恢宏体量，现存高约30米、周长360米",
+      "source": {
+        "class": "independent",
+        "credit": "城市速递 (ifeng; also on xining.gov.cn) · 2026",
+        "title": "“虎台”的来历有几种说法？",
+        "url": "https://feng.ifeng.com/c/8xlxxC5i9Xn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hutai-pyramid-ba54bc0b",
+      "kind": "interpretation",
+      "note": "According to records the platform was built for the heir Tufa Hutai to review troops; it originally had nine tiers and only an earthen mound remains.",
+      "old": -1,
+      "part": "general",
+      "place": "Hutai Pyramid",
+      "quote": "根据记载，虎台是南凉景王秃发傉檀的太子秃发虎台为检阅军队而建的。原台共九层，台下可陈兵10万，台上用于军事检阅，现仅存土丘。",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia",
+        "title": "虎台 (西宁市)",
+        "url": "https://zh.wikipedia.org/wiki/%E8%99%8E%E5%8F%B0_(%E8%A5%BF%E5%AE%81%E5%B8%82)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "hutai-pyramid-bade1b14",
+      "kind": "observation",
+      "note": "Rammed-earth layers of the mound contain cattle and sheep bones and broken Han bricks and tiles, which the article reads as offerings.",
+      "old": -1,
+      "part": "mound fill",
+      "place": "Hutai Pyramid",
+      "quote": "考古人员在虎台夯土夹层中，发现牛羊祭祀骸骨、汉代残砖碎瓦等遗存。",
+      "source": {
+        "class": "independent",
+        "credit": "城市速递 (ifeng; also on xining.gov.cn) · 2026",
+        "title": "“虎台”的来历有几种说法？",
+        "url": "https://feng.ifeng.com/c/8xlxxC5i9Xn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hutai-pyramid-c697fd33",
+      "kind": "interpretation",
+      "note": "The reading as a royal burial mound has no ancient record and is unproven because no systematic excavation has been made.",
+      "old": -1,
+      "part": "general",
+      "place": "Hutai Pyramid",
+      "quote": "认为虎台有可能是南凉帝王的陵寝封土。这一说法没有古代史料记载，主要是后人对比同时期鲜卑贵族大墓形制做出的推测，叠加民间“台下藏古墓、埋珍宝”的传说；因遗址尚未开展系统考古发掘，至今无法证实。",
+      "source": {
+        "class": "independent",
+        "credit": "城市速递 (ifeng; also on xining.gov.cn) · 2026",
+        "title": "“虎台”的来历有几种说法？",
+        "url": "https://feng.ifeng.com/c/8xlxxC5i9Xn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hutai-pyramid-e1560be4",
+      "kind": "observation",
+      "note": "In the 1960s troops dug air-raid tunnels under the mound, and its west and south sides were badly damaged by house building and earth digging.",
+      "old": -1,
+      "part": "present state",
+      "place": "Hutai Pyramid",
+      "quote": "在六十年代，部队曾在虎台下挖防空洞，西部、南部被农民建房取土挖洞毁坏严重。",
+      "source": {
+        "class": "curated",
+        "credit": "Qinghai Provincial People's Government · 2013",
+        "title": "西宁古城地名故事——虎台 (大美青海)",
+        "url": "https://www.qinghai.gov.cn/dmqh/system/2013/05/07/010045563.shtml"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "N509FZ",
+      "credit": "N509FZ · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Hutai Pyramid · Halcyon.",
+      "license": "CC BY-SA 4.0",
+      "place": "Hutai Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Nanliang_Hutai_Relics_Park_%2820230927132127%29.jpg/500px-Nanliang_Hutai_Relics_Park_%2820230927132127%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nanliang_Hutai_Relics_Park_(20230927132127).jpg"
+    },
+    {
+      "author": "N509FZ",
+      "credit": "N509FZ · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Hutai Pyramid · Nanliang Kingdom (397 AD - 414 AD).",
+      "license": "CC BY-SA 4.0",
+      "place": "Hutai Pyramid",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Nanliang_Hutai_Relics_Park%2C_Xining_%2820230927094732%29.jpg/500px-Nanliang_Hutai_Relics_Park%2C_Xining_%2820230927094732%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nanliang_Hutai_Relics_Park,_Xining_(20230927094732).jpg"
+    }
+  ],
+  "site": "Hutai Pyramid"
+}

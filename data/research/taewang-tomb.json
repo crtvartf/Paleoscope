@@ -1,0 +1,314 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "taewang-tomb-16aaacf0",
+      "kind": "observation",
+      "note": "The stele stands 200 m northeast of the tomb.",
+      "old": -1,
+      "part": "stele",
+      "place": "Gwanggaeto Stele",
+      "quote": "墓东北200米处立有碣碑，即好太王碑",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia contributors",
+        "title": "好太王陵",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A4%AA%E7%8E%8B%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "taewang-tomb-1bcfa3e7",
+      "kind": "observation",
+      "note": "The tiers rise in eight levels to a platform at 10 to 11 m, topped by a chamber covered with earth; most tiers are now deformed and collapsed.",
+      "old": -1,
+      "part": "mound",
+      "place": "Taewang Tomb",
+      "quote": "阶坛呈金字塔状构筑，共有八层，到10至11米成一平台，上筑外观呈覆斗形的墓室并封土，今阶坛大多变形坍塌",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia contributors",
+        "title": "好太王陵",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A4%AA%E7%8E%8B%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "taewang-tomb-5065b000",
+      "kind": "observation",
+      "note": "The present sides measure 62.5 m (east), 68 m (north), 66 m (west, bulging) and 63 m (south); the original plan was probably a square about 63 m a side.",
+      "old": -1,
+      "part": "mound",
+      "place": "Taewang Tomb",
+      "quote": "现墓葬东长62.5米、北长68米、西边长66米，中部有明显外弧、南长63米。推测好太王陵修筑时应为边长为63米左右的方形",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia contributors",
+        "title": "好太王陵",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A4%AA%E7%8E%8B%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taewang-tomb-602e4269",
+      "kind": "interpretation",
+      "note": "Seoul Shinmun argues that the Tomb of the General may be Gwanggaeto's and this mound his father Gogugyang's.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Taewang Tomb",
+      "quote": "따라서 장군총은 광개토왕릉이고, 태왕릉은 그 아버지 고국양왕릉이라는 주장도 일리가 있다",
+      "source": {
+        "class": "independent",
+        "credit": "Seoul Shinmun · 2020",
+        "title": "1500년 버텨온 ‘동방의 금자탑’… 만년 굳센 고구려 축조기술",
+        "url": "https://www.seoul.co.kr/news/2020/11/30/20201130022016"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taewang-tomb-6337ffe1",
+      "kind": "observation",
+      "note": "Inside the stone chamber is a stone casing shaped like a gabled roof, holding two platforms set north-south.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Taewang Tomb",
+      "quote": "매장주체부는 돌로 쌓은 돌방[石室]과 돌방 내에 맞배지붕 형태의 돌덧널[石槨]이 있고, 돌덧널 내에는 관대(棺臺)가 남북 방향으로 두 개 놓여 있으며",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopedia of Korean Culture, Academy of Korean Studies · 2011",
+        "title": "태왕릉 (太王陵)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0058998"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taewang-tomb-636c2fb3",
+      "kind": "observation",
+      "note": "The stone chamber is nearly square, 3.24 by 2.96 m, with a passage 5.4 m long and 1.96 m wide in the middle of the west wall.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Taewang Tomb",
+      "quote": "돌방은 한 변 길이 3.24m, 2.96m의 장방형에 가까운 방형이고, 서벽 중앙에 길이 5.4m, 폭 1.96m의 연도(羨道)가 있다",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopedia of Korean Culture, Academy of Korean Studies · 2011",
+        "title": "태왕릉 (太王陵)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0058998"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taewang-tomb-66445304",
+      "kind": "observation",
+      "note": "The remaining top is a flat surface about 24 m a side on which the burial structure lies exposed.",
+      "old": -1,
+      "part": "summit",
+      "place": "Taewang Tomb",
+      "quote": "잔존하는 무덤의 정상부는 한 변이 24m 정도의 평평한 면을 유지하고 있으며, 여기에 매장주체부가 노출되어 있다",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopedia of Korean Culture, Academy of Korean Studies · 2011",
+        "title": "태왕릉 (太王陵)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0058998"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taewang-tomb-7cd57b0d",
+      "kind": "phase",
+      "note": "Chinese Wikipedia dates the start of construction to 391 CE and the burial to 414 CE.",
+      "old": 1609,
+      "part": "construction sequence",
+      "place": "Taewang Tomb",
+      "quote": "好太王陵始建于东晋孝武帝太元十六年（公元391年）。好太王去世两年后，即东晋安帝义熙十年（公元414年），棺椁葬入此陵",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia contributors",
+        "title": "好太王陵",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A4%AA%E7%8E%8B%E9%99%B5"
+      },
+      "young": 1586
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "taewang-tomb-884c2d75",
+      "kind": "observation",
+      "note": "The mound stands on a hilltop at the southern foot of Yushan and is built of granite, limestone, mountain rubble and river cobbles, 14 m high today.",
+      "old": -1,
+      "part": "mound",
+      "place": "Taewang Tomb",
+      "quote": "陵墓立于禹山南麓的一座丘冈顶端，由花岗岩、石灰岩、山砾石及河卵石等构筑，今存高14米",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia contributors",
+        "title": "好太王陵",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A4%AA%E7%8E%8B%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "taewang-tomb-addef424",
+      "kind": "observation",
+      "note": "Seventeen fired bricks from the tomb are stamped with the wish that the Taiwang tomb be as secure as a mountain and as firm as a peak.",
+      "old": -1,
+      "part": "finds",
+      "place": "Taewang Tomb",
+      "quote": "墓葬出土17块带铭文的陶砖，上印有“愿太王陵安如山固如岳”字样",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia contributors",
+        "title": "好太王陵",
+        "url": "https://zh.wikipedia.org/wiki/%E5%A5%BD%E5%A4%AA%E7%8E%8B%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taewang-tomb-c1288633",
+      "kind": "observation",
+      "note": "Tomb of the General, slightly later, has only a quarter of this tomb's volume.",
+      "old": -1,
+      "part": "comparison",
+      "place": "Taewang Tomb",
+      "quote": "与同为高句丽王陵，但年代略早的太王陵相比，“将军坟”的体量仅为其四分之一",
+      "source": {
+        "class": "independent",
+        "credit": "China News Service via ifeng.com",
+        "title": "将军坟 (China News Service interview with Wang Zhigang)",
+        "url": "https://news.ifeng.com/c/8ii7w996ag7"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taewang-tomb-c1829b81",
+      "kind": "interpretation",
+      "note": "Gwanggaeto, Jangsu and Gogukcheon have all been proposed as the occupant; the finds and structure favour a date in the late 4th to early 5th century, so many read it as Gwanggaeto's tomb.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Taewang Tomb",
+      "quote": "무덤의 주인공으로는 광개토왕, 장수왕, 고국천왕 등이 비정돼 왔는데, 출토된 유물과 무덤구조로 미루어보아 태왕릉의 건립 연대는 4세기 말에서 5세기 초가 우세하여 많은 이들이 광개토왕의 무덤으로 보고 있다",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopedia of Korean Culture, Academy of Korean Studies · 2011",
+        "title": "태왕릉 (太王陵)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0058998"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "pyramid"
+      ],
+      "id": "taewang-tomb-cacb9453",
+      "kind": "observation",
+      "note": "The tomb is a stepped stone-heap tomb of well-dressed stone; 11 steps remain today.",
+      "old": -1,
+      "part": "mound",
+      "place": "Taewang Tomb",
+      "quote": "태왕릉은 잘 다듬은 돌로 축조한 계단식 돌무지무덤으로서 현재 11단이 남아 있다",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopedia of Korean Culture, Academy of Korean Studies · 2011",
+        "title": "태왕릉 (太王陵)",
+        "url": "https://encykorea.aks.ac.kr/Article/E0058998"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "taewang-tomb-cbfb7058",
+      "kind": "phase",
+      "note": "The Gwanggaeto Stele was erected in 414 by Gwanggaeto's son Jangsu as a memorial for his tomb.",
+      "old": 1586,
+      "part": "stele",
+      "place": "Gwanggaeto Stele",
+      "quote": "The Gwanggaeto Stele is a memorial stele for the tomb of Gwanggaeto the Great of Goguryeo, erected in 414 by his son Jangsu.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Gwanggaeto Stele",
+        "url": "https://en.wikipedia.org/wiki/Gwanggaeto_Stele"
+      },
+      "young": 1586
+    }
+  ],
+  "images": [
+    {
+      "author": "Rolfmueller",
+      "credit": "Rolfmueller · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Taewang Tomb · Photograph of tomb mount of the Taiwang Tomb in Ji'an, Jilin Province, China.",
+      "license": "CC BY-SA 3.0",
+      "place": "Taewang Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Taiwang_tomb_2011_07_24.jpg/500px-Taiwang_tomb_2011_07_24.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Taiwang_tomb_2011_07_24.jpg"
+    },
+    {
+      "author": "Yumeto",
+      "credit": "Yumeto · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Taewang Tomb · Mausoleum of Gwanggaeto (Go Dam-deok)",
+      "license": "CC BY-SA 4.0",
+      "place": "Taewang Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/20230605_Mausoleum_of_Gwanggaeto.jpg/500px-20230605_Mausoleum_of_Gwanggaeto.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:20230605_Mausoleum_of_Gwanggaeto.jpg"
+    },
+    {
+      "author": "EditQ",
+      "credit": "EditQ · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Taewang Tomb · Tomb of King Gwanggaeto",
+      "license": "CC BY-SA 4.0",
+      "place": "Taewang Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Tomb_of_King_Gwanggaeto_7.jpg/500px-Tomb_of_King_Gwanggaeto_7.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tomb_of_King_Gwanggaeto_7.jpg"
+    },
+    {
+      "author": "EditQ",
+      "credit": "EditQ · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Taewang Tomb · 集安好太王陵",
+      "license": "CC BY-SA 4.0",
+      "place": "Taewang Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Tomb_of_King_Gwanggaeto_1.jpg/500px-Tomb_of_King_Gwanggaeto_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tomb_of_King_Gwanggaeto_1.jpg"
+    }
+  ],
+  "site": "Taewang Tomb"
+}

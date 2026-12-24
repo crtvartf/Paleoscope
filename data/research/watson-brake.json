@@ -1,0 +1,282 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "watson-brake-043175f5",
+      "kind": "phase",
+      "note": "Minor earthworks began about 3500 BC beside an oval of burned rock middens at the edge of a stream terrace.",
+      "old": 5500,
+      "part": "construction sequence and reuse",
+      "place": "Watson Brake",
+      "quote": "show that minor earthworks were begun here at ca. 3500 B.C. in association with an oval arrangement of burned rock middens at the edge of a stream terrace.",
+      "source": {
+        "class": "curated",
+        "credit": "Saunders, Mandel, Sampson et al. · 2005",
+        "title": "Watson Brake, a Middle Archaic Mound Complex in Northeast Louisiana",
+        "url": "https://www.cambridge.org/core/journals/american-antiquity/article/abs/watson-brake-a-middle-archaic-mound-complex-in-northeast-louisiana/4A722B1B6A8330E4F26BB9EE3E7FCD74"
+      },
+      "young": 5500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "point"
+      ],
+      "id": "watson-brake-172adb63",
+      "kind": "observation",
+      "note": "The projectile points are of local material and casually made.",
+      "old": -1,
+      "part": "finds",
+      "place": "Watson Brake",
+      "quote": "The projectile points are Middle to Late Archaic in age, and were produced more casually than those at Poverty Point.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Watson Brake",
+        "url": "https://en.wikipedia.org/wiki/Watson_Brake"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "watson-brake-1787afa3",
+      "kind": "observation",
+      "note": "Part of the land stays private and is not open to public viewing.",
+      "old": -1,
+      "part": "present state",
+      "place": "Watson Brake",
+      "quote": "One member declines to sell property to the state, so the site is not available for public viewing.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Watson Brake",
+        "url": "https://en.wikipedia.org/wiki/Watson_Brake"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "watson-brake-18d8522f",
+      "kind": "phase",
+      "note": "The 11 mounds were dated in 1997 to between 5,000 and 5,400 years ago.",
+      "old": 5400,
+      "part": "construction sequence and reuse",
+      "place": "Watson Brake",
+      "quote": "The complex of 11 mounds located near the town of Watson Break in northeast Louisiana was built between 5,000 and 5,400 years ago",
+      "source": {
+        "class": "curated",
+        "credit": "University of Washington News · 1997",
+        "title": "Oldest existing New World mound complex identified",
+        "url": "https://www.washington.edu/news/1997/09/18/oldest-existing-new-world-mound-complex-identified/"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers",
+        "tool"
+      ],
+      "id": "watson-brake-231760e7",
+      "kind": "observation",
+      "note": "Soils formed on temporary mound surfaces, and lithics, fire-cracked rock and fired clay or loam objects are scattered through the fills.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Watson Brake",
+      "quote": "Soils formed on some of these temporary surfaces, while lithics, fire-cracked rock, and fired clay/loam objects became scattered throughout the mound fills.",
+      "source": {
+        "class": "curated",
+        "credit": "Saunders, Mandel, Sampson et al. · 2005",
+        "title": "Watson Brake, a Middle Archaic Mound Complex in Northeast Louisiana",
+        "url": "https://www.cambridge.org/core/journals/american-antiquity/article/abs/watson-brake-a-middle-archaic-mound-complex-in-northeast-louisiana/4A722B1B6A8330E4F26BB9EE3E7FCD74"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "watson-brake-3a74e354",
+      "kind": "observation",
+      "note": "Eleven mounds from three to 25 feet (7.6 m) high are joined by ridges into an oval nearly 900 feet (270 m) across.",
+      "old": -1,
+      "part": "general",
+      "place": "Watson Brake",
+      "quote": "Watson Brake consists of an oval formation of eleven earthwork mounds from three to 25 feet (7.6 m) in height, connected by ridges to form an oval nearly 900 feet (270 m) across.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Watson Brake",
+        "url": "https://en.wikipedia.org/wiki/Watson_Brake"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "watson-brake-4f0bc51c",
+      "kind": "observation",
+      "note": "A basal midden holds animal and plant remains from nuts, fish and deer.",
+      "old": -1,
+      "part": "midden",
+      "place": "Watson Brake",
+      "quote": "Faunal and floral remains from a basal midden indicate all-season occupation, supported by broad-spectrum foraging centered on nuts, fish, and deer.",
+      "source": {
+        "class": "curated",
+        "credit": "Saunders, Mandel, Sampson et al. · 2005",
+        "title": "Watson Brake, a Middle Archaic Mound Complex in Northeast Louisiana",
+        "url": "https://www.cambridge.org/core/journals/american-antiquity/article/abs/watson-brake-a-middle-archaic-mound-complex-in-northeast-louisiana/4A722B1B6A8330E4F26BB9EE3E7FCD74"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "watson-brake-8bbb1dd3",
+      "kind": "observation",
+      "note": "The overlying fills are so acidic that no organic remains survive in them.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Watson Brake",
+      "quote": "All the overlying fills are so acidic that organics have not survived.",
+      "source": {
+        "class": "curated",
+        "credit": "Saunders, Mandel, Sampson et al. · 2005",
+        "title": "Watson Brake, a Middle Archaic Mound Complex in Northeast Louisiana",
+        "url": "https://www.cambridge.org/core/journals/american-antiquity/article/abs/watson-brake-a-middle-archaic-mound-complex-in-northeast-louisiana/4A722B1B6A8330E4F26BB9EE3E7FCD74"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "watson-brake-9e9a10c0",
+      "kind": "phase",
+      "note": "Substantial mound raising began about 3350 BC and went on in stages until after 3000 BC.",
+      "old": 5350,
+      "part": "construction sequence and reuse",
+      "place": "Watson Brake",
+      "quote": "Substantial moundraising began ca. 3350 B.C. and continued in stages until some time after 3000 B.C. when the site was abandoned.",
+      "source": {
+        "class": "curated",
+        "credit": "Saunders, Mandel, Sampson et al. · 2005",
+        "title": "Watson Brake, a Middle Archaic Mound Complex in Northeast Louisiana",
+        "url": "https://www.cambridge.org/core/journals/american-antiquity/article/abs/watson-brake-a-middle-archaic-mound-complex-in-northeast-louisiana/4A722B1B6A8330E4F26BB9EE3E7FCD74"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "watson-brake-a350af9a",
+      "kind": "interpretation",
+      "note": "Other readings of the middens take the site as a summer-to-fall base of mobile hunter-gatherers rather than a year-round one.",
+      "old": -1,
+      "part": "midden",
+      "place": "Watson Brake",
+      "quote": "Evidence of the middens indicate that Watson Brake may have been used as a \"base by mobile hunter-gatherers from summer through fall.\"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Watson Brake",
+        "url": "https://en.wikipedia.org/wiki/Watson_Brake"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "watson-brake-b5f10d64",
+      "kind": "observation",
+      "note": "The site was dated by extensive coring and stratigraphy with 25 radiocarbon and six luminescence dates.",
+      "old": -1,
+      "part": "dating",
+      "place": "Watson Brake",
+      "quote": "Very extensive coring and stratigraphic studies, aided by 25 radiocarbon dates and six luminescence dates",
+      "source": {
+        "class": "curated",
+        "credit": "Saunders, Mandel, Sampson et al. · 2005",
+        "title": "Watson Brake, a Middle Archaic Mound Complex in Northeast Louisiana",
+        "url": "https://www.cambridge.org/core/journals/american-antiquity/article/abs/watson-brake-a-middle-archaic-mound-complex-in-northeast-louisiana/4A722B1B6A8330E4F26BB9EE3E7FCD74"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "watson-brake-de9a7e25",
+      "kind": "observation",
+      "note": "Fired earthenware items in a variety of shapes were made on site.",
+      "old": -1,
+      "part": "finds",
+      "place": "Watson Brake",
+      "quote": "They created and fired earthenware items in a variety of shapes, but researchers have not yet determined their functions.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Watson Brake",
+        "url": "https://en.wikipedia.org/wiki/Watson_Brake"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "watson-brake-f6bb75b0",
+      "kind": "interpretation",
+      "note": "Saunders and colleagues read the debris-free interior as ritual space.",
+      "old": -1,
+      "part": "interior",
+      "place": "Watson Brake",
+      "quote": "The area enclosed by the mounds was kept clean of debris, suggesting its use as ritual space.",
+      "source": {
+        "class": "curated",
+        "credit": "Saunders, Mandel, Sampson et al. · 2005",
+        "title": "Watson Brake, a Middle Archaic Mound Complex in Northeast Louisiana",
+        "url": "https://www.cambridge.org/core/journals/american-antiquity/article/abs/watson-brake-a-middle-archaic-mound-complex-in-northeast-louisiana/4A722B1B6A8330E4F26BB9EE3E7FCD74"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "watson-brake-fb870c93",
+      "kind": "interpretation",
+      "note": "Saunders and colleagues suggest that building bursts were a communal response to droughts and floods during El Niño increases.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Watson Brake",
+      "quote": "It may be that early moundraising was a communal response to new stresses of droughts and flooding that created a suddenly more unpredictable food base.",
+      "source": {
+        "class": "curated",
+        "credit": "Saunders, Mandel, Sampson et al. · 2005",
+        "title": "Watson Brake, a Middle Archaic Mound Complex in Northeast Louisiana",
+        "url": "https://www.cambridge.org/core/journals/american-antiquity/article/abs/watson-brake-a-middle-archaic-mound-complex-in-northeast-louisiana/4A722B1B6A8330E4F26BB9EE3E7FCD74"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Herb Roe",
+      "credit": "Herb Roe · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Watson Brake · Artists conception of Watson Brake, an archaeological site in Ouachita Parish, Louisiana that dates from the Archaic period. The oldest earthwork in North America, it was built and occupied 3500…",
+      "license": "CC BY-SA 4.0",
+      "place": "Watson Brake",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Watson_Brake_Aerial_Illustration_HRoe_2014.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Watson_Brake_Aerial_Illustration_HRoe_2014.jpg"
+    }
+  ],
+  "site": "Watson Brake"
+}

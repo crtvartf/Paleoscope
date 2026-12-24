@@ -1,0 +1,314 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "tepe-sialk-0fc8fa92",
+      "kind": "observation",
+      "note": "Metallurgical remains include large amounts of slag, litharge cakes, crucibles and moulds.",
+      "old": -1,
+      "part": "metalworking",
+      "place": "Tepe Sialk",
+      "quote": "This includes large amounts of slag pieces, litharge cakes, and crucibles and moulds.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tepe Sialk",
+        "url": "https://en.wikipedia.org/wiki/Tepe_Sialk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "tepe-sialk-1a87195b",
+      "kind": "observation",
+      "note": "Six burials were found on the northern mound.",
+      "old": -1,
+      "part": "northern mound",
+      "place": "Tepe Sialk",
+      "quote": "have worked at the northern mound finding 6 Late Neolithic burials",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tepe Sialk",
+        "url": "https://en.wikipedia.org/wiki/Tepe_Sialk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tepe-sialk-37ef1b16",
+      "kind": "interpretation",
+      "note": "Wikipedia, following the excavator, calls the platform a ziggurat built around 3000 BCE.",
+      "old": 5000,
+      "part": "stepped platform",
+      "place": "Tepe Sialk",
+      "quote": "The Sialk Ziggurat is the most significant feature of Level IV, a monumental stepped platform built around 3000 BCE",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tepe Sialk",
+        "url": "https://en.wikipedia.org/wiki/Tepe_Sialk"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tepe-sialk-415ec1bd",
+      "kind": "interpretation",
+      "note": "They conclude the dating of 'La Grande construction' should be revised.",
+      "old": -1,
+      "part": "stepped platform",
+      "place": "Tepe Sialk",
+      "quote": "Accordingly, the dating of 'La Grande construction' at Tepe Sialk, as well as the mud-brick platforms at Qoli-Darvish-e Jamkarān, should be revised.",
+      "source": {
+        "class": "curated",
+        "credit": "Malekzadeh, Naseri · 2013",
+        "title": "Shamshirgāh and Sialk: bricks with impressions",
+        "url": "https://doi.org/10.15184/S2978855200901264"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "tepe-sialk-55586900",
+      "kind": "observation",
+      "note": "Tepe Sialk is a large tell in a suburb of Kashan.",
+      "old": -1,
+      "part": "general",
+      "place": "Tepe Sialk",
+      "quote": "is a large ancient archaeological site (tepe = 'hill', 'tell') in a suburb of Kashan, Isfahan province, central Iran",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tepe Sialk",
+        "url": "https://en.wikipedia.org/wiki/Tepe_Sialk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "tepe-sialk-8c8d9601",
+      "kind": "phase",
+      "note": "Charcoal from a furnace with litharge fragments dates to 3660-3520 BC.",
+      "old": 5660,
+      "part": "metalworking",
+      "place": "Tepe Sialk",
+      "quote": "Pieces of charcoal found in one of the furnaces in which litharge fragments were found provided a radiocarbon date of 3660-3520 B.C.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tepe Sialk",
+        "url": "https://en.wikipedia.org/wiki/Tepe_Sialk"
+      },
+      "young": 5520
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tepe-sialk-93cbde63",
+      "kind": "interpretation",
+      "note": "The authors link the abandonment to a cold, dry period of about 3200-2700 BCE.",
+      "old": -1,
+      "part": "abandonment",
+      "place": "Tepe Sialk",
+      "quote": "Palaeo-climatological studies show that this period coincides with a cold and dry period dated approximately between 3200 and 2700 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Shaikh Baikloo Islam, Chaychi Amirkhiz, Valipour · 2016",
+        "title": "On the Possible Correlation between the Collapse of Sialk IV and Climatological Events during the Middle–Late Holocene",
+        "url": "https://doi.org/10.22111/ijas.2016.3770"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tepe-sialk-aa61dbf1",
+      "kind": "interpretation",
+      "note": "Malekzadeh and Naseri call the Proto-Elamite dating of 'La Grande construction' controversial because it rests on decorated bricks they assign to the Iron Age.",
+      "old": -1,
+      "part": "stepped platform",
+      "place": "Tepe Sialk",
+      "quote": "This dating is controversial not least because it relies on the attribution of decorated bricks to this period while, as will be discussed below, they are actually dated to the Iron Age.",
+      "source": {
+        "class": "curated",
+        "credit": "Malekzadeh, Naseri · 2013",
+        "title": "Shamshirgāh and Sialk: bricks with impressions",
+        "url": "https://doi.org/10.15184/S2978855200901264"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "tepe-sialk-b289d8cd",
+      "kind": "observation",
+      "note": "Decorated bricks came from the 1930s excavations and six similar fragments from recent work.",
+      "old": -1,
+      "part": "finds",
+      "place": "Tepe Sialk",
+      "quote": "During the 1930s, a number of decorative bricks were discovered during excavations at Tepe Sialk (Ghirshman 1939: figs. 5–6, pls.21, 98–99) and six similar brick fragments ( Figure 3 ) were found during more recent investigations",
+      "source": {
+        "class": "curated",
+        "credit": "Malekzadeh, Naseri · 2013",
+        "title": "Shamshirgāh and Sialk: bricks with impressions",
+        "url": "https://doi.org/10.15184/S2978855200901264"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tepe-sialk-ce086dda",
+      "kind": "phase",
+      "note": "Sialk IV was established around 3400 BCE and abandoned about 500 years later.",
+      "old": 5400,
+      "part": "construction sequence and reuse",
+      "place": "Tepe Sialk",
+      "quote": "the last cultural period, namely Sialk IV - probably established around 3400 BCE after the last settlements of Sialk III 6-7b - was abandoned approximately after 500 years",
+      "source": {
+        "class": "curated",
+        "credit": "Shaikh Baikloo Islam, Chaychi Amirkhiz, Valipour · 2016",
+        "title": "On the Possible Correlation between the Collapse of Sialk IV and Climatological Events during the Middle–Late Holocene",
+        "url": "https://doi.org/10.22111/ijas.2016.3770"
+      },
+      "young": 4900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "mudbrick"
+      ],
+      "id": "tepe-sialk-cf8e9fd0",
+      "kind": "observation",
+      "note": "The stepped platform of Level IV was built with approximately 1.25 million mud bricks.",
+      "old": -1,
+      "part": "stepped platform",
+      "place": "Tepe Sialk",
+      "quote": "revealed that this structure was built with approximately 1.25 million mud bricks",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tepe Sialk",
+        "url": "https://en.wikipedia.org/wiki/Tepe_Sialk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "tepe-sialk-d9407d29",
+      "kind": "observation",
+      "note": "Sialk III architecture uses molded bricks and stone.",
+      "old": -1,
+      "part": "architecture",
+      "place": "Tepe Sialk",
+      "quote": "sees the complexity of architecture (molded bricks, use of stone) and crafts, especially metallurgical",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tepe Sialk",
+        "url": "https://en.wikipedia.org/wiki/Tepe_Sialk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tepe-sialk-f5225b4b",
+      "kind": "observation",
+      "note": "The southern mound holds the Sialk III and IV levels.",
+      "old": -1,
+      "part": "general",
+      "place": "Tepe Sialk",
+      "quote": "The southern mound (Tepe) includes the Sialk III and IV levels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tepe Sialk",
+        "url": "https://en.wikipedia.org/wiki/Tepe_Sialk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tepe-sialk-fdccbc49",
+      "kind": "observation",
+      "note": "Early excavations recovered five Proto-Elamite tablets.",
+      "old": -1,
+      "part": "finds",
+      "place": "Tepe Sialk",
+      "quote": "Early excavations had recovered five Proto-Elamite tablets.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tepe Sialk",
+        "url": "https://en.wikipedia.org/wiki/Tepe_Sialk"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Shonagon",
+      "credit": "Shonagon · CC0",
+      "kind": "Images",
+      "label": "Tepe Sialk · Ceramics of Tepe Sialk, Louvre Museum",
+      "license": "CC0",
+      "place": "Tepe Sialk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/C%C3%A9ramiques_de_Tepe_Sialk_-_mus%C3%A9e_du_Louvre.jpg/500px-C%C3%A9ramiques_de_Tepe_Sialk_-_mus%C3%A9e_du_Louvre.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:C%C3%A9ramiques_de_Tepe_Sialk_-_mus%C3%A9e_du_Louvre.jpg"
+    },
+    {
+      "author": "Fabienkhan",
+      "credit": "Fabienkhan · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Tepe Sialk · Pottery vessel, Tepe sialk (Kashan) 1st mil BC. National Museum of Iran.",
+      "license": "CC BY-SA 2.5",
+      "place": "Tepe Sialk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Iran_bastan_20.jpg/500px-Iran_bastan_20.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Iran_bastan_20.jpg"
+    },
+    {
+      "author": "Original uploader and creator was Zereshk at en.wikipedia",
+      "credit": "Original uploader and creator was Zereshk at en.wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tepe Sialk · Pottery Vessel, Fourth Millennium BC. The Sialk collection of Tehran 's National Museum of Iran . Photo by Zereshk. Sony 5.1 MegaPixel camera.",
+      "license": "CC BY-SA 3.0",
+      "place": "Tepe Sialk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Sialk_pot.jpg/500px-Sialk_pot.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sialk_pot.jpg"
+    },
+    {
+      "author": "Zereshk at English Wikipedia",
+      "credit": "Zereshk at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tepe Sialk · Tepe Sialk. I took this image with a Fuji 200 slide camera.",
+      "license": "CC BY-SA 3.0",
+      "place": "Tepe Sialk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Sialk_wall.jpg/500px-Sialk_wall.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sialk_wall.jpg"
+    }
+  ],
+  "site": "Tepe Sialk"
+}

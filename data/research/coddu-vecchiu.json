@@ -1,0 +1,312 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "coddu-vecchiu-0621628a",
+      "kind": "phase",
+      "note": "Pottery dates the first gallery to 2100-1800 BC and its rebuilding with the forecourt to 1800-1600 BC.",
+      "old": 4100,
+      "part": "construction sequence and reuse",
+      "place": "Coddu Vecchiu",
+      "quote": "consentono di datare la prima fase della tomba alla cultura di Bonnanaro (Bronzo antico, 2100-1800 a.C.) e la sua ristrutturazione al Bronzo medio iniziale (1800-1600 a.C.)",
+      "source": {
+        "class": "curated",
+        "credit": "Regione Autonoma della Sardegna · SardegnaCultura",
+        "title": "Arzachena, Tomba di giganti di Coddu 'Ecchju",
+        "url": "https://www.sardegnacultura.it/articolo/arzachena-tomba-di-giganti-di-coddu-ecchju"
+      },
+      "young": 3600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "coddu-vecchiu-076e009d",
+      "kind": "observation",
+      "note": "Finds include pans, bowls and plates with comb decoration, vases with bent necks and early pottery fragments.",
+      "old": -1,
+      "part": "finds",
+      "place": "Coddu Vecchiu",
+      "quote": "Among the artifacts recovered were pans, bowls, and plates with comb decoration, as well as vases with bent necks, and vase fragments of the early Nuragic Bonnanaro culture",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Coddu Vecchiu",
+        "url": "https://en.wikipedia.org/wiki/Coddu_Vecchiu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coddu-vecchiu-0d8cb936",
+      "kind": "observation",
+      "note": "The gallery measures 10.50 m by 3.50-4.00 m and holds a rectangular corridor 9.00 m long and 1.05-1.10 m wide.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Coddu Vecchiu",
+      "quote": "La sepoltura a galleria (lungh. m. 10,50; largh. m. 3,50-4,00) comprende un corridoio funerario rettangolare (lungh. m. 9,00; largh. m. 1,05/1,10)",
+      "source": {
+        "class": "curated",
+        "credit": "Regione Autonoma della Sardegna · SardegnaCultura",
+        "title": "Arzachena, Tomba di giganti di Coddu 'Ecchju",
+        "url": "https://www.sardegnacultura.it/articolo/arzachena-tomba-di-giganti-di-coddu-ecchju"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coddu-vecchiu-1336c17c",
+      "kind": "observation",
+      "note": "An independent site guide gives the two-piece stele as about 4.40 m high and 1.90 m wide at the base.",
+      "old": -1,
+      "part": "stele",
+      "place": "Coddu Vecchiu",
+      "quote": "La struttura raggiunge circa 4,40 metri di altezza ed è larga 1,90 metri alla base.",
+      "source": {
+        "class": "independent",
+        "credit": "Archeologia della Sardegna (donnanuragica.com)",
+        "title": "Tomba dei giganti Coddu Vecchju, Arzachena",
+        "url": "https://www.donnanuragica.com/siti-archeologici-sardi/tombe-dei-giganti/coddu-vecchju"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coddu-vecchiu-14c0f2c0",
+      "kind": "observation",
+      "note": "An arched opening 0.67 m high and 0.45 m wide with a recessed frame opens at the base of the stele.",
+      "old": -1,
+      "part": "stele",
+      "place": "Coddu Vecchiu",
+      "quote": "Nella parte inferiore si apre il portello arcuato (alt. m 0,67; largh.m 0,45) con cornice a rincasso.",
+      "source": {
+        "class": "curated",
+        "credit": "Regione Autonoma della Sardegna · SardegnaCultura",
+        "title": "Arzachena, Tomba di giganti di Coddu 'Ecchju",
+        "url": "https://www.sardegnacultura.it/articolo/arzachena-tomba-di-giganti-di-coddu-ecchju"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coddu-vecchiu-280a0b6f",
+      "kind": "phase",
+      "note": "The regional tourism portal dates the conversion with forecourt and stele later, to the 16th-14th centuries BC.",
+      "old": 3600,
+      "part": "construction sequence and reuse",
+      "place": "Coddu Vecchiu",
+      "quote": "Più avanti, durante il Bronzo medio – ovvero tra XVI e XIV secolo a.C. -, la sepoltura fu ‘trasformata’ in tomba di Giganti, con l’aggiunta dell’esedra frontale e della stele centinata",
+      "source": {
+        "class": "curated",
+        "credit": "Regione Autonoma della Sardegna · SardegnaTurismo",
+        "title": "Tomba di Giganti di Coddu Vecchiu",
+        "url": "https://www.sardegnaturismo.it/it/esplora/tomba-di-giganti-di-coddu-vecchiu"
+      },
+      "young": 3300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coddu-vecchiu-44f0a2e7",
+      "kind": "interpretation",
+      "note": "Wikipedia reports a hypothesis that the semicircle of stones was meant to harness a telluric current of the granite.",
+      "old": -1,
+      "part": "forecourt",
+      "place": "Coddu Vecchiu",
+      "quote": "It has been hypothesized that the semicircular arrangement of the stones may have been an attempt to harness the telluric current of the granite for rejuvenative purposes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Coddu Vecchiu",
+        "url": "https://en.wikipedia.org/wiki/Coddu_Vecchiu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "stonetype"
+      ],
+      "id": "coddu-vecchiu-4a3a1526",
+      "kind": "observation",
+      "note": "The forecourt is a semicircle of 11 granite stones about 12 m across.",
+      "old": -1,
+      "part": "forecourt",
+      "place": "Coddu Vecchiu",
+      "quote": "The stone forecourt consists of 11 granite stones arranged in a semicircle and measures about 12 meters (39 feet) across.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Coddu Vecchiu",
+        "url": "https://en.wikipedia.org/wiki/Coddu_Vecchiu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coddu-vecchiu-6a277b02",
+      "kind": "observation",
+      "note": "The central stele stands about 4 m high and holds the entrance.",
+      "old": -1,
+      "part": "stele",
+      "place": "Coddu Vecchiu",
+      "quote": "The central stele stands about 4 meters (13 feet) high and contains the entrance into the tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Coddu Vecchiu",
+        "url": "https://en.wikipedia.org/wiki/Coddu_Vecchiu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "coddu-vecchiu-6f4bc5c6",
+      "kind": "observation",
+      "note": "The arched stele at the centre of the forecourt is 4.04 m high overall and 1.90 m wide, the largest of its kind found in Sardinia.",
+      "old": -1,
+      "part": "stele",
+      "place": "Coddu Vecchiu",
+      "quote": "Al centro dell'esedra si erge la stele centinata (alt. Complessiva m. 4,04; largh.m. 1,90), la più grande del genere finora rinvenuta in Sardegna.",
+      "source": {
+        "class": "curated",
+        "credit": "Regione Autonoma della Sardegna · SardegnaCultura",
+        "title": "Arzachena, Tomba di giganti di Coddu 'Ecchju",
+        "url": "https://www.sardegnacultura.it/articolo/arzachena-tomba-di-giganti-di-coddu-ecchju"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "coddu-vecchiu-7fa56125",
+      "kind": "observation",
+      "note": "The stele is made of two stacked pieces, a lower panel and an upper lunette, both framed by a flat relief band.",
+      "old": -1,
+      "part": "stele",
+      "place": "Coddu Vecchiu",
+      "quote": "È costituita da due elementi sovrapposti; un riquadro inferiore e la lunetta superiore, entrambi ornati da una cornice a rilievo piatto.",
+      "source": {
+        "class": "curated",
+        "credit": "Regione Autonoma della Sardegna · SardegnaCultura",
+        "title": "Arzachena, Tomba di giganti di Coddu 'Ecchju",
+        "url": "https://www.sardegnacultura.it/articolo/arzachena-tomba-di-giganti-di-coddu-ecchju"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "coddu-vecchiu-84e159d2",
+      "kind": "observation",
+      "note": "The monument is built of local granite on an east-west axis with the entrance to the east, a rebuild of an older gallery grave (allée couverte).",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Coddu Vecchiu",
+      "quote": "Costruita col granito locale, orientata lungo l'asse E-O, con l'ingresso a E, è il prodotto della ristrutturazione di una più antica tomba a galleria (o \"allée couverte\").",
+      "source": {
+        "class": "curated",
+        "credit": "Regione Autonoma della Sardegna · SardegnaCultura",
+        "title": "Arzachena, Tomba di giganti di Coddu 'Ecchju",
+        "url": "https://www.sardegnacultura.it/articolo/arzachena-tomba-di-giganti-di-coddu-ecchju"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coddu-vecchiu-92849881",
+      "kind": "observation",
+      "note": "The gallery behind the forecourt is about 10 m long and was probably once covered by a mound.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Coddu Vecchiu",
+      "quote": "The gallery grave extends behind the forecourt, measures about 10 meters (33 feet) long, and was probably once covered by a tumulus.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Coddu Vecchiu",
+        "url": "https://en.wikipedia.org/wiki/Coddu_Vecchiu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coddu-vecchiu-c02b7247",
+      "kind": "observation",
+      "note": "The corridor is roofed with flat slabs; its paved floor follows the slope and is partly destroyed by clandestine digging.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Coddu Vecchiu",
+      "quote": "La copertura del vano è realizzata con lastre disposte a piattabanda, mentre il pavimento lastricato, in parte distrutto da scavi clandestini, segue la naturale pendenza del terreno.",
+      "source": {
+        "class": "curated",
+        "credit": "Regione Autonoma della Sardegna · SardegnaCultura",
+        "title": "Arzachena, Tomba di giganti di Coddu 'Ecchju",
+        "url": "https://www.sardegnacultura.it/articolo/arzachena-tomba-di-giganti-di-coddu-ecchju"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "pjt56 ---",
+      "credit": "pjt56 --- · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Coddu Vecchiu · Coddu Vecchiu archeological site, near Arzachena, Sardegna, Italy",
+      "license": "CC BY-SA 3.0",
+      "place": "Coddu Vecchiu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/CodduVecchiu-pjt1.jpg/500px-CodduVecchiu-pjt1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CodduVecchiu-pjt1.jpg"
+    },
+    {
+      "author": "pjt56",
+      "credit": "pjt56 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Coddu Vecchiu · Coddu Vecchiu archeological site, near Arzachena, Sardegna, Italy",
+      "license": "CC BY-SA 3.0",
+      "place": "Coddu Vecchiu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/CodduVecchiu-pjt2.jpg/500px-CodduVecchiu-pjt2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CodduVecchiu-pjt2.jpg"
+    },
+    {
+      "author": "pjt56 ---",
+      "credit": "pjt56 --- · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Coddu Vecchiu · Coddu Vecchiu archeological site, near Arzachena, Sardegna, Italy",
+      "license": "CC BY-SA 3.0",
+      "place": "Coddu Vecchiu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/CodduVecchiu-pjt3.jpg/500px-CodduVecchiu-pjt3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CodduVecchiu-pjt3.jpg"
+    },
+    {
+      "author": "Tommes",
+      "credit": "Tommes · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Coddu Vecchiu · The Giants’ Graves at Coddu Vecchiu",
+      "license": "CC BY-SA 4.0",
+      "place": "Coddu Vecchiu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Coddu_Vecchiu_%282%29.JPG/500px-Coddu_Vecchiu_%282%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Coddu_Vecchiu_(2).JPG"
+    }
+  ],
+  "site": "Coddu Vecchiu"
+}

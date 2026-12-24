@@ -1,0 +1,294 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medracen-0335f848",
+      "kind": "observation",
+      "note": "Camps gives its height as under 20 m.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Medracen",
+      "quote": "Malgré une hauteur modeste inférieure à 20 m, le Medracen est visible de très loin",
+      "source": {
+        "class": "curated",
+        "credit": "Gabriel Camps · 1973",
+        "title": "Nouvelles observations sur l'architecture et l'âge du Medracen, mausolée royal de Numidie",
+        "url": "https://www.persee.fr/doc/crai_0065-0536_1973_num_117_3_12921"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "medracen-038e19e2",
+      "kind": "phase",
+      "note": "A radiocarbon date points to construction in the 4th century BCE.",
+      "old": 2400,
+      "part": "chronology",
+      "place": "Medracen",
+      "quote": "A radiocarbon date suggests that this monument was made for an unknown Numidian king who lived in the fourth century BCE.",
+      "source": {
+        "class": "independent",
+        "credit": "Jona Lendering, Livius.org · 2020",
+        "title": "Madghacen",
+        "url": "https://www.livius.org/articles/place/madghacen/"
+      },
+      "young": 2300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medracen-43a4d1f4",
+      "kind": "phase",
+      "note": "A structural study dates the Medracen to the 4th-3rd century BC.",
+      "old": 2400,
+      "part": "chronology",
+      "place": "Medracen",
+      "quote": "the Medracen (4 th -3 rd century BC), located in eastern Algeria",
+      "source": {
+        "class": "curated",
+        "credit": "Amokrane, Kassab, Monjo-Carrió · 2022",
+        "title": "Ancient restorations: computer-based structural approach for the identification and reinterpretation of the Medracen's constructive sequence",
+        "url": "https://doi.org/10.4995/var.2022.17394"
+      },
+      "young": 2201
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "ashlar"
+      ],
+      "id": "medracen-545308d7",
+      "kind": "observation",
+      "note": "The exterior has a stone facing; the upper cone is formed into steps with a flat top.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Medracen",
+      "quote": "The whole exterior was covered with a stone facing, most of which remains, with the straight cone of the upper part (except for a flat top) formed into steps, like the Pyramids of Egypt.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Medracen",
+        "url": "https://en.wikipedia.org/wiki/Medracen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medracen-669c2330",
+      "kind": "observation",
+      "note": "A chamber lies at the centre of the mound.",
+      "old": -1,
+      "part": "interior",
+      "place": "Medracen",
+      "quote": "In those artificial hills, the chamber itself is in the center, and Madghacen is no exception.",
+      "source": {
+        "class": "independent",
+        "credit": "Jona Lendering, Livius.org · 2020",
+        "title": "Madghacen",
+        "url": "https://www.livius.org/articles/place/madghacen/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medracen-69137e3b",
+      "kind": "interpretation",
+      "note": "Amokrane and colleagues read the outer cladding as an ancient repair that relieved tensile stress and stabilised the inner core.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Medracen",
+      "quote": "Restoration works, consisting of repairing specific parts of the building and adding an external cladding, as a whole architectural entity, contributed to reducing the effect of tensile stress, therefore, stabilizing the inner core.",
+      "source": {
+        "class": "curated",
+        "credit": "Amokrane, Kassab, Monjo-Carrió · 2022",
+        "title": "Ancient restorations: computer-based structural approach for the identification and reinterpretation of the Medracen's constructive sequence",
+        "url": "https://doi.org/10.4995/var.2022.17394"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medracen-977cbc0f",
+      "kind": "observation",
+      "note": "The monument is about 18½ m high.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Medracen",
+      "quote": "It is about 18½ meters high.",
+      "source": {
+        "class": "independent",
+        "credit": "Jona Lendering, Livius.org · 2020",
+        "title": "Madghacen",
+        "url": "https://www.livius.org/articles/place/madghacen/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "medracen-998d9249",
+      "kind": "interpretation",
+      "note": "Livius reads the monument as a very large bazina, the circular tumulus type of the desert edge.",
+      "old": -1,
+      "part": "typology",
+      "place": "Medracen",
+      "quote": "Essentially, it is a very, very large bazina : the circular tumuli that were, in ancient times, common along the edges of the desert.",
+      "source": {
+        "class": "independent",
+        "credit": "Jona Lendering, Livius.org · 2020",
+        "title": "Madghacen",
+        "url": "https://www.livius.org/articles/place/madghacen/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medracen-9cce29ee",
+      "kind": "interpretation",
+      "note": "No ancient text describing the Medracen survives.",
+      "old": -1,
+      "part": "written record",
+      "place": "Medracen",
+      "quote": "le Medracen ne semble pas avoir été décrit par les Anciens, du moins aucun texte se rapportant à lui n'a été conservé.",
+      "source": {
+        "class": "curated",
+        "credit": "Gabriel Camps · 1973",
+        "title": "Nouvelles observations sur l'architecture et l'âge du Medracen, mausolée royal de Numidie",
+        "url": "https://www.persee.fr/doc/crai_0065-0536_1973_num_117_3_12921"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "medracen-a5cb8ba5",
+      "kind": "observation",
+      "note": "The mausoleum has a diameter of 59 m and is surrounded by sixty Doric columns.",
+      "old": -1,
+      "part": "general",
+      "place": "Medracen",
+      "quote": "The mausoleum, the oldest in the Maghreb, is surrounded by sixty columns of the Doric building order and has a diameter of 59 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Jona Lendering, Livius.org · 2020",
+        "title": "Madghacen",
+        "url": "https://www.livius.org/articles/place/madghacen/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medracen-ad58b062",
+      "kind": "observation",
+      "note": "Recent repair work has been criticised for damaging the authenticity of the monument.",
+      "old": -1,
+      "part": "present state",
+      "place": "Medracen",
+      "quote": "the mausoleum has become \"the victim of major 'repair work' without respect for the value of the monument and its authenticity.\"",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Medracen",
+        "url": "https://en.wikipedia.org/wiki/Medracen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "medracen-b65f4598",
+      "kind": "phase",
+      "note": "Another dating places it around the end of the 3rd and first half of the 2nd century BC.",
+      "old": 2210,
+      "part": "chronology",
+      "place": "Medracen",
+      "quote": "around the end of the third century BC and first half of the second century BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Medracen",
+        "url": "https://en.wikipedia.org/wiki/Medracen"
+      },
+      "young": 2150
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "ashlar",
+        "column"
+      ],
+      "id": "medracen-bbbe794b",
+      "kind": "observation",
+      "note": "The monument is a large tumulus of well-cut ashlar with sixty Doric columns and an Egyptian-style cornice.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Medracen",
+      "quote": "The mausoleum consists of a large tumulus constructed in well-cut ashlar masonry and featuring sixty Doric columns and an Egyptian-style cornice.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Medracen",
+        "url": "https://en.wikipedia.org/wiki/Medracen"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Dan Sloan",
+      "credit": "Dan Sloan · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Medracen · Le Medracen",
+      "license": "CC BY-SA 2.0",
+      "place": "Medracen",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/20141108-_DSC1449_%2815893915831%29.jpg/500px-20141108-_DSC1449_%2815893915831%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:20141108-_DSC1449_(15893915831).jpg"
+    },
+    {
+      "author": "Reda Kerbush",
+      "credit": "Reda Kerbush · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Medracen · One of the column of Imedghassen, Boumia, Batna Province, Algeria",
+      "license": "CC BY-SA 4.0",
+      "place": "Medracen",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Column_of_Imedghassen%2C_Boumia.jpg/500px-Column_of_Imedghassen%2C_Boumia.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Column_of_Imedghassen,_Boumia.jpg"
+    },
+    {
+      "author": "Credits to Zakaria Mimouni / Wikimedia Commons Algerian Wikimedians User Group",
+      "credit": "Credits to Zakaria Mimouni / Wikimedia Commons Algerian Wikimedians User Group · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Medracen · imedghasen is a royal mausoleum-temple of the Berber Numidian Kings which stands near Batna city in Aurasius Mons in Numidia - Algeria.",
+      "license": "CC BY-SA 4.0",
+      "place": "Medracen",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-1.JPG/500px-Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-1.JPG"
+    },
+    {
+      "author": "Credits to Zakaria Mimouni / Wikimedia Commons Algerian Wikimedians User Group",
+      "credit": "Credits to Zakaria Mimouni / Wikimedia Commons Algerian Wikimedians User Group · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Medracen · imedghasen is a royal mausoleum-temple of the Berber Numidian Kings which stands near Batna city in Aurasius Mons in Numidia - Algeria.",
+      "license": "CC BY-SA 4.0",
+      "place": "Medracen",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-4.JPG/500px-Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-4.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Mausol%C3%A9e_des_Rois_numides_dit_le_Medracen_-4.JPG"
+    }
+  ],
+  "site": "Medracen"
+}

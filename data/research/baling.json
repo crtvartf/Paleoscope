@@ -1,0 +1,289 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "metal"
+      ],
+      "id": "baling-13f1c8cd",
+      "kind": "observation",
+      "note": "The excavated pits are sloping-ramp trenches 6.5 to 72 m long with zigzag steps in the walls and wooden chamber traces at the bottom, holding dressed pottery figurines (some in shackles), pottery, iron, bronze and lacquer traces.",
+      "old": -1,
+      "part": "pits",
+      "place": "Jiangcun Grand Tomb",
+      "quote": "其余外藏坑均为带斜坡道的竖穴土圹，长度在6.5—72米之间，宽3—6米，深度6—9米不等。坑壁两侧有“之”字形台阶，底部有木椁遗迹。坑内遗存主要有：着衣式陶俑（个别戴有刑具）、陶器、铁器、铜器，以及漆木器遗迹等。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Academy of Archaeology; Xi'an Institute for Cultural Heritage Protection and Archaeology (via Wenbo China) · 2021",
+        "title": "深度解读：在汉文帝霸陵 考古学家都发现了什么？",
+        "url": "https://web.archive.org/web/2023id_/http://www.ccf.org.mo/index.php/article/index/id/459/cid/6.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baling-44c2b553",
+      "kind": "observation",
+      "note": "115 pits surround the chamber, mostly long trenches 4 to 90 m long, about 5 m wide and 5 to 9 m deep; 38 smaller pits at the southwest corner are 2 to 3 m long.",
+      "old": -1,
+      "part": "pits",
+      "place": "Jiangcun Grand Tomb",
+      "quote": "墓室四周有115座外藏坑，平面形制多为长条形，长4—90米，宽5米左右，深5—9米。其西南角发现的38座外藏坑规模较小，长度多在2—3米，宽1—2米，深8—10米。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Academy of Archaeology; Xi'an Institute for Cultural Heritage Protection and Archaeology (via Wenbo China) · 2021",
+        "title": "深度解读：在汉文帝霸陵 考古学家都发现了什么？",
+        "url": "https://web.archive.org/web/2023id_/http://www.ccf.org.mo/index.php/article/index/id/459/cid/6.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baling-4a904a41",
+      "kind": "observation",
+      "note": "A pebble-paved boundary about 390 m a side and 1.5 m wide, with gates outside the middle of each side, surrounds the pits; a rammed-earth wall over 1200 by 863 m and 3.5 m wide encloses both the Jiangcun tomb and Empress Dou's mound.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Baling",
+      "quote": "江村大墓外围有卵石铺砌的陵园设施（暂名“石围界”），边长约390多米，宽1.5米，石围界外侧四面正中有门址。在江村大墓、窦皇后陵外围还通过勘探、试掘发现了夯墙遗址，东西残长1200余米，南北宽863米，墙宽约3.5米，应为江村大墓和窦皇后陵的外陵园墙址。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Academy of Archaeology; Xi'an Institute for Cultural Heritage Protection and Archaeology (via Wenbo China) · 2021",
+        "title": "深度解读：在汉文帝霸陵 考古学家都发现了什么？",
+        "url": "https://web.archive.org/web/2023id_/http://www.ccf.org.mo/index.php/article/index/id/459/cid/6.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "baling-53f09b2c",
+      "kind": "observation",
+      "note": "The Jiangcun tomb lies 800 m west of Empress Dou's mound; its shaft has a 亞 plan with no mound, a chamber 73 m a side and more than 30 m deep, and an east ramp about 135 m long.",
+      "old": -1,
+      "part": "shaft and ramps",
+      "place": "Jiangcun Grand Tomb",
+      "quote": "江村大墓东距窦皇后陵约800米，墓葬形制为“亞”字形，地表无封土，墓室边长73米、深30余米，东墓道最长，约135米，南北宽约10—40米。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Academy of Archaeology; Xi'an Institute for Cultural Heritage Protection and Archaeology (via Wenbo China) · 2021",
+        "title": "深度解读：在汉文帝霸陵 考古学家都发现了什么？",
+        "url": "https://web.archive.org/web/2023id_/http://www.ccf.org.mo/index.php/article/index/id/459/cid/6.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "baling-57071fa1",
+      "kind": "observation",
+      "note": "Global Times reports no mound, four ramps, and a chamber 74.5 by 71.5 m whose base lies 27 to 30 m below ground.",
+      "old": -1,
+      "part": "shaft and ramps",
+      "place": "Jiangcun Grand Tomb",
+      "quote": "The mausoleum has no grave mound, and there are four ramps leading to the entrance of the burial chamber placed 2 to 4.5 meters underground. The chamber, with its base 27 to 30 meters below the ground, is 74.5 meters long and 71.5 meters wide.",
+      "source": {
+        "class": "independent",
+        "credit": "Global Times · 2021",
+        "title": "Mausoleum of Han Dynasty emperor found in China's Shaanxi",
+        "url": "https://www.globaltimes.cn/page/202112/1241521.shtml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "baling-63727de9",
+      "kind": "observation",
+      "note": "The Nanling mound is an inverted-bucket form 140 m east-west by 173 m north-south at the base, 24 m high, with a top 40 by 55 m.",
+      "old": -1,
+      "part": "mound",
+      "place": "Nanling (Tomb of Empress Dowager Bo)",
+      "quote": "陵墓封土为覆斗形，底部东西140米，南北长173米，封土高24米。顶部东西40米，南北55米。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "薄太后陵 - 维基百科",
+        "url": "https://zh.wikipedia.org/wiki/%E8%96%84%E5%A4%AA%E5%90%8E%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "baling-6b77070d",
+      "kind": "observation",
+      "note": "Another source gives the mound of Empress Dou as 19 m high with a circumference of 564 m.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tomb of Empress Dou",
+      "quote": "陵冢位于陵园正中，现高19米，周长564米。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "漢霸陵 - 维基百科",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E9%9C%B8%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "baling-7a52ba86",
+      "kind": "observation",
+      "note": "Empress Dou's mound is an inverted-bucket form 23 m high over a 亞-plan shaft whose east ramp is 77 m long and 6 to 23 m wide.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tomb of Empress Dou",
+      "quote": "窦皇后陵现存“覆斗状”封土，高23米，墓葬形制为“亞”字形，其中东墓道最长，勘探长度77米，宽6—23米。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Academy of Archaeology; Xi'an Institute for Cultural Heritage Protection and Archaeology (via Wenbo China) · 2021",
+        "title": "深度解读：在汉文帝霸陵 考古学家都发现了什么？",
+        "url": "https://web.archive.org/web/2023id_/http://www.ccf.org.mo/index.php/article/index/id/459/cid/6.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baling-8f812877",
+      "kind": "interpretation",
+      "note": "Zeng Lei argues that since the Jiangcun tomb shares one walled enclosure with Empress Dou's confirmed mound, its occupant can only be Emperor Wen.",
+      "old": -1,
+      "part": "identification",
+      "place": "Baling",
+      "quote": "既然窦皇后陵已经确认，那么与窦皇后埋在同一陵园的，只能是她的丈夫——汉文帝刘恒。",
+      "source": {
+        "class": "curated",
+        "credit": "Zeng Lei, Yang Bo, Wang Chuning · Chinese Social Sciences Net · 2021",
+        "title": "【考古现场】汉文帝“霸陵”五大看点",
+        "url": "https://www.cssn.cn/lsx/slcz/202210/t20221021_5551058.shtml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baling-b4a7e239",
+      "kind": "interpretation",
+      "note": "Before the 2021 identification Magli (2019) followed the traditional view that Emperor Wen's chambers were cut into a natural hill.",
+      "old": -1,
+      "part": "identification",
+      "place": "Baling",
+      "quote": "Indeed, Wen is the only Han ruler who selected a mountain for his tomb, and the funerary chambers were hollowed out of the rock.",
+      "source": {
+        "class": "curated",
+        "credit": "Magli · 2019",
+        "title": "The Sacred Landscape of the \"Pyramids\" of the Han Emperors: A Cognitive Approach to Sustainability",
+        "url": "https://www.mdpi.com/2071-1050/11/3/789"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "baling-d4112a67",
+      "kind": "observation",
+      "note": "Of the small Nanling pits, 39 were dug; some held a pottery coffin with one animal skeleton, identified as golden snub-nosed monkey, red-crowned crane and tortoise among others.",
+      "old": -1,
+      "part": "pits",
+      "place": "Nanling (Tomb of Empress Dowager Bo)",
+      "quote": "南陵西北小型外藏坑发掘39座，目前，探方表土已全部揭取完毕，正在发掘坑内填土，个别埋藏较浅者已露出底部陶棺，内有动物骨架一具，初步鉴定其种类有金丝猴、丹顶鹤、乌龟等。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Academy of Archaeology; Xi'an Institute for Cultural Heritage Protection and Archaeology (via Wenbo China) · 2021",
+        "title": "深度解读：在汉文帝霸陵 考古学家都发现了什么？",
+        "url": "https://web.archive.org/web/2023id_/http://www.ccf.org.mo/index.php/article/index/id/459/cid/6.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baling-dbe8336c",
+      "kind": "observation",
+      "note": "Around the Nanling mound lie 20 pits 9.4 to 56 m long and 3 building sites; more than 380 small pits lie about 200 m to its northwest, and a stone boundary about 600 m a side surrounds it.",
+      "old": -1,
+      "part": "pits",
+      "place": "Nanling (Tomb of Empress Dowager Bo)",
+      "quote": "封土周围有20座外藏坑，最长者56米、最短的仅9.4米，宽度多在4米左右，深约5—8米。墓室东、北两侧有3处建筑遗址。在封土西北约200米处还探出380余座小型外藏坑。南陵外围也发现了石围界，距离封土约250米，边长约600米，宽2米左右。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Academy of Archaeology; Xi'an Institute for Cultural Heritage Protection and Archaeology (via Wenbo China) · 2021",
+        "title": "深度解读：在汉文帝霸陵 考古学家都发现了什么？",
+        "url": "https://web.archive.org/web/2023id_/http://www.ccf.org.mo/index.php/article/index/id/459/cid/6.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baling-dff5fed7",
+      "kind": "observation",
+      "note": "Survey at Fenghuangzui, the hill long shown as Baling, found no construction; it is a natural loess ridge.",
+      "old": -1,
+      "part": "identification",
+      "place": "Baling",
+      "quote": "However, archaeologists did not find any signs of construction in Fenghuangzui during their investigation and concluded that the area is nothing more than a naturally formed loess ridge.",
+      "source": {
+        "class": "independent",
+        "credit": "Global Times · 2021",
+        "title": "Mausoleum of Han Dynasty emperor found in China's Shaanxi",
+        "url": "https://www.globaltimes.cn/page/202112/1241521.shtml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "baling-eddd2689",
+      "kind": "observation",
+      "note": "The Nanling mound lies 2000 m south of the Jiangcun tomb; its shaft, offset east of the mound, has a 亞 plan with a 148 m east ramp and a chamber 75 m a side; the mound is 25 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Nanling (Tomb of Empress Dowager Bo)",
+      "quote": "薄太后南陵位于西安市灞桥区狄寨街道鲍旗寨村西北，北距江村大墓约2000米。经勘探发现，南陵墓室向东偏离封土，墓葬形制亦为“亞”字形，东墓道最长，长度148米，宽11—52米。墓室边长75米，封土高25米。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Academy of Archaeology; Xi'an Institute for Cultural Heritage Protection and Archaeology (via Wenbo China) · 2021",
+        "title": "深度解读：在汉文帝霸陵 考古学家都发现了什么？",
+        "url": "https://web.archive.org/web/2023id_/http://www.ccf.org.mo/index.php/article/index/id/459/cid/6.html"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "申威隆",
+      "credit": "申威隆 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Baling · 位于汉文帝霸陵范围之内，今天西安的白鹿原上",
+      "license": "CC BY-SA 3.0",
+      "place": "Baling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/%E7%AA%A6%E5%A4%AA%E5%90%8E%E5%A2%93.png/500px-%E7%AA%A6%E5%A4%AA%E5%90%8E%E5%A2%93.png",
+      "url": "https://commons.wikimedia.org/wiki/File:%E7%AA%A6%E5%A4%AA%E5%90%8E%E5%A2%93.png"
+    }
+  ],
+  "site": "Baling"
+}

@@ -1,0 +1,318 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nimrud-1017f049",
+      "kind": "observation",
+      "note": "The larger shrine of the Ninurta Temple holds an inscribed stone dais about 12 ft by 9.5 ft.",
+      "old": -1,
+      "part": "Ninurta Temple",
+      "place": "Nimrud",
+      "quote": "Inside the larger shrine, the team found a monumental stone dais (a low platform for the statue of a god or goddess worshipped in the temple (measuring about 12 ft. by 9.5 ft.) with a cuneiform inscription",
+      "source": {
+        "class": "curated",
+        "credit": "Penn Museum · 2024",
+        "title": "Restoring at-risk Assyrian cultural heritage: archaeologists recover remarkably preserved shrines from a temple in Iraq",
+        "url": "https://penn.museum/about/press-room/press-releases/restoring-at-risk-assyrian-cultural-heritage-archaeologists-recover-remarkably-preserved-shrines-from-a-temple-in-iraq"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nimrud-1a95116b",
+      "kind": "observation",
+      "note": "The Northwest Palace is excavated over about 200 by 120 m and likely covered about 28,000 square metres.",
+      "old": -1,
+      "part": "Northwest Palace",
+      "place": "Nimrud",
+      "quote": "It has been excavated over an area of approximately 200 m × 120 m (660 ft × 390 ft), and it likely covered an area of about 28,000 square metres (300,000 sq ft).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nimrud",
+        "url": "https://en.wikipedia.org/wiki/Nimrud"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nimrud-35fde746",
+      "kind": "phase",
+      "note": "Nimrud was the imperial seat from 879 to 707 BC.",
+      "old": 2879,
+      "part": "construction sequence and reuse",
+      "place": "Nimrud",
+      "quote": "Nimrud also stands out for the longevity of its role as an imperial seat (879–707 BC)",
+      "source": {
+        "class": "curated",
+        "credit": "Antiquity Project Gallery · 2026",
+        "title": "New approaches to Assyrian capitals: the Nimrud Lower Town Archaeological Project",
+        "url": "https://doi.org/10.15184/aqy.2026.10423"
+      },
+      "young": 2707
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "nimrud-62066382",
+      "kind": "observation",
+      "note": "Wall reliefs, originally painted, are carved on gypsum alabaster slabs.",
+      "old": -1,
+      "part": "Northwest Palace",
+      "place": "Nimrud",
+      "quote": "The other type of sculpture that adorned the palaces and temples of Nimrud consists of wall reliefs, originally painted, carved on gypsum alabaster slabs",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nimrud",
+        "url": "https://en.wikipedia.org/wiki/Nimrud"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "megablock"
+      ],
+      "id": "nimrud-620edbf1",
+      "kind": "observation",
+      "note": "Colossal winged man-headed lions of 10 to 30 short tons (9.1 to 27 t) guard the palace entrance.",
+      "old": -1,
+      "part": "Northwest Palace",
+      "place": "Nimrud",
+      "quote": "colossal winged man-headed lions weighing 10 short tons (9.1 t) to 30 short tons (27 t) each guarding the palace entrance",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nimrud",
+        "url": "https://en.wikipedia.org/wiki/Nimrud"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nimrud-664a38d4",
+      "kind": "observation",
+      "note": "Four underground chambers with barrel-vaulted ceilings, each with an antechamber, lie under the southern Northwest Palace.",
+      "old": -1,
+      "part": "Queens' tombs",
+      "place": "Nimrud",
+      "quote": "Four underground chambers with barrel-vaulted ceilings, each preceded by an antechamber, were successively discovered.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nimrud",
+        "url": "https://en.wikipedia.org/wiki/Nimrud"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "stonetype"
+      ],
+      "id": "nimrud-67dc35c9",
+      "kind": "observation",
+      "note": "The Black Obelisk is a black limestone monolith nearly 2 m tall with inscriptions and reliefs on all four sides.",
+      "old": -1,
+      "part": "Northwest Palace",
+      "place": "Nimrud",
+      "quote": "This black limestone monolith, nearly 2 m (6 ft 7 in) tall, bears inscriptions and reliefs on all four sides",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nimrud",
+        "url": "https://en.wikipedia.org/wiki/Nimrud"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nimrud-82f0e917",
+      "kind": "observation",
+      "note": "The Ninurta Temple burned and collapsed, preserving cedar wood in the ruins.",
+      "old": -1,
+      "part": "Ninurta Temple",
+      "place": "Nimrud",
+      "quote": "The burning and sudden collapse of the Ninurta Temple left it in a remarkable state of preservation. The team located preserved cedar wood",
+      "source": {
+        "class": "curated",
+        "credit": "Penn Museum · 2024",
+        "title": "Restoring at-risk Assyrian cultural heritage: archaeologists recover remarkably preserved shrines from a temple in Iraq",
+        "url": "https://penn.museum/about/press-room/press-releases/restoring-at-risk-assyrian-cultural-heritage-archaeologists-recover-remarkably-preserved-shrines-from-a-temple-in-iraq"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nimrud-89c351f1",
+      "kind": "observation",
+      "note": "Aerial photographs of November 2016 show the ziggurat being levelled by heavy machines.",
+      "old": -1,
+      "part": "present state",
+      "place": "Nimrud",
+      "quote": "In November 2016, aerial photographs showed the systematic leveling of the Ziggurat by heavy machines.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nimrud",
+        "url": "https://en.wikipedia.org/wiki/Nimrud"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "nimrud-9536c6a3",
+      "kind": "observation",
+      "note": "The ziggurat has a square base 60 m on each side.",
+      "old": -1,
+      "part": "ziggurat",
+      "place": "Nimrud",
+      "quote": "Adjacent to this building was a ziggurat, whose square base measured 60 m (200 ft) on each side and whose ruins still dominated the site at the time of the excavations.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nimrud",
+        "url": "https://en.wikipedia.org/wiki/Nimrud"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "nimrud-b888150b",
+      "kind": "observation",
+      "note": "The citadel is a tell of 400 by 600 m covering about 20 hectares.",
+      "old": -1,
+      "part": "citadel",
+      "place": "Nimrud",
+      "quote": "the citadel or acropolis—which contained the main official buildings—is a tell measuring 400 m × 600 m (1,300 ft × 2,000 ft), covering about 20 hectares (49 acres)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nimrud",
+        "url": "https://en.wikipedia.org/wiki/Nimrud"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "nimrud-c1fd8e9a",
+      "kind": "observation",
+      "note": "The city covers about 360 hectares inside a mudbrick wall about 7.5 km long and 12 m wide.",
+      "old": -1,
+      "part": "city wall",
+      "place": "Nimrud",
+      "quote": "Kalhu had become an imposing city covering approximately 360 hectares (890 acres), protected by a wall approximately 7.5 kilometres (4.7 mi) long, built of mudbricks and about 12 m (39 ft) wide.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nimrud",
+        "url": "https://en.wikipedia.org/wiki/Nimrud"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "nimrud-d2d5aa61",
+      "kind": "observation",
+      "note": "The Lower Town is enclosed by nearly 8 km of fortification walls with monumental gates and towers.",
+      "old": -1,
+      "part": "Lower Town",
+      "place": "Nimrud",
+      "quote": "investigating Nimrud’s Lower Town, enclosed by nearly 8km of fortification walls and featuring monumental gates and towers",
+      "source": {
+        "class": "curated",
+        "credit": "Antiquity Project Gallery · 2026",
+        "title": "New approaches to Assyrian capitals: the Nimrud Lower Town Archaeological Project",
+        "url": "https://doi.org/10.15184/aqy.2026.10423"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel",
+        "metal"
+      ],
+      "id": "nimrud-f0c6add0",
+      "kind": "observation",
+      "note": "A bronze coffin in the antechamber of Tomb III held a gold crown, gold necklaces with inlaid stones, earrings, bracelets and gold tableware.",
+      "old": -1,
+      "part": "Queens' tombs",
+      "place": "Nimrud",
+      "quote": "inside Queen Hama’s bronze sarcophagus, contained, among other things, a gold crown, gold necklaces inlaid with precious stones, earrings, bracelets, gold tableware, and agate necklaces",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nimrud",
+        "url": "https://en.wikipedia.org/wiki/Nimrud"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+      "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nimrud · “Woman at the window” or “the lady of the window” is one of the most famous scenes in Phoenician ivory carving. The plaque shows a woman who looks out of a window, thought to be a sacred prostitute…",
+      "license": "CC BY-SA 4.0",
+      "place": "Nimrud",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/%22The_lady_at_the_window%2C%22_one_of_the_famous_Nimrud_ivories%27_plaques._The_Sulaymaniyah_Museum%2C_Iraq..JPG/500px-%22The_lady_at_the_window%2C%22_one_of_the_famous_Nimrud_ivories%27_plaques._The_Sulaymaniyah_Museum%2C_Iraq..JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%22The_lady_at_the_window,%22_one_of_the_famous_Nimrud_ivories%27_plaques._The_Sulaymaniyah_Museum,_Iraq..JPG"
+    },
+    {
+      "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+      "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nimrud · Ashurnasirpal II performs religious rituals before the sacred tree. He appears twice. Behind him, a human-headed and winged apkallu appears. From the North-West Palace (Throne Room; behind the…",
+      "license": "CC BY-SA 4.0",
+      "place": "Nimrud",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Ashurnasirpal_II_performs_religious_rituals_before_the_sacred_tree._From_Nimrud%2C_Iraq._865-860_BCE._British_Museum.jpg/500px-Ashurnasirpal_II_performs_religious_rituals_before_the_sacred_tree._From_Nimrud%2C_Iraq._865-860_BCE._British_Museum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ashurnasirpal_II_performs_religious_rituals_before_the_sacred_tree._From_Nimrud,_Iraq._865-860_BCE._British_Museum.jpg"
+    },
+    {
+      "author": "Daderot",
+      "credit": "Daderot · CC0",
+      "kind": "Images",
+      "label": "Nimrud · Assyrian relief from the Palace of Ashurnasirpal II (completed in 879 BC), excavated by Austen Henry Layard at Nimrud, Iraq. Now exhibited in the Hood Museum of Art, Dartmouth College, Hanover, New…",
+      "license": "CC0",
+      "place": "Nimrud",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Assyrian_Relief_2_from_the_Palace_of_Ashurnasirpal_II_-_Hood_Museum_of_Art_-_DSC09127.JPG/500px-Assyrian_Relief_2_from_the_Palace_of_Ashurnasirpal_II_-_Hood_Museum_of_Art_-_DSC09127.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Assyrian_Relief_2_from_the_Palace_of_Ashurnasirpal_II_-_Hood_Museum_of_Art_-_DSC09127.JPG"
+    },
+    {
+      "author": "Zunkir",
+      "credit": "Zunkir · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nimrud · Royal seal impression, Assyrian Empire, on clay, about 858-824 BC. Nimrud, Ashmolean Museum.",
+      "license": "CC BY-SA 4.0",
+      "place": "Nimrud",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Assyrian_royal_seal_Nimrud_Ashmolean.jpg/500px-Assyrian_royal_seal_Nimrud_Ashmolean.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Assyrian_royal_seal_Nimrud_Ashmolean.jpg"
+    }
+  ],
+  "site": "Nimrud"
+}

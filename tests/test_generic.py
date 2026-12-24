@@ -16,6 +16,9 @@ GENERIC = {
     # UI and research vocabulary: the relief map layer, settlement evidence, masonry walls
     # (İvriz relief, Barnhouse Settlement, Durrington Walls).
     'relief', 'settlement', 'walls',
+    # Ordinary English words inside new site names (Mausoleum of the First Qin Emperor, Poverty Point, Tomb of the
+    # General, Locmariaquer megaliths, Etowah Indian Mounds, Dolmen de Soto): code uses them in their plain sense.
+    'dolmen', 'first', 'general', 'indian', 'megaliths', 'point', 'tombs',
     # Common nouns in Turkish, Spanish, Quechua, Arabic, Khmer, Japanese and Scots place names:
     # tell/tepe/tepesi/höyük (mound), han (inn, and the underground city Han), cueva (cave), cerro (hill), huaca (shrine), deir (monastery),
     # preah (sacred), beng (pond), chan (plain), kosk (pavilion), mori (forest), odai (heights),

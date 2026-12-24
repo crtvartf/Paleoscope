@@ -1,0 +1,315 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "changling-109ff068",
+      "kind": "observation",
+      "note": "Within the enclosure survey found 6 building sites and 285 outer pits around the two mounds.",
+      "old": -1,
+      "part": "pits",
+      "place": "Changling",
+      "quote": "陵园内发现建筑遗址6处、外藏坑285座，分布在帝、后陵周围。",
+      "source": {
+        "class": "curated",
+        "credit": "Sichuan University School of History and Culture · 2021",
+        "title": "四川大学汉唐考古研习会（第一期）•汉唐陵墓 会议纪要 (report by Jiao Nanfeng)",
+        "url": "https://historytourism.scu.edu.cn/info/1017/4608.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "changling-32398459",
+      "kind": "observation",
+      "note": "The walled town north of the enclosure measures 2,170.5 m north-south by 1,359.2 m east-west and has no east wall.",
+      "old": -1,
+      "part": "town",
+      "place": "Changling",
+      "quote": "长陵邑遗址平面呈长方形，未发现东城墙，南北长2170.5米，东西宽1359.2米，墙外设有壕沟。",
+      "source": {
+        "class": "curated",
+        "credit": "Sichuan University School of History and Culture · 2021",
+        "title": "四川大学汉唐考古研习会（第一期）•汉唐陵墓 会议纪要 (report by Jiao Nanfeng)",
+        "url": "https://historytourism.scu.edu.cn/info/1017/4608.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "changling-49c1514b",
+      "kind": "interpretation",
+      "note": "Jiao Nanfeng counts Changling among the imperial tombs identified directly by written finds: eave tiles reading Changling west and Changling east collected at the enclosure wall and among the satellite tombs.",
+      "old": -1,
+      "part": "identification",
+      "place": "Changling",
+      "quote": "汉高祖长陵：1982年石兴邦、马建熙、孙德润调查长陵，在“长陵陵园西墙发现下水道的地方采集”到“长陵西当”",
+      "source": {
+        "class": "curated",
+        "credit": "Jiao Nanfeng · 2020 (via Institute of Archaeology CASS, kaogu.cn)",
+        "title": "焦南峰：汉成帝延陵名位补证",
+        "url": "https://www.sohu.com/a/383068085_199807"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "changling-517f66d8",
+      "kind": "observation",
+      "note": "The western mound is a truncated pyramid of rammed loess, still 33 m high, measuring 153 m east-west by 135 m north-south at the base and 55 by 35 m at the top.",
+      "old": -1,
+      "part": "mound",
+      "place": "Gaozu mound",
+      "quote": "Changling Mausoleum was built of rammed loess in a truncated pyramid shape and still stands 33 meters high today. According to measurements, the base of the tumulus is 153 meters wide east-west and 135 meters long north-south",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Changling Mausoleum (Mausoleum of Emperor Gaozu of Han)",
+        "url": "https://baike.baidu.com/en/item/Changling%20Mausoleum/20537"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "changling-59c5f33d",
+      "kind": "observation",
+      "note": "The burial mounds are built of rammed earth in a pyramid shape; the emperor's mound is about 32 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Gaozu mound",
+      "quote": "The burial mounds are built of rammed earth in pyramids shape. The emperors tomb is about 32 meters high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Han Changling",
+        "url": "https://en.wikipedia.org/wiki/Han_Changling"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "changling-8dfec75e",
+      "kind": "observation",
+      "note": "A rammed-earth wall remnant 600 m long, 6 m wide and 3 m high still stands on the west side; six large hall sites lie in the corners and along the south wall.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Changling",
+      "quote": "Standing on the ground of the west city wall are the remains of a rammed-earth mound that is 600 meters long, six meters wide and three meters tall.",
+      "source": {
+        "class": "curated",
+        "credit": "Ministry of Culture of the PRC, chinaculture.org · 2008",
+        "title": "Changling Mausoleum",
+        "url": "https://en.chinaculture.org/library/2008-02/15/content_32614.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "changling-8e17a37a",
+      "kind": "phase",
+      "note": "Emperor Gaozu died in 195 BC and was buried at Changling.",
+      "old": 2195,
+      "part": "dating",
+      "place": "Changling",
+      "quote": "reigned from 202 BC until he died of illness in 195 BC when he was buried in Chang Mausoleum.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Han Changling",
+        "url": "https://en.wikipedia.org/wiki/Han_Changling"
+      },
+      "young": 2195
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "changling-8f359428",
+      "kind": "observation",
+      "note": "The second mound lies 280 m southeast of the first, has the same shape, and measures 150 by 130 m at the base, 50 by 30 m at the top and 30.7 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Empress Lü mound",
+      "quote": "The base of its tumulus measures 150 meters east-west and 130 meters north-south; the top measures 50 meters east-west and 30 meters north-south; the tumulus is 30.7 meters high.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Changling Mausoleum (Mausoleum of Emperor Gaozu of Han)",
+        "url": "https://baike.baidu.com/en/item/Changling%20Mausoleum/20537"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "changling-a8bb68f4",
+      "kind": "interpretation",
+      "note": "The English Wikipedia overview says the Western Han mounds are identified mainly from the texts of the steles erected in front of them, not by excavation.",
+      "old": -1,
+      "part": "identification",
+      "place": "Changling",
+      "quote": "The identification of the burial mounds is mainly based on texts from the stele erected in front of each grave.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Han dynasty imperial tombs",
+        "url": "https://en.wikipedia.org/wiki/Western_Han_dynasty_imperial_tombs"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "changling-a954cad7",
+      "kind": "observation",
+      "note": "The satellite tomb area stretches about 7.5 km east of the enclosure; 123 satellite tombs in 8 rows are confirmed, 41 of them still with mounds.",
+      "old": -1,
+      "part": "satellite tombs",
+      "place": "Changling",
+      "quote": "长陵陵区发现、确认陪葬墓123座，南北向成排分布，共8排。地表现存封土41座，16座封土下有两座墓葬",
+      "source": {
+        "class": "curated",
+        "credit": "Sichuan University School of History and Culture · 2021",
+        "title": "四川大学汉唐考古研习会（第一期）•汉唐陵墓 会议纪要 (report by Jiao Nanfeng)",
+        "url": "https://historytourism.scu.edu.cn/info/1017/4608.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "changling-c4ebbab8",
+      "kind": "interpretation",
+      "note": "Baidu Baike reads the near-equal size of the two mounds as a sign of Empress Lü's political standing; no later Western Han empress received a mound of this size.",
+      "old": -1,
+      "part": "mound",
+      "place": "Changling",
+      "quote": "Changling Mausoleum contains two tomb mounds placed side by side for Liu Bang, Emperor Gaozu of Han, and Empress Lü Zhi, and the mounds of the two tombs are almost identical in size.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Changling Mausoleum (Mausoleum of Emperor Gaozu of Han)",
+        "url": "https://baike.baidu.com/en/item/Changling%20Mausoleum/20537"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "changling-d9b45e87",
+      "kind": "interpretation",
+      "note": "Baidu Baike reports that the Red Eyebrows army dug into both mounds in the late Western Han.",
+      "old": -1,
+      "part": "later disturbance",
+      "place": "Changling",
+      "quote": "In the late Western Han, the Red Eyebrows Army attacked Chang’an, massacred the city’s inhabitants and set fires, and then turned to excavate Changling Mausoleum.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Changling Mausoleum (Mausoleum of Emperor Gaozu of Han)",
+        "url": "https://baike.baidu.com/en/item/Changling%20Mausoleum/20537"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "changling-dc730da4",
+      "kind": "observation",
+      "note": "The enclosure measures 1,000 m north-south by 900 m east-west; a gate 23 m wide sits in the middle of the west wall, where a rammed-earth wall stretch 600 m long, 6 m wide and 3 m high survives.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Changling",
+      "quote": "The mausoleum park is rectangular in plan, measuring 1,000 meters north-south and 900 meters east-west. At the exact center of the west wall, the site of a city gate 23 meters wide was discovered.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Changling Mausoleum (Mausoleum of Emperor Gaozu of Han)",
+        "url": "https://baike.baidu.com/en/item/Changling%20Mausoleum/20537"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "changling-e6696463",
+      "kind": "observation",
+      "note": "Both mounds are truncated (fu dou) mounds over shafts with four ramps each, the eastern ramp being the main one.",
+      "old": -1,
+      "part": "mound",
+      "place": "Changling",
+      "quote": "帝、后陵分别位于陵园中部偏西、东南部，封土均为覆斗形，墓葬形制为“亚”字形，各有四条墓道，东墓道为主墓道。",
+      "source": {
+        "class": "curated",
+        "credit": "Sichuan University School of History and Culture · 2021",
+        "title": "四川大学汉唐考古研习会（第一期）•汉唐陵墓 会议纪要 (report by Jiao Nanfeng)",
+        "url": "https://historytourism.scu.edu.cn/info/1017/4608.htm"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Sohan Dsouza",
+      "credit": "Sohan Dsouza · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Changling · 汉长陵 - 丘",
+      "license": "CC BY-SA 4.0",
+      "place": "Changling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/%E6%B1%89%E9%95%BF%E9%99%B5_-_%E4%B8%98.JPG/500px-%E6%B1%89%E9%95%BF%E9%99%B5_-_%E4%B8%98.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E9%95%BF%E9%99%B5_-_%E4%B8%98.JPG"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Changling · Changling - Grab des Kaisers",
+      "license": "CC0",
+      "place": "Changling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Changling_1.jpg/500px-Changling_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Changling_1.jpg"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Changling · Changling - Grab der Kaiserin",
+      "license": "CC0",
+      "place": "Changling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Changling_2.jpg/500px-Changling_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Changling_2.jpg"
+    },
+    {
+      "author": "申威隆",
+      "credit": "申威隆 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Changling · 左侧为吕后墓，右侧为刘邦墓",
+      "license": "CC BY-SA 3.0",
+      "place": "Changling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/%E5%88%98%E9%82%A6%E4%B8%8E%E5%90%95%E5%90%8E%E7%9A%84%E9%95%BF%E9%99%B5.png/500px-%E5%88%98%E9%82%A6%E4%B8%8E%E5%90%95%E5%90%8E%E7%9A%84%E9%95%BF%E9%99%B5.png",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%88%98%E9%82%A6%E4%B8%8E%E5%90%95%E5%90%8E%E7%9A%84%E9%95%BF%E9%99%B5.png"
+    }
+  ],
+  "site": "Changling"
+}

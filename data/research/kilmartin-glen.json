@@ -1,0 +1,312 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "kilmartin-glen-03480492",
+      "kind": "observation",
+      "note": "Historic Environment Scotland gives the cairn line as two kilometres, from Glebe Cairn to Ri Cruin.",
+      "old": -1,
+      "part": "linear cemetery",
+      "place": "Kilmartin Glen",
+      "quote": "They form a two kilometer line across the valley floor, from Glebe Cairn in the north to Ri Cruin in the south.",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Kilmartin Glen: Dunchraigaig Cairn, history and stories",
+        "url": "https://www.historicenvironment.scot/visit/all/kilmartin-glen-dunchraigaig-cairn/history-and-stories/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kilmartin-glen-22110c07",
+      "kind": "interpretation",
+      "note": "Alexander Thom read the Nether Largie stones as a lunar observatory for predicting eclipses.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Nether Largie standing stones",
+      "quote": "He clarified his hypothesis that it was a lunar observatory for predicting eclipses.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kilmartin Glen",
+        "url": "https://en.wikipedia.org/wiki/Kilmartin_Glen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kilmartin-glen-3983cf85",
+      "kind": "interpretation",
+      "note": "Jon Patrick (1979) found reasonable grounds to doubt any deliberate astronomical orientation.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Nether Largie standing stones",
+      "quote": "that there are reasonable grounds for doubting that the Kilmartin Stones were deliberately orientated on the occurrence of any type of astronomical phenomena",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kilmartin Glen",
+        "url": "https://en.wikipedia.org/wiki/Kilmartin_Glen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kilmartin-glen-425348f2",
+      "kind": "phase",
+      "note": "Temple Wood was first used about 3500-3000 BC, when a timber circle was built.",
+      "old": 5500,
+      "part": "construction sequence and reuse",
+      "place": "Temple Wood",
+      "quote": "The earliest remains on the site indicate it was first used in about 3500–3000 BC, when a timber circle was built.",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Kilmartin Glen: Temple Wood Stone Circle history",
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-temple-wood-stone-circle/history/"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "petro"
+      ],
+      "id": "kilmartin-glen-45220506",
+      "kind": "phase",
+      "note": "About 3000 BC an oval setting of 22 standing stones was built at Temple Wood; one has a spiral motif.",
+      "old": 5000,
+      "part": "stone circle",
+      "place": "Temple Wood",
+      "quote": "In about 3000 BC an oval setting of 22 standing stones was built south-west of the timber circle. One is marked with a spiral motif, similar to those found in Irish passage-grave art",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Kilmartin Glen: Temple Wood Stone Circle history",
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-temple-wood-stone-circle/history/"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "kilmartin-glen-4c2a0123",
+      "kind": "observation",
+      "note": "The line of cairns runs over three miles south-by-southwest of the village.",
+      "old": -1,
+      "part": "linear cemetery",
+      "place": "Kilmartin Glen",
+      "quote": "The most visible feature of the Kilmartin Glen is the linear arrangement of cairns, running over three miles (five kilometres) south-by-southwest of the village.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kilmartin Glen",
+        "url": "https://en.wikipedia.org/wiki/Kilmartin_Glen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "kilmartin-glen-6facc246",
+      "kind": "observation",
+      "note": "Carvings inside Dunchraigaig Cairn, thought 4,000 to 5,000 years old, show two male red deer.",
+      "old": -1,
+      "part": "carvings",
+      "place": "Dunchraigaig Cairn",
+      "quote": "In 2021, the earliest known animal carvings in Scotland were discovered inside the cairn by visitor Hamish Fenton. Thought to be between 4,000 and 5,000-years-old, they include depictions of two male red deer",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Kilmartin Glen: Dunchraigaig Cairn, history and stories",
+        "url": "https://www.historicenvironment.scot/visit/all/kilmartin-glen-dunchraigaig-cairn/history-and-stories/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "kilmartin-glen-7a758a9d",
+      "kind": "observation",
+      "note": "The Nether Largie standing stones are four menhirs in pairs about 70 m apart with one in the middle.",
+      "old": -1,
+      "part": "standing stones",
+      "place": "Nether Largie standing stones",
+      "quote": "Nether Largie standing stones are located southeast of Temple Wood stone circle and are composed of four menhirs, arranged in pairs an approximately 70 metres apart, with a single menhir in the middle.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kilmartin Glen",
+        "url": "https://en.wikipedia.org/wiki/Kilmartin_Glen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "kilmartin-glen-9912617a",
+      "kind": "observation",
+      "note": "The southern Temple Wood circle has 13 standing stones about 12 m across.",
+      "old": -1,
+      "part": "stone circle",
+      "place": "Temple Wood",
+      "quote": "The southern circle contains a ring of 13 standing stones about 12 metres (40 feet) in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple Wood",
+        "url": "https://en.wikipedia.org/wiki/Temple_Wood"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "kilmartin-glen-9baed348",
+      "kind": "observation",
+      "note": "Nether Largie South was probably about 40 m across and 4 m high before stone robbing.",
+      "old": -1,
+      "part": "chambered cairn",
+      "place": "Nether Largie South",
+      "quote": "The cairn was probably originally around 40m in diameter and 4m high, although stone robbing has reduced its size.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kilmartin Glen",
+        "url": "https://en.wikipedia.org/wiki/Kilmartin_Glen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "point",
+        "ceramic",
+        "pigment"
+      ],
+      "id": "kilmartin-glen-cdace8bc",
+      "kind": "observation",
+      "note": "Temple Wood graves held barbed-and-tanged arrowheads, a decorated Beaker and yellow and red ochre.",
+      "old": -1,
+      "part": "burials",
+      "place": "Temple Wood",
+      "quote": "Grave goods were found, including barbed-and-tanged arrowheads, a finely decorated Beaker, and yellow and red ochre.",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Kilmartin Glen: Temple Wood Stone Circle history",
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/kilmartin-glen-temple-wood-stone-circle/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kilmartin-glen-e09fc508",
+      "kind": "observation",
+      "note": "More than 800 ancient monuments lie within a six-mile radius of Kilmartin village, 150 of them prehistoric.",
+      "old": -1,
+      "part": "general",
+      "place": "Kilmartin Glen",
+      "quote": "There are more than 800 ancient monuments within a six-mile (ten-kilometre) radius of the village, with 150 monuments being prehistoric.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kilmartin Glen",
+        "url": "https://en.wikipedia.org/wiki/Kilmartin_Glen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kilmartin-glen-f997db4a",
+      "kind": "observation",
+      "note": "Its chamber, split into four by floor slabs, is over 6 m long, about 1.7 m high and 1.8 m wide narrowing to 1.5 m.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Nether Largie South",
+      "quote": "The internal chamber, subdivided into four by floor slabs, is over 6m long, around 1.7m high, and 1.8m wide at its northern end, tapering to 1.5m.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kilmartin Glen",
+        "url": "https://en.wikipedia.org/wiki/Kilmartin_Glen"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "tumulus",
+        "petro"
+      ],
+      "id": "kilmartin-glen-fbee172c",
+      "kind": "observation",
+      "note": "The monuments include standing stones, a henge, cists and a line of five burial cairns; several, and many natural rocks, carry cup and ring marks.",
+      "old": -1,
+      "part": "general",
+      "place": "Kilmartin Glen",
+      "quote": "Monuments include standing stones, a henge monument, numerous cists, and a \"linear cemetery\" comprising five burial cairns. Several of these, as well as many natural rocks, are decorated with cup and ring marks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Kilmartin Glen",
+        "url": "https://en.wikipedia.org/wiki/Kilmartin_Glen"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Otter",
+      "credit": "Otter · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Kilmartin Glen · Dunadd Fort, Kilmartin Glen, Scotland - view from fort",
+      "license": "CC BY-SA 3.0",
+      "place": "Kilmartin Glen",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Dunadd_Fort_-_view.jpg/500px-Dunadd_Fort_-_view.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dunadd_Fort_-_view.jpg"
+    },
+    {
+      "author": "Laurence Nolan, aka User:Lnolan",
+      "credit": "Laurence Nolan, aka User:Lnolan · CC BY 2.5",
+      "kind": "Images",
+      "label": "Kilmartin Glen · View of Kilmartin Glen south from Kilmartin village churchyard.",
+      "license": "CC BY 2.5",
+      "place": "Kilmartin Glen",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Kilmartin_glen_2006.jpg/500px-Kilmartin_glen_2006.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kilmartin_glen_2006.jpg"
+    },
+    {
+      "author": "Kenny Davidson",
+      "credit": "Kenny Davidson · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Kilmartin Glen · Nether Largie standing stones in Kilmartin, Argyll",
+      "license": "CC BY-SA 2.5",
+      "place": "Kilmartin Glen",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Nether_Largie.jpg/500px-Nether_Largie.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nether_Largie.jpg"
+    }
+  ],
+  "site": "Kilmartin Glen"
+}

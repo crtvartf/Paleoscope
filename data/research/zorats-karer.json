@@ -1,0 +1,326 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "metal",
+        "ceramic"
+      ],
+      "id": "zorats-karer-06fc67e5",
+      "kind": "observation",
+      "note": "A central mound in the complex held a tomb with swords, fragments of horse harness and pottery.",
+      "old": -1,
+      "part": "central mound",
+      "place": "Zorats Karer",
+      "quote": "A central kurgan (burial mound) inside the complex was excavated during the 20th century and yielded a tomb with swords, fragments of horse harness and pottery , consistent with the burial of an elite warrior.",
+      "source": {
+        "class": "independent",
+        "credit": "Armenian Tour",
+        "title": "Zorats Karer, Armenia — Carahunge & Armenian Stonehenge",
+        "url": "https://armenian-tour.ru/en/zorats-karer-carahunge/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "zorats-karer-07670dde",
+      "kind": "observation",
+      "note": "The 47 holes in 37 stones are 4 to 7 cm in diameter and drilled clean through, mostly in the north and south arms rather than the central ring.",
+      "old": -1,
+      "part": "perforations",
+      "place": "Zorats Karer",
+      "quote": "Thirty-seven of the stones have small holes drilled clean through them — 47 holes in total, 4 to 7 centimetres in diameter, mostly on the stones in the north and south arms (not in the central ring).",
+      "source": {
+        "class": "independent",
+        "credit": "Armenian Tour",
+        "title": "Zorats Karer, Armenia — Carahunge & Armenian Stonehenge",
+        "url": "https://armenian-tour.ru/en/zorats-karer-carahunge/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "zorats-karer-0a870383",
+      "kind": "observation",
+      "note": "A 2020 survey measured and scanned the stones and recorded 30 previously undocumented stones.",
+      "old": -1,
+      "part": "general",
+      "place": "Zorats Karer",
+      "quote": "Public Radio of Armenia reports that 30 previously undocumented stones were discovered at a prehistoric monument known as Carahunge or Zorats Karer during a survey conducted by researchers from the Byurakan Observatory and the Armenian National University of Architecture and Construction.",
+      "source": {
+        "class": "independent",
+        "credit": "Archaeology Magazine (Archaeological Institute of America) · 2020",
+        "title": "Researchers Survey “Armenian Stonehenge”",
+        "url": "https://archaeology.org/news/2020/08/11/200811-armenia-carahunge-survey/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "zorats-karer-21c614d8",
+      "kind": "observation",
+      "note": "About 80 stones have a circular hole; 37 holed stones with 47 holes in total are still standing.",
+      "old": -1,
+      "part": "perforations",
+      "place": "Zorats Karer",
+      "quote": "About 80 (or around 1/3) of the stones feature a circular hole. Only 37 of those stones, with a total of 47 holes, are still standing.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carahunge",
+        "url": "https://en.wikipedia.org/wiki/Carahunge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "circle"
+      ],
+      "id": "zorats-karer-4b921425",
+      "kind": "observation",
+      "note": "The monument consists of a central circle, a north arm, a south arm, a north-east alley, a chord across the circle and separate standing stones.",
+      "old": -1,
+      "part": "layout",
+      "place": "Zorats Karer",
+      "quote": "The Carahunge monument consists of the central circle, the north arm, the south arm, the north–east alley, the chord across the circle, and separated standing stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carahunge",
+        "url": "https://en.wikipedia.org/wiki/Carahunge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "hole"
+      ],
+      "id": "zorats-karer-527bb4ec",
+      "kind": "observation",
+      "note": "North of the main ring runs a 136 m row of 80 upright stones, 49 of which have holes.",
+      "old": -1,
+      "part": "north arm",
+      "place": "Zorats Karer",
+      "quote": "Thus – to the north from the main ring goes 136 m long wall of 80 upright stones. 49 stones have holes.",
+      "source": {
+        "class": "independent",
+        "credit": "Wondermondo",
+        "title": "Karahunj (Zorats Karer)",
+        "url": "https://www.wondermondo.com/karahunj-zorats-karer/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zorats-karer-74533c4f",
+      "kind": "interpretation",
+      "note": "Archaeoastronomers linked 17 stones to solstice and equinox sunrises or sunsets and 14 to lunar extremes.",
+      "old": -1,
+      "part": "sky alignments",
+      "place": "Zorats Karer",
+      "quote": "Seventeen of the stones were associated with observations of sunrise or sunset at the solstices and equinoxes, and 14 with the lunar extremes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carahunge",
+        "url": "https://en.wikipedia.org/wiki/Carahunge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "zorats-karer-7537281c",
+      "kind": "observation",
+      "note": "In three stones the hole enters from the side, turns at a right angle and runs upward.",
+      "old": -1,
+      "part": "perforations",
+      "place": "Zorats Karer",
+      "quote": "In three cases holes enter the stone from the side and then turn in a right angle and go upwards.",
+      "source": {
+        "class": "independent",
+        "credit": "Wondermondo",
+        "title": "Karahunj (Zorats Karer)",
+        "url": "https://www.wondermondo.com/karahunj-zorats-karer/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "menhir"
+      ],
+      "id": "zorats-karer-8498bd8b",
+      "kind": "observation",
+      "note": "The central ellipse has about 40 stones in a long oval, none of them holed.",
+      "old": -1,
+      "part": "central ellipse",
+      "place": "Zorats Karer",
+      "quote": "The central ellipse is built from about 40 stones laid out in a long oval. None of the stones in the central ring have holes.",
+      "source": {
+        "class": "independent",
+        "credit": "Armenian Tour",
+        "title": "Zorats Karer, Armenia — Carahunge & Armenian Stonehenge",
+        "url": "https://armenian-tour.ru/en/zorats-karer-carahunge/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zorats-karer-908c75aa",
+      "kind": "interpretation",
+      "note": "Stephan Kroll read the stone rows as the remains of a rubble-and-loam wall, possibly Hellenistic, with the uprights as reinforcements.",
+      "old": -1,
+      "part": "stone rows",
+      "place": "Zorats Karer",
+      "quote": "Team leader Stephan Kroll also concluded that the lines of stones were the remains of a city wall, possibly from the Hellenistic period, that had been constructed mostly of rubble and loam, and in which the upright stones had acted as reinforcements.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carahunge",
+        "url": "https://en.wikipedia.org/wiki/Carahunge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "zorats-karer-bf7de35c",
+      "kind": "observation",
+      "note": "The inner surfaces of the holes are much better preserved than the outer stone surfaces, so the holes may not be prehistoric.",
+      "old": -1,
+      "part": "perforations",
+      "place": "Zorats Karer",
+      "quote": "The inner surfaces of the holes bored into some of the stones are much better preserved than the outer surfaces. Since the holes are relatively unweathered, they may not be prehistoric in origin, so conjectures about their purpose must remain provisional.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carahunge",
+        "url": "https://en.wikipedia.org/wiki/Carahunge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zorats-karer-c1e95863",
+      "kind": "interpretation",
+      "note": "González-Garcia concluded that the archaeoastronomical claims are untenable, since the holes would need inserted sighting tubes for which there is no evidence.",
+      "old": -1,
+      "part": "sky alignments",
+      "place": "Zorats Karer",
+      "quote": "As a consequence, González-Garcia concluded that the archaeoastronomical claims for the site are untenable, although further investigations to determine the astronomical potential of Carahunge and similar sites are merited.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carahunge",
+        "url": "https://en.wikipedia.org/wiki/Carahunge"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zorats-karer-ce5d0877",
+      "kind": "phase",
+      "note": "A 2000 LMU Munich survey dated the monumental burials to the Middle Bronze Age, c. 2000-1500 BCE, through the Iron Age.",
+      "old": 4000,
+      "part": "dating",
+      "place": "Zorats Karer",
+      "quote": "The 2000 archaeological survey by the Institute of Near Eastern Archaeology at LMU Munich , led by Stephan Kroll, dated the monumental burials to the Middle Bronze Age (c. 2000–1500 BCE) through the Iron Age",
+      "source": {
+        "class": "independent",
+        "credit": "Armenian Tour",
+        "title": "Zorats Karer, Armenia — Carahunge & Armenian Stonehenge",
+        "url": "https://armenian-tour.ru/en/zorats-karer-carahunge/"
+      },
+      "young": 3500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "megablock",
+        "menhir"
+      ],
+      "id": "zorats-karer-d8862c37",
+      "kind": "observation",
+      "note": "The stones are basalt (andesite), 0.5 to 3 m high above ground and weigh up to 10 tons.",
+      "old": -1,
+      "part": "standing stones",
+      "place": "Zorats Karer",
+      "quote": "The stones are basalt (andesite), eroded by time and covered with moss and lichen of many colours. The heights of the stones above ground-level varies from 0.5 to 3 m, and their weights range up to 10 tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carahunge",
+        "url": "https://en.wikipedia.org/wiki/Carahunge"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Aleksey Chalabyan a.k.a Xelgen",
+      "credit": "Aleksey Chalabyan a.k.a Xelgen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Zorats Karer · This is a photo of a monument in Armenia identified by the ID",
+      "license": "CC BY-SA 4.0",
+      "place": "Zorats Karer",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Aerial_view_of_Zorats_Karer%2C_June_2022_cropped.jpg/500px-Aerial_view_of_Zorats_Karer%2C_June_2022_cropped.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Zorats_Karer,_June_2022_cropped.jpg"
+    },
+    {
+      "author": "MariSha",
+      "credit": "MariSha · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Zorats Karer · Zorats Karer",
+      "license": "CC BY-SA 2.0",
+      "place": "Zorats Karer",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Armenian_Qarhunj01.jpg/500px-Armenian_Qarhunj01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Armenian_Qarhunj01.jpg"
+    },
+    {
+      "author": "Armen Manukov",
+      "credit": "Armen Manukov · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Zorats Karer · This is a photo of a monument in Armenia identified by the ID",
+      "license": "CC BY-SA 3.0",
+      "place": "Zorats Karer",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Karahunj_%28Zorats_Karer%295.JPG/500px-Karahunj_%28Zorats_Karer%295.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Karahunj_(Zorats_Karer)5.JPG"
+    },
+    {
+      "author": "Rita Willaert from Belgium",
+      "credit": "Rita Willaert from Belgium · CC BY 2.0",
+      "kind": "Images",
+      "label": "Zorats Karer · One of the standing stones that is part of the Zorats Karer Stone Age henge in Armenia",
+      "license": "CC BY 2.0",
+      "place": "Zorats Karer",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Zorats_Karer_2008%2C_one_of_the_standing_stones.jpg/500px-Zorats_Karer_2008%2C_one_of_the_standing_stones.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Zorats_Karer_2008,_one_of_the_standing_stones.jpg"
+    }
+  ],
+  "site": "Zorats Karer"
+}

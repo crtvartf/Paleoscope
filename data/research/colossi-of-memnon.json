@@ -1,0 +1,320 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "colossi-of-memnon-2032b015",
+      "kind": "observation",
+      "note": "Around 1200 BC an earthquake toppled the temple; archaeoseismologists found its traces.",
+      "old": 3200,
+      "part": "catastrophe trace",
+      "place": "Mortuary Temple of Amenhotep III",
+      "quote": "Some 150 years after its achievement, around 1200 BC, the temple was toppled by a heavy earthquake, traces of which were revealed by the archaeo-seismologists of the Armenian Academy of Sciences with whom we work in cooperation since 2007.",
+      "source": {
+        "class": "curated",
+        "credit": "Sourouzian, López Marcos et al., Colossi of Memnon and Amenhotep III Temple Conservation Project",
+        "title": "Conservation work at the temple of Amenhotep III at Thebes",
+        "url": "https://lisa.gerda-henkel-stiftung.de/conservation_work_at_the_temple_of_amenhotep_iii_at_thebes_by_the_colossi_of_memnon_and_amenhotep_iii_temple_conservation_project?nav_id=6722&language=en"
+      },
+      "young": 3200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "colossi-of-memnon-34b941ec",
+      "kind": "observation",
+      "note": "The quartzite colossi of the Second Pylon fell on their right flank and broke into many large pieces and thousands of fragments.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Mortuary Temple of Amenhotep III",
+      "quote": "Fallen on their right flank in S-E direction, they remained lying in front of the Second Pylon, broken into many large pieces and thousands of small fragments.",
+      "source": {
+        "class": "curated",
+        "credit": "Sourouzian, López Marcos et al., Colossi of Memnon and Amenhotep III Temple Conservation Project",
+        "title": "Conservation work at the temple of Amenhotep III at Thebes",
+        "url": "https://lisa.gerda-henkel-stiftung.de/conservation_work_at_the_temple_of_amenhotep_iii_at_thebes_by_the_colossi_of_memnon_and_amenhotep_iii_temple_conservation_project?nav_id=6722&language=en"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "megablock"
+      ],
+      "id": "colossi-of-memnon-3d9a4c24",
+      "kind": "observation",
+      "note": "With their 4 m stone platforms the colossi reach 18 m and weigh an estimated 720 tons each.",
+      "old": -1,
+      "part": "statues",
+      "place": "Colossi of Memnon",
+      "quote": "Including the stone platforms on which they stand – themselves about 4 m (13 ft) – the colossi reach 18 m (60 ft) in height and weigh an estimated 720 tons each.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Colossi of Memnon",
+        "url": "https://en.wikipedia.org/wiki/Colossi_of_Memnon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "colossi-of-memnon-3e09dc89",
+      "kind": "observation",
+      "note": "The southern statue is a single stone; the northern one is cracked in its lower half and above the waist is 5 tiers of stone.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Colossi of Memnon",
+      "quote": "The southern statue comprises a single piece of stone, but the northern figure has a large extensive crack in the lower half and above the waist consists of 5 tiers of stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Colossi of Memnon",
+        "url": "https://en.wikipedia.org/wiki/Colossi_of_Memnon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "colossi-of-memnon-43f5e5e8",
+      "kind": "observation",
+      "note": "Neutron activation analysis matches the colossi to Gebel el Ahmar near Cairo, not to Aswan, Silsileh or Edfu.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Colossi of Memnon",
+      "quote": "Neutron activation analysis of samples from the colossi shows them to be distinctly different from samples obtained from the three known quarries near Aswan and from the quarries near Silsileh and Edfu, but very similar to samples obtained from Gebel el Ahmar.",
+      "source": {
+        "class": "curated",
+        "credit": "Heizer, Stross, Hester et al. · 1973",
+        "title": "The Colossi of Memnon Revisited: Recent research has established the source of the stone of the two 720-ton statues at Thebes",
+        "url": "https://doi.org/10.1126/science.182.4118.1219"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "colossi-of-memnon-5880538a",
+      "kind": "observation",
+      "note": "The blocks used to rebuild the northern colossus came from a different deposit than Gebel el Ahmar.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Colossi of Memnon",
+      "quote": "The blocks used by the engineers of Septimius Severus to reconstruct the north colossus were shown by neutron activation analysis to have originated from a deposit other than Gebel el Ahmar.",
+      "source": {
+        "class": "curated",
+        "credit": "Heizer, Stross, Hester et al. · 1973",
+        "title": "The Colossi of Memnon Revisited: Recent research has established the source of the stone of the two 720-ton statues at Thebes",
+        "url": "https://doi.org/10.1126/science.182.4118.1219"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "colossi-of-memnon-79cc03d6",
+      "kind": "observation",
+      "note": "The side panels of the thrones depict the Nile god Hapi.",
+      "old": -1,
+      "part": "relief",
+      "place": "Colossi of Memnon",
+      "quote": "The side panels depict the Nile god Hapi.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Colossi of Memnon",
+        "url": "https://en.wikipedia.org/wiki/Colossi_of_Memnon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "colossi-of-memnon-7c3f3c98",
+      "kind": "interpretation",
+      "note": "Wikipedia explains the sound once heard from the northern statue as heating and dew evaporating inside the porous rock.",
+      "old": -1,
+      "part": "acoustics",
+      "place": "Colossi of Memnon",
+      "quote": "If natural, the sound was probably caused by rising temperatures and the evaporation of dew inside the porous rock.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Colossi of Memnon",
+        "url": "https://en.wikipedia.org/wiki/Colossi_of_Memnon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "colossi-of-memnon-892b1fd9",
+      "kind": "observation",
+      "note": "In 27 BCE an earthquake reportedly broke the northern colossus from the waist up and cracked its lower half.",
+      "old": 2027,
+      "part": "catastrophe trace",
+      "place": "Colossi of Memnon",
+      "quote": "In 27 BCE, a large earthquake reportedly shattered the northern colossus, collapsing it from the waist up and cracking the lower half.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Colossi of Memnon",
+        "url": "https://en.wikipedia.org/wiki/Colossi_of_Memnon"
+      },
+      "young": 2027
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "colossi-of-memnon-b03bcd51",
+      "kind": "observation",
+      "note": "The statues are quartzite sandstone quarried at el-Gabal el-Ahmar near Cairo and moved 675 km overland to Thebes.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Colossi of Memnon",
+      "quote": "The statues are made from blocks of quartzite sandstone which was quarried at el-Gabal el-Ahmar (near modern-day Cairo) and transported 675 km (420 mi) overland to Thebes (Luxor).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Colossi of Memnon",
+        "url": "https://en.wikipedia.org/wiki/Colossi_of_Memnon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "colossi-of-memnon-c993cd90",
+      "kind": "interpretation",
+      "note": "Before the analysis, archaeologists thought the quartzite came from near Aswan, about 100 miles away.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Colossi of Memnon",
+      "quote": "Archaeologists thought that the quartzite had come from a quarry 100 miles away near Aswan.",
+      "source": {
+        "class": "independent",
+        "credit": "Lawrence Berkeley National Laboratory",
+        "title": "Nuclear Physics Sheds Light on Ancient Archaeological Mysteries",
+        "url": "https://www2.lbl.gov/Science-Articles/Archive/nuclear-archaeology.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "colossi-of-memnon-cd4d5692",
+      "kind": "observation",
+      "note": "Floods disturbed the ruins, which became covered by Nile alluvium up to 3 m above the original temple floor.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Mortuary Temple of Amenhotep III",
+      "quote": "Thereafter the remains were regularly disturbed by floods from the mountain and, during the last centuries, they were covered with alluvial layers of the Nile, up to 3m above original temple ground.",
+      "source": {
+        "class": "curated",
+        "credit": "Sourouzian, López Marcos et al., Colossi of Memnon and Amenhotep III Temple Conservation Project",
+        "title": "Conservation work at the temple of Amenhotep III at Thebes",
+        "url": "https://lisa.gerda-henkel-stiftung.de/conservation_work_at_the_temple_of_amenhotep_iii_at_thebes_by_the_colossi_of_memnon_and_amenhotep_iii_temple_conservation_project?nav_id=6722&language=en"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "colossi-of-memnon-e46dc734",
+      "kind": "observation",
+      "note": "Three shorter figures are carved into the front of each throne beside the legs.",
+      "old": -1,
+      "part": "statues",
+      "place": "Colossi of Memnon",
+      "quote": "Three shorter figures are carved into the front throne alongside his legs: these are his wife Tiye and mother Mutemwiya.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Colossi of Memnon",
+        "url": "https://en.wikipedia.org/wiki/Colossi_of_Memnon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "colossi-of-memnon-ec17b21f",
+      "kind": "phase",
+      "note": "The statues have stood since 1350 BC.",
+      "old": 3350,
+      "part": "general",
+      "place": "Colossi of Memnon",
+      "quote": "They have stood since 1350 BC, and were well known to ancient Greeks and Romans, as well as early modern travelers and Egyptologists.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Colossi of Memnon",
+        "url": "https://en.wikipedia.org/wiki/Colossi_of_Memnon"
+      },
+      "young": 3350
+    }
+  ],
+  "images": [
+    {
+      "author": "Than217 Than Ball",
+      "credit": "Than217 Than Ball · CC BY 3.0",
+      "kind": "Images",
+      "label": "Colossi of Memnon · Amenhotep III's Sitting South Colossus",
+      "license": "CC BY 3.0",
+      "place": "Colossi of Memnon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/AmenhotepIII_South_Colossus.jpg/500px-AmenhotepIII_South_Colossus.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:AmenhotepIII_South_Colossus.jpg"
+    },
+    {
+      "author": "Bernard DUPONT from FRANCE",
+      "credit": "Bernard DUPONT from FRANCE · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Colossi of Memnon · Colossi of Memnon, Western Bank, Luxor, EGYPT Scanned Slide from August 1985",
+      "license": "CC BY-SA 2.0",
+      "place": "Colossi of Memnon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Ancient_Greek_Graffiti_..._%2836688175375%29.jpg/500px-Ancient_Greek_Graffiti_..._%2836688175375%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ancient_Greek_Graffiti_..._(36688175375).jpg"
+    },
+    {
+      "author": "Than217 Than Ball",
+      "credit": "Than217 Than Ball · CC BY 3.0",
+      "kind": "Images",
+      "label": "Colossi of Memnon · Pharaoh Amenhotep III 's Sitting Colossi of Memnon statues at Luxor, Egypt.",
+      "license": "CC BY 3.0",
+      "place": "Colossi of Memnon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Colossi_of_Memnon.jpg/500px-Colossi_of_Memnon.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Colossi_of_Memnon.jpg"
+    },
+    {
+      "author": "Numérisation : Yuu UKIBASHI",
+      "credit": "Numérisation : Yuu UKIBASHI · Public domain",
+      "kind": "Images",
+      "label": "Colossi of Memnon · Stamp of Egypt, 10M, 1914 broadcast.",
+      "license": "Public domain",
+      "place": "Colossi of Memnon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Colossi_of_Memnon_10M.jpg/500px-Colossi_of_Memnon_10M.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Colossi_of_Memnon_10M.jpg"
+    }
+  ],
+  "site": "Colossi of Memnon"
+}

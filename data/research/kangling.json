@@ -1,0 +1,306 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "kangling-0d01e416",
+      "kind": "observation",
+      "note": "At 4.5 to 6 m below the summit the faces step inward to form a second terrace.",
+      "old": -1,
+      "part": "mound",
+      "place": "Kangling",
+      "quote": "在距顶部4.5～6米处，内收形成二层台。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (Shaanxi Academy of Archaeology Han tombs team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "kangling-27fcbd4d",
+      "kind": "observation",
+      "note": "The main mound is a truncated cone with a second terrace, about 220 m along each side at the base, about 55 m at the top, and 36.0 m high today.",
+      "old": -1,
+      "part": "mound",
+      "place": "Kangling",
+      "quote": "帝陵封土位于陵园中央位置，外形呈带二层台的截锥体形状，底部边长约220米左右，顶部边长约55米，现存高度36.0米。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (Shaanxi Academy of Archaeology Han tombs team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kangling-2ec116ce",
+      "kind": "observation",
+      "note": "The smaller mound lies 570 m southeast of the main mound.",
+      "old": -1,
+      "part": "layout",
+      "place": "Kangling",
+      "quote": "其东南570米为皇后王氏陵。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "漢康陵 - 维基百科",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E5%BA%B7%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "kangling-461258da",
+      "kind": "observation",
+      "note": "An older record gives the mound as an inverted-bucket form 216 m east-west by 209 m north-south at the base, 60 m a side at the top and 26.6 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Kangling",
+      "quote": "陵墓为覆斗形，底东西长216米，南北宽209米，顶部边长60米，高26.6米。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "漢康陵 - 维基百科",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E5%BA%B7%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kangling-7fa0e847",
+      "kind": "observation",
+      "note": "Survey found 18 building sites; the largest, north of the smaller mound, measures 290 by 250 m with rammed earth, wall footings, column bases and Han tile debris.",
+      "old": -1,
+      "part": "buildings",
+      "place": "Kangling",
+      "quote": "康陵陵区共发现建筑遗址18处，其中帝陵陵园内9处，后陵陵园内4处，王皇后陵园正北的18号遗址面积最大，南北长290米，宽250米。遗址中有大面积的夯土、夯墙、柱石、汉代瓦片堆积等。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (Shaanxi Academy of Archaeology Han tombs team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kangling-7fb8adba",
+      "kind": "phase",
+      "note": "Emperor Ping reigned from 1 BC until his death in AD 6.",
+      "old": 2001,
+      "part": "construction",
+      "place": "Kangling",
+      "quote": "Emperor Ping of Han (9 BC – 3 February 6 AD), personal names Liu Jizi and later Liu Kan, was the 14th emperor of the Han dynasty of China from 1 BC until his death in AD 6.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Emperor Ping of Han - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Emperor_Ping_of_Han"
+      },
+      "young": 1994
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kangling-88866c98",
+      "kind": "interpretation",
+      "note": "A heritage writer reports that after the Song period the large mound was mistaken for Emperor Yuan's Weiling.",
+      "old": -1,
+      "part": "identification",
+      "place": "Kangling",
+      "quote": "唐代以前，人们明确认为这里是康陵。宋代以后，对西汉帝陵的位置已经不太清楚，由于康陵封土高大，所以被误认为渭陵。",
+      "source": {
+        "class": "independent",
+        "credit": "Shen Weilong · Sohu · 2022",
+        "title": "汉平帝康陵前：寻访清代树立的“汉元帝渭陵”石碑",
+        "url": "https://www.sohu.com/a/527974047_428863"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kangling-97ebf812",
+      "kind": "observation",
+      "note": "An outer rammed-earth enclosure nearly 1700 m north-south and 1420 m east-west surrounds both precincts; its wall is 3.8 m wide and stands about 1 m high.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Kangling",
+      "quote": "康陵陵园将汉平帝陵园、王皇后陵等眾多遺址遺跡围界其中，南北长近1700米，东西宽1420米。园墙为夯筑，宽3.8米，残高1米左右。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (Shaanxi Academy of Archaeology Han tombs team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kangling-9d3d49f4",
+      "kind": "observation",
+      "note": "Beside the north ramp of the smaller mound lie 7 narrow vertical pits, 5 to 19 m long, mostly 1 to 2 m wide and about 5 m deep, holding charcoal and stone chips.",
+      "old": -1,
+      "part": "pits",
+      "place": "Kangling",
+      "quote": "在王皇后陵北墓道两侧，发现条状竖穴外藏坑7座，其长度5～19米，宽大多在1～2米之间，深5米左右，其内包含物有木炭、石渣等。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (Shaanxi Academy of Archaeology Han tombs team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "kangling-a18cf7a8",
+      "kind": "observation",
+      "note": "The smaller mound to the southeast is an inverted-bucket truncated form about 80 m at the base, about 30 m at the top and 11.0 m high, over a four-ramp shaft.",
+      "old": -1,
+      "part": "second mound",
+      "place": "Kangling",
+      "quote": "王皇后陵封土呈“覆斗形”，底部边长约80米，顶部边长30米左右，现存高度11.0米。陵墓形制为“亞”字形，墓道封土以外长度约27～30.7米，宽6～19米，深14米。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (Shaanxi Academy of Archaeology Han tombs team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "kangling-b0a64e7d",
+      "kind": "observation",
+      "note": "The terrace is 6 m wide and 93 m long on the east and west faces and 11.5 m wide and 90 m long on the north and south faces.",
+      "old": -1,
+      "part": "mound",
+      "place": "Kangling",
+      "quote": "为二层台，东西台宽6米，长93米，南北台宽11.5米，长90米。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "漢康陵 - 维基百科",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E5%BA%B7%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "kangling-b856e41a",
+      "kind": "observation",
+      "note": "Survey shows a shaft with four ramps in a 亞 plan; the south ramp is the longest, 41.3 m long and 10 to 21.2 m wide, cored to 12 m depth.",
+      "old": -1,
+      "part": "shaft and ramps",
+      "place": "Kangling",
+      "quote": "陵墓形制为“亞”字形， 其中南墓道最长，勘探数据为长41.3米，宽10～21.2米，钻探深度12米。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (Shaanxi Academy of Archaeology Han tombs team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "kangling-c63ac218",
+      "kind": "interpretation",
+      "note": "Beijing Daily reports that the Qing governor Bi Yuan mislabelled Kangling as Weiling, Weiling as Pingling and Pingling as Kangling.",
+      "old": -1,
+      "part": "identification",
+      "place": "Kangling",
+      "quote": "此外，还将平帝康陵误认为是元帝渭陵，将元帝渭陵误认为是昭帝平陵，将昭帝平陵又误认为是平帝康陵；",
+      "source": {
+        "class": "independent",
+        "credit": "Beijing Daily · 2021",
+        "title": "汉文帝霸陵：延续2000年的错误终于被纠正",
+        "url": "https://xinwen.bjd.com.cn/content/s61c5a2dde4b0b9f572b53270.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "kangling-c96bef07",
+      "kind": "observation",
+      "note": "The English Wikipedia overview describes the Western Han imperial tombs as square or rectangular truncated pyramids of packed earth with a flat top.",
+      "old": -1,
+      "part": "mound",
+      "place": "Kangling",
+      "quote": "The emperor's burial chamber is covered with a large square or rectangular truncated packed earth pyramid with a flat plateau as the top surface.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Han dynasty imperial tombs - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Western_Han_dynasty_imperial_tombs"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "kangling-fd421d13",
+      "kind": "observation",
+      "note": "The inner precinct is near-square, about 418 m a side, with walls 4.7 to 7.7 m wide surviving 0.4 to 4.5 m high and a gate in the middle of each wall.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Kangling",
+      "quote": "汉平帝陵园平面近方形，边长约418米，园墙宽4.7～7.7米，残存高度0.4～4.5米。四墙中间位置各有一处门址。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (Shaanxi Academy of Archaeology Han tombs team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Kangling · Kangling near Airport Xi'an (China)",
+      "license": "CC0",
+      "place": "Kangling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Kangling_1.jpg/500px-Kangling_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kangling_1.jpg"
+    }
+  ],
+  "site": "Kangling"
+}

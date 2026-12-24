@@ -1,0 +1,323 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic"
+      ],
+      "id": "tonina-2248902c",
+      "kind": "observation",
+      "note": "Urns with cremated remains in the Temple of the Sun also held rubber, coal and roots.",
+      "old": -1,
+      "part": "Temple of the Sun",
+      "place": "Toniná",
+      "quote": "Urns containing cremated remains of Mayan rulers discovered in the Temple of the Sun at Toniná, were found to also contain rubber, coal, and roots",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Toniná",
+        "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tonina-248807cc",
+      "kind": "observation",
+      "note": "Most stelae are under 2 metres tall and carved in the round like statues, often with text down the back.",
+      "old": -1,
+      "part": "monuments",
+      "place": "Toniná",
+      "quote": "with most of the stelae measuring less than 2 metres (6.6 ft) tall. The most important difference from monuments at other Maya sites is that they are carved in the round like statues, often with hieroglyphic text running down the spine.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Toniná",
+        "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "tonina-2a516997",
+      "kind": "observation",
+      "note": "The main pyramid is given as 74 metres high.",
+      "old": -1,
+      "part": "acropolis",
+      "place": "Toniná",
+      "quote": "Toniná possesses one of the largest pyramids in Mexico; at 74 metres (243 ft) in height, it is taller than the Pyramid of the Sun at Teotihuacan.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Toniná",
+        "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tonina-462cf62c",
+      "kind": "interpretation",
+      "note": "Site director Emiliano Gallaga reads the pyramid as almost entirely built rather than a natural hill.",
+      "old": -1,
+      "part": "acropolis",
+      "place": "Toniná",
+      "quote": "It’s a big surprise to see that the pyramid was done almost entirely by the architects and therefore is more artificial than natural.",
+      "source": {
+        "class": "independent",
+        "credit": "Archaeology Magazine · 2015",
+        "title": "Maya Pyramid at Tonina Is One of the Biggest",
+        "url": "https://archaeology.org/news/2015/07/14/150714-mexico-tonina-pyramid/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tonina-4b35dc86",
+      "kind": "observation",
+      "note": "A stucco frieze at the east end of the fifth terrace shows a scaffold divided into four, hung with severed heads.",
+      "old": -1,
+      "part": "Frieze of the Dream Lords",
+      "place": "Toniná",
+      "quote": "It is a stucco mural located at the east end of the 5th terrace. It represents a complex supernatural scene divided into four by a feather-covered scaffold from which hang the severed heads of sacrificial victims.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Toniná",
+        "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tonina-5da5e16a",
+      "kind": "phase",
+      "note": "Monument 101 carries the last Long Count date on a Maya monument, 909 CE.",
+      "old": 1091,
+      "part": "monuments",
+      "place": "Toniná",
+      "quote": "Toniná's distinction among the many Mayan sites is its possession of the very last long-count date on a Maya monument, defining the end of the classic civilization in 909 ce.",
+      "source": {
+        "class": "curated",
+        "credit": "Richard S. MacNeish, Karin Fenn · Encyclopedia of Latin American History and Culture",
+        "title": "Toniná",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tonina"
+      },
+      "young": 1091
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tonina-831a37d2",
+      "kind": "phase",
+      "note": "Ballcourt 1, the sunken ballcourt, was dedicated in 699; torsos of six captives served as its markers.",
+      "old": 1301,
+      "part": "Ballcourt 1",
+      "place": "Toniná",
+      "quote": "Ballcourt 1 (the Sunken Ballcourt) was dedicated in 699 by K'inich B'aaknal Chaak to mark three victories over K'inich Kan Balam II of Palenque. Sculptures of the torsos of six captured vassals of the Palenque king were used as ballcourt markers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Toniná",
+        "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1"
+      },
+      "young": 1301
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype"
+      ],
+      "id": "tonina-985dcdee",
+      "kind": "observation",
+      "note": "The stelae are under 6 feet tall and carved in the round; some are of rough sandstone.",
+      "old": -1,
+      "part": "monuments",
+      "place": "Toniná",
+      "quote": "The stelae are relatively short (less than 6 feet) and carved in the round. All depict figures with large headdresses and elaborate clothing. Some of the stelae are crudely made or incomplete; some are of rough sandstone.",
+      "source": {
+        "class": "curated",
+        "credit": "Richard S. MacNeish, Karin Fenn · Encyclopedia of Latin American History and Culture",
+        "title": "Toniná",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tonina"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "tonina-988d2d3d",
+      "kind": "observation",
+      "note": "The acropolis occupies seven south-facing terraces on a 6-hectare platform, rising 71 metres over the plaza.",
+      "old": -1,
+      "part": "acropolis",
+      "place": "Toniná",
+      "quote": "The site was built on a platform covering 6 hectares (650,000 sq ft). The principal architecture is located in the acropolis, which occupies seven south-facing terraces on the northern side of the platform, rising 71 metres (233 ft) over the plaza below.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Toniná",
+        "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tonina-a4680172",
+      "kind": "observation",
+      "note": "After abandonment many sculptures fell down the steep embankment below the seven terraces.",
+      "old": -1,
+      "part": "acropolis",
+      "place": "Toniná",
+      "quote": "After the abandonment of the city at the end of the Classic Period, many of the sculptures fell down the steep embankment supporting the seven terraces.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Toniná",
+        "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tonina-ab29baa3",
+      "kind": "interpretation",
+      "note": "The Encyclopedia of Latin American History and Culture describes the seven terraces as carved into a steeply rising hillside.",
+      "old": -1,
+      "part": "acropolis",
+      "place": "Toniná",
+      "quote": "There are sequences of seven terraces carved into a steeply rising hillside that leads to the ceremonial core of the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Richard S. MacNeish, Karin Fenn · Encyclopedia of Latin American History and Culture",
+        "title": "Toniná",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/tonina"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "tonina-bbccf62f",
+      "kind": "observation",
+      "note": "The frieze was painted red, blue and yellow.",
+      "old": -1,
+      "part": "Frieze of the Dream Lords",
+      "place": "Toniná",
+      "quote": "The frieze was once brightly painted in red, blue and yellow.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Toniná",
+        "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "tonina-bfdee355",
+      "kind": "observation",
+      "note": "Excavation shows the acropolis mound covers a pyramid more than 240 feet tall with 208 stone steps.",
+      "old": -1,
+      "part": "acropolis",
+      "place": "Toniná",
+      "quote": "It had been thought that the Tonina acropolis had been built on a hill, but the excavations have shown that the mound covers a pyramid more than 240 feet tall, with 208 stone steps from its base to its apex.",
+      "source": {
+        "class": "independent",
+        "credit": "Archaeology Magazine · 2015",
+        "title": "Maya Pyramid at Tonina Is One of the Biggest",
+        "url": "https://archaeology.org/news/2015/07/14/150714-mexico-tonina-pyramid/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tonina-d358f8d8",
+      "kind": "observation",
+      "note": "A 16 by 4 metres stucco sculpture between the fourth and fifth terraces shows a skeletal figure holding a severed head.",
+      "old": -1,
+      "part": "acropolis",
+      "place": "Toniná",
+      "quote": "A 16 by 4 metres (52 by 13 ft) stucco sculpture rising from the fourth to fifth terraces depicts a skeletal death god carrying the severed head of a lord of Palenque in one hand.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Toniná",
+        "url": "https://en.wikipedia.org/wiki/Tonin%C3%A1"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "J. Antonio Cruz Coutiño",
+      "credit": "J. Antonio Cruz Coutiño · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Toniná · This is a photo of a monument in Mexico, identified by ID",
+      "license": "CC BY-SA 4.0",
+      "place": "Toniná",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Templo_Mayor_Tonin%C3%A1_1.jpg/500px-Templo_Mayor_Tonin%C3%A1_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Templo_Mayor_Tonin%C3%A1_1.jpg"
+    },
+    {
+      "author": "Simon Burchell",
+      "credit": "Simon Burchell · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Toniná · Entrance to the Palace of the Underworld at the Maya ruins of Toniná, Chiapas, Mexico.",
+      "license": "CC BY-SA 3.0",
+      "place": "Toniná",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Tonin%C3%A1_12.jpg/500px-Tonin%C3%A1_12.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tonin%C3%A1_12.jpg"
+    },
+    {
+      "author": "Simon Burchell",
+      "credit": "Simon Burchell · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Toniná · Maya glyph in the site museum at Toniná.",
+      "license": "CC BY-SA 3.0",
+      "place": "Toniná",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Tonin%C3%A1_2.jpg/500px-Tonin%C3%A1_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tonin%C3%A1_2.jpg"
+    },
+    {
+      "author": "Simon Burchell",
+      "credit": "Simon Burchell · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Toniná · Sculpture of a prisoner in the Toniná site museum.",
+      "license": "CC BY-SA 3.0",
+      "place": "Toniná",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Tonin%C3%A1_3.jpg/500px-Tonin%C3%A1_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tonin%C3%A1_3.jpg"
+    }
+  ],
+  "site": "Toniná"
+}

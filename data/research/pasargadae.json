@@ -1,0 +1,321 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "pasargadae-2c76b565",
+      "kind": "observation",
+      "note": "A destruction stratum on the citadel holds evidence of a great fire around 280 BCE and coin hoards; Lendering reads it as an enemy attack.",
+      "old": 2280,
+      "part": "catastrophe trace",
+      "place": "Tall-e Takht",
+      "quote": "There's some evidence for a great fire on the citadel in c.280 BCE, and the presence of coin hoards in the stratum of destruction suggests that the fire was caused by enemies.",
+      "source": {
+        "class": "independent",
+        "credit": "Jona Lendering, Livius.org · 2020",
+        "title": "Pasargadae",
+        "url": "https://www.livius.org/articles/place/pasargadae/"
+      },
+      "young": 2280
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "pasargadae-354632ca",
+      "kind": "observation",
+      "note": "The garden watercourses run for over 1100 m.",
+      "old": -1,
+      "part": "water management",
+      "place": "Pasargadae",
+      "quote": "The watercourses of the Royal Garden cover a length of over 1100 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Gazetteer of Iran, UCLA",
+        "title": "Pasargadae – Archaeological Gazetteer of Iran",
+        "url": "https://irangazetteer.ucla.edu/?p=2051"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "quarry"
+      ],
+      "id": "pasargadae-3d368d33",
+      "kind": "observation",
+      "note": "The buildings use white and black stone from the Sivand mountain quarries, about 30 km southwest of the site.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Pasargadae",
+      "quote": "The buildings at Pasargadae were made of white and black stones sourced from the Sivand mountain quarries, some 30 km southwest of Pasargadae.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Gazetteer of Iran, UCLA",
+        "title": "Pasargadae – Archaeological Gazetteer of Iran",
+        "url": "https://irangazetteer.ucla.edu/?p=2051"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "pasargadae-53c4fa77",
+      "kind": "observation",
+      "note": "Tall-e Takht has an outer wall of large, well-drafted limestone blocks and an inner wall of roughly fitted sandstone blocks of random size and shape.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Tall-e Takht",
+      "quote": "It consists of an outer wall made of large, well-drafted limestone blocks and an inner wall composed of roughly fitted blocks of sandstone of random size and shape.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Gazetteer of Iran, UCLA",
+        "title": "Pasargadae – Archaeological Gazetteer of Iran",
+        "url": "https://irangazetteer.ucla.edu/?p=2051"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pasargadae-5cd4c395",
+      "kind": "observation",
+      "note": "The chamber measures 3.17 m long, 2.11 m wide and 2.11 m high, with a low, narrow entrance.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Tomb of Cyrus",
+      "quote": "It has six broad steps leading to the sepulchre, the chamber of which measures 3.17 metres (10.4 ft) long by 2.11 metres (6 ft 11 in) wide by 2.11 metres (6 ft 11 in) high and has a low and narrow entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pasargadae",
+        "url": "https://en.wikipedia.org/wiki/Pasargadae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "pasargadae-657b5806",
+      "kind": "observation",
+      "note": "The gabled roof includes a stone 6.25 m by 3 m and 50 cm thick; a crowning stone is now missing.",
+      "old": -1,
+      "part": "roof",
+      "place": "Tomb of Cyrus",
+      "quote": "The roof is made of two precious stones, on which is a pyramid stone with a base of 6.25 m (20.5 ft) meters by 3 m (9.8 ft) and a thickness of 50 cm (1 ft 8 in), and on it, there was a stone above the roof, which is not available now.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tomb of Cyrus the Great",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_Cyrus_the_Great"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "pasargadae-728480f8",
+      "kind": "phase",
+      "note": "A second building phase on Tall-e Takht under Darius I (522-486 BC) used mud-brick as the main material.",
+      "old": 2522,
+      "part": "construction sequence and reuse",
+      "place": "Tall-e Takht",
+      "quote": "The second phase of construction began under Darius I (522-486 B.C.). In this phase, mud-brick became the widely used construction material.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Gazetteer of Iran, UCLA",
+        "title": "Pasargadae – Archaeological Gazetteer of Iran",
+        "url": "https://irangazetteer.ucla.edu/?p=2051"
+      },
+      "young": 2486
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pasargadae-84f7fb6b",
+      "kind": "observation",
+      "note": "The archaeological site of Pasargadae covers 160 ha.",
+      "old": -1,
+      "part": "general",
+      "place": "Pasargadae",
+      "quote": "The 160-ha archaeological site of Pasargadae presents some of the earliest manifestations of Persian art and architecture.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Pasargadae (UNESCO World Heritage List entry, archived copy)",
+        "url": "https://web.archive.org/web/20260107170415/https://whc.unesco.org/en/list/1106"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "pasargadae-8e54d84e",
+      "kind": "observation",
+      "note": "The tomb was built without mortar; metal clamps joined the stones, and nearly all were dug out, leaving holes.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Tomb of Cyrus",
+      "quote": "The mausoleum was built without mortar, but the metal bundles of the mounds connected the stones, almost all of which had been dug up and removed, leaving unpleasant dimples that damaged the building's strength.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tomb of Cyrus the Great",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_Cyrus_the_Great"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pasargadae-9854fcca",
+      "kind": "phase",
+      "note": "The tomb is dated to about 540-530 BC; it combines a tiered platform with a gabled chamber and stands 11 m high in total.",
+      "old": 2540,
+      "part": "construction date",
+      "place": "Tomb of Cyrus",
+      "quote": "The monument, built probably between 540 and 530 B.C., combines two distinctive elements: an imposing tiered platform and a chamber with a gabled roof which seems to preserve a very early form of wooden houses. The total height of the monument is 11 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Gazetteer of Iran, UCLA",
+        "title": "Pasargadae – Archaeological Gazetteer of Iran",
+        "url": "https://irangazetteer.ucla.edu/?p=2051"
+      },
+      "young": 2530
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pasargadae-99e2adde",
+      "kind": "interpretation",
+      "note": "Wikipedia notes there is no firm evidence that the tomb is that of Cyrus; the attribution rests on Greek historians reporting that Alexander believed it was.",
+      "old": -1,
+      "part": "identification",
+      "place": "Tomb of Cyrus",
+      "quote": "Though there is no firm evidence identifying the tomb as that of Cyrus, Greek historians say that Alexander believed it was.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pasargadae",
+        "url": "https://en.wikipedia.org/wiki/Pasargadae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar",
+        "metal"
+      ],
+      "id": "pasargadae-d4379672",
+      "kind": "observation",
+      "note": "Smoothed and dressed blocks were joined with iron or lead clamps, still visible in parts of the ruins.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Pasargadae",
+      "quote": "Royal builders assembled smoothed and dressed blocks of stones using metal clamps (iron or lead) to hold the blocks together as can be seen today in different parts of the ruined monuments.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Gazetteer of Iran, UCLA",
+        "title": "Pasargadae – Archaeological Gazetteer of Iran",
+        "url": "https://irangazetteer.ucla.edu/?p=2051"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "pasargadae-e4f2edca",
+      "kind": "observation",
+      "note": "The columned hall keeps a single 13 m column of white stone and antae with a trilingual inscription naming Cyrus.",
+      "old": -1,
+      "part": "columned hall",
+      "place": "Pasargadae",
+      "quote": "This palace represents some outstanding elements such as the single 13 m-high column in white stone and the three-stone antae, bearing a trilingual inscription with the name of Cyrus.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Gazetteer of Iran, UCLA",
+        "title": "Pasargadae – Archaeological Gazetteer of Iran",
+        "url": "https://irangazetteer.ucla.edu/?p=2051"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "pasargadae-ff68effa",
+      "kind": "observation",
+      "note": "The tomb stands on a stone platform 13.35 m by 12.3 m, built as a six-step platform with a gabled-roof room on the sixth step.",
+      "old": -1,
+      "part": "platform",
+      "place": "Tomb of Cyrus",
+      "quote": "Its main base or foundation is a stone platform whose design forms a rectangular square with a length of 13.35 m (43.8 ft) and a width of 12.3 m (40 ft). This building consists of two completely separate parts: a six-step stone platform, and a room with a gabled roof over the sixth step.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tomb of Cyrus the Great",
+        "url": "https://en.wikipedia.org/wiki/Tomb_of_Cyrus_the_Great"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pasargadae · Audience Palace (Palace S), Pasargadae, Iran",
+      "license": "CC BY-SA 4.0",
+      "place": "Pasargadae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Audience_Palace%2C_Pasargadae_03.jpg/500px-Audience_Palace%2C_Pasargadae_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Audience_Palace,_Pasargadae_03.jpg"
+    },
+    {
+      "author": "Soroush90gh",
+      "credit": "Soroush90gh · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Pasargadae · Tomb of Cambyses I, Pasargad, Iran",
+      "license": "CC BY-SA 3.0",
+      "place": "Pasargadae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cambyses_I_-_April_2013_-_2.jpg/500px-Cambyses_I_-_April_2013_-_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cambyses_I_-_April_2013_-_2.jpg"
+    },
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pasargadae · Gateway Palace (Palace R), Pasargadae, Iran",
+      "license": "CC BY-SA 4.0",
+      "place": "Pasargadae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Gateway_Palace%2C_Pasargades_01.jpg/500px-Gateway_Palace%2C_Pasargades_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gateway_Palace,_Pasargades_01.jpg"
+    },
+    {
+      "author": "missing name",
+      "credit": "missing name · Public domain",
+      "kind": "Images",
+      "label": "Pasargadae · Pasargad, Iran",
+      "license": "Public domain",
+      "place": "Pasargadae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Harold_f_Weston_-_Iran32.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Harold_f_Weston_-_Iran32.jpg"
+    }
+  ],
+  "site": "Pasargadae"
+}

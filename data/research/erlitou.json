@@ -1,0 +1,312 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "erlitou-0d7c5c5c",
+      "kind": "observation",
+      "note": "A dragon-shaped figure nearly 70 centimeters long is made of about 2,000 pieces of turquoise.",
+      "old": -1,
+      "part": "burials",
+      "place": "Erlitou",
+      "quote": "A dragon-shaped artifact－nearly 70 centimeters long and made of 2,000-odd pieces of turquoise－has been among the most stunning finds at the Erlitou archaeological site in Yanshi district, Luoyang, Henan province.",
+      "source": {
+        "class": "independent",
+        "credit": "China Daily · 2022",
+        "title": "Boom of Bronze Age",
+        "url": "https://www.chinadaily.com.cn/a/202209/15/WS632292e9a310fd2b29e77cce.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "erlitou-1d6e27f9",
+      "kind": "observation",
+      "note": "Only simple marks carved into pottery have been found; there are no inscriptions naming the site.",
+      "old": -1,
+      "part": "inscriptions",
+      "place": "Erlitou",
+      "quote": "Only simple inscriptions carved into pottery have been found at the Erlitou site to date.",
+      "source": {
+        "class": "independent",
+        "credit": "Wang Kaihao, China Daily · 2019",
+        "title": "Recasting the past",
+        "url": "https://www.chinadaily.com.cn/a/201910/29/WS5db77b2ba310cf3e355740f2_2.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "erlitou-2150935f",
+      "kind": "observation",
+      "note": "Excavation exposed roads, walls, large pits and multi-courtyard buildings such as foundation No. 5.",
+      "old": -1,
+      "part": "rammed-earth foundations",
+      "place": "Erlitou",
+      "quote": "Erlitou has been subjected to intensive excavation, revealing roads, walls, huge sacrificial pits, and palatial buildings with multiple courtyards as indicated by foundation No. 5.",
+      "source": {
+        "class": "curated",
+        "credit": "Haitao Zhao · 2021",
+        "title": "New insights into the settlement patterns of the capital city at Erlitou",
+        "url": "https://doi.org/10.1515/char-2021-0012"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "erlitou-2ea7d180",
+      "kind": "observation",
+      "note": "The turquoise dragon came from an elite tomb, together with a bronze bell.",
+      "old": -1,
+      "part": "burials",
+      "place": "Erlitou",
+      "quote": "The relic of the legendary folklore creature was unearthed from the tomb of a member of the social elite in 2002, along with a bronze bell",
+      "source": {
+        "class": "independent",
+        "credit": "China Daily · 2022",
+        "title": "Boom of Bronze Age",
+        "url": "https://www.chinadaily.com.cn/a/202209/15/WS632292e9a310fd2b29e77cce.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "erlitou-3acac361",
+      "kind": "interpretation",
+      "note": "Chinese archaeologists generally identify the site with the late Xia dynasty of later texts; some Western scholars call this premature because no contemporary writing links them.",
+      "old": -1,
+      "part": "interpretation",
+      "place": "Erlitou",
+      "quote": "Some Western scholars argue that such a conclusion is premature, as unlike the Late Shang period, no contemporary written records have yet been found to prove the linkage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Erlitou culture",
+        "url": "https://en.wikipedia.org/wiki/Erlitou_culture"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "erlitou-434d2ba1",
+      "kind": "observation",
+      "note": "Crossing roads divide the core of the site into square blocks.",
+      "old": -1,
+      "part": "roads and workshops",
+      "place": "Erlitou",
+      "quote": "The crisscrossing roads separate the core region into square divisions.",
+      "source": {
+        "class": "independent",
+        "credit": "China Daily · 2022",
+        "title": "Boom of Bronze Age",
+        "url": "https://www.chinadaily.com.cn/a/202209/15/WS632292e9a310fd2b29e77cce.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "erlitou-79824902",
+      "kind": "observation",
+      "note": "In the peak phase the central complex was enclosed by a rammed-earth wall two meters thick.",
+      "old": -1,
+      "part": "rammed-earth foundations",
+      "place": "Erlitou",
+      "quote": "The palatial complex was surrounded by a two-meter-thick rammed-earth wall, and Palaces 1, 7, 8 and 9 were built.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Erlitou culture",
+        "url": "https://en.wikipedia.org/wiki/Erlitou_culture"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "erlitou-8018deb5",
+      "kind": "observation",
+      "note": "Palace 3 measured 150 m by 50 m and had three courtyards set along a 150 m axis.",
+      "old": -1,
+      "part": "rammed-earth foundations",
+      "place": "Erlitou",
+      "quote": "It contained the 150 m × 50 m (490 ft × 160 ft) Palace 3, composed of three courtyards along a 150-metre axis, and Palace 5.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Erlitou culture",
+        "url": "https://en.wikipedia.org/wiki/Erlitou_culture"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "erlitou-aae981ed",
+      "kind": "observation",
+      "note": "The largest building foundation, Palace 1, covered 9,600 m2; Palace 2 covered 4,200 m2.",
+      "old": -1,
+      "part": "rammed-earth foundations",
+      "place": "Erlitou",
+      "quote": "Palace 1, the largest, had an area of 9,600 m2 (103,000 sq ft). Palaces 3 and 5 were abandoned and replaced by Palace 2, measuring 4,200 m2 (45,000 sq ft), and Palace 4.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Erlitou culture",
+        "url": "https://en.wikipedia.org/wiki/Erlitou_culture"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "erlitou-b4c8871a",
+      "kind": "phase",
+      "note": "No burnt destruction layer is reported; during 1450 to 1300 BC the large buildings were abandoned and the site shrank to 30 ha.",
+      "old": 3450,
+      "part": "abandonment",
+      "place": "Erlitou",
+      "quote": "There is no evidence of destruction by fire or war, but, during the Upper Erligang phase (1450–1300 BC), all the palaces were abandoned, and Erlitou was reduced to a village of 30 ha (74 acres).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Erlitou culture",
+        "url": "https://en.wikipedia.org/wiki/Erlitou_culture"
+      },
+      "young": 3300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "erlitou-c7d1244a",
+      "kind": "observation",
+      "note": "The city measured 2.4 by 1.9 km, but flood damage has left only 3 km2 of it.",
+      "old": -1,
+      "part": "general",
+      "place": "Erlitou",
+      "quote": "The city was 2.4 by 1.9 kilometres (1.5 by 1.2 mi); however, because of flood damage only 3 km2 (1.2 sq mi) are left.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Erlitou culture",
+        "url": "https://en.wikipedia.org/wiki/Erlitou_culture"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "erlitou-d8b9b8da",
+      "kind": "phase",
+      "note": "Radiocarbon dating since 2007 places the culture at 1750 to 1500 BC.",
+      "old": 3750,
+      "part": "chronology",
+      "place": "Erlitou",
+      "quote": "Radiocarbon dating studies since 2007 have yielded a narrower date range of 1750–1500 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Erlitou culture",
+        "url": "https://en.wikipedia.org/wiki/Erlitou_culture"
+      },
+      "young": 3500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal",
+        "ceramic"
+      ],
+      "id": "erlitou-e1212d7c",
+      "kind": "observation",
+      "note": "The bronzes have thin, even walls; pottery molds, pouring cups and foundry ladles were found.",
+      "old": -1,
+      "part": "bronze casting",
+      "place": "Erlitou",
+      "quote": "The material components of the pottery molds and their processing techniques; the pottery mold positioning technique; and the pouring cups and foundry ladles found at Erlitou prove that the Erlitou Culture was capable of casting small bronze vessels with thin and even walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Haiping Lian, Tan Derui, Guang Zheng · 2013",
+        "title": "Bronze casting techniques of the Erlitou Culture period",
+        "url": "https://doi.org/10.1515/char-2013-0023"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "erlitou-f0620b08",
+      "kind": "observation",
+      "note": "The site has a road network with roads up to 20 meters wide, ruts of double wagon wheels, bronze-working remains and turquoise-working facilities.",
+      "old": -1,
+      "part": "roads and workshops",
+      "place": "Erlitou",
+      "quote": "Other than that, China's earliest known handicraft workshop and remains of a bronzeware production site and turquoise-processing facilities, an urban road network featuring paths as wide as 20 meters, and ruts made by double wagon wheels over the centuries, were all found at the Erlitou site.",
+      "source": {
+        "class": "independent",
+        "credit": "Wang Kaihao, China Daily · 2019",
+        "title": "Recasting the past",
+        "url": "https://www.chinadaily.com.cn/a/201910/29/WS5db77b2ba310cf3e355740f2_2.html"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Gary Todd from Xinzheng, China",
+      "credit": "Gary Todd from Xinzheng, China · CC0",
+      "kind": "Images",
+      "label": "Erlitou · Chinese Writing Museum, Anyang. Complete indexed photo collection at WorldHistoryPics.com.",
+      "license": "CC0",
+      "place": "Erlitou",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Characters_from_Erlitou_Culture%2C_Yanshi%2C_Henan_%2810185242295%29.jpg/500px-Characters_from_Erlitou_Culture%2C_Yanshi%2C_Henan_%2810185242295%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Characters_from_Erlitou_Culture,_Yanshi,_Henan_(10185242295).jpg"
+    },
+    {
+      "author": "Daderot",
+      "credit": "Daderot · CC0",
+      "kind": "Images",
+      "label": "Erlitou · Exhibit in the Sackler Museum, Harvard University, Cambridge, Massachusetts, USA.",
+      "license": "CC0",
+      "place": "Erlitou",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Turquoise-Inlaid_Plaque_with_Stylized_Animal-Mask_Decoration%2C_1900-1350_BC%2C_Neolithic_to_Shang_period%2C_Erlitou_culture%2C_China%2C_bronze_with_turquoise_inlay_-_Sackler_Museum_-_DSC02627.JPG/500px-thumbnail.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Turquoise-Inlaid_Plaque_with_Stylized_Animal-Mask_Decoration,_1900-1350_BC,_Neolithic_to_Shang_period,_Erlitou_culture,_China,_bronze_with_turquoise_inlay_-_Sackler_Museum_-_DSC02627.JPG"
+    },
+    {
+      "author": "Daderot",
+      "credit": "Daderot · CC0",
+      "kind": "Images",
+      "label": "Erlitou · Exhibit in the Sackler Museum, Harvard University, Cambridge, Massachusetts, USA. The museum permitted photography of this artwork without restriction. This artwork is in the public domain because…",
+      "license": "CC0",
+      "place": "Erlitou",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Turquoise-Inlaid_Plaque_with_Stylized_Animal-Mask_Decoration_and_Elongated_Extension%2C_1900-1350_BC%2C_Neolithic_to_Shang_period%2C_Erlitou_culture%2C_China%2C_bronze_with_turquoise_inlay_-_Sackler_Museum_-_DSC02630.JPG/500px-thumbnail.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Turquoise-Inlaid_Plaque_with_Stylized_Animal-Mask_Decoration_and_Elongated_Extension,_1900-1350_BC,_Neolithic_to_Shang_period,_Erlitou_culture,_China,_bronze_with_turquoise_inlay_-_Sackler_Museum_-_DSC02630.JPG"
+    },
+    {
+      "author": "H. Sondaz",
+      "credit": "H. Sondaz · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Erlitou · Yue (weapon) inlaid with cross pattern. Late Erlitou culture : 16th century (?). Shanghai Museum",
+      "license": "CC BY-SA 4.0",
+      "place": "Erlitou",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Yue_%28weapon%29_inlaid_with_cross_pattern._Shanghai_Museum.jpg/500px-Yue_%28weapon%29_inlaid_with_cross_pattern._Shanghai_Museum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yue_(weapon)_inlaid_with_cross_pattern._Shanghai_Museum.jpg"
+    }
+  ],
+  "site": "Erlitou"
+}

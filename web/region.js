@@ -206,6 +206,12 @@ export function pan(dx,dy){
   invalidate()
 }
 export function magnify(k,x=w/2,y=h/2){
+  // Zooming out about the cursor moves the centre by a share of the growing span, tens of degrees
+  // per step near the overview. Ease the anchor to the centre between 20° and 60° of span.
+  if(k<1){
+    const pull=clamp((60-w/(scale*aspect))/40,0,1)
+    x=w/2+(x-w/2)*pull;y=h/2+(y-h/2)*pull
+  }
   const [a,b]=unproject(x,y)
   scale=clamp(scale*k,Math.max(2,w/360/aspect),120000)
   const nextLat=clamp(a+(y-h/2)/scale,-90,90)
@@ -307,7 +313,7 @@ function paint(mask,tiles){
 // A missing EOX tile can be a successful response containing an opaque white PNG.
 const sample=document.createElement('canvas').getContext('2d',{willReadFrequently:true})
 async function tile(key,signal){
-  const url='https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless/default/WGS84/'+key+'.jpg'
+  const url='https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2017/default/WGS84/'+key+'.jpg'
   const response=await fetch(url,{signal,referrerPolicy:'no-referrer'})
   if(!response.ok)return
   const image=await createImageBitmap(await response.blob())

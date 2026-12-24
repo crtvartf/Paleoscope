@@ -1,0 +1,328 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "cuicuilco-07abd56d",
+      "kind": "phase",
+      "note": "Wikipedia dates the Xitle eruption to AD 245 to 315.",
+      "old": 1755,
+      "part": "eruption",
+      "place": "Cuicuilco",
+      "quote": "The site was occupied until its destruction by the eruption of Xitle, sometime between 245 and 315 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cuicuilco",
+        "url": "https://en.wikipedia.org/wiki/Cuicuilco"
+      },
+      "young": 1685
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "cuicuilco-0b2eadc1",
+      "kind": "phase",
+      "note": "Archaeology Magazine dates the round pyramid to the fifth century BC.",
+      "old": 2500,
+      "part": "main pyramid",
+      "place": "Cuicuilco",
+      "quote": "the site’s unusual round pyramid, which dates to the fifth century B.C. and is one of the oldest monumental structures in Mesoamerica",
+      "source": {
+        "class": "independent",
+        "credit": "Jarrett A. Lobell, Archaeology Magazine · 2023",
+        "title": "The Ancient City of Cuicuilco, Mexico",
+        "url": "https://archaeology.org/issues/online/collection/off-the-grid-mexico-cuicuilco/"
+      },
+      "young": 2400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "cuicuilco-191d2c74",
+      "kind": "observation",
+      "note": "A second circular pyramid found in 1990 was destroyed by an office building.",
+      "old": -1,
+      "part": "present state",
+      "place": "Cuicuilco",
+      "quote": "Several 1990 archaeological finds at Cuicuilco, consisting of a circular pyramid constructed within a plaza with smaller structures associated with the agricultural system, were destroyed for the construction of a multi-storied office complex.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cuicuilco",
+        "url": "https://en.wikipedia.org/wiki/Cuicuilco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "cuicuilco-23af688d",
+      "kind": "observation",
+      "note": "Peat beside the lava flow holds several layers of volcanic ash.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Cuicuilco",
+      "quote": "Multiple layers of volcanic ash from Xitle and possibly from Popocatepetl have been detected in the peat.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cuicuilco",
+        "url": "https://en.wikipedia.org/wiki/Cuicuilco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "cuicuilco-48494f6d",
+      "kind": "observation",
+      "note": "The round pyramid is 85 feet tall and 360 feet wide and has been fully excavated.",
+      "old": -1,
+      "part": "main pyramid",
+      "place": "Cuicuilco",
+      "quote": "As of now, the 85-foot-tall, 360-foot-wide pyramid, which is dedicated to a god of fire who is also associated with volcanoes, has been completely excavated, as have two other temples and what may be a large civic complex.",
+      "source": {
+        "class": "independent",
+        "credit": "Jarrett A. Lobell, Archaeology Magazine · 2023",
+        "title": "The Ancient City of Cuicuilco, Mexico",
+        "url": "https://archaeology.org/issues/online/collection/off-the-grid-mexico-cuicuilco/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "layers"
+      ],
+      "id": "cuicuilco-48bc9d91",
+      "kind": "phase",
+      "note": "Archaeomagnetic and radiocarbon dating puts the Xitle eruption at about 90 BC to AD 20.",
+      "old": 2090,
+      "part": "eruption",
+      "place": "Cuicuilco",
+      "quote": "The interval estimated of ~90 BC to ~AD 20 supports a possible link between the abandonment of Cuicuilco and the early development of Teotihuacan.",
+      "source": {
+        "class": "curated",
+        "credit": "Jaime Urrutia-Fucugauchi et al. · 2016",
+        "title": "Archaeomagnetic Dating of the Eruption of Xitle Volcano, Basin of Mexico: Implications for the Mesoamerican Centers of Cuicuilco and Teotihuacan",
+        "url": "https://doi.org/10.5281/zenodo.1317020"
+      },
+      "young": 1980
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "layers"
+      ],
+      "id": "cuicuilco-56e9b1a0",
+      "kind": "observation",
+      "note": "A round pyramid and several stone structures were covered by lava flows and tephra.",
+      "old": -1,
+      "part": "main pyramid",
+      "place": "Cuicuilco",
+      "quote": "The site is characterized by a round-section pyramid and several well-preserved stone structures that were covered by lava flows and tephras by the ∼2000 yr old Xitle volcanic eruption.",
+      "source": {
+        "class": "curated",
+        "credit": "Jaime Urrutia-Fucugauchi et al. · 2019",
+        "title": "Gravity Survey of the Mesoamerican Cuicuilco Archaeological Site, Southern Basin of Mexico",
+        "url": "https://doi.org/10.5281/zenodo.3477607"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "cuicuilco-77a979df",
+      "kind": "observation",
+      "note": "The site lies under the Pedregal de San Ángel lava field, about 80 km2 in area.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Cuicuilco",
+      "quote": "The site of Cuicuilco is covered by a dense volcanic lava field known as the Pedregal de San Ángel. The lava covers an area of approximately 80 km2",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cuicuilco",
+        "url": "https://en.wikipedia.org/wiki/Cuicuilco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "cuicuilco-793904da",
+      "kind": "observation",
+      "note": "Lava buried about 50 square miles to depths of up to 30 feet, dated here to about AD 250.",
+      "old": 1750,
+      "part": "eruption",
+      "place": "Cuicuilco",
+      "quote": "In about A.D. 250, it, along with a surrounding area of some 50 square miles, was buried by the eruption of the Xitle Volcano, in some places to a depth of as much as 30 feet.",
+      "source": {
+        "class": "independent",
+        "credit": "Jarrett A. Lobell, Archaeology Magazine · 2023",
+        "title": "The Ancient City of Cuicuilco, Mexico",
+        "url": "https://archaeology.org/issues/online/collection/off-the-grid-mexico-cuicuilco/"
+      },
+      "young": 1750
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "cuicuilco-91d48568",
+      "kind": "observation",
+      "note": "Eight buildings and the remains of a water supply system survive.",
+      "old": -1,
+      "part": "water management",
+      "place": "Cuicuilco",
+      "quote": "At the site are eight of the many housing and religious buildings that once existed and the remains of a hydraulic system that supplied water to the city.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cuicuilco",
+        "url": "https://en.wikipedia.org/wiki/Cuicuilco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "cuicuilco-befedea7",
+      "kind": "observation",
+      "note": "A gravity high of 6 to 8 mGal marks the pyramid, with two small anomalies on its east side.",
+      "old": -1,
+      "part": "main pyramid",
+      "place": "Cuicuilco",
+      "quote": "A semi-circular gravity anomaly high of around 6 to 8 mGals marks the circular main pyramid. The survey also detects two small amplitude anomalies on the eastern side of the pyramid, just north of the access ramp.",
+      "source": {
+        "class": "curated",
+        "credit": "Jaime Urrutia-Fucugauchi et al. · 2019",
+        "title": "Gravity Survey of the Mesoamerican Cuicuilco Archaeological Site, Southern Basin of Mexico",
+        "url": "https://doi.org/10.5281/zenodo.3477607"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cuicuilco-c8ab051a",
+      "kind": "interpretation",
+      "note": "Broda reads the sunrise behind Mount Papayo seen from the pyramid (azimuth 89.18°, 24 March) as a calendar marker.",
+      "old": -1,
+      "part": "horizon",
+      "place": "Cuicuilco",
+      "quote": "She concluded that the sunrise alignment with Mount Papayo (azimuth 89.18° when viewed from Cuicuilco) on March 24, close to the equinox,",
+      "source": {
+        "class": "curated",
+        "credit": "Exequiel Ezcurra, Paula Ezcurra, Ben Meissner · 2022",
+        "title": "Ancient inhabitants of the Basin of Mexico kept an accurate agricultural calendar using sunrise observatories and mountain alignments",
+        "url": "https://doi.org/10.1073/pnas.2215615119"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "cuicuilco-de35f8b2",
+      "kind": "phase",
+      "note": "The main pyramid was built about 800 to 600 BCE.",
+      "old": 2800,
+      "part": "main pyramid",
+      "place": "Cuicuilco",
+      "quote": "The main known structure is a pyramidal basement built about 800–600 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cuicuilco",
+        "url": "https://en.wikipedia.org/wiki/Cuicuilco"
+      },
+      "young": 2600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "cuicuilco-e2a7a0e7",
+      "kind": "observation",
+      "note": "The lava layer over the site is about 9 to 10 meters thick.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Cuicuilco",
+      "quote": "The main investigation obstacle is that the area is covered almost entirely with a lava layer of about 9 to 10 meters thick.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cuicuilco",
+        "url": "https://en.wikipedia.org/wiki/Cuicuilco"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · Public domain",
+      "kind": "Images",
+      "label": "Cuicuilco · Clay figurines adorned with jewelry like that on display. Cuicuiclo Museum in Mexico City",
+      "license": "Public domain",
+      "place": "Cuicuilco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/CuicuilcoAdornedFigurines.JPG/500px-CuicuilcoAdornedFigurines.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:CuicuilcoAdornedFigurines.JPG"
+    },
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · Public domain",
+      "kind": "Images",
+      "label": "Cuicuilco · Showcase with a type of metate used to grind corn. The drawing above illustrates how this tool was used. On display at Cuicuilco Museum in Mexico City",
+      "license": "Public domain",
+      "place": "Cuicuilco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CuicuilcoMolcajete.JPG/500px-CuicuilcoMolcajete.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:CuicuilcoMolcajete.JPG"
+    },
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · Public domain",
+      "kind": "Images",
+      "label": "Cuicuilco · Showcase at the Cuicuilco Museum in Mexico City with bowls",
+      "license": "Public domain",
+      "place": "Cuicuilco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/CuicuilcoMuseumBowls.JPG/500px-CuicuilcoMuseumBowls.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:CuicuilcoMuseumBowls.JPG"
+    },
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · Public domain",
+      "kind": "Images",
+      "label": "Cuicuilco · Showcase in the Cuicuilco Museum with clay figurines and pots located in the Tlalpan borough of Mexico City",
+      "license": "Public domain",
+      "place": "Cuicuilco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/CuicuilcoMuseumFigurinesPots.JPG/500px-CuicuilcoMuseumFigurinesPots.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:CuicuilcoMuseumFigurinesPots.JPG"
+    }
+  ],
+  "site": "Cuicuilco"
+}

@@ -1,0 +1,329 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "stonetype",
+        "carbon"
+      ],
+      "id": "tikal-1fef8aaf",
+      "kind": "phase",
+      "note": "Between about 2185 and 965 cal BP, Corriental reservoir water passed through a filter of zeolite and coarse quartz sand, dated by six AMS radiocarbon ages.",
+      "old": 2235,
+      "part": "water management",
+      "place": "Tikal",
+      "quote": "X-ray diffraction analysis (XRD) and six AMS radiocarbon ages show that between ~ 2185 and 965 cal yr B.P. the drinking water in the Corriental reservoir water was filtered through a mixture of zeolite and coarse, sand-sized crystalline quartz.",
+      "source": {
+        "class": "curated",
+        "credit": "Tankersley, Dunning et al. · 2020",
+        "title": "Zeolite water purification at Tikal, an ancient Maya city in Guatemala",
+        "url": "https://doi.org/10.1038/s41598-020-75023-7"
+      },
+      "young": 1015
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "layers"
+      ],
+      "id": "tikal-1ff834c6",
+      "kind": "observation",
+      "note": "Sediments of the Temple and Palace reservoirs from 600-900 CE hold high levels of mercury.",
+      "old": 1400,
+      "part": "reservoir sediment",
+      "place": "Tikal",
+      "quote": "revealed high levels of mercury (Hg) in sediments associated with Late (600–830 CE) and Terminal Classic (830–900 CE) time periods",
+      "source": {
+        "class": "curated",
+        "credit": "Lentz, Hamilton et al. · 2020",
+        "title": "Molecular genetic and geochemical assays reveal severe contamination of drinking water reservoirs at the ancient Maya city of Tikal",
+        "url": "https://doi.org/10.1038/s41598-020-67044-z"
+      },
+      "young": 1100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "remains"
+      ],
+      "id": "tikal-3cf6524f",
+      "kind": "phase",
+      "note": "Temple I covers a burial made in AD 734, was completed around 740-750 and rises 47 meters.",
+      "old": 1266,
+      "part": "construction sequence",
+      "place": "Tikal Temple I",
+      "quote": "who was entombed in the structure in AD 734, the pyramid was completed around 740–750. The temple rises 47 meters (154 ft) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": 1250
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "tikal-5c2f44e5",
+      "kind": "observation",
+      "note": "The Lost World Pyramid stands more than 30 meters high with stairways on all four sides and a flat top.",
+      "old": -1,
+      "part": "Lost World Pyramid",
+      "place": "Tikal",
+      "quote": "standing more than 30 meters (98 ft) high with stairways on all four sides and a flat top that possibly supported a superstructure built from perishable materials",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "waterworks",
+        "stonetype"
+      ],
+      "id": "tikal-6efbc34d",
+      "kind": "observation",
+      "note": "Building limestone was quarried on site, and the quarry depressions were plastered and used as reservoirs.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tikal",
+      "quote": "The limestone used for construction was local and quarried on-site. The depressions formed by the extraction of stone for building were plastered to waterproof them and were used as reservoirs, together with some waterproofed natural depressions.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "remains"
+      ],
+      "id": "tikal-9e8b54ca",
+      "kind": "observation",
+      "note": "Burial 160 was enveloped in about 10 kg of powdered cinnabar.",
+      "old": -1,
+      "part": "burials",
+      "place": "Tikal",
+      "quote": "For example, elite Burial 160 was enveloped by approximately 10 kg of powdered cinnabar",
+      "source": {
+        "class": "curated",
+        "credit": "Lentz, Hamilton et al. · 2020",
+        "title": "Molecular genetic and geochemical assays reveal severe contamination of drinking water reservoirs at the ancient Maya city of Tikal",
+        "url": "https://doi.org/10.1038/s41598-020-67044-z"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tikal-a294db2b",
+      "kind": "observation",
+      "note": "Lintels of sapodilla wood span the inner temple doorways and are carved.",
+      "old": -1,
+      "part": "lintels",
+      "place": "Tikal",
+      "quote": "At Tikal, beams of sapodilla wood were placed as lintels spanning the inner doorways of temples. These are the most elaborately carved wooden lintels to have survived anywhere in the Maya region.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tikal-b23a7993",
+      "kind": "observation",
+      "note": "Temple I's summit shrine has three chambers in a row, their doorways spanned by multi-beam wooden lintels.",
+      "old": -1,
+      "part": "summit shrine",
+      "place": "Tikal Temple I",
+      "quote": "The shrine at the summit of the pyramid has three chambers, each behind the next, with the doorways spanned by wooden lintels fashioned from multiple beams.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "tikal-b9ccbb4e",
+      "kind": "observation",
+      "note": "Stucco-surfaced plazas are laid at a gradient that sends rainfall into canals feeding the reservoirs.",
+      "old": -1,
+      "part": "water management",
+      "place": "Tikal",
+      "quote": "The main plazas were surfaced with stucco and laid at a gradient that channelled rainfall into a system of canals that fed the reservoirs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tikal-ce271b95",
+      "kind": "observation",
+      "note": "The mapped city covers more than 16 square kilometers with about 3,000 structures.",
+      "old": -1,
+      "part": "layout",
+      "place": "Tikal",
+      "quote": "The city has been completely mapped and covered an area greater than 16 square kilometers (6.2 sq mi) that included about 3,000 structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "tikal-d283984c",
+      "kind": "phase",
+      "note": "Major pyramids and platforms first appear around 400-300 BC.",
+      "old": 2400,
+      "part": "construction sequence",
+      "place": "Tikal",
+      "quote": "Major construction at Tikal was already taking place in the Late Preclassic period, first appearing around 400–300 BC, including the building of major pyramids and platforms",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": 2300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "tikal-d8b0e5ad",
+      "kind": "observation",
+      "note": "Temple IV measures 70 meters from the plaza floor to the top of its roof comb.",
+      "old": -1,
+      "part": "Temple IV",
+      "place": "Tikal",
+      "quote": "Temple IV is the tallest temple-pyramid at Tikal, measuring 70 meters (230 ft) from the plaza floor level to the top of its roof comb.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tikal-efa9dc4d",
+      "kind": "observation",
+      "note": "Elite palaces show evidence of burning after the Late Classic.",
+      "old": -1,
+      "part": "destruction layer",
+      "place": "Tikal",
+      "quote": "Following the end of the Late Classic Period, no new major monuments were built at Tikal and there is evidence that elite palaces were burned.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tikal-f4503eb7",
+      "kind": "observation",
+      "note": "Two carved wooden lintels over the summit doorway of Temple IV record a Long Count date of CE 741.",
+      "old": 1259,
+      "part": "Temple IV",
+      "place": "Tikal",
+      "quote": "two carved wooden lintels over the doorway that leads into the temple on the pyramid's summit record a long count date (9.15.10.0.0) that corresponds to CE 741",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tikal",
+        "url": "https://en.wikipedia.org/wiki/Tikal"
+      },
+      "young": 1259
+    }
+  ],
+  "images": [
+    {
+      "author": "yogi",
+      "credit": "yogi · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Tikal · Maya Temple, Tikal, Guatemala Temple II",
+      "license": "CC BY-SA 2.0",
+      "place": "Tikal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Belize-tikal.jpg/500px-Belize-tikal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Belize-tikal.jpg"
+    },
+    {
+      "author": "Greg Willis",
+      "credit": "Greg Willis · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Tikal · Maya site of Tikal (Guatemala). Ceramic vessel from Burial 10 known as the \"Old Man Deity\", the sun god in his night form",
+      "license": "CC BY-SA 2.0",
+      "place": "Tikal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Burial_10_vessel.jpg/500px-Burial_10_vessel.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Burial_10_vessel.jpg"
+    },
+    {
+      "author": "Ondřej Žváček",
+      "credit": "Ondřej Žváček · CC BY 2.5",
+      "kind": "Images",
+      "label": "Tikal · View on the Temple V of Tikal (Petén, Guatemala).",
+      "license": "CC BY 2.5",
+      "place": "Tikal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Chr%C3%A1m_V.jpg/500px-Chr%C3%A1m_V.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chr%C3%A1m_V.jpg"
+    },
+    {
+      "author": "Bjørn Christian Tørrissen",
+      "credit": "Bjørn Christian Tørrissen · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tikal · A large stucco mask adorning the substructure of Temple 33 in the North Acropolis in Tikal, Guatemala.",
+      "license": "CC BY-SA 3.0",
+      "place": "Tikal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/DSC03332TikalUnderjordiskSteinansikt.JPG/500px-DSC03332TikalUnderjordiskSteinansikt.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:DSC03332TikalUnderjordiskSteinansikt.JPG"
+    }
+  ],
+  "site": "Tikal"
+}

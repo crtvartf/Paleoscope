@@ -1,0 +1,279 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "xianling-23d1a012",
+      "kind": "observation",
+      "note": "A third description gives the earth mound as 21 m high and 150 by 120 m.",
+      "old": -1,
+      "part": "mound",
+      "place": "Xianling",
+      "quote": "陵寝在柏城中央，覆斗型土冢，高21米，东西长150米，南北120米。",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia",
+        "title": "唐獻陵",
+        "url": "https://zh.wikipedia.org/wiki/%E5%94%90%E7%8D%BB%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "xianling-46be1b91",
+      "kind": "observation",
+      "note": "The east stone tiger outside the south gate is 2.75 m long and 1.80 m high; the west one was moved to the Xi'an Beilin Museum in 1959.",
+      "old": -1,
+      "part": "stone sculpture",
+      "place": "Xianling",
+      "quote": "朱雀门外石虎，东西列置，东侧保存基本完好。石虎身长2.75米，通高1.80米，胸宽1.00米；西侧石虎于1959年迁至西安碑林博物馆保存展出，保存完好。",
+      "source": {
+        "class": "independent",
+        "credit": "Sohu (图说唐陵 series) · 2017",
+        "title": "图说唐陵之唐高祖李渊献陵",
+        "url": "https://www.sohu.com/a/132370877_703011"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "xianling-6c62f103",
+      "kind": "observation",
+      "note": "Surveys have found 52 companion tombs: 26 with mounds, 20 levelled and 6 damaged or excavated.",
+      "old": -1,
+      "part": "companion tombs",
+      "place": "Xianling",
+      "quote": "建国后，经文物工作者多次调查，已发现尚存封土者26座，已经夷为平地封土不存者20座，已遭破坏及发掘清理者6座，共计52座。",
+      "source": {
+        "class": "independent",
+        "credit": "Sohu (图说唐陵 series) · 2017",
+        "title": "图说唐陵之唐高祖李渊献陵",
+        "url": "https://www.sohu.com/a/132370877_703011"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xianling-87317707",
+      "kind": "observation",
+      "note": "The enclosure is nearly square, oriented 1 degree west of north, 451 by 448 m, with a rammed-earth wall 2 to 2.5 m wide at the base in layers 12 to 20 cm thick.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Xianling",
+      "quote": "陵园平面形状略呈方形，方向为北偏西1°，墙垣南北长451、东西宽448米。墙垣底宽约2～2.5米之间，夯层厚12～20厘米不等。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "xianling-8b70f801",
+      "kind": "observation",
+      "note": "The mound was piled from earth, one of 4 Tang imperial mausoleums built this way; the rest use mountains.",
+      "old": -1,
+      "part": "mound",
+      "place": "Xianling",
+      "quote": "唐十八陵按营造方法可分为两种：一种是积土为冢，仿照秦汉陵墓所建，如高祖李渊的献陵、敬宗李湛的庄陵，武宗李炎的端陵，以及僖宗李儇的靖陵共4座。",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia",
+        "title": "唐十八陵",
+        "url": "https://zh.wikipedia.org/wiki/%E5%94%90%E5%8D%81%E5%85%AB%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xianling-8fafdb95",
+      "kind": "phase",
+      "note": "The emperor died in 635 CE and was buried at Xianling in the tenth month of that year.",
+      "old": 1365,
+      "part": "construction sequence and reuse",
+      "place": "Xianling",
+      "quote": "是日，崩于太安宫之垂拱前殿，年七十。群臣上谥曰大武皇帝，庙号高祖。十月庚寅，葬于献陵",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": 1365
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "xianling-9c235da0",
+      "kind": "observation",
+      "note": "The mound is rammed earth, a truncated pyramid east of centre in the enclosure, about 140 m east-west by 110 m north-south at the base and about 20 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Xianling",
+      "quote": "封土位于陵园内中部偏东，呈覆斗形，夯筑而成。底边东西长140、南北长110、高约20米。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xianling-d143db3b",
+      "kind": "observation",
+      "note": "The companion tombs lie north-east of the enclosure in a roughly triangular area about 5 km east-west by 2 km north-south.",
+      "old": -1,
+      "part": "companion tombs",
+      "place": "Xianling",
+      "quote": "陪葬墓区位于陵园东北，分布区域大致呈三角形，东西长约5、南北长约2公里。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "xianling-d6177de3",
+      "kind": "observation",
+      "note": "Another description gives the base as 139 by 110 m, the flat top as 30 by 10 m and the height as 19 m.",
+      "old": -1,
+      "part": "mound",
+      "place": "Xianling",
+      "quote": "献陵陵冢为覆斗形，位于陵园中部偏东，底边东西长139米，南北宽110米，顶部东西长30米，南北宽10米，高19米。",
+      "source": {
+        "class": "independent",
+        "credit": "Sohu (图说唐陵 series) · 2017",
+        "title": "图说唐陵之唐高祖李渊献陵",
+        "url": "https://www.sohu.com/a/132370877_703011"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower",
+        "statue"
+      ],
+      "id": "xianling-d6367e61",
+      "kind": "observation",
+      "note": "L-shaped rammed-earth corner-tower bases stand at the four corners, and each of the four gates has gate towers and stone tigers outside.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Xianling",
+      "quote": "陵园墙垣四角筑有曲尺形的角阙夯土阙台，其中东南角阙基址保存较好。陵园墙垣四面中间原分别建有门，各门址保存情况不同，形制和规格相同。均由门址、门阙、门外列置石虎构成。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "xianling-db879ff9",
+      "kind": "observation",
+      "note": "The eastern stone rhinoceros, 70 m north of the columns, is 2.12 m high and 3.35 m long, carved together with its base from one block.",
+      "old": -1,
+      "part": "stone sculpture",
+      "place": "Xianling",
+      "quote": "石犀位于华表之北70米处，东者完好，高2.12米，身长3.35米，体态硕大，生动形象，独角嗔目，作走动状。石犀与石座连为一体，为一块石料雕成。",
+      "source": {
+        "class": "independent",
+        "credit": "Sohu (图说唐陵 series) · 2017",
+        "title": "图说唐陵之唐高祖李渊献陵",
+        "url": "https://www.sohu.com/a/132370877_703011"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xianling-e1991950",
+      "kind": "interpretation",
+      "note": "Zhang Jianlin argues the enclosure copies the Sui emperor Wen's mausoleum rather than Han models, citing the twin chambers, hall-type gates and free-standing gate towers.",
+      "old": -1,
+      "part": "general",
+      "place": "Xianling",
+      "quote": "唐高祖献陵虽声称“斟酌汉魏”、“悉从汉制”，实际上直接以隋文帝陵为范本修建陵园，同茔异穴、殿堂式陵园大门形制、独立门阙的形制可为明证。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xianling-f7659abc",
+      "kind": "observation",
+      "note": "North-east of the enclosure lies a square rammed-earth walled compound 223 by 221 m with a ditch 30 m outside the wall.",
+      "old": -1,
+      "part": "walled compound",
+      "place": "Xianling",
+      "quote": "得知遗址平面形状为方形，垣墙为夯土结构，南北长223、东西宽221米，垣墙外围有一圈围沟，距离垣墙30、围沟上口宽2米",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "xianling-f99759ce",
+      "kind": "observation",
+      "note": "Two parallel ramps, each 61 m long and 10.7 m apart, run under the south side of the mound.",
+      "old": -1,
+      "part": "burial chambers",
+      "place": "Xianling",
+      "quote": "在封土南部探出2条东西并列的墓道，方向181°，西侧为M1，东侧为M2，长度均为61、两墓道间距为10.7米。",
+      "source": {
+        "class": "curated",
+        "credit": "张建林 Zhang Jianlin · 2021",
+        "title": "“斟酌汉魏”还是“唐承隋制”——唐高祖献陵与隋文帝泰陵的比较 (Kaogu yu Wenwu 2021-1, reprinted by the CASS Institute of Archaeology account)",
+        "url": "https://user.guancha.cn/main/content?id=540794&s=fwzwyzzwzbt"
+      },
+      "young": -1
+    }
+  ],
+  "images": [],
+  "site": "Xianling"
+}

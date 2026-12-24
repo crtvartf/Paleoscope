@@ -168,10 +168,10 @@ function draw(){
       if(!detailed){s.el.remove();continue}
       if(!s.el.isConnected)wrap.prepend(s.el)
     }
-    if(detailed&&s.places?.some(p=>!p.unmapped)){s.el.hidden=true;continue}
+    if(detailed&&s.places?.some(p=>!p.unmapped)){setHidden(s.el,true);continue}
     const [x,y,z]=point(s.lat,s.lon)
     const show=z>.01&&x>0&&x<w&&y>0&&y<h
-    s.el.hidden=!show
+    setHidden(s.el,!show)
     if(!show)continue
     const group=!s.site&&groups.find(g=>!g.members[0].site&&!g.members[0].el.classList.contains('chosen')&&Math.hypot(g.x-x,g.y-y)<29)
     if(!group)groups.push({x,y,members:[s]})
@@ -187,7 +187,7 @@ function draw(){
     const first=members[0]
     let el=first.el,name=first.name
     if(members.length>1&&!el.classList.contains('chosen')){
-      for(const s of members)s.el.hidden=true
+      for(const s of members)setHidden(s.el,true)
       el=clusters[count++]
       if(!el){
         el=document.createElement('button')
@@ -196,7 +196,7 @@ function draw(){
         wrap.append(el)
         clusters.push(el)
       }
-      el.hidden=false
+      setHidden(el,false)
       const title=members.map(s=>s.name).join(', ')
       name=first.name+' +'+(members.length-1)
       if(el.title!==title){
@@ -217,16 +217,16 @@ function draw(){
       ink.strokeStyle='#ffdec7c0';ink.lineWidth=1
       ink.beginPath();ink.moveTo(x,y);ink.lineTo(px,py);ink.stroke()
     }
-    el.style.left=px+'px';el.style.top=py+'px'
+    place(el,px,py)
     visible.push({el,name,x:px,y:py})
   }
-  for(let i=count;i<clusters.length;i++)clusters[i].hidden=true
+  for(let i=count;i<clusters.length;i++)setHidden(clusters[i],true)
   const hits=(x,y,w,h,rect)=>x<rect[2]&&x+w>rect[0]&&y<rect[3]&&y+h>rect[1]
   ink.font='600 16px Lithic,serif'
   for(const {x,y,el,name} of visible){
-    if(!names){el.firstChild.hidden=true;continue}
+    if(!names){setHidden(el.firstChild,true);continue}
     let fit=false
-    const width=Math.ceil(ink.measureText(name).width)+10
+    const width=labelWidth(name)
     const gap=el.classList.contains('cluster')?19:13
     const positions=[
       ['right',x+gap,y-13],['left',x-gap-width,y-13],
@@ -262,9 +262,24 @@ function draw(){
       }
       fit=true;break
     }
-    el.firstChild.hidden=!(fit||el.classList.contains('chosen'))
+    setHidden(el.firstChild,!(fit||el.classList.contains('chosen')))
   }
   document.querySelector('#position').textContent=region.inRegion()?coords(...region.center()):coords(focus,lon)+'  ·  '+zoom.toFixed(1)+'×'
+}
+// Label widths depend only on the name and the fixed label font, so each is measured once.
+const labelWidths=new Map()
+document.fonts?.addEventListener('loadingdone',()=>{labelWidths.clear();refresh()})
+function labelWidth(name){
+  let width=labelWidths.get(name)
+  if(width===undefined){width=Math.ceil(ink.measureText(name).width)+10;labelWidths.set(name,width)}
+  return width
+}
+// Writing a DOM property, even to its current value, invalidates style for that pin on every frame.
+function setHidden(el,value){if(el.hidden!==value)el.hidden=value}
+function place(el,x,y){
+  const left=x+'px',top=y+'px'
+  if(el.style.left!==left)el.style.left=left
+  if(el.style.top!==top)el.style.top=top
 }
 export function refresh(){
   if(!frame)frame=requestAnimationFrame(()=>{frame=0;draw()})

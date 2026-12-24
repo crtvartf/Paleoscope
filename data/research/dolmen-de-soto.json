@@ -1,0 +1,329 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "dolmen-de-soto-145ff703",
+      "kind": "observation",
+      "note": "Stones of the earlier circle were brought from 30 km north of Trigueros; one weighed 21 tons.",
+      "old": -1,
+      "part": "earlier stone circle",
+      "place": "Dolmen de Soto",
+      "quote": "Some of the stones had been brought to the site from 30 kilometres north of Trigueros. One of those stones weighed 21 tons.",
+      "source": {
+        "class": "independent",
+        "credit": "Visit Andalucia",
+        "title": "Dolmen de Soto de Trigueros",
+        "url": "https://www.visit-andalucia.com/dolman-soto-trigueros-huelva"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "dolmen-de-soto-289fe462",
+      "kind": "observation",
+      "note": "An open forecourt leads to a covered gallery 21.50 m long, oriented east, made of 67 orthostats with engravings and paintings.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Dolmen de Soto",
+      "quote": "Un atrio externo abierto da paso a una gran galería cubierta de 21,50 m de longitud, orientada hacia el este, conformada por 67 ortostatos en los que los diferentes grabados y pinturas refieren un complejo discurso simbólico.",
+      "source": {
+        "class": "curated",
+        "credit": "Junta de Andalucía · Consejería de Cultura",
+        "title": "Enclave Arqueológico del Dolmen de Soto (Trigueros, Huelva)",
+        "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/3877.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "dolmen-de-soto-3fac607d",
+      "kind": "interpretation",
+      "note": "The rock-art team reads Stone 21, a 1.68 m greywacke upright with bas-relief motifs, as a former statue-menhir set in upside down.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Dolmen de Soto",
+      "quote": "the team considered this stone to have been previously used as a statue-menhir, an engraved standing stone shaped into an anthropomorph that had probably been decommissioned and later re-erected as a passage grave upright, albeit inverted!",
+      "source": {
+        "class": "independent",
+        "credit": "Collado, Garcês, García Arranz, Gomes, Nash · 2020",
+        "title": "Illuminating the Realm of the Dead: The Rock Art within the Dolmen de Soto",
+        "url": "https://www.bradshawfoundation.com/rockartnetwork/dolmen_de_soto.php"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "dolmen-de-soto-484f1bc7",
+      "kind": "observation",
+      "note": "Eight people were found inside, adults and one child, set crouching against particular orthostats.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Dolmen de Soto",
+      "quote": "En su interior, Armando de Soto documentó la existencia de solo 8 individuos enterrados (hombres y mujeres adultos y un enterramiento infantil), que se depositaron sentados en cuclillas y apoyados sobre determinados ortostatos.",
+      "source": {
+        "class": "curated",
+        "credit": "Junta de Andalucía · Consejería de Cultura",
+        "title": "Enclave Arqueológico del Dolmen de Soto (Trigueros, Huelva)",
+        "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/3877.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "reuse"
+      ],
+      "id": "dolmen-de-soto-504a62e2",
+      "kind": "observation",
+      "note": "A ring of calcarenite blocks, slate slabs and greywacke surrounds the mound and includes pieces of an earlier megalithic enclosure.",
+      "old": -1,
+      "part": "mound",
+      "place": "Dolmen de Soto",
+      "quote": "Esta circunvalado por un anillo perimetral de bloques de calcoarenitas, lajas de pizarra y grauvacas dispuestos por grupos, integrando diversas piezas de un anterior recinto megalítico.",
+      "source": {
+        "class": "curated",
+        "credit": "Junta de Andalucía · Consejería de Cultura",
+        "title": "Enclave Arqueológico del Dolmen de Soto (Trigueros, Huelva)",
+        "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/3877.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dolmen-de-soto-6ba5bdfa",
+      "kind": "phase",
+      "note": "The dolmen is dated by its architectural style to 3000-2500 BCE.",
+      "old": 5000,
+      "part": "general",
+      "place": "Dolmen de Soto",
+      "quote": "Based on its architectural style, the dolmen is dated to between 3000 and 2500 BCE",
+      "source": {
+        "class": "independent",
+        "credit": "Collado, Garcês, García Arranz, Gomes, Nash · 2020",
+        "title": "Illuminating the Realm of the Dead: The Rock Art within the Dolmen de Soto",
+        "url": "https://www.bradshawfoundation.com/rockartnetwork/dolmen_de_soto.php"
+      },
+      "young": 4500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "dolmen-de-soto-7b52ab1b",
+      "kind": "observation",
+      "note": "At the equinox the rising sun lights the passage and chamber for some minutes.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Dolmen de Soto",
+      "quote": "During the equinox, the rising sun lights the interior of the passage and the chamber for some minutes, it is assumed this was to denote an eventual re-birth of the buried.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dolmen de Soto",
+        "url": "https://en.wikipedia.org/wiki/Dolmen_de_Soto"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "dolmen-de-soto-82720dbf",
+      "kind": "observation",
+      "note": "The passage and chamber measure about 21 m with 31 uprights on the north wall and 33 on the south, supporting twenty large capstones.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Dolmen de Soto",
+      "quote": "The east-west orientated passage and chamber collectively measure c. 21m in length and is constructed of a series of uprights, 31 of these forms the northern wall, whilst a further 33 stones construct the southern side; both walls in part support twenty large capstones",
+      "source": {
+        "class": "independent",
+        "credit": "Collado, Garcês, García Arranz, Gomes, Nash · 2020",
+        "title": "Illuminating the Realm of the Dead: The Rock Art within the Dolmen de Soto",
+        "url": "https://www.bradshawfoundation.com/rockartnetwork/dolmen_de_soto.php"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "dolmen-de-soto-9cfc4412",
+      "kind": "observation",
+      "note": "The mound is 60 m across and forms an artificial hill 3.5 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Dolmen de Soto",
+      "quote": "el Dolmen de Soto emerge como un gran túmulo de 60 m de diámetro, que conforma una colina artificial de 3,5 m de alto.",
+      "source": {
+        "class": "curated",
+        "credit": "Junta de Andalucía · Consejería de Cultura",
+        "title": "Enclave Arqueológico del Dolmen de Soto (Trigueros, Huelva)",
+        "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/3877.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "stonetype"
+      ],
+      "id": "dolmen-de-soto-b1615090",
+      "kind": "observation",
+      "note": "Stone 5 is a greywacke upright about 1.60 m high with traces of red pigment on its upper part.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Dolmen de Soto",
+      "quote": "Stone 5 which is located on the right-hand side of the passage stands around 1.60m from the ground surface to the roof and is made of greywacke. Apart from engravings this stone also has traces of red pigment on its upper section",
+      "source": {
+        "class": "independent",
+        "credit": "Collado, Garcês, García Arranz, Gomes, Nash · 2020",
+        "title": "Illuminating the Realm of the Dead: The Rock Art within the Dolmen de Soto",
+        "url": "https://www.bradshawfoundation.com/rockartnetwork/dolmen_de_soto.php"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "menhir",
+        "stonetype"
+      ],
+      "id": "dolmen-de-soto-bf322daa",
+      "kind": "observation",
+      "note": "The earlier stone circle was 60 m across, made of blocks, menhirs and stele-menhirs of greywacke, calcarenite and ferruginous conglomerate.",
+      "old": -1,
+      "part": "earlier stone circle",
+      "place": "Dolmen de Soto",
+      "quote": "Contaría con un diámetro de 60 m y estaba compuesto por piedras de distintas materias primas y formas: bloques, menhires y estelas-menhires de grauvaca, calcarenitas y conglomerados ferruginosos de tamaños diversos, distribuidos equidistantemente en el recinto megalítico.",
+      "source": {
+        "class": "curated",
+        "credit": "Junta de Andalucía · Consejería de Cultura",
+        "title": "Enclave Arqueológico del Dolmen de Soto (Trigueros, Huelva)",
+        "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/3877.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "dolmen-de-soto-c0a79e97",
+      "kind": "observation",
+      "note": "43 uprights, 60% of the total, carry one to three engravings each: circles, daggers, human figures, cupmarks and geometric motifs.",
+      "old": -1,
+      "part": "gallery",
+      "place": "Dolmen de Soto",
+      "quote": "usually one to three engravings per passage or chamber upright, 43 stones (60% of the uprights) in total. Engravings include circles, daggers, human figures, cupmarks, geometrics, and circular motifs.",
+      "source": {
+        "class": "independent",
+        "credit": "Collado, Garcês, García Arranz, Gomes, Nash · 2020",
+        "title": "Illuminating the Realm of the Dead: The Rock Art within the Dolmen de Soto",
+        "url": "https://www.bradshawfoundation.com/rockartnetwork/dolmen_de_soto.php"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "dolmen-de-soto-c3275cc6",
+      "kind": "phase",
+      "note": "Excavation found a Neolithic stone circle of the 5th-4th millennium BC beneath the dolmen, matching the later peristalith in size and plan.",
+      "old": 7000,
+      "part": "earlier stone circle",
+      "place": "Dolmen de Soto",
+      "quote": "la existencia de un círculo de piedras del Neolítico (V-IV milenio a.n.e.) de tamaño y trazado similar al posterior anillo peristalítico.",
+      "source": {
+        "class": "curated",
+        "credit": "Junta de Andalucía · Consejería de Cultura",
+        "title": "Enclave Arqueológico del Dolmen de Soto (Trigueros, Huelva)",
+        "url": "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/servicios/directorio-instituciones/detalle/3877.html"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "dolmen-de-soto-ec6b02bd",
+      "kind": "observation",
+      "note": "The rock-art team gives the mound as 4 m high and 75 m across.",
+      "old": -1,
+      "part": "mound",
+      "place": "Dolmen de Soto",
+      "quote": "The passage and chamber are set within a low 4m high mound that measures 75 m in diameter making it one of Europe’s largest passage graves monuments",
+      "source": {
+        "class": "independent",
+        "credit": "Collado, Garcês, García Arranz, Gomes, Nash · 2020",
+        "title": "Illuminating the Realm of the Dead: The Rock Art within the Dolmen de Soto",
+        "url": "https://www.bradshawfoundation.com/rockartnetwork/dolmen_de_soto.php"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "José Luis Filpo Cabana",
+      "credit": "José Luis Filpo Cabana · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Dolmen de Soto · En la provincia de Huelva existen más de doscientos monumentos megalíticos. En el año 1922, Armando de Soto descubre este dolmen del Calcolítico. De tipología de \"corredor largo\" esta construído con…",
+      "license": "CC BY-SA 3.0",
+      "place": "Dolmen de Soto",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Cabezo_del_Zancarr%C3%B3n._Dolmen_de_Soto.jpg/500px-Cabezo_del_Zancarr%C3%B3n._Dolmen_de_Soto.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cabezo_del_Zancarr%C3%B3n._Dolmen_de_Soto.jpg"
+    },
+    {
+      "author": "Ángel M. Felicísimo from Mérida, España",
+      "credit": "Ángel M. Felicísimo from Mérida, España · CC BY 2.0",
+      "kind": "Images",
+      "label": "Dolmen de Soto · Se descubrió en 1922 y está datado en el tercer milenio a.C. Tiene una galería de unos 20 metros de largo que finaliza en una cámara de unos 3 metros de diámetro. En ésta se encontraron ocho…",
+      "license": "CC BY 2.0",
+      "place": "Dolmen de Soto",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Dolmen_de_Soto_de_Trigueros_%2848732082068%29.jpg/500px-Dolmen_de_Soto_de_Trigueros_%2848732082068%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Soto_de_Trigueros_(48732082068).jpg"
+    },
+    {
+      "author": "Ángel M. Felicísimo from Mérida, España",
+      "credit": "Ángel M. Felicísimo from Mérida, España · CC BY 2.0",
+      "kind": "Images",
+      "label": "Dolmen de Soto · Se descubrió en 1922 y está datado en el tercer milenio a.C. Tiene una galería de unos 20 metros de largo que finaliza en una cámara de unos 3 metros de diámetro. En ésta se encontraron ocho…",
+      "license": "CC BY 2.0",
+      "place": "Dolmen de Soto",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Dolmen_de_Soto_de_Trigueros_%2848732085743%29.jpg/500px-Dolmen_de_Soto_de_Trigueros_%2848732085743%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Soto_de_Trigueros_(48732085743).jpg"
+    },
+    {
+      "author": "Hostal Ciudad Trigueros",
+      "credit": "Hostal Ciudad Trigueros · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Dolmen de Soto · Dolmen de Soto, Trigueros",
+      "license": "CC BY-SA 4.0",
+      "place": "Dolmen de Soto",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Visitando-dolmen-de-soto.jpg/500px-Visitando-dolmen-de-soto.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Visitando-dolmen-de-soto.jpg"
+    }
+  ],
+  "site": "Dolmen de Soto"
+}

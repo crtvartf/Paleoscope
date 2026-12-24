@@ -1,0 +1,298 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "megablock",
+        "stonetype"
+      ],
+      "id": "anta-grande-do-zambujeiro-05cacf15",
+      "kind": "observation",
+      "note": "Seven large granite uprights lean inward to form a chamber 5.70 m long, 5.50 m wide and 5 m high; its large cover slab now lies on the west side of the structure.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "sete esteios de grandes dimensões (comprimento de 5,70 m; largura de 5,50 m e altura de 5 m) de granito, inclinados para o interior, coberta por uma grande laje, que atualmente se encontra no lado poente da estrutura",
+      "source": {
+        "class": "curated",
+        "credit": "Catarina Costeira, DGPC · 2018",
+        "title": "Anta Grande do Zambujeiro - Pesquisa de Património Imóvel",
+        "url": "https://servicos.dgpc.gov.pt/pesquisapatrimonioimovel/detalhes.php?code=70498"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "anta-grande-do-zambujeiro-0e983112",
+      "kind": "observation",
+      "note": "The 7 metre cover slab lies broken on the mound, sagging at its western edge.",
+      "old": -1,
+      "part": "capstone",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "The 7 metre coverage slab (acting as a roof), lies broken on the mound, with a sag on its western edge.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Dolmen of Zambujeiro",
+        "url": "https://en.wikipedia.org/wiki/Great_Dolmen_of_Zambujeiro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "petro"
+      ],
+      "id": "anta-grande-do-zambujeiro-2d9ea755",
+      "kind": "observation",
+      "note": "A large menhir decorated with dimples marked the entrance and now lies on the ground.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "The entrance was marked by a large menhir, decorated with dimples, which is now lying on the ground.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Dolmen of Zambujeiro",
+        "url": "https://en.wikipedia.org/wiki/Great_Dolmen_of_Zambujeiro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal",
+        "bead",
+        "jewel"
+      ],
+      "id": "anta-grande-do-zambujeiro-5fc5840a",
+      "kind": "observation",
+      "note": "Finds include copper artefacts, an archer's wristguard and necklace beads of schist, greenstone and jet.",
+      "old": -1,
+      "part": "finds",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "artefactos de cobre, braçal de arqueiro, elementos de colar de xisto, pedra verde e azeviche",
+      "source": {
+        "class": "curated",
+        "credit": "Catarina Costeira, DGPC · 2018",
+        "title": "Anta Grande do Zambujeiro - Pesquisa de Património Imóvel",
+        "url": "https://servicos.dgpc.gov.pt/pesquisapatrimonioimovel/detalhes.php?code=70498"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "anta-grande-do-zambujeiro-619cb00b",
+      "kind": "observation",
+      "note": "The dolmen came to light in 1964 when its 20 tonne cover stone was blasted with dynamite.",
+      "old": -1,
+      "part": "capstone",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "Il a été découvert en 1964 lorsque la pierre de recouvrement de 20 tonnes a été dynamitée.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Anta Grande de Zambujeiro (fr)",
+        "url": "https://fr.wikipedia.org/wiki/Anta_Grande_de_Zambujeiro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "anta-grande-do-zambujeiro-78383f8d",
+      "kind": "observation",
+      "note": "The corridor is long, low and rectangular, 8.8 m long and 2.8 m wide, built of 16 uprights and roofed by slabs laid crosswise.",
+      "old": -1,
+      "part": "corridor",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "um corredor de planta retangular alongado e baixo (comprimento de 8,8 m e largura de 2,8 m), formado por 16 esteios e coberto por lajes dispostas transversalmente",
+      "source": {
+        "class": "curated",
+        "credit": "Catarina Costeira, DGPC · 2018",
+        "title": "Anta Grande do Zambujeiro - Pesquisa de Património Imóvel",
+        "url": "https://servicos.dgpc.gov.pt/pesquisapatrimonioimovel/detalhes.php?code=70498"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "anta-grande-do-zambujeiro-8784ca5a",
+      "kind": "phase",
+      "note": "The heritage record places construction and use in the Late Neolithic and Chalcolithic, 3500-2000 BC.",
+      "old": 5500,
+      "part": "construction sequence and reuse",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "A construção e utilização deste monumento enquadram-se cronologicamente no Neolítico final / Calcolítico (3500 - 2000 a. C.).",
+      "source": {
+        "class": "curated",
+        "credit": "Catarina Costeira, DGPC · 2018",
+        "title": "Anta Grande do Zambujeiro - Pesquisa de Património Imóvel",
+        "url": "https://servicos.dgpc.gov.pt/pesquisapatrimonioimovel/detalhes.php?code=70498"
+      },
+      "young": 4000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "anta-grande-do-zambujeiro-8f34a48c",
+      "kind": "observation",
+      "note": "The uprights, above all those of the corridor, are exposed almost to their base, leaving the structure at growing risk of collapse.",
+      "old": -1,
+      "part": "present state",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "As pedras verticais que compõem o monumento, sobretudo as do corredor, estão praticamente à vista quase até à base, o que faz com que esteja em situação progressivamente periclitante de colapso.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Anta Grande do Zambujeiro (pt)",
+        "url": "https://pt.wikipedia.org/wiki/Anta_Grande_do_Zambujeiro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "anta-grande-do-zambujeiro-956fdb2e",
+      "kind": "phase",
+      "note": "The dolmen is dated to between 4000 and 3000 BC.",
+      "old": 6000,
+      "part": "construction sequence and reuse",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "Research has dated this dolmen structure to between 4000-3000 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Dolmen of Zambujeiro",
+        "url": "https://en.wikipedia.org/wiki/Great_Dolmen_of_Zambujeiro"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "anta-grande-do-zambujeiro-b15737bc",
+      "kind": "observation",
+      "note": "The mound still covers almost the whole structure except its eastern side.",
+      "old": -1,
+      "part": "mound",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "The remaining façades are obstructed by the observation mound, which still covers almost the entire structure except for the eastern side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Dolmen of Zambujeiro",
+        "url": "https://en.wikipedia.org/wiki/Great_Dolmen_of_Zambujeiro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "metal",
+        "jewel"
+      ],
+      "id": "anta-grande-do-zambujeiro-c3546f36",
+      "kind": "observation",
+      "note": "Excavation in 1965 recovered slate tablets, necklaces, crosiers, copper objects, ceramics and carinated bowls.",
+      "old": -1,
+      "part": "finds",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "unearthed slate tablets, necklaces, crosiers, copper objects, ceramics and carinated bowls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Dolmen of Zambujeiro",
+        "url": "https://en.wikipedia.org/wiki/Great_Dolmen_of_Zambujeiro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "megablock"
+      ],
+      "id": "anta-grande-do-zambujeiro-cc4db661",
+      "kind": "observation",
+      "note": "The polygonal chamber is formed by seven pillars 8 metres high, followed by a corridor of 2 metre high slabs 12 metres long and 1.5 metres wide.",
+      "old": -1,
+      "part": "chamber and corridor",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "The polygonal chamber, consisting of seven 8 metre-high pillars, is followed by smaller 2 metre-high slabs forming a 12 metre long (1.5 metre wide) corridor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Dolmen of Zambujeiro",
+        "url": "https://en.wikipedia.org/wiki/Great_Dolmen_of_Zambujeiro"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "petro"
+      ],
+      "id": "anta-grande-do-zambujeiro-da4e17f2",
+      "kind": "observation",
+      "note": "A sub-rectangular stela with a face decorated with about 70 cup-marks lies in the south-east of the mound and may have been set up after the dolmen was built.",
+      "old": -1,
+      "part": "mound",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "uma estela de contorno sub-retangular, com a face decorada com cerca de 70 covinhas, que poderá ter sido erguida numa fase posterior à construção da anta",
+      "source": {
+        "class": "curated",
+        "credit": "Catarina Costeira, DGPC · 2018",
+        "title": "Anta Grande do Zambujeiro - Pesquisa de Património Imóvel",
+        "url": "https://servicos.dgpc.gov.pt/pesquisapatrimonioimovel/detalhes.php?code=70498"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "anta-grande-do-zambujeiro-fba49ee3",
+      "kind": "observation",
+      "note": "Erosion and intensive excavation have weakened the monument; it stands under a temporary protective structure and its interior is closed to access.",
+      "old": -1,
+      "part": "present state",
+      "place": "Anta Grande do Zambujeiro",
+      "quote": "continua fragilizada devido à erosão dos seus elementos constituintes e à intensidade de alguns trabalhos de escavação, mantendo-se uma estrutura de proteção provisória e sendo interdito o acesso ao seu interior.",
+      "source": {
+        "class": "curated",
+        "credit": "Catarina Costeira, DGPC · 2018",
+        "title": "Anta Grande do Zambujeiro - Pesquisa de Património Imóvel",
+        "url": "https://servicos.dgpc.gov.pt/pesquisapatrimonioimovel/detalhes.php?code=70498"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Jose Manuel",
+      "credit": "Jose Manuel · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Anta Grande do Zambujeiro · Massive funerary and megalithic monument is the largest of this kind known in the Iberian Peninsula, was built in the Neolithic, this monument was found by Henrique de Leonor Pina",
+      "license": "CC BY-SA 4.0",
+      "place": "Anta Grande do Zambujeiro",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Anta_Grande_do_Zambujeiro_%28Valverde%29_%C3%89vora%2C_Alentejo%2C_Portugal.jpg/500px-Anta_Grande_do_Zambujeiro_%28Valverde%29_%C3%89vora%2C_Alentejo%2C_Portugal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Anta_Grande_do_Zambujeiro_(Valverde)_%C3%89vora,_Alentejo,_Portugal.jpg"
+    }
+  ],
+  "site": "Anta Grande do Zambujeiro"
+}

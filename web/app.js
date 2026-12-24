@@ -411,7 +411,13 @@ query.oninput=()=>{
     }catch(error){console.warn('Video search unavailable',error)}
   },180)
 }
-query.onkeydown=e=>{if(e.key==='Enter'&&filtered.length){query.blur();site(filtered[0])}}
+query.onkeydown=e=>{
+  if(e.key!=='Enter'||!filtered.length)return
+  // A site named by the search beats one whose description only mentions it.
+  const term=fold(query.value.trim())
+  query.blur()
+  site(filtered.find(s=>fold(s.name)===term)||filtered.find(s=>fold(s.name).includes(term))||filtered[0])
+}
 window.onkeydown=e=>{
   if($('dialog[open]')||e.target.closest('.editor,.personalNote'))return
   if(e.key==='Escape'){if(cancelPlacement()||historyPanel?.escape())return;if(selected)switchTab(tab);else switchTab('atlas');query.blur()}

@@ -1,0 +1,314 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "western-xia-mausoleums-2199148f",
+      "kind": "observation",
+      "note": "Part of Mausoleum 7 and most of Mausoleums 8 and 9 were built over by industry in the 1970s, though their mounds survive and the modern buildings have been demolished.",
+      "old": -1,
+      "part": "present state",
+      "place": "Western Xia mausoleums",
+      "quote": "This area was developed for industrial use during the 1970s, and part of Mausoleum 7 and most of Mausoleums 8 and 9 were built over, although the tomb mounds still survive.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Xia mausoleums",
+        "url": "https://en.wikipedia.org/wiki/Western_Xia_mausoleums"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "western-xia-mausoleums-2a22d1ef",
+      "kind": "observation",
+      "note": "Mausoleums 1 and 2 are the two largest, each with an outer enclosure of 340 × 224 metres.",
+      "old": -1,
+      "part": "enclosures",
+      "place": "Western Xia mausoleums",
+      "quote": "they are the two largest tombs with their outer enclosures both measuring 340 × 224 metres.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Xia mausoleums",
+        "url": "https://en.wikipedia.org/wiki/Western_Xia_mausoleums"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "western-xia-mausoleums-437bdce0",
+      "kind": "observation",
+      "note": "The tombs are mainly rammed-earth structures exposed to wind, sun and rain.",
+      "old": -1,
+      "part": "present state",
+      "place": "Western Xia mausoleums",
+      "quote": "The tombs are mainly rammed-earth structures that have long been exposed to wind, sun and rain.",
+      "source": {
+        "class": "independent",
+        "credit": "People's Daily Online · 2026",
+        "title": "Xixia Imperial Tombs gain new vitality after World Heritage listing",
+        "url": "https://en.people.cn/n3/2026/1204/c90000-20526245.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "western-xia-mausoleums-4dcd1926",
+      "kind": "observation",
+      "note": "The mound of Mausoleum No. 3 is the core of a circular pagoda whose brick and tile outer layers have vanished.",
+      "old": -1,
+      "part": "Mausoleum No. 3",
+      "place": "Western Xia mausoleums",
+      "quote": "is actually a circular mausoleum pagoda, though the outside layers of construction, towering via bricks and tiles, had vanished.",
+      "source": {
+        "class": "independent",
+        "credit": "Wang Kaihao, Wang Ru · 2025",
+        "title": "Mounds claim their rightful place in history",
+        "url": "https://epaper.chinadaily.com.cn/a/202507/14/WS68744daaa31072f9198f3e75.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "western-xia-mausoleums-5479d698",
+      "kind": "observation",
+      "note": "The outer wall of Mausoleum No. 3 has arc-shaped corner towers, where most Chinese examples of the period are square.",
+      "old": -1,
+      "part": "Mausoleum No. 3",
+      "place": "Western Xia mausoleums",
+      "quote": "On the outer wall of Mausoleum No 3, arc-shaped corner towers may tell its possible inspiration from similar battlements in West Asia while most such structures in ancient China were square-shaped.",
+      "source": {
+        "class": "independent",
+        "credit": "Wang Kaihao, Wang Ru · 2025",
+        "title": "Mounds claim their rightful place in history",
+        "url": "https://epaper.chinadaily.com.cn/a/202507/14/WS68744daaa31072f9198f3e75.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "western-xia-mausoleums-54fa083a",
+      "kind": "interpretation",
+      "note": "According to China Daily, archaeologists have attributed only one of the nine imperial mausoleums to a known ruler.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Western Xia mausoleums",
+      "quote": "For example, archaeologists have attributed just one of nine imperial mausoleums to a known ruler.",
+      "source": {
+        "class": "independent",
+        "credit": "Wang Kaihao, Wang Ru · 2025",
+        "title": "Mounds claim their rightful place in history",
+        "url": "https://epaper.chinadaily.com.cn/a/202507/14/WS68744daaa31072f9198f3e75.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "western-xia-mausoleums-7516fc49",
+      "kind": "observation",
+      "note": "Each solid rammed-earth tomb mound stands off-centre in the north-west of its inner enclosure and is up to 30 metres across and 23 metres high.",
+      "old": -1,
+      "part": "tomb mounds",
+      "place": "Western Xia mausoleums",
+      "quote": "The solid tomb mound built over the site of the burial is constructed from rammed earth. It is positioned off-centre, in the north-west part of the inner enclosure, and is up to 30 metres across and 23 metres in height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Xia mausoleums",
+        "url": "https://en.wikipedia.org/wiki/Western_Xia_mausoleums"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "western-xia-mausoleums-80999c97",
+      "kind": "observation",
+      "note": "The underground chamber of Mausoleum No. 6 was found completely looted.",
+      "old": -1,
+      "part": "burial chambers",
+      "place": "Western Xia mausoleums",
+      "quote": "After more than two years of excavation, the excavation team entered the underground palace only to discover that it had been completely looted.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Xia mausoleums",
+        "url": "https://en.wikipedia.org/wiki/Western_Xia_mausoleums"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "western-xia-mausoleums-94c01dd1",
+      "kind": "observation",
+      "note": "The tomb field runs south-west to north-east along the eastern foot of the Helan Mountains, about 12 km long and up to 2.5 km wide.",
+      "old": -1,
+      "part": "general",
+      "place": "Western Xia mausoleums",
+      "quote": "The area occupied by the Western Xia tombs runs from south-west to north-east along the eastern foothills of the Helan Mountains, about 12 km in length and up to 2.5 km in width.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Xia mausoleums",
+        "url": "https://en.wikipedia.org/wiki/Western_Xia_mausoleums"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "western-xia-mausoleums-9a855d7e",
+      "kind": "observation",
+      "note": "Salt-driven erosion at the base of the earthen walls leaves recesses that narrow the bases and put the remains at risk of collapse.",
+      "old": -1,
+      "part": "present state",
+      "place": "Western Xia mausoleums",
+      "quote": "Base erosion leading to recesses in the wall surfaces was a common phenomenon on many remains, which then led to smaller bases that made the relics unstable and at risk of collapse in the event of an earthquake.",
+      "source": {
+        "class": "independent",
+        "credit": "Wang Ru, Wang Kaihao · 2025",
+        "title": "Restoring and maintaining tombs ensure legacy lives on",
+        "url": "https://www.chinadaily.com.cn/a/202507/14/WS6874371ba31000e9a573bbe2.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "western-xia-mausoleums-c215ae87",
+      "kind": "observation",
+      "note": "A gilded bronze ox 1.2 meters long and weighing 188 kilograms lay in silt 0.4 meters below ground in the passage of tomb No. 101.",
+      "old": -1,
+      "part": "subordinate tombs",
+      "place": "Western Xia mausoleums",
+      "quote": "in the silt on the east wall of the passageway, 0.4 meters below the ground, they discovered a 1.2 meter long, 188 kilogram gilded bronze ox.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Xia mausoleums",
+        "url": "https://en.wikipedia.org/wiki/Western_Xia_mausoleums"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "western-xia-mausoleums-da95b34d",
+      "kind": "observation",
+      "note": "The mounds have holes that held wooden beams, and many tiles were found in each mausoleum, so the mounds are the cores of larger clad structures.",
+      "old": -1,
+      "part": "tomb mounds",
+      "place": "Western Xia mausoleums",
+      "quote": "There are holes in the tomb mounds that would have originally supported wooden beams, and as large numbers of tiles have been found in each mausoleum, it is believed that the surviving mounds were merely the core of a more substantial architectural monument",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Xia mausoleums",
+        "url": "https://en.wikipedia.org/wiki/Western_Xia_mausoleums"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "statue"
+      ],
+      "id": "western-xia-mausoleums-e5e9391c",
+      "kind": "observation",
+      "note": "A green-glazed sculpture of a bird-bodied Kalavinka came from the hall in front of Mausoleum No. 3.",
+      "old": -1,
+      "part": "Mausoleum No. 3",
+      "place": "Western Xia mausoleums",
+      "quote": "A green-glazed Kalavinka sculpture unearthed from the sacrificial hall at Mausoleum No 3.",
+      "source": {
+        "class": "independent",
+        "credit": "Wang Kaihao, Wang Ru · 2025",
+        "title": "Mounds claim their rightful place in history",
+        "url": "https://epaper.chinadaily.com.cn/a/202507/14/WS68744daaa31072f9198f3e75.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "western-xia-mausoleums-e6bcc7a2",
+      "kind": "observation",
+      "note": "The 3,899-hectare property holds nine imperial mausoleums, 271 subordinate tombs, 32 flood control works and a 5.03-hectare building complex to the north.",
+      "old": -1,
+      "part": "general",
+      "place": "Western Xia mausoleums",
+      "quote": "Within the 3,899 hectares of property zone, its key elements included nine imperial mausoleums, 271 subordinate tombs, 32 flood control work sites, and a 5.03-hectare architectural complex site to the north",
+      "source": {
+        "class": "independent",
+        "credit": "Wang Kaihao, Wang Ru · 2025",
+        "title": "Mounds claim their rightful place in history",
+        "url": "https://epaper.chinadaily.com.cn/a/202507/14/WS68744daaa31072f9198f3e75.html"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "BabelStone",
+      "credit": "BabelStone · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Western Xia mausoleums · Reconstruction of Western Xia Mausoleum 3 (that of Li Yuanhao 李元昊, reigned as Emperor Jingzong from 1038 to 1048). Model on display in the main hall of the Xixia Museum in Yinchuan.",
+      "license": "CC BY-SA 4.0",
+      "place": "Western Xia mausoleums",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Reconstruction_of_Western_Xia_Mausoleum_3.jpg/500px-Reconstruction_of_Western_Xia_Mausoleum_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Reconstruction_of_Western_Xia_Mausoleum_3.jpg"
+    },
+    {
+      "author": "BabelStone",
+      "credit": "BabelStone · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Western Xia mausoleums · Western Xia imperial tombs, Tomb No. 1, Yinchuan, Ningxia, China.",
+      "license": "CC BY-SA 3.0",
+      "place": "Western Xia mausoleums",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/XiXia_Tomb_1B.jpg/500px-XiXia_Tomb_1B.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:XiXia_Tomb_1B.jpg"
+    },
+    {
+      "author": "BabelStone",
+      "credit": "BabelStone · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Western Xia mausoleums · Western Xia imperial tombs, Tomb No. 2, Yinchuan, Ningxia, China.",
+      "license": "CC BY-SA 3.0",
+      "place": "Western Xia mausoleums",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/XiXia_Tomb_2A.jpg/500px-XiXia_Tomb_2A.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:XiXia_Tomb_2A.jpg"
+    },
+    {
+      "author": "BabelStone",
+      "credit": "BabelStone · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Western Xia mausoleums · Western Xia imperial tombs, Tomb No. 3, Yinchuan, Ningxia, China.",
+      "license": "CC BY-SA 3.0",
+      "place": "Western Xia mausoleums",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/XiXia_Tomb_3_F.jpg/500px-XiXia_Tomb_3_F.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:XiXia_Tomb_3_F.jpg"
+    }
+  ],
+  "site": "Western Xia mausoleums"
+}

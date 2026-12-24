@@ -1,0 +1,320 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "anling-195712d3",
+      "kind": "observation",
+      "note": "The main mound measures 170 by 140 m at the base, 65 by 40 m at the top, and is 28 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Emperor Hui mound",
+      "quote": "its base measures 170 meters from east to west and 140 meters from north to south; its top measures 65 meters from east to west and 40 meters from north to south; and it is 28 meters high.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "An ling (joint mausoleum of Emperor Hui of Han and Empress Zhang Yan)",
+        "url": "https://baike.baidu.com/en/item/An%20ling/51839"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "anling-2282e7c8",
+      "kind": "observation",
+      "note": "The walled town north of the enclosure shares its north wall and measures 1,664.7 by 1,000.4 m; wall foundations about 9 m wide survive 2 to 3.6 m high.",
+      "old": -1,
+      "part": "town",
+      "place": "Anling",
+      "quote": "Its plan is irregular, measuring 1,664.7 meters from east to west and 1,000.4 meters from north to south.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "An ling (joint mausoleum of Emperor Hui of Han and Empress Zhang Yan)",
+        "url": "https://baike.baidu.com/en/item/An%20ling/51839"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "anling-2e979da9",
+      "kind": "observation",
+      "note": "A pit at Langjiagou, 2 km east of Anling, yielded 278 objects, among them pottery warrior figurines and pottery pigs, sheep and cattle.",
+      "old": -1,
+      "part": "pits",
+      "place": "Anling",
+      "quote": "In 1950, the Shaanxi Provincial Cultural Relics Management Committee excavated 278 precious cultural relics, including pottery warrior figurines, pottery pigs, pottery sheep, and pottery cattle, from a burial pit at Langjiagou, 2 kilometers east of An ling.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "An ling (joint mausoleum of Emperor Hui of Han and Empress Zhang Yan)",
+        "url": "https://baike.baidu.com/en/item/An%20ling/51839"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "anling-340f9d58",
+      "kind": "observation",
+      "note": "The largest satellite mound east of Anling is a truncated pyramid 140 by 120 m at the base and 19 m high; the mound named for Zhang Ao lies 60 m east of it and is much smaller.",
+      "old": -1,
+      "part": "satellite tombs",
+      "place": "Marquis Zhang Ao mound",
+      "quote": "Its burial mound is in a truncated pyramid shape, with a base measuring 140 meters east-west by 120 meters north-south and a height of 19 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "An ling (joint mausoleum of Emperor Hui of Han and Empress Zhang Yan)",
+        "url": "https://baike.baidu.com/en/item/An%20ling/51839"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "anling-3cc2f04c",
+      "kind": "observation",
+      "note": "Survey found 4 groups of building foundations and 168 outer pits inside the enclosure.",
+      "old": -1,
+      "part": "pits",
+      "place": "Anling",
+      "quote": "陵园内发现建筑基址4组、外藏坑168座，建筑基址分布在陵园北部，外藏坑大多分布在陵园北部，少量分布在帝陵周围。",
+      "source": {
+        "class": "curated",
+        "credit": "Sichuan University School of History and Culture · 2021",
+        "title": "四川大学汉唐考古研习会（第一期）•汉唐陵墓 会议纪要 (report by Jiao Nanfeng)",
+        "url": "https://historytourism.scu.edu.cn/info/1017/4608.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "anling-4a4e12d3",
+      "kind": "interpretation",
+      "note": "The English Wikipedia overview estimates from the Han unit bu that the first two mounds were planned at 100 by 120 bu, about 139 by 166 m, larger than they are today after erosion.",
+      "old": -1,
+      "part": "mound",
+      "place": "Anling",
+      "quote": "The first two tombs Changling and Anling have rectangular bases, while the subsequent ones have square bases.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Han dynasty imperial tombs",
+        "url": "https://en.wikipedia.org/wiki/Western_Han_dynasty_imperial_tombs"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "anling-53b813d9",
+      "kind": "observation",
+      "note": "The rectangular enclosure measures 940 m east-west by 840 m north-south and contains two mounds.",
+      "old": -1,
+      "part": "mound",
+      "place": "Emperor Hui mound",
+      "quote": "The Anling Mausoleum Garden is rectangular, measuring 940 meters from east to west and 840 meters from north to south, and contains two tombs.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "An ling (joint mausoleum of Emperor Hui of Han and Empress Zhang Yan)",
+        "url": "https://baike.baidu.com/en/item/An%20ling/51839"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "anling-57cab4ff",
+      "kind": "phase",
+      "note": "Emperor Hui was buried at Anling in 188 BC.",
+      "old": 2188,
+      "part": "dating",
+      "place": "Anling",
+      "quote": "On the Xinchou day of the ninth month of the same year (October 19, 188 BCE), Emperor Hui Liu Ying was interred at An ling.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "An ling (joint mausoleum of Emperor Hui of Han and Empress Zhang Yan)",
+        "url": "https://baike.baidu.com/en/item/An%20ling/51839"
+      },
+      "young": 2188
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "anling-5fef8e78",
+      "kind": "interpretation",
+      "note": "The Book of Han says the empress was buried without a raised mound, so the present mound may have been built later.",
+      "old": -1,
+      "part": "identification",
+      "place": "Empress Zhang Yan mound",
+      "quote": "Historical records state it was built \"without raising a mound,\" and the current surface mound may have been constructed later.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Zhang Yan (Empress of Emperor Hui of Han)",
+        "url": "https://baike.baidu.com/en/item/Zhang%20Yan/3389488"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "anling-6b4b3acb",
+      "kind": "observation",
+      "note": "The main mound stands over a shaft with four ramps (ya shape); the second mound, west and slightly north of it, covers a shaft with two ramps and is smaller.",
+      "old": -1,
+      "part": "mound",
+      "place": "Anling",
+      "quote": "帝陵位于陵园东南部，墓葬形制为“亚”字形，地面有高大的覆斗形封土堆。后陵位于帝陵西侧偏北处，墓葬形制为“中”字形，封土规模小于帝陵。",
+      "source": {
+        "class": "curated",
+        "credit": "Sichuan University School of History and Culture · 2021",
+        "title": "四川大学汉唐考古研习会（第一期）•汉唐陵墓 会议纪要 (report by Jiao Nanfeng)",
+        "url": "https://historytourism.scu.edu.cn/info/1017/4608.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "anling-7c130c32",
+      "kind": "observation",
+      "note": "The enclosure walls are 3.5 to 6.5 m wide, with one gate each in the east and west walls joined by a road.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Anling",
+      "quote": "安陵陵园平面呈长方形，周围有园墙围绕，墙址宽3.5～6.5米，东、西墙中部偏北处各设一门，位置对应，二者之间有道路相连。",
+      "source": {
+        "class": "curated",
+        "credit": "Sichuan University School of History and Culture · 2021",
+        "title": "四川大学汉唐考古研习会（第一期）•汉唐陵墓 会议纪要 (report by Jiao Nanfeng)",
+        "url": "https://historytourism.scu.edu.cn/info/1017/4608.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "anling-928acc07",
+      "kind": "observation",
+      "note": "The second mound is a truncated pyramid 60 m east-west by 50 m north-south at the base, 20 m along the top and 12 m high; its south edge is in line with the north edge of the main mound.",
+      "old": -1,
+      "part": "mound",
+      "place": "Empress Zhang Yan mound",
+      "quote": "The mound over the empress's tomb is in the shape of a truncated pyramid, measuring 60 meters long from east to west and 50 meters wide from north to south at the base; the top side is 20 meters long; and it is 12 meters high.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Zhang Yan (Empress of Emperor Hui of Han)",
+        "url": "https://baike.baidu.com/en/item/Zhang%20Yan/3389488"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "anling-97efe8d7",
+      "kind": "observation",
+      "note": "Survey confirmed 25 satellite tombs of Anling in the eastern part of the area; 13 still have mounds and 10 have enclosure walls.",
+      "old": -1,
+      "part": "satellite tombs",
+      "place": "Anling",
+      "quote": "已探明古墓葬50余座，确认为安陵陪葬墓25座，其中13座地面保存有封土，10座墓葬周围有园墙。",
+      "source": {
+        "class": "curated",
+        "credit": "Sichuan University School of History and Culture · 2021",
+        "title": "四川大学汉唐考古研习会（第一期）•汉唐陵墓 会议纪要 (report by Jiao Nanfeng)",
+        "url": "https://historytourism.scu.edu.cn/info/1017/4608.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "anling-e54fc3f8",
+      "kind": "interpretation",
+      "note": "Baidu Baike notes that the Qing-era stele reading Anling Mausoleum of Emperor Hui stands at the empress mound of Yangling, not at this mound, and calls it an error.",
+      "old": -1,
+      "part": "identification",
+      "place": "Anling",
+      "quote": "On the southern side stands a stele inscribed \"Anling Mausoleum of Emperor Hui of Han\" erected by Bi Yuan, the Governor of Shaanxi during the Qing Dynasty, which is an error.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Yangling (National Key Cultural Relics Protection Unit)",
+        "url": "https://baike.baidu.com/en/item/Yangling/1539124"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Anling · Anling - Grab des Kaisers",
+      "license": "CC0",
+      "place": "Anling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Anling_1.jpg/500px-Anling_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Anling_1.jpg"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Anling · Anling - Grab der Kaiserin",
+      "license": "CC0",
+      "place": "Anling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Anling_2.jpg/500px-Anling_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Anling_2.jpg"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Anling · Anling - Mausoleum near Xi'an",
+      "license": "CC0",
+      "place": "Anling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Anling_3.jpg/500px-Anling_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Anling_3.jpg"
+    },
+    {
+      "author": "申威隆",
+      "credit": "申威隆 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Anling · 位于陕西省咸阳市东北，汉高祖刘邦长陵西侧",
+      "license": "CC BY-SA 3.0",
+      "place": "Anling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/%E8%A5%BF%E6%B1%89%E6%83%A0%E5%B8%9D%E5%88%98%E7%9B%88%E5%AE%89%E9%99%B5.png/500px-%E8%A5%BF%E6%B1%89%E6%83%A0%E5%B8%9D%E5%88%98%E7%9B%88%E5%AE%89%E9%99%B5.png",
+      "url": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B1%89%E6%83%A0%E5%B8%9D%E5%88%98%E7%9B%88%E5%AE%89%E9%99%B5.png"
+    }
+  ],
+  "site": "Anling"
+}

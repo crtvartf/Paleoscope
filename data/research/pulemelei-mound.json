@@ -1,0 +1,281 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "pulemelei-mound-18625bde",
+      "kind": "observation",
+      "note": "A survey gives the mound as 50 by 61 m and 12 m high, rising inward in steps to a flat top.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pulemelei Mound",
+      "quote": "The Pulemelei mound is 50 m × 61 m and 12 m high. From the ground, it slopes inward and upwards, in steps, to a flat level top.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Archaeology of Samoa",
+        "url": "https://en.wikipedia.org/wiki/Archaeology_of_Samoa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "stonetype"
+      ],
+      "id": "pulemelei-mound-305b3f03",
+      "kind": "observation",
+      "note": "The mound is built of basalt stones, measures 65 by 60 m at the base and stands about 12 m high on the south edge and 7 m on the north edge.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pulemelei Mound",
+      "quote": "The stone mound is a pyramid constructed of basalt stones and at its base measures 65 by 60 metres (213 ft × 197 ft) and has a height of about 12 metres (39 ft) on the south edge and 7 metres (23 ft) on the north edge",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pulemelei Mound",
+        "url": "https://en.wikipedia.org/wiki/Pulemelei_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "tool",
+        "layers"
+      ],
+      "id": "pulemelei-mound-32a27129",
+      "kind": "observation",
+      "note": "A settlement with potsherds, ovens and stone tools about 2000 years old lies under the mound.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Pulemelei Mound",
+      "quote": "there was a settlement under the mound featuring potsherds, ovens and stone tools dating around 2000 years ago",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pulemelei Mound",
+        "url": "https://en.wikipedia.org/wiki/Pulemelei_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "pulemelei-mound-3d0b5064",
+      "kind": "observation",
+      "note": "Three platforms sit one on top of another on the stone base, with vertical or slightly sloping side walls.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Pulemelei Mound",
+      "quote": "On top of the base stone there are three platforms on top of each other, with vertical or slightly sloping side walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pulemelei Mound",
+        "url": "https://en.wikipedia.org/wiki/Pulemelei_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pulemelei-mound-46092d0b",
+      "kind": "interpretation",
+      "note": "The excavators read the mound as a central place and ceremonial site tied to social stratification in Samoa.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Pulemelei Mound",
+      "quote": "The excavators have interpreted the mound as an important central place and ceremonial site tied to the stratification of  the Samoan society.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pulemelei Mound",
+        "url": "https://en.wikipedia.org/wiki/Pulemelei_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pulemelei-mound-47392e19",
+      "kind": "phase",
+      "note": "About 400 to 500 years ago the mound was raised to 12 m and two walkways were built on its west and east sides.",
+      "old": 500,
+      "part": "construction sequence and reuse",
+      "place": "Pulemelei Mound",
+      "quote": "Around 400–500 years ago the mound was added on with to reach a high of 12 meter and two walkways were constructed in the west and east side of the mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Archaeology of Samoa",
+        "url": "https://en.wikipedia.org/wiki/Archaeology_of_Samoa"
+      },
+      "young": 400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pulemelei-mound-55a0e15d",
+      "kind": "observation",
+      "note": "The mound appears to be oriented to the cardinal directions.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Pulemelei Mound",
+      "quote": "and appears to have been oriented to the cardinal directions",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pulemelei Mound",
+        "url": "https://en.wikipedia.org/wiki/Pulemelei_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "pulemelei-mound-6a65b3fc",
+      "kind": "phase",
+      "note": "The first mound phase was a platform about 65 by 50 m and 3 m high outlined by stones set on edge.",
+      "old": 900,
+      "part": "construction sequence and reuse",
+      "place": "Pulemelei Mound",
+      "quote": "The first mound phase was a 65x50 meter large and 3 meter high platform of outlined by stones on edge",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pulemelei Mound",
+        "url": "https://en.wikipedia.org/wiki/Pulemelei_Mound"
+      },
+      "young": 700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "fieldstone"
+      ],
+      "id": "pulemelei-mound-7c68abd1",
+      "kind": "observation",
+      "note": "The Letolo survey recorded about 3,000 features, including platforms, 64.6 km of stone fences, walkways and some 300 house sites.",
+      "old": -1,
+      "part": "settlement",
+      "place": "Pulemelei Mound",
+      "quote": "approximately 3,000 features of human manufacture were recorded, including foundation platforms, 64.6 km of stone fences, primary and secondary walkways, and some 300 house sites",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Archaeology of Samoa",
+        "url": "https://en.wikipedia.org/wiki/Archaeology_of_Samoa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "pulemelei-mound-928bfcf4",
+      "kind": "observation",
+      "note": "The top platform is level and paved with rounded stream stones; more than 40 recent stone cairns lie on it.",
+      "old": -1,
+      "part": "summit",
+      "place": "Pulemelei Mound",
+      "quote": "The top platform surface was level and paved with rounded stream stones, and more than 40 stone cairns were found of recent origin distributed on the top.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pulemelei Mound",
+        "url": "https://en.wikipedia.org/wiki/Pulemelei_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pulemelei-mound-b0640f1f",
+      "kind": "interpretation",
+      "note": "RNZ reports the mound as identified as the largest ancient structure in Polynesia.",
+      "old": -1,
+      "part": "general",
+      "place": "Pulemelei Mound",
+      "quote": "The pyramid-like Pulemelei Mound in Samoa, identified as the largest ancient structure in Polynesia, is for sale.",
+      "source": {
+        "class": "independent",
+        "credit": "RNZ Pacific · 2020",
+        "title": "Ancient site in Samoa up for sale",
+        "url": "https://www.rnz.co.nz/international/pacific-news/417299/ancient-site-in-samoa-up-for-sale"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "pulemelei-mound-dfeb2d73",
+      "kind": "phase",
+      "note": "Construction began about 700 to 900 years ago as a 60 by 65 m, 3 m high platform outlined with cut stone set on edge.",
+      "old": 900,
+      "part": "construction sequence and reuse",
+      "place": "Pulemelei Mound",
+      "quote": "The excavations showed that Pulemelei mound started to be built around 700–900 years ago as a 60x65 meter large and 3 meter high platform which was outlined of cut stone on edge.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Archaeology of Samoa",
+        "url": "https://en.wikipedia.org/wiki/Archaeology_of_Samoa"
+      },
+      "young": 700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pulemelei-mound-f08db634",
+      "kind": "observation",
+      "note": "Of 1059 platforms recorded in the Letolo survey area, Pulemelei is the largest.",
+      "old": -1,
+      "part": "settlement",
+      "place": "Pulemelei Mound",
+      "quote": "A total of 1059 platforms were recorded; the largest of these is Pulemelei Mound which had previously been reported by other archaeologists.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Archaeology of Samoa",
+        "url": "https://en.wikipedia.org/wiki/Archaeology_of_Samoa"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Виктор Пинчук",
+      "credit": "Виктор Пинчук · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Pulemelei Mound · Photo from book Pinchuk V. \"Two months of wanderings and 14 days of unfreedom\", p. 102, ISBN 978-5-9909912-5-5",
+      "license": "CC BY-SA 4.0",
+      "place": "Pulemelei Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Pulemelei_Mound_%281%29.jpg/500px-Pulemelei_Mound_%281%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pulemelei_Mound_(1).jpg"
+    },
+    {
+      "author": "Neil",
+      "credit": "Neil · CC BY 2.0",
+      "kind": "Images",
+      "label": "Pulemelei Mound · View from Pulemelei Mound, Palauli district, south east side of Savai'i island in Samoa. Pulemelei mound is the biggest historial site in the Polynesian group",
+      "license": "CC BY 2.0",
+      "place": "Pulemelei Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/View_from_Pulemelei_Mound_-_Samoa.jpg/500px-View_from_Pulemelei_Mound_-_Samoa.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:View_from_Pulemelei_Mound_-_Samoa.jpg"
+    }
+  ],
+  "site": "Pulemelei Mound"
+}

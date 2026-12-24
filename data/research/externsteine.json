@@ -1,0 +1,316 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "externsteine-272a6d9d",
+      "kind": "observation",
+      "note": "An arched alcove with an open stone trough at its bottom is cut into the sandstone below the side chamber.",
+      "old": -1,
+      "part": "arcosolium",
+      "place": "Externsteine",
+      "quote": "An arched alcove with an open stone sarcophagus at the bottom has been cut into the sandstone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Externsteine",
+        "url": "https://en.wikipedia.org/wiki/Externsteine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "externsteine-2ba3b9d9",
+      "kind": "observation",
+      "note": "The main rock-cut chamber in rock I measures 11 by 3.5 m with a ceiling 2.5 m high.",
+      "old": -1,
+      "part": "rock-cut chambers",
+      "place": "Externsteine",
+      "quote": "The main chamber is 11 by 3.5 metres (36 by 11 ft) with a ceiling height of 2.5 metres (8 ft 2 in).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Externsteine",
+        "url": "https://en.wikipedia.org/wiki/Externsteine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "externsteine-4a360444",
+      "kind": "observation",
+      "note": "The outcrop ends in a series of 13 highly visible, mostly free-standing sandstone pillars.",
+      "old": -1,
+      "part": "rock pillars",
+      "place": "Externsteine",
+      "quote": "It terminates in a series of 13 highly visible and mostly free-standing pillars.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Externsteine",
+        "url": "https://en.wikipedia.org/wiki/Externsteine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "externsteine-5d58538e",
+      "kind": "phase",
+      "note": "Luminescence dating of cores from the fire-heated ceiling of the domed chamber gave a 10th-century burn trace and a second trace formed after 735.",
+      "old": 1265,
+      "part": "Kuppelgrotte",
+      "place": "Externsteine",
+      "quote": "Die Untersuchung der Bohrkerne aus der branderhitzten Decke der Kuppelgrotte erbrachte jedoch ein höheres Alter: Während eine Brandspur aus ottonischer Zeit (10. Jahrhundert) stammt, konnte für eine zweite nur ein Höchstalter ermittelt werden, sie entstand nach 735.",
+      "source": {
+        "class": "curated",
+        "credit": "Landesverband Lippe",
+        "title": "Lumineszenz-Datierung",
+        "url": "https://www.externsteine-info.de/externsteine-erleben/externsteine/lumineszenz-datierung/"
+      },
+      "young": 1000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "externsteine-5f3827fd",
+      "kind": "interpretation",
+      "note": "The Landesverband Lippe reads the burn traces as relics of hollowing out the domed chamber by fire-setting.",
+      "old": -1,
+      "part": "Kuppelgrotte",
+      "place": "Externsteine",
+      "quote": "Die Spuren sind sehr wahrscheinlich Relikte der Schaffung der Kuppelgrotte durch das alte Verfahren der Feuersetzung (Brandsprengung).",
+      "source": {
+        "class": "curated",
+        "credit": "Landesverband Lippe",
+        "title": "Lumineszenz-Datierung",
+        "url": "https://www.externsteine-info.de/externsteine-erleben/externsteine/lumineszenz-datierung/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "externsteine-6943a9f8",
+      "kind": "interpretation",
+      "note": "Art historians prefer to read the complex as a medieval copy of the holy places of Jerusalem: the tomb of Christ, the grotto of the finding of the Cross and Golgotha.",
+      "old": -1,
+      "part": "general",
+      "place": "Externsteine",
+      "quote": "Die kunsthistorische Forschung bevorzugt eine Deutung der Anlage als mittelalterliche Nachbildung der heiligen Stätten in Jerusalem, mit dem Grab Christi, der Kreuzauffindungsgrotte und dem Felsen Golgatha.",
+      "source": {
+        "class": "curated",
+        "credit": "Landesverband Lippe",
+        "title": "Rätselhafte Anlagen",
+        "url": "https://www.externsteine-info.de/externsteine-erleben/externsteine/raetselhafte-anlagen/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "externsteine-8318c561",
+      "kind": "interpretation",
+      "note": "A circular hole in the Höhenkammer has been claimed to face the summer-solstice sunrise; this belongs to archaeoastronomical speculation.",
+      "old": -1,
+      "part": "Höhenkammer",
+      "place": "Externsteine",
+      "quote": "The site is associated with archaeoastronomical speculation; a circular hole above the \"altar stone\" in the Höhenkammer has been identified in this context as facing in the direction of sunrise at the time of summer solstice.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Externsteine",
+        "url": "https://en.wikipedia.org/wiki/Externsteine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "externsteine-83cd5898",
+      "kind": "phase",
+      "note": "Upper Paleolithic stone tools from the site date to about 10,700-9,600 BC.",
+      "old": 12700,
+      "part": "rock shelter",
+      "place": "Externsteine",
+      "quote": "Archaeological excavations have yielded some Upper Paleolithic stone tools dating to about 10,700 BC from 9,600 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Externsteine",
+        "url": "https://en.wikipedia.org/wiki/Externsteine"
+      },
+      "young": 11600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "externsteine-9c2eb271",
+      "kind": "interpretation",
+      "note": "Readings of the rocks as a Celtic or Germanic sanctuary or an observatory have no archaeological support, according to the site operator.",
+      "old": -1,
+      "part": "general",
+      "place": "Externsteine",
+      "quote": "Heute noch wird die Ansicht vertreten, die Externsteine seien ein keltisches oder germanisches Heiligtum oder eine Sternwarte gewesen. Hierfür gibt es jedoch keine archäologischen Belege.",
+      "source": {
+        "class": "curated",
+        "credit": "Landesverband Lippe",
+        "title": "Rätselhafte Anlagen",
+        "url": "https://www.externsteine-info.de/externsteine-erleben/externsteine/raetselhafte-anlagen/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "externsteine-b5f58e03",
+      "kind": "phase",
+      "note": "The Descent from the Cross relief on rock I is dated stylistically to 1160-1170.",
+      "old": 840,
+      "part": "relief",
+      "place": "Externsteine",
+      "quote": "From a stylistic point of view, historians today place the relief in the period 1160 to 1170.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Externsteine",
+        "url": "https://en.wikipedia.org/wiki/Externsteine"
+      },
+      "young": 830
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "metal"
+      ],
+      "id": "externsteine-bb5d860c",
+      "kind": "observation",
+      "note": "High-medieval ceramics and metal finds from the 1932-1935 digs in front of rocks 1-3 show the ground was settled in the 10th to 13th centuries.",
+      "old": -1,
+      "part": "forecourt",
+      "place": "Externsteine",
+      "quote": "Hochmittelalterliche Keramik und Metallfunde zeigen, dass das Gelände im 10. bis 13. Jahrhundert besiedelt war.",
+      "source": {
+        "class": "curated",
+        "credit": "Landesverband Lippe",
+        "title": "Einst Raststation, heute Ausflugsziel",
+        "url": "https://www.externsteine-info.de/externsteine-erleben/externsteine/von-der-raststation-des-abtes-zum-ausflugsziel/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "externsteine-be58de92",
+      "kind": "phase",
+      "note": "An inscription in the main chamber is dated 1115 and records the consecration of an altar.",
+      "old": 885,
+      "part": "rock-cut chambers",
+      "place": "Externsteine",
+      "quote": "In the main chamber is an inscription dated to 1115, indicating that an altar was consecrated here.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Externsteine",
+        "url": "https://en.wikipedia.org/wiki/Externsteine"
+      },
+      "young": 885
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "externsteine-dc7b7ab0",
+      "kind": "observation",
+      "note": "A rectangular chamber is cut into the peak of rock II, with traces of wooden pegs that probably held wooden walls or a ceiling.",
+      "old": -1,
+      "part": "Höhenkammer",
+      "place": "Externsteine",
+      "quote": "The chamber shows signs of wooden pegs that likely once supported wooden walls and/or a wooden ceiling.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Externsteine",
+        "url": "https://en.wikipedia.org/wiki/Externsteine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "externsteine-dca243a3",
+      "kind": "observation",
+      "note": "Rock II, the Turmfels, rises 37.5 m above the surrounding area.",
+      "old": -1,
+      "part": "rock pillars",
+      "place": "Externsteine",
+      "quote": "The next one, II, is also known as Turmfels (tower) and rises 37.5 m (123 ft) above the surrounding area.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Externsteine",
+        "url": "https://en.wikipedia.org/wiki/Externsteine"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "CatMan61",
+      "credit": "CatMan61 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Externsteine · Externsteine",
+      "license": "CC BY-SA 3.0",
+      "place": "Externsteine",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Externsteine_2011.jpg/500px-Externsteine_2011.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Externsteine_2011.jpg"
+    },
+    {
+      "author": "Tuxyso",
+      "credit": "Tuxyso · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Externsteine · High resolution photo of Externsteine",
+      "license": "CC BY-SA 3.0",
+      "place": "Externsteine",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Externsteine_High_Resolution_v2_2015.jpg/500px-Externsteine_High_Resolution_v2_2015.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Externsteine_High_Resolution_v2_2015.jpg"
+    },
+    {
+      "author": "Pvanderlowen",
+      "credit": "Pvanderlowen · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Externsteine · Camping people at the Externsteine on Walpurgis Night 2007",
+      "license": "CC BY-SA 3.0",
+      "place": "Externsteine",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Externsteine_Walpurigsnacht_2007.jpg/500px-Externsteine_Walpurigsnacht_2007.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Externsteine_Walpurigsnacht_2007.jpg"
+    },
+    {
+      "author": "BeneFoto ; cropped by Beyond My Ken 23:21, 5 April 2018 (UTC)",
+      "credit": "BeneFoto ; cropped by Beyond My Ken 23:21, 5 April 2018 (UTC) · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Externsteine · Blick auf die Externsteine aus der Luft bei Sonnenaufgang",
+      "license": "CC BY-SA 4.0",
+      "place": "Externsteine",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Externsteine_aus_der_Luft_crop.jpg/500px-Externsteine_aus_der_Luft_crop.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Externsteine_aus_der_Luft_crop.jpg"
+    }
+  ],
+  "site": "Externsteine"
+}

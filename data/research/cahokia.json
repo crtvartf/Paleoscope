@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cahokia-0ce30d7c",
+      "kind": "observation",
+      "note": "The western half of the summit plateau sits lower than the eastern because of massive slumping beginning about 1200 CE.",
+      "old": -1,
+      "part": "collapse",
+      "place": "Monks Mound",
+      "quote": "Today, the western half of the summit plateau is significantly lower than the eastern; this is the result of massive slumping, beginning about 1200 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monks Mound",
+        "url": "https://en.wikipedia.org/wiki/Monks_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "cahokia-270617a1",
+      "kind": "observation",
+      "note": "At the 130 m contour Monks Mound measures 291 m north-south and 236 m east-west.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Monks Mound",
+      "quote": "Taking the 130-meter (426.5 foot) contour as the base elevation, the mound has a north-south dimension of 291 meters (954.7 feet) and an east-west dimension of 236 meters (774.3 feet).",
+      "source": {
+        "class": "curated",
+        "credit": "Cahokia Mounds State Historic Site",
+        "title": "Mound 38 – Monks Mound",
+        "url": "https://cahokiamounds.org/mound/mound-38-monks-mound/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "cahokia-4c3563bb",
+      "kind": "observation",
+      "note": "Monks Mound stands 28.1 m high above the 130 m contour and 30.1 m above the 128 m contour.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Monks Mound",
+      "quote": "Using the 130-meter contour line for the base, the height is 28.1 meters (92.2 feet); using the 128-meter contour gives 30.1 meters (98.8 feet).",
+      "source": {
+        "class": "curated",
+        "credit": "Cahokia Mounds State Historic Site",
+        "title": "Mound 38 – Monks Mound",
+        "url": "https://cahokiamounds.org/mound/mound-38-monks-mound/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "tumulus"
+      ],
+      "id": "cahokia-5809fa77",
+      "kind": "observation",
+      "note": "109 mounds of platform, conical and ridge-top form are known, 68 of them in the park.",
+      "old": -1,
+      "part": "layout",
+      "place": "Cahokia",
+      "quote": "To date, 109 mounds have been located, 68 of which are in the park area. The mounds are divided into three different types: platform, conical, and ridge-top.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cahokia",
+        "url": "https://en.wikipedia.org/wiki/Cahokia"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "bead"
+      ],
+      "id": "cahokia-58565a72",
+      "kind": "observation",
+      "note": "One burial in Mound 72 lay on a bed of 10,000 marine-shell disc beads arranged as a falcon.",
+      "old": -1,
+      "part": "burials",
+      "place": "Mound 72",
+      "quote": "One burial (Feature 101) was buried on a bed of 10,000 marine-shell disc beads arranged in the shape of a falcon",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cahokia",
+        "url": "https://en.wikipedia.org/wiki/Cahokia"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "cahokia-58f94b0d",
+      "kind": "observation",
+      "note": "Mound 72 was built as a series of smaller mounds that were later reshaped and covered over.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Mound 72",
+      "quote": "Excavations through the mound indicated that it had been constructed as a series of smaller mounds that were then reshaped and covered over to give the mound its final shape.",
+      "source": {
+        "class": "curated",
+        "credit": "Cahokia Mounds State Historic Site",
+        "title": "Mound 72",
+        "url": "https://cahokiamounds.org/mound/mound-72/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cahokia-79df1ed6",
+      "kind": "interpretation",
+      "note": "Munoz and colleagues link the return of large floods after 1200 CE to the depopulation of Cahokia by 1350 CE.",
+      "old": -1,
+      "part": "catastrophe",
+      "place": "Cahokia",
+      "quote": "The return of large floods after A.D. 1200, driven by waning midcontinental aridity, marks the onset of sociopolitical reorganization and depopulation that culminate in the abandonment of Cahokia and the surrounding region by A.D. 1350.",
+      "source": {
+        "class": "curated",
+        "credit": "Munoz, Gruley, Massie et al. · 2015",
+        "title": "Cahokia's emergence and decline coincided with shifts of flood frequency on the Mississippi River",
+        "url": "https://doi.org/10.1073/pnas.1501904112"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cahokia-936cd5d3",
+      "kind": "interpretation",
+      "note": "Other research finds no evidence of human-caused erosion or flooding at Cahokia.",
+      "old": -1,
+      "part": "catastrophe",
+      "place": "Cahokia",
+      "quote": "However, more recent research suggests that there is no evidence of human-caused erosion or flooding at Cahokia.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cahokia",
+        "url": "https://en.wikipedia.org/wiki/Cahokia"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "cahokia-a64771a3",
+      "kind": "observation",
+      "note": "Monks Mound is built almost entirely of layers of basket-carried soil and clay.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Monks Mound",
+      "quote": "the platform mound was constructed almost entirely of layers of basket-transported soil and clay",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monks Mound",
+        "url": "https://en.wikipedia.org/wiki/Monks_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "cahokia-a6f6bbb9",
+      "kind": "observation",
+      "note": "All maps and reconstructions show Monks Mound with four terraces.",
+      "old": -1,
+      "part": "terraces",
+      "place": "Monks Mound",
+      "quote": "All maps and reconstruction’s of the mound illustrate four terraces or levels",
+      "source": {
+        "class": "curated",
+        "credit": "Cahokia Mounds State Historic Site",
+        "title": "Mound 38 – Monks Mound",
+        "url": "https://cahokiamounds.org/mound/mound-38-monks-mound/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cahokia-a88acabf",
+      "kind": "phase",
+      "note": "Construction of Monks Mound began about 900–950 CE on ground already occupied by buildings.",
+      "old": 1100,
+      "part": "construction sequence and reuse",
+      "place": "Monks Mound",
+      "quote": "Construction of Monks Mound by the Mississippian culture began about 900–950 CE, on a site that had already been occupied by buildings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monks Mound",
+        "url": "https://en.wikipedia.org/wiki/Monks_Mound"
+      },
+      "young": 1050
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cahokia-c0fb5777",
+      "kind": "observation",
+      "note": "Several large buildings on the southwest corner of Monks Mound burned around 1150 CE.",
+      "old": -1,
+      "part": "burnt layer",
+      "place": "Monks Mound",
+      "quote": "Excavations on the southwest corner found that several large ceremonial buildings had burned around 1150 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monks Mound",
+        "url": "https://en.wikipedia.org/wiki/Monks_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cahokia-dcd3ba89",
+      "kind": "observation",
+      "note": "A reconstructed post circle of 48 posts with a 49th central post stands in the excavated post positions of Woodhenge III.",
+      "old": -1,
+      "part": "timber circles",
+      "place": "Cahokia",
+      "quote": "The circle, which has 48 posts in the circle and a 49th central post, has been used to investigate archaeoastronomy at Cahokia.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cahokia",
+        "url": "https://en.wikipedia.org/wiki/Cahokia"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "cahokia-f6ee871b",
+      "kind": "observation",
+      "note": "Floodwater sediments in two floodplain lakes record major Mississippi River floods over the last 1,800 years.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Cahokia",
+      "quote": "Here we establish the timing of major flood events of the central Mississippi River over the last 1,800 y, using floodwater sediments deposited in two floodplain lakes.",
+      "source": {
+        "class": "curated",
+        "credit": "Munoz, Gruley, Massie et al. · 2015",
+        "title": "Cahokia's emergence and decline coincided with shifts of flood frequency on the Mississippi River",
+        "url": "https://doi.org/10.1073/pnas.1501904112"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Carptrash",
+      "credit": "Carptrash · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Cahokia · Cahokia Mounds Museum and Interpretive Center",
+      "license": "CC BY-SA 3.0",
+      "place": "Cahokia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Cahokia_1.jpg/500px-Cahokia_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cahokia_1.jpg"
+    },
+    {
+      "author": "Heironymous Rowe",
+      "credit": "Heironymous Rowe · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Cahokia · Artists conception of the Mississippian culture Cahokia Mounds Site in Illinois. The illustration shows the large Monks Mound at the center of the site with the Grand Plaza to its south. This…",
+      "license": "CC BY-SA 4.0",
+      "place": "Cahokia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/26/Cahokia_Aerial_HRoe_2015.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cahokia_Aerial_HRoe_2015.jpg"
+    },
+    {
+      "author": "Carptrash",
+      "credit": "Carptrash · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Cahokia · Mound 72 at Cahokia , a ridge-top burial mound south of Monk's Mound, where archaeologists found the remains of a man in his 40s who was probably an important Cahokian ruler. The man was buried on a…",
+      "license": "CC BY-SA 3.0",
+      "place": "Cahokia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Cahokia_Mound_72.jpg/500px-Cahokia_Mound_72.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cahokia_Mound_72.jpg"
+    },
+    {
+      "author": "Thank You (24 Millions ) views",
+      "credit": "Thank You (24 Millions ) views · CC BY 2.0",
+      "kind": "Images",
+      "label": "Cahokia · An UNESCO World Heritage Address : 30 Ramey Street Collinsville, IL 62234 To learn more about this fantastic civilization along Mississippi flood plain visit : www.cahokiamounds.org The location is…",
+      "license": "CC BY 2.0",
+      "place": "Cahokia",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Cahokia_Mounds_--_UNESCO_reconstruction.jpg/500px-Cahokia_Mounds_--_UNESCO_reconstruction.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_--_UNESCO_reconstruction.jpg"
+    }
+  ],
+  "site": "Cahokia"
+}

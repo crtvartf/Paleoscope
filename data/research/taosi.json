@@ -1,0 +1,286 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-17e350bb",
+      "kind": "observation",
+      "note": "A rammed-clay platform in the palace enclosure measures 100 by 80 meters, about 8,000 square meters.",
+      "old": -1,
+      "part": "palace enclosure",
+      "place": "Taosi",
+      "quote": "So far we have mapped a palace foundation platform built with rammed clay; its main body was 100 meters long by 80 meters wide, covering an area of about 8,000 square meters",
+      "source": {
+        "class": "curated",
+        "credit": "He Nu · 2018",
+        "title": "Archaeological Indicators for Chinese Early States: A Case Study of Taosi in Shanxi",
+        "url": "https://www.sociostudies.org/journal/articles/1843102/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-2681f690",
+      "kind": "observation",
+      "note": "The pillars now standing on the platform are modern reconstructions made after excavation.",
+      "old": -1,
+      "part": "present state",
+      "place": "Taosi",
+      "quote": "Overjoyed, the archaeologists then spent the next two years carefully reconstructing the monoliths and their hypothetical observations.",
+      "source": {
+        "class": "independent",
+        "credit": "Liu Jue · 2023",
+        "title": "Catch a Sunrise Before Time at China's Oldest Observatory",
+        "url": "https://www.theworldofchinese.com/2023/06/catch-a-sunrise-before-time-at-chinas-oldest-observatory/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-41b20833",
+      "kind": "observation",
+      "note": "Ten slots 3 to 18 cm deep are cut into an arc-shaped rammed-clay base about one meter wide and 1.9 to 3 meters deep.",
+      "old": -1,
+      "part": "observatory platform",
+      "place": "Taosi",
+      "quote": "Ten slots with depths ranging from 3 to 18 cm were cut into the rammed clay arch-shaped base. The arch-shaped base was around one meter wide and 1.9–3 meters deep.",
+      "source": {
+        "class": "curated",
+        "credit": "He Nu · 2018",
+        "title": "Archaeological Indicators for Chinese Early States: A Case Study of Taosi in Shanxi",
+        "url": "https://www.sociostudies.org/journal/articles/1843102/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-49841d57",
+      "kind": "observation",
+      "note": "The semicircular structure has a border path roughly 60 meters across around a central platform roughly 40 meters across.",
+      "old": -1,
+      "part": "observatory platform",
+      "place": "Taosi",
+      "quote": "The entire structure included a semi-circular border path that was roughly 60 meters in diameter and a central platform that was roughly 40 meters in diameter",
+      "source": {
+        "class": "curated",
+        "credit": "He Nu · 2018",
+        "title": "Archaeological Indicators for Chinese Early States: A Case Study of Taosi in Shanxi",
+        "url": "https://www.sociostudies.org/journal/articles/1843102/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-4d7ec9d3",
+      "kind": "observation",
+      "note": "The Middle-period city enclosure covers over 2.8 million square meters, including a smaller southern enclosure of 100,000 square meters.",
+      "old": -1,
+      "part": "city wall",
+      "place": "Taosi",
+      "quote": "In the spring of 2002, we identified a large city enclosure dating to the Taosi Middle period that covered an area over 2.8 million square meters, including a southern smaller enclosure of 100,000 square meters",
+      "source": {
+        "class": "curated",
+        "credit": "He Nu · 2018",
+        "title": "Archaeological Indicators for Chinese Early States: A Case Study of Taosi in Shanxi",
+        "url": "https://www.sociostudies.org/journal/articles/1843102/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-4fcd4122",
+      "kind": "interpretation",
+      "note": "China Daily reports that Taosi may have been the capital of the Yao era and was abandoned around the 19th century BC.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Taosi",
+      "quote": "Taosi may have been the capital during the Yao era, but was abandoned around the 19th century BC.",
+      "source": {
+        "class": "independent",
+        "credit": "Yang Feiyue, Sun Ruisheng · 2022",
+        "title": "A palatial discovery",
+        "url": "https://www.chinadaily.com.cn/a/202207/14/WS62cf57f4a310fd2b29e6c37e_3.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-5591a639",
+      "kind": "interpretation",
+      "note": "Wikipedia notes that the surviving structure is read either as a wall pierced with slots or as a row of pillars with gaps between them.",
+      "old": -1,
+      "part": "observatory platform",
+      "place": "Taosi",
+      "quote": "Depending on the interpretation, this was (a) a tall wall pierced with a number of irregularly spaced and separated slots, or (b) a series of pillars, separated by small somewhat irregular vertical spaces.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Taosi",
+        "url": "https://en.wikipedia.org/wiki/Taosi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-6d969880",
+      "kind": "phase",
+      "note": "The Taosi sequence runs from the Early period (2,400 to 2,100 BC) through the Middle (2,100 to 2,000 BC) to the Late period (2,000 to 1,900 BC).",
+      "old": 4400,
+      "part": "chronology",
+      "place": "Taosi",
+      "quote": "Early Taosi period: 2,400 to 2,100 BC - Middle Taosi period: 2,100 to 2,000 BC - Late Taosi period: 2,000 to 1,900 BC",
+      "source": {
+        "class": "curated",
+        "credit": "He Nu · 2018",
+        "title": "Archaeological Indicators for Chinese Early States: A Case Study of Taosi in Shanxi",
+        "url": "https://www.sociostudies.org/journal/articles/1843102/"
+      },
+      "young": 3900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-811ac471",
+      "kind": "observation",
+      "note": "A zone of 1,000 square meters holds large storage pits 5 to 10 m across and 4 to 5 m deep.",
+      "old": -1,
+      "part": "storage pits",
+      "place": "Taosi",
+      "quote": "Covering 1,000 square meters, it was covered with huge storage pits, with diameters of 5–10 m and depths of 4–5 m",
+      "source": {
+        "class": "curated",
+        "credit": "He Nu · 2018",
+        "title": "Archaeological Indicators for Chinese Early States: A Case Study of Taosi in Shanxi",
+        "url": "https://www.sociostudies.org/journal/articles/1843102/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "taosi-84b9951a",
+      "kind": "observation",
+      "note": "The cemetery covered 30,000 square meters at its largest.",
+      "old": -1,
+      "part": "cemetery",
+      "place": "Taosi",
+      "quote": "The cemetery of Taosi covered an area of 30,000 square meters (3ha) at its height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Taosi",
+        "url": "https://en.wikipedia.org/wiki/Taosi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-89cb5fa4",
+      "kind": "observation",
+      "note": "The rammed-earth city wall is 4 to 8 meters wide and 2 to 3 meters high.",
+      "old": -1,
+      "part": "city wall",
+      "place": "Taosi",
+      "quote": "The width of wall ranges from 4 to 8 meters, and the height ranges from 2 to 3 meters",
+      "source": {
+        "class": "curated",
+        "credit": "He Nu · 2018",
+        "title": "Archaeological Indicators for Chinese Early States: A Case Study of Taosi in Shanxi",
+        "url": "https://www.sociostudies.org/journal/articles/1843102/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "taosi-9c4f5def",
+      "kind": "observation",
+      "note": "Near the center of the platform, three concentric rammed-clay rings lie in a round shallow pit 145 cm across.",
+      "old": -1,
+      "part": "observatory platform",
+      "place": "Taosi",
+      "quote": "It has three concentric circles made of rammed-clay located within a round shallow pit. The pit was 145 cm in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "He Nu · 2018",
+        "title": "Archaeological Indicators for Chinese Early States: A Case Study of Taosi in Shanxi",
+        "url": "https://www.sociostudies.org/journal/articles/1843102/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "taosi-b683e216",
+      "kind": "observation",
+      "note": "Measured slot azimuths put the summer solstice sunrise of about 2100 BC inside slot E12 and the winter solstice sunrise on the centerline of slot E2.",
+      "old": -1,
+      "part": "observatory platform",
+      "place": "Taosi",
+      "quote": "Because of the secular change in the obliquity of the ecliptic, at that date on the summer solstice the half-risen sun would have appeared inside slot E12 just to the right of the centerline, and on the winter solstice the sun would have been exactly on the centerline of slot E2.",
+      "source": {
+        "class": "curated",
+        "credit": "Wu Jiabi, Chen Meidong, Liu Ciyuan · 2009",
+        "title": "Astronomical function and date of the Taosi observatory",
+        "url": "https://link.springer.com/article/10.1007/s11433-009-0017-1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "layers"
+      ],
+      "id": "taosi-f2f39053",
+      "kind": "observation",
+      "note": "In the Middle-period tombs, grave goods and skeleton fragments were pulled out, broken and thrown into a fill layer over the destroyed burials.",
+      "old": -1,
+      "part": "cemetery",
+      "place": "Taosi",
+      "quote": "almost all furnishings and grave goods were pulled out, broken, and tossed along with disarticulated fragments of skeletons into a layer of fill that covered the destroyed burials",
+      "source": {
+        "class": "curated",
+        "credit": "He Nu · 2018",
+        "title": "Archaeological Indicators for Chinese Early States: A Case Study of Taosi in Shanxi",
+        "url": "https://www.sociostudies.org/journal/articles/1843102/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Windmemories",
+      "credit": "Windmemories · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Taosi · Taosi pottery drum on display at Zhengzhou Museum",
+      "license": "CC BY-SA 4.0",
+      "place": "Taosi",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/20210529_Taosi_pottery_drum_on_display_at_Zhengzhou_Museum.jpg/500px-20210529_Taosi_pottery_drum_on_display_at_Zhengzhou_Museum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:20210529_Taosi_pottery_drum_on_display_at_Zhengzhou_Museum.jpg"
+    },
+    {
+      "author": "Fo Guang Shan 佛光山",
+      "credit": "Fo Guang Shan 佛光山 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Taosi · Painted Pottery Plate with Dragon Design Taosi Culture, Early Period (2,300—2,100 BCE) Excavated at the Taosi Site, Xiangfen County, Shanxi. Capital Museum, Beijing",
+      "license": "CC BY-SA 4.0",
+      "place": "Taosi",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Painted_Pottery_Pot_Taosi_Culture%2C_Early_Period_%282%2C300%E2%80%942%2C100_BCE%29_Excavated_at_the_Taosi_Site%2C_Xiangfen_County%2C_Shanxi._Capital_Museum%2C_Beijing.jpg/500px-Painted_Pottery_Pot_Taosi_Culture%2C_Early_Period_%282%2C300%E2%80%942%2C100_BCE%29_Excavated_at_the_Taosi_Site%2C_Xiangfen_County%2C_Shanxi._Capital_Museum%2C_Beijing.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Painted_Pottery_Pot_Taosi_Culture,_Early_Period_(2,300%E2%80%942,100_BCE)_Excavated_at_the_Taosi_Site,_Xiangfen_County,_Shanxi._Capital_Museum,_Beijing.jpg"
+    }
+  ],
+  "site": "Taosi"
+}

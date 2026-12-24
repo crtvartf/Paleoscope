@@ -1,0 +1,318 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "yaxchilan-29f08dd6",
+      "kind": "observation",
+      "note": "The site holds 124 texts on 30 stelae, 21 altars, 59 lintels and seven other inscriptions.",
+      "old": -1,
+      "part": "inscriptions",
+      "place": "Yaxchilan",
+      "quote": "sus 124 textos distribuidos en 30 estelas, 21 altares, 59 dinteles y siete inscripciones diversas, elaboradas en este periodo.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Zona Arqueológica de Yaxchilán",
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-yaxchilan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "yaxchilan-3595990d",
+      "kind": "observation",
+      "note": "Structure 40 keeps remains of murals that once covered all its interior walls.",
+      "old": -1,
+      "part": "South Acropolis",
+      "place": "Yaxchilan",
+      "quote": "The room has the remains of murals that once covered all the interior walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yaxchilan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaxchilan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yaxchilan-385225f3",
+      "kind": "observation",
+      "note": "The site lies on the south bank of the Usumacinta at the apex of a horseshoe-shaped meander.",
+      "old": -1,
+      "part": "setting",
+      "place": "Yaxchilan",
+      "quote": "Yaxchilan is located on the south bank of the  River, at the apex of a horseshoe-shaped meander.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yaxchilan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaxchilan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yaxchilan-41785663",
+      "kind": "phase",
+      "note": "INAH places the main occupation in the Late Classic, AD 600-800.",
+      "old": 1400,
+      "part": "chronology",
+      "place": "Yaxchilan",
+      "quote": "Ubicación cronológica principal: Clásico Tardío, 600 a 800 d. C.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Zona Arqueológica de Yaxchilán",
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-yaxchilan"
+      },
+      "young": 1200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "yaxchilan-7c7cfe87",
+      "kind": "observation",
+      "note": "Late Classic buildings have high stone roof combs pierced by holes and covered with sculpture.",
+      "old": -1,
+      "part": "architecture",
+      "place": "Yaxchilan",
+      "quote": "high roof-combs (ornamented stone extensions above the temple roofs) pierced by holes and covered with sculptures.",
+      "source": {
+        "class": "independent",
+        "credit": "University of Notre Dame, Hesburgh Libraries",
+        "title": "Yaxchilan: View of front of Structure 33, Yaxchilan",
+        "url": "https://marble.nd.edu/item/5x21td9952w"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yaxchilan-92a9f271",
+      "kind": "phase",
+      "note": "Royal dynasties were established at Yaxchilan in the Early Classic, about AD 350-600.",
+      "old": 1650,
+      "part": "chronology",
+      "place": "Yaxchilan",
+      "quote": "In the Early Classic period (c. A.D. 350-600) royal dynasties were established at both Piedras Negras and Yaxchilan and the population of the region became concentrated at these two sites.",
+      "source": {
+        "class": "curated",
+        "credit": "Charles J. Golden, Andrew K. Scherer, A. René Muñoz, Rosaura Vasquez · 2008",
+        "title": "Piedras Negras and Yaxchilan: Divergent Political Trajectories in Adjacent Maya Polities",
+        "url": "https://doi.org/10.1017/s104566350000794x"
+      },
+      "young": 1400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "yaxchilan-b448c3e9",
+      "kind": "observation",
+      "note": "Stela 31 is carved from a stalactite.",
+      "old": -1,
+      "part": "Stela 31",
+      "place": "Yaxchilan",
+      "quote": "It is a particularly unusual monument because it is sculpted from a stalactite.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yaxchilan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaxchilan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "yaxchilan-bbfcb541",
+      "kind": "observation",
+      "note": "The hieroglyphic text on Lintel 25 is carved in reverse, as if to be read in a mirror.",
+      "old": -1,
+      "part": "Structure 23 lintels",
+      "place": "Yaxchilan",
+      "quote": "The hieroglyphic inscription on the lintel is unusual, being reversed as if it were meant to be read in a mirror, although the significance of this is unknown.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yaxchilan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaxchilan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yaxchilan-c6520f50",
+      "kind": "observation",
+      "note": "Buildings border a large plaza on a terrace above the Usumacinta River.",
+      "old": -1,
+      "part": "layout",
+      "place": "Yaxchilan",
+      "quote": "The site contains impressive ruins, with palaces and temples bordering a large plaza upon a terrace above the Usumacinta River.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yaxchilan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaxchilan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "pigment"
+      ],
+      "id": "yaxchilan-d7fec0f8",
+      "kind": "observation",
+      "note": "Lintel 24 keeps traces of red and blue pigments.",
+      "old": -1,
+      "part": "Structure 23 lintels",
+      "place": "Yaxchilan",
+      "quote": "The lintel has traces of red and blue pigments.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yaxchilan - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Yaxchilan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "yaxchilan-db538d3f",
+      "kind": "observation",
+      "note": "The façade of Structure 33 keeps remnants of three seated figures; its double-walled roof comb rises another 6 m above the roof.",
+      "old": -1,
+      "part": "Structure 33",
+      "place": "Yaxchilan",
+      "quote": "The heavily decorated façade above the doorways includes the remnants of three seated figures, and the great double-walled roof-comb, which rises another 6 m above the roof, included a huge figure of a man, assumed to be Bird Jaguar, seated on a throne.",
+      "source": {
+        "class": "independent",
+        "credit": "University of Notre Dame, Hesburgh Libraries",
+        "title": "Yaxchilan: View of front of Structure 33, Yaxchilan",
+        "url": "https://marble.nd.edu/item/5x21td9952w"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yaxchilan-e22f640b",
+      "kind": "interpretation",
+      "note": "Golden and colleagues suggest that endemic 8th-century border warfare may have led to the end of the Yaxchilan and Piedras Negras polities.",
+      "old": -1,
+      "part": "abandonment",
+      "place": "Yaxchilan",
+      "quote": "This territorial expansion culminated in endemic warfare by the eighth century A.D., which may have ultimately led to the demise of these two Maya polities.",
+      "source": {
+        "class": "curated",
+        "credit": "Charles J. Golden, Andrew K. Scherer, A. René Muñoz, Rosaura Vasquez · 2008",
+        "title": "Piedras Negras and Yaxchilan: Divergent Political Trajectories in Adjacent Maya Polities",
+        "url": "https://doi.org/10.1017/s104566350000794x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "yaxchilan-e8bb25a3",
+      "kind": "observation",
+      "note": "The carved limestone lintels and steps of Building 33 have shown weathering of limestone since monitoring began in 1989.",
+      "old": -1,
+      "part": "Structure 33",
+      "place": "Yaxchilan",
+      "quote": "Los dinteles y los escalones labrados del Edificio 33 de la Zona Arqueológica de Yaxchilán, Chiapas, México, han presentado, desde que inició su monitoreo sistemático por parte del área de conservación del inah, en 1989, alteraciones propias de una roca caliza en proceso de intemperismo prolongado.",
+      "source": {
+        "class": "curated",
+        "credit": "Haydeé Orea Magaña, Jimena Palacios Uribe · 2013",
+        "title": "Análisis del deterioro de los elementos labrados del Edificio 33 de Yaxchilán, Chiapas",
+        "url": "https://revistas.inah.gob.mx/index.php/intervencion/article/view/22219"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "yaxchilan-f4123634",
+      "kind": "observation",
+      "note": "Structure 33 sits on a hill rising 50 m behind the Main Plaza: one row of vaulted stone rooms with three doorways, each with a carved stone lintel.",
+      "old": -1,
+      "part": "Structure 33",
+      "place": "Yaxchilan",
+      "quote": "This building is set on a hill that rises 50 m behind the Main Plaza and consists of a single row of vaulted stone rooms with three doorways, each with a carved stone lintel commemorating the accession of the Maya ruler Bird Jaguar IV.",
+      "source": {
+        "class": "independent",
+        "credit": "University of Notre Dame, Hesburgh Libraries",
+        "title": "Yaxchilan: View of front of Structure 33, Yaxchilan",
+        "url": "https://marble.nd.edu/item/5x21td9952w"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "ZoRrO0880",
+      "credit": "ZoRrO0880 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yaxchilan · Photo taken in the Archaeological Zone of Yaxchilan, in the municipality of Ocosingo, Chiapas, Mexico.",
+      "license": "CC BY-SA 4.0",
+      "place": "Yaxchilan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Foto_en_la_Zona_Arqueol%C3%B3gica_de_Yaxchilan_01.jpg/500px-Foto_en_la_Zona_Arqueol%C3%B3gica_de_Yaxchilan_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Foto_en_la_Zona_Arqueol%C3%B3gica_de_Yaxchilan_01.jpg"
+    },
+    {
+      "author": "Jacob Rus",
+      "credit": "Jacob Rus · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Yaxchilan · An image of one of the pyramids in the upper level of Yaxchilan.",
+      "license": "CC BY-SA 2.0",
+      "place": "Yaxchilan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Yaxchilan_1.jpg/500px-Yaxchilan_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yaxchilan_1.jpg"
+    },
+    {
+      "author": "Noche de la pena",
+      "credit": "Noche de la pena · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Yaxchilan · Edificio6, Yaxchilan, Chiapas, Mexico",
+      "license": "CC BY-SA 3.0",
+      "place": "Yaxchilan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Yaxchilan_Edificio_6.JPG/500px-Yaxchilan_Edificio_6.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Yaxchilan_Edificio_6.JPG"
+    },
+    {
+      "author": "Roberto LIebig from Cancun , Mexico",
+      "credit": "Roberto LIebig from Cancun , Mexico · CC BY 2.0",
+      "kind": "Images",
+      "label": "Yaxchilan · Yaxchilán, Chiapas, México.",
+      "license": "CC BY 2.0",
+      "place": "Yaxchilan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Yaxchilan_Main_Plaza.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yaxchilan_Main_Plaza.jpg"
+    }
+  ],
+  "site": "Yaxchilan"
+}

@@ -1,0 +1,293 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cantona-201fcf7a",
+      "kind": "phase",
+      "note": "The last phase, 900/950 to 1000/1050 CE, shows rapid depopulation of the city.",
+      "old": 1100,
+      "part": "abandonment",
+      "place": "Cantona",
+      "quote": "Cantona IV (900/950 C.E. – 1000/1050 C.E.) This final period is primarily characterized by a rapid depopulation of the city.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cantona (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Cantona_(archaeological_site)"
+      },
+      "young": 950
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cantona-4deab269",
+      "kind": "phase",
+      "note": "By 100-50 BCE the city had 16 ballcourts, five of them in aligned pyramid-plaza-court groups.",
+      "old": 2100,
+      "part": "ballcourts",
+      "place": "Cantona",
+      "quote": "hacia la parte final de la fase cultural Cantona I —por el 100-50 a.C.—, se cuenta ya con 16 canchas, siendo ahora cinco los conjuntos arquitectónicos alineados",
+      "source": {
+        "class": "curated",
+        "credit": "Ángel García Cook, Yadira Martínez Calleja · 2012",
+        "title": "Sistemas de almacenamiento en Cantona, Puebla",
+        "url": "https://books.openedition.org/cemca/9137"
+      },
+      "young": 2050
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cantona-5a8243a2",
+      "kind": "observation",
+      "note": "Walls, causeways and alleys are dry masonry without mortar, the stones fitted so tightly that the site looks Andean.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Cantona",
+      "quote": "Las murallas, calzadas y callejones, se construyeron de mampostería sin argamasa, pues la fuente de agua más cercana se encuentra a muchos kilómetros de distancia. Las piedras de estas murallas están tan estrechamente unidas que el sitio parece más andino que mesoamericano.",
+      "source": {
+        "class": "curated",
+        "credit": "Joyce Marcus, Arqueología Mexicana",
+        "title": "Cantona, Puebla",
+        "url": "https://arqueologiamexicana.mx/mexico-antiguo/cantona-puebla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cantona-5c36a345",
+      "kind": "interpretation",
+      "note": "Bhattacharya and colleagues read lake sediments from nearby Aljojuca as an arid interval that spans both the peak and the abandonment of the city.",
+      "old": 1500,
+      "part": "abandonment",
+      "place": "Cantona",
+      "quote": "Comparison of this record to Cantona's chronology suggests that both the city's peak population and its abandonment occurred during this arid period.",
+      "source": {
+        "class": "curated",
+        "credit": "Tripti Bhattacharya, Roger Byrne, Harald Böhnel et al. · 2015",
+        "title": "Cultural implications of late Holocene climate change in the Cuenca Oriental, Mexico",
+        "url": "https://doi.org/10.1073/pnas.1405653112"
+      },
+      "young": 850
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cantona-60b69c59",
+      "kind": "interpretation",
+      "note": "García Cook and Martínez Calleja read the destroyed staircases and abandoned main pyramid of about 550-600 CE as the trace of a coup.",
+      "old": 1450,
+      "part": "construction sequence and reuse",
+      "place": "Cantona",
+      "quote": "Hacia el 550-600 de nuestra era se presenta al parecer un “golpe de estado”; los dirigentes de este momento son sacrificados, las escalinatas de las estructuras cívico-religiosas principales son destruidas y la pirámide principal",
+      "source": {
+        "class": "curated",
+        "credit": "Ángel García Cook, Yadira Martínez Calleja · 2012",
+        "title": "Sistemas de almacenamiento en Cantona, Puebla",
+        "url": "https://books.openedition.org/cemca/9137"
+      },
+      "young": 1400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cantona-745a12cd",
+      "kind": "observation",
+      "note": "Stone-lined silos are mostly oval in plan (56), others circular (20) or square (7).",
+      "old": -1,
+      "part": "storage pits",
+      "place": "Cantona",
+      "quote": "Sus formas en planta son principalmente ovaladas —56 ejemplares—, o bien circulares —20 elementos—; en menor proporción, existen algunos de forma cuadrangular —de los que sólo hemos podido observar 7 elementos.",
+      "source": {
+        "class": "curated",
+        "credit": "Ángel García Cook, Yadira Martínez Calleja · 2012",
+        "title": "Sistemas de almacenamiento en Cantona, Puebla",
+        "url": "https://books.openedition.org/cemca/9137"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cantona-8097a92f",
+      "kind": "observation",
+      "note": "The city has over 500 cobblestone causeways, more than 3,000 patios, 24 ballcourts and a raised acropolis.",
+      "old": -1,
+      "part": "general",
+      "place": "Cantona",
+      "quote": "The site comprises a road network with over 500 cobblestone causeways, more than 3,000 individual patios, residences, 24 ballcourts and an elaborate acropolis with multiple ceremonial buildings and temples.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cantona (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Cantona_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cantona-8137235b",
+      "kind": "observation",
+      "note": "A 2004 count gives 25 ballcourts: one in the North Unit, five in the Central Unit and 19 in the South Unit.",
+      "old": -1,
+      "part": "ballcourts",
+      "place": "Cantona",
+      "quote": "En la ciudad arqueológica de Cantona se han encontrado hasta el momento 25 canchas de juego de pelota. Una de ellas se ubica en la Unidad Norte, cinco en la Unidad Central y 19 se concentran en la Unidad Sur.",
+      "source": {
+        "class": "curated",
+        "credit": "Arqueología (INAH) 34 · 2004",
+        "title": "Ubicación, descripción y análisis de los juegos de pelota en Cantona, Puebla",
+        "url": "https://revistas.inah.gob.mx/index.php/arqueologia/article/view/6119"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cantona-8c7aed02",
+      "kind": "observation",
+      "note": "The city, about 12.6 km2 at its height, sits on a rugged lava flow (malpaís).",
+      "old": -1,
+      "part": "host rock and setting",
+      "place": "Cantona",
+      "quote": "Toda la población de Cantona se ubicaba sobre una zona de escasa vegetación o malpaís. un derrame de lava tan escabroso que representaba un obstáculo importante para posibles atacantes.",
+      "source": {
+        "class": "curated",
+        "credit": "Joyce Marcus, Arqueología Mexicana",
+        "title": "Cantona, Puebla",
+        "url": "https://arqueologiamexicana.mx/mexico-antiguo/cantona-puebla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "cantona-b92467ed",
+      "kind": "phase",
+      "note": "In Cantona III (600 to 900-950 CE) the city covered at least 1450 ha with more than 7000 walled units.",
+      "old": 1400,
+      "part": "construction sequence",
+      "place": "Cantona",
+      "quote": "El asentamiento llega a su máxima extensión, habitándose en su totalidad el malpaís: la urbe cubre al menos 1450 ha, y la población habita en unidades cerradas por muros en su periferia —se infiere la existencia de más de 7000 de éstas—",
+      "source": {
+        "class": "curated",
+        "credit": "Ángel García Cook, Yadira Martínez Calleja · 2012",
+        "title": "Sistemas de almacenamiento en Cantona, Puebla",
+        "url": "https://books.openedition.org/cemca/9137"
+      },
+      "young": 1050
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "statue"
+      ],
+      "id": "cantona-bc2a3314",
+      "kind": "observation",
+      "note": "A pit atop the main structure of Ballcourt Group 5 held four deliberately broken sculptures, two stone staffs and the bones of five people with dismemberment, skinning and burning marks.",
+      "old": -1,
+      "part": "Ballcourt Group 5",
+      "place": "Cantona",
+      "quote": "en su interior evidencias de una ceremonia ritual en la que se destruyeron intencionalmente cuatro esculturas, dos artefactos líticos identificados como bastones de mando, y los restos óseos de cinco individuos que presentaban huellas de desmembramiento, desollamiento y cremación.",
+      "source": {
+        "class": "curated",
+        "credit": "Arqueología (INAH) 50 · 2017",
+        "title": "Destrucción de símbolos de poder en Cantona, Puebla",
+        "url": "https://revistas.inah.gob.mx/index.php/arqueologia/article/view/10425"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "cantona-c9ea5aa5",
+      "kind": "observation",
+      "note": "Main structures have basalt cores, tezontle facing on the sloping bodies and no mortar, the stones chosen for colour and texture.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Cantona",
+      "quote": "Tampoco se utiliza argamasa o cementante y se juega con las características aparentes de las piedras —color y textura— empleadas en la construcción de las estructuras principales: basalto para los núcleos, tezontle para recubrimiento de los taludes de los cuerpos",
+      "source": {
+        "class": "curated",
+        "credit": "Ángel García Cook, Yadira Martínez Calleja · 2012",
+        "title": "Sistemas de almacenamiento en Cantona, Puebla",
+        "url": "https://books.openedition.org/cemca/9137"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "tool"
+      ],
+      "id": "cantona-d53f7093",
+      "kind": "observation",
+      "note": "Patios measure about 50 x 40 m or more, and some held obsidian and stone-tool workshops.",
+      "old": -1,
+      "part": "residential patios",
+      "place": "Cantona",
+      "quote": "The site is made up by many patios of approximately 50 x 40 meters, or even larger; in some of them obsidian and stone workshops (stone tools) were found",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Cantona (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Cantona_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "cantona-dda18ea3",
+      "kind": "observation",
+      "note": "Pyramid fronts face west at 273-275 degrees azimuth, north at 10 degrees, or east or south.",
+      "old": -1,
+      "part": "pyramids",
+      "place": "Cantona",
+      "quote": "La fachada principal de la pirámide puede mirar indistintamente hacia el poniente —con una orientación entre 273 y 275° azimutales— el oriente, el norte —presentando una orientación de 10° azimutales— o el sur.",
+      "source": {
+        "class": "curated",
+        "credit": "Ángel García Cook, Yadira Martínez Calleja · 2012",
+        "title": "Sistemas de almacenamiento en Cantona, Puebla",
+        "url": "https://books.openedition.org/cemca/9137"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+      "credit": "Comisión Mexicana de Filmaciones from México D. F., México · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Cantona · Zona Arqueológica de Cantona, Tepeyahualco, Puebla/ Archaeological Zone",
+      "license": "CC BY-SA 2.0",
+      "place": "Cantona",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Archaeological_zone_of_Cantona.jpg/500px-Archaeological_zone_of_Cantona.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Archaeological_zone_of_Cantona.jpg"
+    },
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Cantona · Archaeological area of Cantona, Puebla, Mexico",
+      "license": "CC BY-SA 3.0",
+      "place": "Cantona",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Zona_arqueol%C3%B3gica_de_Cantona%2C_Puebla%2C_M%C3%A9xico%2C_2013-10-11%2C_DD_31.JPG/500px-Zona_arqueol%C3%B3gica_de_Cantona%2C_Puebla%2C_M%C3%A9xico%2C_2013-10-11%2C_DD_31.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Zona_arqueol%C3%B3gica_de_Cantona,_Puebla,_M%C3%A9xico,_2013-10-11,_DD_31.JPG"
+    }
+  ],
+  "site": "Cantona"
+}

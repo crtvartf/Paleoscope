@@ -1,0 +1,302 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "xunantunich-20c96fab",
+      "kind": "observation",
+      "note": "An intact chamber was found inside Structure A-9 in 2016.",
+      "old": -1,
+      "part": "Structure A-9",
+      "place": "Xunantunich",
+      "quote": "On July 19, 2016, a team led by Jaime Awe discovered an untouched burial chamber inside of Structure A-9.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xunantunich - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xunantunich"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "xunantunich-231c22d4",
+      "kind": "observation",
+      "note": "A stucco frieze originally ran around all four sides of the largest pyramid.",
+      "old": -1,
+      "part": "El Castillo",
+      "place": "Xunantunich",
+      "quote": "Study and conservation by specialists from Mexico’s Instituto Nacional Antropología e Historia of the remains of a stucco frieze that originally surrounded all four sides of the largest pyramidal structures discovered during excavation",
+      "source": {
+        "class": "curated",
+        "credit": "Getty Conservation Institute",
+        "title": "Xunantunich | Getty Projects",
+        "url": "https://www.getty.edu/conservation/our_projects/field_projects/xunantunich/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "xunantunich-2a0dc8dd",
+      "kind": "phase",
+      "note": "Xunantunich grew into a regional centre in the Samal (A.D. 600–670) and Hats' Chaak (A.D. 670–780) phases.",
+      "old": 1400,
+      "part": "general",
+      "place": "Xunantunich",
+      "quote": "The results indicate that Xunantunich emerged as a regional center during the Samal (A.D. 600–670) and Hats' Chaak (A.D. 670–780) phases of the Late Classic period.",
+      "source": {
+        "class": "curated",
+        "credit": "Lisa J. LeCount, Jason Yaeger, Richard M. Leventhal, Wendy Ashmore · 2002",
+        "title": "Dating the Rise and Fall of Xunantunich, Belize",
+        "url": "https://doi.org/10.1017/s0956536102131117"
+      },
+      "young": 1220
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "xunantunich-41d57f24",
+      "kind": "observation",
+      "note": "El Castillo is some 130 feet (40 m) tall, the second tallest structure in Belize.",
+      "old": -1,
+      "part": "El Castillo",
+      "place": "Xunantunich",
+      "quote": "It is the second tallest structure in Belize (after the temple at Caracol), at some 130 feet (40 m) tall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xunantunich - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xunantunich"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "xunantunich-50a2ca0e",
+      "kind": "observation",
+      "note": "The west frieze was reburied after study and a replica made for viewing.",
+      "old": -1,
+      "part": "El Castillo",
+      "place": "Xunantunich",
+      "quote": "Following excavation, study, and conservation, the west frieze was reburied to protect it for the future and a replica made for public viewing.",
+      "source": {
+        "class": "curated",
+        "credit": "Getty Conservation Institute",
+        "title": "Xunantunich | Getty Projects",
+        "url": "https://www.getty.edu/conservation/our_projects/field_projects/xunantunich/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "xunantunich-5670cb7f",
+      "kind": "phase",
+      "note": "El Castillo was built in two stages; the earlier Structure A-6–2nd dates to around 800 AD.",
+      "old": 1200,
+      "part": "El Castillo",
+      "place": "Xunantunich",
+      "quote": "Evidence of construction suggests the temple was built in two stages (the earlier dubbed Structure A-6–2nd, which dates to around 800 AD, and the later Structure A-6–1st).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xunantunich - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xunantunich"
+      },
+      "young": 1200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xunantunich-7aec64cc",
+      "kind": "interpretation",
+      "note": "MacKie tentatively proposed an earthquake as the cause, partly from the badly damaged top building of El Castillo.",
+      "old": -1,
+      "part": "collapse",
+      "place": "Xunantunich",
+      "quote": "An earthquake was tentatively proposed as the cause; it is inferred purely on the basis of the excavated evidence, and also on the very damaged state of the top building of Structure A-6 ('El Castillo').",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xunantunich - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xunantunich"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic",
+        "jewel",
+        "tool"
+      ],
+      "id": "xunantunich-7c4b6ffb",
+      "kind": "observation",
+      "note": "The A-9 chamber held a woman aged 20 to 30 with ceramic vessels, obsidian knives, jade and stone objects.",
+      "old": -1,
+      "part": "Structure A-9",
+      "place": "Xunantunich",
+      "quote": "The chamber contained the corpse of a female, aged between 20 and 30 years. The chamber also contained a number of ceramic vessels, obsidian knives, jade pearls, animal bones and some other artifacts made of stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xunantunich - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xunantunich"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "xunantunich-8c26520d",
+      "kind": "observation",
+      "note": "Sascab (powdered limestone) was extracted for Late Classic construction.",
+      "old": -1,
+      "part": "construction material",
+      "place": "Xunantunich",
+      "quote": "extracting sascab (powdered limestone) at Late Classic Xunantunich, Belize.",
+      "source": {
+        "class": "curated",
+        "credit": "Leah McCurdy, Julien Hiquet · 2025",
+        "title": "Stories of Quarries: Architectural Energetics and Archaeological Storytelling Meet at Naachtun, Guatemala, and Xunantunich, Belize",
+        "url": "https://doi.org/10.1017/s0956536121000596"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xunantunich-a5b7c86b",
+      "kind": "observation",
+      "note": "The earlier top building had three doorways; the later one only north and south doors.",
+      "old": -1,
+      "part": "El Castillo",
+      "place": "Xunantunich",
+      "quote": "Structure A-6–2nd had three doorways, whereas Structure A-6–1st only had doors on the north and south.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xunantunich - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xunantunich"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "xunantunich-bb0d39a9",
+      "kind": "observation",
+      "note": "Surface deposits recorded by Euan MacKie show Structures A-11 and A-15 shattered by a sudden event at the end of the Classic occupation.",
+      "old": -1,
+      "part": "collapse",
+      "place": "Xunantunich",
+      "quote": "he was able to infer that both buildings had been shattered by a sudden disaster which marked the end of the Classic period occupation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xunantunich - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xunantunich"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xunantunich-d69bf6b6",
+      "kind": "phase",
+      "note": "Civic construction fell off and the site collapsed in the late ninth or early tenth century.",
+      "old": 1150,
+      "part": "general",
+      "place": "Xunantunich",
+      "quote": "civic construction diminished and rural populations declined until the site collapsed sometime during the late ninth or early tenth century.",
+      "source": {
+        "class": "curated",
+        "credit": "Lisa J. LeCount, Jason Yaeger, Richard M. Leventhal, Wendy Ashmore · 2002",
+        "title": "Dating the Rise and Fall of Xunantunich, Belize",
+        "url": "https://doi.org/10.1017/s0956536102131117"
+      },
+      "young": 1050
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "xunantunich-df06a73d",
+      "kind": "observation",
+      "note": "The east frieze was conserved and covered with a fiberglass replica.",
+      "old": -1,
+      "part": "El Castillo",
+      "place": "Xunantunich",
+      "quote": "Besides conserving the spectacular east frieze on the Castillo, the project also covered this fragile monument with a fiberglass replica.",
+      "source": {
+        "class": "curated",
+        "credit": "Julie A. Hoggarth, Jaime J. Awe et al. · 2020",
+        "title": "Thirty-Two Years of Integrating Archaeology and Heritage Management in Belize",
+        "url": "https://www.mdpi.com/2571-9408/3/3/40/htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xunantunich-f3c7c662",
+      "kind": "observation",
+      "note": "The core covers about one square mile (2.6 km2), with six plazas surrounded by more than 26 temples and palaces.",
+      "old": -1,
+      "part": "general",
+      "place": "Xunantunich",
+      "quote": "The core of the city Xunantunich occupies about one square mile (2.6 km2), consisting of a series of six plazas surrounded by more than 26 temples and palaces.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xunantunich - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xunantunich"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "cjuneau",
+      "credit": "cjuneau · CC BY 2.0",
+      "kind": "Images",
+      "label": "Xunantunich · Friese, El Castillo, Xunantunich",
+      "license": "CC BY 2.0",
+      "place": "Xunantunich",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Friese%2C_El_Castillo%2C_Xunantunich_%287981048802%29.jpg/500px-Friese%2C_El_Castillo%2C_Xunantunich_%287981048802%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Friese,_El_Castillo,_Xunantunich_(7981048802).jpg"
+    },
+    {
+      "author": "Denis Barthel",
+      "credit": "Denis Barthel · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Xunantunich · El Castillo seen from the top of Structure A-1 at Xunantunich Archaelogical site, Belize The production, editing or release of this file was supported by the Community-Budget of Wikimedia…",
+      "license": "CC BY-SA 4.0",
+      "place": "Xunantunich",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Xunantunich_Belize_1_19.jpg/500px-Xunantunich_Belize_1_19.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Xunantunich_Belize_1_19.jpg"
+    }
+  ],
+  "site": "Xunantunich"
+}

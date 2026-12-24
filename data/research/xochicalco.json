@@ -1,0 +1,324 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "xochicalco-00623a88",
+      "kind": "observation",
+      "note": "Part of the surface drainage runs as a subterranean sewer with a corbeled arch where it passes beneath a large platform mound.",
+      "old": -1,
+      "part": "water management",
+      "place": "Xochicalco",
+      "quote": "A section of the drainage system was constructed as a subterranean sewer using corbeled arch construction where it passed beneath a large platform mound.",
+      "source": {
+        "class": "curated",
+        "credit": "González Crespo, Garza Tarazona, de Vega Nova, Mayer Guala et al. · 1995",
+        "title": "Archaeological Investigations at Xochicalco, Morelos: 1984 and 1986",
+        "url": "https://doi.org/10.1017/S0956536100002200"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "xochicalco-05f08c04",
+      "kind": "observation",
+      "note": "The central buildings stand on an artificially leveled hilltop, with mostly unexcavated house remains on long terraces down the slopes.",
+      "old": -1,
+      "part": "layout",
+      "place": "Xochicalco",
+      "quote": "The main ceremonial center is atop an artificially leveled hill, with remains of residential structures, mostly unexcavated, on long terraces covering the slopes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xochicalco - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xochicalco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "relief"
+      ],
+      "id": "xochicalco-19c2cc11",
+      "kind": "observation",
+      "note": "The high taluds of the pyramid carry relief carvings of town signs and seated figures.",
+      "old": -1,
+      "part": "Pyramid of the Feathered Serpents",
+      "place": "Xochicalco",
+      "quote": "The high taluds of the pyramid bear relief carvings that depict towns that paid tribute to Xochicalco as well as several seated figures that look Mayan.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xochicalco - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xochicalco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky",
+        "cave"
+      ],
+      "id": "xochicalco-4654689e",
+      "kind": "observation",
+      "note": "INAH gives a different span: the sun enters through the small vertical shaft cut in the rock for 150 days a year, starting on 30 April.",
+      "old": -1,
+      "part": "cave shaft",
+      "place": "Xochicalco",
+      "quote": "En esta, por un periodo de 150 días al año, a partir del 30 de abril, se ve al sol entrar por un ducto vertical de pequeñas dimensiones horadado en la roca.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Zona Arqueológica de Xochicalco",
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-xochicalco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave",
+        "pigment"
+      ],
+      "id": "xochicalco-6710fac5",
+      "kind": "observation",
+      "note": "The cave was coated in stucco painted black, yellow and red and has a shaft 8.7 m from base to surface, hexagonal at the top.",
+      "old": -1,
+      "part": "cave shaft",
+      "place": "Xochicalco",
+      "quote": "The cave was covered with stucco and painted black, yellow and red with a chimney that measured from the base to the surface 8.7 meters, and which is hexagonal in the top.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xochicalco - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xochicalco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "cave"
+      ],
+      "id": "xochicalco-754dcd3a",
+      "kind": "observation",
+      "note": "Other structures include several step pyramids, three ballcourts, sweat-baths, a row of circular altars and a cave with steps cut down into it.",
+      "old": -1,
+      "part": "layout",
+      "place": "Xochicalco",
+      "quote": "Other monuments at the site include several other step-pyramid temples, palaces, three ballcourts, sweat-baths, an unusual row of circular altars, and a cave with steps carved down into it.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xochicalco - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xochicalco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xochicalco-839f8e0c",
+      "kind": "observation",
+      "note": "Excavations exposed a ditch-and-terrace system, controlled access routes and walled streets running through the city.",
+      "old": -1,
+      "part": "layout",
+      "place": "Xochicalco",
+      "quote": "Excavations confirm the presence of a ditch and terrace defensive system, strategic control of access leading into the site, and the presence of walled streets entering the site and extending throughout the city.",
+      "source": {
+        "class": "curated",
+        "credit": "González Crespo, Garza Tarazona, de Vega Nova, Mayer Guala et al. · 1995",
+        "title": "Archaeological Investigations at Xochicalco, Morelos: 1984 and 1986",
+        "url": "https://doi.org/10.1017/S0956536100002200"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "relief"
+      ],
+      "id": "xochicalco-9cd6cf50",
+      "kind": "phase",
+      "note": "The pyramid was built in the mid-7th century; INAH experts read its reliefs as an eclipse of 1 May 664.",
+      "old": 1350,
+      "part": "Pyramid of the Feathered Serpents",
+      "place": "Xochicalco",
+      "quote": "a mediados de ese siglo se construyó la Pirámide (o Templo) de las Serpientes Emplumadas, una construcción de estilo talud-tablero, en cuyos relieves se encuentra representado, según los expertos, un eclipse ocurrido el 1 de mayo de 664.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Un eclipse tallado: el Templo de las Serpientes Emplumadas de Xochicalco",
+        "url": "https://www.inah.gob.mx/foto-del-dia/un-eclipse-tallado-el-templo-de-las-serpientes-emplumadas-de-xochicalco"
+      },
+      "young": 1336
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "xochicalco-9e06e435",
+      "kind": "observation",
+      "note": "Surface survey found 12 concentrations of obsidian debitage marking places where obsidian tools were made in 700-900 AD.",
+      "old": 1300,
+      "part": "workshops",
+      "place": "Xochicalco",
+      "quote": "Surface reconnaissance at the site of Xochicalco, Morelos, identified 12 areas believed to be production locales where obsidian tools were manufactured during the Epiclassic period (A.D. 700-900).",
+      "source": {
+        "class": "curated",
+        "credit": "Kenneth G. Hirth · 1995",
+        "title": "The Investigation of Obsidian Craft Production at Xochicalco, Morelos",
+        "url": "https://doi.org/10.1017/s0956536100002224"
+      },
+      "young": 1100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xochicalco-b165a378",
+      "kind": "phase",
+      "note": "A 2023 synthesis dates the city from its founding about 670 AD to its abandonment about 1065 AD.",
+      "old": 1330,
+      "part": "chronology",
+      "place": "Xochicalco",
+      "quote": "fundada hacia 670 d.C., y abandonada alrededor de 1065 d.C., en el periodo conocido como Epiclásico mesoamericano.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Nuevas miradas a Xochicalco, en reciente edición de Arqueología Mexicana",
+        "url": "https://www.inah.gob.mx/boletines/nuevas-miradas-a-xochicalco-en-reciente-edicion-de-arqueologia-mexicana"
+      },
+      "young": 935
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "xochicalco-d0b7153c",
+      "kind": "observation",
+      "note": "Many excavated houses and buildings have layers of burning and destruction over the main Epiclassic deposits.",
+      "old": -1,
+      "part": "destruction layers",
+      "place": "Xochicalco",
+      "quote": "Many of the excavated houses and temples have layers of burning and destruction that cover the deposits from the main Epiclassic occupation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xochicalco - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xochicalco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "xochicalco-e70557b4",
+      "kind": "observation",
+      "note": "The sun shines into the cave for 105 days, from 30 April to 15 August.",
+      "old": -1,
+      "part": "cave shaft",
+      "place": "Xochicalco",
+      "quote": "In the 105 days running from 30 April to 15 August, the sun shines into the cave.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xochicalco - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xochicalco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xochicalco-f152afcb",
+      "kind": "phase",
+      "note": "The town was first occupied by 200 BC and grew into a city only in 700-900 AD, when nearly all the standing architecture was built.",
+      "old": 1300,
+      "part": "chronology",
+      "place": "Xochicalco",
+      "quote": "The site was first occupied by 200 BC, but did not develop into an urban center until the Epiclassic period (AD 700 – 900). Nearly all the standing architecture at the site was built at this time.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xochicalco - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Xochicalco"
+      },
+      "young": 1100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xochicalco-f2973fb5",
+      "kind": "interpretation",
+      "note": "The hilltop position was read as a sign of warfare between small polities, a reading INAH says has recently been rejected in favour of symbolic and territorial reasons.",
+      "old": -1,
+      "part": "layout",
+      "place": "Xochicalco",
+      "quote": "Por otro lado su posición en lo alto de una montaña, al igual que otros centros poblacionales de esa época, sugiere un período de conflictos bélicos entre ciudades con pequeños territorios, ante la ausencia de una urbe hegemónica, sin embargo esta interpretación ha sido refutada recientemente",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Zona Arqueológica de Xochicalco",
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-xochicalco"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Maxtreiber",
+      "credit": "Maxtreiber · Public domain",
+      "kind": "Images",
+      "label": "Xochicalco · A pyramid in Xochicalco , Mexico",
+      "license": "Public domain",
+      "place": "Xochicalco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Mexico_xochicalco_pyramids.JPG/500px-Mexico_xochicalco_pyramids.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Mexico_xochicalco_pyramids.JPG"
+    },
+    {
+      "author": "Giovanirvp",
+      "credit": "Giovanirvp · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Xochicalco · rain drainage Xochicalco",
+      "license": "CC BY-SA 4.0",
+      "place": "Xochicalco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Xhichicalco_drenaje_grvp.jpg/500px-Xhichicalco_drenaje_grvp.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Xhichicalco_drenaje_grvp.jpg"
+    },
+    {
+      "author": "Giovani V",
+      "credit": "Giovani V · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Xochicalco · Xochicalco temple of the plumed serpent",
+      "license": "CC BY-SA 3.0",
+      "place": "Xochicalco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Xochicalco_Serpiente_Emplumada_GR.jpg/500px-Xochicalco_Serpiente_Emplumada_GR.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Xochicalco_Serpiente_Emplumada_GR.jpg"
+    },
+    {
+      "author": "·Maunus· ƛ ·",
+      "credit": "·Maunus· ƛ · · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Xochicalco · The Temple of the Feathered Serpent at Xochicalco",
+      "license": "CC BY-SA 3.0",
+      "place": "Xochicalco",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Xochicalcotempleofinscriptions.jpg/500px-Xochicalcotempleofinscriptions.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Xochicalcotempleofinscriptions.jpg"
+    }
+  ],
+  "site": "Xochicalco"
+}

@@ -1,0 +1,322 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "uxmal-2839dc72",
+      "kind": "observation",
+      "note": "The pyramid has rounded sides, a steep slope and an elliptical base.",
+      "old": -1,
+      "part": "form",
+      "place": "Pyramid of the Magician",
+      "quote": "It is considered unique because of its rounded sides, considerable height, steep slope, and unusual elliptical base.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Magician",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Magician"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uxmal-2d54eebc",
+      "kind": "interpretation",
+      "note": "UNESCO reads the layout of Uxmal as organised around astronomical events such as the rising and setting of Venus.",
+      "old": -1,
+      "part": "layout",
+      "place": "Uxmal",
+      "quote": "Its space is organized in relation to astronomical phenomena, such as the rising and setting of Venus, and adapted to the topography of the site, made up of a series of hills.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Pre-Hispanic Town of Uxmal",
+        "url": "https://whc.unesco.org/en/list/791/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "uxmal-379b235c",
+      "kind": "phase",
+      "note": "Painted vault capstones in the Nunnery Quadrangle carry partial calendrical dates from AD 906 to 907.",
+      "old": 1094,
+      "part": "Nunnery Quadrangle",
+      "place": "Uxmal",
+      "quote": "Of the different buildings that make up this palatial complex, several vault tops have been recovered, they are painted and represent partial calendrical dates from 906 to 907 AD",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uxmal",
+        "url": "https://en.wikipedia.org/wiki/Uxmal"
+      },
+      "young": 1093
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "uxmal-45aebbeb",
+      "kind": "observation",
+      "note": "The Pyramid of the Magician is about 35 metres high with a base about 69 by 49 metres.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pyramid of the Magician",
+      "quote": "The accepted median height is 35 metres (115 feet), with the base measuring approximately 69 by 49 metres (227 by 162 feet).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Magician",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Magician"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uxmal-4cf00d7f",
+      "kind": "observation",
+      "note": "After Hurricane Gilbert in 1988, cracks developed in the south walls on both sides of the west stairway.",
+      "old": -1,
+      "part": "condition",
+      "place": "Pyramid of the Magician",
+      "quote": "A post-hurricane examination of the structure revealed cracks that had developed in the walls of the south side, on both sides of the west stairway.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Magician",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Magician"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "uxmal-4f5a629c",
+      "kind": "phase",
+      "note": "The Lower West Temple, the first phase of the pyramid, has a radiocarbon date of AD 560 plus or minus 50.",
+      "old": 1490,
+      "part": "construction sequence",
+      "place": "Pyramid of the Magician",
+      "quote": "This placement depends both on the AD 560 ± 50 radiocarbon date for the Lower West Temple",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Magician",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Magician"
+      },
+      "young": 1390
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "carbon"
+      ],
+      "id": "uxmal-630a155f",
+      "kind": "phase",
+      "note": "The main structures and rainwater reservoirs (chultunoob) were built between the 8th and 10th centuries AD.",
+      "old": 1300,
+      "part": "water management",
+      "place": "Uxmal",
+      "quote": "Archaeological investigations and radiocarbon dating suggest that the main structures in the complex, including a series of hydraulic works, such as reservoirs for storing rainwater (the chultunoob), were built between the 8th and 10th century A.D.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Pre-Hispanic Town of Uxmal",
+        "url": "https://whc.unesco.org/en/list/791/"
+      },
+      "young": 1000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layered"
+      ],
+      "id": "uxmal-71d8e176",
+      "kind": "observation",
+      "note": "The pyramid consists of five nested temples built one over another.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Pyramid of the Magician",
+      "quote": "The pyramid, as it stands today, is the result of five nested temples.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Magician",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Magician"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "uxmal-73a16aa8",
+      "kind": "observation",
+      "note": "The Governor's Palace is oriented to an infrequent extreme position of Venus on the horizon.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Governor's Palace",
+      "quote": "The Palace of the Governor at Uxmal is known from previous scholarship to be associated with Venus in terms of both its sculptural decoration and its orientation, which is aligned to an infrequently occurring extreme position of Venus on the horizon.",
+      "source": {
+        "class": "curated",
+        "credit": "Bricker, Bricker · 1996",
+        "title": "Astronomical References in the Throne Inscription of the Palace of the Governor at Uxmal",
+        "url": "https://doi.org/10.1017/s0959774300001712"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "uxmal-7bedc2fe",
+      "kind": "observation",
+      "note": "The upper facade is a mosaic of individually carved blocks.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Uxmal",
+      "quote": "The upper level, by contrast, is richly decorated with symbolic motifs in a very plastic style; the individual blocks make up a form of mosaic.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Pre-Hispanic Town of Uxmal",
+        "url": "https://whc.unesco.org/en/list/791/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "uxmal-838f3fda",
+      "kind": "observation",
+      "note": "The buildings are mainly limestone, with dark discoloration on exposed walls and green biofilms on inner walls.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Uxmal",
+      "quote": "The buildings are mainly composed of limestone and grey/black discoloration is seen on exposed walls and copious greenish biofilms on inner walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Gaylarde, Gaylarde, Guiamet, Gómez de Saravia · 2001",
+        "title": "Biodeterioration of Mayan buildings at Uxmal and Tulum, Mexico",
+        "url": "https://doi.org/10.1080/08927010109378463"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "uxmal-8dbc68a5",
+      "kind": "observation",
+      "note": "The medial moulding of the Governor's Palace is made of standardised carved stone pieces fitted with high precision.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Governor's Palace",
+      "quote": "The findings reveal a high degree of precision and specialisation in the carving process, demonstrating the builders’ capacity for the seamless integration of architectural components.",
+      "source": {
+        "class": "curated",
+        "credit": "Rosado-Torres, Gilabert Sansalvador, Muñoz Cosme · 2025",
+        "title": "Stereotomy and Composition in Maya Architecture: The Medial Moulding at the Palace of the Governor at Uxmal",
+        "url": "https://doi.org/10.4995/heritage2025.2025.19255"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "uxmal-aac369fc",
+      "kind": "observation",
+      "note": "Building facades are split into a plain lower part of carefully dressed blocks and a decorated upper part.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Uxmal",
+      "quote": "The lower of these is plain and composed of carefully dressed blocks broken only by doorways.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Pre-Hispanic Town of Uxmal",
+        "url": "https://whc.unesco.org/en/list/791/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uxmal-cf9817e2",
+      "kind": "observation",
+      "note": "Reported heights of the pyramid range from 27.6 to 40 metres.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pyramid of the Magician",
+      "quote": "The exact height of the Pyramid of the Magician is in dispute and has been reported as tall as 40 metres (131 feet) and as low as 27.6 metres (90.5 feet).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Magician",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Magician"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Matthias Bethke",
+      "credit": "Matthias Bethke · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Uxmal · uxmal pyramide",
+      "license": "CC BY-SA 4.0",
+      "place": "Uxmal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/2006-08-01_uxmal_pyramide.jpg/500px-2006-08-01_uxmal_pyramide.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2006-08-01_uxmal_pyramide.jpg"
+    },
+    {
+      "author": "Dennis G. Jarvis",
+      "credit": "Dennis G. Jarvis · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Uxmal · The House of the Turtles gets its name from the turtles that are in the middle member of the cornice moulding. Turtles are associated with water and the earth in Maya mythology. Each turtle is…",
+      "license": "CC BY-SA 2.0",
+      "place": "Uxmal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Detail_of_the_House_of_the_Turtles_-_Uxmal_by_archer10_%28Dennis%29_SLOW_-_001.jpg/500px-Detail_of_the_House_of_the_Turtles_-_Uxmal_by_archer10_%28Dennis%29_SLOW_-_001.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Detail_of_the_House_of_the_Turtles_-_Uxmal_by_archer10_(Dennis)_SLOW_-_001.jpg"
+    },
+    {
+      "author": "Mesoamerican",
+      "credit": "Mesoamerican · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Uxmal · Governor's Palace details, Uxmal",
+      "license": "CC BY-SA 3.0",
+      "place": "Uxmal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Governor%27s_Palace_details%2C_Uxmal.jpg/500px-Governor%27s_Palace_details%2C_Uxmal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Governor%27s_Palace_details,_Uxmal.jpg"
+    },
+    {
+      "author": "Mesoamerican",
+      "credit": "Mesoamerican · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Uxmal · Governor's Palace rear view, Uxmal",
+      "license": "CC BY-SA 3.0",
+      "place": "Uxmal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Governor%27s_Palace_rear_view%2C_Uxmal.jpg/500px-Governor%27s_Palace_rear_view%2C_Uxmal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Governor%27s_Palace_rear_view,_Uxmal.jpg"
+    }
+  ],
+  "site": "Uxmal"
+}
