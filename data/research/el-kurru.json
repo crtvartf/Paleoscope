@@ -1,0 +1,307 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "el-kurru-0e324124",
+      "kind": "observation",
+      "note": "The tumuli are rock-cut pits covered by circular mounds of gravel, pebbles and rubble.",
+      "old": -1,
+      "part": "tumuli",
+      "place": "El-Kurru",
+      "quote": "Tombs Tum. 1, 2, 3, 4, 5, 6 (tum. standing for tumulus), and Ku.19 are all Nubian style tumuli that consist of a rock-cut pit covered by a circular mound of gravel, pebbles, and rubble.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "el-kurru-173cbdb0",
+      "kind": "observation",
+      "note": "East of the tumuli stands a row of at least eight pyramids, one cutting into a tumulus.",
+      "old": -1,
+      "part": "layout",
+      "place": "El-Kurru",
+      "quote": "To the east of the tumuli is a row of at least eight pyramids. One of them partially intrudes on a tumulus tomb (Tum. 19).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro",
+        "stonetype"
+      ],
+      "id": "el-kurru-175f4ca0",
+      "kind": "observation",
+      "note": "Graffiti cover the walls of a rock-cut temple at El-Kurru, whose sandstone suffers granular disintegration.",
+      "old": -1,
+      "part": "rock-cut temple",
+      "place": "El-Kurru",
+      "quote": "The temple and its graffiti provide important material evidence for the African empire of Kush, but El Kurru's sandstone monuments suffer from granular disintegration and other serious condition problems.",
+      "source": {
+        "class": "curated",
+        "credit": "Davis SL, Roberts C, Batkin-Hall J · 2018",
+        "title": "A comprehensive approach to conservation of ancient graffiti at El Kurru, Sudan",
+        "url": "https://doi.org/10.1080/01971360.2018.1424601"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "el-kurru-3c89fbcb",
+      "kind": "observation",
+      "note": "Two of the horses measured 152.29 cm and 155.33 cm at the withers.",
+      "old": -1,
+      "part": "horse burials",
+      "place": "El-Kurru",
+      "quote": "Bökönyi (1993 , 305) states that they were large even by modern standards, with withers heights of 152.29 cm and 155.33 cm.",
+      "source": {
+        "class": "curated",
+        "credit": "Näser C, Mazzetti G · 2020",
+        "title": "Of Kings and Horses: Two New Horse Skeletons from the Royal Cemetery at el-Kurru, Sudan",
+        "url": "https://doi.org/10.14324/111.444.ai.2020.10"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-kurru-587c0991",
+      "kind": "interpretation",
+      "note": "Hakem and Török date the earliest burials earlier, to about 1070 BC.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "El-Kurru",
+      "quote": "At the present, some scholars (Hakem, Torok) think the early cemetery stretches back to the Ramesside period and date the earliest burials to the end of the Twentieth Dynasty of Egypt (c. 1070 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "el-kurru-658ffe36",
+      "kind": "observation",
+      "note": "Ku.1 is the largest pyramid at El-Kurru and appears unfinished and unused.",
+      "old": -1,
+      "part": "pyramid",
+      "place": "El-Kurru",
+      "quote": "Ku.1 – dates to 362-342 BC, it was built by a king whose name is unknown and is the largest pyramid at El-Kurru, however, the tomb appears unfinished and unused.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-kurru-709db283",
+      "kind": "observation",
+      "note": "Almost all tombs were looted inside and out.",
+      "old": -1,
+      "part": "condition",
+      "place": "El-Kurru",
+      "quote": "Unfortunately, both the interior and exterior of almost all of the tombs at El-Kurru were looted, leaving the tombs in disrepair.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "el-kurru-81927037",
+      "kind": "observation",
+      "note": "Graffiti carved into pyramid Ku.1 include monograms, Christian symbols and many boats.",
+      "old": -1,
+      "part": "graffiti",
+      "place": "El-Kurru",
+      "quote": "Christian Nubians carved various graffiti into pyramid Ku. 1, including monograms, Christian symbols and, most remarkably, a multitude of boats",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-kurru-a0090090",
+      "kind": "interpretation",
+      "note": "Reisner read the square tombs as flat-topped mastabas; Lohwasser and Kendall argue they carried small pyramids later removed by looters.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "El-Kurru",
+      "quote": "Reisner believed that these square tombs were mastabas, flat topped structures, but scholars Lohwasser and Kendall argue that they were actually topped with small pyramids that were removed when the tombs were looted.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "el-kurru-c21d9846",
+      "kind": "observation",
+      "note": "24 horse graves lie in four rows about 140 m northeast of the main cemetery, the animals interred standing.",
+      "old": -1,
+      "part": "horse burials",
+      "place": "El-Kurru",
+      "quote": "It comprised 24 burial pits, organised in four rows of two times four and two times eight features, in which the animals had been interred in a standing position.",
+      "source": {
+        "class": "curated",
+        "credit": "Näser C, Mazzetti G · 2020",
+        "title": "Of Kings and Horses: Two New Horse Skeletons from the Royal Cemetery at el-Kurru, Sudan",
+        "url": "https://doi.org/10.14324/111.444.ai.2020.10"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-kurru-d52d5c9b",
+      "kind": "observation",
+      "note": "Pyramid Ku.17 covers a vaulted chamber partly cut into rock and partly built of stone masonry.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "El-Kurru",
+      "quote": "King Piye's tomb (Ku.17) marks another change in the building style of the tombs at El-Kurru, he was buried in a vaulted chamber that was both rock cut and built with stone masonry.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "el-kurru-da1fcb26",
+      "kind": "observation",
+      "note": "Two wadis divide the cemetery into three parts; the central part holds the oldest tumuli.",
+      "old": -1,
+      "part": "layout",
+      "place": "El-Kurru",
+      "quote": "The cemetery is divided into three parts by two wadis. The central section seems to be the oldest and contains several tumulus type tombs that predate the Kingdom of Napata.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-kurru-eebb1f66",
+      "kind": "observation",
+      "note": "Pyramid Ku.16 keeps two underground chambers with paintings on walls and roofs.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "El-Kurru",
+      "quote": "It has two well-preserved underground chambers with both wall and roof paintings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-kurru-ff346e7b",
+      "kind": "phase",
+      "note": "The cemetery was mainly used from about 860 BC to 650 BC.",
+      "old": 2860,
+      "part": "construction sequence and reuse",
+      "place": "El-Kurru",
+      "quote": "The El-Kurru cemetery was primarily used from about 860 BC until 650 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El-Kurru",
+        "url": "https://en.wikipedia.org/wiki/El-Kurru"
+      },
+      "young": 2650
+    }
+  ],
+  "images": [
+    {
+      "author": "Bertramz",
+      "credit": "Bertramz · CC BY 3.0",
+      "kind": "Images",
+      "label": "El-Kurru · Pyramid K.1. of the 4th century BC at El-Kurru, south of Jebel Barkal , North Sudan.",
+      "license": "CC BY 3.0",
+      "place": "El-Kurru",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Al-Kurru%2Cmain_pyramid.jpg/500px-Al-Kurru%2Cmain_pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Al-Kurru,main_pyramid.jpg"
+    },
+    {
+      "author": "Mark Fischer",
+      "credit": "Mark Fischer · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "El-Kurru · Exterior of one of the ancient Nubian tombs at El-Kurru near Karima, Sudan. A stariwell angles down into the sand to a tomb with two small rooms. The tombs here date from circa 1000 BCE. Most of the…",
+      "license": "CC BY-SA 2.0",
+      "place": "El-Kurru",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Exterior_of_one_of_the_ancient_Nubian_tombs_at_El-Kurru_near_Karima.jpg/500px-Exterior_of_one_of_the_ancient_Nubian_tombs_at_El-Kurru_near_Karima.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Exterior_of_one_of_the_ancient_Nubian_tombs_at_El-Kurru_near_Karima.jpg"
+    },
+    {
+      "author": "Mark Fischer",
+      "credit": "Mark Fischer · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "El-Kurru · Some of the painting in the ancient Nubian tombs at El-Kurru near Karima, Sudan. A stariwell angles down into the sand to a tomb with two small rooms. The tombs here date from circa 1000 BCE. Most…",
+      "license": "CC BY-SA 2.0",
+      "place": "El-Kurru",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Painting_in_the_ancient_Nubian_tombs_at_El-Kurru_near_Karima%2C_Sudan.jpg/500px-Painting_in_the_ancient_Nubian_tombs_at_El-Kurru_near_Karima%2C_Sudan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Painting_in_the_ancient_Nubian_tombs_at_El-Kurru_near_Karima,_Sudan.jpg"
+    }
+  ],
+  "site": "El-Kurru"
+}

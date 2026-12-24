@@ -1,0 +1,328 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "megablock"
+      ],
+      "id": "rano-raraku-029ffc2c",
+      "kind": "observation",
+      "note": "The giant Te Tokanga, still in its niche, is almost 22 meters long with an estimated weight of 200 tons.",
+      "old": -1,
+      "part": "unfinished statues",
+      "place": "Rano Raraku",
+      "quote": "which with a length of almost 22 meters and an estimated weight of 200 tons, can not receive a more appropriate name.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Rano Raraku, the quarry of the moai",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/rano-raraku"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "rano-raraku-07bc9958",
+      "kind": "observation",
+      "note": "Tukuturi is a moai with a beard in a kneeling posture.",
+      "old": -1,
+      "part": "statues",
+      "place": "Tukuturi",
+      "quote": "Tukuturi is an unusual moai. Its beard and kneeling posture distinguish it from standard moai.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Rano Raraku",
+        "url": "https://en.wikipedia.org/wiki/Rano_Raraku"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "rano-raraku-2e6dbea1",
+      "kind": "observation",
+      "note": "Seven basins (taheta) are carved into the bedrock to catch rainwater.",
+      "old": -1,
+      "part": "water management",
+      "place": "Rano Raraku",
+      "quote": "Taheta 7 Basins carved into the bedrock for rainwater catchment.",
+      "source": {
+        "class": "curated",
+        "credit": "Lipo, Hunt, Pakarati et al. · 2025",
+        "title": "Megalithic statue (moai) production on Rapa Nui (Easter Island, Chile)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12654881/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "rano-raraku-311d0a0e",
+      "kind": "interpretation",
+      "note": "MoeVarua presents Tukuturi instead as the oldest moai, from the time of the first settlers.",
+      "old": -1,
+      "part": "dating",
+      "place": "Tukuturi",
+      "quote": "The Tukuturi is considered the oldest moai on the island, dating to the epoch of the first settlers.",
+      "source": {
+        "class": "independent",
+        "credit": "MoeVarua",
+        "title": "Rano Raraku",
+        "url": "https://moevarua.com/en/lugar/rano-raraku"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "rano-raraku-764480f0",
+      "kind": "observation",
+      "note": "Moai on the outside of the quarry are partly buried to their shoulders in quarry spoil.",
+      "old": -1,
+      "part": "outer slope",
+      "place": "Rano Raraku",
+      "quote": "On the outside of the quarry are a number of moai, some of which are partially buried to their shoulders in the spoil from the quarry.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Rano Raraku",
+        "url": "https://en.wikipedia.org/wiki/Rano_Raraku"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "rano-raraku-97fb131d",
+      "kind": "interpretation",
+      "note": "Wikipedia suggests Tukuturi may belong to the birdman (Tangata manu) period and be one of the last moai made.",
+      "old": -1,
+      "part": "dating",
+      "place": "Tukuturi",
+      "quote": "Tukuturi is possibly related to the Tangata manu cult, in which case it would be one of the last moai ever made.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Rano Raraku",
+        "url": "https://en.wikipedia.org/wiki/Rano_Raraku"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "tool"
+      ],
+      "id": "rano-raraku-9eca7283",
+      "kind": "observation",
+      "note": "The moai were carved from yellow-brown lava tuff with basalt picks (toki).",
+      "old": -1,
+      "part": "tool marks",
+      "place": "Rano Raraku",
+      "quote": "carved from the yellow–brown lava tuff, using simple picks (toki) made from hard basalt and then lowered down the slopes into previously dug holes.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Rapa Nui National Park",
+        "url": "https://whc.unesco.org/en/list/715/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "statue"
+      ],
+      "id": "rano-raraku-b5e16832",
+      "kind": "observation",
+      "note": "A 3D survey recorded 426 moai features, 341 outlining trenches, 133 quarried voids and five carved bollards.",
+      "old": -1,
+      "part": "quarry features",
+      "place": "Rano Raraku",
+      "quote": "From our analysis, we have recorded 426 features representing moai in various stages of completion, 341 trenches cut to outline blocks for carving, 133 quarried voids where statues were successfully removed, and five bollards that likely served as anchor points for lowering moai down slopes",
+      "source": {
+        "class": "curated",
+        "credit": "Lipo, Hunt, Pakarati et al. · 2025",
+        "title": "Megalithic statue (moai) production on Rapa Nui (Easter Island, Chile)",
+        "url": "https://doi.org/10.1371/journal.pone.0336251"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "rano-raraku-b92034ff",
+      "kind": "phase",
+      "note": "The crater was a quarry for about 500 years until the early eighteenth century and supplied the stone for about 95% of the island's moai.",
+      "old": 780,
+      "part": "general",
+      "place": "Rano Raraku",
+      "quote": "It was a quarry for about 500 years until the early eighteenth century, and supplied the stone from which about 95% of the island's known monolithic sculptures (moai) were carved.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Rano Raraku",
+        "url": "https://en.wikipedia.org/wiki/Rano_Raraku"
+      },
+      "young": 280
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "rano-raraku-c0f6cf54",
+      "kind": "observation",
+      "note": "The quarry cone, Maunga Eo, is a pyroclastic cone from a vent of the Poike volcano, about 0.4 to 0.3 million years old.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Rano Raraku",
+      "quote": "The Rano Raraku moai quarry is situated on the volcanic crater, traditionally known as Maunga Eo, a pyroclastic cone formed from a vent of the Poike volcano during its caldera stage, approximately 0.4 to 0.3 million years ago",
+      "source": {
+        "class": "curated",
+        "credit": "Lipo, Hunt, Pakarati et al. · 2025",
+        "title": "Megalithic statue (moai) production on Rapa Nui (Easter Island, Chile)",
+        "url": "https://doi.org/10.1371/journal.pone.0336251"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop",
+        "statue"
+      ],
+      "id": "rano-raraku-ceb42254",
+      "kind": "observation",
+      "note": "Unfinished moai remain attached to the bedrock by keels along their backs.",
+      "old": -1,
+      "part": "unfinished statues",
+      "place": "Rano Raraku",
+      "quote": "Unfinished moai attached to bedrock by “keels” along their backs demonstrate how carvers worked underneath from both sides until figures were separated from the source material.",
+      "source": {
+        "class": "curated",
+        "credit": "Lipo, Hunt, Pakarati et al. · 2025",
+        "title": "Megalithic statue (moai) production on Rapa Nui (Easter Island, Chile)",
+        "url": "https://doi.org/10.1371/journal.pone.0336251"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "megablock"
+      ],
+      "id": "rano-raraku-d24f7628",
+      "kind": "observation",
+      "note": "The largest incomplete statue in the quarry measures 21.6 m and weighs an estimated 270 tonnes.",
+      "old": -1,
+      "part": "unfinished statues",
+      "place": "Rano Raraku",
+      "quote": "The incomplete statues in the quarry are remarkable for their number, for the inaccessibility of some that were high on the outside crater wall and for the size of the largest; at 21.6 m (71 feet) in height, almost twice that of any moai ever completed and weighing an estimated 270 tonnes",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Rano Raraku",
+        "url": "https://en.wikipedia.org/wiki/Rano_Raraku"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "rano-raraku-d3be4c0e",
+      "kind": "observation",
+      "note": "Spoil on the slopes holds waste from carving hundreds of moai and thousands of basalt tools discarded when blunt.",
+      "old": -1,
+      "part": "tool marks",
+      "place": "Rano Raraku",
+      "quote": "produced by the carving of hundreds of moai over several centuries, along with thousands of tools of basalt, which were replaced frequently as soon as they lost the edge.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Rano Raraku, the quarry of the moai",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/rano-raraku"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "rano-raraku-e90f09cc",
+      "kind": "observation",
+      "note": "The quarry is more than 800 meters long and full of empty niches from which statues were removed.",
+      "old": -1,
+      "part": "quarry features",
+      "place": "Rano Raraku",
+      "quote": "In the quarry, which in total is more than 800 meters long, there are many empty niches from which the statues that moved to the ahu were extracted.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Rano Raraku, the quarry of the moai",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/rano-raraku"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Aurbina",
+      "credit": "Aurbina · Public domain",
+      "kind": "Images",
+      "label": "Rano Raraku · Moai at Rano Raraku , Easter Island",
+      "license": "Public domain",
+      "place": "Rano Raraku",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Moai_Rano_raraku.jpg/500px-Moai_Rano_raraku.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Moai_Rano_raraku.jpg"
+    },
+    {
+      "author": "ProfessorX",
+      "credit": "ProfessorX · Public domain",
+      "kind": "Images",
+      "label": "Rano Raraku · Easter Island, moai at Rano Raraku",
+      "license": "Public domain",
+      "place": "Rano Raraku",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Osterinsel_Moais_am_Berghang_im_Landesinnern.jpg/500px-Osterinsel_Moais_am_Berghang_im_Landesinnern.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Osterinsel_Moais_am_Berghang_im_Landesinnern.jpg"
+    },
+    {
+      "author": "Bjørn Christian Tørrissen",
+      "credit": "Bjørn Christian Tørrissen · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Rano Raraku · A large number of moai on the south side of Rano Raraku on Easter Island, some half-buried, some left \"under construction\" in the mountain.",
+      "license": "CC BY-SA 3.0",
+      "place": "Rano Raraku",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Rano-Raraku-Panorama-2013.jpg/500px-Rano-Raraku-Panorama-2013.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Rano-Raraku-Panorama-2013.jpg"
+    },
+    {
+      "author": "Bjørn Christian Tørrissen",
+      "credit": "Bjørn Christian Tørrissen · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Rano Raraku · Rano Raraku seen from the south. Almost all the statues on Easter Island (95 %) were carved out of this crater wall, and then somehow transported many kilometres to various locations all over the…",
+      "license": "CC BY-SA 3.0",
+      "place": "Rano Raraku",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Rano-Raraku-from-South.jpg/500px-Rano-Raraku-from-South.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Rano-Raraku-from-South.jpg"
+    }
+  ],
+  "site": "Rano Raraku"
+}

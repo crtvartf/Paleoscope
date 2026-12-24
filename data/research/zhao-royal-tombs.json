@@ -1,0 +1,278 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhao-royal-tombs-106a4470",
+      "kind": "phase",
+      "note": "The Shiji records that Marquis Su began building his tomb in his 15th year, 355 BC.",
+      "old": 2355,
+      "part": "construction sequence and reuse",
+      "place": "Zhao Royal Tombs",
+      "quote": "《史记》记载，“肃侯十五年起寿陵。”",
+      "source": {
+        "class": "curated",
+        "credit": "Handan Local Chronicles Office · 2020",
+        "title": "邯郸故城说“三赵”——赵王陵",
+        "url": "https://m.thepaper.cn/newsDetail_forward_6314097"
+      },
+      "young": 2355
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhao-royal-tombs-1fb29543",
+      "kind": "observation",
+      "note": "Five pits lie east of platform 2; pit 5, about 21 m by 6.4 m, held 4 painted wooden chariots and 14 horses and is now shown under a shelter.",
+      "old": -1,
+      "part": "pits",
+      "place": "Zhao Royal Tombs",
+      "quote": "马国芳说，二号陵台东部有5个陪葬坑，其中五号陪葬坑为车马坑，东西长约21米，南北宽约6.4米，共清理出彩绘木车4辆、马14匹，目前已建立保护棚进行展示。",
+      "source": {
+        "class": "curated",
+        "credit": "Xinhua · 2024",
+        "title": "武王墩和它身后波澜壮阔的战国时代",
+        "url": "https://www.news.cn/20240419/2c718ac9e8934ed2900a6e25339adffa/c.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "zhao-royal-tombs-23f2b3c3",
+      "kind": "observation",
+      "note": "The platforms were made by levelling hilltops into mostly truncated square platforms with tops 156 to 342 m north-south and 74 to 215 m east-west, their edges rammed, once walled, with gate towers on the east side.",
+      "old": -1,
+      "part": "platforms",
+      "place": "Zhao Royal Tombs",
+      "quote": "陵台将山顶削平整修而成，多呈覆斗形方台体，顶面南北长156-342米、东西宽74-215米，周边均经夯打加固，原筑土墙或回廊式宫垣、东侧设有门阙。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "赵王陵",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%8E%8B%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "zhao-royal-tombs-24f7f09f",
+      "kind": "observation",
+      "note": "The platforms were raised on hills, with sloping approaches on their east sides; the grave shafts were cut into the platform tops and covered with rammed, truncated-pyramid mounds, and some precincts keep rammed-earth enclosure walls.",
+      "old": -1,
+      "part": "platforms and mounds",
+      "place": "Zhao Royal Tombs",
+      "quote": "这些陵园以山丘为基堆筑起高大的陵台，在台东修筑斜坡神道；在台上开挖墓穴，夯筑覆斗形封土，建有陪葬坑和寝殿；陵台外围有陪葬墓群。有的陵园四周尚存夯土围墙",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal",
+        "jewel"
+      ],
+      "id": "zhao-royal-tombs-4b5f1658",
+      "kind": "observation",
+      "note": "The openwork plaque from platform 2 is a rectangle 7.2 by 4 by 0.3 cm, weighing about 80 g and 40% gold, cast in a gold-copper alloy.",
+      "old": -1,
+      "part": "finds",
+      "place": "Zhao Royal Tombs",
+      "quote": "金牌饰呈长方形，长7.2厘米，宽4厘米，厚0.3厘米，重约80克，含金量为40%，是中原地区少见的金铜合金铸造饰品。",
+      "source": {
+        "class": "independent",
+        "credit": "Beijing Daily · 2024",
+        "title": "邯郸市博物馆诸多文物精品展出，解码古赵文化，探寻甘丹风华",
+        "url": "https://xinwen.bjd.com.cn/content/s66386f76e4b0ff2202face4b.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "zhao-royal-tombs-61307a97",
+      "kind": "observation",
+      "note": "Platform 4 at Wenyao carries two mounds side by side north and south, one large and one small, 39 by 37 m and 43 by 30 m at the base and about 6 m high.",
+      "old": -1,
+      "part": "platform 4",
+      "place": "Zhao Royal Tombs",
+      "quote": "4号陵，或称温窑陵台，在温窑村西，北近石山，南临河谷，封土堆两个，均在陵台中部，一大一小，南北并列。南封土堆底径为39×37米，北封土堆底径为43×30米，高约6米。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "赵王陵",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%8E%8B%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "zhao-royal-tombs-68c7a005",
+      "kind": "observation",
+      "note": "Platform 5 at Zhangyao is the largest, 340 m by 216 m and given here as 28 m above the ground, with a mound 49 by 47 m and about 3 m high in its middle.",
+      "old": -1,
+      "part": "platform 5",
+      "place": "Zhao Royal Tombs",
+      "quote": "5号陵，或称张窑陵台，在村北温窑和张窑村的水岭上，是五座陵台中最大的一处，封土堆在陵台中部，陵台南北长340米，东西宽216米，陵台高出地表28米，长款为49x47米，高约3米。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "赵王陵",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%8E%8B%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "zhao-royal-tombs-78abac22",
+      "kind": "observation",
+      "note": "Five rectangular platforms carry one or two mounds each; the largest, platform 5, is about 340 m north-south, 216 m east-west and 20 m high, and the largest mound, on platform 2, is 40 m a side and about 8 m high.",
+      "old": -1,
+      "part": "platforms and mounds",
+      "place": "Zhao Royal Tombs",
+      "quote": "这个墓群由五个长方形的陵台组成，每个陵台上有一到两座封土，其中，最大的五号陵台南北长约340米，东西宽约216米，高20米；最大的封土位于二号陵台之上，长宽40米，高约8米。",
+      "source": {
+        "class": "curated",
+        "credit": "Xinhua · 2024",
+        "title": "武王墩和它身后波澜壮阔的战国时代",
+        "url": "https://www.news.cn/20240419/2c718ac9e8934ed2900a6e25339adffa/c.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "zhao-royal-tombs-8f053202",
+      "kind": "observation",
+      "note": "Seven tall mounds stand on five levelled platforms in a line from southwest to northeast, spread over 7 km north-south and 4 km east-west in an area of 28 square kilometres.",
+      "old": -1,
+      "part": "general",
+      "place": "Zhao Royal Tombs",
+      "quote": "在邯郸县与永年县交界处，从西南到东北依次排列着的五个平整的陵台上耸立着七座高大的封土墓，它们南北相距7公里，东西相距4公里，占地28平方公里",
+      "source": {
+        "class": "curated",
+        "credit": "Handan Local Chronicles Office · 2020",
+        "title": "邯郸故城说“三赵”——赵王陵",
+        "url": "https://m.thepaper.cn/newsDetail_forward_6314097"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "zhao-royal-tombs-a4877c77",
+      "kind": "observation",
+      "note": "The platforms sit on natural hills ringed with retaining dams and filled with stone cut from the grave chambers, forming rectangular platforms in three terraces covering 20,000 square metres.",
+      "old": -1,
+      "part": "platforms",
+      "place": "Zhao Royal Tombs",
+      "quote": "赵王陵陵台保存完整，它以自然山丘为地基，周围修筑拦土坝，内填墓室凿出的石块，筑成南北长、东西宽的长方形陵台，形成两万平方米的三层梯台。",
+      "source": {
+        "class": "curated",
+        "credit": "Handan Local Chronicles Office · 2020",
+        "title": "邯郸故城说“三赵”——赵王陵",
+        "url": "https://m.thepaper.cn/newsDetail_forward_6314097"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhao-royal-tombs-a5de43a4",
+      "kind": "interpretation",
+      "note": "Museum specialists hold instead that the two graves on platform 2 are both royal graves, with their owners still unidentified.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Zhao Royal Tombs",
+      "quote": "专家通过深入研究，认为赵王陵2号陵的两座墓应该是两座王墓，但墓主身份还有待确定。",
+      "source": {
+        "class": "independent",
+        "credit": "Beijing Daily · 2024",
+        "title": "邯郸市博物馆诸多文物精品展出，解码古赵文化，探寻甘丹风华",
+        "url": "https://xinwen.bjd.com.cn/content/s66386f76e4b0ff2202face4b.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhao-royal-tombs-cd0274a8",
+      "kind": "observation",
+      "note": "Probing of the north mound on platform 2 after the 1997 looting showed two ramps leading to a stone chamber cut into the bedrock.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Zhao Royal Tombs",
+      "quote": "在1997年二号陵台发生被盗事件后，我们对陵台上的北封土进行了勘探、试掘，目前确定其具有两条墓道，为凿入岩体的石室墓。",
+      "source": {
+        "class": "curated",
+        "credit": "Xinhua · 2024",
+        "title": "武王墩和它身后波澜壮阔的战国时代",
+        "url": "https://www.news.cn/20240419/2c718ac9e8934ed2900a6e25339adffa/c.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhao-royal-tombs-e57f555c",
+      "kind": "observation",
+      "note": "The approaches on the east of each platform slope down for 130 to 290 m and are 60 to 70 m wide; the main mound stands in the middle of the platform top.",
+      "old": -1,
+      "part": "approaches",
+      "place": "Zhao Royal Tombs",
+      "quote": "神道均位于陵台东部，呈斜坡状，长130-290米、宽60-70米，主墓居台顶中部。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "赵王陵",
+        "url": "https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%8E%8B%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhao-royal-tombs-ec65e6ba",
+      "kind": "interpretation",
+      "note": "Liang Yun reads the paired mounds on platforms 2 and 4 as ruler-and-consort burials, giving five rulers from Marquis Su to King Daoxiang; many other scholars count seven rulers from Marquis Jing.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Zhao Royal Tombs",
+      "quote": "如此，5座陵园对应了5代国君，即肃侯、武灵王、惠文王、孝成王、悼襄王。至于敬侯和成侯之墓，可能尚未发现，也可能返葬故都中牟。",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    }
+  ],
+  "images": [],
+  "site": "Zhao Royal Tombs"
+}

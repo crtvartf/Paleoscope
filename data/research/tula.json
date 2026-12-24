@@ -1,0 +1,326 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "tula-1eb68ddc",
+      "kind": "observation",
+      "note": "Burned stucco and adobe samples come from Edificio 3, the Palacio Quemado, at Tula Grande.",
+      "old": -1,
+      "part": "Palacio Quemado",
+      "place": "Tula",
+      "quote": "the so-called “Palacio Quemado” at Tula Grande, and are presumed to date its destruction by fire",
+      "source": {
+        "class": "curated",
+        "credit": "Dan M. Healan, Robert H. Cobean, Robert T. Bowsher · 2021",
+        "title": "Revised chronology and settlement history of Tula and the Tula region",
+        "url": "https://doi.org/10.1017/S095653612000022X"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "tula-295b50d1",
+      "kind": "observation",
+      "note": "Pyramid B rises in five tiers.",
+      "old": -1,
+      "part": "Pyramid B",
+      "place": "Tula",
+      "quote": "It is a five-tiered structure similar to the Temple of the Warriors at Chichen Itza.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tula (Mesoamerican site)",
+        "url": "https://en.wikipedia.org/wiki/Tula_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tula-31df399e",
+      "kind": "observation",
+      "note": "The coatepantli wall carries reliefs of serpents entwined with partially skeletonized figures, often identified as the Venus deity.",
+      "old": -1,
+      "part": "coatepantli",
+      "place": "Tula",
+      "quote": "Since Acosta's work in the 1940s, relief carvings of serpents entwined with partially skeletonized personages on the coatepantli at Tula have frequently been identified as images of the Nahua Venus deity, Tlahuizcalpantecuhtli.",
+      "source": {
+        "class": "curated",
+        "credit": "Keith Jordan · 2013",
+        "title": "Serpents, skeletons, and ancestors?: the Tula coatepantli revisited",
+        "url": "https://doi.org/10.1017/S0956536113000205"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype"
+      ],
+      "id": "tula-34efd400",
+      "kind": "observation",
+      "note": "Each basalt figure is four meters high and carries a spear thrower, a butterfly-shaped chest plate and a disk-shaped back plate.",
+      "old": -1,
+      "part": "Pyramid B",
+      "place": "Tula",
+      "quote": "Each warrior figure is of basalt, four meters high, with an atlatl or spear thrower, incense, a butterfly shaped chest plate and a back plate in the shape of a solar disk.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tula (Mesoamerican site)",
+        "url": "https://en.wikipedia.org/wiki/Tula_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "tula-3748713b",
+      "kind": "phase",
+      "note": "Five archaeomagnetic dates on burned material from the Palacio Quemado fall around AD 1175.",
+      "old": 825,
+      "part": "Palacio Quemado",
+      "place": "Tula",
+      "quote": "while all five of Martínez's dates were estimated to be around a.d. 1175",
+      "source": {
+        "class": "curated",
+        "credit": "Dan M. Healan, Robert H. Cobean, Robert T. Bowsher · 2021",
+        "title": "Revised chronology and settlement history of Tula and the Tula region",
+        "url": "https://doi.org/10.1017/S095653612000022X"
+      },
+      "young": 825
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "relief"
+      ],
+      "id": "tula-7d98d49d",
+      "kind": "observation",
+      "note": "Columned halls on three sides of the plaza hold over 1000 meters of benches carved with processions in relief.",
+      "old": -1,
+      "part": "main plaza",
+      "place": "Tula",
+      "quote": "On three sides, there are long meeting halls with ceilings supported by columns all facing the plaza with over 1000 meters of benches, which have stone reliefs depicting warriors and others in procession.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tula (Mesoamerican site)",
+        "url": "https://en.wikipedia.org/wiki/Tula_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "relief"
+      ],
+      "id": "tula-8931f061",
+      "kind": "observation",
+      "note": "The summit of Pyramid B held human- and animal-shaped columns and four pillars carved with reliefs of 16 individuals.",
+      "old": -1,
+      "part": "Pyramid B",
+      "place": "Tula",
+      "quote": "On its summit was a temple supported by anthropomorphic and zoomorphic columns and four pillars containing the reliefs of 16 individuals and other images.",
+      "source": {
+        "class": "curated",
+        "credit": "Elizabeth Jiménez García · 2021",
+        "title": "Warriors, kings, and teohuaque at Tula: a reconsideration of the so-called \"warrior pillars\" atop Pyramid B",
+        "url": "https://doi.org/10.1017/S095653612000019X"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tula-a53b6407",
+      "kind": "observation",
+      "note": "The city grid is oriented 17 degrees east of true north; the earlier village was aligned to true north.",
+      "old": -1,
+      "part": "layout",
+      "place": "Tula",
+      "quote": "The city is aligned at 17 degrees east of true north, similar to structures at Teotihuacan although the first village was aligned with true north between 700-900CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tula (Mesoamerican site)",
+        "url": "https://en.wikipedia.org/wiki/Tula_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "column",
+        "statue",
+        "stonetype"
+      ],
+      "id": "tula-cfc7ff48",
+      "kind": "observation",
+      "note": "Pyramid B is topped by four basalt columns, each 4 metres high, carved as human figures.",
+      "old": -1,
+      "part": "Pyramid B",
+      "place": "Tula",
+      "quote": "The main attraction is the Pyramid of Quetzalcoatl, which is topped by four 4-metre-high (13 ft) basalt columns carved in the shape of Toltec warriors.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tula (Mesoamerican site)",
+        "url": "https://en.wikipedia.org/wiki/Tula_(Mesoamerican_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "layers"
+      ],
+      "id": "tula-d5ee7774",
+      "kind": "observation",
+      "note": "At Tula Chico, a floor on top of the Northeast Pyramid with pottery on it was sealed by collapsed and burned debris.",
+      "old": -1,
+      "part": "Tula Chico",
+      "place": "Tula",
+      "quote": "a temple atop the Northeast Pyramid, excavation encountered Late Tollan phase ceramics, along with Late Corral ceramics on the temple floor that was sealed by collapsed and burned debris",
+      "source": {
+        "class": "curated",
+        "credit": "Dan M. Healan, Robert H. Cobean, Robert T. Bowsher · 2021",
+        "title": "Revised chronology and settlement history of Tula and the Tula region",
+        "url": "https://doi.org/10.1017/S095653612000022X"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tula-d727b64b",
+      "kind": "interpretation",
+      "note": "Jordan reads the skeletonized figures on the coatepantli as deceased kings and honored warriors rather than enemies.",
+      "old": -1,
+      "part": "coatepantli",
+      "place": "Tula",
+      "quote": "On the basis of the evidence, the author hypothesizes that the skeletonized figures at Tula symbolize deceased kings and honored warriors rather than conquered foes.",
+      "source": {
+        "class": "curated",
+        "credit": "Keith Jordan · 2013",
+        "title": "Serpents, skeletons, and ancestors?: the Tula coatepantli revisited",
+        "url": "https://doi.org/10.1017/S0956536113000205"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tula-d9501f50",
+      "kind": "interpretation",
+      "note": "Jiménez García reads the 16 figures on the Pyramid B pillars as warrior-kings in ritual dress.",
+      "old": -1,
+      "part": "Pyramid B",
+      "place": "Tula",
+      "quote": "I propose that all 16 individuals were warrior-kings in sacred dress bearing a suite of weapons associated with the Tollan-Xicocotitlan elite.",
+      "source": {
+        "class": "curated",
+        "credit": "Elizabeth Jiménez García · 2021",
+        "title": "Warriors, kings, and teohuaque at Tula: a reconsideration of the so-called \"warrior pillars\" atop Pyramid B",
+        "url": "https://doi.org/10.1017/S095653612000019X"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tula-e799474c",
+      "kind": "interpretation",
+      "note": "Healan and colleagues suggest the warrior columns of Pyramid B were already buried in a trench behind the pyramid before Aztec times.",
+      "old": -1,
+      "part": "Pyramid B",
+      "place": "Tula",
+      "quote": "perhaps because they had already been buried in the trench in the rear of Pyramid B prior to the arrival of the Aztecs",
+      "source": {
+        "class": "curated",
+        "credit": "Dan M. Healan, Robert H. Cobean, Robert T. Bowsher · 2021",
+        "title": "Revised chronology and settlement history of Tula and the Tula region",
+        "url": "https://doi.org/10.1017/S095653612000022X"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "tula-f4872c3b",
+      "kind": "phase",
+      "note": "The Tollan phase was first dated to AD 900 to 1200/1250.",
+      "old": 1100,
+      "part": "chronology",
+      "place": "Tula",
+      "quote": "the Tollan phase dated to a.d. 900–1200/1250, although Cobean suggested that data from future excavations might make it possible to subdivide the more than 300-year-long phase",
+      "source": {
+        "class": "curated",
+        "credit": "Dan M. Healan, Robert H. Cobean, Robert T. Bowsher · 2021",
+        "title": "Revised chronology and settlement history of Tula and the Tula region",
+        "url": "https://doi.org/10.1017/S095653612000022X"
+      },
+      "young": 750
+    }
+  ],
+  "images": [
+    {
+      "author": "Shawnnielsen",
+      "credit": "Shawnnielsen · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tula · Side view of the ruins of Tula de Allende",
+      "license": "CC BY-SA 3.0",
+      "place": "Tula",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Side_view_of_Tula_ruins.jpg/500px-Side_view_of_Tula_ruins.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Side_view_of_Tula_ruins.jpg"
+    },
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tula · View of Building C (Burnt Palace) from Pyramid C at the Tula archeological site in Hidalgo, Mexico",
+      "license": "CC BY-SA 3.0",
+      "place": "Tula",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/TulaSite109.JPG/500px-TulaSite109.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:TulaSite109.JPG"
+    },
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tula · Pyramids B and C at the Tula archeological site in Hidalgo, Mexico",
+      "license": "CC BY-SA 3.0",
+      "place": "Tula",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/TulaSite117.JPG/500px-TulaSite117.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:TulaSite117.JPG"
+    },
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tula · Image of a Toltec ruler in relief on a stone from the Tula archeological site in Hidalgo, Mexico",
+      "license": "CC BY-SA 3.0",
+      "place": "Tula",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/TulaSite133.JPG/500px-TulaSite133.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:TulaSite133.JPG"
+    }
+  ],
+  "site": "Tula"
+}

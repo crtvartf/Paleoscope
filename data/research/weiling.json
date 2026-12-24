@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "weiling-0e69c963",
+      "kind": "observation",
+      "note": "The centre of the flat top has collapsed into a bowl-shaped pit about 20 m across and 2 to 2.5 m deep.",
+      "old": -1,
+      "part": "mound",
+      "place": "Emperor Yuan mound",
+      "quote": "the center of the top has collapsed into a bowl-shaped pit, with an upper opening diameter of about 20 meters and a collapse depth of approximately 2–2.5 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Weiling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Weiling%20Mausoleum/648995"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "weiling-0f20f72b",
+      "kind": "observation",
+      "note": "The smaller mound is a truncated pyramid about 80 m at the base, 33 m at the top and 17.5 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Empress Wang mound",
+      "quote": "王皇后陵位于陵园中心，封土呈“覆斗形”，底边长约80米，顶边长约33米，现存高度17.5米。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "weiling-1fe1878d",
+      "kind": "phase",
+      "note": "Wang Zhengjun died in AD 13 and was buried at Weiling, with a trench dug between her tomb and the emperor's.",
+      "old": 1987,
+      "part": "construction sequence and reuse",
+      "place": "Empress Wang mound",
+      "quote": "She died in the spring of 13, and Wang Mang buried her, as was customary, in the same tomb as Emperor Yuan, but dug a trench between her and Emperor Yuan.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Wang Zhengjun",
+        "url": "https://en.wikipedia.org/wiki/Wang_Zhengjun"
+      },
+      "young": 1987
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "weiling-26bd2c80",
+      "kind": "phase",
+      "note": "In AD 5 the tombs of Consort Fu and Consort Ding were opened and flattened.",
+      "old": 1995,
+      "part": "construction sequence and reuse",
+      "place": "Weiling",
+      "quote": "Their tombs were then completely flattened and surrounded with thorns.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Consort Fu (Yuan)",
+        "url": "https://en.wikipedia.org/wiki/Consort_Fu_(Yuan)"
+      },
+      "young": 1995
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "weiling-5f00ed40",
+      "kind": "observation",
+      "note": "A rise 350 m northeast of the main mound, 170 by 150 m and 2 m high, is all that remains of a third mound.",
+      "old": -1,
+      "part": "levelled mound",
+      "place": "Weiling",
+      "quote": "The Mausoleum of Empress Fu (that is, the Tomb of Consort Fu) is located 350 meters northeast of the imperial mausoleum tumulus. It measures 170 meters from east to west and 150 meters from north to south, with a remaining height of 2 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Weiling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Weiling%20Mausoleum/648995"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "weiling-6124c0f9",
+      "kind": "observation",
+      "note": "A brick drainage pipe at the southeast corner of the main enclosure runs north-south for 53.16 m and is 0.7 to 0.8 m wide.",
+      "old": -1,
+      "part": "water management",
+      "place": "Emperor Yuan mound",
+      "quote": "at the southeastern corner of the Emperor's Mausoleum complex, there is a brick-built drainage pipe. This drainage pipe runs north-south, measuring 53.16 meters in length and about 0.7–0.8 meters in width.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Weiling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Weiling%20Mausoleum/648995"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "weiling-633b66af",
+      "kind": "observation",
+      "note": "Another account puts the smaller truncated mound 380 m northwest of the main one and about 13.5 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Empress Wang mound",
+      "quote": "The Mausoleum of Empress Wang is located 380 meters northwest of the imperial mausoleum tumulus; it is shaped like a truncated pyramid, is relatively small in scale, and its mound is about 13.5 meters high.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Weiling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Weiling%20Mausoleum/648995"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "weiling-7a65f914",
+      "kind": "phase",
+      "note": "Emperor Yuan died in 33 BC and was buried at Weiling.",
+      "old": 2033,
+      "part": "construction sequence and reuse",
+      "place": "Emperor Yuan mound",
+      "quote": "In the 1st year of the Jingning era of Emperor Yuan of Han (33 BCE), Emperor Yuan of Han, Liu Shi , passed away in the Weiyang Palace in Chang'an and was buried in the Weiling Mausoleum .",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Imperial Mausoleums of the Western Han Dynasty",
+        "url": "https://baike.baidu.com/en/item/Imperial%20Mausoleums%20of%20the%20Western%20Han%20Dynasty/884654"
+      },
+      "young": 2033
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "weiling-a6ae0133",
+      "kind": "observation",
+      "note": "The main mound is a truncated pyramid with a 168 m base, a 40 m top and a height of about 29 m, over a tomb with four ramps.",
+      "old": -1,
+      "part": "mound",
+      "place": "Emperor Yuan mound",
+      "quote": "帝陵封土居中，呈“覆斗形”，底边长168米，顶边长40米，高约29米。墓葬形制为四出墓道的“亞”字形",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "weiling-c1057309",
+      "kind": "observation",
+      "note": "Rows of 31 tombs with single south-facing ramps lie in the northeast of the outer enclosure.",
+      "old": -1,
+      "part": "satellite tombs",
+      "place": "Weiling",
+      "quote": "渭陵陵园东北部有成排分布的31座陪葬墓，形制均为“甲”字形，坐北面南。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "weiling-d1581d1d",
+      "kind": "observation",
+      "note": "Eight long pits inside the main enclosure are 5 to 71 m long, mostly 5 m wide, and held plank ash, burnt earth, charcoal and lacquer.",
+      "old": -1,
+      "part": "pits",
+      "place": "Emperor Yuan mound",
+      "quote": "外藏坑为竖穴坑道形式，坑长5～71米不等，大多宽5米左右，距地表深约15米，坑体深度3～7米，坑内包含物为板灰、红烧土、木炭、漆皮等。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "weiling-dcb65d8d",
+      "kind": "observation",
+      "note": "The main mound stands in a square enclosure 415 m a side with walls about 5 m wide still 3.2 to 4.9 m high, and a triple gate tower in the middle of each wall.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Emperor Yuan mound",
+      "quote": "汉元帝陵园位于渭陵陵园西南部，呈正方形，边长415米，园墙宽约5米，残存高度3.2～4.9米。陵园四墙正中各辟1门，建有“三出”门阙。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "weiling-fb590fa9",
+      "kind": "observation",
+      "note": "An outer rammed-earth wall 1,777 by 1,619 m, 3.8 m wide and up to 1.5 m high, encloses the whole complex.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Weiling",
+      "quote": "渭陵陵园以夯墙界围，东西长1777米，南北宽1619米，园墙宽3.8米，残存高度1.5米。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "weiling-fc796dd3",
+      "kind": "interpretation",
+      "note": "The workshop summary reads the Weiling enclosure as a shift from rectangular to square precincts, with longer south ramps and far fewer pits than earlier mausoleums.",
+      "old": -1,
+      "part": "layout",
+      "place": "Weiling",
+      "quote": "渭陵值得注意的是一、陵园似有从东西向长方形向正方形转变的迹象；二、其南墓道有延长的趋势；三、外藏坑数量急剧减少；四、似乎出现了“园省”。",
+      "source": {
+        "class": "independent",
+        "credit": "The Paper (澎湃新闻), Sichuan University Han-Tang workshop summary · 2021",
+        "title": "研习会︱汉唐陵墓有哪些考古新发现？",
+        "url": "https://m.thepaper.cn/newsDetail_forward_12218104"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Weiling · Weiling - Grab des Kaisers",
+      "license": "CC0",
+      "place": "Weiling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Weiling-1.jpg/500px-Weiling-1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Weiling-1.jpg"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Weiling · Weiling - Grab des Kaisers und der Kaiserin, nahe Xi'an, China",
+      "license": "CC0",
+      "place": "Weiling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Weiling.jpg/500px-Weiling.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Weiling.jpg"
+    },
+    {
+      "author": "申威隆",
+      "credit": "申威隆 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Weiling · 位于陕西省咸阳市北的五陵原上",
+      "license": "CC BY-SA 3.0",
+      "place": "Weiling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/%E6%B1%89%E5%85%83%E5%B8%9D%E5%88%98%E5%A5%AD%E6%B8%AD%E9%99%B5.JPG/500px-%E6%B1%89%E5%85%83%E5%B8%9D%E5%88%98%E5%A5%AD%E6%B8%AD%E9%99%B5.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E5%85%83%E5%B8%9D%E5%88%98%E5%A5%AD%E6%B8%AD%E9%99%B5.JPG"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Weiling · Weiling - Grab der Kaiserin",
+      "license": "CC0",
+      "place": "Weiling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Weiling-2.jpg/500px-Weiling-2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Weiling-2.jpg"
+    }
+  ],
+  "site": "Weiling"
+}

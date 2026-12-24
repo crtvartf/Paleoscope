@@ -1,0 +1,309 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "babylon-083dd053",
+      "kind": "observation",
+      "note": "A Babylonian tablet gives the tower a square base of 91 m on each side, a mudbrick structure confirmed by excavation.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Etemenanki",
+      "quote": "it gives the height of the tower as seven stocks (91 meters) with a square base of 91 meters on each side. This mudbrick structure was confirmed by excavations conducted by Robert Koldewey after 1913.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Etemenanki",
+        "url": "https://en.wikipedia.org/wiki/Etemenanki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layered"
+      ],
+      "id": "babylon-3831c046",
+      "kind": "observation",
+      "note": "The gate phases differ in brick: unglazed moulded, then flat glazed, then glazed moulded bricks.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ishtar Gate",
+      "quote": "The second main phase consisted of flat glazed bricks, and the third phase glazed molded bricks",
+      "source": {
+        "class": "curated",
+        "credit": "Di Chiara, Tauxe, Gries et al. · 2024",
+        "title": "An archaeomagnetic study of the Ishtar Gate, Babylon",
+        "url": "https://doi.org/10.1371/journal.pone.0293014"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "babylon-3dd808cd",
+      "kind": "phase",
+      "note": "Archaeointensity of bricks from all three gate phases best fits 569 BC.",
+      "old": 2569,
+      "part": "construction sequence and reuse",
+      "place": "Ishtar Gate",
+      "quote": "The best fit of our data (averaging 136±2.1 ZAm2) with those of the reference curve (the Levantine Archaeomagnetic Curve) is 569 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Di Chiara, Tauxe, Gries et al. · 2024",
+        "title": "An archaeomagnetic study of the Ishtar Gate, Babylon",
+        "url": "https://doi.org/10.1371/journal.pone.0293014"
+      },
+      "young": 2569
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "babylon-43441187",
+      "kind": "observation",
+      "note": "About 85 percent of the property is unexcavated.",
+      "old": -1,
+      "part": "present state",
+      "place": "Babylon",
+      "quote": "the inner and outer city limits remain discernible today and approximately 85 percent of the property is unexcavated.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Babylon",
+        "url": "https://whc.unesco.org/en/list/278/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "babylon-489a5d5f",
+      "kind": "interpretation",
+      "note": "Fenollós and colleagues argue the 91 m height is structurally impossible and propose about 54 m.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Etemenanki",
+      "quote": "Fenollós et al. propose that, assuming the structure did indeed use a six-level terrace design as depicted in the Tower of Babel stele, the ziggurat was probably closer to 54 meters tall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Etemenanki",
+        "url": "https://en.wikipedia.org/wiki/Etemenanki"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "babylon-5fa05f9c",
+      "kind": "observation",
+      "note": "Mounds within the walls include Kasr, Merkes (13 m above the plain), Homera, Ishin-Aswad, Sahn, Amran and Babil.",
+      "old": -1,
+      "part": "layout",
+      "place": "Babylon",
+      "quote": "containing a number of mounds, the most prominent of which are Kasr, Merkes (13 meters; 43 ft above the plain), Homera, Ishin-Aswad, Sahn, Amran, and Babil.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Babylon",
+        "url": "https://en.wikipedia.org/wiki/Babylon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "babylon-86a627b4",
+      "kind": "observation",
+      "note": "The gate stood 15 m high with foundations a further 14 m underground.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Ishtar Gate",
+      "quote": "The gate was 15 metres high, and the original foundations extended another 14 metres underground.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ishtar Gate",
+        "url": "https://en.wikipedia.org/wiki/Ishtar_Gate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "babylon-904bd784",
+      "kind": "observation",
+      "note": "Each lion of the Processional Way is made of 46 moulded bricks in 11 rows.",
+      "old": -1,
+      "part": "relief",
+      "place": "Babylon",
+      "quote": "Each lion was made of forty-six molded bricks in eleven rows.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ishtar Gate",
+        "url": "https://en.wikipedia.org/wiki/Ishtar_Gate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "babylon-9ea9ce62",
+      "kind": "observation",
+      "note": "The gate is of glazed brick with alternating rows of low-relief dragons, bulls and lions.",
+      "old": -1,
+      "part": "relief",
+      "place": "Ishtar Gate",
+      "quote": "The gate was constructed using glazed brick with alternating rows of bas-relief mušḫuššu (dragons), aurochs (bulls), and lions",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ishtar Gate",
+        "url": "https://en.wikipedia.org/wiki/Ishtar_Gate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "babylon-9edf4a77",
+      "kind": "observation",
+      "note": "Survey shows buried walls 90-150 cm deep near the northern gate.",
+      "old": -1,
+      "part": "buried walls",
+      "place": "Babylon",
+      "quote": "The orientation of these features and reflections emphasizes the existence of one series of buried walls at a depth of 90–150 cm.",
+      "source": {
+        "class": "curated",
+        "credit": "Al-Hameedawi, Thabit, Al-Menshed et al. · 2021",
+        "title": "Integrating electrical resistivity tomography and ground-penetrating radar methods to map archaeological walls near northern Ishtar gate, ancient Babylon city, Iraq",
+        "url": "https://doi.org/10.1002/arp.1852"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "babylon-c07fbe3d",
+      "kind": "observation",
+      "note": "The glazed brick of the gate was shipped off the site after excavation and has not returned.",
+      "old": -1,
+      "part": "present state",
+      "place": "Ishtar Gate",
+      "quote": "the gate was excavated as part of the excavation of Babylon, and immediately shipped off to Berlin where it remains to this day.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ishtar Gate",
+        "url": "https://en.wikipedia.org/wiki/Ishtar_Gate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "babylon-c75826d9",
+      "kind": "observation",
+      "note": "The Processional Way is paved with large stone set in bitumen and is up to 20 m wide.",
+      "old": -1,
+      "part": "street",
+      "place": "Babylon",
+      "quote": "The Processional Way was paved with large stone pieces set in a bed of bitumen and was up to 66 feet (20 meters) wide at some points.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ishtar Gate",
+        "url": "https://en.wikipedia.org/wiki/Ishtar_Gate"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "babylon-cd1d8b9e",
+      "kind": "observation",
+      "note": "The water table has risen, making the lower levels hard to excavate.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Babylon",
+      "quote": "The local water table has risen, making excavation of lower levels difficult.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Babylon",
+        "url": "https://en.wikipedia.org/wiki/Babylon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "babylon-e0429b53",
+      "kind": "observation",
+      "note": "The site covers about 1,000 hectares.",
+      "old": -1,
+      "part": "general",
+      "place": "Babylon",
+      "quote": "The site covers an area of about 1,000 hectares",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Babylon",
+        "url": "https://en.wikipedia.org/wiki/Babylon"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Safa.daneshvar",
+      "credit": "Safa.daneshvar · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Babylon · Babylon, the old city, Hillah, Iraq - February 2022 - Photo by: Safa Daneshvar شهر قدیم بابل - حله - عراق - بهمن ۱۴۰۰ - عکس از صفا دانشور",
+      "license": "CC BY-SA 4.0",
+      "place": "Babylon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/001125-Babylon-IMG_8063-2.jpg/500px-001125-Babylon-IMG_8063-2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:001125-Babylon-IMG_8063-2.jpg"
+    },
+    {
+      "author": "Osama Sarm",
+      "credit": "Osama Sarm · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Babylon · Ancient Remains in Babylon.",
+      "license": "CC BY-SA 4.0",
+      "place": "Babylon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Ancient_Remains_in_Babylon.jpg/500px-Ancient_Remains_in_Babylon.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ancient_Remains_in_Babylon.jpg"
+    },
+    {
+      "author": "American Colony (Jerusalem). Photo Dept., photographer.",
+      "credit": "American Colony (Jerusalem). Photo Dept., photographer. · Public domain",
+      "kind": "Images",
+      "label": "Babylon · Babylon, Iraq, 1932 CALL NUMBER: LC-M33- 14474[P&P] REPRODUCTION NUMBER: LC-DIG-matpc-13231 (digital file from original photo) PART OF: G. Eric and Edith Matson Photograph Collection REPOSITORY:…",
+      "license": "Public domain",
+      "place": "Babylon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Babylon%2C_1932.jpg/500px-Babylon%2C_1932.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Babylon,_1932.jpg"
+    },
+    {
+      "author": "Charles Le Brun",
+      "credit": "Charles Le Brun · Public domain",
+      "kind": "Images",
+      "label": "Babylon · Charles Le Brun - Entry of Alexander into Babylon",
+      "license": "Public domain",
+      "place": "Babylon",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Charles_Le_Brun_-_Entry_of_Alexander_into_Babylon.JPG/500px-Charles_Le_Brun_-_Entry_of_Alexander_into_Babylon.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_Le_Brun_-_Entry_of_Alexander_into_Babylon.JPG"
+    }
+  ],
+  "site": "Babylon"
+}

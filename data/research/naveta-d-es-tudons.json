@@ -1,0 +1,302 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "stonetype"
+      ],
+      "id": "naveta-d-es-tudons-2537a20a",
+      "kind": "observation",
+      "note": "Walls are horizontal corbelled courses of large hammer-dressed limestone blocks fitted without mortar, on a foundation course of larger blocks set on edge.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Naveta d'Es Tudons",
+      "quote": "The front, side walls and apse of the edifice consist of successive horizontal corbelled courses of huge rectangular or square limestone blocks dressed with a hammer and fitted together without mortar, with an all-round foundation course of blocks of even greater size laid on edge.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naveta d'Es Tudons",
+        "url": "https://en.wikipedia.org/wiki/Naveta_d'Es_Tudons"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naveta-d-es-tudons-4d63dff8",
+      "kind": "observation",
+      "note": "The entrance doorway is 0.57 m by 0.75 m and rebated for a closing slab.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Naveta d'Es Tudons",
+      "quote": "The narrow, low entrance doorway (0.57 m x 0.75 m) is rebated to receive a closing slab.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naveta d'Es Tudons",
+        "url": "https://en.wikipedia.org/wiki/Naveta_d'Es_Tudons"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "naveta-d-es-tudons-5755f5b7",
+      "kind": "observation",
+      "note": "About 100 individuals of varying age and sex were found inside with grave goods and small vessels.",
+      "old": -1,
+      "part": "burial deposit",
+      "place": "Naveta d'Es Tudons",
+      "quote": "It was utilised for collective burials, and during its excavation around 100 individuals of varying age and sex were found within, accompanied by grave goods and small receptacles used to deposit offerings during funerary rites.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Naveta des Tudons",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10664"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cyclopean"
+      ],
+      "id": "naveta-d-es-tudons-63e0d02a",
+      "kind": "observation",
+      "note": "The naveta is built with large stones stacked without mortar.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Naveta d'Es Tudons",
+      "quote": "It was built using cyclopean techniques typical of the period, which involved stacking large-sized stones without the use of mortar.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Naveta des Tudons",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10664"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naveta-d-es-tudons-6889963a",
+      "kind": "observation",
+      "note": "The building is 14.5 m long, 6.5 m wide and 4.55 m high, originally about 6 m high.",
+      "old": -1,
+      "part": "general",
+      "place": "Naveta d'Es Tudons",
+      "quote": "Externally, the edifice is 14.5 m long by 6.5 m wide and 4.55 m high but it would originally have been 6 m high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naveta d'Es Tudons",
+        "url": "https://en.wikipedia.org/wiki/Naveta_d'Es_Tudons"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naveta-d-es-tudons-77b4cd5d",
+      "kind": "observation",
+      "note": "UNESCO describes navetas as buildings shaped like an inverted ship, some with rounded plans.",
+      "old": -1,
+      "part": "general",
+      "place": "Naveta d'Es Tudons",
+      "quote": "navetas (which display an inverted ship shape, and in some cases rounded ground plans)",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Talayotic Menorca",
+        "url": "https://whc.unesco.org/en/list/1528/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "naveta-d-es-tudons-84acfd3a",
+      "kind": "phase",
+      "note": "Radiocarbon dates on bones from Menorca's funerary navetas give use between about 1130 and 820 BC; the buildings are probably older.",
+      "old": 3130,
+      "part": "general",
+      "place": "Naveta d'Es Tudons",
+      "quote": "Radiocarbon dating of the bones found in the different funerary navetas in Menorca indicate a usage period between about 1130–820 BC, but the navetas like the Naveta d'Es Tudons are probably older.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naveta d'Es Tudons",
+        "url": "https://en.wikipedia.org/wiki/Naveta_d'Es_Tudons"
+      },
+      "young": 2820
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naveta-d-es-tudons-88fa6c7d",
+      "kind": "interpretation",
+      "note": "Wikipedia reads the lower chamber as a store for defleshed bones and the upper one as probably used to dry corpses.",
+      "old": -1,
+      "part": "general",
+      "place": "Naveta d'Es Tudons",
+      "quote": "The lower chamber was for stashing the disarticulated bones of the dead after the flesh had been removed while the upper chamber was probably used for the drying of recently placed corpses.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naveta d'Es Tudons",
+        "url": "https://en.wikipedia.org/wiki/Naveta_d'Es_Tudons"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naveta-d-es-tudons-bb07eb4a",
+      "kind": "observation",
+      "note": "The upper chamber is 7.10 m long and 1.90 m wide with a 0.85 m high ceiling of slabs pierced with holes.",
+      "old": -1,
+      "part": "upper chamber",
+      "place": "Naveta d'Es Tudons",
+      "quote": "It is slightly shorter (7.10 m) and narrower (1.90 m) than the lower chamber, with a similar although much lower (0.85 m) ceiling of horizontal slabs. These have holes in them, presumably for ventilation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naveta d'Es Tudons",
+        "url": "https://en.wikipedia.org/wiki/Naveta_d'Es_Tudons"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naveta-d-es-tudons-c99f5093",
+      "kind": "observation",
+      "note": "The present appearance results from the 1960s restoration of the upper roof and the apse; the apse had been pillaged.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Naveta d'Es Tudons",
+      "quote": "The monument’s current appearance is a result of the architectural restoration carried out in the 1960's under the supervision of Professor Lluís Pericot and Maria Lluïsa Serra, which focused primarily on the roof of the monument’s upper level and the apse.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Naveta des Tudons",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10664"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naveta-d-es-tudons-d4386679",
+      "kind": "phase",
+      "note": "The naveta served as a collective ossuary between 1200 and 750 BC.",
+      "old": 3200,
+      "part": "general",
+      "place": "Naveta d'Es Tudons",
+      "quote": "The Naveta d'Es Tudons served as collective ossuary between 1200 and 750 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naveta d'Es Tudons",
+        "url": "https://en.wikipedia.org/wiki/Naveta_d'Es_Tudons"
+      },
+      "young": 2750
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "naveta-d-es-tudons-e064fe8e",
+      "kind": "observation",
+      "note": "The building held the remains of at least 100 skeletons, one with a trepanned skull.",
+      "old": -1,
+      "part": "burial deposit",
+      "place": "Naveta d'Es Tudons",
+      "quote": "It was found to contain the remains of at least 100 skeletons (one with trepanned skull).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naveta d'Es Tudons",
+        "url": "https://en.wikipedia.org/wiki/Naveta_d'Es_Tudons"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naveta-d-es-tudons-ee770286",
+      "kind": "observation",
+      "note": "A doorway leads to a rectangular antechamber that connects with the lower and upper chambers through a slightly inclined vertical shaft.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Naveta d'Es Tudons",
+      "quote": "Access to the interior is through a doorway that leads to a rectangular antechamber, which in turn connects with the lower and upper chambers through a slightly inclined vertical conduit.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Naveta des Tudons",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10664"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "naveta-d-es-tudons-fdf4c557",
+      "kind": "observation",
+      "note": "The lower chamber is 7.45 m by 2.45 m, roofed with giant horizontal slabs spanning about 1.5 m, about 2.25 m above the floor.",
+      "old": -1,
+      "part": "lower chamber",
+      "place": "Naveta d'Es Tudons",
+      "quote": "main or lower chamber (7.45 m x 2.45 m), the ceiling of which is made of giant horizontal slabs inserted into the side walls, with an average span of 1.5 m c. 2.25 m above the floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naveta d'Es Tudons",
+        "url": "https://en.wikipedia.org/wiki/Naveta_d'Es_Tudons"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Daniele Paccaloni",
+      "credit": "Daniele Paccaloni · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Naveta d'Es Tudons · Naveta des Tudons at dawn",
+      "license": "CC BY-SA 3.0",
+      "place": "Naveta d'Es Tudons",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Naveta_des_tudons.jpg/500px-Naveta_des_tudons.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Naveta_des_tudons.jpg"
+    },
+    {
+      "author": "Muabdib",
+      "credit": "Muabdib · Public domain",
+      "kind": "Images",
+      "label": "Naveta d'Es Tudons · Front view of the \"Naveta De's Tudons\" in these days (2008)",
+      "license": "Public domain",
+      "place": "Naveta d'Es Tudons",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Naveta_tudons_01.jpg/500px-Naveta_tudons_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Naveta_tudons_01.jpg"
+    },
+    {
+      "author": "Albireo386",
+      "credit": "Albireo386 · Public domain",
+      "kind": "Images",
+      "label": "Naveta d'Es Tudons · Naveta funeraria de Es Tudons (vista trasera), Menorca.",
+      "license": "Public domain",
+      "place": "Naveta d'Es Tudons",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Tudons02.jpg/500px-Tudons02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tudons02.jpg"
+    }
+  ],
+  "site": "Naveta d'Es Tudons"
+}

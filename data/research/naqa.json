@@ -1,0 +1,320 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "naqa-0494955b",
+      "kind": "observation",
+      "note": "The Lion Temple is built of sandstone blocks from the nearby mountain Gebel Naga, now eroded and weakened.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Lion Temple",
+      "quote": "Built of sandstone blocks from the nearby mountain, Gebel Naga, this structure has been eroded and weakened over the centuries.",
+      "source": {
+        "class": "independent",
+        "credit": "Current World Archaeology · 2023",
+        "title": "Naga: the buried royal city",
+        "url": "https://the-past.com/review/museum/naga-the-buried-royal-city/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "naqa-290c9d27",
+      "kind": "observation",
+      "note": "The Temple of Amun is 100 m long and has several statues of its builder.",
+      "old": -1,
+      "part": "Temple of Amun",
+      "place": "Naqa",
+      "quote": "The Amun temple of Naqa was founded by King Natakamani and is 100 metres in length and has several statues of the ruler.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naqa",
+        "url": "https://en.wikipedia.org/wiki/Naqa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "naqa-2afc0cbe",
+      "kind": "observation",
+      "note": "An avenue of 12 ram statues leads to the Temple of Amun; some had collapsed and have been set back in place.",
+      "old": -1,
+      "part": "Temple of Amun",
+      "place": "Naqa",
+      "quote": "The temple is approached through a processional avenue lined by 12 majestic, if slightly weatherworn, ram statues, some of which were found in various states of collapse but have now been subtly restored to their original positions.",
+      "source": {
+        "class": "independent",
+        "credit": "Current World Archaeology · 2023",
+        "title": "Naga: the buried royal city",
+        "url": "https://the-past.com/review/museum/naga-the-buried-royal-city/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "naqa-3cf55b34",
+      "kind": "observation",
+      "note": "The rear wall of the Lion Temple carries the largest relief figure, a three-headed, four-armed lion god.",
+      "old": -1,
+      "part": "reliefs",
+      "place": "Lion Temple",
+      "quote": "On the rear wall of the temple is the largest depiction of the lion god, and is illustrated receiving offering from the king and queen. He is depicted as a three-headed god with four arms.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naqa",
+        "url": "https://en.wikipedia.org/wiki/Naqa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naqa-5d10c49e",
+      "kind": "interpretation",
+      "note": "The 2nd or 3rd century AD date of the hillside Amun temple Naqa 200 does not fit all its finds.",
+      "old": -1,
+      "part": "Naqa 200",
+      "place": "Naqa",
+      "quote": "It was built by Amanikhareqerem and is similar to the Temple of Natakamani and is dated to the 2nd or 3rd century AD, although some finds do not correspond to the precise dating, adding to an already fuzzy understanding of Nubian chronology.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naqa",
+        "url": "https://en.wikipedia.org/wiki/Naqa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "naqa-6dc45ed6",
+      "kind": "observation",
+      "note": "Temple 1200 stands on a pedestal; many fallen blocks still carry wall reliefs, one showing a large lion head.",
+      "old": -1,
+      "part": "Temple 1200",
+      "place": "Naqa",
+      "quote": "many of the blocks extracted still bore parts of the original wall reliefs. One block, broken into several pieces, depicts a large lion's head, possibly a clue that the sanctuary was once dedicated to the lion god Apedemak.",
+      "source": {
+        "class": "curated",
+        "credit": "Staatliches Museum Ägyptischer Kunst, Naga Project · 2015",
+        "title": "Excavation at Naga: the Spring-Campaign 2015",
+        "url": "https://smaek.de/en/news/excavation-at-naga-the-spring-campaign-2015/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "naqa-6e68213b",
+      "kind": "observation",
+      "note": "A small kiosk has a lintel with a row of cobras over its entrance and sides of columns with Corinthian capitals and arched windows.",
+      "old": -1,
+      "part": "kiosk",
+      "place": "Naqa",
+      "quote": "The entrance to the kiosk is Egyptian and is topped by a lintel with a row of sacred uraeus (cobras) but the sides consist of columns with florid Corinthian capitals and arched windows in the Roman style.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naqa",
+        "url": "https://en.wikipedia.org/wiki/Naqa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naqa-750e816f",
+      "kind": "interpretation",
+      "note": "The Naga Project reads the town as a religious centre and secondary royal residence that flourished from 200 BC to AD 250.",
+      "old": 2200,
+      "part": "purpose",
+      "place": "Naqa",
+      "quote": "Naga flourished between 200 BC and AD 250, serving as a religious centre and secondary residence for Meroitic royalty.",
+      "source": {
+        "class": "independent",
+        "credit": "Current World Archaeology · 2023",
+        "title": "Naga: the buried royal city",
+        "url": "https://the-past.com/review/museum/naga-the-buried-royal-city/"
+      },
+      "young": 1750
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "naqa-7a1845e3",
+      "kind": "observation",
+      "note": "The walls of the Temple of Amun are built for the most part of unfired mudbrick.",
+      "old": -1,
+      "part": "Temple of Amun",
+      "place": "Naqa",
+      "quote": "restoration work on the Temple of Amun, where the main focus remains the protection of the antique walls – built for the most part out of unfired mudbrick – from wind and weather",
+      "source": {
+        "class": "curated",
+        "credit": "Staatliches Museum Ägyptischer Kunst, Naga Project · 2015",
+        "title": "Excavation at Naga: the Spring-Campaign 2015",
+        "url": "https://smaek.de/en/news/excavation-at-naga-the-spring-campaign-2015/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naqa-7b615da5",
+      "kind": "phase",
+      "note": "The Hathor Chapel and the Lion Temple both date to the 1st century AD.",
+      "old": 1999,
+      "part": "chronology",
+      "place": "Lion Temple",
+      "quote": "The Hathor Chapel and the larger Lion Temple (behind it) both date to the 1st century AD, and are closely connected to each other.",
+      "source": {
+        "class": "independent",
+        "credit": "Current World Archaeology · 2023",
+        "title": "Naga: the buried royal city",
+        "url": "https://the-past.com/review/museum/naga-the-buried-royal-city/"
+      },
+      "young": 1900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "naqa-8b192b1f",
+      "kind": "phase",
+      "note": "Temple 500 was built around 135 BC and carries the oldest known texts in Meroitic hieroglyphs.",
+      "old": 2135,
+      "part": "Temple 500",
+      "place": "Naqa",
+      "quote": "It was built by Shanakdakhete around 135 BC, making it the oldest building on the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naqa",
+        "url": "https://en.wikipedia.org/wiki/Naqa"
+      },
+      "young": 2135
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "naqa-9065b9d8",
+      "kind": "observation",
+      "note": "The Temple of Amun lies on an east-west axis and is built of wind-eroded sandstone.",
+      "old": -1,
+      "part": "Temple of Amun",
+      "place": "Naqa",
+      "quote": "The temple is aligned on an east-west axis and is made of sandstone, which has been somewhat eroded by the wind.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naqa",
+        "url": "https://en.wikipedia.org/wiki/Naqa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "quarry"
+      ],
+      "id": "naqa-9eccd7b2",
+      "kind": "observation",
+      "note": "Three temples still stand, with remains of further temples, palaces, cemeteries, water reservoirs and quarries around them.",
+      "old": -1,
+      "part": "general",
+      "place": "Naqa",
+      "quote": "three temples are still standing, and the remains of others have been discovered in recent years, along with evidence of palaces, administrative buildings, necropolises, water reservoirs, and quarries.",
+      "source": {
+        "class": "independent",
+        "credit": "Current World Archaeology · 2023",
+        "title": "Naga: the buried royal city",
+        "url": "https://the-past.com/review/museum/naga-the-buried-royal-city/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "naqa-cc1f778b",
+      "kind": "observation",
+      "note": "The Lion Temple gateway carries relief figures of a king and queen standing over prisoners with lions at their feet.",
+      "old": -1,
+      "part": "reliefs",
+      "place": "Lion Temple",
+      "quote": "The front of the temple is an extensive gateway, and depicts Natakamani and Amanitore on the left and right exerting divine power over their prisoners, symbolically with lions at their feet.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Naqa",
+        "url": "https://en.wikipedia.org/wiki/Naqa"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Sven-Steffen Arndt",
+      "credit": "Sven-Steffen Arndt · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Naqa · Göttin Isis aus Naga (heute: Ägyptisches Museum Berlin, Inv. Nr. KA)",
+      "license": "CC BY-SA 2.0",
+      "place": "Naqa",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Aegyptisches_Museum_Berlin_InvNrKA_20080313_Goettin_Isis_aus_Naga.jpg/500px-Aegyptisches_Museum_Berlin_InvNrKA_20080313_Goettin_Isis_aus_Naga.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Aegyptisches_Museum_Berlin_InvNrKA_20080313_Goettin_Isis_aus_Naga.jpg"
+    },
+    {
+      "author": "TrackHD",
+      "credit": "TrackHD · CC BY 3.0",
+      "kind": "Images",
+      "label": "Naqa · Front pylon of the Lion Temple (Apedemak) in Naga with King Natakamani and Kandake Amanitore subduing their enemies, a lion at each foot.",
+      "license": "CC BY 3.0",
+      "place": "Naqa",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Naga_L%C3%B6wentempel.jpg/500px-Naga_L%C3%B6wentempel.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Naga_L%C3%B6wentempel.jpg"
+    },
+    {
+      "author": "User:LassiHU",
+      "credit": "User:LassiHU · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Naqa · \"Roman kiosk \" in Naqa, Nubia, Sudan",
+      "license": "CC BY-SA 4.0",
+      "place": "Naqa",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Naqa-Nubia.jpg/500px-Naqa-Nubia.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Naqa-Nubia.jpg"
+    },
+    {
+      "author": "Clemens Schmillen",
+      "credit": "Clemens Schmillen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Naqa · Naqa. Temple of Amun",
+      "license": "CC BY-SA 4.0",
+      "place": "Naqa",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/NaqaAmunTemple.jpg/500px-NaqaAmunTemple.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:NaqaAmunTemple.jpg"
+    }
+  ],
+  "site": "Naqa"
+}

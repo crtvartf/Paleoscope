@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sawcut",
+        "stonetype"
+      ],
+      "id": "jerash-01e7fa0d",
+      "kind": "observation",
+      "note": "Two limestone drums 1.51 and 1.67 m long and about 1 m across lie in the workshop.",
+      "old": -1,
+      "part": "stone saw workshop",
+      "place": "Jerash",
+      "quote": "The blocs at Gerasa consist of limestone drums 1. 51 and 1. 67 m. long and about 1 m. in diameter, their original position are thought to be parallel to each other left and right to the mill race as well.",
+      "source": {
+        "class": "curated",
+        "credit": "Klaus Grewe, Paul Kessener · 2007",
+        "title": "A stone relief of a water-powered stone saw at Hierapolis, Phrygia",
+        "url": "https://books.openedition.org/pcjb/440"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sawcut"
+      ],
+      "id": "jerash-08e00ce2",
+      "kind": "observation",
+      "note": "Each Gerasa drum has 4 saw grooves cut to the same depth across its curved surface.",
+      "old": -1,
+      "part": "stone saw workshop",
+      "place": "Jerash",
+      "quote": "The Ephesos blocs show 2 parallel saw-cuts, the Gerasa drums show 4 grooves each, penetrating to the same depth even though the outer surface is curved.",
+      "source": {
+        "class": "curated",
+        "credit": "Klaus Grewe, Paul Kessener · 2007",
+        "title": "A stone relief of a water-powered stone saw at Hierapolis, Phrygia",
+        "url": "https://books.openedition.org/pcjb/440"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "jerash-0e81837e",
+      "kind": "observation",
+      "note": "The oval forum is 300 feet long and surrounded by an Ionic colonnade.",
+      "old": -1,
+      "part": "oval forum",
+      "place": "Jerash",
+      "quote": "Oval forum 300 feet long surrounded by an Ionic colonnade",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jerash",
+        "url": "https://en.wikipedia.org/wiki/Jerash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "jerash-1a0f163a",
+      "kind": "observation",
+      "note": "Most monuments and houses collapsed in 749 were never re-erected.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Jerash",
+      "quote": "Meanwhile, in Jerash most of the collapsed monuments and houses would never be re-erected.",
+      "source": {
+        "class": "independent",
+        "credit": "Achim Lichtenberger, Eva Mortensen, Rubina Raja, Current World Archaeology · 2021",
+        "title": "Jerash: revealing a peripheral part of an ancient city",
+        "url": "https://world-archaeology.com/features/jerash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jerash-36d261f9",
+      "kind": "observation",
+      "note": "The city reached about 80 ha within its walls.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Jerash",
+      "quote": "The city finally reached a size of about 80 ha (200 acres) within its walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jerash",
+        "url": "https://en.wikipedia.org/wiki/Jerash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "jerash-3d1121d7",
+      "kind": "observation",
+      "note": "A large nymphaeum was fed by an aqueduct.",
+      "old": -1,
+      "part": "water management",
+      "place": "Jerash",
+      "quote": "A large nymphaeum fed by an aqueduct",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jerash",
+        "url": "https://en.wikipedia.org/wiki/Jerash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jerash-45afe1f6",
+      "kind": "phase",
+      "note": "The Arch of Hadrian was built for the emperor's visit in AD 129-130.",
+      "old": 1871,
+      "part": "Arch of Hadrian",
+      "place": "Jerash",
+      "quote": "Emperor Hadrian visited Gerasa in AD 129–130, and the triumphal arch known as the Arch of Hadrian was built to celebrate this occasion.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jerash",
+        "url": "https://en.wikipedia.org/wiki/Jerash"
+      },
+      "young": 1870
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "jerash-47a24c83",
+      "kind": "observation",
+      "note": "In the saw workshop, bearing positions for a waterwheel shaft survive in the millrace walls; Seigne estimated an overshot wheel about 50 cm wide and 4-4.5 m across.",
+      "old": -1,
+      "part": "stone saw workshop",
+      "place": "Jerash",
+      "quote": "At Gerasa the positions for the bearings, to accommodate the shaft of a waterwheel, have been preserved in the millrace walls. Seigne estimated that the remains suggest a vertical overshot waterwheel about 50 cm wide having a diameter of 4-4.5 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Klaus Grewe, Paul Kessener · 2007",
+        "title": "A stone relief of a water-powered stone saw at Hierapolis, Phrygia",
+        "url": "https://books.openedition.org/pcjb/440"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jerash-5dc96660",
+      "kind": "observation",
+      "note": "The river through the city was crossed by at least five bridges.",
+      "old": -1,
+      "part": "bridges",
+      "place": "Jerash",
+      "quote": "It was spanned by at least five bridges, binding the two halves of the city together.",
+      "source": {
+        "class": "independent",
+        "credit": "Achim Lichtenberger, Eva Mortensen, Rubina Raja, Current World Archaeology · 2021",
+        "title": "Jerash: revealing a peripheral part of an ancient city",
+        "url": "https://world-archaeology.com/features/jerash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jerash-695f6539",
+      "kind": "interpretation",
+      "note": "The city's former name, Antioch on the Chrysorrhoas, is taken by others to point to a Seleucid founding.",
+      "old": -1,
+      "part": "foundation",
+      "place": "Jerash",
+      "quote": "However, other sources, namely the city's former name of \"Antioch on the Chrysorrhoas,\" point to a founding by Seleucid King Antioch IV, while still others attribute the founding to Ptolemy II of Egypt.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jerash",
+        "url": "https://en.wikipedia.org/wiki/Jerash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "jerash-8305b9f4",
+      "kind": "observation",
+      "note": "A collapsed house held a large trough of thousands of cut white tesserae.",
+      "old": -1,
+      "part": "Northwest Quarter houses",
+      "place": "Jerash",
+      "quote": "A section of a large trough containing thousands of already cut white tesserae, still waiting to be used.",
+      "source": {
+        "class": "independent",
+        "credit": "Achim Lichtenberger, Eva Mortensen, Rubina Raja, Current World Archaeology · 2021",
+        "title": "Jerash: revealing a peripheral part of an ancient city",
+        "url": "https://world-archaeology.com/features/jerash"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jerash-91b725ca",
+      "kind": "observation",
+      "note": "The earthquake of 749 destroyed large parts of the city, and later earthquakes added further damage.",
+      "old": 1251,
+      "part": "catastrophe trace",
+      "place": "Jerash",
+      "quote": "In the mid-eighth century the 749 Galilee earthquake destroyed large parts of it, and subsequent earthquakes contributed to additional destruction.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jerash",
+        "url": "https://en.wikipedia.org/wiki/Jerash"
+      },
+      "young": 1251
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sawcut"
+      ],
+      "id": "jerash-a4a730b4",
+      "kind": "phase",
+      "note": "Remains of a water-powered stone saw mill at Gerasa date to the 6th century AD.",
+      "old": 1500,
+      "part": "stone saw workshop",
+      "place": "Jerash",
+      "quote": "Undisputed remains of water-powered stone saw mills exist at Ephesos (6 th / early 7 th c. AD) and, from recent findings by Jacques Seigne, at Gerasa, Jordan (6 th c. AD).",
+      "source": {
+        "class": "curated",
+        "credit": "Klaus Grewe, Paul Kessener · 2007",
+        "title": "A stone relief of a water-powered stone saw at Hierapolis, Phrygia",
+        "url": "https://books.openedition.org/pcjb/440"
+      },
+      "young": 1400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "jerash-e510b7f5",
+      "kind": "interpretation",
+      "note": "Greek inscriptions credit Alexander and Perdiccas with the founding, but other sources point to Antiochus IV or Ptolemy II.",
+      "old": -1,
+      "part": "foundation",
+      "place": "Jerash",
+      "quote": "Ancient Greek inscriptions from the city support that the city was founded by Alexander the Great and his general Perdiccas",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Jerash",
+        "url": "https://en.wikipedia.org/wiki/Jerash"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "ZaBanker",
+      "credit": "ZaBanker · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Jerash · Ancient Jerash against the modern city",
+      "license": "CC BY-SA 4.0",
+      "place": "Jerash",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Ancient_and_Modern_jerash.jpg/500px-Ancient_and_Modern_jerash.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ancient_and_Modern_jerash.jpg"
+    },
+    {
+      "author": "Petar Milošević",
+      "credit": "Petar Milošević · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Jerash · Arch of Hadrian (Gerasa, Jerash; Jordan)",
+      "license": "CC BY-SA 4.0",
+      "place": "Jerash",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Arch_of_Hadrian_%28Gerasa%2C_Jerash%3B_Jordan%29_-_%D9%82%D9%88%D8%B3_%D9%87%D8%A7%D8%AF%D8%B1%D9%8A%D8%A7%D9%86_%28%D8%AC%D8%B1%D8%B4%29.jpg/500px-Arch_of_Hadrian_%28Gerasa%2C_Jerash%3B_Jordan%29_-_%D9%82%D9%88%D8%B3_%D9%87%D8%A7%D8%AF%D8%B1%D9%8A%D8%A7%D9%86_%28%D8%AC%D8%B1%D8%B4%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Arch_of_Hadrian_(Gerasa,_Jerash;_Jordan)_-_%D9%82%D9%88%D8%B3_%D9%87%D8%A7%D8%AF%D8%B1%D9%8A%D8%A7%D9%86_(%D8%AC%D8%B1%D8%B4).jpg"
+    },
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Jerash · View from Cathedral into Church of St. Theodor west of Cardo maximus, Jerash, Jordan",
+      "license": "CC BY-SA 3.0",
+      "place": "Jerash",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Cardo_maximus%2C_Jerash%2C_Jordan5.jpg/500px-Cardo_maximus%2C_Jerash%2C_Jordan5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cardo_maximus,_Jerash,_Jordan5.jpg"
+    },
+    {
+      "author": "Steven C. Price",
+      "credit": "Steven C. Price · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Jerash · Inside Jerash, Jordan",
+      "license": "CC BY-SA 4.0",
+      "place": "Jerash",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Inside-Jerash.jpg/500px-Inside-Jerash.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Inside-Jerash.jpg"
+    }
+  ],
+  "site": "Jerash"
+}

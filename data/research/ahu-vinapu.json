@@ -1,0 +1,314 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "ahu-vinapu-4433422c",
+      "kind": "observation",
+      "note": "Imagina Isla de Pascua gives the orientation of Vinapu I as east of the winter solstice.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Ahu Vinapu",
+      "quote": "Its orientation, as in many other platforms on the island, is related to the position of the stars, and in this case it is directed east of the winter solstice.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Vinapu, the \"inca\" ahu of Rapa Nui",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/vinapu/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "boss"
+      ],
+      "id": "ahu-vinapu-460de980",
+      "kind": "observation",
+      "note": "A block in one corner of the Vinapu wall has a projecting knob.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Ahu Vinapu",
+      "quote": "A block in one corner of the Vinapu wall has a projecting knob",
+      "source": {
+        "class": "independent",
+        "credit": "David Pratt",
+        "title": "Easter Island: land of mystery (3)",
+        "url": "https://davidpratt.info/easter3.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "ahu-vinapu-467be6cb",
+      "kind": "observation",
+      "note": "Each slab is pillow-shaped with slightly bevelled edges, and projecting edges fit into receding edges of the next stone.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Ahu Vinapu",
+      "quote": "Each slab is convex or pillow-shaped, with slightly bevelled edges, and stones with projecting edges are fitted into stones with receding edges.",
+      "source": {
+        "class": "independent",
+        "credit": "David Pratt",
+        "title": "Easter Island: land of mystery (3)",
+        "url": "https://davidpratt.info/easter3.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry",
+        "stonetype"
+      ],
+      "id": "ahu-vinapu-47a221fa",
+      "kind": "observation",
+      "note": "The platform has large, carefully fitted basalt slabs.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Ahu Vinapu",
+      "quote": "The ahu exhibits extraordinary stonemasonry consisting of large, carefully fitted slabs of basalt.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ahu Vinapu",
+        "url": "https://en.wikipedia.org/wiki/Ahu_Vinapu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "ahu-vinapu-5204e660",
+      "kind": "observation",
+      "note": "One polished basalt slab at Vinapu measures 2.5 by 1.7 m and weighs 6 or 7 tons.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Ahu Vinapu",
+      "quote": "Vinapu one of the polished basalt slabs measures 2.5 by 1.7 m (8 by 5.5 ft) and weighs 6 or 7 tons",
+      "source": {
+        "class": "independent",
+        "credit": "David Pratt",
+        "title": "Easter Island: land of mystery (3)",
+        "url": "https://davidpratt.info/easter3.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ahu-vinapu-54122c8d",
+      "kind": "phase",
+      "note": "The commonly accepted dates put Vinapu 1 at AD 1516 and the rougher Vinapu 2, faced with vertical slabs, earlier at AD 857.",
+      "old": 1143,
+      "part": "dating",
+      "place": "Ahu Vinapu",
+      "quote": "The modern orthodox view, however, is that Vinapu 1 dates to AD 1516, whereas Vinapu 2 – a structure displaying a rougher, typically east Polynesian facing of vertical slabs – is earlier (AD 857).",
+      "source": {
+        "class": "independent",
+        "credit": "David Pratt",
+        "title": "Easter Island: land of mystery (3)",
+        "url": "https://davidpratt.info/easter3.htm"
+      },
+      "young": 484
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ahu-vinapu-660aeabc",
+      "kind": "interpretation",
+      "note": "Thor Heyerdahl read the fitted stonework as a sign of contact with Peru, comparing it to Sacsayhuaman.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Ahu Vinapu",
+      "quote": "Thor Heyerdahl believed that the accurately fitted stonework showed contact with Peru, especially in comparison to the stone walls of Sacsayhuaman.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ahu Vinapu",
+        "url": "https://en.wikipedia.org/wiki/Ahu_Vinapu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "ahu-vinapu-809e43ac",
+      "kind": "observation",
+      "note": "The wall is a facing of slabs that masks a rubble core.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ahu Vinapu",
+      "quote": "the Easter Island walls are merely a facing of slabs that mask a rubble core.",
+      "source": {
+        "class": "independent",
+        "credit": "David Pratt",
+        "title": "Easter Island: land of mystery (3)",
+        "url": "https://davidpratt.info/easter3.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ahu-vinapu-8860df3b",
+      "kind": "observation",
+      "note": "A possible third, older platform is reduced to a pile of rocks; the area was cleared in 1968-69 for fuel tanks.",
+      "old": -1,
+      "part": "present state",
+      "place": "Ahu Vinapu",
+      "quote": "There may also be a third Ahu, possibly the most ancient one, of which only a pile of rocks remains — the surrounding area was intervened in 1968-69 for the installation of the airport’s fuel tanks.",
+      "source": {
+        "class": "independent",
+        "credit": "MoeVarua",
+        "title": "Vinapu: Rapa Nui's Inca-Style Stone Wall",
+        "url": "https://moevarua.com/en/lugar/vinapu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "ahu-vinapu-8e1cc7e6",
+      "kind": "observation",
+      "note": "The stone wall faces sunrise at the winter solstice.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Ahu Vinapu",
+      "quote": "The stone wall faces towards sunrise at Winter Solstice.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ahu Vinapu",
+        "url": "https://en.wikipedia.org/wiki/Ahu_Vinapu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry",
+        "megablock"
+      ],
+      "id": "ahu-vinapu-90aa5519",
+      "kind": "observation",
+      "note": "The back wall consists of large blocks weighing several tons, joined without mortar.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Ahu Vinapu",
+      "quote": "It consists of large blocks of stone weighing several tons, joined without mortar and adjusted with great precision and great aesthetic sense.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Vinapu, the \"inca\" ahu of Rapa Nui",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/vinapu/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ahu-vinapu-d5498384",
+      "kind": "observation",
+      "note": "Six statues lie face down in front of Vinapu I (Tahira) with three of their pukao.",
+      "old": -1,
+      "part": "statues",
+      "place": "Ahu Vinapu",
+      "quote": "In the main ahu, also called Vinapu I or Tahira, located to the left of the route, there are six fallen statues face down with three of the pukao that topped them.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Vinapu, the \"inca\" ahu of Rapa Nui",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/vinapu/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype"
+      ],
+      "id": "ahu-vinapu-d7030446",
+      "kind": "observation",
+      "note": "The column in front of the second platform is made of red scoria from the Puna Pau quarry, re-erected in 1956.",
+      "old": -1,
+      "part": "red scoria column",
+      "place": "Ahu Vinapu",
+      "quote": "Discovered and erected again by the archaeologist William Mulloy during the expedition of Thor Heyerdahl in 1956, it is made of red scoria, the same material of the pukao, and carved in the quarry of the Puna Pau volcano.",
+      "source": {
+        "class": "independent",
+        "credit": "Imagina Isla de Pascua",
+        "title": "Vinapu, the \"inca\" ahu of Rapa Nui",
+        "url": "https://imaginarapanui.com/en/easter-island-sightseeing/easter-island-archaeology/vinapu/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "ahu-vinapu-db9b46ad",
+      "kind": "phase",
+      "note": "MoeVarua cites carbon-14 measurements placing Ahu Tahiri around AD 700.",
+      "old": 1300,
+      "part": "dating",
+      "place": "Ahu Vinapu",
+      "quote": "Carbon-14 measurements have indicated that this platform was built around the year 700 A.D., apparently only for ceremonial purposes.",
+      "source": {
+        "class": "independent",
+        "credit": "MoeVarua",
+        "title": "Vinapu: Rapa Nui's Inca-Style Stone Wall",
+        "url": "https://moevarua.com/en/lugar/vinapu"
+      },
+      "young": 1300
+    }
+  ],
+  "images": [
+    {
+      "author": "Jorge Morales Piderit",
+      "credit": "Jorge Morales Piderit · CC0",
+      "kind": "Images",
+      "label": "Ahu Vinapu · Ahu Vinapu, en Isla de Pascua, Chile.",
+      "license": "CC0",
+      "place": "Ahu Vinapu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Ahu_Vinapu_2.jpg/500px-Ahu_Vinapu_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ahu_Vinapu_2.jpg"
+    },
+    {
+      "author": "Jorge Morales Piderit",
+      "credit": "Jorge Morales Piderit · CC0",
+      "kind": "Images",
+      "label": "Ahu Vinapu · Ahu Vinapu, en Isla de Pascua, Chile.",
+      "license": "CC0",
+      "place": "Ahu Vinapu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Ahu_Vinapu_4.jpg/500px-Ahu_Vinapu_4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ahu_Vinapu_4.jpg"
+    },
+    {
+      "author": "Signalhead",
+      "credit": "Signalhead · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ahu Vinapu · Ahu Vinapu, Easter Island",
+      "license": "CC BY-SA 3.0",
+      "place": "Ahu Vinapu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Ahuvinapu.jpg/500px-Ahuvinapu.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ahuvinapu.jpg"
+    }
+  ],
+  "site": "Ahu Vinapu"
+}

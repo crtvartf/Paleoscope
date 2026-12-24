@@ -1,0 +1,313 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "tarxien-temples-0d7237ac",
+      "kind": "observation",
+      "note": "The first structure is built with large stones, some roughly dressed.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Tarxien Temples",
+      "quote": "The first temple is solidly built with large stones, of which some are roughly dressed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Megalithic Temples of Malta",
+        "url": "https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarxien-temples-0ecc9443",
+      "kind": "observation",
+      "note": "The central structure has six chambers, unlike other contemporary sites.",
+      "old": -1,
+      "part": "central structure",
+      "place": "Tarxien Temples",
+      "quote": "The central structure is unique in that, unlike other contemporary sites, it has six chambers in total.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tarxien Temples",
+        "url": "https://en.wikipedia.org/wiki/Tarxien_Temples"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarxien-temples-19651400",
+      "kind": "phase",
+      "note": "The earliest, north-eastern structure was built between 3600 and 3200 BC.",
+      "old": 5600,
+      "part": "construction sequence and reuse",
+      "place": "Tarxien Temples",
+      "quote": "The earliest temple to the north-east was built between 3600 and 3200 BC",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Megalithic Temples of Malta",
+        "url": "https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta"
+      },
+      "young": 5200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "tarxien-temples-5f1c32aa",
+      "kind": "observation",
+      "note": "The lower part of a colossal statue of a figure in a pleated skirt stands in the south structure.",
+      "old": -1,
+      "part": "south structure",
+      "place": "Tarxien Temples",
+      "quote": "The lower part of a colossal statue of a figure wearing a pleated skirt stands sentinel to the dawn of civilisation in the highly decorated South Structure within the Ħal Tarxien Prehistoric Complex.",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħal Tarxien Prehistoric Complex",
+        "url": "https://heritagemalta.mt/explore/hal-tarxien-prehistoric-complex/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarxien-temples-6aee8c42",
+      "kind": "observation",
+      "note": "A large hearth lies in the corridor between the first apses of the central structure and a smaller one between the second pair.",
+      "old": -1,
+      "part": "central structure",
+      "place": "Tarxien Temples",
+      "quote": "A large hearth in the corridor between the first apses and a smaller one in the corridor between the second pair of apses of the central structure are evidence of the use of fire within.",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħal Tarxien Prehistoric Complex",
+        "url": "https://heritagemalta.mt/explore/hal-tarxien-prehistoric-complex/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tarxien-temples-856f59e9",
+      "kind": "observation",
+      "note": "Bas-reliefs in the south structure show spirals and domestic animals: goats, bulls, pigs and a ram.",
+      "old": -1,
+      "part": "south structure",
+      "place": "Tarxien Temples",
+      "quote": "The South structure is rich in prehistoric art, including bas-relief sculpture depicting spirals and animals. The domesticated animals depicted include goats, bulls, pigs, and a ram.",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħal Tarxien Prehistoric Complex",
+        "url": "https://heritagemalta.mt/explore/hal-tarxien-prehistoric-complex/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarxien-temples-8fd6b00b",
+      "kind": "phase",
+      "note": "The south and east structures were built between 3150 and 2500 BC.",
+      "old": 5150,
+      "part": "construction sequence and reuse",
+      "place": "Tarxien Temples",
+      "quote": "The south and east temples were built in the Tarxien phase, between 3150 and 2500 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Megalithic Temples of Malta",
+        "url": "https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta"
+      },
+      "young": 4500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "tarxien-temples-9d6d6303",
+      "kind": "observation",
+      "note": "The complex consists of four structures.",
+      "old": -1,
+      "part": "general",
+      "place": "Tarxien Temples",
+      "quote": "The Tarxien Complex consist of four different structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tarxien Temples",
+        "url": "https://en.wikipedia.org/wiki/Tarxien_Temples"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarxien-temples-b1b281eb",
+      "kind": "observation",
+      "note": "The central structure, the last of the four built, shows evidence of corbelled roofing.",
+      "old": -1,
+      "part": "central structure",
+      "place": "Tarxien Temples",
+      "quote": "Evidence of corbelled roofing in the unique six-chambered Central Structure, the last of the four to be built, helps visitors imagine how these structures might have looked when covered.",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħal Tarxien Prehistoric Complex",
+        "url": "https://heritagemalta.mt/explore/hal-tarxien-prehistoric-complex/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarxien-temples-c8635ffd",
+      "kind": "observation",
+      "note": "The six-apsed central structure at Tarxien is 23 m long overall, against 6.5 m for the smallest Maltese example.",
+      "old": -1,
+      "part": "central structure",
+      "place": "Tarxien Temples",
+      "quote": "ranging from 6.5m in the Mnajdra east temple to 23m in the six-apsed Tarxien central temple",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Megalithic Temples of Malta",
+        "url": "https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "tarxien-temples-f73b2285",
+      "kind": "observation",
+      "note": "In the early Bronze Age, after 2000 BC, parts of the site were turned into a cremation cemetery.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Tarxien Temples",
+      "quote": "In the early Bronze Age (after 2,000 B.C.), new arrivals on the islands turned some areas within the site into a cremation cemetery, leaving a rich record of customs and objects.",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħal Tarxien Prehistoric Complex",
+        "url": "https://heritagemalta.mt/explore/hal-tarxien-prehistoric-complex/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tarxien-temples-f7c24a92",
+      "kind": "observation",
+      "note": "Robb lists Tarxien among Maltese sites with mostly geometric designs (branching spirals) and a few animals.",
+      "old": -1,
+      "part": "decoration",
+      "place": "Tarxien Temples",
+      "quote": "Designs on “temples” such as Tarxien and hypogea such as Hal Saflieni. Mostly geometric designs (branching spirals); a few animals.",
+      "source": {
+        "class": "curated",
+        "credit": "Robb J. · 2020",
+        "title": "Art (Pre)History: Ritual, Narrative and Visual Culture in Neolithic and Bronze Age Europe",
+        "url": "https://doi.org/10.1007/s10816-020-09471-w"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarxien-temples-fdce9ac0",
+      "kind": "interpretation",
+      "note": "UNESCO reads the form, layout and finds of the Maltese megalithic buildings as an important ritual focus of an organized society.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Tarxien Temples",
+      "quote": "The form and layout of these buildings, as well as the artefacts found within them, suggest they were an important ritual focus of a highly organized society.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Megalithic Temples of Malta",
+        "url": "https://whc.unesco.org/en/list/132/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tarxien-temples-ffb031fa",
+      "kind": "observation",
+      "note": "Two bulls and a sow are cut in low relief across one chamber wall.",
+      "old": -1,
+      "part": "south structure",
+      "place": "Tarxien Temples",
+      "quote": "In one of the chambers, two bulls and a sow are cut in low relief across one of the walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Megalithic Temples of Malta",
+        "url": "https://en.wikipedia.org/wiki/Megalithic_Temples_of_Malta"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tarxien Temples · Altar in the southwestern Tarxien Temple, Malta. This altar features a blocked cavity. This is a replica; the original is in the National Museum of Archaeology, Valletta.",
+      "license": "CC BY-SA 4.0",
+      "place": "Tarxien Temples",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Altar_in_the_Southwestern_Tarxien_Temple.jpg/500px-Altar_in_the_Southwestern_Tarxien_Temple.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Altar_in_the_Southwestern_Tarxien_Temple.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tarxien Temples · A bowl, perhaps for offerings, in the central Tarxien Temple, Malta.",
+      "license": "CC BY-SA 4.0",
+      "place": "Tarxien Temples",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Bowl_in_the_Central_Tarxien_Temple.jpg/500px-Bowl_in_the_Central_Tarxien_Temple.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bowl_in_the_Central_Tarxien_Temple.jpg"
+    },
+    {
+      "author": "Ethan Doyle White",
+      "credit": "Ethan Doyle White · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Tarxien Temples · The entrance to the two top apses of the Tarxien Temples in Malta. Spiral engravings can be found on one slab (replica in situ; the original is on display in a museum).",
+      "license": "CC BY-SA 4.0",
+      "place": "Tarxien Temples",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Entrance_to_apses_of_the_Central_Temple%2C_Tarxien_Temples.jpg/500px-Entrance_to_apses_of_the_Central_Temple%2C_Tarxien_Temples.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_to_apses_of_the_Central_Temple,_Tarxien_Temples.jpg"
+    },
+    {
+      "author": "Frank Vincentz",
+      "credit": "Frank Vincentz · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Tarxien Temples · Tarxien Temples, Triq it-Tempji Neolitici in Tarxien , Malta",
+      "license": "CC BY-SA 3.0",
+      "place": "Tarxien Temples",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Malta_-_Tarxien_-_Triq_it-Tempji_Neolitici_-_Temples_26_ies.jpg/500px-Malta_-_Tarxien_-_Triq_it-Tempji_Neolitici_-_Temples_26_ies.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_-_Tarxien_-_Triq_it-Tempji_Neolitici_-_Temples_26_ies.jpg"
+    }
+  ],
+  "site": "Tarxien Temples"
+}

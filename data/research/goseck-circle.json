@@ -1,0 +1,308 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "ceramic"
+      ],
+      "id": "goseck-circle-28e9e32a",
+      "kind": "phase",
+      "note": "Radiocarbon places construction close to 4900 BC; pottery of about 4700 BC suggests two or three centuries of use.",
+      "old": 6900,
+      "part": "construction sequence",
+      "place": "Goseck circle",
+      "quote": "Radiocarbon dating places the construction of the site close to 4900 BC, while the style of the pottery shards associate it with the stroke-ornamented ware culture of ca. 4700 BC, suggesting that the site remained in use throughout two or three centuries.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Goseck Circle",
+        "url": "https://en.wikipedia.org/wiki/Goseck_circle"
+      },
+      "young": 6700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "goseck-circle-3e02000e",
+      "kind": "observation",
+      "note": "The main sight lines pass through the south-east and south-west openings, the only ones mirrored in the ditch, toward winter solstice sunrise and sunset.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Goseck circle",
+      "quote": "The most important lines of sight pass through the two culverts in the south-east and south-west. Only here are the openings in the palisade reflected in the circular ditch. They correspond to the rising and setting points of the sun on the winter solstice (December 21).",
+      "source": {
+        "class": "curated",
+        "credit": "Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt · 2023",
+        "title": "Sacred place and astronomical observatory. New research on the Middle Neolithic circular enclosure of Goseck",
+        "url": "https://idw-online.de/en/news818930"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "goseck-circle-68cbcfdf",
+      "kind": "observation",
+      "note": "The palisade was rebuilt with 1,675 oak poles 2.5 meters high.",
+      "old": -1,
+      "part": "present state",
+      "place": "Goseck circle",
+      "quote": "Archaeologists and state officials have rebuilt the wooden palisade of the circle using 1,675 oak poles with a height of 2.5 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Goseck Circle",
+        "url": "https://en.wikipedia.org/wiki/Goseck_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "goseck-circle-72dd551a",
+      "kind": "observation",
+      "note": "Three symmetrical main entrances lead in, to the north, south-west and south-east.",
+      "old": -1,
+      "part": "gates",
+      "place": "Goseck circle",
+      "quote": "Entry to the site was via three symmetrical main entrances to the north, southwest, and southeast.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Goseck Circle",
+        "url": "https://en.wikipedia.org/wiki/Goseck_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "goseck-circle-834907c7",
+      "kind": "observation",
+      "note": "The V-shaped ditch is up to 1.8 meters deep, with its soil heaped into a rampart outside.",
+      "old": -1,
+      "part": "ditch",
+      "place": "Goseck circle",
+      "quote": "The site is surrounded by a circular v-shaped moat of up to 1.8 meters in depth. The soil was used to create a rampart on the outside.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Goseck Circle",
+        "url": "https://en.wikipedia.org/wiki/Goseck_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "goseck-circle-8374150d",
+      "kind": "phase",
+      "note": "The enclosure dates to about 4900 to 4600/4550 BCE.",
+      "old": 6900,
+      "part": "construction sequence",
+      "place": "Goseck circle",
+      "quote": "The Goseck Middle Neolithic circular ditch (Stichbandkeramik culture, approx. 4900 to 4600/4550 BCE) was discovered in 1991 by Otto Braasch during aerial archaeological investigations.",
+      "source": {
+        "class": "curated",
+        "credit": "Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt · 2023",
+        "title": "Sacred place and astronomical observatory. New research on the Middle Neolithic circular enclosure of Goseck",
+        "url": "https://idw-online.de/en/news818930"
+      },
+      "young": 6550
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "goseck-circle-936d5ed3",
+      "kind": "observation",
+      "note": "The enclosure is a concentric ditch 75 metres across with two palisade rings whose entrances align with winter solstice sunrise and sunset, and smaller entrances with the summer solstice.",
+      "old": -1,
+      "part": "general",
+      "place": "Goseck circle",
+      "quote": "The circle consists of a concentric ditch 75 metres (246 feet) across and two palisade rings containing entrances in places aligned with sunrise and sunset on the winter solstice days and smaller entrances aligned with the summer solstice.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Goseck Circle",
+        "url": "https://en.wikipedia.org/wiki/Goseck_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "goseck-circle-a0c8d952",
+      "kind": "observation",
+      "note": "The outer palisade cuts a pit about 1.6 m by 1.3 m whose walls were severely burned.",
+      "old": -1,
+      "part": "pits",
+      "place": "Goseck circle",
+      "quote": "In the south-eastern area, the outer palisade cuts a pit measuring approximately 1.6 m by 1.3 m. The pit is unusual for several reasons. Its walls were severely burned.",
+      "source": {
+        "class": "curated",
+        "credit": "Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt · 2023",
+        "title": "Sacred place and astronomical observatory. New research on the Middle Neolithic circular enclosure of Goseck",
+        "url": "https://idw-online.de/en/news818930"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "goseck-circle-b1ea80b7",
+      "kind": "observation",
+      "note": "The northern gate deviates a few degrees from the meridian.",
+      "old": -1,
+      "part": "gates",
+      "place": "Goseck circle",
+      "quote": "The northern gate of the rondel deviates a few degrees from the Meridian line.",
+      "source": {
+        "class": "independent",
+        "credit": "Marianna Ridderstad · 2009",
+        "title": "Orientation of the northern gate of the Goseck Neolithic rondel",
+        "url": "https://arxiv.org/abs/0910.0560"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "goseck-circle-c3c489d0",
+      "kind": "observation",
+      "note": "Fragments of cattle skulls are unusually frequent in the ditch, with about 30 cattle horn cores.",
+      "old": -1,
+      "part": "ditch",
+      "place": "Goseck circle",
+      "quote": "In the area of the circular ditch, fragments of cattle skulls came to light in a strikingly high frequency; additionally, about 30 horn cores from cattle were found.",
+      "source": {
+        "class": "curated",
+        "credit": "Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt · 2023",
+        "title": "Sacred place and astronomical observatory. New research on the Middle Neolithic circular enclosure of Goseck",
+        "url": "https://idw-online.de/en/news818930"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "goseck-circle-d37d5400",
+      "kind": "interpretation",
+      "note": "Ridderstad suggests the northern gate points to Edasich, the pole star of the time.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Goseck circle",
+      "quote": "It is suggested that this deviation from the cardinal direction is due a stellar orientation towards Edasich, which was the pole star at the time",
+      "source": {
+        "class": "independent",
+        "credit": "Marianna Ridderstad · 2009",
+        "title": "Orientation of the northern gate of the Goseck Neolithic rondel",
+        "url": "https://arxiv.org/abs/0910.0560"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "goseck-circle-dd151ee9",
+      "kind": "interpretation",
+      "note": "Whether the site monitored the sun all year or only on notable days, and so whether \"solar observatory\" fits, is debated.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Goseck circle",
+      "quote": "There has been some debate about whether the site was used to monitor the sun throughout the year or only on specific notable days, and thus about whether calling the site a \"solar observatory\" is appropriate.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Goseck Circle",
+        "url": "https://en.wikipedia.org/wiki/Goseck_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "goseck-circle-e395e666",
+      "kind": "observation",
+      "note": "Another pit held five finger and hand bones of a human right hand.",
+      "old": -1,
+      "part": "pits",
+      "place": "Goseck circle",
+      "quote": "Another pit contained five phalanges and metacarpal bones from a human right hand.",
+      "source": {
+        "class": "curated",
+        "credit": "Landesamt für Denkmalpflege und Archäologie Sachsen-Anhalt · 2023",
+        "title": "Sacred place and astronomical observatory. New research on the Middle Neolithic circular enclosure of Goseck",
+        "url": "https://idw-online.de/en/news818930"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "goseck-circle-ea00ca4d",
+      "kind": "observation",
+      "note": "No sign of fire or other destruction was found, and the reason for abandonment is unknown.",
+      "old": -1,
+      "part": "abandonment",
+      "place": "Goseck circle",
+      "quote": "There is no sign of fire or of other destruction. Why the site was abandoned is unknown.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Goseck Circle",
+        "url": "https://en.wikipedia.org/wiki/Goseck_circle"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Kreuzschnabel",
+      "credit": "Kreuzschnabel · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Goseck circle · Detail of Goseck Circle (prehistoric solar observatory)",
+      "license": "CC BY-SA 3.0",
+      "place": "Goseck circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2013-Sonnenobservatorium-Goseck.jpg/500px-2013-Sonnenobservatorium-Goseck.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2013-Sonnenobservatorium-Goseck.jpg"
+    },
+    {
+      "author": "de:Benutzer:Rainer Zenz , own drawing",
+      "credit": "de:Benutzer:Rainer Zenz , own drawing · Public domain",
+      "kind": "Images",
+      "label": "Goseck circle · Original text in the german Wikipedia: Sonnenobservatorium von Goseck. Aufsicht mit Darstellung von Sonnenauf- und untergang zur Wintersonnende. Eigene Zeichnung auf Basis von Plänen des Instituts…",
+      "license": "Public domain",
+      "place": "Goseck circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Goseck-2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Goseck-2.jpg"
+    },
+    {
+      "author": "Jwaller",
+      "credit": "Jwaller · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Goseck circle · Reconstruction of the neolithic sun observatory in Goseck (district: Burgenlandkreis, Saxony-Anhalt)",
+      "license": "CC BY-SA 3.0",
+      "place": "Goseck circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/GoseckSonnenobservatorium.JPG/500px-GoseckSonnenobservatorium.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:GoseckSonnenobservatorium.JPG"
+    },
+    {
+      "author": "Kenny Arne Lang Antonsen",
+      "credit": "Kenny Arne Lang Antonsen · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Goseck circle · Goseck Circle, Germany, 4900 BC",
+      "license": "CC BY-SA 4.0",
+      "place": "Goseck circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Goseck_Circle_1.jpg/500px-Goseck_Circle_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Goseck_Circle_1.jpg"
+    }
+  ],
+  "site": "Goseck circle"
+}

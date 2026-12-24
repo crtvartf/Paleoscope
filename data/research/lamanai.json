@@ -1,0 +1,325 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "lamanai-07b5a41d",
+      "kind": "phase",
+      "note": "Around 100 BC small residential structures were replaced by the massive first stage of N10-43, the focus of the first major plaza group.",
+      "old": 2100,
+      "part": "construction sequence and reuse",
+      "place": "High Temple",
+      "quote": "In a real \"urban renewal\" project, a group of small southern residential structures was supplanted by the massive initial stage of Structure N10-43, which served as the focal point for the first major plaza group to appear at the site.",
+      "source": {
+        "class": "curated",
+        "credit": "David Pendergast, Elizabeth Graham · Lamanai Archaeological Project",
+        "title": "What Do We Know about Lamanai?",
+        "url": "https://www.yorku.ca/anthro/Belize/what-we-know.html"
+      },
+      "young": 2100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "lamanai-17ded743",
+      "kind": "phase",
+      "note": "A radiocarbon date with high corn pollen in a feature called The Harbour points to settlement by or before 1500 BC.",
+      "old": 3500,
+      "part": "The Harbour",
+      "place": "Lamanai",
+      "quote": "Judging by a radiocarbon date associated with abnormally high concentrations of corn pollen in a feature called The Harbour, the Maya had established an agriculturally based settlement at Lamanai by or before 1500 B.C.",
+      "source": {
+        "class": "curated",
+        "credit": "David Pendergast, Elizabeth Graham · Lamanai Archaeological Project",
+        "title": "What Do We Know about Lamanai?",
+        "url": "https://www.yorku.ca/anthro/Belize/what-we-know.html"
+      },
+      "young": 3500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lamanai-24e8e71d",
+      "kind": "interpretation",
+      "note": "Pendergast and Graham read the two tombs as successive rulers, one of them a woman.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Lamanai",
+      "quote": "The closeness of the two interments in time as well as space indicates very strongly that one individual succeeded the other as Lamanai's ruler.",
+      "source": {
+        "class": "curated",
+        "credit": "David Pendergast, Elizabeth Graham · Lamanai Archaeological Project",
+        "title": "What Do We Know about Lamanai?",
+        "url": "https://www.yorku.ca/anthro/Belize/what-we-know.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "ceramic"
+      ],
+      "id": "lamanai-3426eda1",
+      "kind": "observation",
+      "note": "Under a ballcourt marker, a lidded bowl held 100 g of crystalline hematite and 19 g of cinnabar with jade, shell and pearl on a pool of mercury.",
+      "old": -1,
+      "part": "ballcourt",
+      "place": "Lamanai",
+      "quote": "A lidded bowl contained 100 g of crystalline hematite, 19 g of cinnabar in a miniature vessel, and other objects such as jade, shell, and pearl, all atop of a pool of mercury.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Lamanai",
+        "url": "https://en.wikipedia.org/wiki/Lamanai"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lamanai-43d2c1fc",
+      "kind": "observation",
+      "note": "An eleventh-century rebuilding of the Ottawa group may have used more than 20,000 metric tonnes of building material.",
+      "old": -1,
+      "part": "Ottawa group",
+      "place": "Lamanai",
+      "quote": "exerted one of their greater efforts in construction in the eleventh century, with a huge transformation of the \"Ottawa\" group that occupied several centuries and may have involved the amassing of more than 20,000 metric tonnes of building material.",
+      "source": {
+        "class": "curated",
+        "credit": "David Pendergast, Elizabeth Graham · Lamanai Archaeological Project",
+        "title": "What Do We Know about Lamanai?",
+        "url": "https://www.yorku.ca/anthro/Belize/what-we-know.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "lamanai-502e0d9d",
+      "kind": "observation",
+      "note": "Structure N10-43 is 33 meters high, the tallest structure at the site.",
+      "old": -1,
+      "part": "general",
+      "place": "High Temple",
+      "quote": "The Structure N10-43, 33 meters in height, is the tallest structure at the site of Lamanai and is also one of the largest Preclassic structure in the Maya area.",
+      "source": {
+        "class": "curated",
+        "credit": "National Institute of Culture and History (NICH), Belize",
+        "title": "The High Temple at Lamanai (marker text)",
+        "url": "https://www.hmdb.org/m.asp?m=105098"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "lamanai-56b5967e",
+      "kind": "observation",
+      "note": "187 copper objects have been excavated, including bells, rings, tweezers, axes, chisels, needles and fish hooks.",
+      "old": -1,
+      "part": "metalwork",
+      "place": "Lamanai",
+      "quote": "To date, a total of 187 copper artifacts have been excavated, including bells, rings, tweezers, various clothing ornaments, pins, axes, chisels, needles, and fish hooks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Lamanai",
+        "url": "https://en.wikipedia.org/wiki/Lamanai"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "pigment",
+        "jewel",
+        "ceramic"
+      ],
+      "id": "lamanai-5ef179e4",
+      "kind": "observation",
+      "note": "Two tombs at N9-56 had hoopwork domes covered in textiles soaked in red pigment, with wooden objects, vessels and jade and shell ornaments.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Lamanai",
+      "quote": "Beneath complex hoopwork domes, which were covered in coarse textiles that were in turn swathed in fine textiles soaked in red pigment, the occupants of the two tombs lay surrounded by wooden objects, pottery vessels, and a variety of jade and shell mosaic ear ornaments",
+      "source": {
+        "class": "curated",
+        "credit": "David Pendergast, Elizabeth Graham · Lamanai Archaeological Project",
+        "title": "What Do We Know about Lamanai?",
+        "url": "https://www.yorku.ca/anthro/Belize/what-we-know.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "lamanai-7f49ad59",
+      "kind": "observation",
+      "note": "Ingots, pigs, blanks, sheet pieces, mis-cast objects and casting debris show copper was worked on site.",
+      "old": -1,
+      "part": "metalwork",
+      "place": "Lamanai",
+      "quote": "Evidence for onsite copper metallurgy at Lamanai consists of ingots, pigs, blanks, sheet pieces, mis-cast objects, and casting debris.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Lamanai",
+        "url": "https://en.wikipedia.org/wiki/Lamanai"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "lamanai-800139bf",
+      "kind": "observation",
+      "note": "Structure N9-56, known as the Mask Temple, carries a well-preserved mask on its lower terrace, later covered by construction.",
+      "old": -1,
+      "part": "Structure N9-56",
+      "place": "Lamanai",
+      "quote": "The thatch covers a well-preserved mask that decorated the lower terrace of the temple during the Middle Classic Period, about A.D. 500-550. David Pendergast is standing on later construction that covered the mask. Str. N9-56 is known as \"Fut\" to archaeologists, and to tourists as The Mask Temple.",
+      "source": {
+        "class": "curated",
+        "credit": "David Pendergast, Elizabeth Graham · Lamanai Archaeological Project",
+        "title": "What Do We Know about Lamanai?",
+        "url": "https://www.yorku.ca/anthro/Belize/what-we-know.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "lamanai-b573978a",
+      "kind": "observation",
+      "note": "Perhaps as many as 100 figural censers were smashed and scattered on top of Structure N9-56.",
+      "old": -1,
+      "part": "Structure N9-56",
+      "place": "Lamanai",
+      "quote": "Atop Structure N9-56 Lamanai's people smashed and scattered a huge quantity of figural censers, probably both locally made and imported. The number of vessels, perhaps as many as 100,",
+      "source": {
+        "class": "curated",
+        "credit": "David Pendergast, Elizabeth Graham · Lamanai Archaeological Project",
+        "title": "What Do We Know about Lamanai?",
+        "url": "https://www.yorku.ca/anthro/Belize/what-we-know.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "lamanai-b9d783c2",
+      "kind": "observation",
+      "note": "The platform of the first church was built about AD 1545-1550 over a small earlier building.",
+      "old": -1,
+      "part": "churches",
+      "place": "Lamanai",
+      "quote": "The two Spanish churches. In the foreground is the platform of the first church, built about A.D. 1545-1550 over the remains of a small Maya temple.",
+      "source": {
+        "class": "curated",
+        "credit": "David Pendergast, Elizabeth Graham · Lamanai Archaeological Project",
+        "title": "What Do We Know about Lamanai?",
+        "url": "https://www.yorku.ca/anthro/Belize/what-we-know.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "lamanai-c1e0b225",
+      "kind": "observation",
+      "note": "The Mask Temple carries a stone mask about 13 feet tall; the Jaguar Temple has boxy jaguar decoration.",
+      "old": -1,
+      "part": "Structure N9-56",
+      "place": "Lamanai",
+      "quote": "The Jaguar Temple, named for its boxy jaguar decoration; the Mask Temple, adorned by a 13-foot stone mask of an ancient Maya king; and the High Temple, offering visitors a panoramic view from its summit.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Lamanai",
+        "url": "https://en.wikipedia.org/wiki/Lamanai"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "lamanai-dcfed199",
+      "kind": "observation",
+      "note": "The masks are thick stucco over a stone armature, with the details carved into the stucco.",
+      "old": -1,
+      "part": "Structure N9-56",
+      "place": "Lamanai",
+      "quote": "These masks are construed of stone armature covered with thick stucco into which the details are carved.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Lamanai",
+        "url": "https://en.wikipedia.org/wiki/Lamanai"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Sirmrmatt at en.wikipedia",
+      "credit": "Sirmrmatt at en.wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Lamanai · The High Temple, Lamanai .",
+      "license": "CC BY-SA 3.0",
+      "place": "Lamanai",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/27/High_Temple_Lamanai_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:High_Temple_Lamanai_1.jpg"
+    },
+    {
+      "author": "en:w:User:Sirmrmatt",
+      "credit": "en:w:User:Sirmrmatt · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Lamanai · Detail of carving on right-hand (facing temple) wall of Mask Temple. There is another on the left hand side that is covered by a rock wall, covered up due to its too-delicate nature. Lamanai, Belize.",
+      "license": "CC BY-SA 3.0",
+      "place": "Lamanai",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/55/Lamanai.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamanai.JPG"
+    },
+    {
+      "author": "Ekem",
+      "credit": "Ekem · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Lamanai · Unexplored temple mound south of the High Temple, Lamanai, Belize.",
+      "license": "CC BY-SA 3.0",
+      "place": "Lamanai",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Lamanai.unexcavated.jpg/500px-Lamanai.unexcavated.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamanai.unexcavated.jpg"
+    },
+    {
+      "author": "Martin Falbisoner",
+      "credit": "Martin Falbisoner · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Lamanai · With a height of 33m, the High Temple is one of the largest structures of Lamanai , for 3000 years a major city of the Maya civilization , today a predominantly still unexcavated archaeological site…",
+      "license": "CC BY-SA 4.0",
+      "place": "Lamanai",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Lamanai_-_High_Temple.JPG/500px-Lamanai_-_High_Temple.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Lamanai_-_High_Temple.JPG"
+    }
+  ],
+  "site": "Lamanai"
+}

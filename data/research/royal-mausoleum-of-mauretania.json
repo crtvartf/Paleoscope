@@ -1,0 +1,305 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-18769339",
+      "kind": "observation",
+      "note": "The drum has a diameter of 61 m, stands 32½ m high and sits more than 250 m above the sea.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "It has a diameter of 61 meters, is 32½ high, and rises more than 250 meters above the sea.",
+      "source": {
+        "class": "independent",
+        "credit": "Jona Lendering, Livius.org · 2020",
+        "title": "Mausolée royal de Maurétanie",
+        "url": "https://www.livius.org/articles/place/mausolee-royal-de-mauretanie/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-1bbdeef1",
+      "kind": "interpretation",
+      "note": "The structure may have been a memorial rather than an actual burial place.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "It is also possible that the structure was simply meant to serve as a memorial and not an actual place of burial.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Royal Mausoleum of Mauretania",
+        "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "royal-mausoleum-of-mauretania-32a7352a",
+      "kind": "observation",
+      "note": "The base was decorated with 60 Ionic columns whose capitals are missing.",
+      "old": -1,
+      "part": "columns",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "The base of the monument was decorated with 60 Ionic columns whose capitals were removed, possibly stolen.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Royal Mausoleum of Mauretania",
+        "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-34446c96",
+      "kind": "observation",
+      "note": "Two vaulted chambers at the centre are separated by a short passage and closed by stone doors moved up and down by levers.",
+      "old": -1,
+      "part": "interior",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "Inside, the centre of the mausoleum has two vaulted chambers, separated by a short passage connected by a gallery outside by stone doors which can be moved up and down by levers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Royal Mausoleum of Mauretania",
+        "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "royal-mausoleum-of-mauretania-3ee53902",
+      "kind": "observation",
+      "note": "Livius gives the sixty columns as Doric, like those of the Medracen.",
+      "old": -1,
+      "part": "columns",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "both circular funerary monuments are essentially very large bazinas and surrounded by a wall with sixty columns of the Doric building order",
+      "source": {
+        "class": "independent",
+        "credit": "Jona Lendering, Livius.org · 2020",
+        "title": "Mausolée royal de Maurétanie",
+        "url": "https://www.livius.org/articles/place/mausolee-royal-de-mauretanie/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-55553ad5",
+      "kind": "observation",
+      "note": "A narrow corridor from the south gives access to the central chamber; the four outer doors are false.",
+      "old": -1,
+      "part": "interior",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "It is accessible through a narrow corridor from the south; the four doors that are visible on the outside are false doors.",
+      "source": {
+        "class": "independent",
+        "credit": "Jona Lendering, Livius.org · 2020",
+        "title": "Mausolée royal de Maurétanie",
+        "url": "https://www.livius.org/articles/place/mausolee-royal-de-mauretanie/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-7477b600",
+      "kind": "observation",
+      "note": "No human remains of Juba II or Cleopatra Selene have been found at the site.",
+      "old": -1,
+      "part": "interior",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "The human remains of Juba II and Cleopatra Selene have not been found at the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Royal Mausoleum of Mauretania",
+        "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-7ab8913e",
+      "kind": "interpretation",
+      "note": "Camps identifies the monument with the common tomb of the royal family named by Pomponius Mela.",
+      "old": -1,
+      "part": "written record",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "Contrairement au Tombeau de la Chrétienne (Kbeur er Roumia) qui fut mentionné par Pomponius Mêla sous l'appellation de Monu- mentum commune regia gentis",
+      "source": {
+        "class": "curated",
+        "credit": "Gabriel Camps · 1973",
+        "title": "Nouvelles observations sur l'architecture et l'âge du Medracen, mausolée royal de Numidie",
+        "url": "https://www.persee.fr/doc/crai_0065-0536_1973_num_117_3_12921"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-7d750b60",
+      "kind": "interpretation",
+      "note": "Juba II is credited with the building mainly because it stands near his royal residence.",
+      "old": 2025,
+      "part": "attribution",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "Because it is near the royal residence of king Juba II (r.25 BCE - 23 CE), he is often credited with its construction.",
+      "source": {
+        "class": "independent",
+        "credit": "Jona Lendering, Livius.org · 2020",
+        "title": "Mausolée royal de Maurétanie",
+        "url": "https://www.livius.org/articles/place/mausolee-royal-de-mauretanie/"
+      },
+      "young": 1977
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-85edbc87",
+      "kind": "phase",
+      "note": "One account dates the building to 3 BC under Juba II and Cleopatra Selene II.",
+      "old": 2003,
+      "part": "chronology",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "The mausoleum was built in 3 BC by the King of Mauretania, Juba II (son of Juba I of Numidia) and his wife Cleopatra Selene II.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Royal Mausoleum of Mauretania",
+        "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania"
+      },
+      "young": 2003
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-867035f0",
+      "kind": "observation",
+      "note": "The square base measures 60 to 60.9 m a side.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "The square base measures 60 to 60.9 metres square or 200 to 209 foot.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Royal Mausoleum of Mauretania",
+        "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-9a2026a4",
+      "kind": "observation",
+      "note": "Weathering and vandalism have reduced the monument to 30-32.4 m high.",
+      "old": -1,
+      "part": "present state",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "Due to damage that the mausoleum has suffered from natural elements and vandalism, the monument now measures 30-32.4 metres in height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Royal Mausoleum of Mauretania",
+        "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "royal-mausoleum-of-mauretania-c1963d7d",
+      "kind": "observation",
+      "note": "The original height is reckoned at about 40 m.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "The height of the monument was originally about 40 metres or 130’ in height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Royal Mausoleum of Mauretania",
+        "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "royal-mausoleum-of-mauretania-cef93d4a",
+      "kind": "observation",
+      "note": "The monument is built entirely of stone as a circular structure on a square base topped by a cone.",
+      "old": -1,
+      "part": "general",
+      "place": "Royal Mausoleum of Mauretania",
+      "quote": "The monument is entirely built from stone, while its main structure is in a circular form with a square base topped by a cone or a pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Royal Mausoleum of Mauretania",
+        "url": "https://en.wikipedia.org/wiki/Royal_Mausoleum_of_Mauretania"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "R hakka",
+      "credit": "R hakka · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Royal Mausoleum of Mauretania · Royal Mausoleum of Mauretania This is a photo of a monument in Algeria identified by the ID 42-14",
+      "license": "CC BY-SA 4.0",
+      "place": "Royal Mausoleum of Mauretania",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/42-14_Mausol%C3%A9e_royal_de_mauretania_2.jpg/500px-42-14_Mausol%C3%A9e_royal_de_mauretania_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:42-14_Mausol%C3%A9e_royal_de_mauretania_2.jpg"
+    },
+    {
+      "author": "John Beasly Greene (American, born France, 1832 - 1856) (1832 - 1856) – photographer (American) Details on Google Art Project",
+      "credit": "John Beasly Greene (American, born France, 1832 - 1856) (1832 - 1856) – photographer (American) Details on Google Art Project · Public domain",
+      "kind": "Images",
+      "label": "Royal Mausoleum of Mauretania · John Beasly Greene (American, born France - (Tomb of the Christian, Algeria) - Google Art Project",
+      "license": "Public domain",
+      "place": "Royal Mausoleum of Mauretania",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/John_Beasly_Greene_%28American%2C_born_France_-_%28Tomb_of_the_Christian%2C_Algeria%29_-_Google_Art_Project.jpg/500px-John_Beasly_Greene_%28American%2C_born_France_-_%28Tomb_of_the_Christian%2C_Algeria%29_-_Google_Art_Project.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:John_Beasly_Greene_(American,_born_France_-_(Tomb_of_the_Christian,_Algeria)_-_Google_Art_Project.jpg"
+    },
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY 4.0",
+      "kind": "Images",
+      "label": "Royal Mausoleum of Mauretania · Royal Mausoleum of Mauretania, Sidi Rached, Algeria",
+      "license": "CC BY 4.0",
+      "place": "Royal Mausoleum of Mauretania",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Royal_Mausoleum_of_Mauretania_01.jpg/500px-Royal_Mausoleum_of_Mauretania_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Royal_Mausoleum_of_Mauretania_01.jpg"
+    },
+    {
+      "author": "James Bruce",
+      "credit": "James Bruce · Public domain",
+      "kind": "Images",
+      "label": "Royal Mausoleum of Mauretania · Drawing by James Bruce of the tomb of Juba II and Cleopatra Selena II, king and queen of Mauretania. Also known as \"Tomb of the Christian\".",
+      "license": "Public domain",
+      "place": "Royal Mausoleum of Mauretania",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Tomb_of_Juba_II_and_Cleopatra_Selene_%28James_Bruce%29.jpg/500px-Tomb_of_Juba_II_and_Cleopatra_Selene_%28James_Bruce%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tomb_of_Juba_II_and_Cleopatra_Selene_(James_Bruce).jpg"
+    }
+  ],
+  "site": "Royal Mausoleum of Mauretania"
+}

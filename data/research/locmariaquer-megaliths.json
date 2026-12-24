@@ -1,0 +1,333 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "locmariaquer-megaliths-497b7ed4",
+      "kind": "observation",
+      "note": "Stones inside the Table des Marchands carry carvings of crooks, oxen and axe heads.",
+      "old": -1,
+      "part": "engravings",
+      "place": "Table des Marchands",
+      "quote": "Interior stones are decorated with carvings of crooks, oxen, and axe heads.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Locmariaquer megaliths",
+        "url": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "locmariaquer-megaliths-4c158d6e",
+      "kind": "phase",
+      "note": "The menhir was raised around 4500 BC at the end of a row of 18 other stones.",
+      "old": 6500,
+      "part": "construction",
+      "place": "Broken Menhir of Er Grah",
+      "quote": "The Grand-Menhir was erected around 4,500 BC and stood at the end of an alignment of 18 other interlocking stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Locmariaquer megaliths",
+        "url": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths"
+      },
+      "young": 6500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "reuse"
+      ],
+      "id": "locmariaquer-megaliths-5333eb98",
+      "kind": "observation",
+      "note": "The Table des Marchands roof slab is 7 by 4 m and 80 cm thick, from the same stone as a Gavrinis roof slab.",
+      "old": -1,
+      "part": "roof slab",
+      "place": "Table des Marchands",
+      "quote": "The roof stone slab is 7 x 4 metres (23 x 13 ft) and 80 cm (2 ft 8 in) thick, and is part of the same stone that was used in the construction of the tumulus on Gavrinis.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Locmariaquer megaliths",
+        "url": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "stonetype"
+      ],
+      "id": "locmariaquer-megaliths-6667f2be",
+      "kind": "observation",
+      "note": "The setting pits show the stones were arranged in descending order, of distinct materials from different sources.",
+      "old": -1,
+      "part": "alignment",
+      "place": "Broken Menhir of Er Grah",
+      "quote": "The setting pits in which the stones were placed have enabled archaeologists to observe an arrangement in descending order , with very distinct materials of more or less distant origins.",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "The Great Broken Menhir",
+        "url": "https://www.site-megalithique-locmariaquer.fr/en/discover/the-great-broken-menhir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "locmariaquer-megaliths-6cc9dfd8",
+      "kind": "observation",
+      "note": "The Er Grah mound is 140 m long and 16 to 26 m wide.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Er Grah tumulus",
+      "quote": "The Er-Grah tumulus is 140 metres (460 ft) long, ranges from 16 to 26 metres (52.5-85ft)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Locmariaquer megaliths",
+        "url": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "megablock"
+      ],
+      "id": "locmariaquer-megaliths-6cce8ea2",
+      "kind": "observation",
+      "note": "The Grand Menhir was 20.6 m long; its four fragments weigh an estimated 280 tonnes together.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Broken Menhir of Er Grah",
+      "quote": "The Grand-Menhir measured 20.6 metres (68 ft) and the four fragments weigh an estimated 280 tonnes (310 tons) combined.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Locmariaquer megaliths",
+        "url": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "locmariaquer-megaliths-7bdb8d37",
+      "kind": "observation",
+      "note": "Axes of unusual colour from the Italian Alps and pendants from Iberia came from the vault.",
+      "old": -1,
+      "part": "finds",
+      "place": "Er Grah tumulus",
+      "quote": "Unusually coloured axes and pendants from the Italian Alps and the Iberian Peninsula respectively",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "The Er Grah tumulus",
+        "url": "https://www.site-megalithique-locmariaquer.fr/en/discover/the-er-grah-tumulus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "locmariaquer-megaliths-887e71bb",
+      "kind": "observation",
+      "note": "The menhir surface was smoothed with quartz hammers; it has stud marks and a socket at its base.",
+      "old": -1,
+      "part": "surface",
+      "place": "Broken Menhir of Er Grah",
+      "quote": "Using quartz hammers, the menhir would have had been given a smoothed surface. It also has stud marks and a socket at its base",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Locmariaquer megaliths",
+        "url": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "locmariaquer-megaliths-9ac52199",
+      "kind": "observation",
+      "note": "Circular stones on the ground mark where stelae stood next to the Grand Menhir.",
+      "old": -1,
+      "part": "alignment",
+      "place": "Broken Menhir of Er Grah",
+      "quote": "The sites of the stelae once erected near the Grand Menhir are now marked on the ground by circular stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "The Great Broken Menhir",
+        "url": "https://www.site-megalithique-locmariaquer.fr/en/discover/the-great-broken-menhir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "locmariaquer-megaliths-b7b35966",
+      "kind": "phase",
+      "note": "Around 4000 BC the menhir fell and broke in four; lightning, earthquake, wind or deliberate breaking are proposed.",
+      "old": 6000,
+      "part": "collapse",
+      "place": "Broken Menhir of Er Grah",
+      "quote": "Around 4,000 BC, the Grand-Menhir fell and broke into four large pieces; possible causes includes lighting, an earthquake, high winds, or deliberate breakage.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Locmariaquer megaliths",
+        "url": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths"
+      },
+      "young": 6000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "locmariaquer-megaliths-d94618c1",
+      "kind": "observation",
+      "note": "The Table des Marchands chamber lies under a cairn of stones laid without mortar.",
+      "old": -1,
+      "part": "general",
+      "place": "Table des Marchands",
+      "quote": "an ancient burial chamber covered by a cairn, a pile of stones without mortar.",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "The Merchants' Table",
+        "url": "https://www.site-megalithique-locmariaquer.fr/en/discover/the-merchants-table"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "quarry"
+      ],
+      "id": "locmariaquer-megaliths-d98a574c",
+      "kind": "observation",
+      "note": "The nearest source of its coarse-grained granite is 10 to 12 km away at the Auray estuary.",
+      "old": -1,
+      "part": "stone source",
+      "place": "Broken Menhir of Er Grah",
+      "quote": "The nearest source of the coarse-grained granite used to make the menhir is 10 kilometres (6.2 mi) to 12 kilometres (7.5 mi) at the Auray River's estuary.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Locmariaquer megaliths",
+        "url": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "locmariaquer-megaliths-e3d94134",
+      "kind": "observation",
+      "note": "Er Grah grew from a small cairn, extended north and south to almost 140 m as a trapezoidal mound of stone and earth.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Er Grah tumulus",
+      "quote": "the architecture was stretched to the north and south to reach a length of almost 140 metres, forming this distinctive trapezoidal structure of stone and earth",
+      "source": {
+        "class": "curated",
+        "credit": "Centre des monuments nationaux",
+        "title": "The Er Grah tumulus",
+        "url": "https://www.site-megalithique-locmariaquer.fr/en/discover/the-er-grah-tumulus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "jewel",
+        "ceramic"
+      ],
+      "id": "locmariaquer-megaliths-fa1f9a99",
+      "kind": "observation",
+      "note": "No human remains survive in the acidic soil of Er Grah; flint tools, jewellery and ceramics were found.",
+      "old": -1,
+      "part": "finds",
+      "place": "Er Grah tumulus",
+      "quote": "no human remains have been found in Er-Grah, due to its acidic soil. However, excavations have unearthed flint tools, jewellery, and a ceramics.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Locmariaquer megaliths",
+        "url": "https://en.wikipedia.org/wiki/Locmariaquer_megaliths"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Moreau.henri",
+      "credit": "Moreau.henri · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Locmariaquer megaliths · The southern extension, very level, from the cairn of Er-Grah to Locmariaquer",
+      "license": "CC BY-SA 4.0",
+      "place": "Locmariaquer megaliths",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/033_L%27extension_sud%2C_tr%C3%A8s_aras%C3%A9e%2C_du_cairn_d%27Er-Grah_%C3%A0_Locmariaquer.jpg/500px-033_L%27extension_sud%2C_tr%C3%A8s_aras%C3%A9e%2C_du_cairn_d%27Er-Grah_%C3%A0_Locmariaquer.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:033_L%27extension_sud,_tr%C3%A8s_aras%C3%A9e,_du_cairn_d%27Er-Grah_%C3%A0_Locmariaquer.jpg"
+    },
+    {
+      "author": "Moreau.henri",
+      "credit": "Moreau.henri · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Locmariaquer megaliths · Locmariaquer : trois des morceaux du Grand menhir brisé et, à l'arrière-plan, le cairn d'Er Grah.",
+      "license": "CC BY-SA 4.0",
+      "place": "Locmariaquer megaliths",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/034_Trois_des_morceaux_du_Grand_Menhir_bris%C3%A9.jpg/500px-034_Trois_des_morceaux_du_Grand_Menhir_bris%C3%A9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:034_Trois_des_morceaux_du_Grand_Menhir_bris%C3%A9.jpg"
+    },
+    {
+      "author": "S.Möller",
+      "credit": "S.Möller · Public domain",
+      "kind": "Images",
+      "label": "Locmariaquer megaliths · Locmariaquer - Table des Marchand",
+      "license": "Public domain",
+      "place": "Locmariaquer megaliths",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Bretagne_Morbihan_Locmariaquer_14011.jpg/500px-Bretagne_Morbihan_Locmariaquer_14011.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bretagne_Morbihan_Locmariaquer_14011.jpg"
+    },
+    {
+      "author": "S.Möller",
+      "credit": "S.Möller · Public domain",
+      "kind": "Images",
+      "label": "Locmariaquer megaliths · Locmariaquer - Großer Menhir",
+      "license": "Public domain",
+      "place": "Locmariaquer megaliths",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Bretagne_Morbihan_Locmariaquer_14015.jpg/500px-Bretagne_Morbihan_Locmariaquer_14015.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bretagne_Morbihan_Locmariaquer_14015.jpg"
+    }
+  ],
+  "site": "Locmariaquer megaliths"
+}

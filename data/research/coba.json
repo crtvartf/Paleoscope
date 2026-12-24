@@ -1,0 +1,309 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coba-19c34cc6",
+      "kind": "observation",
+      "note": "The causeway changes direction by more than 3 degrees at 39 points, at most 17.5 degrees.",
+      "old": -1,
+      "part": "Sacbe 1",
+      "place": "Cobá",
+      "quote": "There are 39 locations where the change in direction exceeds 3° (Supplementary Material 3). Of these, the largest change in direction is 17.5°, and the average change is 7.8°.",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coba-1d07d1f8",
+      "kind": "observation",
+      "note": "The causeway averages 9.84 m wide (8.8 to 10.7 m) and 0.82 m high (0.2 to 1.5 m).",
+      "old": -1,
+      "part": "Sacbe 1",
+      "place": "Cobá",
+      "quote": "The average width is 9.84 m, ranging from 8.8 m to 10.7 m (stdev = 0.39 m). The average height is 0.82 m, ranging from 0.2 m to 1.5 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coba-289ccc08",
+      "kind": "observation",
+      "note": "Five gaps totalling 942 m break the causeway.",
+      "old": -1,
+      "part": "Sacbe 1",
+      "place": "Cobá",
+      "quote": "Sacbe 1 has five gaps (Table 1), totaling 942 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coba-3e956b25",
+      "kind": "observation",
+      "note": "Sacbe 1 is 99,072 m long; the straight-line distance between its ends is 98,060 m.",
+      "old": -1,
+      "part": "Sacbe 1",
+      "place": "Cobá",
+      "quote": "Sacbe 1 measures 99,072 m long. If one were to draw a straight line between the Coba and Yaxuna termini, the distance would be 98,060 m and the orientation 93°28’.",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "coba-4b8cd1e3",
+      "kind": "phase",
+      "note": "Carved stelae dates cluster between 613 and 780 CE.",
+      "old": 1387,
+      "part": "stelae",
+      "place": "Cobá",
+      "quote": "A large number of carved stelae from Coba have dates that cluster between AD 613 and 780, with the monumental core emerging in the Early Classic and growing to full elaboration in the Palmas phase (AD 550/600–700/730), as mentioned earlier.",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": 1220
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "coba-645b0b0e",
+      "kind": "observation",
+      "note": "Ixmoja, the tallest pyramid of the Nohoch Mul group, is some 42 metres high.",
+      "old": -1,
+      "part": "pyramid",
+      "place": "Nohoch Mul",
+      "quote": "The site contains a group of large temple pyramids known as the Nohoch Mul, the tallest of which, Ixmoja, is some 42 metres (138 ft) in height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Coba",
+        "url": "https://en.wikipedia.org/wiki/Coba"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "coba-7c863644",
+      "kind": "observation",
+      "note": "A carved panel about 1.0 x 0.7 m showing a bound captive lay on a platform beside the causeway 5 km west of the city.",
+      "old": -1,
+      "part": "Sacbe 1",
+      "place": "Cobá",
+      "quote": "This rectangular panel, approximately 1.0 × 0.7 m, depicts a bound captive and was found on a small platform adjacent to Sacbe 1 that no longer exists but was located 5 km west of the terminus of Sacbe 1 in Coba",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "coba-a903fe77",
+      "kind": "observation",
+      "note": "Eight stelae in the Macanxoc group are better preserved; five show portraits of female rulers.",
+      "old": -1,
+      "part": "Macanxoc group",
+      "place": "Cobá",
+      "quote": "Eight stelae from the Macanxoc area of the site are slightly better preserved than many of the others at Coba, and five contain portraits of female rulers.",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "coba-b64f6167",
+      "kind": "observation",
+      "note": "Small pits cluster along both sides of the causeway, read as limestone and sascab extraction.",
+      "old": -1,
+      "part": "Sacbe 1",
+      "place": "Cobá",
+      "quote": "Lidar imagery reveals many small depressions clustered along the sides of Sacbe 1, likely the result of extraction of limestone and sascab, the materials needed for sacbe construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coba-c3b3446e",
+      "kind": "observation",
+      "note": "Six nearly identical inscribed stone markers stand along the causeway 5 to 13 km west of the city.",
+      "old": -1,
+      "part": "Sacbe 1",
+      "place": "Cobá",
+      "quote": "Villa Rojas recovered six nearly identical inscribed stone dedication markers along the causeway between 5 and 13 km west of Coba that include a glyph for sakbih",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coba-d3901fec",
+      "kind": "observation",
+      "note": "Sacbe 2, a causeway 10 m wide, runs north from the Chumuk Mul group through modest houses.",
+      "old": -1,
+      "part": "causeways",
+      "place": "Cobá",
+      "quote": "This 10 m wide causeway runs from the Chumuk Mul monumental group at the heart of downtown Coba, north through a zone of modest residential structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coba-d7aba583",
+      "kind": "interpretation",
+      "note": "Ardren and colleagues date the causeway to the 6th-8th centuries CE from settlement and inscriptions, with no direct dates.",
+      "old": 1500,
+      "part": "Sacbe 1",
+      "place": "Cobá",
+      "quote": "We have no chronometric dates from the causeway itself, although we believe that available settlement and epigraphic evidence points to its construction and use sometime during the sixth to eighth centuries AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Traci Ardren, Scott R. Hutson, Travis W. Stanton, Patrick Rohrer, Justin P. Lowry · 2025",
+        "title": "Sacbe 1 and Classic Maya Urban Culture",
+        "url": "https://www.cambridge.org/core/product/52B34FE06BCE5EA47B96914A85954B57/core-reader"
+      },
+      "young": 1200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coba-f6b5f21c",
+      "kind": "observation",
+      "note": "Causeways are raised paths edged with stones, filled with smaller stones and topped with sand, shell or plaster.",
+      "old": -1,
+      "part": "causeways",
+      "place": "Cobá",
+      "quote": "They are raised pathways lined with stones on each side and filled with smaller stones and lined with sand, shell, and/or plaster on top.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Coba",
+        "url": "https://en.wikipedia.org/wiki/Coba"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "coba-ffbd6af1",
+      "kind": "interpretation",
+      "note": "Ardren and colleagues propose the queen Lady K'awiil Ajaw built the road to bind Yaxuná and the settlements along it to Cobá.",
+      "old": -1,
+      "part": "Sacbe 1",
+      "place": "Cobá",
+      "quote": "She and her colleagues suggest the road was built by Lady K’awiil Ajaw, the ruler of Cobá at the turn of the seventh century A.D., to connect Cobá and Yaxuná and the settlements situated along the way.",
+      "source": {
+        "class": "independent",
+        "credit": "Archaeology Magazine · 2020",
+        "title": "Lidar Study Reveals Towns Along Sacred Maya Road",
+        "url": "https://archaeology.org/news/2020/02/25/200226-mexico-maya-sacbe"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "O.Mustafin",
+      "credit": "O.Mustafin · CC0",
+      "kind": "Images",
+      "label": "Cobá · Muuch'il Boonilo ob (Painting Complex) in Coba. Temple",
+      "license": "CC0",
+      "place": "Cobá",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Coba1.jpg/500px-Coba1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Coba1.jpg"
+    },
+    {
+      "author": "Ken Thomas",
+      "credit": "Ken Thomas · Public domain",
+      "kind": "Images",
+      "label": "Cobá · This ballcourt is part of the ruins at the Cobá archeological site , and was used for playing a game that had significant religious and political implications for the Mayan people. Photo taken with…",
+      "license": "Public domain",
+      "place": "Cobá",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Coba_Ballcourt-27527.jpg/500px-Coba_Ballcourt-27527.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Coba_Ballcourt-27527.jpg"
+    },
+    {
+      "author": "Ken Thomas",
+      "credit": "Ken Thomas · Public domain",
+      "kind": "Images",
+      "label": "Cobá · The Nohoch Mul pyramid stands 138 feet tall, and is part of the Mayan ruins at the Cobá archeological site . Photo taken with a Panasonic Lumix DMC-FZ50 in Quintana Roo , Mexico .",
+      "license": "Public domain",
+      "place": "Cobá",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Coba_Nohoch_Mul-27527.jpg/500px-Coba_Nohoch_Mul-27527.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Coba_Nohoch_Mul-27527.jpg"
+    },
+    {
+      "author": "Ken Thomas",
+      "credit": "Ken Thomas · Public domain",
+      "kind": "Images",
+      "label": "Cobá · Miles and miles of jungle, as seen from the top of the Mayan Nohoch Mul pyramid on the northen edge of the Cobá archeological site in Quintana Roo , Mexico . Panoramic image compiled with Autostitch…",
+      "license": "Public domain",
+      "place": "Cobá",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Coba_Noloch_Mull_Pano-27527.jpg/500px-Coba_Noloch_Mull_Pano-27527.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Coba_Noloch_Mull_Pano-27527.jpg"
+    }
+  ],
+  "site": "Cobá"
+}

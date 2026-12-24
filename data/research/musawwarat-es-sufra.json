@@ -1,0 +1,322 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "musawwarat-es-sufra-08404e99",
+      "kind": "observation",
+      "note": "The Great Hafir basin was originally about 150 m in diameter and about 15 m deep.",
+      "old": -1,
+      "part": "water management",
+      "place": "Musawwarat es-Sufra",
+      "quote": "Excavations and geoelectrical measurements have shown the reservoir basin of the Great Hafir to have originally been about 150 m in diameter and about 15 m deep.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Mission to Musawwarat, Humboldt-Universität zu Berlin",
+        "title": "The Great Hafir",
+        "url": "https://musawwarat.com/about-musawwarat/the-great-hafir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "waterworks"
+      ],
+      "id": "musawwarat-es-sufra-0f948ec9",
+      "kind": "phase",
+      "note": "Radiocarbon dates place the building of the Great Hafir between the 6th and 4th centuries BC.",
+      "old": 2600,
+      "part": "water management",
+      "place": "Musawwarat es-Sufra",
+      "quote": "14C-dates indicate that the Great Hafir was built between the 6 th and the 4 th centuries BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Mission to Musawwarat, Humboldt-Universität zu Berlin",
+        "title": "The Great Hafir",
+        "url": "https://musawwarat.com/about-musawwarat/the-great-hafir"
+      },
+      "young": 2300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "musawwarat-es-sufra-1d2a6ff1",
+      "kind": "observation",
+      "note": "Up to three earlier central buildings were torn down and their wall stone reused in later rebuilding.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Musawwarat es-Sufra",
+      "quote": "Remains of early building periods, including up to three predecessor Central Temples, were deliberately torn down in antiquity to make way for phases of re-building and enlargements.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Mission to Musawwarat, Humboldt-Universität zu Berlin",
+        "title": "The Great Enclosure",
+        "url": "https://musawwarat.com/about-musawwarat/the-great-enclosure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "musawwarat-es-sufra-31b06d91",
+      "kind": "observation",
+      "note": "The Great Enclosure extends over about 240 by 200 m and has no formal inscriptions.",
+      "old": -1,
+      "part": "Great Enclosure",
+      "place": "Musawwarat es-Sufra",
+      "quote": "The building complex, which extends over c. 240x200m, has retained its mystery due to its unique architecture and its lack of formal inscriptions.",
+      "source": {
+        "class": "curated",
+        "credit": "C. Kleinitz, A. Verbovsek, Institut für Archäologie, Humboldt-Universität zu Berlin",
+        "title": "Musawwarat es-Sufra (Sudan): Forschung und Kulturerhalt",
+        "url": "https://www.archaeologie.hu-berlin.de/de/aknoa/forschung-und-projekte/projekte/musawwarat-es-sufra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "musawwarat-es-sufra-34e29fa6",
+      "kind": "phase",
+      "note": "Most standing buildings were raised under King Arnekhamani, about 235-218 BC.",
+      "old": 2235,
+      "part": "chronology",
+      "place": "Musawwarat es-Sufra",
+      "quote": "most of the standing structures seen today were constructed in the Early Meroitic period, with major building activity taking place under King Arnekhamani (c. 235-218BC).",
+      "source": {
+        "class": "curated",
+        "credit": "C. Kleinitz, A. Verbovsek, Institut für Archäologie, Humboldt-Universität zu Berlin",
+        "title": "Musawwarat es-Sufra (Sudan): Forschung und Kulturerhalt",
+        "url": "https://www.archaeologie.hu-berlin.de/de/aknoa/forschung-und-projekte/projekte/musawwarat-es-sufra"
+      },
+      "young": 2218
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "musawwarat-es-sufra-35d1044b",
+      "kind": "observation",
+      "note": "The Great Enclosure is built mostly of small sandstone blocks from local quarries in the surrounding hills.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Musawwarat es-Sufra",
+      "quote": "The Great Enclosure is built from mostly small-sized, sandstone blocks which derive from local quarries, situated in the hills surrounding the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Mission to Musawwarat, Humboldt-Universität zu Berlin",
+        "title": "The Great Enclosure",
+        "url": "https://musawwarat.com/about-musawwarat/the-great-enclosure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "musawwarat-es-sufra-4be56370",
+      "kind": "observation",
+      "note": "The Great Hafir embankment is about 250 m in diameter and still stands up to 8 m high.",
+      "old": -1,
+      "part": "water management",
+      "place": "Musawwarat es-Sufra",
+      "quote": "The embankment of the Great Hafir is a landmark at Musawwarat even today – it has a diameter of c. 250 m and still stands up to 8 m high above the surrounding landscape.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Mission to Musawwarat, Humboldt-Universität zu Berlin",
+        "title": "The Great Hafir",
+        "url": "https://musawwarat.com/about-musawwarat/the-great-hafir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "musawwarat-es-sufra-7857a957",
+      "kind": "observation",
+      "note": "The Lion Temple collapsed in antiquity, possibly on weak foundations; its fallen carved sandstone blocks stayed unweathered.",
+      "old": -1,
+      "part": "collapse",
+      "place": "Lion Temple",
+      "quote": "The Lion Temple had already collapsed in antiquity, shortly after its construction, possibly due to insufficient foundations. Its decorated sandstone blocks were in an exceptionally good condition, untouched by wind and sand abrasion",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Mission to Musawwarat, Humboldt-Universität zu Berlin",
+        "title": "The Lion Temple",
+        "url": "https://musawwarat.com/about-musawwarat/the-lion-temple"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "musawwarat-es-sufra-7dce13d7",
+      "kind": "interpretation",
+      "note": "Proposed purposes for the Great Enclosure range from an elephant training station to a palace, pilgrimage centre or main sanctuary of Apedemak; it remains debated.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Musawwarat es-Sufra",
+      "quote": "While many opinions as to its purpose have been voiced, including an elephant training station, a desert palace, a pilgrimage centre, a national shrine and the main sanctuary of Apedemak, the function of the Great Enclosure is still debated",
+      "source": {
+        "class": "curated",
+        "credit": "C. Kleinitz, A. Verbovsek, Institut für Archäologie, Humboldt-Universität zu Berlin",
+        "title": "Musawwarat es-Sufra (Sudan): Forschung und Kulturerhalt",
+        "url": "https://www.archaeologie.hu-berlin.de/de/aknoa/forschung-und-projekte/projekte/musawwarat-es-sufra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "musawwarat-es-sufra-a8328786",
+      "kind": "observation",
+      "note": "Water ducts run from the Great and Small Hafir to the Great Enclosure.",
+      "old": -1,
+      "part": "water management",
+      "place": "Musawwarat es-Sufra",
+      "quote": "Water ducts leading from both the Great and the Small Hafir to the Great Enclosure testify to the use of both reservoirs for the water supply of this monument.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Mission to Musawwarat, Humboldt-Universität zu Berlin",
+        "title": "The Great Hafir",
+        "url": "https://musawwarat.com/about-musawwarat/the-great-hafir"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "musawwarat-es-sufra-bc0d12c8",
+      "kind": "observation",
+      "note": "Another figure gives the reservoir as 250 m in diameter and dug 6.3 m into the ground.",
+      "old": -1,
+      "part": "water management",
+      "place": "Musawwarat es-Sufra",
+      "quote": "It is 250 metres (820 ft) in diameter and excavated 6.3 metres (21 ft) into the ground.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Musawwarat es-Sufra",
+        "url": "https://en.wikipedia.org/wiki/Musawwarat_es-Sufra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "musawwarat-es-sufra-cac6f101",
+      "kind": "observation",
+      "note": "The Great Enclosure groups three buildings, partly on artificial terraces, linked by ramps, corridors and passages and ringed by large walled courtyards.",
+      "old": -1,
+      "part": "Great Enclosure",
+      "place": "Musawwarat es-Sufra",
+      "quote": "The Great Enclosure is an architecturally unique assemblage which comprises three temples, partly erected on artificial terraces, connected by ramps, corridors and passages, and surrounded by huge walled courtyards.",
+      "source": {
+        "class": "curated",
+        "credit": "Archaeological Mission to Musawwarat, Humboldt-Universität zu Berlin",
+        "title": "The Great Enclosure",
+        "url": "https://musawwarat.com/about-musawwarat/the-great-enclosure"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "musawwarat-es-sufra-f34304a2",
+      "kind": "observation",
+      "note": "The Lion Temple is a single room 14.21 m long, 9.13 m wide and 4.7 m high, with a pylon and six drum columns.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Lion Temple",
+      "quote": "The Lion Temple is a single-chambered rectangular 14.21 metres (46.6 ft) in length, 9.13 metres (30.0 ft) in width and 4.7 metres (15 ft) in height temple with pylon and six columns made of drums.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Musawwarat es-Sufra",
+        "url": "https://en.wikipedia.org/wiki/Musawwarat_es-Sufra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "statue"
+      ],
+      "id": "musawwarat-es-sufra-fbc43ace",
+      "kind": "observation",
+      "note": "The Great Enclosure carries elephant and lion figures and a large body of pictorial and written graffiti.",
+      "old": -1,
+      "part": "Great Enclosure",
+      "place": "Musawwarat es-Sufra",
+      "quote": "The nearby Great Enclosure is a maze of temples, rooms, corridors and courtyards, and it boasts intricate architectural decoration including elephant and lion figures as well as a rich corpus of ancient pictorial and textual graffiti",
+      "source": {
+        "class": "curated",
+        "credit": "C. Kleinitz, A. Verbovsek, Institut für Archäologie, Humboldt-Universität zu Berlin",
+        "title": "Musawwarat es-Sufra (Sudan): Forschung und Kulturerhalt",
+        "url": "https://www.archaeologie.hu-berlin.de/de/aknoa/forschung-und-projekte/projekte/musawwarat-es-sufra"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Hans Birger Nilsen",
+      "credit": "Hans Birger Nilsen · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Musawwarat es-Sufra · Apedemak temple in Musawwarat es-sufra (11)",
+      "license": "CC BY-SA 2.0",
+      "place": "Musawwarat es-Sufra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Apedemak_temple_in_Musawwarat_es-sufra_%2811%29_%2833736823760%29.jpg/500px-Apedemak_temple_in_Musawwarat_es-sufra_%2811%29_%2833736823760%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Apedemak_temple_in_Musawwarat_es-sufra_(11)_(33736823760).jpg"
+    },
+    {
+      "author": "Vaido Otsar",
+      "credit": "Vaido Otsar · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Musawwarat es-Sufra · Apedemak (lion) temple in Musawwarat es-sufra",
+      "license": "CC BY-SA 4.0",
+      "place": "Musawwarat es-Sufra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Apedemak_temple_in_Musawwarat_es-sufra_2018.jpg/500px-Apedemak_temple_in_Musawwarat_es-sufra_2018.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Apedemak_temple_in_Musawwarat_es-sufra_2018.jpg"
+    },
+    {
+      "author": "Joe Mabel",
+      "credit": "Joe Mabel · Public domain",
+      "kind": "Images",
+      "label": "Musawwarat es-Sufra · Sandstone high relief, from the Temple of Apedemak depicting two lion deities and Amun as a ram. Musawwarat es-Sufra, Upper Nubia, Sudan, Meroitic Period, late third century BCE. Fritz Hintze…",
+      "license": "Public domain",
+      "place": "Musawwarat es-Sufra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Architectural_element_from_a_temple_depicting_two_lion_deities_and_Amun_as_a_ram_01.jpg/500px-Architectural_element_from_a_temple_depicting_two_lion_deities_and_Amun_as_a_ram_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Architectural_element_from_a_temple_depicting_two_lion_deities_and_Amun_as_a_ram_01.jpg"
+    },
+    {
+      "author": "erdbeernaut",
+      "credit": "erdbeernaut · CC0",
+      "kind": "Images",
+      "label": "Musawwarat es-Sufra · Der große Hafir von Musawwarat fungiert jetzt als Tränke für die Tiere und Herden in der Region",
+      "license": "CC0",
+      "place": "Musawwarat es-Sufra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Der_gro%C3%9Fe_Hafir_von_Musawwarat_fungiert_jetzt_als_Tr%C3%A4nke_f%C3%BCr_die_Tiere_und_Herden_in_der_Region.jpg/500px-Der_gro%C3%9Fe_Hafir_von_Musawwarat_fungiert_jetzt_als_Tr%C3%A4nke_f%C3%BCr_die_Tiere_und_Herden_in_der_Region.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Der_gro%C3%9Fe_Hafir_von_Musawwarat_fungiert_jetzt_als_Tr%C3%A4nke_f%C3%BCr_die_Tiere_und_Herden_in_der_Region.jpg"
+    }
+  ],
+  "site": "Musawwarat es-Sufra"
+}

@@ -1,0 +1,305 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-07276851",
+      "kind": "observation",
+      "note": "Only a wall segment and a parallel wall segment remain of the Wright Square.",
+      "old": -1,
+      "part": "present state",
+      "place": "Newark Earthworks",
+      "quote": "What remains of Wright Square is a segment of wall and a segment of parallel wall that led to what would have been the Cherry Valley Ellipse.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "newark-earthworks-1a04c12b",
+      "kind": "observation",
+      "note": "The circle-octagon axis runs from the centre of Observatory Mound 38 degrees north of east.",
+      "old": -1,
+      "part": "Octagon",
+      "place": "Newark Earthworks",
+      "quote": "The precise geometry of Newark’s circle-octagon centers on its axial center line, beginning at the center of the Observatory Mound and pointing 38 degrees north of east.",
+      "source": {
+        "class": "curated",
+        "credit": "Newark Earthworks Center, The Ohio State University",
+        "title": "2024 Octagon Open Houses",
+        "url": "https://earthworks.osu.edu/story/2024-octagon-open-houses"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-40d6d4aa",
+      "kind": "phase",
+      "note": "The builders of the Ohio earthworks are placed between 1 and 400 CE.",
+      "old": 1999,
+      "part": "construction sequence and reuse",
+      "place": "Newark Earthworks",
+      "quote": "who lived in small, dispersed, egalitarian groups, between 1 and 400 CE, amongst the river valleys of what is now southern and central Ohio.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Hopewell Ceremonial Earthworks",
+        "url": "https://whc.unesco.org/en/list/1689/"
+      },
+      "young": 1600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-68c8d5b2",
+      "kind": "observation",
+      "note": "The Wright Square enclosed 20 acres with walls averaging 931 feet (284 m) long.",
+      "old": -1,
+      "part": "Wright Square",
+      "place": "Newark Earthworks",
+      "quote": "The Wright Square was a geometrically near-perfect 20 acres square enclosure with walls averaging 931 feet (284 m) in length.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-8e393137",
+      "kind": "phase",
+      "note": "The complex was built between 100 BCE and 400 CE and covered about 3,000 acres (1,200 ha).",
+      "old": 2100,
+      "part": "general",
+      "place": "Newark Earthworks",
+      "quote": "This complex, built by the Hopewell culture between 100 BCE and 400 CE, contains the largest earthen enclosures in the world, and was about 3,000 acres (1,200 ha) in total extent.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": 1600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "newark-earthworks-9208f352",
+      "kind": "observation",
+      "note": "Eagle Mound covers a rectangular multi-post building with a central hearth and a T-shaped screening fence.",
+      "old": -1,
+      "part": "Great Circle",
+      "place": "Newark Earthworks",
+      "quote": "Instead, Eagle Mound had been constructed over a rectangular, multi-post building with a central hearth and screening fence arranged in a T shaped manner.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-a19d11f2",
+      "kind": "observation",
+      "note": "A moat 5 feet (1.5 m) deep lies inside walls 8 feet (2.4 m) high, higher still at the entrance.",
+      "old": -1,
+      "part": "Great Circle",
+      "place": "Newark Earthworks",
+      "quote": "A 5-foot (1.5 m) deep moat is encompassed by walls that are 8 feet (2.4 m) high; at the entrance, the dimensions are even more grand.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "newark-earthworks-a1cf02bd",
+      "kind": "observation",
+      "note": "Seen from Observatory Mound, the northernmost moonrise of the 18.6-year cycle falls within half a degree of the octagon's centre.",
+      "old": -1,
+      "part": "Octagon",
+      "place": "Newark Earthworks",
+      "quote": "When viewed from the observatory mound, the moon rises at that time within one-half of a degree of the octagon's exact center.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-be263bdb",
+      "kind": "interpretation",
+      "note": "Earlham College researchers concluded in 1982 that the Octagon was built to track the moon's 18.6-year cycle.",
+      "old": -1,
+      "part": "Octagon",
+      "place": "Newark Earthworks",
+      "quote": "In 1982 researchers from Earlham College in Richmond, Indiana concluded that the complex was a lunar observatory, designed to track motions of the moon, including the northernmost point of the 18.6-year cycle of the lunar orbit.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-c90f3eab",
+      "kind": "observation",
+      "note": "The Octagon joins a circular enclosure 1,054 feet in diameter.",
+      "old": -1,
+      "part": "Octagon",
+      "place": "Newark Earthworks",
+      "quote": "The Octagon is connected to a perfectly circular enclosure 1,054 feet in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Newark Earthworks Center, The Ohio State University",
+        "title": "2024 Octagon Open Houses",
+        "url": "https://earthworks.osu.edu/story/2024-octagon-open-houses"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-cb3907b3",
+      "kind": "observation",
+      "note": "Less than 10 percent survives, 206 acres (83 ha) in all.",
+      "old": -1,
+      "part": "present state",
+      "place": "Newark Earthworks",
+      "quote": "Less than 10 percent of the total site has been preserved since European-American settlement; this area contains a total of 206 acres (83 ha).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-e047ddfb",
+      "kind": "observation",
+      "note": "The Great Circle is 1,200 feet (370 m) wide.",
+      "old": -1,
+      "part": "Great Circle",
+      "place": "Newark Earthworks",
+      "quote": "The 1,200-foot (370 m)-wide Newark Earthworks Great Circle (located in Heath, OH) is one of the largest circular earthworks in the Americas, at least in construction effort.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-e08ebf77",
+      "kind": "observation",
+      "note": "Three preserved sections remain: the Great Circle, the Octagon and the Wright Earthworks.",
+      "old": -1,
+      "part": "general",
+      "place": "Newark Earthworks",
+      "quote": "The Newark Earthworks in Newark and Heath, Ohio, consist of three sections of preserved earthworks: the Great Circle Earthworks, the Octagon Earthworks, and the Wright Earthworks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "newark-earthworks-f015e0de",
+      "kind": "observation",
+      "note": "The Octagon has eight walls 550 feet (170 m) long and 5 to 6 feet (1.5 to 1.8 m) high.",
+      "old": -1,
+      "part": "Octagon",
+      "place": "Newark Earthworks",
+      "quote": "The Octagon has eight 550-foot (170 m)-long walls, from 5 feet (1.5 m) to 6 feet (1.8 m) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Newark Earthworks",
+        "url": "https://en.wikipedia.org/wiki/Newark_Earthworks"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "A21sauce",
+      "credit": "A21sauce · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Newark Earthworks · A mound in the Great Circle Earthwork in Heath of the Newark Earthworks",
+      "license": "CC BY-SA 4.0",
+      "place": "Newark Earthworks",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/A_Mound_in_the_Great_Circle_Earthworks%2C_Heath.jpg/500px-A_Mound_in_the_Great_Circle_Earthworks%2C_Heath.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Mound_in_the_Great_Circle_Earthworks,_Heath.jpg"
+    },
+    {
+      "author": "Nyttend",
+      "credit": "Nyttend · Public domain",
+      "kind": "Images",
+      "label": "Newark Earthworks · Opening of a ditch on the southern side of the gate to the Great Circle Earthworks in Newark , Ohio , United States ; note the nearby person for scale. Along with the Octagon and Wright Earthworks,…",
+      "license": "Public domain",
+      "place": "Newark Earthworks",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/End_of_a_ditch_at_the_Great_Circle_in_Newark.jpg/500px-End_of_a_ditch_at_the_Great_Circle_in_Newark.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:End_of_a_ditch_at_the_Great_Circle_in_Newark.jpg"
+    },
+    {
+      "author": "Ericplayzbass",
+      "credit": "Ericplayzbass · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Newark Earthworks · View along the large main wall and the moat from the outside of the Great Circle. The break in the wall - the traditional entrance - is visible in the far distance.",
+      "license": "CC BY-SA 4.0",
+      "place": "Newark Earthworks",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Newark_Earthworks_Wall_and_Moat.jpg/500px-Newark_Earthworks_Wall_and_Moat.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Newark_Earthworks_Wall_and_Moat.jpg"
+    },
+    {
+      "author": "Blervis",
+      "credit": "Blervis · CC BY 4.0",
+      "kind": "Images",
+      "label": "Newark Earthworks · Central mound at the Newark Great Circle, part of the Newark Earthworks and Hopewell Ceremonial Earthworks World Heritage Site. Depicts a human male, approximately 6 feet tall atop the mound in May…",
+      "license": "CC BY 4.0",
+      "place": "Newark Earthworks",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Newark_Great_Circle_Central_Mound.jpg/500px-Newark_Great_Circle_Central_Mound.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Newark_Great_Circle_Central_Mound.jpg"
+    }
+  ],
+  "site": "Newark Earthworks"
+}

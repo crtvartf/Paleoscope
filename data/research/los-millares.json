@@ -1,0 +1,315 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "metal",
+        "ceramic"
+      ],
+      "id": "los-millares-006aab82",
+      "kind": "observation",
+      "note": "Tombs held communal burials and human remains of up to thirty and sometimes more than a hundred people, with copper, stone, bone, pottery, flint, ivory and ostrich-egg shell objects.",
+      "old": -1,
+      "part": "cemetery",
+      "place": "Los Millares",
+      "quote": "Communal burials, normally of up to thirty and exceptionally more than one hundred individuals, were placed in these tombs, along with artifacts of copper, stone, bone, pottery, flint, and nonlocal materials such as ivory and ostrich-egg shell (both from North Africa).",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Chapman · 2004",
+        "title": "Los Millares (Ancient Europe, 8000 B.C. to A.D. 1000: Encyclopedia of the Barbarian World)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/los-millares"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "los-millares-12299cbb",
+      "kind": "observation",
+      "note": "The main entrance had two walls projecting 12.5 m beyond the wall and traces of an outer ditch.",
+      "old": -1,
+      "part": "fortifications",
+      "place": "Los Millares",
+      "quote": "At its peak the main entrance consisted of a barbican structure, with two walls projecting 12.5 meters beyond the wall, and traces of an external ditch.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Chapman · 2004",
+        "title": "Los Millares (Ancient Europe, 8000 B.C. to A.D. 1000: Encyclopedia of the Barbarian World)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/los-millares"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "los-millares-17fa73aa",
+      "kind": "observation",
+      "note": "Fort 1 has a central tower, two concentric bastioned walls enclosing 30 m and two ditches enclosing 50 m.",
+      "old": -1,
+      "part": "Fort 1",
+      "place": "Los Millares",
+      "quote": "Fort 1, which was constructed in more than one phase and consisted of a central tower, two concentric walls with external bastions, and two external ditches. The area enclosed by the walls had a diameter of 30 meters, whereas the area within the outer ditch was 50 meters wide.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Chapman · 2004",
+        "title": "Los Millares (Ancient Europe, 8000 B.C. to A.D. 1000: Encyclopedia of the Barbarian World)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/los-millares"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "los-millares-28db8916",
+      "kind": "observation",
+      "note": "The Andalusian heritage service gives most tomb chambers as circular, 3 to 6 m across, sometimes with side niches.",
+      "old": -1,
+      "part": "cemetery",
+      "place": "Los Millares",
+      "quote": "Las tumbas son colectivas. La mayoría constan de una cámara circular de entre 3 y 6 metros de diámetro que a veces presenta diversos nichos laterales.",
+      "source": {
+        "class": "curated",
+        "credit": "Junta de Andalucía · Consejería de Cultura",
+        "title": "Enclave Arqueológico Los Millares",
+        "url": "https://www.juntadeandalucia.es/cultura/enclaves/enclave-arqueologico-de-los-millares"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "los-millares-377bf4c0",
+      "kind": "observation",
+      "note": "The site has a settlement with four concentric walls, a cemetery and 13 small forts on both sides of the Rambla de Huéchar.",
+      "old": -1,
+      "part": "general",
+      "place": "Los Millares",
+      "quote": "Se compone de un poblado con cuatro líneas de murallas concéntricas, una necrópolis de tumbas colectivas y un conjunto de 13 fortines, situados a ambos lados de la rambla de Huéchar",
+      "source": {
+        "class": "curated",
+        "credit": "Junta de Andalucía · Consejería de Cultura",
+        "title": "Enclave Arqueológico Los Millares",
+        "url": "https://www.juntadeandalucia.es/cultura/enclaves/enclave-arqueologico-de-los-millares"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "los-millares-41f55fc4",
+      "kind": "observation",
+      "note": "The outer wall lies about 50 m further out and runs more than 400 m across the promontory.",
+      "old": -1,
+      "part": "fortifications",
+      "place": "Los Millares",
+      "quote": "The fourth, exterior wall lies some 50 meters farther out and seals off access to the settlement from one side (on the River Andarax) to the other side (the Rambla de Huéchar) of the promontory, a distance of more than 400 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Chapman · 2004",
+        "title": "Los Millares (Ancient Europe, 8000 B.C. to A.D. 1000: Encyclopedia of the Barbarian World)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/los-millares"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "los-millares-48e015f1",
+      "kind": "observation",
+      "note": "More than 80 dry-stone tombs with chambers 3 to 4 m across, false vaults and passages lie under mounds of stone and earth.",
+      "old": -1,
+      "part": "cemetery",
+      "place": "Los Millares",
+      "quote": "a cemetery of more than 80 megalithic stone tombs, the majority of which had central chambers of 3 to 4 meters in diameter, with false vaults and entrance passages. The tombs were built using dry-stone construction and covered with retaining mounds of stone and earth.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Chapman · 2004",
+        "title": "Los Millares (Ancient Europe, 8000 B.C. to A.D. 1000: Encyclopedia of the Barbarian World)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/los-millares"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "los-millares-53d450fc",
+      "kind": "phase",
+      "note": "Burials began in 3219-3124 cal BC, up to 230 years before the settlement was founded.",
+      "old": 5219,
+      "part": "cemetery",
+      "place": "Los Millares",
+      "quote": "(i) that mortuary activity began in last centuries of the 4th millennium cal BC (3219–3124 cal BC, 68% probability), preceding the settlement foundation by up to 230 years",
+      "source": {
+        "class": "curated",
+        "credit": "Aranda Jiménez, Díaz-Zorita Bonilla, Hamilton et al. · 2020",
+        "title": "The radiocarbon chronology and temporality of the megalithic cemetery of Los Millares (Almería, Spain)",
+        "url": "https://link.springer.com/article/10.1007/s12520-020-01057-7"
+      },
+      "young": 5124
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "los-millares-70ed3de7",
+      "kind": "observation",
+      "note": "The settlement covers 5 hectares inside four dry-stone walls.",
+      "old": -1,
+      "part": "fortifications",
+      "place": "Los Millares",
+      "quote": "The settlement itself occupies an area of 5 hectares and was fortified by four dry-stone walls, which have either been excavated or are visible from aerial photographs.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Chapman · 2004",
+        "title": "Los Millares (Ancient Europe, 8000 B.C. to A.D. 1000: Encyclopedia of the Barbarian World)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/los-millares"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "los-millares-7cd8dbe4",
+      "kind": "interpretation",
+      "note": "Aranda Jiménez and colleagues read the dates as forts built when most of the settlement was abandoned, with all activity ending before about 2200 cal BC.",
+      "old": -1,
+      "part": "general",
+      "place": "Los Millares",
+      "quote": "(iii) that “forts” were built when most of the settlement was abandoned and only the inner enclosure would remain inhabited; and (iv) that the end of the funerary and housing activities occurred in similar chronological intervals, before ca. 2200 cal BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Aranda Jiménez, Díaz-Zorita Bonilla, Hamilton et al. · 2020",
+        "title": "The radiocarbon chronology and temporality of the megalithic cemetery of Los Millares (Almería, Spain)",
+        "url": "https://link.springer.com/article/10.1007/s12520-020-01057-7"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "los-millares-9a436a61",
+      "kind": "phase",
+      "note": "Radiocarbon dating shows one wall collapsed and was rebuilt around 3025 BC.",
+      "old": 5025,
+      "part": "fortifications",
+      "place": "Los Millares",
+      "quote": "Radiocarbon dating has established that one wall collapsed and was rebuilt around 3025 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Los Millares",
+        "url": "https://en.wikipedia.org/wiki/Los_Millares"
+      },
+      "young": 5025
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "los-millares-c8792741",
+      "kind": "observation",
+      "note": "Bastions stand every 11 to 15 m on the outer wall; two held copper-working debris.",
+      "old": -1,
+      "part": "fortifications",
+      "place": "Los Millares",
+      "quote": "External bastions are located at 11- to 15-meter intervals, and in two cases they contain evidence for copperworking.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Chapman · 2004",
+        "title": "Los Millares (Ancient Europe, 8000 B.C. to A.D. 1000: Encyclopedia of the Barbarian World)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/los-millares"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "los-millares-cd775276",
+      "kind": "observation",
+      "note": "The third wall, rebuilt in at least five phases, reaches 9 m thick with external towers some more than 6 m in diameter.",
+      "old": -1,
+      "part": "fortifications",
+      "place": "Los Millares",
+      "quote": "as a result of at least five phases of rebuilding, the wall reaches a maximum thickness of 9 meters and has external towers, some of which are more than 6 meters in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Robert Chapman · 2004",
+        "title": "Los Millares (Ancient Europe, 8000 B.C. to A.D. 1000: Encyclopedia of the Barbarian World)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/los-millares"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "los-millares-e8f902dd",
+      "kind": "observation",
+      "note": "The site covers 2 hectares with three concentric stone walls; the outer runs more than 200 m with 19 bastions and a gate with foreworks.",
+      "old": -1,
+      "part": "fortifications",
+      "place": "Los Millares",
+      "quote": "The site covers 2 hectares (4.9 acres) and comprises three concentric lines of stone walls, the outer ring the largest, running more than 200 meters (650 feet) with 19 'bastions' and a gate guarded by foreworks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Los Millares",
+        "url": "https://en.wikipedia.org/wiki/Los_Millares"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Miguel Hermoso Cuesta",
+      "credit": "Miguel Hermoso Cuesta · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Los Millares · Madrid, M.A.N. Cuenco de Almizaraque, cultura de Los Millares.",
+      "license": "CC BY-SA 4.0",
+      "place": "Los Millares",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Cuenco_Almizaraque_M.A.N..JPG/500px-Cuenco_Almizaraque_M.A.N..JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Cuenco_Almizaraque_M.A.N..JPG"
+    },
+    {
+      "author": "José-Manuel Benito Álvarez —> Locutus Borg",
+      "credit": "José-Manuel Benito Álvarez —> Locutus Borg · CC BY-SA 2.5",
+      "kind": "Images",
+      "label": "Los Millares · Cuenco oculado de Los Millares, Almería (España)",
+      "license": "CC BY-SA 2.5",
+      "place": "Los Millares",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Cuenco_oculado-Los_Millares.JPG/500px-Cuenco_oculado-Los_Millares.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Cuenco_oculado-Los_Millares.JPG"
+    },
+    {
+      "author": "Miguel Hermoso Cuesta",
+      "credit": "Miguel Hermoso Cuesta · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Los Millares · Madrid, M.A.N. Cuenco de la cultura de Los Millares.",
+      "license": "CC BY-SA 4.0",
+      "place": "Los Millares",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Cuenco_soles_M.A.N..JPG/500px-Cuenco_soles_M.A.N..JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Cuenco_soles_M.A.N..JPG"
+    },
+    {
+      "author": "Dorieo",
+      "credit": "Dorieo · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Los Millares · Cuentas de collar de hueso, piedra y concha. Los Millares, sepultura 12. Edad del Cobre. Museo Arqueológico Nacional.",
+      "license": "CC BY-SA 4.0",
+      "place": "Los Millares",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Cuentas_de_collar_de_hueso%2C_piedra_y_concha._Los_Millares%2C_sepultura_12._Edad_del_Cobre_-_M.A.N.jpg/500px-Cuentas_de_collar_de_hueso%2C_piedra_y_concha._Los_Millares%2C_sepultura_12._Edad_del_Cobre_-_M.A.N.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cuentas_de_collar_de_hueso,_piedra_y_concha._Los_Millares,_sepultura_12._Edad_del_Cobre_-_M.A.N.jpg"
+    }
+  ],
+  "site": "Los Millares"
+}

@@ -1,0 +1,298 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "shravanabelagola-096903ea",
+      "kind": "observation",
+      "note": "Creepers are carved winding up the legs and arms, and anthills are carved at the feet.",
+      "old": -1,
+      "part": "carving",
+      "place": "Gommateshwara statue",
+      "quote": "Creepers and vines are depicted winding up his legs and arms, and anthills are carved at his feet",
+      "source": {
+        "class": "independent",
+        "credit": "Ananya Rao · karnataka.com · 2026",
+        "title": "Gomateshwara Statue At Shravanabelagola: History, Height & Symbolism",
+        "url": "https://www.karnataka.com/shravanabelagola/gomateshwara-statue-at-shravanabelagola/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "shravanabelagola-1dbea6d8",
+      "kind": "observation",
+      "note": "The statue is 58 feet tall and monolithic, standing on Vindhyagiri.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Gommateshwara statue",
+      "quote": "The 58-feet tall monolithic statue of Gommateshwara is located on Vindyagiri. It is considered to be the world's largest monolithic statue.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Shravanabelagola",
+        "url": "https://en.wikipedia.org/wiki/Shravanabelagola"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "shravanabelagola-2195901e",
+      "kind": "observation",
+      "note": "The statue was carved out of a great rock standing on the top of Vindhyagiri hill.",
+      "old": -1,
+      "part": "quarry and setting",
+      "place": "Gommateshwara statue",
+      "quote": "the image was carved out a great rock which stood on the top of the Vindhyagiri hillat Sravana-Belagola",
+      "source": {
+        "class": "curated",
+        "credit": "Vilas A. Sangave · Jainworld",
+        "title": "Gommatesvara Image of Sravana-Belagola (The Sacred Sravana-Belagola)",
+        "url": "https://jainworld.com/library/jain-books/books-on-line/jainworld-books-in-indian-languages/the-sacred-sravana-belagola/gommatesvara-image-of-sravana-belagla/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype"
+      ],
+      "id": "shravanabelagola-23a6caea",
+      "kind": "observation",
+      "note": "The statue is about 57 feet (roughly 17 metres) tall and carved from a single block of fine-grained grey granite.",
+      "old": -1,
+      "part": "stone",
+      "place": "Gommateshwara statue",
+      "quote": "The Gomateshwara statue at Shravanabelagola rises to about 57 feet (roughly 17 metres) and is carved from a single block of fine-grained grey granite.",
+      "source": {
+        "class": "independent",
+        "credit": "Ananya Rao · karnataka.com · 2026",
+        "title": "Gomateshwara Statue At Shravanabelagola: History, Height & Symbolism",
+        "url": "https://www.karnataka.com/shravanabelagola/gomateshwara-statue-at-shravanabelagola/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shravanabelagola-39107200",
+      "kind": "observation",
+      "note": "Over 600 rock-cut steps lead up Vindhyagiri hill to the statue.",
+      "old": -1,
+      "part": "access",
+      "place": "Shravanabelagola",
+      "quote": "To reach the Gomateshwara statue at Shravanabelagola, visitors climb over 600 rock-cut steps up Vindhyagiri hill.",
+      "source": {
+        "class": "independent",
+        "credit": "Ananya Rao · karnataka.com · 2026",
+        "title": "Gomateshwara Statue At Shravanabelagola: History, Height & Symbolism",
+        "url": "https://www.karnataka.com/shravanabelagola/gomateshwara-statue-at-shravanabelagola/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shravanabelagola-8b215e48",
+      "kind": "interpretation",
+      "note": "B. Lewis Rice first proposed 983 CE for the consecration, a date long accepted before 981 CE replaced it.",
+      "old": -1,
+      "part": "dating",
+      "place": "Gommateshwara statue",
+      "quote": "B Lewis Rice, the Director of Archaeological Researches in Mysore, was the first to suggest the year 983 A.D., as the year of the consecration of the image",
+      "source": {
+        "class": "curated",
+        "credit": "Vilas A. Sangave · Jainworld",
+        "title": "Gommatesvara Image of Sravana-Belagola (The Sacred Sravana-Belagola)",
+        "url": "https://jainworld.com/library/jain-books/books-on-line/jainworld-books-in-indian-languages/the-sacred-sravana-belagola/gommatesvara-image-of-sravana-belagla/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shravanabelagola-b29c3bda",
+      "kind": "phase",
+      "note": "The consecration date of 13 March 981 CE is now generally accepted.",
+      "old": 1019,
+      "part": "dating",
+      "place": "Gommateshwara statue",
+      "quote": "Out of these dates, now the date Sunday, the 13th of March, 981 A.D. has been generally accepted.",
+      "source": {
+        "class": "curated",
+        "credit": "Vilas A. Sangave · Jainworld",
+        "title": "Gommatesvara Image of Sravana-Belagola (The Sacred Sravana-Belagola)",
+        "url": "https://jainworld.com/library/jain-books/books-on-line/jainworld-books-in-indian-languages/the-sacred-sravana-belagola/gommatesvara-image-of-sravana-belagla/"
+      },
+      "young": 1019
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shravanabelagola-c575006d",
+      "kind": "observation",
+      "note": "The monuments are spread over two hills, Chandragiri and Vindhyagiri, and the villages at their feet.",
+      "old": -1,
+      "part": "layout",
+      "place": "Shravanabelagola",
+      "quote": "Sacred places are spread over two hills, Chandragiri and Vindyagiri, and also among the villages at the foothills.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Shravanabelagola",
+        "url": "https://en.wikipedia.org/wiki/Shravanabelagola"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shravanabelagola-e0c6ed94",
+      "kind": "phase",
+      "note": "A Prakrit inscription at the base of the statue dates from 981 CE.",
+      "old": 1019,
+      "part": "dating",
+      "place": "Gommateshwara statue",
+      "quote": "The base of the statue has an inscriptions in Prakrit, dating from 981 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Shravanabelagola",
+        "url": "https://en.wikipedia.org/wiki/Shravanabelagola"
+      },
+      "young": 1019
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "shravanabelagola-e33b9b2d",
+      "kind": "phase",
+      "note": "More than 800 inscriptions are found at the site, dating from 600 CE to 1830 CE.",
+      "old": 1400,
+      "part": "inscriptions",
+      "place": "Shravanabelagola",
+      "quote": "More than 800 inscriptions have been found at Shravanabelagola, dating to various times from 600 CE to 1830 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Shravanabelagola",
+        "url": "https://en.wikipedia.org/wiki/Shravanabelagola"
+      },
+      "young": 170
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "shravanabelagola-e7778a56",
+      "kind": "observation",
+      "note": "The Odegal basadi on Vindhyagiri takes its name from the soapstone used to strengthen its walls.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Shravanabelagola",
+      "quote": "Odegal basadi is the largest basadi on Vindhyagiri hill. The temple derives the name from 'Odega', that is, soapstone used for strengthening the walls of the temple.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Shravanabelagola",
+        "url": "https://en.wikipedia.org/wiki/Shravanabelagola"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "shravanabelagola-e876acc0",
+      "kind": "observation",
+      "note": "The statue is given as 17.3736 metres (57 ft) high.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Gommateshwara statue",
+      "quote": "The festival is held in veneration of a 17.3736 metres (57.000 ft) high monolithic statue of the Siddha Bahubali.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Shravanabelagola",
+        "url": "https://en.wikipedia.org/wiki/Shravanabelagola"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "shravanabelagola-eafd8a46",
+      "kind": "observation",
+      "note": "A decorated freestanding pillar 2.3 m tall stands on Vindhyagiri, dated to about 983 CE.",
+      "old": -1,
+      "part": "pillar",
+      "place": "Shravanabelagola",
+      "quote": "Tyagada Brahmadeva Pillar is a decorated freestanding pillar (lit, Stambha), 2.3 m (7.5 ft) tall, commissioned by Chamundaraya.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Shravanabelagola",
+        "url": "https://en.wikipedia.org/wiki/Shravanabelagola"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Anks.manuja",
+      "credit": "Anks.manuja · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Shravanabelagola · This is a photo of ASI monument number",
+      "license": "CC BY-SA 3.0",
+      "place": "Shravanabelagola",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Gommateshwara.jpg/500px-Gommateshwara.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gommateshwara.jpg"
+    },
+    {
+      "author": "Pratyk321",
+      "credit": "Pratyk321 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Shravanabelagola · Mahamastakabhishek of Gomateshwara statue",
+      "license": "CC BY-SA 4.0",
+      "place": "Shravanabelagola",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Mahamastakabhisheka_-_Gommateshwara_statue_%281%29-01.jpg/500px-Mahamastakabhisheka_-_Gommateshwara_statue_%281%29-01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mahamastakabhisheka_-_Gommateshwara_statue_(1)-01.jpg"
+    },
+    {
+      "author": "Ananth H V",
+      "credit": "Ananth H V · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Shravanabelagola · This is a photo of ASI monument number",
+      "license": "CC BY-SA 3.0",
+      "place": "Shravanabelagola",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Shravanabelagola_Hillview.jpg/500px-Shravanabelagola_Hillview.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shravanabelagola_Hillview.jpg"
+    },
+    {
+      "author": "BHARATH S M",
+      "credit": "BHARATH S M · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Shravanabelagola · The view of Chandragiri hill and the city of Shravanabelagola from Vindhyagiri hill",
+      "license": "CC BY-SA 4.0",
+      "place": "Shravanabelagola",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Shravanabelagola_and_Chandragiri_hill.jpg/500px-Shravanabelagola_and_Chandragiri_hill.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shravanabelagola_and_Chandragiri_hill.jpg"
+    }
+  ],
+  "site": "Shravanabelagola"
+}

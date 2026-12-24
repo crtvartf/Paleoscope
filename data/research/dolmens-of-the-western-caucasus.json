@@ -1,0 +1,314 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "chisel"
+      ],
+      "id": "dolmens-of-the-western-caucasus-0c0a6813",
+      "kind": "observation",
+      "note": "Clear marks of bronze chisels are regularly found on the dolmen stones.",
+      "old": -1,
+      "part": "tool marks",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "Но строители дольменной культуры имели в своём арсенале и бронзовые зубила, чьи чёткие следы постоянно попадаются при изучении построек.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors (Russian)",
+        "title": "Дольмены Западного Кавказа",
+        "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8B_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "dolmens-of-the-western-caucasus-1da061ce",
+      "kind": "observation",
+      "note": "Stone plugs that close the porthole are found with almost every tomb, some of them phallic in shape.",
+      "old": -1,
+      "part": "porthole",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "Perhaps related to these are the stone plugs, which were used to block the porthole, and are found with almost every tomb. They are sometimes phallic-shaped.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dolmens of the North Caucasus",
+        "url": "https://en.wikipedia.org/wiki/Dolmens_of_the_North_Caucasus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "steppyr"
+      ],
+      "id": "dolmens-of-the-western-caucasus-3398a594",
+      "kind": "observation",
+      "note": "A dolmen near Maloye Pseushkho stands on a three-step stone mound 3.5 m high, 26 m wide at the base and 20 m wide at the top step.",
+      "old": -1,
+      "part": "stepped mound",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "Стоит на вершине каменной насыпи в виде трехступенчатой пирамиды высотой 3,5 м, шириной у основания 26 м и шириной верхней ступени 20 м.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors (Russian)",
+        "title": "Дольмены Западного Кавказа",
+        "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8B_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "dolmens-of-the-western-caucasus-4db5b68c",
+      "kind": "observation",
+      "note": "At the Zhane River the central dolmen is rectangular in plan, 4 by 4 m, and the two flanking dolmens are round, 4 and 5 m across.",
+      "old": -1,
+      "part": "Zhane River group",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "The central dolmen is rectangular in plan, 4 x 4 meters, while the two flanking dolmens are circular, 4 and 5 meters in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dolmens of the North Caucasus",
+        "url": "https://en.wikipedia.org/wiki/Dolmens_of_the_North_Caucasus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "dolmens-of-the-western-caucasus-505c6d4d",
+      "kind": "observation",
+      "note": "The slabs are joined by grooves, often made with great care.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "Соединяются плиты посредством желобков. Часто такое соединение выполнено с большой тщательностью.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors (Russian)",
+        "title": "Дольмены Западного Кавказа",
+        "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8B_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "carbon"
+      ],
+      "id": "dolmens-of-the-western-caucasus-63e110bf",
+      "kind": "phase",
+      "note": "The undisturbed Kolikho chamber held disarticulated remains of about 70 individuals and was used from roughly the 19th to the 13th century BC.",
+      "old": 3900,
+      "part": "Kolikho dolmen",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "The burial chamber contains disarticulated human remains from about 70 individuals. Radiocarbon dating shows that the dolmen was in use between roughly the 19th to 13th centuries BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Trifonov, Zaitseva, van der Plicht et al. · 2012",
+        "title": "The Dolmen Kolikho, Western Caucasus: Isotopic Investigation of Funeral Practice and Human Mobility",
+        "url": "https://doi.org/10.1017/S003382220004741X"
+      },
+      "young": 3200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "dolmens-of-the-western-caucasus-713b3eed",
+      "kind": "observation",
+      "note": "About 3,000 dolmens are known in the Western Caucasus, with more still being found and some being destroyed.",
+      "old": -1,
+      "part": "general",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "Approximately 3,000 of these megalithic monuments are known in the Western Caucasus, but more are constantly being found, while some are being destroyed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dolmens of the North Caucasus",
+        "url": "https://en.wikipedia.org/wiki/Dolmens_of_the_North_Caucasus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "tumulus"
+      ],
+      "id": "dolmens-of-the-western-caucasus-75e6a00b",
+      "kind": "observation",
+      "note": "Psynako I is the only dolmen not buried in stone but set under a dome-like tholos built by corbelling.",
+      "old": -1,
+      "part": "tholos",
+      "place": "Psynako 1",
+      "quote": "Известен единственный случай (Псынако I), когда дольмен не был засыпан камнем, а находился в под подобием купола, то есть в толосе, сооружённом методом ложного свода",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors (Russian)",
+        "title": "Дольмены Западного Кавказа",
+        "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8B_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "dolmens-of-the-western-caucasus-803100c7",
+      "kind": "observation",
+      "note": "The builders used various sandstones and limestones, and some dolmens are of marl.",
+      "old": -1,
+      "part": "stone",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "Для построек использовали различные виды песчаников и известняков. Имеются постройки из мергеля.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors (Russian)",
+        "title": "Дольмены Западного Кавказа",
+        "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8B_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "dolmen"
+      ],
+      "id": "dolmens-of-the-western-caucasus-b47ef85a",
+      "kind": "observation",
+      "note": "The dolmens are built of precisely dressed large stone blocks, some shaped to 90-degree corners or curved to form a circle.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "The Caucasian dolmens represent a unique type of prehistoric architecture, built with precisely dressed large stone blocks. The stones were, for example, shaped into 90-degree angles, to be used as corners or were curved to make a circle.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dolmens of the North Caucasus",
+        "url": "https://en.wikipedia.org/wiki/Dolmens_of_the_North_Caucasus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop",
+        "dolmen"
+      ],
+      "id": "dolmens-of-the-western-caucasus-caba1ddf",
+      "kind": "observation",
+      "note": "Monolithic dolmens, the rarest type, have no removable roof because they were hollowed out through the entrance hole.",
+      "old": -1,
+      "part": "monolithic dolmens",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "Самый редкий вид — монолитные дольмены отличаются лишь тем, что не имеют съёмной крыши, так как выдалбливались через входное отверстие.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors (Russian)",
+        "title": "Дольмены Западного Кавказа",
+        "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8B_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "dolmen"
+      ],
+      "id": "dolmens-of-the-western-caucasus-cd67e8c7",
+      "kind": "phase",
+      "note": "Radiocarbon dates from the Shepsi dolmen show the trapezoidal port-hole dolmen in the region by 3250 BC.",
+      "old": 5250,
+      "part": "Shepsi dolmen",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "Radiocarbon dates show that the classic trapezoidal construction of the Caucasian dolmens with a port-hole appeared in the region as early as 3250 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Trifonov, Zaitseva, van der Plicht et al. · 2014",
+        "title": "Shepsi, the Oldest Dolmen with Port-Hole Slab in the Western Caucasus",
+        "url": "https://doi.org/10.2458/56.16927"
+      },
+      "young": 5250
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole",
+        "dolmen"
+      ],
+      "id": "dolmens-of-the-western-caucasus-d9f9b1c9",
+      "kind": "observation",
+      "note": "The lower part of the front slab usually has a hole, most often round but also oval, arched, triangular or square.",
+      "old": -1,
+      "part": "porthole",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "Обычно в нижней части фасадной плиты имеется отверстие, чаще всего круглое, но бывают овальные, в форме арки, подтреугольные и квадратные.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors (Russian)",
+        "title": "Дольмены Западного Кавказа",
+        "url": "https://ru.wikipedia.org/wiki/%D0%94%D0%BE%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8B_%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE_%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "dolmens-of-the-western-caucasus-f1049d2f",
+      "kind": "observation",
+      "note": "A stone disc from the Kolikho dolmen, 27 cm across, 0.8 cm thick and 915 g, bears engraved signs including an eight-pointed star inside a circle about 7 cm across.",
+      "old": -1,
+      "part": "Kolikho dolmen",
+      "place": "Dolmens of the Western Caucasus",
+      "quote": "One side of the disk, 27 cm in diameter and 0.8 cm thick, weighing 915 g, bears several “astral” symbols including an eight-pointed star, which are located in the centre of an inscribed circle approximately 7 cm in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Trifonov, Vasilyev, Silaeva, Girya · 2026",
+        "title": "A stone disc with signs from a Bronze Age dolmen in the Western Caucasus",
+        "url": "https://journals.rcsi.science/0869-6063/article/view/454241"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Лапоть",
+      "credit": "Лапоть · CC0",
+      "kind": "Images",
+      "label": "Dolmens of the Western Caucasus · North-western Caucasus dolmen culture. Dolmen Koliho / Kolikho, 3-2 mill. BC. Kolikho Valley, Aguj-Shapsug, Tuapse region, Krasnodar area. Sandstone.",
+      "license": "CC0",
+      "place": "Dolmens of the Western Caucasus",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Dolmen_Koliho_GIM.jpg/500px-Dolmen_Koliho_GIM.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_Koliho_GIM.jpg"
+    },
+    {
+      "author": "Фото Unwrecker",
+      "credit": "Фото Unwrecker · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Dolmens of the Western Caucasus · A dolmen in Jane Valley, Caucasian about 3000 BC.",
+      "license": "CC BY-SA 3.0",
+      "place": "Dolmens of the Western Caucasus",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Dolmen_Russia_Kavkaz_Jane_1.jpg/500px-Dolmen_Russia_Kavkaz_Jane_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dolmen_Russia_Kavkaz_Jane_1.jpg"
+    }
+  ],
+  "site": "Dolmens of the Western Caucasus"
+}

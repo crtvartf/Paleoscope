@@ -1,0 +1,328 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "palenque-48907680",
+      "kind": "interpretation",
+      "note": "A winter-solstice alignment of the duct in the Temple of the Inscriptions has been suggested but is not established.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Temple of the Inscriptions",
+      "quote": "It has been suggested that the duct aligns with the winter solstice and that the sun shines down on Pakal's tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palenque",
+        "url": "https://en.wikipedia.org/wiki/Palenque"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "palenque-4aad4c83",
+      "kind": "observation",
+      "note": "The face of the mask found in the tomb is made entirely of jade, with eyes of shell, mother of pearl and obsidian.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Temple of the Inscriptions",
+      "quote": "The face of the mask is made entirely of jade, while the eyes consist of shells, mother of pearl, and obsidian.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple of the Inscriptions",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "palenque-55a885d1",
+      "kind": "observation",
+      "note": "The sarcophagus and funerary enclosure are built of dolomite; water infiltration has formed speleothems inside.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Temple of the Inscriptions",
+      "quote": "This study presents a comprehensive geochemical, mineralogical, and microstructural characterization of dolomite used as a building material in the sarcophagus and funerary enclosure of the Mayan ruler K’inich Janahb’ Pakal at Palenque, Mexico.",
+      "source": {
+        "class": "curated",
+        "credit": "Mora Navarro, López-Doncel, Castillo-Rivera, Iñiguez · 2026",
+        "title": "Dolomite properties, microenvironment, and water-rock interactions in the Temple of the Inscriptions, Palenque, Mexico",
+        "url": "https://doi.org/10.1038/s40494-026-02382-1"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "palenque-59f62fb2",
+      "kind": "observation",
+      "note": "About 1,400 buildings are recorded across 1780 hectares, of which only about 10% have been explored.",
+      "old": -1,
+      "part": "general",
+      "place": "Palenque",
+      "quote": "Without a buffer zone the total area of the archeological site is 1780 hectares, 09 areas and 49 square meters and 1,400 buildings have been recorded, of which only about 10% have been explored.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Pre-Hispanic City and National Park of Palenque",
+        "url": "https://whc.unesco.org/en/list/411/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "palenque-7ddfc165",
+      "kind": "observation",
+      "note": "The Palace has a four-story tower with a mansard-like roof.",
+      "old": -1,
+      "part": "Palace",
+      "place": "Palenque",
+      "quote": "The Palace most unusual and recognizable feature is the four-story tower known as The Observation Tower.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palenque",
+        "url": "https://en.wikipedia.org/wiki/Palenque"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "layers"
+      ],
+      "id": "palenque-8fe5e412",
+      "kind": "phase",
+      "note": "The initial construction stage of a studied building is radiocarbon dated to AD 200-350 from the buried soil beneath it.",
+      "old": 1800,
+      "part": "construction sequence",
+      "place": "Palenque",
+      "quote": "The initial stage, dated to 200–350 AD (based on a radiocarbon date from organic matter in the buried paleosol underlying the studied building), was characterized by the primary use of soil fragments.",
+      "source": {
+        "class": "curated",
+        "credit": "Solleiro-Rebolledo, Valera-Fernández, Ibarra-Arzave, Sedov · 2026",
+        "title": "Deciphering the construction of the ancient city of Palenque and its effects on the landscape",
+        "url": "https://doi.org/10.18268/bsgm2026v78n3a151225"
+      },
+      "young": 1650
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "palenque-a4fe085b",
+      "kind": "observation",
+      "note": "Five skeletons, male and female, were found at the entrance of the crypt.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Temple of the Inscriptions",
+      "quote": "Five skeletons, both male and female, were found at the entrance of the crypt.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple of the Inscriptions",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "palenque-ae6dcfea",
+      "kind": "observation",
+      "note": "The building sits on an eight-stepped pyramid, and a stairway inside leads down to the crypt holding Pakal's sarcophagus.",
+      "old": -1,
+      "part": "general",
+      "place": "Temple of the Inscriptions",
+      "quote": "The structure consists of a \"temple\" structure that sits atop an eight-stepped pyramid (for a total of nine levels).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple of the Inscriptions",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_the_Inscriptions"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "palenque-cf3f27ee",
+      "kind": "observation",
+      "note": "LiDAR and soil study show terrain levelling and the diversion of rivers and streams during the city's construction.",
+      "old": -1,
+      "part": "water management",
+      "place": "Palenque",
+      "quote": "The geomorphological approach revealed various landscape modifications, including terrain leveling, the construction of structures, and the diversion of rivers and streams.",
+      "source": {
+        "class": "curated",
+        "credit": "Solleiro-Rebolledo, Valera-Fernández, Ibarra-Arzave, Sedov · 2026",
+        "title": "Deciphering the construction of the ancient city of Palenque and its effects on the landscape",
+        "url": "https://doi.org/10.18268/bsgm2026v78n3a151225"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "palenque-d0967964",
+      "kind": "observation",
+      "note": "The Palace measures 97 by 73 meters at its base; an aqueduct of great stone blocks with a vault three meters high carries the Otulum River under the main plaza.",
+      "old": -1,
+      "part": "water management",
+      "place": "Palenque",
+      "quote": "An aqueduct, constructed of great stone blocks with a three-meter-high vault, diverts the Otulum River to flow underneath the main plaza. The Palace is the largest building complex in Palenque measuring 97 meters by 73 meters at its base.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palenque",
+        "url": "https://en.wikipedia.org/wiki/Palenque"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "palenque-d512087c",
+      "kind": "observation",
+      "note": "The largest stones of the Temple of the Inscriptions weigh 12 to 15 tons and lie at the top of the pyramid.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Temple of the Inscriptions",
+      "quote": "The largest stones weigh 12 to 15 tons. These were on top of the pyramid. The total volume of pyramid and temple is 32,500 cu. meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palenque",
+        "url": "https://en.wikipedia.org/wiki/Palenque"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "palenque-d8824608",
+      "kind": "observation",
+      "note": "The Temple of the Inscriptions pyramid measures 60 meters wide, 42.5 meters deep and 27.2 meters high.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Temple of the Inscriptions",
+      "quote": "The pyramid measures 60 meters wide, 42.5 meters deep and 27.2 meters high. The summit temple measures 25.5 meters wide, 10.5 meters deep and 11.4 meters high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palenque",
+        "url": "https://en.wikipedia.org/wiki/Palenque"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "relief"
+      ],
+      "id": "palenque-eb56bb94",
+      "kind": "observation",
+      "note": "A stone slab in the floor of the back room covered a rubble-filled stairway leading to the tomb, which holds a large carved sarcophagus and stucco wall sculpture.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Temple of the Inscriptions",
+      "quote": "The tomb itself is remarkable for its large carved sarcophagus, the rich ornaments accompanying Pakal, and for the stucco sculpture decorating the walls of the tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palenque",
+        "url": "https://en.wikipedia.org/wiki/Palenque"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "remains",
+        "pigment"
+      ],
+      "id": "palenque-eecc1a1d",
+      "kind": "phase",
+      "note": "The principal burial in the tomb of Temple XVIII-A is radiocarbon dated to cal AD 250-420, and its bones bear cinnabar.",
+      "old": 1750,
+      "part": "Temple XVIII-A tomb",
+      "place": "Palenque",
+      "quote": "The result of a direct radiocarbon dating of PAL‐44 by accelerator mass spectrometry is 250–420 cal AD (LTL12759A:1696 ± 30 BP).",
+      "source": {
+        "class": "curated",
+        "credit": "Couoh · 2013",
+        "title": "Bioarchaeological Analysis of a Royal Burial from the Oldest Maya Tomb in Palenque, Mexico",
+        "url": "https://doi.org/10.1002/oa.2338"
+      },
+      "young": 1580
+    }
+  ],
+  "images": [
+    {
+      "author": "JackyM59",
+      "credit": "JackyM59 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Palenque · Bas-relief Maya Classique (600-900) qui forme un symbole de l’écriture maya.- Palenque, Mexique - Paris, musée du quai Branly – Jacques Chirac",
+      "license": "CC BY-SA 4.0",
+      "place": "Palenque",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Bas-relief_Maya_Classique_-_Palenque%2C_Mexique.jpg/500px-Bas-relief_Maya_Classique_-_Palenque%2C_Mexique.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bas-relief_Maya_Classique_-_Palenque,_Mexique.jpg"
+    },
+    {
+      "author": "Mdcarrasco",
+      "credit": "Mdcarrasco · Public domain",
+      "kind": "Images",
+      "label": "Palenque · King K'inich Kan Balam II of Palenque, Temple XVII panel. Detail",
+      "license": "Public domain",
+      "place": "Palenque",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Kan_balam_det.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kan_balam_det.jpg"
+    },
+    {
+      "author": "Ricraider",
+      "credit": "Ricraider · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Palenque · The palace at Palenque as seen from the courtyard.",
+      "license": "CC BY-SA 3.0",
+      "place": "Palenque",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Palace_at_Palenque.jpg/500px-Palace_at_Palenque.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Palace_at_Palenque.jpg"
+    },
+    {
+      "author": "Ricardo Almendáriz",
+      "credit": "Ricardo Almendáriz · Public domain",
+      "kind": "Images",
+      "label": "Palenque · Stucco relief at the Palace, Maya ruins at Palenque, as drawn by Ricardo Almendáriz at the time of the Del Rio expedition in 1787. On the right, a recent photo of the same relief.",
+      "license": "Public domain",
+      "place": "Palenque",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/PalenqueAc.jpg/500px-PalenqueAc.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:PalenqueAc.jpg"
+    }
+  ],
+  "site": "Palenque"
+}

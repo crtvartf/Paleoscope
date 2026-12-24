@@ -1,0 +1,330 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "bead",
+        "metal",
+        "jewel"
+      ],
+      "id": "tiya-008213cb",
+      "kind": "observation",
+      "note": "Grave goods include multicoloured glass beads, an iron bracelet and an iron hairpin.",
+      "old": -1,
+      "part": "graves",
+      "place": "Tiya",
+      "quote": "Le mobilier funéraire associé aux défunts comprend quelques éléments de parure (perles en verre multicolores, bracelet et épingle à cheveux en fer).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipédia contributors",
+        "title": "Tiya (site archéologique)",
+        "url": "https://fr.wikipedia.org/wiki/Tiya_(site_arch%C3%A9ologique)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tiya-02cb7b2e",
+      "kind": "phase",
+      "note": "Later dating places the stelae between the 10th and 15th centuries CE.",
+      "old": 1100,
+      "part": "dating",
+      "place": "Tiya",
+      "quote": "Later dating places the stelae's construction some time between the 10th and 15th centuries CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tiya (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Tiya_(archaeological_site)"
+      },
+      "young": 500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "hole"
+      ],
+      "id": "tiya-10398a99",
+      "kind": "observation",
+      "note": "Each stela has one to three holes about 15 cm across at its base, buried below ground when the slab stands.",
+      "old": -1,
+      "part": "stelae",
+      "place": "Tiya",
+      "quote": "Elles comportent à la base une à trois perforations d'environ 15 cm de diamètre qui sont enterrées sous le niveau du sol lorsque la dalle est redressée.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipédia contributors",
+        "title": "Tiya (site archéologique)",
+        "url": "https://fr.wikipedia.org/wiki/Tiya_(site_arch%C3%A9ologique)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "relief"
+      ],
+      "id": "tiya-14939563",
+      "kind": "observation",
+      "note": "The site has 46 stelae, 38 of them carved, in three separate groups A, B and C.",
+      "old": -1,
+      "part": "stelae",
+      "place": "Tiya",
+      "quote": "Le site comporte 46 stèles dont 38 avec un décor sculpté. Les stèles sont réparties en trois groupes distincts (dénommés A, B, C).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipédia contributors",
+        "title": "Tiya (site archéologique)",
+        "url": "https://fr.wikipedia.org/wiki/Tiya_(site_arch%C3%A9ologique)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "tiya-50b54427",
+      "kind": "observation",
+      "note": "Joussaume reported fifty excavated graves, pits generally 1.50 m deep and 1.80 m wide, holding 52 individuals.",
+      "old": -1,
+      "part": "graves",
+      "place": "Tiya",
+      "quote": "[fifty] tombs have been excavated [at the site of Tiya], with pits generally of 1.50 metres deep and 1.80 metres wide, yielding a total of [fifty two] individuals of whom [seventeen] have been identified as women and [eighteen] as men, with one infant",
+      "source": {
+        "class": "independent",
+        "credit": "Archaeotravel",
+        "title": "Dressed Stones of the Region of Soddo",
+        "url": "https://archaeotravel.eu/language-of-megalithic-tiya/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "tiya-606f064c",
+      "kind": "observation",
+      "note": "The carved designs include swords, plant-like symbols and a standing human figure with arms akimbo.",
+      "old": -1,
+      "part": "decoration",
+      "place": "Tiya",
+      "quote": "Among these designs are swords, plant-like symbols, and a standing human figure with arms akimbo.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Tiya (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Tiya_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "relief"
+      ],
+      "id": "tiya-6ccc28a5",
+      "kind": "observation",
+      "note": "Group B has four stelae, including the tallest on the site, 5 m high, carved with 19 swords in two registers.",
+      "old": -1,
+      "part": "group B",
+      "place": "Tiya",
+      "quote": "Il comprend quatre stèles dont la plus la haute de tout le site (5 m de hauteur) ornée de 19 épées réparties sur deux registres superposés.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipédia contributors",
+        "title": "Tiya (site archéologique)",
+        "url": "https://fr.wikipedia.org/wiki/Tiya_(site_arch%C3%A9ologique)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "tiya-6e9e8928",
+      "kind": "observation",
+      "note": "Group A has about forty stelae forming an alignment nearly 50 m long on a south-east to north-west axis.",
+      "old": -1,
+      "part": "group A",
+      "place": "Tiya",
+      "quote": "Le groupe A comprend une quarantaine de stèles formant un alignement sur près de 50 m de longueur selon un axe sud-est / nord-ouest.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipédia contributors",
+        "title": "Tiya (site archéologique)",
+        "url": "https://fr.wikipedia.org/wiki/Tiya_(site_arch%C3%A9ologique)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "tiya-75173090",
+      "kind": "observation",
+      "note": "A pit 5.80 m long, 4.20 m wide and 1.10 m deep lies at the north end of the first group of stelae.",
+      "old": -1,
+      "part": "pit",
+      "place": "Tiya",
+      "quote": "Une fosse, mesurant 5,80 m de long sur 4,20 m de large et 1,10 m de profondeur, a été découverte à l'extrémité nord du premier groupe de stèles.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipédia contributors",
+        "title": "Tiya (site archéologique)",
+        "url": "https://fr.wikipedia.org/wiki/Tiya_(site_arch%C3%A9ologique)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "tiya-d47ec51d",
+      "kind": "phase",
+      "note": "Radiocarbon dates on a human bone and a piece of wood fall in the 12th-13th centuries.",
+      "old": 900,
+      "part": "dating",
+      "place": "Tiya",
+      "quote": "Les datations au radiocarbone effectuées sur un os humain et un morceau de bois correspondent à une période comprise entre le XIIe et le XIIIe siècle.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipédia contributors",
+        "title": "Tiya (site archéologique)",
+        "url": "https://fr.wikipedia.org/wiki/Tiya_(site_arch%C3%A9ologique)"
+      },
+      "young": 700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "relief"
+      ],
+      "id": "tiya-d57ca304",
+      "kind": "observation",
+      "note": "A tourism count gives 41 stelae up to 5 m high including their buried parts.",
+      "old": -1,
+      "part": "stelae",
+      "place": "Tiya",
+      "quote": "Tiya contains 41 stelae up to 5m in height (including the buried portions), engraved with enigmatic symbols including swords.",
+      "source": {
+        "class": "independent",
+        "credit": "Visit Ethiopia",
+        "title": "Tiya Stelae Field",
+        "url": "https://www.visitethiopia.et/space/tiya-stelae-field"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "tiya-db0cf9d5",
+      "kind": "observation",
+      "note": "The 45 excavated graves held 54 individuals, with seven double graves and one triple grave.",
+      "old": -1,
+      "part": "graves",
+      "place": "Tiya",
+      "quote": "Les 45 tombes fouillées correspondent à l'inhumation de 54 individus, dont sept tombes doubles et une triple.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipédia contributors",
+        "title": "Tiya (site archéologique)",
+        "url": "https://fr.wikipedia.org/wiki/Tiya_(site_arch%C3%A9ologique)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "tiya-e65c9d07",
+      "kind": "observation",
+      "note": "The graves are circular pits, sometimes over 2 m deep, sometimes lined with wood and covered with a stone slab or branches.",
+      "old": -1,
+      "part": "graves",
+      "place": "Tiya",
+      "quote": "Les tombes sont des tombes en puits constituées de fosses circulaires creusées dans le sol, parfois sur plus de 2 m de profondeur, elles comportent éventuellement un coffrage en bois et sont recouvertes d'une dalle de pierre ou de branchages.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipédia contributors",
+        "title": "Tiya (site archéologique)",
+        "url": "https://fr.wikipedia.org/wiki/Tiya_(site_arch%C3%A9ologique)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "tiya-f3548f88",
+      "kind": "observation",
+      "note": "The stelae were cut from ignimbrite blocks, dressed with metal adze-type tools, and measure 1.30 to 5 m high.",
+      "old": -1,
+      "part": "stelae",
+      "place": "Tiya",
+      "quote": "Les stèles ont été taillées dans des blocs d'ignimbrite et régularisées avec des outils métalliques du type herminette. Elles mesurent de 1,30 m à 5 m de hauteur.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipédia contributors",
+        "title": "Tiya (site archéologique)",
+        "url": "https://fr.wikipedia.org/wiki/Tiya_(site_arch%C3%A9ologique)"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Philip Kromer from Austin, TX",
+      "credit": "Philip Kromer from Austin, TX · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Tiya · Detail of one of the monuments in the Tiya Stele Field",
+      "license": "CC BY-SA 2.0",
+      "place": "Tiya",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/20-022_20_-_Tiya_Stele_Field.jpg/500px-20-022_20_-_Tiya_Stele_Field.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:20-022_20_-_Tiya_Stele_Field.jpg"
+    },
+    {
+      "author": "Sailko",
+      "credit": "Sailko · CC BY 3.0",
+      "kind": "Images",
+      "label": "Tiya · Tiya, Ethiopia",
+      "license": "CC BY 3.0",
+      "place": "Tiya",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Tiya%2C_parco_delle_stele%2C_secondo_gruppo%2C_stele_databili_all%27xi-xii_secolo_circa_03%2C2.jpg/500px-Tiya%2C_parco_delle_stele%2C_secondo_gruppo%2C_stele_databili_all%27xi-xii_secolo_circa_03%2C2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiya,_parco_delle_stele,_secondo_gruppo,_stele_databili_all%27xi-xii_secolo_circa_03,2.jpg"
+    },
+    {
+      "author": "Sailko",
+      "credit": "Sailko · CC BY 3.0",
+      "kind": "Images",
+      "label": "Tiya · Stèle anthropomorphe de Balemotabi déplacée sur le site de Tiya après la destruction du site de Balemotabi.",
+      "license": "CC BY 3.0",
+      "place": "Tiya",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Tiya%2C_parco_delle_stele%2C_secondo_gruppo%2C_stele_databili_all%27xi-xii_secolo_circa_39_stele_antropomorfa_8.jpg/500px-Tiya%2C_parco_delle_stele%2C_secondo_gruppo%2C_stele_databili_all%27xi-xii_secolo_circa_39_stele_antropomorfa_8.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiya,_parco_delle_stele,_secondo_gruppo,_stele_databili_all%27xi-xii_secolo_circa_39_stele_antropomorfa_8.jpg"
+    },
+    {
+      "author": "Sailko",
+      "credit": "Sailko · CC BY 3.0",
+      "kind": "Images",
+      "label": "Tiya · Tiya, Ethiopia",
+      "license": "CC BY 3.0",
+      "place": "Tiya",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Tiya%2C_parco_delle_stele%2C_terzo_gruppo%2C_stele_databili_all%27xi-xii_secolo_circa_03.jpg/500px-Tiya%2C_parco_delle_stele%2C_terzo_gruppo%2C_stele_databili_all%27xi-xii_secolo_circa_03.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tiya,_parco_delle_stele,_terzo_gruppo,_stele_databili_all%27xi-xii_secolo_circa_03.jpg"
+    }
+  ],
+  "site": "Tiya"
+}

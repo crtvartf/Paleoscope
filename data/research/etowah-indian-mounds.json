@@ -1,0 +1,320 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "etowah-indian-mounds-058e7a5a",
+      "kind": "phase",
+      "note": "Around 1250 Mound B was doubled to 25 feet and the 10-foot Mound C was built.",
+      "old": 750,
+      "part": "construction sequence and reuse",
+      "place": "Etowah Indian Mounds",
+      "quote": "Around 1250, Mound B was also enlarged, doubling in size to 25 feet, and the 10-foot-high Mound C was built to serve as a burial site for the elite of the community.",
+      "source": {
+        "class": "curated",
+        "credit": "Craig · SAH Archipedia · 2012",
+        "title": "Etowah Mounds",
+        "url": "https://sah-archipedia.org/buildings/GA-01-015-0001"
+      },
+      "young": 750
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "etowah-indian-mounds-07a06827",
+      "kind": "observation",
+      "note": "Log tombs and burials lay around the base of Mound C, which was dug through by 1961 and has been reconstructed.",
+      "old": -1,
+      "part": "Mound C",
+      "place": "Etowah Indian Mounds",
+      "quote": "Log tombs and auxiliary burials were uncovered around the base of Mound C, but by 1961 excavations had so penetrated the mound itself that Mound C was destroyed and has since been reconstructed.",
+      "source": {
+        "class": "curated",
+        "credit": "Craig · SAH Archipedia · 2012",
+        "title": "Etowah Mounds",
+        "url": "https://sah-archipedia.org/buildings/GA-01-015-0001"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "etowah-indian-mounds-178ae843",
+      "kind": "observation",
+      "note": "A ramp with log steps led from the plaza up one side of the mound to the summit building.",
+      "old": -1,
+      "part": "mound form",
+      "place": "Etowah Indian Mounds",
+      "quote": "A ramp with log steps led from the plaza up one side of the mound to the building erected on the mound summit.",
+      "source": {
+        "class": "curated",
+        "credit": "Larson · New Georgia Encyclopedia · 2002",
+        "title": "Etowah Mounds",
+        "url": "https://www.georgiaencyclopedia.org/articles/history-archaeology/etowah-mounds/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "etowah-indian-mounds-3db6a531",
+      "kind": "interpretation",
+      "note": "Craig reports that later scholars tie the decline after 1375 and abandonment by 1550 to rising warfare.",
+      "old": -1,
+      "part": "abandonment",
+      "place": "Etowah Indian Mounds",
+      "quote": "Recent scholars believe increased war activity in the region promoted the site’s declined after 1375 and abandonment by 1550.",
+      "source": {
+        "class": "curated",
+        "credit": "Craig · SAH Archipedia · 2012",
+        "title": "Etowah Mounds",
+        "url": "https://sah-archipedia.org/buildings/GA-01-015-0001"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "etowah-indian-mounds-3f62970f",
+      "kind": "phase",
+      "note": "The site was left in 1100 and reoccupied about 1250 for 125 years of fullest development.",
+      "old": 750,
+      "part": "construction sequence and reuse",
+      "place": "Etowah Indian Mounds",
+      "quote": "In 1100, the Etowah site was then abandoned but reoccupied about 1250, initiating 125 years of the culture’s fullest development.",
+      "source": {
+        "class": "curated",
+        "credit": "Craig · SAH Archipedia · 2012",
+        "title": "Etowah Mounds",
+        "url": "https://sah-archipedia.org/buildings/GA-01-015-0001"
+      },
+      "young": 625
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal",
+        "remains"
+      ],
+      "id": "etowah-indian-mounds-4f94b22b",
+      "kind": "observation",
+      "note": "Copper tools, weapons and ornamental copper plates accompanied burials.",
+      "old": -1,
+      "part": "finds",
+      "place": "Etowah Indian Mounds",
+      "quote": "Numerous copper tools, weapons and ornamental copper plates accompanied the burials of members of Etowah's elite class.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Etowah Indian Mounds",
+        "url": "https://en.wikipedia.org/wiki/Etowah_Indian_Mounds"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "etowah-indian-mounds-60545190",
+      "kind": "observation",
+      "note": "Remains of more than 100 rock weirs lie along the Etowah River.",
+      "old": -1,
+      "part": "water management",
+      "place": "Etowah Indian Mounds",
+      "quote": "Researchers have found remains of more than 100 rock weirs along the Etowah River. One has been restored within the grounds of the historic site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Etowah Indian Mounds",
+        "url": "https://en.wikipedia.org/wiki/Etowah_Indian_Mounds"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "etowah-indian-mounds-a5ef4b7d",
+      "kind": "observation",
+      "note": "Mound A covers 2.5 acres and was raised to 63 feet with a half-acre platform on top.",
+      "old": -1,
+      "part": "Mound A",
+      "place": "Etowah Indian Mounds",
+      "quote": "Mound A, which covers 2.5 acres, was enlarged to a height of 63 feet with a half-acre platform on top.",
+      "source": {
+        "class": "curated",
+        "credit": "Craig · SAH Archipedia · 2012",
+        "title": "Etowah Mounds",
+        "url": "https://sah-archipedia.org/buildings/GA-01-015-0001"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "etowah-indian-mounds-b52f6977",
+      "kind": "observation",
+      "note": "Sherds with cacao DNA came from 11th–12th century pits whose contents filled the first platform mound.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Etowah Indian Mounds",
+      "quote": "Two centuries before that peak, Etowah's inhabitants began construction of the site's first earthen platform mound, excavating earth and filling the borrow pits with feasting remains.",
+      "source": {
+        "class": "curated",
+        "credit": "King, Powis, Argout et al. · 2026",
+        "title": "Cacao in the Mississippian World: Archaeogenomic evidence for T. cacao consumption at the Etowah Site, Georgia",
+        "url": "https://doi.org/10.1371/journal.pone.0353607"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "etowah-indian-mounds-c60616ac",
+      "kind": "observation",
+      "note": "A large encircling ditch ran round the town with a post palisade with rectangular bastions just inside it.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Etowah Indian Mounds",
+      "quote": "A large encircling ditch protected the town. Immediately inside it was a post palisade employing rectangular bastions, or towers, placed at regular intervals along its length.",
+      "source": {
+        "class": "curated",
+        "credit": "Larson · New Georgia Encyclopedia · 2002",
+        "title": "Etowah Mounds",
+        "url": "https://www.georgiaencyclopedia.org/articles/history-archaeology/etowah-mounds/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "etowah-indian-mounds-d16a1d4e",
+      "kind": "observation",
+      "note": "The mounds are four-sided, flat-topped pyramids built as platforms.",
+      "old": -1,
+      "part": "mound form",
+      "place": "Etowah Indian Mounds",
+      "quote": "Constructed in the form of four-sided, flat-topped pyramids, the mounds served originally as platforms.",
+      "source": {
+        "class": "curated",
+        "credit": "Larson · New Georgia Encyclopedia · 2002",
+        "title": "Etowah Mounds",
+        "url": "https://www.georgiaencyclopedia.org/articles/history-archaeology/etowah-mounds/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "etowah-indian-mounds-eacd7a4e",
+      "kind": "observation",
+      "note": "The 54-acre site holds six earthen mounds, a plaza, a village site, borrow pits and a ditch.",
+      "old": -1,
+      "part": "layout",
+      "place": "Etowah Indian Mounds",
+      "quote": "this 54-acre site protects six earthen mounds, a plaza, village site, borrow pits and defensive ditch.",
+      "source": {
+        "class": "curated",
+        "credit": "Georgia Department of Natural Resources",
+        "title": "Etowah Indian Mounds State Historic Site",
+        "url": "https://gastateparks.org/EtowahIndianMounds"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "etowah-indian-mounds-f10bad83",
+      "kind": "observation",
+      "note": "Geophysical survey in 2005–2007 showed evidence of 140 buildings.",
+      "old": -1,
+      "part": "survey",
+      "place": "Etowah Indian Mounds",
+      "quote": "have disclosed evidence of 140 buildings once here",
+      "source": {
+        "class": "curated",
+        "credit": "Craig · SAH Archipedia · 2012",
+        "title": "Etowah Mounds",
+        "url": "https://sah-archipedia.org/buildings/GA-01-015-0001"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype",
+        "remains"
+      ],
+      "id": "etowah-indian-mounds-fbc533a7",
+      "kind": "observation",
+      "note": "Finds include a pair of 3-foot-high painted marble figures of a seated man and woman and human remains from a wooden tomb.",
+      "old": -1,
+      "part": "finds",
+      "place": "Etowah Indian Mounds",
+      "quote": "Among Larson’s best known individual finds were a pair of 3-foot-high painted marble effigies of a seated man and woman, and human remains unearthed from a wooden tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Craig · SAH Archipedia · 2012",
+        "title": "Etowah Mounds",
+        "url": "https://sah-archipedia.org/buildings/GA-01-015-0001"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Jflo23",
+      "credit": "Jflo23 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Etowah Indian Mounds · Statue of Etowah Chief, Georgia state capitol",
+      "license": "CC BY-SA 3.0",
+      "place": "Etowah Indian Mounds",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/EtowahChief.JPG/500px-EtowahChief.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:EtowahChief.JPG"
+    },
+    {
+      "author": "Jflo23",
+      "credit": "Jflo23 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Etowah Indian Mounds · Model of Etowah at its height",
+      "license": "CC BY-SA 3.0",
+      "place": "Etowah Indian Mounds",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/EtowahModel.JPG/500px-EtowahModel.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:EtowahModel.JPG"
+    },
+    {
+      "author": "Herb Roe",
+      "credit": "Herb Roe · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Etowah Indian Mounds · Artists conception of the Etowah site (9 BR 1), a Mississippian culture archaeological site located on the banks of the Etowah River in Bartow County, Georgia. Built and occupied in three phases,…",
+      "license": "CC BY-SA 4.0",
+      "place": "Etowah Indian Mounds",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/1/18/Etowah_Aerial_HRoe_2016.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Etowah_Aerial_HRoe_2016.jpg"
+    },
+    {
+      "author": "JJonahJackalope",
+      "credit": "JJonahJackalope · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Etowah Indian Mounds · Etowah Archaeological Museum at the Etowah Mounds.",
+      "license": "CC BY-SA 4.0",
+      "place": "Etowah Indian Mounds",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Etowah_Archaeological_Museum.jpg/500px-Etowah_Archaeological_Museum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Etowah_Archaeological_Museum.jpg"
+    }
+  ],
+  "site": "Etowah Indian Mounds"
+}

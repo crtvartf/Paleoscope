@@ -1,0 +1,322 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "templo-mayor-069dd192",
+      "kind": "phase",
+      "note": "A third-stage staircase holds eight stone standard-bearers and a year glyph for 1431.",
+      "old": 569,
+      "part": "stage III",
+      "place": "Templo Mayor",
+      "quote": "A staircase with eight stone standard-bearers is from this stage bearing the glyph with the year Four-Reed (1431).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": 569
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "stonetype"
+      ],
+      "id": "templo-mayor-20671904",
+      "kind": "observation",
+      "note": "788 obsidian artifacts were sourced by X-ray fluorescence; most are green obsidian from Sierra de Pachuca.",
+      "old": -1,
+      "part": "offerings",
+      "place": "Templo Mayor",
+      "quote": "This study presents the results of geochemical compositional analysis through portable X-ray fluorescence of 788 artifacts from the Templo Mayor in Mexico City. The results reveal that the Mexica (Aztecs) preferred green obsidian from Sierra de Pachuca.",
+      "source": {
+        "class": "curated",
+        "credit": "Diego Matadamas-Gomora et al. · 2025",
+        "title": "Compositional analysis of obsidian artifacts from the Templo Mayor of Tenochtitlan, capital of the Mexica (Aztec) Empire",
+        "url": "https://doi.org/10.1073/pnas.2500095122"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "megablock"
+      ],
+      "id": "templo-mayor-222bc9d8",
+      "kind": "observation",
+      "note": "A carved stone disk over 3.25 meters across, 30 centimeters thick and weighing 8.5 metric tons lay just over two meters below the surface.",
+      "old": -1,
+      "part": "Coyolxauhqui stone",
+      "place": "Templo Mayor",
+      "quote": "Just over two meters down, the diggers struck a massive pre-Hispanic stone disk of over 3.25 meters (10.7 feet) in diameter, 30 centimeters (11.8 inches) thick, and weighing 8.5 metric tons (8.4 long tons; 9.4 short tons).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "layered"
+      ],
+      "id": "templo-mayor-27129d48",
+      "kind": "observation",
+      "note": "Each new stage was built over the earlier one, using it as its base.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Templo Mayor",
+      "quote": "The process of expanding an Aztec temple was typically completed by new structures being built over earlier ones, using the bulk of the former as a base for the latter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "templo-mayor-3928a411",
+      "kind": "observation",
+      "note": "Six of the seven stages have been excavated.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Templo Mayor",
+      "quote": "All seven stages of the Templo Mayor, except the first, have been excavated and assigned to the reigns of the emperors who were responsible for them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "templo-mayor-3f4462df",
+      "kind": "observation",
+      "note": "The pyramid measures about 100 by 80 m at its base.",
+      "old": -1,
+      "part": "general",
+      "place": "Templo Mayor",
+      "quote": "The temple devoted to Huītzilōpōchtli and Tlāloc, measuring approximately 100 by 80 m (328 by 262 ft) at its base, dominated the Sacred Precinct.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "templo-mayor-81cf0e22",
+      "kind": "observation",
+      "note": "The top of the second stage keeps two stone shrines covered in stucco.",
+      "old": -1,
+      "part": "stage II",
+      "place": "Templo Mayor",
+      "quote": "The upper part of this temple has been excavated, exposing two stone shrines covered in stucco on the north side.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "templo-mayor-aa3c0059",
+      "kind": "interpretation",
+      "note": "From historical accounts, the final pyramid with its two summit temples stood about 60 meters high.",
+      "old": -1,
+      "part": "stage VII",
+      "place": "Templo Mayor",
+      "quote": "The two temples were approximately 60 meters (200 feet) in height, including the pyramid, and each had large braziers where the sacred fires continuously burned.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "templo-mayor-bc67eaaa",
+      "kind": "observation",
+      "note": "UNESCO counts the ruins of five temples built before the final pyramid, with the Coyolxauhqui monolith.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Templo Mayor",
+      "quote": "With its ruins of five temples erected before the Great Pyramid, and in particular the enormous monolith of Coyolxauhqui",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Historic Centre of Mexico City and Xochimilco",
+        "url": "https://whc.unesco.org/en/list/412/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "templo-mayor-caa1c361",
+      "kind": "observation",
+      "note": "The first stage lies below the high water table of the old lakebed and cannot be excavated.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Templo Mayor",
+      "quote": "The first temple is only known through historical records because the high water table of the old lakebed prevents excavation.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "remains",
+        "metal"
+      ],
+      "id": "templo-mayor-caff68a7",
+      "kind": "observation",
+      "note": "More than 7,000 objects were found, including effigies, clay pots, animal skeletons, shells, coral, gold and alabaster.",
+      "old": -1,
+      "part": "offerings",
+      "place": "Templo Mayor",
+      "quote": "During excavations, more than 7,000 objects were found, mostly offerings including effigies; clay pots in the image of Tlaloc; skeletons of turtles, frogs, crocodiles, and fish; snail shells; coral; gold; alabaster",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "templo-mayor-e51b7e9f",
+      "kind": "interpretation",
+      "note": "Aveni, Calnek and Hartung suggest the notch between the twin summit temples may have served for calendar observation.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Templo Mayor",
+      "quote": "It also is possible that the notch between the twin temples served a calendrical/orientational function.",
+      "source": {
+        "class": "curated",
+        "credit": "A. F. Aveni, E. E. Calnek, H. Hartung · 1988",
+        "title": "Myth, environment, and the orientation of the Templo Mayor of Tenochtitlan",
+        "url": "https://doi.org/10.2307/281020"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "templo-mayor-ecefee8a",
+      "kind": "observation",
+      "note": "The east-west axis of the late stages points to sunset on 4 April (Julian 25 March); stage II has a different orientation.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Templo Mayor",
+      "quote": "One of the sunset dates corresponding to the east–west axis of the late stages, including the last, is 4 April, which in the Julian calendar of the 16th century was equivalent to 25 March.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "templo-mayor-f201e51f",
+      "kind": "observation",
+      "note": "Of the seventh stage only a north platform and a stretch of south courtyard paving survive.",
+      "old": -1,
+      "part": "stage VII",
+      "place": "Templo Mayor",
+      "quote": "Very little remains of the Seventh Temple because of the demolitions undertaken to build the cathedral. Only a platform to the north and a section of paving in the courtyard on the south side can still be seen.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Templo Mayor",
+        "url": "https://en.wikipedia.org/wiki/Templo_Mayor"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Wolfgang Sauber",
+      "credit": "Wolfgang Sauber · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Templo Mayor · Templo Mayor in Mexico City. Altar of the toads ( 1470 ) as symbols of water.",
+      "license": "CC BY-SA 3.0",
+      "place": "Templo Mayor",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Altar_der_Kr%C3%B6ten.jpg/500px-Altar_der_Kr%C3%B6ten.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Altar_der_Kr%C3%B6ten.jpg"
+    },
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · Public domain",
+      "kind": "Images",
+      "label": "Templo Mayor · Close up of bas reliefs of eagle warriors in the Eagle building of the Templo Mayor complex. Some of the original paint can still be seen.",
+      "license": "Public domain",
+      "place": "Templo Mayor",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/CloseupEagleWarriorsTemploMayor.JPG/500px-CloseupEagleWarriorsTemploMayor.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:CloseupEagleWarriorsTemploMayor.JPG"
+    },
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · Public domain",
+      "kind": "Images",
+      "label": "Templo Mayor · View of Eagle building and building A in the Templo Mayor complex. The ruins of the main temple are in the background",
+      "license": "Public domain",
+      "place": "Templo Mayor",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/EagleBuildingBldgATemploMayor.JPG/500px-EagleBuildingBldgATemploMayor.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:EagleBuildingBldgATemploMayor.JPG"
+    },
+    {
+      "author": "Thelmadatter",
+      "credit": "Thelmadatter · Public domain",
+      "kind": "Images",
+      "label": "Templo Mayor · View of ruins of the \"Eagle\" building of the Templo Mayor complex. The roof is there to protect the remains of paintings that are inside.",
+      "license": "Public domain",
+      "place": "Templo Mayor",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/EagleBuildingTemploMayor.JPG/500px-EagleBuildingTemploMayor.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:EagleBuildingTemploMayor.JPG"
+    }
+  ],
+  "site": "Templo Mayor"
+}

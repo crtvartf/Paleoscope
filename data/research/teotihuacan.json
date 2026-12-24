@@ -1,0 +1,321 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "teotihuacan-07186986",
+      "kind": "observation",
+      "note": "More than a hundred bodies were found buried beneath the Temple of the Feathered Serpent.",
+      "old": -1,
+      "part": "burials",
+      "place": "Temple of the Feathered Serpent",
+      "quote": "The Temple of the Feathered Serpent is notable partly due to the discovery in the 1980s of more than a hundred possibly sacrificial victims buried beneath the structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple of the Feathered Serpent, Teotihuacan",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_the_Feathered_Serpent,_Teotihuacan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "teotihuacan-12d752aa",
+      "kind": "observation",
+      "note": "A vertical shaft almost 5 meters wide and 14 meters deep opens into a corridor nearly 100 meters long ending in galleries cut in the rock beneath the Temple of the Feathered Serpent.",
+      "old": -1,
+      "part": "tunnel",
+      "place": "Temple of the Feathered Serpent",
+      "quote": "A vertical shaft, almost 5 meters wide, accesses the tunnel: it goes 14 meters deep, and the entrance leads to a nearly 100-meter-long corridor that ends in a series of underground galleries in the rock.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Temple of the Feathered Serpent, Teotihuacan",
+        "url": "https://en.wikipedia.org/wiki/Temple_of_the_Feathered_Serpent,_Teotihuacan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "teotihuacan-18043893",
+      "kind": "observation",
+      "note": "The Pyramid of the Moon is 43 meters tall on a base 147 by about 130 meters and holds 7 superimposed building layers.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pyramid of the Moon",
+      "quote": "It has 7 layers of buildings built on top of each other. It is 43 meters tall. Its base is 147 meters in the West to East direction by about 130 meters in the North to South direction.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Moon",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Moon"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "teotihuacan-56ada5e6",
+      "kind": "observation",
+      "note": "Elite housing compounds along the Avenue of the Dead bear many burn marks.",
+      "old": -1,
+      "part": "destruction layer",
+      "place": "Teotihuacan",
+      "quote": "The city's elite housing compounds, clustered around the Avenue of the Dead, bear many burn marks, and archeologists hypothesize that the city experienced civil strife that hastened its decline.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Teotihuacan",
+        "url": "https://en.wikipedia.org/wiki/Teotihuacan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "teotihuacan-60d21095",
+      "kind": "phase",
+      "note": "Monumental building ran from about 100 BCE to about 250 CE.",
+      "old": 2100,
+      "part": "construction sequence",
+      "place": "Teotihuacan",
+      "quote": "The city is thought to have been established around 100 BCE, with major monuments continuously under construction until about 250 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Teotihuacan",
+        "url": "https://en.wikipedia.org/wiki/Teotihuacan"
+      },
+      "young": 1750
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "teotihuacan-6944f497",
+      "kind": "interpretation",
+      "note": "Later work holds that burning was limited to ruling-class buildings, against the older reading of a citywide sack by invaders.",
+      "old": -1,
+      "part": "destruction layer",
+      "place": "Teotihuacan",
+      "quote": "More recent evidence, however, seems to indicate that the burning was limited to the structures and dwellings associated primarily with the ruling class.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Teotihuacan",
+        "url": "https://en.wikipedia.org/wiki/Teotihuacan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "teotihuacan-90e4e9e5",
+      "kind": "observation",
+      "note": "The Pyramid of the Sun was finished with imported lime plaster painted with coloured murals, now gone.",
+      "old": -1,
+      "part": "surface",
+      "place": "Pyramid of the Sun",
+      "quote": "Over the structure, the ancient Teotihuacanos finished their pyramid with lime plaster imported from surrounding areas, on which they painted brilliantly colored murals.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Sun",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Sun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "teotihuacan-9449a8e2",
+      "kind": "observation",
+      "note": "The Pyramid of the Sun is placed so that it lines up with Cerro Gordo to the north and, at right angles, with sunrises and sunsets on specific dates.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Pyramid of the Sun",
+      "quote": "The pyramid was built on a carefully selected spot, from where it was possible to align it both to the prominent Cerro Gordo to the north and, in perpendicular directions, to sunrises and sunsets on specific dates",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Sun",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Sun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "teotihuacan-950760fd",
+      "kind": "observation",
+      "note": "The Pyramid of the Sun reached 225 meters across and 75 meters high in its second construction phase.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Pyramid of the Sun",
+      "quote": "The second round of construction resulted in its completed size of 225 meters (738 feet) across and 75 meters (246 feet) high",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Sun",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Sun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "teotihuacan-9bd2da63",
+      "kind": "observation",
+      "note": "A cave lies six metres beneath the centre of the Pyramid of the Sun.",
+      "old": -1,
+      "part": "cave",
+      "place": "Pyramid of the Sun",
+      "quote": "This cave directly underneath the pyramid is located six metres beneath the center of the structure",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Pyramid of the Sun",
+        "url": "https://en.wikipedia.org/wiki/Pyramid_of_the_Sun"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "mudbrick"
+      ],
+      "id": "teotihuacan-abf933df",
+      "kind": "observation",
+      "note": "The three main pyramid complexes hold 2,423,411 cubic metres of bedrock, stones, adobes and soil taken from the valley floor.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Teotihuacan",
+      "quote": "the sheer volume of the three pyramidal complexes (2,423,411 m 3 volume) that is entirely comprised of bedrock, stones, adobes, and soil utilized as construction debris scrapped from mining the Valley bottom",
+      "source": {
+        "class": "curated",
+        "credit": "Fernandez-Diaz, Sugiyama et al. · 2021",
+        "title": "Humans as geomorphic agents: Lidar detection of the past, present and future of the Teotihuacan Valley, Mexico",
+        "url": "https://doi.org/10.1371/journal.pone.0257550"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "teotihuacan-ae934ff8",
+      "kind": "observation",
+      "note": "The San Juan and San Lorenzo rivers and their tributaries were rerouted for 16.9 km.",
+      "old": -1,
+      "part": "water management",
+      "place": "Teotihuacan",
+      "quote": "In prehistoric times, the courses of both San Juan River, San Lorenzo River, and its tributaries were rerouted for 16.9 km",
+      "source": {
+        "class": "curated",
+        "credit": "Fernandez-Diaz, Sugiyama et al. · 2021",
+        "title": "Humans as geomorphic agents: Lidar detection of the past, present and future of the Teotihuacan Valley, Mexico",
+        "url": "https://doi.org/10.1371/journal.pone.0257550"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "teotihuacan-d1741566",
+      "kind": "phase",
+      "note": "The major monuments were burned around 550 CE.",
+      "old": 1450,
+      "part": "destruction layer",
+      "place": "Teotihuacan",
+      "quote": "The city may have lasted until sometime between the 7th and 8th centuries CE, but its major monuments were sacked and systematically burned around 550 CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Teotihuacan",
+        "url": "https://en.wikipedia.org/wiki/Teotihuacan"
+      },
+      "young": 1450
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky",
+        "stonetype"
+      ],
+      "id": "teotihuacan-f81d3a47",
+      "kind": "observation",
+      "note": "City structures share one orientation, 15.5° east of astronomical north, and are built of andesite and plaster.",
+      "old": -1,
+      "part": "layout",
+      "place": "Teotihuacan",
+      "quote": "Every aspect of urban design—from structure orientation (15.5° east of astronomical north), raw material sourcing (andesite and plaster), architectural form, and even artistic expression in their mural art—was standardized",
+      "source": {
+        "class": "curated",
+        "credit": "Fernandez-Diaz, Sugiyama et al. · 2021",
+        "title": "Humans as geomorphic agents: Lidar detection of the past, present and future of the Teotihuacan Valley, Mexico",
+        "url": "https://doi.org/10.1371/journal.pone.0257550"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Anagoria",
+      "credit": "Anagoria · CC BY 3.0",
+      "kind": "Images",
+      "label": "Teotihuacan · Teotihuacan: Temple of Feathered Seashells, Green Harpy Eagles Procession",
+      "license": "CC BY 3.0",
+      "place": "Teotihuacan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2013-12-23_Procesi%C3%B3n_de_aves_verdes%2C_Templo_de_los_Caracoles_Emplumados%2C_Teotihuacan_01_anagoria.JPG/500px-2013-12-23_Procesi%C3%B3n_de_aves_verdes%2C_Templo_de_los_Caracoles_Emplumados%2C_Teotihuacan_01_anagoria.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:2013-12-23_Procesi%C3%B3n_de_aves_verdes,_Templo_de_los_Caracoles_Emplumados,_Teotihuacan_01_anagoria.JPG"
+    },
+    {
+      "author": "Martin \"Le\" Roy",
+      "credit": "Martin \"Le\" Roy · Public domain",
+      "kind": "Images",
+      "label": "Teotihuacan · Panorama of the Avenue of the Dead from the Pyramid of the Sun",
+      "license": "Public domain",
+      "place": "Teotihuacan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/AvenueoftheDeadTeotihuacan.jpg/500px-AvenueoftheDeadTeotihuacan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:AvenueoftheDeadTeotihuacan.jpg"
+    },
+    {
+      "author": "Diego Delso",
+      "credit": "Diego Delso · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Teotihuacan · Felid head, Teotihuacán, Mexico",
+      "license": "CC BY-SA 3.0",
+      "place": "Teotihuacan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Cabeza_de_felino%2C_Teotihuac%C3%A1n%2C_M%C3%A9xico%2C_2013-10-13%2C_DD_03.JPG/500px-Cabeza_de_felino%2C_Teotihuac%C3%A1n%2C_M%C3%A9xico%2C_2013-10-13%2C_DD_03.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Cabeza_de_felino,_Teotihuac%C3%A1n,_M%C3%A9xico,_2013-10-13,_DD_03.JPG"
+    },
+    {
+      "author": "Fjhuerta",
+      "credit": "Fjhuerta · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Teotihuacan · Ciudadela in Teotihuacan",
+      "license": "CC BY-SA 3.0",
+      "place": "Teotihuacan",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/CiudadelaTeotihuacan.jpg/500px-CiudadelaTeotihuacan.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:CiudadelaTeotihuacan.jpg"
+    }
+  ],
+  "site": "Teotihuacan"
+}

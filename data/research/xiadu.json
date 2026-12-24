@@ -1,0 +1,276 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xiadu-00f5ab78",
+      "kind": "interpretation",
+      "note": "The Hebei institute reads the cross wall as the south wall of a small citadel built by Zhao after it took the city, not part of the Yan plan.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Xiadu",
+      "quote": "因此，所谓燕下都东城的“隔墙”，实乃赵国武阳新改造的“小城南墙”。",
+      "source": {
+        "class": "curated",
+        "credit": "Hebei Provincial Institute of Cultural Relics and Archaeology · 2023",
+        "title": "燕下都遗址考古新识——赵国对燕下都的占据与改造",
+        "url": "https://www.hbswwkg.com/2023-11/01/content_9091696.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "xiadu-08f70a83",
+      "kind": "observation",
+      "note": "Excavated grave M8 at Xuliangzhong has a floor 32 by 11 m, a south ramp 73 m long and a north ramp 7 m long, a chariot pit, double coffins and chambers, and pottery stamped with the character wang.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Xuliangzhong and Jiunutai mounds",
+      "quote": "发掘的M8呈中字型，墓底长32米，宽11米，南墓道长73米，北墓道长7米；在北墓道中有杂殉坑，其东有车马坑；二棺二椁，椁室呈 “井”字形；该墓被严重盗扰，但还出土了“王”字印文陶釜以及大量的车马器等，年代属于战国晚期。",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xiadu-0f78c8bb",
+      "kind": "observation",
+      "note": "The footing of the east-west cross wall overlies the footing of the eastern city wall and is half as wide.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Xiadu",
+      "quote": "隔墙解剖发掘的结果表明：隔墙墙基叠压东城垣基础，隔墙的宽度仅为东垣的二分之一。",
+      "source": {
+        "class": "curated",
+        "credit": "Hebei Provincial Institute of Cultural Relics and Archaeology · 2023",
+        "title": "燕下都遗址考古新识——赵国对燕下都的占据与改造",
+        "url": "https://www.hbswwkg.com/2023-11/01/content_9091696.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "xiadu-43f3d257",
+      "kind": "observation",
+      "note": "The Xiadu site has three cemeteries, Xuliangzhong, Jiunutai and Xinzhuangtou, with 31 graves, and one grave in each has been excavated.",
+      "old": -1,
+      "part": "cemeteries",
+      "place": "Xiadu",
+      "quote": "位于保定易县的燕下都遗址有虚粮冢、九女台和辛庄头三个墓群，共31座古墓。每个墓群曾发掘过一个墓葬，推测虚粮冢、九女台分别为战国中早期、中晚期燕王室墓群。",
+      "source": {
+        "class": "curated",
+        "credit": "Xinhua · 2024",
+        "title": "武王墩和它身后波澜壮阔的战国时代",
+        "url": "https://www.news.cn/20240419/2c718ac9e8934ed2900a6e25339adffa/c.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xiadu-482dd32f",
+      "kind": "interpretation",
+      "note": "Liang Yun reads the four rows at Xuliangzhong as four successive Yan kings, each with consorts, and names them Xiao, Wucheng, Hui and Zhao.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Xuliangzhong and Jiunutai mounds",
+      "quote": "从北到南有四排，说明先后埋了四代燕王。参照燕世系，末代国君燕王喜被秦所虏，不可能葬入这片兆域。如此从后往前推定，墓主应当是孝王、武成王、惠王、昭王四代。",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "xiadu-54a3cb0b",
+      "kind": "observation",
+      "note": "Mound 4 at Xuliangzhong is the largest known Yan royal mound, 55 m a side and about 13 m high; grave 16 at Jiunutai is the only Yan royal grave with a chariot pit, too looted to count the chariots.",
+      "old": -1,
+      "part": "mounds",
+      "place": "Xuliangzhong and Jiunutai mounds",
+      "quote": "虚粮冢四号墓是目前燕国王室墓葬封土最大的，长宽为55米，高约13米；九女台16号墓是目前唯一发现有车马坑的燕国王室墓葬，但因被盗严重已无法判断数量。",
+      "source": {
+        "class": "curated",
+        "credit": "Xinhua · 2024",
+        "title": "武王墩和它身后波澜壮阔的战国时代",
+        "url": "https://www.news.cn/20240419/2c718ac9e8934ed2900a6e25339adffa/c.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "xiadu-570ef542",
+      "kind": "observation",
+      "note": "The 10 Jiunutai graves fall in 5 groups, with ramps mostly about 10 m long and 4 to 7 m wide.",
+      "old": -1,
+      "part": "mounds",
+      "place": "Xuliangzhong and Jiunutai mounds",
+      "quote": "九女台墓区的墓葬较之逊色，那里的10座墓可分5组，墓圹呈中字形还是甲字形尚不清楚，墓道长度多在10米左右，宽度4～7米。",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xiadu-7769f4ab",
+      "kind": "observation",
+      "note": "The city measures about 8 km east to west and 4 to 6 km north to south, about 40 square km in all; local heritage staff date its building to the reign of King Zhao of Yan from 311 BC.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Xiadu",
+      "quote": "燕下都遗址是已知已发现的战国都城中最大的一座，建于战国末期燕昭王时代(公元前311年)，东西约8公里，南北约4至6公里，总面积约40平方公里。",
+      "source": {
+        "class": "independent",
+        "credit": "Yi County Culture and Tourism via Sohu · 2021",
+        "title": "文化风情<99> | 最大的战国遗址——燕下都",
+        "url": "https://www.sohu.com/a/491917977_121106842"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "xiadu-7b6d2840",
+      "kind": "observation",
+      "note": "Two cemeteries in the eastern city hold 13 and 10 graves, 23 in all, and every grave is covered by a pyramidal tumulus.",
+      "old": -1,
+      "part": "mounds",
+      "place": "Xuliangzhong and Jiunutai mounds",
+      "quote": "Two cemeteries were discovered; 13 and 10 tombs were found in each. All the tombs were covered by a pyramidal tumulus.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xiadu",
+        "url": "https://en.wikipedia.org/wiki/Xiadu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "xiadu-97746d82",
+      "kind": "observation",
+      "note": "A wall and canal run north to south through the middle of the square city, dividing it into eastern and western halves.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Xiadu",
+      "quote": "The city was square, with a wall and canal running north–south through its center, dividing the city into eastern and western halves.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xiadu",
+        "url": "https://en.wikipedia.org/wiki/Xiadu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xiadu-b1a8f652",
+      "kind": "observation",
+      "note": "The city covers 30 square km inside a moat and a rammed-earth wall whose base reaches 40 m wide; part of the wall still stands up to 6.8 m high.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Xiadu",
+      "quote": "At 30 km2, Xiadu is the largest excavated city from the Warring States period.  Xiadu was surrounded by a moat and rammed earth wall; the base of the city walls measured 40 m at its widest. A portion of the old city wall, measuring up to 6.8 m high, still remains today.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Xiadu",
+        "url": "https://en.wikipedia.org/wiki/Xiadu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "xiadu-c740f384",
+      "kind": "observation",
+      "note": "A late Warring States mass grave, no. 44, holding dozens of bodies, cuts through the burnt underground rammed-earth foundation V.",
+      "old": -1,
+      "part": "catastrophe traces",
+      "place": "Xiadu",
+      "quote": "附近有一座战国晚期的44号丛葬墓，埋葬数十具战死的武士，并打破焚毁的Ⅴ号地下夯土建筑基址。",
+      "source": {
+        "class": "curated",
+        "credit": "Hebei Provincial Institute of Cultural Relics and Archaeology · 2023",
+        "title": "燕下都遗址考古新识——赵国对燕下都的占据与改造",
+        "url": "https://www.hbswwkg.com/2023-11/01/content_9091696.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "xiadu-ca3a1b2d",
+      "kind": "observation",
+      "note": "Of more than 50 rammed-earth platforms, Wuyangtai measures 110 by 140 m and stands 11 m high, Laomutai 90 by 110 m and 12 m high.",
+      "old": -1,
+      "part": "platforms",
+      "place": "Xiadu",
+      "quote": "城内外已探明的高台有50多个，其中最高大的\"武阳台\"宽深110×140米，残高11米，\"老姆台\"宽深90×110米，残高12米",
+      "source": {
+        "class": "independent",
+        "credit": "Yi County Culture and Tourism via Sohu · 2021",
+        "title": "文化风情<99> | 最大的战国遗址——燕下都",
+        "url": "https://www.sohu.com/a/491917977_121106842"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "xiadu-f3b720c0",
+      "kind": "observation",
+      "note": "The Xuliangzhong cemetery has four rows of large graves from north to south, 4 in the first row and 3 in each of the others; all 13 carry huge mounds, and the cored grave M2 has a chamber 23 by 18 m and a ramp 56 m long.",
+      "old": -1,
+      "part": "mounds",
+      "place": "Xuliangzhong and Jiunutai mounds",
+      "quote": "虚粮冢墓区规划严谨，从北向南共有四排大墓，第一排4座，第二、三、四排皆各3座。13座墓地表皆有巨大的封土，钻探的M2墓室长23米，宽18米；墓道长56米，宽7米。",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    }
+  ],
+  "images": [],
+  "site": "Xiadu"
+}

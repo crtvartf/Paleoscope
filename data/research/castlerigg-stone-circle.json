@@ -1,0 +1,312 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "castlerigg-stone-circle-160f5a13",
+      "kind": "interpretation",
+      "note": "English Heritage notes that from between the mounds the midwinter sun would in theory rise between the largest stone and its fallen partner.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Castlerigg stone circle",
+      "quote": "For someone standing between the two low burial mounds, the sun would in theory rise between these two stones at the midwinter solstice, on the shortest day of the year.",
+      "source": {
+        "class": "curated",
+        "credit": "English Heritage",
+        "title": "History of Castlerigg Stone Circle",
+        "url": "https://www.english-heritage.org.uk/visit/places/castlerigg-stone-circle/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "castlerigg-stone-circle-5b74a756",
+      "kind": "observation",
+      "note": "Two low circular mounds, each 3.6 m across, sit just inside the north entrance.",
+      "old": -1,
+      "part": "interior",
+      "place": "Castlerigg stone circle",
+      "quote": "There are two low, circular mounds, each 3.6 metres (12 feet) in diameter, placed symmetrically just inside the north-facing entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "English Heritage",
+        "title": "History of Castlerigg Stone Circle",
+        "url": "https://www.english-heritage.org.uk/visit/places/castlerigg-stone-circle/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "castlerigg-stone-circle-6019ea87",
+      "kind": "observation",
+      "note": "The flattened circle measures 32.6 m at its widest and 29.5 m at its narrowest.",
+      "old": -1,
+      "part": "general",
+      "place": "Castlerigg stone circle",
+      "quote": "The stones are set in a flattened circle, measuring 32.6 metres (107 ft) at its widest and 29.5 metres (97 ft) at its narrowest.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Castlerigg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Castlerigg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "castlerigg-stone-circle-6738f30d",
+      "kind": "phase",
+      "note": "13 stones were re-erected or moved between about 1794 and 1848.",
+      "old": 206,
+      "part": "construction sequence and reuse",
+      "place": "Castlerigg stone circle",
+      "quote": "Analysis of early drawings and paintings shows that 13 stones were re-erected or moved slightly between about 1794 and 1848.",
+      "source": {
+        "class": "curated",
+        "credit": "English Heritage",
+        "title": "History of Castlerigg Stone Circle",
+        "url": "https://www.english-heritage.org.uk/visit/places/castlerigg-stone-circle/history/"
+      },
+      "young": 152
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "castlerigg-stone-circle-6b6948ee",
+      "kind": "observation",
+      "note": "The stones are glacial erratic boulders of Borrowdale Volcanic Group andesitic lava and tuff.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Castlerigg stone circle",
+      "quote": "The stones are glacial erratic boulders composed of volcanic rock from the Borrowdale Volcanic Group. Both andesitic lavas and tuffs (volcanic ashes) are represented.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Castlerigg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Castlerigg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "castlerigg-stone-circle-854ce72c",
+      "kind": "interpretation",
+      "note": "The Wikipedia account states the circle has no discernible solar alignments.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Castlerigg stone circle",
+      "quote": "Castlerigg has no discernible solar alignments.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Castlerigg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Castlerigg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "castlerigg-stone-circle-8b35ac4a",
+      "kind": "observation",
+      "note": "The only known carving is a single lozenge on stone 13.",
+      "old": -1,
+      "part": "carved stones",
+      "place": "Castlerigg stone circle",
+      "quote": "Such a connection may relate to the only known rock art at the site – a single lozenge on stone 13, on the western edge of the circle.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Castlerigg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Castlerigg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "castlerigg-stone-circle-963ccc73",
+      "kind": "observation",
+      "note": "A rectangle of ten stones, about 7 by 3 m inside, stands within the circle.",
+      "old": -1,
+      "part": "interior",
+      "place": "Castlerigg stone circle",
+      "quote": "Also within the stone circle is a rectangular arrangement of ten stones, measuring about 7 by 3 metres internally.",
+      "source": {
+        "class": "curated",
+        "credit": "English Heritage",
+        "title": "History of Castlerigg Stone Circle",
+        "url": "https://www.english-heritage.org.uk/visit/places/castlerigg-stone-circle/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "castlerigg-stone-circle-96a4fe78",
+      "kind": "phase",
+      "note": "On typological grounds the circle is often assigned to around 3200 BC.",
+      "old": 5200,
+      "part": "general",
+      "place": "Castlerigg stone circle",
+      "quote": "Castlerigg is generally assigned to the late fourth millennium BC, often around 3200 BC. This is on typological grounds rather than direct dating",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Castlerigg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Castlerigg_stone_circle"
+      },
+      "young": 5200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "menhir"
+      ],
+      "id": "castlerigg-stone-circle-a2b83409",
+      "kind": "observation",
+      "note": "The diameter varies between 30 and 33 m, and the 38 stones are 1.0 to 2.3 m tall.",
+      "old": -1,
+      "part": "general",
+      "place": "Castlerigg stone circle",
+      "quote": "The diameter varies between 30 and 33 metres, and the circle’s 38 stones vary in height between 1.0 and 2.3 metres.",
+      "source": {
+        "class": "curated",
+        "credit": "English Heritage",
+        "title": "History of Castlerigg Stone Circle",
+        "url": "https://www.english-heritage.org.uk/visit/places/castlerigg-stone-circle/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "castlerigg-stone-circle-ae795d0c",
+      "kind": "interpretation",
+      "note": "English Heritage notes recent analysis that the rectangle may be a medieval shepherd's cottage or sheep pen.",
+      "old": -1,
+      "part": "interior",
+      "place": "Castlerigg stone circle",
+      "quote": "The Sanctuary is clearly a later addition to the circle, but how much later? The feature has always been assumed to be prehistoric, but recent analysis suggests that it may be the remains of a medieval shepherd’s cottage or sheep pen.",
+      "source": {
+        "class": "curated",
+        "credit": "English Heritage",
+        "title": "History of Castlerigg Stone Circle",
+        "url": "https://www.english-heritage.org.uk/visit/places/castlerigg-stone-circle/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "castlerigg-stone-circle-b6202289",
+      "kind": "observation",
+      "note": "The heaviest stone is estimated at 16 tons, the tallest is about 2.3 m, and a 3.3 m gap opens on the north.",
+      "old": -1,
+      "part": "general",
+      "place": "Castlerigg stone circle",
+      "quote": "The heaviest stone has been estimated to weigh around 16 tons and the tallest stone measures approximately 2.3 metres high. There is a 3.3 metre wide gap in its northern edge, which may have been an entrance.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Castlerigg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Castlerigg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "castlerigg-stone-circle-ec8be1bb",
+      "kind": "interpretation",
+      "note": "Survey hints the circle may overlie an earlier bank-and-ditch circle.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Castlerigg stone circle",
+      "quote": "Recent archaeological survey hints, however, that the stone circle may rest on top of an earlier monument comprising a circle of bank and ditch.",
+      "source": {
+        "class": "curated",
+        "credit": "English Heritage",
+        "title": "History of Castlerigg Stone Circle",
+        "url": "https://www.english-heritage.org.uk/visit/places/castlerigg-stone-circle/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "castlerigg-stone-circle-f262c80f",
+      "kind": "phase",
+      "note": "English Heritage places construction around 4,500 years ago.",
+      "old": 4500,
+      "part": "general",
+      "place": "Castlerigg stone circle",
+      "quote": "The ceremonial monument, a ring of 38 standing stones, was probably built around 4,500 years ago, in the late Neolithic period.",
+      "source": {
+        "class": "curated",
+        "credit": "English Heritage",
+        "title": "History of Castlerigg Stone Circle",
+        "url": "https://www.english-heritage.org.uk/visit/places/castlerigg-stone-circle/history/"
+      },
+      "young": 4500
+    }
+  ],
+  "images": [
+    {
+      "author": "Gjoseph at English Wikipedia",
+      "credit": "Gjoseph at English Wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Castlerigg stone circle · Castlerigg Stone Circle, Apr 2005. Castlerigg Stone Circle.",
+      "license": "Public domain",
+      "place": "Castlerigg stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Castlerigg.jpg/500px-Castlerigg.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Castlerigg.jpg"
+    },
+    {
+      "author": "Thisisstupid",
+      "credit": "Thisisstupid · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Castlerigg stone circle · Outlying stone at Castlerigg stone circle showing possible damage caused by ploughing.",
+      "license": "CC BY-SA 3.0",
+      "place": "Castlerigg stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Castlerigg_A_Outlier.jpg/500px-Castlerigg_A_Outlier.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Castlerigg_A_Outlier.jpg"
+    },
+    {
+      "author": "AdamMIbbotson",
+      "credit": "AdamMIbbotson · CC BY 4.0",
+      "kind": "Images",
+      "label": "Castlerigg stone circle · Castlerigg Stone Circle as seen from the sky to the north, looking towards the Thirlmere Valley",
+      "license": "CC BY 4.0",
+      "place": "Castlerigg stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Castlerigg_Aerial_-_Adam_Morgan_Ibbotson.jpg/500px-Castlerigg_Aerial_-_Adam_Morgan_Ibbotson.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Castlerigg_Aerial_-_Adam_Morgan_Ibbotson.jpg"
+    },
+    {
+      "author": "AdamMIbbotson",
+      "credit": "AdamMIbbotson · CC BY 4.0",
+      "kind": "Images",
+      "label": "Castlerigg stone circle · A lozenge carved into stone 13 of Castlerigg Stone Circle",
+      "license": "CC BY 4.0",
+      "place": "Castlerigg stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Castlerigg_Rock_Art_-_Adam_Morgan_Ibbotson.jpg/500px-Castlerigg_Rock_Art_-_Adam_Morgan_Ibbotson.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Castlerigg_Rock_Art_-_Adam_Morgan_Ibbotson.jpg"
+    }
+  ],
+  "site": "Castlerigg stone circle"
+}

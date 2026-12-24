@@ -1,0 +1,271 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "caballo-muerto-1f5ca859",
+      "kind": "observation",
+      "note": "Two small plazas each hold a mound whose front carries paired profile jaguar sculptures.",
+      "old": -1,
+      "part": "Huaca de los Reyes",
+      "place": "Caballo Muerto",
+      "quote": "Immediately north and south of this plaza are two small plazas, each containing a mound frontally decorated with paired profile jaguar sculptures.",
+      "source": {
+        "class": "curated",
+        "credit": "Pozorski, Pozorski · Encyclopedia.com",
+        "title": "Caballo Muerto (Encyclopedia of Latin American History and Culture)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/caballo-muerto"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caballo-muerto-27893f0d",
+      "kind": "interpretation",
+      "note": "Pozorski reads the labour and planning as a sign of ranked social divisions among the builders.",
+      "old": -1,
+      "part": "Huaca de los Reyes",
+      "place": "Caballo Muerto",
+      "quote": "The amount of labor investment and the degree of architectural planning of the site strongly imply ranked societal divisions of the people responsible for its construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Pozorski · 1980",
+        "title": "The Early Horizon Site of Huaca de los Reyes: Societal Implications",
+        "url": "https://www.cambridge.org/core/journals/american-antiquity/article/early-horizon-site-of-huaca-de-los-reyes-societal-implications/4F92EC04302E6568FFAB8B08C1FBF0C2"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "caballo-muerto-343e3d89",
+      "kind": "phase",
+      "note": "Huaca Cortada was finally abandoned after an El Niño event around 1000 to 900 BC.",
+      "old": 3000,
+      "part": "Huaca Cortada",
+      "place": "Caballo Muerto",
+      "quote": "The final abandonment of Huaca Cortada is also associated with an El Niño event around 1000–900 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Nesbitt · 2016",
+        "title": "El Niño and second-millennium BC monument building at Huaca Cortada (Moche Valley, Peru)",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/el-nino-and-secondmillennium-bc-monument-building-at-huaca-cortada-moche-valley-peru/0533B0E58EC8BD3C48B7922B09A938CD"
+      },
+      "young": 2900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "caballo-muerto-3c8d58fc",
+      "kind": "observation",
+      "note": "Huaca Cortada contains laminated sediment layers from several second-millennium BC El Niño events.",
+      "old": -1,
+      "part": "Huaca Cortada",
+      "place": "Caballo Muerto",
+      "quote": "Evidence for multiple second-millennium BC El Niño events is present as laminated sediment layers at Huaca Cortada, a large Initial Period monument of the Caballo Muerto Complex in the Moche Valley, Peru.",
+      "source": {
+        "class": "curated",
+        "credit": "Nesbitt · 2016",
+        "title": "El Niño and second-millennium BC monument building at Huaca Cortada (Moche Valley, Peru)",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/el-nino-and-secondmillennium-bc-monument-building-at-huaca-cortada-moche-valley-peru/0533B0E58EC8BD3C48B7922B09A938CD"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone",
+        "mudbrick"
+      ],
+      "id": "caballo-muerto-40508aee",
+      "kind": "observation",
+      "note": "The buildings are of stone and adobe with mud mortar.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Caballo Muerto",
+      "quote": "The archaeological complex of Caballo Muerto features stone and adobe constructions, with mud used as mortar.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Caballo Muerto",
+        "url": "https://en.wikipedia.org/wiki/Caballo_Muerto"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caballo-muerto-50eb5c0a",
+      "kind": "interpretation",
+      "note": "Nesbitt reads the renewal and expansion of the mound as a response to the floods.",
+      "old": -1,
+      "part": "Huaca Cortada",
+      "place": "Caballo Muerto",
+      "quote": "These indicate that one response to this period of climatic flux was the renewal and expansion of temple architecture, perhaps in an effort to demonstrate control over nature, and to maintain a symbol of community permanence.",
+      "source": {
+        "class": "curated",
+        "credit": "Nesbitt · 2016",
+        "title": "El Niño and second-millennium BC monument building at Huaca Cortada (Moche Valley, Peru)",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/el-nino-and-secondmillennium-bc-monument-building-at-huaca-cortada-moche-valley-peru/0533B0E58EC8BD3C48B7922B09A938CD"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "mudbrick"
+      ],
+      "id": "caballo-muerto-5ab26cac",
+      "kind": "observation",
+      "note": "Huaca de los Reyes has 58 friezes, including large adobe heads with human and feline features and standing two-legged figures.",
+      "old": -1,
+      "part": "Huaca de los Reyes",
+      "place": "Caballo Muerto",
+      "quote": "There are also 58 friezes including large adobe heads and standing bipedal figures. The heads have human and feline characteristics reminiscent of Chavin.",
+      "source": {
+        "class": "curated",
+        "credit": "Pozorski · eHRAF Archaeology abstract",
+        "title": "Early social stratification and subsistence systems: the Caballo Muerto complex",
+        "url": "https://ehrafarchaeology.yale.edu/traditions/se41/documents/027"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone"
+      ],
+      "id": "caballo-muerto-6c2a6d97",
+      "kind": "phase",
+      "note": "Eight U-shaped mounds of stone set in mud mortar were built one after another between 1700 BCE and 400 BCE.",
+      "old": 3700,
+      "part": "construction sequence and reuse",
+      "place": "Caballo Muerto",
+      "quote": "consists of eight U-shaped mound structures that are made of stone set in mud mortar and were sequentially constructed between 1700 bce and 400 bce.",
+      "source": {
+        "class": "curated",
+        "credit": "Pozorski, Pozorski · Encyclopedia.com",
+        "title": "Caballo Muerto (Encyclopedia of Latin American History and Culture)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/caballo-muerto"
+      },
+      "young": 2400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caballo-muerto-9418b3de",
+      "kind": "observation",
+      "note": "The six early mounds hold about 510,000 cubic meters of stone and silty clay, built over about 500 years.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Caballo Muerto",
+      "quote": "The estimated volume of material (stone and silty clay) used for the six Early Formative Caballo Muerto Complex mounds is about 510,000 cubic meters; construction took place over a period of about 500 years.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Caballo Muerto",
+        "url": "https://en.wikipedia.org/wiki/Caballo_Muerto"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "caballo-muerto-a88c9049",
+      "kind": "observation",
+      "note": "Huaca de los Reyes has several platform mounds, colonnades, stairways and over fifty rooms set around two large and two small plazas.",
+      "old": -1,
+      "part": "Huaca de los Reyes",
+      "place": "Caballo Muerto",
+      "quote": "Built around 1500 bce, this site contains several platform mounds, colonnades, stairways, and over fifty rooms, all precisely arranged along three sides of two large plazas and two small plazas.",
+      "source": {
+        "class": "curated",
+        "credit": "Pozorski, Pozorski · Encyclopedia.com",
+        "title": "Caballo Muerto (Encyclopedia of Latin American History and Culture)",
+        "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/caballo-muerto"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "caballo-muerto-cb5baf59",
+      "kind": "phase",
+      "note": "Huaca Herederos Chica was abandoned from 1200 to 400 cal BC and rebuilt in 400 to 200 cal BC.",
+      "old": 2400,
+      "part": "Huaca Herederos Chica",
+      "place": "Caballo Muerto",
+      "quote": "Huaca Herederos Chica was abandoned from 1200 to 400 CAL B.C. only to be reoccupied and rebuilt in the late Early Horizon (400–200 CAL B.C.).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Caballo Muerto",
+        "url": "https://en.wikipedia.org/wiki/Caballo_Muerto"
+      },
+      "young": 2200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "midden"
+      ],
+      "id": "caballo-muerto-e7f345b5",
+      "kind": "observation",
+      "note": "No houses were found, though the mound fills contain domestic refuse.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Caballo Muerto",
+      "quote": "However, housing was not found at Caballo Muerto despite the mounds having domestic refuse in their construction fill.",
+      "source": {
+        "class": "curated",
+        "credit": "Pozorski · eHRAF Archaeology abstract",
+        "title": "Early social stratification and subsistence systems: the Caballo Muerto complex",
+        "url": "https://ehrafarchaeology.yale.edu/traditions/se41/documents/027"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "caballo-muerto-f64f60ff",
+      "kind": "observation",
+      "note": "Huaca de los Reyes holds numerous adobe friezes of wide variety.",
+      "old": -1,
+      "part": "Huaca de los Reyes",
+      "place": "Caballo Muerto",
+      "quote": "One site, Huaca de los Reyes, contains numerous adobe friezes that are noted both for their wide variety and early date.",
+      "source": {
+        "class": "curated",
+        "credit": "Pozorski · 1980",
+        "title": "The Early Horizon Site of Huaca de los Reyes: Societal Implications",
+        "url": "https://www.cambridge.org/core/journals/american-antiquity/article/early-horizon-site-of-huaca-de-los-reyes-societal-implications/4F92EC04302E6568FFAB8B08C1FBF0C2"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "David Monniaux",
+      "credit": "David Monniaux · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Caballo Muerto · Cuzco MAP P1100627",
+      "license": "CC BY-SA 3.0",
+      "place": "Caballo Muerto",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Cuzco_MAP_P1100627.JPG/500px-Cuzco_MAP_P1100627.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Cuzco_MAP_P1100627.JPG"
+    }
+  ],
+  "site": "Caballo Muerto"
+}

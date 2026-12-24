@@ -1,0 +1,305 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "duling-24e2a6c2",
+      "kind": "observation",
+      "note": "A symmetrical ramp about 8 m wide and up to 20 m deep runs from the middle of each side of the buried chamber toward the four gates.",
+      "old": -1,
+      "part": "shaft and ramps",
+      "place": "Duling",
+      "quote": "陵墓地宫四面正中各设有一条宽约8米、深达20米的对称羡道，通往陵园四门。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "漢杜陵 - 维基百科",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E6%9D%9C%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "duling-435f7e6f",
+      "kind": "observation",
+      "note": "The precinct is square, enclosed by rammed-earth walls about 430 m long on each side with footings about 10 m wide, and a gate about 85 m wide in the middle of each side.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Duling",
+      "quote": "经过考古勘探，杜陵占地约120亩，陵园平面呈方形，四周环绕夯土围墙，每边垣墙长约430米，墙基宽约10米。四面的垣墙上，正中各辟一门，门址宽约85米。",
+      "source": {
+        "class": "independent",
+        "credit": "Shen Weilong · Sohu · 2018",
+        "title": "航拍杜陵：汉宣帝刘询的陵墓",
+        "url": "https://www.sohu.com/a/235616901_428863"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "duling-664b52b1",
+      "kind": "observation",
+      "note": "The excavated east gate lies 120 m from the mound, nearly 85 m wide and about 20 m deep, with a passage, flanking rooms, side corridors and an apron.",
+      "old": -1,
+      "part": "gates",
+      "place": "Duling",
+      "quote": "发掘过的杜陵东门遗址距封土120米，面阔近85米，进深约20米，由门道、左右塾、左右配廊、散水等组成，布局规整、结构合理。",
+      "source": {
+        "class": "curated",
+        "credit": "Sichuan University School of History and Culture (talk by Jiao Nanfeng)",
+        "title": "“四川大学汉唐考古研习会（第一期）•汉唐陵墓”会议纪要",
+        "url": "https://historytourism.scu.edu.cn/info/1017/4608.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "duling-6abaaa4a",
+      "kind": "observation",
+      "note": "The outer enclosure is a rectangle about 1769 m east-west and 1420 m north-south holding one precinct for each mound, 57 smaller graves, 6 building sites and 100 pits.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Duling",
+      "quote": "杜陵陵园平面形制呈东西向长方形，东西长约1769、南北宽约1420米。内探明有帝陵陵园1座,皇后陵园1座，祔葬墓57座，建筑遗址6座，外藏坑100座；",
+      "source": {
+        "class": "curated",
+        "credit": "Sichuan University School of History and Culture (talk by Jiao Nanfeng)",
+        "title": "“四川大学汉唐考古研习会（第一期）•汉唐陵墓”会议纪要",
+        "url": "https://historytourism.scu.edu.cn/info/1017/4608.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "duling-801832d7",
+      "kind": "interpretation",
+      "note": "A Sohu heritage writer suggests the three tiers may represent Mount Kunlun; this is a reading, not a finding.",
+      "old": -1,
+      "part": "mound",
+      "place": "Shaoling (Tomb of Empress Xu)",
+      "quote": "这种封土外形，或许象征“昆仑”。",
+      "source": {
+        "class": "independent",
+        "credit": "Sohu City Shaanxi · 2022",
+        "title": "少陵塬上故事多 | 汉宣帝的两位皇后",
+        "url": "https://www.sohu.com/a/559478221_100185418"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "duling-824f1a50",
+      "kind": "observation",
+      "note": "From the top of the southern three-tiered mound the main mound is visible 7 km to the north, while the lower second mound 500 m southeast of it is not.",
+      "old": -1,
+      "part": "layout",
+      "place": "Duling",
+      "quote": "曾经有专家站在少陵原顶的许皇后陵上向北眺望，可清晰看见7公里外杜陵原顶上高大的汉宣帝陵，但却看不到宣帝陵东南仅500米外稍低一些的王皇后陵。",
+      "source": {
+        "class": "independent",
+        "credit": "China Youth Daily · 2024",
+        "title": "故剑情深杜陵原（下）｜文化地理",
+        "url": "https://m.cyol.com/gb/articles/2024-08/21/content_4wJvgahWlp.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "duling-87d305aa",
+      "kind": "observation",
+      "note": "The smaller mound to the southeast is about 24 m high, about 150 m at the base and about 45 m at the top; the slight steps on its faces are attributed to later terracing for fields.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tomb of Empress Wang (Duling)",
+      "quote": "王皇后陵墓的封土高约24米，底部边长约150米，顶部边长约45米，四面略呈阶梯状，应该是后人修建梯田所致。",
+      "source": {
+        "class": "independent",
+        "credit": "Shen Weilong · Sohu · 2018",
+        "title": "航拍杜陵东园：汉孝宣王皇后的陵墓",
+        "url": "https://www.sohu.com/a/235991143_428863"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "duling-8dcba67c",
+      "kind": "observation",
+      "note": "The second mound lies 575 m southeast of the main mound in a precinct of the same plan, slightly smaller.",
+      "old": -1,
+      "part": "layout",
+      "place": "Tomb of Empress Wang (Duling)",
+      "quote": "王皇后陵位于杜陵东南575米处，其陵园规制与帝陵相类，规模略小。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "漢杜陵 - 维基百科",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E6%9D%9C%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "duling-9200eceb",
+      "kind": "observation",
+      "note": "Its excavated east gate is 68.55 m wide and 19.2 m deep, with a passage, paired flanking rooms and side corridors.",
+      "old": -1,
+      "part": "gates",
+      "place": "Tomb of Empress Wang (Duling)",
+      "quote": "该门址面宽68.55米，进深19.2米，由门道、对称分布的左右塾及左右配廊组成。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "漢杜陵 - 维基百科",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E6%9D%9C%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "duling-a7cdd144",
+      "kind": "observation",
+      "note": "The mound sits in the middle of the precinct, built of rammed earth in an inverted-bucket form about 175 m at the base, about 50 m at the top and about 29 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Duling",
+      "quote": "封土位于陵园正中，夯土堆积，呈覆斗状，底边长约175米，顶边长约50米，现存高约29米。",
+      "source": {
+        "class": "independent",
+        "credit": "Shen Weilong · Sohu · 2018",
+        "title": "航拍杜陵：汉宣帝刘询的陵墓",
+        "url": "https://www.sohu.com/a/235616901_428863"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "duling-ab35127f",
+      "kind": "observation",
+      "note": "The southern mound rises in three tiers to 22 m overall, on a base 134 m east-west and 139 m north-south.",
+      "old": -1,
+      "part": "mound",
+      "place": "Shaoling (Tomb of Empress Xu)",
+      "quote": "许皇后陵的封土呈三层台，通高22米。封土底部东西长134米，南北长139米。",
+      "source": {
+        "class": "independent",
+        "credit": "Sohu City Shaanxi · 2022",
+        "title": "少陵塬上故事多 | 汉宣帝的两位皇后",
+        "url": "https://www.sohu.com/a/559478221_100185418"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "duling-be02ac12",
+      "kind": "interpretation",
+      "note": "Magli (2019) notes that a diagonal of the main mound points to the Fenghuangzui hill about 11.5 km away, then taken for Emperor Wen's tomb.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Duling",
+      "quote": "The diagonal of Xuan’s mound passes quite neatly the apex of Baling, which was (barely) visible on the horizon, some 11.5 km away.",
+      "source": {
+        "class": "curated",
+        "credit": "Magli · 2019",
+        "title": "The Sacred Landscape of the \"Pyramids\" of the Han Emperors: A Cognitive Approach to Sustainability",
+        "url": "https://www.mdpi.com/2071-1050/11/3/789"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "duling-c3abe0b2",
+      "kind": "phase",
+      "note": "Works on the main mound began in 65 BCE and the burial took place in 48 BCE.",
+      "old": 2065,
+      "part": "construction",
+      "place": "Duling",
+      "quote": "杜陵始建于汉元康元年（公元前65年）。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "漢杜陵 - 维基百科",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E6%9D%9C%E9%99%B5"
+      },
+      "young": 2048
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "duling-dc15e0fd",
+      "kind": "observation",
+      "note": "The lowest tier has an 8 m ledge and is 7 m high, the middle tier has 10 to 12 m ledges and is 7 m high, and the top tier is 38 by 44 m and 8 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Shaoling (Tomb of Empress Xu)",
+      "quote": "底台台面宽8米，高7米；中台台面南、北各宽10米，东、西各宽12米，台高7米，顶台东、西38米、南北长44米，高8米。",
+      "source": {
+        "class": "independent",
+        "credit": "Sohu City Shaanxi · 2022",
+        "title": "少陵塬上故事多 | 汉宣帝的两位皇后",
+        "url": "https://www.sohu.com/a/559478221_100185418"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Duling · Han Duling - Mausoleum des Kaisers Xuan Di",
+      "license": "CC0",
+      "place": "Duling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Duling_1.jpg/500px-Duling_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Duling_1.jpg"
+    },
+    {
+      "author": "申威隆",
+      "credit": "申威隆 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Duling · Duling, tomb of the emperor Xuan Di. Located in Yanta District, Xi'an, Shaanxi province, China",
+      "license": "CC BY-SA 3.0",
+      "place": "Duling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/%E6%B1%89%E5%AE%A3%E5%B8%9D%E5%88%98%E8%AF%A2%E6%9D%9C%E9%99%B5.png/500px-%E6%B1%89%E5%AE%A3%E5%B8%9D%E5%88%98%E8%AF%A2%E6%9D%9C%E9%99%B5.png",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E5%AE%A3%E5%B8%9D%E5%88%98%E8%AF%A2%E6%9D%9C%E9%99%B5.png"
+    },
+    {
+      "author": "Ennxu",
+      "credit": "Ennxu · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Duling · This is a photo of a (or part of a) Major National Historical and Cultural Site in China identified by the ID CNSN-029-015",
+      "license": "CC BY-SA 4.0",
+      "place": "Duling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/%E6%9D%9C%E9%99%B5.jpg/500px-%E6%9D%9C%E9%99%B5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%9C%E9%99%B5.jpg"
+    }
+  ],
+  "site": "Duling"
+}

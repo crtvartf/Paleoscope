@@ -1,0 +1,313 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mnajdra-2aac954a",
+      "kind": "interpretation",
+      "note": "Archaeologists inferred a sacrificial use from flint knives, rope holes and animal bones; there are no written records of purpose.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Mnajdra",
+      "quote": "Although there are no written records to indicate the purpose of these structures, archaeologists have inferred their use from ceremonial objects found within them: sacrificial flint knives and rope holes that were possibly used to constrain animals for sacrifice",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mnajdra-5eadbe56",
+      "kind": "observation",
+      "note": "No human remains were found in the structures.",
+      "old": -1,
+      "part": "finds",
+      "place": "Mnajdra",
+      "quote": "These structures were not used as tombs since no human remains were found.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "mnajdra-65810991",
+      "kind": "observation",
+      "note": "Mnajdra consists of three structures built of both globigerina and coralline limestone; the oldest is a small three-apsed structure.",
+      "old": -1,
+      "part": "general",
+      "place": "Mnajdra",
+      "quote": "consists of three structures, constructed in both globigerina and coralline limestone. The first and oldest is the small three-apsed structure.",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħaġar Qim and Mnajdra Archaeological Park",
+        "url": "https://heritagemalta.mt/explore/hagar-qim-and-mnajdra-archaeological-park/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "mnajdra-7b25b927",
+      "kind": "observation",
+      "note": "The middle structure's central doorway is a hole cut through a single upright limestone slab.",
+      "old": -1,
+      "part": "middle structure",
+      "place": "Mnajdra",
+      "quote": "the main central doorway of which is formed by a hole cut into a large piece of limestone set upright, a type of construction typical of other megalithic doorways in Malta.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "mnajdra-7d7e4c49",
+      "kind": "observation",
+      "note": "One account says Mnajdra is built of coralline limestone, much harder than the globigerina limestone of Ħaġar Qim.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Mnajdra",
+      "quote": "Mnajdra is made of coralline limestone, which is much harder than the soft globigerina limestone of Ħaġar Qim.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "mnajdra-89af50d9",
+      "kind": "observation",
+      "note": "The structures use corbelling with smaller stones and post-and-lintel construction with large limestone slabs.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Mnajdra",
+      "quote": "The main structural systems used in the temples are corbelling with smaller stones, and post and lintel construction using large slabs of limestone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "mnajdra-a10a5996",
+      "kind": "observation",
+      "note": "The lowest structure has a forecourt with stone benches, a slab-covered entrance passage, spiral carvings, and windows into smaller rooms.",
+      "old": -1,
+      "part": "lower structure",
+      "place": "Mnajdra",
+      "quote": "It has a large forecourt containing stone benches, an entrance passage covered by horizontal slabs, one of which has survived, and the remains of a possibly domed roof. The temple is decorated with spiral carvings and indentations, and pierced by windows",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "mnajdra-bc98aba1",
+      "kind": "observation",
+      "note": "The Maltese builders used hard coralline limestone for external walls and softer globigerina limestone for interiors and decorated elements.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Mnajdra",
+      "quote": "They used hard coralline limestone for external walls and the softer globigerina limestone for the more sheltered interiors and decorated elements.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Megalithic Temples of Malta",
+        "url": "https://whc.unesco.org/en/list/132/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "mnajdra-c7dabdf6",
+      "kind": "observation",
+      "note": "The south structure's doorway faces the equinox sunrise; at the solstices sunrise light runs along the doorway sides onto different decorated slabs.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Mnajdra",
+      "quote": "The doorway of the South is aligned with the sunrise during the spring and autumn equinoxes. At the winter and summer solstices, the beams of the rising sun pass along the sides of the main doorway, each time illuminating a different decorated slab within the first chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħaġar Qim and Mnajdra Archaeological Park",
+        "url": "https://heritagemalta.mt/explore/hagar-qim-and-mnajdra-archaeological-park/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mnajdra-cd19c5f5",
+      "kind": "observation",
+      "note": "The upper structure has three apses, its central apse blocked by a low screen wall, and pillar-stones with rows of drilled pits.",
+      "old": -1,
+      "part": "upper structure",
+      "place": "Mnajdra",
+      "quote": "It is a three-apse building, the central apse opening blocked by a low screen wall. The pillar-stones were decorated with pitmarks drilled in horizontal rows on the inner surface.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mnajdra-d4e284d3",
+      "kind": "phase",
+      "note": "The middle structure was built or rebuilt in the late Tarxien phase, 3150 to 2500 BC.",
+      "old": 5150,
+      "part": "construction sequence",
+      "place": "Mnajdra",
+      "quote": "The middle temple was built (or possibly rebuilt) in the late Tarxien phase (3150 – 2500 BC)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": 4500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mnajdra-e96f0a65",
+      "kind": "observation",
+      "note": "In 2001 about 60 megaliths were toppled or broken and graffiti was inscribed on them; they were later restored.",
+      "old": -1,
+      "part": "conservation",
+      "place": "Mnajdra",
+      "quote": "Mnajdra was vandalized on 13 April 2001, when at least three people armed with crowbars toppled or broke about 60 megaliths, and inscribed graffiti on them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mnajdra-eaf1f519",
+      "kind": "interpretation",
+      "note": "One stone has rows of drilled holes that Wikipedia relays as linked to lunar periods.",
+      "old": -1,
+      "part": "calendar stone",
+      "place": "Mnajdra",
+      "quote": "One of the stones displays a lot of drilled holes arranged in different right-aligned rows that can be linked to several periods determined by the moon.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mnajdra-f5332d69",
+      "kind": "phase",
+      "note": "The upper structure, the oldest, dates to 3600 to 3200 BC.",
+      "old": 5600,
+      "part": "construction sequence",
+      "place": "Mnajdra",
+      "quote": "The upper temple is the oldest structure in the Mnajdra complex and dates to the Ġgantija phase (3600-3200 BC).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mnajdra",
+        "url": "https://en.wikipedia.org/wiki/Mnajdra"
+      },
+      "young": 5200
+    }
+  ],
+  "images": [
+    {
+      "author": "A,Ocram",
+      "credit": "A,Ocram · CC0",
+      "kind": "Images",
+      "label": "Mnajdra · Bearbeiteter Kalkstein in Mnajdra",
+      "license": "CC0",
+      "place": "Mnajdra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Bearbeiteter_Kalkstein_in_Mnajdra.JPG/500px-Bearbeiteter_Kalkstein_in_Mnajdra.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Bearbeiteter_Kalkstein_in_Mnajdra.JPG"
+    },
+    {
+      "author": "-jkb-",
+      "credit": "-jkb- · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mnajdra · The megalithic temple of Mnajdra, detail (Malta)",
+      "license": "CC BY-SA 3.0",
+      "place": "Mnajdra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Malta_16_Mnajdra.jpg/500px-Malta_16_Mnajdra.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_16_Mnajdra.jpg"
+    },
+    {
+      "author": "Alecastorina93",
+      "credit": "Alecastorina93 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mnajdra · Templi megalitici di Mnajdra",
+      "license": "CC BY-SA 3.0",
+      "place": "Mnajdra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Mnajdra.jpg/500px-Mnajdra.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mnajdra.jpg"
+    },
+    {
+      "author": "G.Mannaerts",
+      "credit": "G.Mannaerts · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Mnajdra · vu panoramique d'ensemble du temple de Mnajdra, Malte",
+      "license": "CC BY-SA 4.0",
+      "place": "Mnajdra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Mnajdra_01.jpg/500px-Mnajdra_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mnajdra_01.jpg"
+    }
+  ],
+  "site": "Mnajdra"
+}

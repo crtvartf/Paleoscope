@@ -1,0 +1,327 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers",
+        "carbon"
+      ],
+      "id": "ain-ghazal-11518c0e",
+      "kind": "phase",
+      "note": "The oldest occupation unit dates to 10.2 to 9.5 cal ka BP.",
+      "old": 10250,
+      "part": "stratigraphy",
+      "place": "Ain Ghazal",
+      "quote": "The oldest Middle Pre-Pottery Neolithic B (MPPNB) unit (10.2 to 9.5cal ka BP) clearly corresponds with the early Holocene maximum Dead Sea levels.",
+      "source": {
+        "class": "curated",
+        "credit": "Zielhofer, Clare, Rollefson et al. · 2012",
+        "title": "The decline of the early Neolithic population center of 'Ain Ghazal and corresponding earth-surface processes, Jordan Rift Valley",
+        "url": "https://doi.org/10.1016/j.yqres.2012.08.006"
+      },
+      "young": 9550
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ain-ghazal-332f7370",
+      "kind": "observation",
+      "note": "About 600 m of road was built through the site before excavation began.",
+      "old": -1,
+      "part": "present state",
+      "place": "Ain Ghazal",
+      "quote": "Excavation began in 1982; however, by this time, around 600 meters (1,970 ft) of road ran through the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ayn Ghazal (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Ayn_Ghazal_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ain-ghazal-3c1a4829",
+      "kind": "observation",
+      "note": "The tallest statues are close to 1 m high and about 10 cm thick.",
+      "old": -1,
+      "part": "statues",
+      "place": "Ain Ghazal",
+      "quote": "They are taller than figurines or statuettes but not human-sized, the tallest statues having a height of close to 1 m (3 ft). They are disproportionately flat, about 10 cm (4 in) in thickness.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ayn Ghazal statues",
+        "url": "https://en.wikipedia.org/wiki/Ayn_Ghazal_statues"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "pigment"
+      ],
+      "id": "ain-ghazal-48c08b96",
+      "kind": "observation",
+      "note": "The eyes bulge slightly inside a deep oval ridge filled with black bitumen.",
+      "old": -1,
+      "part": "statues",
+      "place": "Ain Ghazal",
+      "quote": "The globe bulges slightly, surrounded by a deep, oval ridge filled with black bitumen.",
+      "source": {
+        "class": "curated",
+        "credit": "Denise Schmandt-Besserat",
+        "title": "‘Ain Ghazal “Monumental” Figures: A Stylistic Analysis",
+        "url": "https://sites.utexas.edu/dsb/ain-ghazal/ain-ghazal-monumental-figures-a-stylistic-analysis/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ain-ghazal-51bb139a",
+      "kind": "observation",
+      "note": "The reed cores decayed, leaving plaster shells with hollow interiors.",
+      "old": -1,
+      "part": "statues",
+      "place": "Ain Ghazal",
+      "quote": "The reed decayed over the millennia, leaving plaster shells with hollow interiors.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ayn Ghazal statues",
+        "url": "https://en.wikipedia.org/wiki/Ayn_Ghazal_statues"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "mudbrick"
+      ],
+      "id": "ain-ghazal-55ab66f8",
+      "kind": "observation",
+      "note": "The village stood on terraced ground on a valley side, with rectangular mud-brick houses of a square main room and a smaller anteroom.",
+      "old": -1,
+      "part": "houses",
+      "place": "Ain Ghazal",
+      "quote": "It was set on terraced ground in a valley-side, and was built with rectangular mud-brick houses that accommodated a square main room and a smaller anteroom.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ayn Ghazal (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Ayn_Ghazal_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ain-ghazal-5aaa5058",
+      "kind": "observation",
+      "note": "The largest full figures of Cache 1 measure about 84 cm, those of Cache 2 about 1 m.",
+      "old": -1,
+      "part": "statues",
+      "place": "Ain Ghazal",
+      "quote": "The largest full figures of Cache 1 measure about 84 cm, compared to 1 m for those of Cache 2.",
+      "source": {
+        "class": "curated",
+        "credit": "Denise Schmandt-Besserat",
+        "title": "‘Ain Ghazal “Monumental” Figures: A Stylistic Analysis",
+        "url": "https://sites.utexas.edu/dsb/ain-ghazal/ain-ghazal-monumental-figures-a-stylistic-analysis/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "ain-ghazal-72195632",
+      "kind": "observation",
+      "note": "Some dead were buried under house floors; skulls were later removed, reburied in separate pits under the floor, and some were decorated.",
+      "old": -1,
+      "part": "burials",
+      "place": "Ain Ghazal",
+      "quote": "Some people were buried in the floors of their houses. After the flesh had wasted away, often the head was later retrieved and the skull buried in a separate shallow pit beneath the house floor, and some of the skulls were decorated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ayn Ghazal (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Ayn_Ghazal_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ain-ghazal-7d6e985a",
+      "kind": "observation",
+      "note": "The statues were modelled from moist lime plaster on reed cores.",
+      "old": -1,
+      "part": "statues",
+      "place": "Ain Ghazal",
+      "quote": "The statues were formed by modelling moist plaster from limestone on a reed core using plants that grew along the banks of the Zarqa River.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ayn Ghazal statues",
+        "url": "https://en.wikipedia.org/wiki/Ayn_Ghazal_statues"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ain-ghazal-8383c82c",
+      "kind": "observation",
+      "note": "The statues were found in a large pit 2.5 m below the surface, seen in a bulldozer cut.",
+      "old": -1,
+      "part": "statue caches",
+      "place": "Ain Ghazal",
+      "quote": "While examining a cross section of earth in a path carved out by a bulldozer, archaeologists came across the edge of a large pit 2.5 meters (8 ft) under the surface containing plaster statues.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ayn Ghazal (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Ayn_Ghazal_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "ain-ghazal-8980dc7f",
+      "kind": "interpretation",
+      "note": "Zielhofer and colleagues rule out a catastrophic slope movement as the origin of the Yarmoukian rubble layer and attribute abandonment to aridification.",
+      "old": -1,
+      "part": "catastrophe trace",
+      "place": "Ain Ghazal",
+      "quote": "we can now rule out previous notions that the “Yarmoukian” rubble layer could have been produced by (catastrophic) slope-scale gravitational movements.",
+      "source": {
+        "class": "curated",
+        "credit": "Zielhofer, Clare, Rollefson et al. · 2012",
+        "title": "The decline of the early Neolithic population center of 'Ain Ghazal and corresponding earth-surface processes, Jordan Rift Valley",
+        "url": "https://doi.org/10.1016/j.yqres.2012.08.006"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "ain-ghazal-90f6fee4",
+      "kind": "observation",
+      "note": "Cache 1 held twenty-five pieces: thirteen full statues and twelve one-headed busts.",
+      "old": -1,
+      "part": "statue caches",
+      "place": "Ain Ghazal",
+      "quote": "Cache 1 (6750 +/- 80 bc), found in 1983 (Rollefson and Simmons 1985: 48-50), yielded twenty-five pieces including thirteen full-size statues and twelve one-headed busts",
+      "source": {
+        "class": "curated",
+        "credit": "Denise Schmandt-Besserat",
+        "title": "‘Ain Ghazal “Monumental” Figures: A Stylistic Analysis",
+        "url": "https://sites.utexas.edu/dsb/ain-ghazal/ain-ghazal-monumental-figures-a-stylistic-analysis/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ain-ghazal-98dce84a",
+      "kind": "observation",
+      "note": "At its largest the settlement covered 10 to 15 hectares.",
+      "old": -1,
+      "part": "general",
+      "place": "Ain Ghazal",
+      "quote": "In its prime era, around 7000 BCE (9000 BP), the site extended over 10–15 hectares (25–37 ac) and was inhabited by around 3,000 people",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ayn Ghazal (archaeological site)",
+        "url": "https://en.wikipedia.org/wiki/Ayn_Ghazal_(archaeological_site)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "house"
+      ],
+      "id": "ain-ghazal-ae08048a",
+      "kind": "observation",
+      "note": "Both caches were buried under the floors of long-abandoned houses.",
+      "old": -1,
+      "part": "statue caches",
+      "place": "Ain Ghazal",
+      "quote": "The two caches were buried beneath the floors of long abandoned houses.",
+      "source": {
+        "class": "curated",
+        "credit": "Denise Schmandt-Besserat",
+        "title": "‘Ain Ghazal “Monumental” Figures: A Stylistic Analysis",
+        "url": "https://sites.utexas.edu/dsb/ain-ghazal/ain-ghazal-monumental-figures-a-stylistic-analysis/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Jean Housen",
+      "credit": "Jean Housen · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ain Ghazal · The statues of Ain Ghazal, at the Archaeological Museum of Jordan (Amman Citadel).",
+      "license": "CC BY-SA 3.0",
+      "place": "Ain Ghazal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/20100923_amman37.JPG/500px-20100923_amman37.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:20100923_amman37.JPG"
+    },
+    {
+      "author": "Bashar Tabbah",
+      "credit": "Bashar Tabbah · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ain Ghazal · صورة لمنطقة عين غزال الأثرية التي تقع في الشمال الشرقي للعاصمة عمان -الأردن، حيث تم إكتشاف المنطقة في عام 1974 وإعتبارها من أهم المناطقة الأثرية التي تمثل الحقبة القبل الفخارية",
+      "license": "CC BY-SA 4.0",
+      "place": "Ain Ghazal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Ain_Ghazal_Site.jpg/500px-Ain_Ghazal_Site.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ain_Ghazal_Site.jpg"
+    },
+    {
+      "author": "Smithsonian Institution",
+      "credit": "Smithsonian Institution · Public domain",
+      "kind": "Images",
+      "label": "Ain Ghazal · 'Ain Ghazal",
+      "license": "Public domain",
+      "place": "Ain Ghazal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/5/50/Ein_Ghazal_Venus.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ein_Ghazal_Venus.jpg"
+    },
+    {
+      "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+      "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Ain Ghazal · Human statue from Ain Ghazal city, in the outskirt of Amman, Jordan. Pre-pottery Neolithic period B, 8th millennium BCE. On display at the Jordan Museum, Amman, Jordan.",
+      "license": "CC BY-SA 4.0",
+      "place": "Ain Ghazal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Human_statue_from_Ain_Ghazal%2C_Amman_city%2C_Jordan_Museum.jpg/500px-Human_statue_from_Ain_Ghazal%2C_Amman_city%2C_Jordan_Museum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Human_statue_from_Ain_Ghazal,_Amman_city,_Jordan_Museum.jpg"
+    }
+  ],
+  "site": "Ain Ghazal"
+}

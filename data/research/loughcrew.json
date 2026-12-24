@@ -1,0 +1,298 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "loughcrew-0988e39c",
+      "kind": "observation",
+      "note": "Carvings include lozenges, leaf shapes and circles, some with radiating lines.",
+      "old": -1,
+      "part": "carved stones",
+      "place": "Loughcrew",
+      "quote": "A unique style of petroglyphs is found there, including lozenge shapes, leaf shapes, as well as circles, some surrounded by radiating lines.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Loughcrew",
+        "url": "https://en.wikipedia.org/wiki/Loughcrew"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "loughcrew-3234276d",
+      "kind": "observation",
+      "note": "Charred bones and charcoal were found in Cairn T.",
+      "old": -1,
+      "part": "Cairn T",
+      "place": "Loughcrew",
+      "quote": "When Conwell first excavated the tomb in 1864 he discovered evidence of human cremation: charred bones and charcoal.",
+      "source": {
+        "class": "independent",
+        "credit": "Voices from the Dawn",
+        "title": "Loughcrew",
+        "url": "https://voicesfromthedawn.com/loughcrew/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "loughcrew-34161518",
+      "kind": "observation",
+      "note": "In Cairn T, carving is recorded on nineteen orthostats, two sill stones, eight roof stones, one kerb stone and one lost fragment.",
+      "old": -1,
+      "part": "Cairn T",
+      "place": "Loughcrew",
+      "quote": "Decoration occurs on nineteen orthostats, two sill stones, eight roof stones, one kerb stone, and on one other lost fragment.",
+      "source": {
+        "class": "curated",
+        "credit": "Herity 1974 via Europeana",
+        "title": "Loughcrew cemetery, Cairn T (Archaeological Survey of Ireland record via Europeana)",
+        "url": "https://www.europeana.eu/en/item/2048705/object_HA_143"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "loughcrew-3e1ff462",
+      "kind": "phase",
+      "note": "Without a dating programme, the monuments are estimated at about 3300 BC.",
+      "old": 5300,
+      "part": "construction sequence and reuse",
+      "place": "Loughcrew",
+      "quote": "No comprehensive dating programme has been conducted there, but the monuments are estimated to date from about 3300 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Loughcrew",
+        "url": "https://en.wikipedia.org/wiki/Loughcrew"
+      },
+      "young": 5300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "relief"
+      ],
+      "id": "loughcrew-44320fee",
+      "kind": "observation",
+      "note": "The Hag's Chair kerbstone of Cairn T has carved armrests and is 3 m long, 1.8 m high and about 10 tons.",
+      "old": -1,
+      "part": "Cairn T",
+      "place": "Loughcrew",
+      "quote": "A kerbstone just within the northern periphery of Cairn T, the Hag’s Chair is a massive block with imposing armrests carved from the stone. It is 3 m (10 ft) long and 1.8 m (6 ft) high, with an estimated weight of 10 tons.",
+      "source": {
+        "class": "independent",
+        "credit": "Voices from the Dawn",
+        "title": "Loughcrew",
+        "url": "https://voicesfromthedawn.com/loughcrew/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "loughcrew-54f55e2e",
+      "kind": "observation",
+      "note": "The Cairn T chamber is cruciform, 3 m high, with a corbelled roof and three corbelled side recesses.",
+      "old": -1,
+      "part": "Cairn T",
+      "place": "Loughcrew",
+      "quote": "The final hotspot is at the cruciform 3 m- (10 ft-) high inner chamber with its corbelled roof and three side recesses, each with its own corbelling.",
+      "source": {
+        "class": "independent",
+        "credit": "Voices from the Dawn",
+        "title": "Loughcrew",
+        "url": "https://voicesfromthedawn.com/loughcrew/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "loughcrew-5535104c",
+      "kind": "interpretation",
+      "note": "Archaeoastronomer Frank Prendergast doubts an intended equinox target: Neolithic farmers show no sign of an equinox concept.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Loughcrew",
+      "quote": "In the Neolithic, there is no evidence in the archaeological record that agrarian societies had any concept of equinox or interest in the date of such an event",
+      "source": {
+        "class": "independent",
+        "credit": "Voices from the Dawn",
+        "title": "Loughcrew",
+        "url": "https://voicesfromthedawn.com/loughcrew/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "loughcrew-62e76b50",
+      "kind": "phase",
+      "note": "The heritage service dates the passage tombs to 3000 BC.",
+      "old": 5000,
+      "part": "general",
+      "place": "Loughcrew",
+      "quote": "Spread over four undulating peaks, the tombs are of great antiquity, dating to 3000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Office of Public Works, Heritage Ireland",
+        "title": "Loughcrew Megalithic Cemetery",
+        "url": "https://heritageireland.ie/places-to-visit/loughcrew-cairns/"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "loughcrew-76126a54",
+      "kind": "observation",
+      "note": "At the spring and autumn equinoxes the rising sun shines down the Cairn T passage onto the carved backstone.",
+      "old": -1,
+      "part": "Cairn T",
+      "place": "Loughcrew",
+      "quote": "In 1980 Irish-American researcher Martin Brennan discovered that Cairn T in Carnbane East is directed to receive the beams of the rising sun on the spring and autumnal equinox - the light shining down the passage and illuminating the art on the backstone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Loughcrew",
+        "url": "https://en.wikipedia.org/wiki/Loughcrew"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "loughcrew-7c8125c6",
+      "kind": "observation",
+      "note": "Orthostats and structural stones are mostly local green gritstone, soft enough to carve.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Loughcrew",
+      "quote": "The orthostats and structural stones of the monuments tend to be from local green gritstone, which was soft enough to carve.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Loughcrew",
+        "url": "https://en.wikipedia.org/wiki/Loughcrew"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "loughcrew-7eb9dbd9",
+      "kind": "observation",
+      "note": "The monuments are spread over four hilltops: Carnbane East, Carnbane West, Carrickbrack and Patrickstown Hill.",
+      "old": -1,
+      "part": "layout",
+      "place": "Loughcrew",
+      "quote": "The megalithic monuments are spread across four hilltops: Carnbane East, Carnbane West, Carrickbrack and Patrickstown Hill.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Loughcrew",
+        "url": "https://en.wikipedia.org/wiki/Loughcrew"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "loughcrew-8d885261",
+      "kind": "observation",
+      "note": "The monuments are cruciform chambers, all once covered by mounds.",
+      "old": -1,
+      "part": "chambers",
+      "place": "Loughcrew",
+      "quote": "The monuments consist of cruciform chambers, all of which would have been covered by mounds.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Loughcrew",
+        "url": "https://en.wikipedia.org/wiki/Loughcrew"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "loughcrew-a4af9b0b",
+      "kind": "observation",
+      "note": "The Cairn T mound is 35 m in diameter, with an 8.8 m passage from the entrance to the backstone of the chamber.",
+      "old": -1,
+      "part": "Cairn T",
+      "place": "Loughcrew",
+      "quote": "The mound is 35 m (115 ft) in diameter, with an 8.8 m (29 ft) passageway from its entrance to the backstone of its inner chamber.",
+      "source": {
+        "class": "independent",
+        "credit": "Voices from the Dawn",
+        "title": "Loughcrew",
+        "url": "https://voicesfromthedawn.com/loughcrew/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "loughcrew-e60447e7",
+      "kind": "observation",
+      "note": "Cairn T is a kerbed cairn 35 m in diameter over a cruciform passage tomb opening to the south-east.",
+      "old": -1,
+      "part": "Cairn T",
+      "place": "Loughcrew",
+      "quote": "A kerbed cairn, 35m in diam., contains a cruciform passage-tomb opening to SE.",
+      "source": {
+        "class": "curated",
+        "credit": "Herity 1974 via Europeana",
+        "title": "Loughcrew cemetery, Cairn T (Archaeological Survey of Ireland record via Europeana)",
+        "url": "https://www.europeana.eu/en/item/2048705/object_HA_143"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Rob Hurson",
+      "credit": "Rob Hurson · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Loughcrew · Loughcrew Passage Tomb cairn T with another satellite tomb. This is likely cairn S.",
+      "license": "CC BY-SA 4.0",
+      "place": "Loughcrew",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Cairns_S%28%3F%29_and_T%2C_Loughcrew.jpg/500px-Cairns_S%28%3F%29_and_T%2C_Loughcrew.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cairns_S(%3F)_and_T,_Loughcrew.jpg"
+    },
+    {
+      "author": "Rob Hurson",
+      "credit": "Rob Hurson · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Loughcrew · Loughcrew Passage Tomb cairn T, The wall on the left is pitted with so-called \"cup marks\". When the tomb was opened, a large number of chalk balls were found at the base of this stone. These balls…",
+      "license": "CC BY-SA 4.0",
+      "place": "Loughcrew",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Entrance_passage_with_cup_marks%2C_Loughcrew_cairn_T.jpg/500px-Entrance_passage_with_cup_marks%2C_Loughcrew_cairn_T.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Entrance_passage_with_cup_marks,_Loughcrew_cairn_T.jpg"
+    }
+  ],
+  "site": "Loughcrew"
+}

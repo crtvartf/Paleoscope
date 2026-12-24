@@ -95,7 +95,7 @@ def reviewed(path, digest):
 def seed(db):
     # A release's attribution only applies to the reviewed bytes, never arbitrary local files.
     samples=reviewed(DATA/'samples.psv','02002b96f927493f1cec8325a2436ab55e0d05446ff4e3e3e4ace1bf9fd2d85a')
-    places=reviewed(DATA/'gazetteer.psv','5ccab676b890722374b8b7d9b56c3e478f0cdaf5df42bb915e54234d3fad5696')
+    places=reviewed(DATA/'gazetteer.psv','990b680849a05cee1654a8714484477810874aa11bc49ee5ad68678a4d63e31d')
     dog=json.loads(reviewed(DOG_FILE,'9963ebb568e5476036bc302fa6752a41b38a9e45e044c01fbb9df9d3c209221a'))
     db.executemany("""INSERT INTO core.sources VALUES (?,?,?,?,?)
         ON CONFLICT(id) DO UPDATE SET license=excluded.license,author=excluded.author,

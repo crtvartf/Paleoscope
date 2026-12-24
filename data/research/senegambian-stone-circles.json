@@ -1,0 +1,319 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "senegambian-stone-circles-01c8c5e5",
+      "kind": "interpretation",
+      "note": "The overall building range is uncertain; the generally accepted span is the 3rd century BCE to the 16th century CE.",
+      "old": -1,
+      "part": "dating",
+      "place": "Senegambian stone circles",
+      "quote": "Researchers are not certain when these monuments were built, but the generally accepted range is between the 3rd century BCE and the 16th century CE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Senegambian stone circles",
+        "url": "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "senegambian-stone-circles-169c8334",
+      "kind": "observation",
+      "note": "An unfinished lyre-stone lies about 100 m north-west of the Wanar circles.",
+      "old": -1,
+      "part": "quarry",
+      "place": "Wanar",
+      "quote": "L’une d’entre elles gît en cours de fabrication à une centaine de mètres au nord-ouest de la nécropole",
+      "source": {
+        "class": "curated",
+        "credit": "Laporte, Bocoum, Bernard et al. · 2009",
+        "title": "Le site mégalithique de Wanar (Sénégal). Note préliminaire sur un nouveau programme de coopération entre la France et le Sénégal (2008-2011)",
+        "url": "https://journals.openedition.org/aaa/827"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "senegambian-stone-circles-1871334b",
+      "kind": "phase",
+      "note": "The 21 stone circles at Wanar were erected in the 12th and 13th centuries AD.",
+      "old": 899,
+      "part": "dating",
+      "place": "Wanar",
+      "quote": "The World Heritage Site of Wanar in Senegal features 21 stone circles, remarkable not least because they were erected in the twelfth and thirteenth century AD",
+      "source": {
+        "class": "curated",
+        "credit": "Laporte, Bocoum, Cros et al. · 2012",
+        "title": "Megalithic monumentality in Africa: from graves to stone circles at Wanar, Senegal",
+        "url": "https://doi.org/10.1017/S0003598X00062840"
+      },
+      "young": 700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "pound"
+      ],
+      "id": "senegambian-stone-circles-19d379b5",
+      "kind": "observation",
+      "note": "In a neighbouring field the surface rock keeps scoops left from cutting out the cylindrical monoliths.",
+      "old": -1,
+      "part": "quarry",
+      "place": "Wanar",
+      "quote": "Found in a neighbouring field were scoops left from the cutting out of the cylindrical monoliths from surface rock.",
+      "source": {
+        "class": "curated",
+        "credit": "Laporte, Bocoum, Cros et al. · 2012",
+        "title": "Megalithic monumentality in Africa: from graves to stone circles at Wanar, Senegal",
+        "url": "https://doi.org/10.1017/S0003598X00062840"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "stonetype",
+        "megablock"
+      ],
+      "id": "senegambian-stone-circles-58b9e497",
+      "kind": "observation",
+      "note": "After quarrying, the stones were shaped into near-identical cylindrical or polygonal pillars averaging 2 m high and 7 tons.",
+      "old": -1,
+      "part": "monoliths",
+      "place": "Senegambian stone circles",
+      "quote": "After extracting the stone, identical pillars were made, either cylindrical or polygonal, with averages at two meters high and weighing seven tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Senegambian stone circles",
+        "url": "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "boss",
+        "relief"
+      ],
+      "id": "senegambian-stone-circles-7389f21b",
+      "kind": "observation",
+      "note": "Some monoliths carry a relief disc or knob; others have a cup-mark on top.",
+      "old": -1,
+      "part": "monoliths",
+      "place": "Senegambian stone circles",
+      "quote": "Certains de ces monolithes portent un décor en forme de disque ou de bouton en relief, d’autres présentent une cupule sommitale.",
+      "source": {
+        "class": "curated",
+        "credit": "Laporte, Bocoum, Bernard et al. · 2009",
+        "title": "Le site mégalithique de Wanar (Sénégal). Note préliminaire sur un nouveau programme de coopération entre la France et le Sénégal (2008-2011)",
+        "url": "https://journals.openedition.org/aaa/827"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "senegambian-stone-circles-7f2c6338",
+      "kind": "phase",
+      "note": "Burials at Wassu date the monuments to AD 927-1305.",
+      "old": 1073,
+      "part": "dating",
+      "place": "Wassu",
+      "quote": "The discovery of burials enabled the dating of the monuments to between AD 927 and 1305.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Senegambian stone circles",
+        "url": "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+      },
+      "young": 695
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "senegambian-stone-circles-81d17e1c",
+      "kind": "observation",
+      "note": "The tallest stone of the region, 2.59 m high, stands at Wassu.",
+      "old": -1,
+      "part": "monoliths",
+      "place": "Wassu",
+      "quote": "The tallest stone is found in this area, with a height of 2.59 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Senegambian stone circles",
+        "url": "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal",
+        "point",
+        "remains"
+      ],
+      "id": "senegambian-stone-circles-8b498757",
+      "kind": "observation",
+      "note": "The remains in the first pit were found with five iron spearheads and a copper bracelet.",
+      "old": -1,
+      "part": "burial pits",
+      "place": "Sine Ngayène",
+      "quote": "The remains were found with five iron spearheads and a copper bracelet.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Senegambian stone circles",
+        "url": "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "senegambian-stone-circles-94fd0210",
+      "kind": "interpretation",
+      "note": "Laporte and colleagues read Wanar as a burial ground to which the stones were added later, perhaps echoing earlier funerary houses.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Wanar",
+      "quote": "The site began as a burial ground to which monumental stones were added, perhaps echoing the form of original funerary houses.",
+      "source": {
+        "class": "curated",
+        "credit": "Laporte, Bocoum, Cros et al. · 2012",
+        "title": "Megalithic monumentality in Africa: from graves to stone circles at Wanar, Senegal",
+        "url": "https://doi.org/10.1017/S0003598X00062840"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "senegambian-stone-circles-99e027ba",
+      "kind": "observation",
+      "note": "Fallen stones lie fanned outward and broke by shearing, pointing to pressure from inside each circle outward.",
+      "old": -1,
+      "part": "collapse",
+      "place": "Wanar",
+      "quote": "La disposition en éventail des pierres dressées comme leur mode de rupture par cisaillement, lorsqu’elles se sont effondrées sur le sol, suggèrent effectivement l’existence de pressions exercées sur chaque monolithe depuis l’intérieur du cercle vers l’extérieur.",
+      "source": {
+        "class": "curated",
+        "credit": "Laporte, Bocoum, Bernard et al. · 2009",
+        "title": "Le site mégalithique de Wanar (Sénégal). Note préliminaire sur un nouveau programme de coopération entre la France et le Sénégal (2008-2011)",
+        "url": "https://journals.openedition.org/aaa/827"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "layers"
+      ],
+      "id": "senegambian-stone-circles-9ed903bc",
+      "kind": "phase",
+      "note": "The first burial cycle at Sine Ngayène lies 1.6-2.0 m deep, dates to AD 700-800 and is a large oblong pit of secondary human remains.",
+      "old": 1300,
+      "part": "burial pits",
+      "place": "Sine Ngayène",
+      "quote": "Materials for the first cycle are located at approximately 1.6–2.0 meters below the surface and are dated between 700 and 800 AD. The main finding for this cycle was a large, oblong-shaped pit with a concentration of human remains in the form of a secondary burial.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Senegambian stone circles",
+        "url": "https://en.wikipedia.org/wiki/Senegambian_stone_circles"
+      },
+      "young": 1200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "senegambian-stone-circles-b2e5a9d8",
+      "kind": "observation",
+      "note": "The 21 circles at Wanar measure 3 to 5 m across; the double circle has an outer diameter of 6 m.",
+      "old": -1,
+      "part": "layout",
+      "place": "Wanar",
+      "quote": "se compose de 21 cercles mégalithiques ; ils mesurent entre 3 et 5 m de diamètre, à l’exception du cercle double dont le diamètre extérieur est de 6 m.",
+      "source": {
+        "class": "curated",
+        "credit": "Laporte, Bocoum, Bernard et al. · 2009",
+        "title": "Le site mégalithique de Wanar (Sénégal). Note préliminaire sur un nouveau programme de coopération entre la France et le Sénégal (2008-2011)",
+        "url": "https://journals.openedition.org/aaa/827"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir",
+        "circle"
+      ],
+      "id": "senegambian-stone-circles-d559bd98",
+      "kind": "observation",
+      "note": "The Senegambian megalith zone counts 16,900 monuments on 1,987 sites with 28,931 monoliths.",
+      "old": -1,
+      "part": "general",
+      "place": "Senegambian stone circles",
+      "quote": "cette zone comporte 16 900 monuments répartis sur 1987 sites avec un décompte de 28 931 monolithes.",
+      "source": {
+        "class": "curated",
+        "credit": "Laporte, Bocoum, Bernard et al. · 2009",
+        "title": "Le site mégalithique de Wanar (Sénégal). Note préliminaire sur un nouveau programme de coopération entre la France et le Sénégal (2008-2011)",
+        "url": "https://journals.openedition.org/aaa/827"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Mellangoose",
+      "credit": "Mellangoose · CC0",
+      "kind": "Images",
+      "label": "Senegambian stone circles · Megalithic sites in the Gambia & Senegal after Curdy, P. (1982) ‘Mbolop Tobé (Santhiou Kohel, Sénégal). Contribution à la connaissance du mégalithisme sénégambien’. Available at:…",
+      "license": "CC0",
+      "place": "Senegambian stone circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Senegambian_Megaliths.jpg/500px-Senegambian_Megaliths.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Senegambian_Megaliths.jpg"
+    },
+    {
+      "author": "shaunamullally",
+      "credit": "shaunamullally · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Senegambian stone circles · Wassu Stone Cirles",
+      "license": "CC BY-SA 2.0",
+      "place": "Senegambian stone circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Wassu_Stone_Cirles_shaunamullally_01.jpg/500px-Wassu_Stone_Cirles_shaunamullally_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Wassu_Stone_Cirles_shaunamullally_01.jpg"
+    },
+    {
+      "author": "shaunamullally",
+      "credit": "shaunamullally · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Senegambian stone circles · Wassu Stone Cirles",
+      "license": "CC BY-SA 2.0",
+      "place": "Senegambian stone circles",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Wassu_Stone_Cirles_shaunamullally_02.jpg/500px-Wassu_Stone_Cirles_shaunamullally_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Wassu_Stone_Cirles_shaunamullally_02.jpg"
+    }
+  ],
+  "site": "Senegambian stone circles"
+}

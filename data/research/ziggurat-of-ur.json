@@ -1,0 +1,308 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ziggurat-of-ur-07c99b45",
+      "kind": "observation",
+      "note": "The original height is speculative because only the foundations of the first ziggurat survive.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Ziggurat of Ur",
+      "quote": "The height is speculative, as only the foundations of the Sumerian ziggurat have survived.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ziggurat of Ur",
+        "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layered"
+      ],
+      "id": "ziggurat-of-ur-0b04270f",
+      "kind": "observation",
+      "note": "The lowest layer is the original construction; the two upper layers are later restorations.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Ziggurat of Ur",
+      "quote": "The lowest layer corresponds to the original construction of Ur-Nammu, while the two upper layers are part of the Neo-Babylonian restorations.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ziggurat of Ur",
+        "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ziggurat-of-ur-4072f944",
+      "kind": "observation",
+      "note": "Four bomb craters lie nearby and the walls carry over 400 bullet holes.",
+      "old": -1,
+      "part": "damage",
+      "place": "Ziggurat of Ur",
+      "quote": "Four bomb craters can be seen nearby, and the walls of the ziggurat are marred by over 400 bullet holes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ziggurat of Ur",
+        "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ziggurat-of-ur-4dd3f8b0",
+      "kind": "observation",
+      "note": "Satellite images show traces of old channels and riverbeds of the Euphrates around Ur.",
+      "old": -1,
+      "part": "landscape",
+      "place": "Ziggurat of Ur",
+      "quote": "The research also provided important data concerning the reconstruction of the surrounding landscape, where a lot of traces of old channels and riverbeds of the Euphrates were identified",
+      "source": {
+        "class": "curated",
+        "credit": "Di Giacomo, Scardozzi · 2012",
+        "title": "Multitemporal High-Resolution Satellite Images for the Study and Monitoring of an Ancient Mesopotamian City and its Surrounding Landscape: The Case of Ur",
+        "url": "https://doi.org/10.1155/2012/716296"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ziggurat-of-ur-506dbd95",
+      "kind": "observation",
+      "note": "The facade of the lowest level and the monumental staircase are a modern rebuild.",
+      "old": -1,
+      "part": "present state",
+      "place": "Ziggurat of Ur",
+      "quote": "The façade of the lowest level and the monumental staircase were rebuilt under the orders of Saddam Hussein.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ziggurat of Ur",
+        "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ziggurat-of-ur-5f1e30b3",
+      "kind": "interpretation",
+      "note": "Britannica reports that the old idea of planted terraces is not supported by archaeological evidence and has largely been rejected.",
+      "old": -1,
+      "part": "general",
+      "place": "Ziggurat of Ur",
+      "quote": "Each tier formed a terrace that was once thought to have been planted with vegetation, but archaeological evidence and ancient depictions do not support this theory.",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopaedia Britannica",
+        "title": "Ziggurat at Ur",
+        "url": "https://www.britannica.com/topic/ziggurat-at-Ur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ziggurat-of-ur-66e02dc7",
+      "kind": "observation",
+      "note": "The core is clad in baked bricks mortared with bitumen and pierced by weeper holes.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Ziggurat of Ur",
+      "quote": "The core was clad with baked bricks mortared with bitumen to create a waterproof surface, punctuated by “weeper holes” to allow water to evaporate from the center.",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopaedia Britannica",
+        "title": "Ziggurat at Ur",
+        "url": "https://www.britannica.com/topic/ziggurat-at-Ur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ziggurat-of-ur-7eb1cdad",
+      "kind": "observation",
+      "note": "UNESCO records a 1960s rebuild of part of the outer shell in baked brick with some cement, whose cracks now let water in.",
+      "old": -1,
+      "part": "present state",
+      "place": "Ziggurat of Ur",
+      "quote": "No major restoration or conservation projects have been carried out since the 1930s with the exception of the 1960s rebuilding of part of the outer shell of the Ur ziggurat using baked brick and limited amounts of cement.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "The Ahwar of Southern Iraq: Refuge of Biodiversity and the Relict Landscape of the Mesopotamian Cities",
+        "url": "https://whc.unesco.org/en/list/1481/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick",
+        "layered"
+      ],
+      "id": "ziggurat-of-ur-802fda6d",
+      "kind": "observation",
+      "note": "The remains are a three-layered solid mass of mud brick faced with burnt bricks set in bitumen.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Ziggurat of Ur",
+      "quote": "The remains of the ziggurat consist of a three-layered solid mass of mud brick faced with burnt bricks set in bitumen.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ziggurat of Ur",
+        "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ziggurat-of-ur-84fb6d89",
+      "kind": "observation",
+      "note": "Britannica states that only the first two tiers now survive.",
+      "old": -1,
+      "part": "present state",
+      "place": "Ziggurat of Ur",
+      "quote": "In the 6th century bce, four more tiers were added to make it a seven-story structure. Only the first two tiers now survive.",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopaedia Britannica",
+        "title": "Ziggurat at Ur",
+        "url": "https://www.britannica.com/topic/ziggurat-at-Ur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ziggurat-of-ur-c51dec60",
+      "kind": "phase",
+      "note": "Many facing bricks are stamped with the name of Ur-Nammu, who reigned 2112-2095 BC.",
+      "old": 4112,
+      "part": "construction sequence and reuse",
+      "place": "Ziggurat of Ur",
+      "quote": "Many of the facing bricks were stamped with the name of Ur-Nammu (reigned 2112–2095 bce), the first king of the 3rd dynasty of Ur.",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopaedia Britannica",
+        "title": "Ziggurat at Ur",
+        "url": "https://www.britannica.com/topic/ziggurat-at-Ur"
+      },
+      "young": 4095
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "ziggurat-of-ur-d8d306a9",
+      "kind": "observation",
+      "note": "Several million sun-dried bricks form the core, with reed matting and sandy soil between every sixth layer.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Ziggurat of Ur",
+      "quote": "Several million bricks were used for the core, which was strengthened with reed matting and sandy soil sandwiched between every sixth layer of brick.",
+      "source": {
+        "class": "curated",
+        "credit": "Encyclopaedia Britannica",
+        "title": "Ziggurat at Ur",
+        "url": "https://www.britannica.com/topic/ziggurat-at-Ur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "ziggurat-of-ur-dc447ded",
+      "kind": "observation",
+      "note": "The stepped mass measured 64 m long, 45 m wide and over 30 m high.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Ziggurat of Ur",
+      "quote": "The massive step pyramid measured 64 m (210 ft) in length, 45 m (148 ft) in width and over 30 m (98 ft) in height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ziggurat of Ur",
+        "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ziggurat-of-ur-f6ace40b",
+      "kind": "phase",
+      "note": "In the 6th century BC the tower was restored in seven stages instead of three.",
+      "old": 2600,
+      "part": "construction sequence and reuse",
+      "place": "Ziggurat of Ur",
+      "quote": "King Nabonidus, the last king of the Neo-Babylonian Empire in the 6th century BC, after \"finding little left but the last stage and nothing to guide him as to the monument's original appearance\", had it restored in seven stages rather than three.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ziggurat of Ur",
+        "url": "https://en.wikipedia.org/wiki/Ziggurat_of_Ur"
+      },
+      "young": 2501
+    }
+  ],
+  "images": [
+    {
+      "author": "en:User:Hardnfast",
+      "credit": "en:User:Hardnfast · CC BY 3.0",
+      "kind": "Images",
+      "label": "Ziggurat of Ur · Ancient ziggurat at Ali Air Base Iraq",
+      "license": "CC BY 3.0",
+      "place": "Ziggurat of Ur",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg/500px-Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ancient_ziggurat_at_Ali_Air_Base_Iraq_2005.jpg"
+    },
+    {
+      "author": "William Loftus",
+      "credit": "William Loftus · Public domain",
+      "kind": "Images",
+      "label": "Ziggurat of Ur · Discovery of the Ziggurat of Ur (The Great Temple at Mugeyer from the west)",
+      "license": "Public domain",
+      "place": "Ziggurat of Ur",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Discovery_of_the_Ziggurat_of_Ur_%28The_Great_Temple_at_Mugeyer_from_the_west%29.jpg/500px-Discovery_of_the_Ziggurat_of_Ur_%28The_Great_Temple_at_Mugeyer_from_the_west%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Discovery_of_the_Ziggurat_of_Ur_(The_Great_Temple_at_Mugeyer_from_the_west).jpg"
+    },
+    {
+      "author": "Kaufingdude",
+      "credit": "Kaufingdude · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ziggurat of Ur · ziggurat of ur",
+      "license": "CC BY-SA 3.0",
+      "place": "Ziggurat of Ur",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Zig_close.JPG/500px-Zig_close.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Zig_close.JPG"
+    },
+    {
+      "author": "Kaufingdude",
+      "credit": "Kaufingdude · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ziggurat of Ur · Ziggurat of Ur, side",
+      "license": "CC BY-SA 3.0",
+      "place": "Ziggurat of Ur",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Zig_from_side.JPG/500px-Zig_from_side.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Zig_from_side.JPG"
+    }
+  ],
+  "site": "Ziggurat of Ur"
+}

@@ -1,0 +1,318 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maoling-1f511d32",
+      "kind": "observation",
+      "note": "The enclosure wall is 431 m east-west and 415 m north-south, with a door in the centre of each wall.",
+      "old": -1,
+      "part": "layout",
+      "place": "Maoling",
+      "quote": "The city wall is 431 meters (about 1,414 feet) long from east-to-west and 415 meters (about 1,362 feet) long from south-to-north. In the center of each wall there is a door.",
+      "source": {
+        "class": "independent",
+        "credit": "Travel China Guide",
+        "title": "Xian Maoling Mausoleum, Tomb of Emperor Wu of Han Dynasty",
+        "url": "https://www.travelchinaguide.com/attraction/shaanxi/xian/maoling.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maoling-201a9ff6",
+      "kind": "observation",
+      "note": "The mound is rammed earth 46.5 m high; the walls are 5.8 m wide and 1700 m in perimeter.",
+      "old": -1,
+      "part": "layout",
+      "place": "Maoling",
+      "quote": "The tomb is entirely made of rammed earth. Its height is 46.5 m, width of walls – 5.8 m, and the perimeter – 1700 m.",
+      "source": {
+        "class": "independent",
+        "credit": "Advantour",
+        "title": "Maoling Tomb in the Surroundings of Xi'an",
+        "url": "https://www.advantour.com/china/xian/maoling-tomb.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "maoling-2d77ae10",
+      "kind": "observation",
+      "note": "A modern measurement gives 46.5 m high, a flat top 39.5 m east-west and 35.5 m north-south, and 240 m at the base.",
+      "old": -1,
+      "part": "general",
+      "place": "Maoling",
+      "quote": "A current actual measurement shows that Maoling is 46.5 meters high, 39.5 meters from east to west, 35.5 meters from north to south on the top and 240 meters long at the base of the tomb.",
+      "source": {
+        "class": "independent",
+        "credit": "China Internet Information Center",
+        "title": "Maoling Mausoleum of Emperor Wu Di of the Han Dynasty - China.org.cn",
+        "url": "https://web.archive.org/web/20210213022247/http://www.china.org.cn/english/features/atam/115108.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maoling-31480504",
+      "kind": "observation",
+      "note": "Only two Han imperial mausoleums, those of Jing and Wu (Maoling), have been partly excavated.",
+      "old": -1,
+      "part": "general",
+      "place": "Maoling",
+      "quote": "They have been poorly studied and only two have been (partly) excavated: those of Emperors Jing and Wu.",
+      "source": {
+        "class": "curated",
+        "credit": "Magli · 2019",
+        "title": "The Sacred Landscape of the \"Pyramids\" of the Han Emperors: A Cognitive Approach to Sustainability",
+        "url": "https://www.mdpi.com/2071-1050/11/3/789"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "maoling-369c556a",
+      "kind": "observation",
+      "note": "A gilded bronze horse, the largest found in China, came from a field near the mausoleum in 1981.",
+      "old": -1,
+      "part": "finds",
+      "place": "Maoling",
+      "quote": "The golden horse of Maoling, the largest gilded horse ever found in China, was discovered in 1981 by farmers in a field nearby the mausoleum.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Maoling - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maoling"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "maoling-4461ddac",
+      "kind": "observation",
+      "note": "Maoling is the largest of more than 20 tombs in its group.",
+      "old": -1,
+      "part": "layout",
+      "place": "Maoling",
+      "quote": "Maoling is the largest in a group of more than 20 tombs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Maoling - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maoling"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "relief"
+      ],
+      "id": "maoling-566cd23f",
+      "kind": "observation",
+      "note": "Its other stone sculptures follow the natural shape of the stone, with figures emerging in high relief.",
+      "old": -1,
+      "part": "statues",
+      "place": "Tomb of Huo Qubing",
+      "quote": "These are less naturalistic than the \"Horse trampling a Xiongnu\", and tend to follow the natural shape of the stone, with details of the figures only emerging in high-relief.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Huo Qubing - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Huo_Qubing"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "maoling-6e25ee2e",
+      "kind": "observation",
+      "note": "The tomb of Huo Qubing has a monumental stone statue of a horse trampling a Xiongnu warrior.",
+      "old": -1,
+      "part": "statues",
+      "place": "Tomb of Huo Qubing",
+      "quote": "In particular, his mausoleum was adorned with a monumental stone statue depicting a horse trampling a Xiongnu warrior.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Huo Qubing - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Huo_Qubing"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maoling-7ba1a142",
+      "kind": "interpretation",
+      "note": "Magli reads the skewed orientations of some Han mounds as aimed at the western elongation of Polaris, and the others as set to the cardinal points.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Maoling",
+      "quote": "The mounds of the first group were oriented by determining the cardinal directions, while the skewed orientations of the other group can be explained as pointing to the maximal western elongation of Polaris",
+      "source": {
+        "class": "curated",
+        "credit": "Magli · 2019",
+        "title": "The Sacred Landscape of the \"Pyramids\" of the Han Emperors: A Cognitive Approach to Sustainability",
+        "url": "https://www.mdpi.com/2071-1050/11/3/789"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maoling-910740e4",
+      "kind": "observation",
+      "note": "Magli measured the highest point of Maoling at about 47 m above the ground; the summits of the Han mounds have eroded below their original heights.",
+      "old": -1,
+      "part": "general",
+      "place": "Maoling",
+      "quote": "Still today, the highest point of Maoling is about 47 meters above the ground, and that of Yangling is about 25 m, giving a horizon visibility which is comparable to this distance.",
+      "source": {
+        "class": "curated",
+        "credit": "Magli · 2019",
+        "title": "The Sacred Landscape of the \"Pyramids\" of the Han Emperors: A Cognitive Approach to Sustainability",
+        "url": "https://www.mdpi.com/2071-1050/11/3/789"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "channel"
+      ],
+      "id": "maoling-a19eae77",
+      "kind": "observation",
+      "note": "Hollow bricks with geometric and \"four deities\" patterns, patterned tiles and pottery water pipelines are often found in the ruins.",
+      "old": -1,
+      "part": "construction materials",
+      "place": "Maoling",
+      "quote": "hollow bricks engraved or painted with unique geometric patterns and \"four deities\" designs (namely, green dragon, white tiger, rose finch and spirit of water) and tiles with cloud and character patterns have often been found, as have pottery water pipelines",
+      "source": {
+        "class": "independent",
+        "credit": "China Internet Information Center",
+        "title": "Maoling Mausoleum of Emperor Wu Di of the Han Dynasty - China.org.cn",
+        "url": "https://web.archive.org/web/20210213022247/http://www.china.org.cn/english/features/atam/115108.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "maoling-b6bd9b52",
+      "kind": "phase",
+      "note": "Construction began in 139 BC and lasted 53 years, until the emperor died in 87 BC.",
+      "old": 2139,
+      "part": "construction sequence and reuse",
+      "place": "Maoling",
+      "quote": "Construction of the tomb began in 139 BC, the second year in the reign of Emperor Wu and took 53 years until completion upon the emperor's death.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Maoling - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maoling"
+      },
+      "young": 2087
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "pyramid"
+      ],
+      "id": "maoling-b8e35a93",
+      "kind": "observation",
+      "note": "The mound is a trapezoidal tumulus of rammed earth on a rectangular base of 222 by 217 m, 47 m high.",
+      "old": -1,
+      "part": "general",
+      "place": "Maoling",
+      "quote": "It is a trapezoidal tumulus built from rammed earth with a rectangular base which measures 222 by 217 metres (728 by 712 ft) and a height of 47 metres (154 ft).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Maoling - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Maoling"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "maoling-ec30a4af",
+      "kind": "observation",
+      "note": "The mound looks like a smoothed natural hill but is a fully artificial pyramid of hard rammed earth.",
+      "old": -1,
+      "part": "general",
+      "place": "Maoling",
+      "quote": "The huge burial mound of Maoling, the tomb of emperor Wu of Han, looks like a smoothed, natural hill. It is, instead, fully artificial: a pyramid made of hard rammed earth.",
+      "source": {
+        "class": "curated",
+        "credit": "Magli · 2019",
+        "title": "The Sacred Landscape of the \"Pyramids\" of the Han Emperors: A Cognitive Approach to Sustainability",
+        "url": "https://www.mdpi.com/2071-1050/11/3/789"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Maoling · Maoling - Grab der Kaiserin, in der Nähe von Xi'an (China)",
+      "license": "CC0",
+      "place": "Maoling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Maoling_9.jpg/500px-Maoling_9.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Maoling_9.jpg"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Maoling · Maoling Mausoleum in Shaanxi (China)",
+      "license": "CC0",
+      "place": "Maoling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Maoling_01.jpg/500px-Maoling_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Maoling_01.jpg"
+    },
+    {
+      "author": "Kcx36",
+      "credit": "Kcx36 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Maoling · 汉武帝茂陵",
+      "license": "CC BY-SA 4.0",
+      "place": "Maoling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/%E6%B1%89%E8%8C%82%E9%99%B5_2024-11-24_01.jpg/500px-%E6%B1%89%E8%8C%82%E9%99%B5_2024-11-24_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E8%8C%82%E9%99%B5_2024-11-24_01.jpg"
+    },
+    {
+      "author": "Acstar",
+      "credit": "Acstar · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Maoling · 汉武帝茂陵",
+      "license": "CC BY-SA 4.0",
+      "place": "Maoling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Maoling.JPG/500px-Maoling.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Maoling.JPG"
+    }
+  ],
+  "site": "Maoling"
+}
