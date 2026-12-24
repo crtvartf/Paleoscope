@@ -13,7 +13,7 @@ Paleoscope is built on a few rules. They explain what you will see and how to re
 - **Observation comes before interpretation.** A site first shows what is there: its features, monuments, dates and photographs. Claims about what those mean are kept apart from them, so you can look before you read an argument.
 - **Every claim names its source.** A claim links to the page or paper it came from. Claims written by the researcher also carry a short quote, and are kept only if that quote appears word for word in the source.
 - **The app gives no verdicts.** It does not rank, approve or hide claims. Supporting, disputing and alternative readings sit side by side, so an idea most scholars reject appears next to its rebuttal, each with its own citation. Read the source before you rely on a claim.
-- **The landscape changes with the date.** The timeline covers the last 24,000 years. As you drag it, the coastlines and ice sheets move with sea level, and six catastrophes sit on it, from meltwater pulse 1A to the proposed Burckle impact, each with the arguments about its dates, extent, effects and causes.
+- **The landscape changes with the date.** The timeline covers the last 24,000 years. As you drag it, the coastlines and ice sheets move with sea level, and five catastrophes sit on it, from meltwater pulse 1A to the Mount Mazama eruption, each with the arguments about its dates, extent, effects and causes.
 - **Your own work stays on your machine.** Sites, notes and research you add are private to your browser and checkout until you export them. The public dataset changes only through a reviewed merge.
 
 ## How to use it

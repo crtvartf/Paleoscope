@@ -12,7 +12,7 @@ import argparse, json, logging, os, re, statistics, sys, tempfile, time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urlencode, urlsplit
-from . import atlas, curiosity_v3, eras, flagship
+from . import atlas, curiosity_v3, describe, eras, flagship
 from . import dataset as ds
 from . import research as r
 
@@ -189,10 +189,19 @@ def planned_calls(report, *, vision):
     return calls
 
 
-def _summary_from(claims):
-    notes = [c['note'] for c in claims if c['kind'] == 'observation'][:2]
-    text = ' '.join(notes)
-    return text if len(text) <= ds.SUMMARY_MAX else text[:ds.SUMMARY_MAX].rsplit(' ', 1)[0]
+def _summary_from(site, claims, *, write):
+    """A new site's description: drafted from its claims by the writer (paleoscope/describe.py) after a paid
+    run, else the first observation that reads as a clean one-sentence description."""
+    if write:
+        try:
+            text = describe.draft(site, claims=claims, send=True)['text']
+        except Exception as e:   # the claims are paid for; a failed description must not lose them
+            log.warning('%s: description not drafted: %s: %s', site, type(e).__name__, e)
+            text = None
+        if text:
+            return text
+        log.warning('%s: description falls back to one observation; rewrite it with python3 -m paleoscope.describe', site)
+    return describe.fallback(claims)
 
 
 def keep_report(site, report):
@@ -267,7 +276,7 @@ def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, si
         curiosity_v3.db_import(site, report)
     except Exception as e:   # the private queue is optional; a paid run must always reach the merge
         log.warning('%s: private database import skipped: %s: %s', site, type(e).__name__, e)
-    out = _write_site(site, found['record'], report, dataset=dataset)
+    out = _write_site(site, found['record'], report, dataset=dataset, write=True)
     return dict(out, wikipedia=wiki, sources=sources, report=kept and str(kept), papers=dict(r.used))
 
 
@@ -276,12 +285,13 @@ def _calls(report):
     return int(usage.get('calls') or 0), int(usage.get('failed_calls') or 0)
 
 
-def _write_site(site, record, report, *, dataset):
-    """Merge a site report's claims and images into the local layer, or the dataset; return a summary."""
+def _write_site(site, record, report, *, dataset, write=False):
+    """Merge a site report's claims and images into the local layer, or the dataset; return a summary. write
+    lets the description writer make one model call (a paid run); a replay never calls a model."""
     claims = to_dataset(site, report)
     doc = dict(site=site, claims=claims, images=to_images(report))
     if record and claims:
-        doc['record'] = dict(record, summary=record['summary'] or _summary_from(claims))
+        doc['record'] = dict(record, summary=record['summary'] or _summary_from(site, claims, write=write))
     into = ds.DATA if dataset else ds.LOCAL
     counts = ds.merge_docs([doc], into=into, seeds=dataset)
     path = into / (ds.slug(site) + '.json')
@@ -665,7 +675,8 @@ def explore_event(name, *, topic='', send=False, dataset=False, fetch=None):
                              f'Wikipedia infobox; no event created ('
                              + (f'report kept at {kept})' if kept else
                                 'the report could not be saved anywhere, so its claims were lost)'))
-        summary = wikipedia_intro(subject, fetch) or ' '.join(c['note'] for c in claims[:2])
+        summary = _event_summary(subject, claims) or wikipedia_intro(subject, fetch) or \
+            ' '.join(c['note'] for c in claims[:2])
         event = dict(id=event_id, title=subject, bp=bp, scope=_event_scope(claims),
                      glyph=_event_glyph(subject + ' ' + summary), summary=summary, source=flagship.wiki(wiki))
     path = ds.EVENTS if dataset else ds.LOCAL / ds.EVENTS.name
@@ -677,6 +688,16 @@ def explore_event(name, *, topic='', send=False, dataset=False, fetch=None):
                 seconds=(report.get('usage') or {}).get('wallSeconds'),
                 cost=(report.get('tokens') or {}).get('cost'), path=str(path) if path.exists() else None,
                 report=kept and str(kept))
+
+
+def _event_summary(subject, claims):
+    """A new catastrophe's description: the change itself, drafted from its claims by the writer
+    (paleoscope/describe.py); None when the draft fails, so the Wikipedia intro stands in."""
+    try:
+        return describe.draft(subject, claims=claims, send=True, kind='event')['text']
+    except Exception as e:   # the claims are paid for; a failed description must not lose them
+        log.warning('%s: description not drafted: %s: %s', subject, type(e).__name__, e)
+        return None
 
 
 def _print_event(out, send):
