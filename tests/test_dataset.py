@@ -462,6 +462,21 @@ class Contributions(unittest.TestCase):
         with self.assertRaises(ValueError):
             dataset.merge(f)
 
+    def test_merge_refuses_a_record_description_with_research_process_wording(self):
+        rec = dict(country='Lebanon', lat=34.0, lon=36.2, summary='Wikipedia calls the platform a temple.')
+        f = self.sent(claim(), record=rec)
+        before = self.snapshot()
+        with self.assertRaises(ValueError) as e:
+            dataset.merge(f, seeds=False)
+        self.assertIn('research-process wording', str(e.exception))
+        self.assertEqual(self.snapshot(), before)
+
+    def test_research_only_site_without_a_description_shows_one_observation(self):
+        doc = dict(site='Kel Mound', record=dict(lat=1, lon=2),
+                   claims=[claim('Wikipedia says the mound is large.'), claim('The mound is 12 m high and built of mudbrick.')])
+        row = dataset._site_row('Kel Mound', doc)
+        self.assertEqual(row['summary'], 'The mound is 12 m high and built of mudbrick.')
+
     def test_merge_writes_valid_record_and_image(self):
         img = dict(url='https://example.org/i.jpg', thumbnail='https://upload.wikimedia.org/t.jpg', credit='C', place='Hall')
         rec = dict(country='Lebanon', lat=34.0, lon=36.2, summary='A temple site.')

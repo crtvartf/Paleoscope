@@ -25,6 +25,8 @@ python3 -c "from paleoscope import dataset; dataset.refresh_seeds(['data/sites.p
 
 To change the `finds`, `summary`, `note`, `form` or `scope` of an existing site, edit it in `data/sites.psv` and add the site, column, old text and new text to `data/retired.json`. Otherwise existing local databases keep the old text. Refresh the hashes of both files.
 
+A `summary` describes what is physically there, not what it was for; see [Writing a description](docs/data.md#writing-a-description). `python3 -m paleoscope.describe apply FILE` writes reviewed descriptions with their `retired.json` entries and hashes in one step.
+
 ## Add a claim
 
 - **From your own research.** Research with `explore` or the app's research panel, or add personal claims and feature evidence in the browser. Then use **Private workspace → Export my research** and run `python3 -m paleoscope.dataset merge FILE`. See [Export and merge](docs/research.md#export-and-merge).

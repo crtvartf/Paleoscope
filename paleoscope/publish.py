@@ -9,7 +9,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parent.parent
 from . import dataset
-SEEDS = """areas.json density.json doggerland.json retired.json features.psv gazetteer.psv media.psv
+SEEDS = """areas.json density.json descriptions.json doggerland.json retired.json features.psv gazetteer.psv media.psv
 parts.psv phases.psv places.psv references.psv samples.psv sites.psv""".split()
 MODULES = """app areas backup board claims coast dates doggerland event-glyphs export finds globe
 glyphs grid grid-worker history impacts library moments notebook panels region relief sharing sites
