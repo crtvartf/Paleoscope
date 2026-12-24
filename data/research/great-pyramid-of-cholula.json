@@ -1,0 +1,318 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "layers"
+      ],
+      "id": "great-pyramid-of-cholula-26c8c901",
+      "kind": "observation",
+      "note": "Layered deposits of broken brazier ceramics accumulated on the pyramid.",
+      "old": -1,
+      "part": "deposits",
+      "place": "Great Pyramid of Cholula",
+      "quote": "What is apparent, is that there was a sustained use of fire at the pyramid, indicated by multiple deposits of ceramics placed in layers after they were discarded.",
+      "source": {
+        "class": "independent",
+        "credit": "Mark Milligan, HeritageDaily · 2023",
+        "title": "New discoveries at Great Pyramid of Cholula",
+        "url": "https://www.heritagedaily.com/2023/02/new-discoveries-at-great-pyramid-of-cholula/146158"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "great-pyramid-of-cholula-3be71a40",
+      "kind": "observation",
+      "note": "The base is built of sun-dried adobe bricks mixed with ceramic, obsidian and gravel.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Great Pyramid of Cholula",
+      "quote": "The base of the pyramid was constructed of sun-dried adobe bricks, which contained ceramic, obsidian and gravel for better compacting.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Pyramid of Cholula",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic"
+      ],
+      "id": "great-pyramid-of-cholula-69de3c0f",
+      "kind": "observation",
+      "note": "Skeletons in various positions with ceramic offerings lie in several construction stages.",
+      "old": -1,
+      "part": "burials",
+      "place": "Great Pyramid of Cholula",
+      "quote": "Some of the pyramid constructions have had burials, with skeletons found in various positions, with many offerings, especially ceramics.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Pyramid of Cholula",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "mudbrick"
+      ],
+      "id": "great-pyramid-of-cholula-7df93d28",
+      "kind": "observation",
+      "note": "The Pyramid of the Painted Skulls inside the mound has seven stepped levels on an adobe nucleus.",
+      "old": 1800,
+      "part": "construction sequence",
+      "place": "Great Pyramid of Cholula",
+      "quote": "The Pyramid of the Painted Skulls was built between 200 and 350 AD, consisting of seven stepped levels with an adobe nucleus.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Pyramid of Cholula",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+      },
+      "young": 1650
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "great-pyramid-of-cholula-8d2320d4",
+      "kind": "observation",
+      "note": "The pyramid was built in four major stages with at least nine minor modifications.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Great Pyramid of Cholula",
+      "quote": "The Great Pyramid was built in four major construction stages and at least nine minor modifications.",
+      "source": {
+        "class": "curated",
+        "credit": "Geoffrey G. McCafferty · 1996",
+        "title": "Reinterpreting the Great Pyramid of Cholula, Mexico",
+        "url": "https://www.cambridge.org/core/product/DE6DD03EA886E2EF01AAFB7B072EFF15"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-pyramid-of-cholula-8fa87c04",
+      "kind": "observation",
+      "note": "About 8 km of tunnels run through the mound.",
+      "old": -1,
+      "part": "tunnels",
+      "place": "Great Pyramid of Cholula",
+      "quote": "Inside the pyramid are some five miles (8 km) of tunnels excavated by archaeologists.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Pyramid of Cholula",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-pyramid-of-cholula-a0e479c2",
+      "kind": "phase",
+      "note": "The four stages span the 3rd century BC to the 9th century AD.",
+      "old": 2300,
+      "part": "construction sequence",
+      "place": "Great Pyramid of Cholula",
+      "quote": "The temple-pyramid complex was built in four stages, starting from the 3rd century BC through the 9th century AD",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Pyramid of Cholula",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+      },
+      "young": 1100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "great-pyramid-of-cholula-afecdcd9",
+      "kind": "observation",
+      "note": "Its total volume is estimated at over 4.45 million cubic metres.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Great Pyramid of Cholula",
+      "quote": "According to the Guinness Book of Records, it is, in fact, the largest pyramid as well as the largest monument ever constructed anywhere in the world, with a total volume estimated at over 4.45 million cubic metres",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Pyramid of Cholula",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-pyramid-of-cholula-bf619c3d",
+      "kind": "observation",
+      "note": "A church stands on top, and the pyramid as a whole has not been excavated or restored.",
+      "old": -1,
+      "part": "present state",
+      "place": "Great Pyramid of Cholula",
+      "quote": "Because of the historic and religious significance of the church, which is a designated monument, the pyramid as a whole has not been excavated and restored",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Pyramid of Cholula",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "great-pyramid-of-cholula-cd270712",
+      "kind": "observation",
+      "note": "The pyramid has a base of 300 by 315 metres and a height of 25 m.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Great Pyramid of Cholula",
+      "quote": "It has a base of 300 by 315 metres (984 by 1,033 ft) and a height of 25 m (82 ft).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Pyramid of Cholula",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "great-pyramid-of-cholula-d885dc1f",
+      "kind": "observation",
+      "note": "An adobe core of late Classic date was exposed on the east side of the pyramid during restoration.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Great Pyramid of Cholula",
+      "quote": "have uncovered an adobe core on the eastern side of the pyramid that dates from the end of the Classic period",
+      "source": {
+        "class": "independent",
+        "credit": "Mark Milligan, HeritageDaily · 2023",
+        "title": "New discoveries at Great Pyramid of Cholula",
+        "url": "https://www.heritagedaily.com/2023/02/new-discoveries-at-great-pyramid-of-cholula/146158"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-pyramid-of-cholula-e2b80c76",
+      "kind": "interpretation",
+      "note": "McCafferty dates the fourth and final stage to the Early Postclassic, later than the 9th-century end date given elsewhere.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Great Pyramid of Cholula",
+      "quote": "The fourth and final stage was contemporary with extensive construction on the south side at the Patio of the Altars, and dates to the Early Postclassic period.",
+      "source": {
+        "class": "curated",
+        "credit": "Geoffrey G. McCafferty · 1996",
+        "title": "Reinterpreting the Great Pyramid of Cholula, Mexico",
+        "url": "https://www.cambridge.org/core/product/DE6DD03EA886E2EF01AAFB7B072EFF15"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-pyramid-of-cholula-ea59431f",
+      "kind": "observation",
+      "note": "The earliest stage has talud-tablero walls.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Great Pyramid of Cholula",
+      "quote": "The earliest construction phase features talud-tablero architecture that is characteristic of the region, and that became strongly associated with the great metropolis of Teotihuacan.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Great Pyramid of Cholula",
+        "url": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Cholula"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "great-pyramid-of-cholula-fc94b5b1",
+      "kind": "interpretation",
+      "note": "McCafferty dates the first building stage to the Terminal Formative period.",
+      "old": -1,
+      "part": "construction sequence",
+      "place": "Great Pyramid of Cholula",
+      "quote": "Initial occupation of the ceremonial precinct began in the Late Formative period, and the first building stage of the pyramid dates to the Terminal Formative.",
+      "source": {
+        "class": "curated",
+        "credit": "Geoffrey G. McCafferty · 1996",
+        "title": "Reinterpreting the Great Pyramid of Cholula, Mexico",
+        "url": "https://www.cambridge.org/core/product/DE6DD03EA886E2EF01AAFB7B072EFF15"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Great Pyramid of Cholula · Altar one at the Patio of the Altars at the Great Pyramid of Cholula, Puebla, Mexico",
+      "license": "CC BY-SA 4.0",
+      "place": "Great Pyramid of Cholula",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/AltarOneCholula.JPG/500px-AltarOneCholula.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:AltarOneCholula.JPG"
+    },
+    {
+      "author": "Ernest Mettendorf",
+      "credit": "Ernest Mettendorf · Public domain",
+      "kind": "Images",
+      "label": "Great Pyramid of Cholula · Great Pyramid of Cholula , Puebla, Mexico",
+      "license": "Public domain",
+      "place": "Great Pyramid of Cholula",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/2/29/Cholula_Pyramid.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cholula_Pyramid.jpg"
+    },
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Great Pyramid of Cholula · Covered area with mural remains at Building 2, Great Pyramid of Cholula, Puebla, Mexico",
+      "license": "CC BY-SA 4.0",
+      "place": "Great Pyramid of Cholula",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/CoveredMuralCholula.JPG/500px-CoveredMuralCholula.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:CoveredMuralCholula.JPG"
+    },
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Great Pyramid of Cholula · Entrance to the site museum of the Pyramid of Cholula, Puebla, Mexico",
+      "license": "CC BY-SA 4.0",
+      "place": "Great Pyramid of Cholula",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/EntranceMuseumCholula.JPG/500px-EntranceMuseumCholula.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:EntranceMuseumCholula.JPG"
+    }
+  ],
+  "site": "Great Pyramid of Cholula"
+}

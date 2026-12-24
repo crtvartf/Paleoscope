@@ -1,0 +1,329 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "carrowmore-61bbc0ca",
+      "kind": "observation",
+      "note": "Listoghil is a 34 m diameter cairn with a box-like chamber, the only cairn at Carrowmore.",
+      "old": -1,
+      "part": "Listoghil",
+      "place": "Listoghil",
+      "quote": "Listoghil, which was erected c. 3500 BC, is 34 metres in diameter and has a distinctive box-like chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carrowmore",
+        "url": "https://en.wikipedia.org/wiki/Carrowmore"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "stonetype"
+      ],
+      "id": "carrowmore-62027e09",
+      "kind": "observation",
+      "note": "The boulder circles hold 30 to 40 boulders, usually gneiss.",
+      "old": -1,
+      "part": "satellite tombs",
+      "place": "Carrowmore",
+      "quote": "The boulder circles contain 30 to 40 boulders, usually of gneiss, the material of choice for the tombs.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carrowmore",
+        "url": "https://en.wikipedia.org/wiki/Carrowmore"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "circle"
+      ],
+      "id": "carrowmore-6a5b2a38",
+      "kind": "observation",
+      "note": "Each tomb had a dolmen-like chamber of 5 orthostats under a roughly conical capstone, enclosing a small pentagonal chamber, inside a boulder circle 12 to 15 m in diameter.",
+      "old": -1,
+      "part": "satellite tombs",
+      "place": "Carrowmore",
+      "quote": "The monuments (in their original state) consisted of a central dolmen-like megalith with 5 upright orthostats bearing a roughly conical capstone on top, enclosing a small pentagonal burial chamber. These were each enclosed by a boulder circle of 12 to 15 metres in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carrowmore",
+        "url": "https://en.wikipedia.org/wiki/Carrowmore"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "carrowmore-7a6a842f",
+      "kind": "observation",
+      "note": "Concentric circular carvings are on the front of the Listoghil roof slab.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Listoghil",
+      "quote": "A rare example of Irish megalithic art outside of the Boyne valley, consisting of concentric circular carvings, can be seen on the front side of the roof slab",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Listoghil",
+        "url": "https://en.wikipedia.org/wiki/Listoghil"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "carrowmore-93faedc2",
+      "kind": "interpretation",
+      "note": "Burenhult read the early dates from Tombs 4, 7 and 27 as placing Carrowmore among the earliest megalithic cemeteries in Europe; later review disputes this.",
+      "old": -1,
+      "part": "dating",
+      "place": "Carrowmore",
+      "quote": "The remarkably early dates from the three tombs that produced datable material, Tomb Nos 4, 7 and 27, placed Carrowmore among the earliest megalithic cemeteries in Europe",
+      "source": {
+        "class": "curated",
+        "credit": "Göran Burenhult · Excavations.ie 1998",
+        "title": "1998 - CARROWMORE, Sligo",
+        "url": "https://excavations.ie/report/1998/Sligo/0003746/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "bead"
+      ],
+      "id": "carrowmore-94122c10",
+      "kind": "observation",
+      "note": "Most burials were cremations, with several people in each chamber; finds include antler and bone pins with mushroom-shaped heads, beads and pendants.",
+      "old": -1,
+      "part": "burial chambers",
+      "place": "Carrowmore",
+      "quote": "It includes antler and bone pins with mushroom shaped heads, beads, pendants and stone or clay balls.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carrowmore",
+        "url": "https://en.wikipedia.org/wiki/Carrowmore"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "carrowmore-9dfd97a2",
+      "kind": "observation",
+      "note": "Thirty tombs survive, and another 25 have been destroyed since 1800.",
+      "old": -1,
+      "part": "general",
+      "place": "Carrowmore",
+      "quote": "There are 30 surviving tombs with another 25 which have been destroyed since 1800",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carrowmore",
+        "url": "https://en.wikipedia.org/wiki/Carrowmore"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "carrowmore-a0cdc48b",
+      "kind": "observation",
+      "note": "Listoghil held unburned bones as well as cremations.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Listoghil",
+      "quote": "This monument was found to contain unburned bones as well as cremations.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carrowmore",
+        "url": "https://en.wikipedia.org/wiki/Carrowmore"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "carrowmore-a480463f",
+      "kind": "phase",
+      "note": "Radiocarbon dates from the Listoghil central chamber place its building around 3600 BC.",
+      "old": 5600,
+      "part": "chamber",
+      "place": "Listoghil",
+      "quote": "Radiocarbon dates from the central chamber have shown that this was built in around 3600 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Göran Burenhult · Excavations.ie 1998",
+        "title": "1998 - CARROWMORE, Sligo",
+        "url": "https://excavations.ie/report/1998/Sligo/0003746/"
+      },
+      "young": 5600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "carrowmore-bac3f26c",
+      "kind": "observation",
+      "note": "Three large gneiss boulders lie east of the Listoghil chamber under the intact cairn, not part of the chamber.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Listoghil",
+      "quote": "On the east side of the central chamber, below the intact cairn, three large gneiss boulders were found. The boulders form no part of the chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Göran Burenhult · Excavations.ie 1998",
+        "title": "1998 - CARROWMORE, Sligo",
+        "url": "https://excavations.ie/report/1998/Sligo/0003746/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "carrowmore-db580d51",
+      "kind": "phase",
+      "note": "A source-critical review with 25 new radiocarbon dates puts the monuments at about 3750-3000 BC.",
+      "old": 5750,
+      "part": "dating",
+      "place": "Carrowmore",
+      "quote": "A source critical review and 25 new radiocarbon dates demonstrated that the Carrowmore monuments are shown to have spanned the era circa 3750 BC to circa 3000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carrowmore",
+        "url": "https://en.wikipedia.org/wiki/Carrowmore"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "stonetype"
+      ],
+      "id": "carrowmore-f8d987f1",
+      "kind": "observation",
+      "note": "The Listoghil chamber has 6 orthostats under a single limestone slab tilted at 6.1 degrees.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Listoghil",
+      "quote": "The chamber at the heart of the mound is a dolmen-like structure, with 6 orthostats. A single limestone slab - tilted at 6.1° - crowns the chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Listoghil",
+        "url": "https://en.wikipedia.org/wiki/Listoghil"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "carrowmore-faef00f9",
+      "kind": "observation",
+      "note": "A kerb of 101 stones, 32-35 m in diameter, survives in place around the base of the reconstructed Listoghil cairn.",
+      "old": -1,
+      "part": "kerb",
+      "place": "Listoghil",
+      "quote": "Still preserved in situ , a kerb of 101 stones, 32-35m in diameter, surrounds the base of Listoghil's reconstructed cairn.",
+      "source": {
+        "class": "curated",
+        "credit": "Meehan · Internet Archaeology 32",
+        "title": "Carrowmore 51: The Ryefort",
+        "url": "https://intarch.ac.uk/journal/issue32/3/2.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "carrowmore-fee7e17a",
+      "kind": "observation",
+      "note": "The complex covers about 1 km north-south and 600 m east-west.",
+      "old": -1,
+      "part": "layout",
+      "place": "Carrowmore",
+      "quote": "The complex is about one kilometre north–south and 600 metres east–west.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Carrowmore",
+        "url": "https://en.wikipedia.org/wiki/Carrowmore"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Andreas F. Borchert",
+      "credit": "Andreas F. Borchert · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carrowmore · Megalithic structure P52 with the cairn of P51 in the background.",
+      "license": "CC BY-SA 4.0",
+      "place": "Carrowmore",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Carrowmore_Megalithic_Cemetery_P52_in_front_of_P51_2015_09_08.jpg/500px-Carrowmore_Megalithic_Cemetery_P52_in_front_of_P51_2015_09_08.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Carrowmore_Megalithic_Cemetery_P52_in_front_of_P51_2015_09_08.jpg"
+    },
+    {
+      "author": "Andreas F. Borchert",
+      "credit": "Andreas F. Borchert · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carrowmore · Megalithic tomb P7 at Carrowmore.",
+      "license": "CC BY-SA 4.0",
+      "place": "Carrowmore",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Carrowmore_Megalithic_Cemetery_P7_2015_09_08.jpg/500px-Carrowmore_Megalithic_Cemetery_P7_2015_09_08.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Carrowmore_Megalithic_Cemetery_P7_2015_09_08.jpg"
+    },
+    {
+      "author": "Jon Sullivan",
+      "credit": "Jon Sullivan · Public domain",
+      "kind": "Images",
+      "label": "Carrowmore · This file is from PD Photo.org . Please, see its description page there for more details. Description : Carrowmore, the site of a prehistoric ritual landscape in County Sligo in the Republic of…",
+      "license": "Public domain",
+      "place": "Carrowmore",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Carrowmore_Sligo_Ireland.jpg/500px-Carrowmore_Sligo_Ireland.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Carrowmore_Sligo_Ireland.jpg"
+    },
+    {
+      "author": "Gillaween",
+      "credit": "Gillaween · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Carrowmore · County Sligo, Carrowmore Passage Tomb.",
+      "license": "CC BY-SA 4.0",
+      "place": "Carrowmore",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/County_Sligo_-_Carrowmore_Passage_Tomb_-_20190709162531.jpg/500px-County_Sligo_-_Carrowmore_Passage_Tomb_-_20190709162531.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:County_Sligo_-_Carrowmore_Passage_Tomb_-_20190709162531.jpg"
+    }
+  ],
+  "site": "Carrowmore"
+}

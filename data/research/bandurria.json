@@ -1,0 +1,280 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "bandurria-002a95e0",
+      "kind": "phase",
+      "note": "The project director dates the site to 3200 BCE from radiocarbon dates obtained in 2007.",
+      "old": 5200,
+      "part": "monumental sector",
+      "place": "Bandurria",
+      "quote": "According to Alejandro Chu Barrera, the director of the Archaeological Project of Bandurria, the site is now dated to 3200 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bandurria, Peru",
+        "url": "https://en.wikipedia.org/wiki/Bandurria,_Peru"
+      },
+      "young": 5200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bandurria-157ea9a7",
+      "kind": "observation",
+      "note": "Water infiltration from the irrigation project destroyed part of the site.",
+      "old": -1,
+      "part": "damage",
+      "place": "Bandurria",
+      "quote": "Part of the archaeological site has been destroyed as a result of water infiltration when the irrigation project started in 1973.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bandurria, Peru",
+        "url": "https://en.wikipedia.org/wiki/Bandurria,_Peru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bandurria-1b0a0b3a",
+      "kind": "observation",
+      "note": "Squatters have built shacks on the mound.",
+      "old": -1,
+      "part": "present state",
+      "place": "Bandurria",
+      "quote": "the archaeological site has been invaded by squatters, who built shacks on the mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bandurria, Peru",
+        "url": "https://en.wikipedia.org/wiki/Bandurria,_Peru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "fieldstone"
+      ],
+      "id": "bandurria-232003f2",
+      "kind": "observation",
+      "note": "Excavation of Mound 1 exposed a truncated pyramid and a sunken circular plaza built of cobbles bound with mud mortar.",
+      "old": -1,
+      "part": "construction materials",
+      "place": "Bandurria",
+      "quote": "revelaron una pirámide trunca y una plaza circular hundida construidas con cantos rodados unidos con argamasa de barro",
+      "source": {
+        "class": "curated",
+        "credit": "Chu · 2006",
+        "title": "Arquitectura monumental precerámica de Bandurria, Huacho",
+        "url": "https://doi.org/10.18800/boletindearqueologiapucp.200601.005"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "bandurria-619b8d47",
+      "kind": "phase",
+      "note": "Radiocarbon dates from the 1970s work fall between 2500 and 2300 BCE.",
+      "old": 4500,
+      "part": "domestic sector",
+      "place": "Bandurria",
+      "quote": "Some of the radiocarbon dates obtained were between 2,500 and 2,300 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bandurria, Peru",
+        "url": "https://en.wikipedia.org/wiki/Bandurria,_Peru"
+      },
+      "young": 4300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bandurria-6523597f",
+      "kind": "observation",
+      "note": "A fishing net, described as the oldest, and other fishing gear were found.",
+      "old": -1,
+      "part": "finds",
+      "place": "Bandurria",
+      "quote": "En el lugar se descubrió la red más antigua y otros utensilios de pesca.",
+      "source": {
+        "class": "independent",
+        "credit": "Juan Puelles · El Peruano",
+        "title": "Bandurria: Entre el mar y el paraíso (Lo Nuestro supplement)",
+        "url": "https://elperuano.pe/suplementosflipping/lonuestro/265/web/index.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bandurria-6903eb56",
+      "kind": "observation",
+      "note": "The site covers 54 hectares.",
+      "old": -1,
+      "part": "general",
+      "place": "Bandurria",
+      "quote": "It occupies an area of 54 hectares",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bandurria, Peru",
+        "url": "https://en.wikipedia.org/wiki/Bandurria,_Peru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "bandurria-6dda1da4",
+      "kind": "observation",
+      "note": "In 1973 an irrigation canal overflowed and carried away more than eleven hectares of the domestic zone, including burials.",
+      "old": -1,
+      "part": "damage",
+      "place": "Bandurria",
+      "quote": "En 1973, el desborde de un canal de la irrigación Santa Rosa se llevó más de once hectáreas de la zona doméstica, arrastrando hasta entierros",
+      "source": {
+        "class": "independent",
+        "credit": "Juan Puelles · El Peruano",
+        "title": "Bandurria: Entre el mar y el paraíso (Lo Nuestro supplement)",
+        "url": "https://elperuano.pe/suplementosflipping/lonuestro/265/web/index.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bandurria-7ddd4fa4",
+      "kind": "observation",
+      "note": "The monumental mounds were first taken for low natural rocky hills.",
+      "old": -1,
+      "part": "general",
+      "place": "Bandurria",
+      "quote": "The sector featuring monumental architecture was first thought to be a natural formation made up of low rocky hills.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bandurria, Peru",
+        "url": "https://en.wikipedia.org/wiki/Bandurria,_Peru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bandurria-801dbbc8",
+      "kind": "observation",
+      "note": "The architecture includes a sunken circular plaza and stairways, like Caral and other Supe Valley sites.",
+      "old": -1,
+      "part": "layout",
+      "place": "Bandurria",
+      "quote": "Bandurria has architecture similar to that of Caral and several other sites in the Supe Valley, featuring a sunken circular plaza and stairways.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bandurria, Peru",
+        "url": "https://en.wikipedia.org/wiki/Bandurria,_Peru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "bandurria-8ee9fe5e",
+      "kind": "observation",
+      "note": "The 20-hectare monumental sector has 10 structures: four main mounds 8 to 12 m high and six smaller structures.",
+      "old": -1,
+      "part": "general",
+      "place": "Bandurria",
+      "quote": "Este sector, de 20 hectáreas, presenta un total de 10 estructuras compuestas por cuatro montículos principales, con alturas de entre 8 a 12 metros, y seis estructuras menores",
+      "source": {
+        "class": "curated",
+        "credit": "Chu · 2006",
+        "title": "Arquitectura monumental precerámica de Bandurria, Huacho",
+        "url": "https://doi.org/10.18800/boletindearqueologiapucp.200601.005"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bandurria-959a6375",
+      "kind": "interpretation",
+      "note": "The travel writer reads the people of Bandurria as living on sardines, anchovies and shellfish from the sea and wetland.",
+      "old": -1,
+      "part": "subsistence",
+      "place": "Bandurria",
+      "quote": "La población de Bandurria, asentada entre el mar y el humedal, se alimentó con productos marinos, en especial sardinas, anchovetas, machas y choros.",
+      "source": {
+        "class": "independent",
+        "credit": "Juan Puelles · El Peruano",
+        "title": "Bandurria: Entre el mar y el paraíso (Lo Nuestro supplement)",
+        "url": "https://elperuano.pe/suplementosflipping/lonuestro/265/web/index.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bandurria-9fad5dd5",
+      "kind": "interpretation",
+      "note": "Wikipedia reads Bandurria as an early coastal fishing settlement with early ceremonial stone architecture.",
+      "old": -1,
+      "part": "general",
+      "place": "Bandurria",
+      "quote": "Bandurria represents an early coastal fishing settlement featuring the first evidence of a ceremonial stone architecture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bandurria, Peru",
+        "url": "https://en.wikipedia.org/wiki/Bandurria,_Peru"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bandurria-e7a0e861",
+      "kind": "phase",
+      "note": "The article lead gives a date of 4000 BC for the site, older than the radiocarbon figure.",
+      "old": 6000,
+      "part": "general",
+      "place": "Bandurria",
+      "quote": "Bandurria is a large archaeological site on the Huaura River in Peru that has been dated to 4,000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bandurria, Peru",
+        "url": "https://en.wikipedia.org/wiki/Bandurria,_Peru"
+      },
+      "young": 6000
+    }
+  ],
+  "images": [
+    {
+      "author": "Guillermo Arévalo Aucahuasi",
+      "credit": "Guillermo Arévalo Aucahuasi · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Bandurria · Circular sunken plaza of the Late Temple at Bandurria archaeological site.",
+      "license": "CC BY-SA 3.0",
+      "place": "Bandurria",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Bandurria_Templo_Tard%C3%ADo_plaza_circular.JPG/500px-Bandurria_Templo_Tard%C3%ADo_plaza_circular.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Bandurria_Templo_Tard%C3%ADo_plaza_circular.JPG"
+    }
+  ],
+  "site": "Bandurria"
+}

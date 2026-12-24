@@ -1,0 +1,313 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-mirador-05037022",
+      "kind": "observation",
+      "note": "Raised stone causeways rise 2 to 6 meters above the land and are 20 to 50 meters wide.",
+      "old": -1,
+      "part": "causeways",
+      "place": "El Mirador",
+      "quote": "These are raised stone causeways rising 2 to 6 meters above the level of the surrounding landscape and measuring from 20 to 50 meters wide.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Mirador",
+        "url": "https://en.wikipedia.org/wiki/El_Mirador"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "el-mirador-42339a2a",
+      "kind": "observation",
+      "note": "La Danta consists of three continuous raised platforms with a triadic group on top and measures 600 × 320 × 72 m.",
+      "old": -1,
+      "part": "La Danta",
+      "place": "El Mirador",
+      "quote": "The pyramid of Danta ( Figure 16b ) located on the east side of the civic center of El Mirador consists of three continuous elevated platforms, with a major triadic group on the summit of the third platform and measures 600 × 320 × 72 m in height",
+      "source": {
+        "class": "curated",
+        "credit": "Hansen, Morales-Aguilar et al. · 2022",
+        "title": "LiDAR analyses in the contiguous Mirador-Calakmul Karst Basin, Guatemala",
+        "url": "https://doi.org/10.1017/S0956536122000244"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "el-mirador-43ceeeba",
+      "kind": "observation",
+      "note": "La Danta may hold 2,816,016 cubic metres of fill, pending excavation of its primary platform.",
+      "old": -1,
+      "part": "La Danta",
+      "place": "El Mirador",
+      "quote": "a possible volume of 2,816,016 m 3 of fill, pending additional excavations in the primary platform of the structure",
+      "source": {
+        "class": "curated",
+        "credit": "Hansen, Morales-Aguilar et al. · 2022",
+        "title": "LiDAR analyses in the contiguous Mirador-Calakmul Karst Basin, Guatemala",
+        "url": "https://doi.org/10.1017/S0956536122000244"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-mirador-52453c47",
+      "kind": "observation",
+      "note": "A causeway runs 13 km from the second platform of La Danta to Nakbe.",
+      "old": -1,
+      "part": "causeways",
+      "place": "El Mirador",
+      "quote": "An important causeway (Mirador–Nakbe causeway) extends from the southeast corner of the second platform of Danta pyramid, 13 km to the site of Nakbe.",
+      "source": {
+        "class": "curated",
+        "credit": "Hansen, Morales-Aguilar et al. · 2022",
+        "title": "LiDAR analyses in the contiguous Mirador-Calakmul Karst Basin, Guatemala",
+        "url": "https://doi.org/10.1017/S0956536122000244"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "el-mirador-5a79fd5f",
+      "kind": "observation",
+      "note": "Late reoccupation structures are no more than about 8 meters high, and older buildings were stripped for stone and lime.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "El Mirador",
+      "quote": "The largest structure from this time period is scarcely more than 8 meters high, and many of the preclassic buildings were plundered for stone materials for construction and lime making.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Mirador",
+        "url": "https://en.wikipedia.org/wiki/El_Mirador"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-mirador-605abedc",
+      "kind": "observation",
+      "note": "The Tintal–Mirador causeway is 40 m wide, 1.0–4.5 m high and 24 km long.",
+      "old": -1,
+      "part": "causeways",
+      "place": "El Mirador",
+      "quote": "Another, the Tintal–Mirador causeway, extends to the southwest of El Mirador and is 40 m wide, 1.0–4.5 m in height, and 24 km long to Tintal",
+      "source": {
+        "class": "curated",
+        "credit": "Hansen, Morales-Aguilar et al. · 2022",
+        "title": "LiDAR analyses in the contiguous Mirador-Calakmul Karst Basin, Guatemala",
+        "url": "https://doi.org/10.1017/S0956536122000244"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-mirador-6243ee9c",
+      "kind": "interpretation",
+      "note": "The site was abandoned with nearly all other major basin sites by about 150 AD.",
+      "old": -1,
+      "part": "abandonment",
+      "place": "El Mirador",
+      "quote": "While the city and the sister centers of the Mirador Basin thrived between 300 BC and the Common Era (AD), apparently, the site was abandoned, as were nearly all other major sites in the area, by about 150 AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Mirador",
+        "url": "https://en.wikipedia.org/wiki/El_Mirador"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-mirador-682e584f",
+      "kind": "phase",
+      "note": "The city flourished from about the 6th century BC to the 1st century AD.",
+      "old": 2600,
+      "part": "construction sequence",
+      "place": "El Mirador",
+      "quote": "El Mirador flourished from about the 6th century BC to the 1st century AD, reaching its height from the 3rd century BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Mirador",
+        "url": "https://en.wikipedia.org/wiki/El_Mirador"
+      },
+      "young": 1900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-mirador-69fd72af",
+      "kind": "observation",
+      "note": "A wall 3 to 8 meters high enclosed the north, east and south sides of the West Group.",
+      "old": -1,
+      "part": "West Group",
+      "place": "El Mirador",
+      "quote": "A large wall, which must have been as high as 3 to 8 meters, had been constructed on the entire northern, eastern, and southern portions of the West Group of the city prior to its abandonment in the terminal Preclassic period",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Mirador",
+        "url": "https://en.wikipedia.org/wiki/El_Mirador"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "el-mirador-8543d454",
+      "kind": "observation",
+      "note": "The West Group reservoir system held an estimated 336,653 cubic metres of water over 224,435.41 square metres.",
+      "old": -1,
+      "part": "water management",
+      "place": "El Mirador",
+      "quote": "The Preclassic reservoir system at the base of the escarpment in the West Group at El Mirador held an estimated 336,653 m 3 of water in a defined area of 224,435.41 m 2 .",
+      "source": {
+        "class": "curated",
+        "credit": "Hansen, Morales-Aguilar et al. · 2022",
+        "title": "LiDAR analyses in the contiguous Mirador-Calakmul Karst Basin, Guatemala",
+        "url": "https://doi.org/10.1017/S0956536122000244"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-mirador-89e18f89",
+      "kind": "phase",
+      "note": "El Mirador became the main regional centre in the Late Preclassic, 350 BCE–150 CE.",
+      "old": 2350,
+      "part": "construction sequence",
+      "place": "El Mirador",
+      "quote": "During the Late Preclassic period (350 BCE– 150 CE), El Mirador appears to have become the main center of the region.",
+      "source": {
+        "class": "curated",
+        "credit": "Ensley, Hansen et al. · 2021",
+        "title": "Geomorphology of the Mirador-Calakmul Karst Basin: A GIS-based approach to hydrogeologic mapping",
+        "url": "https://doi.org/10.1371/journal.pone.0255496"
+      },
+      "young": 1850
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "el-mirador-b6ee6101",
+      "kind": "observation",
+      "note": "Most structures were faced with cut stone and decorated with large stucco masks.",
+      "old": -1,
+      "part": "facades",
+      "place": "El Mirador",
+      "quote": "Most of the structures were originally faced with cut stone which was then decorated with large stucco masks depicting the deities of Maya mythology.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Mirador",
+        "url": "https://en.wikipedia.org/wiki/El_Mirador"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "el-mirador-cdcebd4e",
+      "kind": "observation",
+      "note": "A dam more than 400 m long, 3 m high and 50 m wide forms a reservoir of at least 166,468 cubic metres.",
+      "old": -1,
+      "part": "water management",
+      "place": "El Mirador",
+      "quote": "measuring more than 400 m long, 3 m high, and 50 m wide in its current state, forming a reservoir containing at least 166,468 m 3 of water",
+      "source": {
+        "class": "curated",
+        "credit": "Hansen, Morales-Aguilar et al. · 2022",
+        "title": "LiDAR analyses in the contiguous Mirador-Calakmul Karst Basin, Guatemala",
+        "url": "https://doi.org/10.1017/S0956536122000244"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "el-mirador-f7725bee",
+      "kind": "observation",
+      "note": "El Tigre is a triadic pyramid measuring 145 × 150 × 55 m.",
+      "old": -1,
+      "part": "El Tigre",
+      "place": "El Mirador",
+      "quote": "Massive triadic pyramidal structures, such as the pyramid of Tigre at El Mirador, measuring 145 × 150 × 55 m has similar counterparts in at least 12 major sites in the southern MCKB",
+      "source": {
+        "class": "curated",
+        "credit": "Hansen, Morales-Aguilar et al. · 2022",
+        "title": "LiDAR analyses in the contiguous Mirador-Calakmul Karst Basin, Guatemala",
+        "url": "https://doi.org/10.1017/S0956536122000244"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Simon Burchell",
+      "credit": "Simon Burchell · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "El Mirador · Stonework at the Maya site of El Mirador, Petén, Guatemala. Photo taken in December 2000.",
+      "license": "CC BY-SA 3.0",
+      "place": "El Mirador",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/El_Mirador_1.jpg/500px-El_Mirador_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Mirador_1.jpg"
+    },
+    {
+      "author": "Geoff Gallice from Gainesville",
+      "credit": "Geoff Gallice from Gainesville · CC BY 2.0",
+      "kind": "Images",
+      "label": "El Mirador · El Mirador",
+      "license": "CC BY 2.0",
+      "place": "El Mirador",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/El_Mirador_3.jpg/500px-El_Mirador_3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Mirador_3.jpg"
+    },
+    {
+      "author": "Geoff Gallice from Gainesville",
+      "credit": "Geoff Gallice from Gainesville · CC BY 2.0",
+      "kind": "Images",
+      "label": "El Mirador · Archaeological excavation at the Preclassic Maya site of El Mirador, in Petén, Guatemala.",
+      "license": "CC BY 2.0",
+      "place": "El Mirador",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/El_Mirador_5.jpg/500px-El_Mirador_5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Mirador_5.jpg"
+    },
+    {
+      "author": "Greg Willis from Arlington, VA, usa",
+      "credit": "Greg Willis from Arlington, VA, usa · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "El Mirador · Stela 2, El Mirador Maya Site, Guatemala",
+      "license": "CC BY-SA 2.0",
+      "place": "El Mirador",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/El_Mirador_Stela_2.jpg/500px-El_Mirador_Stela_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Mirador_Stela_2.jpg"
+    }
+  ],
+  "site": "El Mirador"
+}

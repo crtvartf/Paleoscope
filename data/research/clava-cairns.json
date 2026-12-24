@@ -1,0 +1,278 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "clava-cairns-3716f2d5",
+      "kind": "observation",
+      "note": "The north-east cairn has a kerb of massive boulders 55 feet in diameter.",
+      "old": -1,
+      "part": "north-east cairn",
+      "place": "Clava Cairns",
+      "quote": "The kerb is of massive boulders and has a diameter of 55 feet.",
+      "source": {
+        "class": "curated",
+        "credit": "Highland Historic Environment Record",
+        "title": "MHG3013 - North east cairn - Balnuaran of Clava",
+        "url": "https://her.highland.gov.uk/Monument/MHG3013"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "clava-cairns-40f1690c",
+      "kind": "observation",
+      "note": "The north-east cairn core is massive blocks and redeposited turf supporting a corbelled chamber.",
+      "old": -1,
+      "part": "north-east cairn",
+      "place": "Clava Cairns",
+      "quote": "The cairn contained a core of massive blocks and redeposited turf or topsoil which formed a stable structure supporting the corbelled burial chamber.",
+      "source": {
+        "class": "curated",
+        "credit": "Highland Historic Environment Record",
+        "title": "MHG3013 - North east cairn - Balnuaran of Clava",
+        "url": "https://her.highland.gov.uk/Monument/MHG3013"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "clava-cairns-431c737e",
+      "kind": "phase",
+      "note": "The row of three cairns was built about 2000 BC.",
+      "old": 4000,
+      "part": "general",
+      "place": "Clava Cairns",
+      "quote": "The row of three large cairns we see today was built about 4,000 years ago, around 2000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Clava Cairns: history",
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/clava-cairns/history/"
+      },
+      "young": 4000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "clava-cairns-550f7eec",
+      "kind": "observation",
+      "note": "The back wall of the north-east chamber stands up to 7 feet high in eight rough courses with very large stones, oversailing by at most 1 foot.",
+      "old": -1,
+      "part": "north-east cairn",
+      "place": "Clava Cairns",
+      "quote": "The wall at the back still remains up to 7 feet high consisting of eight rough and irregular courses including some very large stones. There is only a slight oversailing of the upper part giving a maximum overhang of 1 foot.",
+      "source": {
+        "class": "curated",
+        "credit": "Highland Historic Environment Record",
+        "title": "MHG3013 - North east cairn - Balnuaran of Clava",
+        "url": "https://her.highland.gov.uk/Monument/MHG3013"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "clava-cairns-55750312",
+      "kind": "observation",
+      "note": "The central ring cairn has stone causeways running like rays from its kerb platform to three standing stones.",
+      "old": -1,
+      "part": "central ring cairn",
+      "place": "Clava Cairns",
+      "quote": "The central cairn is of the ring cairn sub-type, and uniquely has stone paths or causeways forming \"rays\" radiating out from the platform round the kerbs to three of the standing stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Clava cairn",
+        "url": "https://en.wikipedia.org/wiki/Clava_cairn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "clava-cairns-8089abc1",
+      "kind": "observation",
+      "note": "A north-east cairn kerb stone 2 feet 8 inches by 1 foot 5 inches is covered with cup marks, one cup and ring, and meandering lines.",
+      "old": -1,
+      "part": "north-east cairn",
+      "place": "Clava Cairns",
+      "quote": "the latter, which measures 2 feet 8 inches by 1 foot 5 inches, is covered with cupmarks, one cup and ring meandering lines.",
+      "source": {
+        "class": "curated",
+        "credit": "Highland Historic Environment Record",
+        "title": "MHG3013 - North east cairn - Balnuaran of Clava",
+        "url": "https://her.highland.gov.uk/Monument/MHG3013"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "clava-cairns-96ea282d",
+      "kind": "observation",
+      "note": "One circle stone has no socket and is bedded in the tail of the rubble ramp, so it went up with the ramp.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Clava Cairns",
+      "quote": "One of the monoliths belonging to this circle lacked any socket and was bedded in the tail of the ramp- thus it could not have been erected after that material was in position.",
+      "source": {
+        "class": "curated",
+        "credit": "Highland Historic Environment Record",
+        "title": "MHG3013 - North east cairn - Balnuaran of Clava",
+        "url": "https://her.highland.gov.uk/Monument/MHG3013"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "clava-cairns-9953d18c",
+      "kind": "observation",
+      "note": "The kerb of the central ring cairn encloses a slightly oval area 60 by 52 feet.",
+      "old": -1,
+      "part": "central ring cairn",
+      "place": "Clava Cairns",
+      "quote": "The kerb of the cairn encloses a slightly oval area measuring 60 by 52 feet.",
+      "source": {
+        "class": "curated",
+        "credit": "Highland Historic Environment Record",
+        "title": "MHG4366 - Central ring cairn - Balnuaran of Clava",
+        "url": "https://her.highland.gov.uk/Monument/MHG4366"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "clava-cairns-a4f76fcc",
+      "kind": "observation",
+      "note": "The kerb stones are graded, larger and redder to the south-west and smaller and whiter to the north-east.",
+      "old": -1,
+      "part": "kerbs",
+      "place": "Clava Cairns",
+      "quote": "The kerb stones are graded in size and selected for colour, so that the stones are larger and redder to the south west, and smaller and whiter to the north east.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Clava cairn",
+        "url": "https://en.wikipedia.org/wiki/Clava_cairn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "clava-cairns-c8ede19b",
+      "kind": "interpretation",
+      "note": "Historic Environment Scotland suggests the cup-marked stones may come from an earlier site.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Clava Cairns",
+      "quote": "Many of the stones used to construct the cairns have cup marks on them – these may have been reused from another place, perhaps an earlier sacred site.",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Clava Cairns: history",
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/clava-cairns/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "circle"
+      ],
+      "id": "clava-cairns-dc5fb4cf",
+      "kind": "observation",
+      "note": "Each of the three cairns has a central chamber; the outer two have passages, the central one is enclosed, and each is ringed by standing stones.",
+      "old": -1,
+      "part": "general",
+      "place": "Clava Cairns",
+      "quote": "The three well-preserved cairns at Balnuaran each have a central chamber. But while the two outer cairns have entrance passages, the chamber of the central one is enclosed. Each cairn is surrounded by a ring of standing stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Clava Cairns: history",
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/clava-cairns/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "menhir"
+      ],
+      "id": "clava-cairns-e024766f",
+      "kind": "observation",
+      "note": "The north-east cairn is ringed by eleven standing stones and one small earthfast stone.",
+      "old": -1,
+      "part": "north-east cairn",
+      "place": "Clava Cairns",
+      "quote": "The cairn is surrounded by a circle of eleven standing stones (and one small earthfast stone on the north-north-east).",
+      "source": {
+        "class": "curated",
+        "credit": "Highland Historic Environment Record",
+        "title": "MHG3013 - North east cairn - Balnuaran of Clava",
+        "url": "https://her.highland.gov.uk/Monument/MHG3013"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "clava-cairns-f2a46135",
+      "kind": "phase",
+      "note": "About a thousand years later new burials went into the cairns and three smaller monuments were built.",
+      "old": 3000,
+      "part": "construction sequence and reuse",
+      "place": "Clava Cairns",
+      "quote": "A thousand years later, the cemetery was reused: new burials were placed in existing cairns, and three smaller monuments, including the kerb cairn, were built.",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Clava Cairns: history",
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/clava-cairns/history/"
+      },
+      "young": 3000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "clava-cairns-fafffb81",
+      "kind": "observation",
+      "note": "The three cairns stand in a north-east to south-west line and the two passages point south-west, toward the midwinter sunset.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Clava Cairns",
+      "quote": "The three prominent cairns form a line running north-east to south-west. The passages of the two cairns are also aligned towards the south-west, suggesting that the builders had their eyes on the midwinter sunset.",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Clava Cairns: history",
+        "url": "https://www.historicenvironment.scot/visit-a-place/places/clava-cairns/history/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [],
+  "site": "Clava Cairns"
+}

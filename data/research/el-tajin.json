@@ -1,0 +1,312 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-tajin-034f6f48",
+      "kind": "phase",
+      "note": "Wikipedia dates the main building period to AD 600 to 1200.",
+      "old": 1400,
+      "part": "chronology",
+      "place": "El Tajín",
+      "quote": "El Tajín flourished from 600 to 1200 AD and during this time numerous temples, palaces, ballcourts, and pyramids were built.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Tajín",
+        "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn"
+      },
+      "young": 800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "el-tajin-3bec82e1",
+      "kind": "observation",
+      "note": "The limestone building stone is 81.2% calcite, 17.9% quartz and 0.9% feldspar.",
+      "old": -1,
+      "part": "building stone",
+      "place": "El Tajín",
+      "quote": "Three limestone slabs (approx. 20 cm2 each) were extracted from the El Tajin archaeological zone in Veracruz, Mexico. X-ray diffraction analysis revealed three components: calcite (81.2%), quartz (17.9%) and feldspar (0.9%).",
+      "source": {
+        "class": "curated",
+        "credit": "A. H. Bravo et al. · 2006",
+        "title": "Effect of acid rain on building material of the El Tajín archaeological zone in Veracruz, Mexico",
+        "url": "https://doi.org/10.1016/j.envpol.2005.12.052"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "el-tajin-3c0d8c71",
+      "kind": "observation",
+      "note": "It is built of cut flagstones, the largest estimated at about eight metric tons.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Pyramid of the Niches",
+      "quote": "The building is mostly constructed of carefully cut and crafted flagstones, the largest of which is estimated to be about eight metric tons in weight.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Tajín",
+        "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "el-tajin-4a075a49",
+      "kind": "observation",
+      "note": "The pyramid was painted dark red with black niches.",
+      "old": -1,
+      "part": "surface",
+      "place": "Pyramid of the Niches",
+      "quote": "Originally the structure was painted a dark red with the niches in black intended to deepen the shadows of the recessed niches.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Tajín",
+        "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "el-tajin-5408945f",
+      "kind": "observation",
+      "note": "The Pyramid of the Niches is 35 meters on each side and has seven levels.",
+      "old": -1,
+      "part": "general",
+      "place": "Pyramid of the Niches",
+      "quote": "The pyramid is square-based (35 meters on each side) and is constructed of seven graded levels.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Tajín",
+        "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-tajin-963c8457",
+      "kind": "phase",
+      "note": "UNESCO cites a single occupation phase from AD 800 to 1200.",
+      "old": 1200,
+      "part": "chronology",
+      "place": "El Tajín",
+      "quote": "However, recent research has shown that there was only one phase of occupation lasting from 800 to 1200 A.D.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "El Tajin, Pre-Hispanic City",
+        "url": "https://whc.unesco.org/en/list/631/"
+      },
+      "young": 800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-tajin-a2f7da4b",
+      "kind": "observation",
+      "note": "The Building of the Columns complex shows evidence of fire and damage.",
+      "old": -1,
+      "part": "Building of the Columns",
+      "place": "El Tajín",
+      "quote": "This complex was one of the last to be built and it also shows evidence of fire and other damage from the fall of the city.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Tajín",
+        "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layered"
+      ],
+      "id": "el-tajin-bdd73970",
+      "kind": "observation",
+      "note": "The core is rock and earth fill between sloping walls, covering a smaller pyramid without niches.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Pyramid of the Niches",
+      "quote": "The interior of the pyramid is rocks and earth. This fill is strained between the sloping walls which become the taluds of each level of the pyramid. Buried under all of this is a smaller stricter with taluds but no niches.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Tajín",
+        "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-tajin-d16758ab",
+      "kind": "observation",
+      "note": "UNESCO counts 17 ballcourts, 168 public buildings, 27 temples and 46 houses.",
+      "old": -1,
+      "part": "layout",
+      "place": "El Tajín",
+      "quote": "Other exceptional elements are the large quantity of ball courts (17), public buildings (168), temples (27), residences (58), altars (3), and domestic houses (46).",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "El Tajin, Pre-Hispanic City",
+        "url": "https://whc.unesco.org/en/list/631/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "relief"
+      ],
+      "id": "el-tajin-d609a0ae",
+      "kind": "observation",
+      "note": "The columns of the Building of the Columns are stacked flagstone discs carved with relief scenes naming 13 Rabbit.",
+      "old": -1,
+      "part": "Building of the Columns",
+      "place": "El Tajín",
+      "quote": "The columns were made by stacking circles cut from flagstone. Then the surface of the columns was sculpted with scenes celebrating a ruler named 13 Rabbit, who probably had this structure built.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Tajín",
+        "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-tajin-e5123925",
+      "kind": "observation",
+      "note": "Roofs in Tajín Chico are poured cement laid in successive layers mixed with pumice and pottery shards.",
+      "old": -1,
+      "part": "Tajín Chico roofs",
+      "place": "El Tajín",
+      "quote": "To lighten the load and to bind the layers of cement, pumice stones and pottery shards were mixed into the cement. The cement could not be poured all at once but rather in successive layers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Tajín",
+        "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-tajin-f05236fb",
+      "kind": "observation",
+      "note": "The original structure has 365 niches, not counting those under the later stairway.",
+      "old": -1,
+      "part": "facade",
+      "place": "Pyramid of the Niches",
+      "quote": "The niches on the original structure, not counting those on the later stairway, total 365, the solar year.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Tajín",
+        "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-tajin-f59096df",
+      "kind": "observation",
+      "note": "Tajín Chico stands on an artificial mound 7 m high.",
+      "old": -1,
+      "part": "Tajín Chico",
+      "place": "El Tajín",
+      "quote": "The Tajín complex communicates directly with Tajín Chico, which is constructed on an artificial mound 7 m high.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "El Tajin, Pre-Hispanic City",
+        "url": "https://whc.unesco.org/en/list/631/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "el-tajin-f6dea991",
+      "kind": "observation",
+      "note": "The Great Xicalcoliuhqui is a wall shaped as a stepped fret enclosing about 12,000 m2.",
+      "old": -1,
+      "part": "Great Xicalcoliuhqui",
+      "place": "El Tajín",
+      "quote": "This is a wall, which from above forms a giant stepped fret and encloses about 129,000 square feet (12,000 m2).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "El Tajín",
+        "url": "https://en.wikipedia.org/wiki/El_Taj%C3%ADn"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "El Tajín · Close up of beheading on one of the panels of the South Ball Court at Tajin, Veracruz, Mexico",
+      "license": "CC BY-SA 4.0",
+      "place": "El Tajín",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/BeheadingPanelSBCTajin.JPG/500px-BeheadingPanelSBCTajin.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:BeheadingPanelSBCTajin.JPG"
+    },
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "El Tajín · Building C in Tajin Chico section of Tajin, Veracruz, Mexico",
+      "license": "CC BY-SA 4.0",
+      "place": "El Tajín",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/BldgC2TChico.JPG/500px-BldgC2TChico.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:BldgC2TChico.JPG"
+    },
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "El Tajín · Blue Temple or Building 3 at Tajin, Veracruz, Mexico",
+      "license": "CC BY-SA 4.0",
+      "place": "El Tajín",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/BlueTemple1Tajin.JPG/500px-BlueTemple1Tajin.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:BlueTemple1Tajin.JPG"
+    },
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "El Tajín · Building A in the Tajin Chico section of Tajin, Veracruz, Mexico",
+      "license": "CC BY-SA 4.0",
+      "place": "El Tajín",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/BuildingATChico.JPG/500px-BuildingATChico.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:BuildingATChico.JPG"
+    }
+  ],
+  "site": "El Tajín"
+}

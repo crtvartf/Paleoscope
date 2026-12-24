@@ -1,0 +1,318 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone"
+      ],
+      "id": "shimao-026ed18e",
+      "kind": "observation",
+      "note": "Regularly spaced square holes in the stone facings held tree trunks set at right angles to bind the walls to the loess platforms.",
+      "old": -1,
+      "part": "Huangchengtai terraces",
+      "place": "Shimao",
+      "quote": "Large, square holes regularly spaced in the stone walls, held large tree trunks, inserted at right-angles, which bound the walls to the loess platforms.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Rawson · 2026",
+        "title": "Excavations of the city of Shimao and its monuments",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "shimao-0a04f289",
+      "kind": "observation",
+      "note": "The step pyramid is at least 70 meters high and covers 24 hectares at its base.",
+      "old": -1,
+      "part": "Huangchengtai terraces",
+      "place": "Shimao",
+      "quote": "A 4,300-year-old city, which has a massive step pyramid that is at least 230 feet (70 meters) high and spans 59 acres (24 hectares) at its base",
+      "source": {
+        "class": "independent",
+        "credit": "Owen Jarus · 2018",
+        "title": "Massive Pyramid, Lost City and Ancient Human Sacrifices Unearthed in China",
+        "url": "https://www.livescience.com/63406-massive-shimao-pyramid-unearthed-china.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shimao-145a1a8b",
+      "kind": "phase",
+      "note": "The East Gate was built at the highest point of the city in the middle Shimao period, about 2000 BC.",
+      "old": 4050,
+      "part": "East Gate",
+      "place": "Shimao",
+      "quote": "The gate was clearly carefully planned and built at the highest point of the city during the middle Shimao period, c . 2000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Rawson · 2026",
+        "title": "Excavations of the city of Shimao and its monuments",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A"
+      },
+      "young": 3950
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "shimao-18b74590",
+      "kind": "observation",
+      "note": "Eleven platforms of rammed loess were built out from a central core of natural rock.",
+      "old": -1,
+      "part": "Huangchengtai terraces",
+      "place": "Shimao",
+      "quote": "Eleven platforms of rammed loess were built outwards from a central core of natural rock, inevitably originally covered by a mound of loess.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Rawson · 2026",
+        "title": "Excavations of the city of Shimao and its monuments",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "shimao-2c640910",
+      "kind": "observation",
+      "note": "Jade blades in weapon or sceptre forms were set into the walls.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Shimao",
+      "quote": "Fine jades in weapon or sceptre forms, well known from other Neolithic sites, were unusually inserted into the walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Rawson · 2026",
+        "title": "Excavations of the city of Shimao and its monuments",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shimao-3ad8ebf4",
+      "kind": "observation",
+      "note": "Stone structures continue below the terraces, giving a total height of 80m above the valley.",
+      "old": -1,
+      "part": "Huangchengtai terraces",
+      "place": "Shimao",
+      "quote": "Below this series of terraces, stone structures have been traced down over further layers, giving a total height above the valley of 80m",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Rawson · 2026",
+        "title": "Excavations of the city of Shimao and its monuments",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone"
+      ],
+      "id": "shimao-61bf6587",
+      "kind": "observation",
+      "note": "The city walls are faced with neat stones on both sides and filled with rubble and loess.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Shimao",
+      "quote": "The walls are faced with neat stones on both sides, with rubble and loess at the centre.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Rawson · 2026",
+        "title": "Excavations of the city of Shimao and its monuments",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shimao-86114736",
+      "kind": "observation",
+      "note": "The stone-walled site covers roughly 4 km2, divided into outer and inner enclosures.",
+      "old": -1,
+      "part": "general",
+      "place": "Shimao",
+      "quote": "The stone-walled site encompasses roughly 4 km 2 and can be divided into outer and inner enclosures",
+      "source": {
+        "class": "curated",
+        "credit": "Chen Zehui, Jacob D. Gardner, Sun Zhouyong et al. · 2025",
+        "title": "Ancient DNA from Shimao city records kinship practices in Neolithic China",
+        "url": "https://doi.org/10.1038/s41586-025-09799-x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shimao-a0d45d3a",
+      "kind": "interpretation",
+      "note": "Rawson suggests heavy erosion of the loess landscape may have contributed to the decline of the region after 1800 BC.",
+      "old": -1,
+      "part": "abandonment",
+      "place": "Shimao",
+      "quote": "The heavy erosion that followed may have contributed to the decline of the region after 1800 BC and a dispersal of the population.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Rawson · 2026",
+        "title": "Excavations of the city of Shimao and its monuments",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "shimao-c325a056",
+      "kind": "observation",
+      "note": "The walls average 2.5 meters thick, with perimeters of about 4,200 and 5,700 meters, and have gates, turrets and watch towers.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Shimao",
+      "quote": "The walls were 2.5 meters thick on average, with perimeters of approximately 4,200 meters and 5,700 meters respectively, and feature gates, turrets and watch towers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Shimao",
+        "url": "https://en.wikipedia.org/wiki/Shimao"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shimao-d1098bf5",
+      "kind": "observation",
+      "note": "The two walls together run over 10km on bow-shaped lines, and about half of them survive.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Shimao",
+      "quote": "Laid out, on bow-shaped lines, they are together over 10km in length (of which about half of both walls survive).",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Rawson · 2026",
+        "title": "Excavations of the city of Shimao and its monuments",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "shimao-d6d35391",
+      "kind": "observation",
+      "note": "Six deposits of human skulls lie on the original ground under a foundation platform at the gate, most of them severely crushed; more than 80 skulls were found under the East Gate.",
+      "old": -1,
+      "part": "East Gate",
+      "place": "Shimao",
+      "quote": "Placed on the original ground, not in pits, under a foundation platform, most of the skulls were severely crushed.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Rawson · 2026",
+        "title": "Excavations of the city of Shimao and its monuments",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "ceramic"
+      ],
+      "id": "shimao-dffa5542",
+      "kind": "observation",
+      "note": "The top step held rammed-earth buildings with wooden pillars and roof tiles, and a large water reservoir.",
+      "old": -1,
+      "part": "Huangchengtai terraces",
+      "place": "Shimao",
+      "quote": "were extensive palaces built of rammed earth, with wooden pillars and roofing tiles, a gigantic water reservoir, and domestic remains related to daily life",
+      "source": {
+        "class": "independent",
+        "credit": "Owen Jarus · 2018",
+        "title": "Massive Pyramid, Lost City and Ancient Human Sacrifices Unearthed in China",
+        "url": "https://www.livescience.com/63406-massive-shimao-pyramid-unearthed-china.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "shimao-e8a435ac",
+      "kind": "observation",
+      "note": "At the East Gate two large rammed-loess towers with thick stone facings face each other across a narrow passage.",
+      "old": -1,
+      "part": "East Gate",
+      "place": "Shimao",
+      "quote": "Substantial remains of two large towers of rammed loess, with thick stone facings, stand opposite each other, creating a narrow passageway.",
+      "source": {
+        "class": "curated",
+        "credit": "Jessica Rawson · 2026",
+        "title": "Excavations of the city of Shimao and its monuments",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/excavations-of-the-city-of-shimao-and-its-monuments/AD1050E0DB5579F9DE2835ED5489752A"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Bilaterian",
+      "credit": "Bilaterian · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Shimao · Animal face at the Shimao Neolithic Site in Shaanxi, China",
+      "license": "CC BY-SA 4.0",
+      "place": "Shimao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Animal_face_at_the_Shimao_Neolithic_Site_in_Shaanxi%2C_China.jpg/500px-Animal_face_at_the_Shimao_Neolithic_Site_in_Shaanxi%2C_China.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Animal_face_at_the_Shimao_Neolithic_Site_in_Shaanxi,_China.jpg"
+    },
+    {
+      "author": "Siyuwj Drawings: पाटलिपुत्र",
+      "credit": "Siyuwj Drawings: पाटलिपुत्र · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Shimao · Bronze ornamental wheel bracelets (Karasuk, Shimao, Taosi). Reference: Rawson J. Shimao and Erlitou: new perspectives on the origins of the bronze industry in central China. Antiquity.…",
+      "license": "CC BY-SA 4.0",
+      "place": "Shimao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Bronze_ornamental_wheel_bracelets_%28Karasuk%2C_Shimao%2C_Taosi%29.jpg/500px-Bronze_ornamental_wheel_bracelets_%28Karasuk%2C_Shimao%2C_Taosi%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bronze_ornamental_wheel_bracelets_(Karasuk,_Shimao,_Taosi).jpg"
+    },
+    {
+      "author": "Bilaterian",
+      "credit": "Bilaterian · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Shimao · Figure at the Shimao Neolithic Site in Shaanxi, China. Possible origin of the Taotie design. \"Some hypothesize that it reflects masks used in rituals, others that it carries over the face-like…",
+      "license": "CC BY-SA 4.0",
+      "place": "Shimao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Figure_at_the_Shimao_Neolithic_Site_in_Shaanxi%2C_China.jpg/500px-Figure_at_the_Shimao_Neolithic_Site_in_Shaanxi%2C_China.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Figure_at_the_Shimao_Neolithic_Site_in_Shaanxi,_China.jpg"
+    },
+    {
+      "author": "Siyuwj",
+      "credit": "Siyuwj · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Shimao · Shimao Yazhang 石茆出土牙璋",
+      "license": "CC BY-SA 4.0",
+      "place": "Shimao",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Shimao_Yazhang_%E7%9F%B3%E8%8C%86%E5%87%BA%E5%9C%9F%E7%89%99%E7%92%8B.jpg/500px-Shimao_Yazhang_%E7%9F%B3%E8%8C%86%E5%87%BA%E5%9C%9F%E7%89%99%E7%92%8B.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Shimao_Yazhang_%E7%9F%B3%E8%8C%86%E5%87%BA%E5%9C%9F%E7%89%99%E7%92%8B.jpg"
+    }
+  ],
+  "site": "Shimao"
+}

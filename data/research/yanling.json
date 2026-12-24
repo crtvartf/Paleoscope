@@ -1,0 +1,321 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yanling-06c7f5c7",
+      "kind": "observation",
+      "note": "The east gate has triple gate-tower bases 112.4 m long overall; the surviving southern rammed-earth platform is 46.7 m long and about 2 m high.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Emperor Cheng mound",
+      "quote": "The southern rammed earth platform base remnant is 46.7 meters long, about 8 meters wide, and about 2 meters high",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Yanling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Yanling%20Mausoleum/926174"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "yanling-1e3b2c15",
+      "kind": "observation",
+      "note": "Survey found 14 building sites and collected 10 cloud-pattern and 36 inscribed eave tiles, hollow bricks, drainage pipes and a clay seal.",
+      "old": -1,
+      "part": "finds",
+      "place": "Yanling",
+      "quote": "Among them were 10 cloud-pattern eaves tiles, 36 inscribed eaves tiles, 7 cylindrical tiles, 3 flat tiles, 1 piece of seal clay",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Yanling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Yanling%20Mausoleum/926174"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yanling-20e3d71e",
+      "kind": "observation",
+      "note": "The inner enclosure around the main mound measures 517.7 by 403.5 m with rammed-earth walls 3.2 to 5.3 m thick and a gate in the middle of each side.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Emperor Cheng mound",
+      "quote": "Rammmed earth walls surround the burial mound, measuring 517.7 meters north-south, 403.5 meters east-west, with wall thicknesses of about 3.2 to 5.3 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Yanling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Yanling%20Mausoleum/926174"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "yanling-394568e5",
+      "kind": "interpretation",
+      "note": "A popular account holds that the two large mounds 500 m northeast of the main mound, the northern one long called Consort Ban's tomb, belong to King Huiwen of Qin and his consort, not to Emperor Cheng's consorts.",
+      "old": -1,
+      "part": "identification",
+      "place": "Consort Ban mound",
+      "quote": "延陵东北部500米处，有一南一北两座高大的封土，一直被认为是汉成帝的后妃陵，北边那座还被当做班婕妤的墓。然而，考古勘探和文献研究表明，它们并不是刘骜的后妃墓",
+      "source": {
+        "class": "independent",
+        "credit": "Qinhan Xinsilu (Sohu) · 2018",
+        "title": "【汉成帝刘骜 延陵】一座一度被废止又没有后陵的帝陵",
+        "url": "https://www.sohu.com/a/276084446_99939235"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "yanling-6c99737b",
+      "kind": "observation",
+      "note": "A gently sloping apron 4.2 to 8.7 m wide runs around the foot of the main mound, which covers a shaft with four sloping ramps.",
+      "old": -1,
+      "part": "mound",
+      "place": "Emperor Cheng mound",
+      "quote": "A relatively gentle platform extends outward around the base of the mound, about 4.2 to 8.7 meters wide.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Yanling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Yanling%20Mausoleum/926174"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "yanling-78037531",
+      "kind": "observation",
+      "note": "The second mound is about 87 m a side at the base and about 21.5 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Empress Xu mound",
+      "quote": "The sides at the base are approximately 87 meters long, while the sides at the top range from 23 to 25 meters. The remaining height is about 21.5 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Yanling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Yanling%20Mausoleum/926174"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yanling-8734bf38",
+      "kind": "observation",
+      "note": "The east wall of the outer enclosure cuts the west wall of the Yanjiagou Qin cemetery, and the south wall of the inner enclosure is built over the ramp of a large late Warring States Qin tomb, M267.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Yanling",
+      "quote": "汉成帝延陵帝陵陵园的南园墙西段及南门阙西阙台则直接夯筑建造在大型战国晚期秦墓M267的墓道之上",
+      "source": {
+        "class": "curated",
+        "credit": "Jiao Nanfeng · 2020 (via Institute of Archaeology CASS, kaogu.cn)",
+        "title": "焦南峰：汉成帝延陵名位补证",
+        "url": "https://www.sohu.com/a/383068085_199807"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "yanling-8ff59f05",
+      "kind": "observation",
+      "note": "A 1980s survey by Liu Qingzhu and Li Yufang measured the main mound at 173 m a side at the base, 51 m at the top and 31 m high, with a pit 3 m deep collapsed into the centre of the top.",
+      "old": -1,
+      "part": "mound",
+      "place": "Emperor Cheng mound",
+      "quote": "陵墓封土底部和顶部平面均为方形，底部边长173米，顶部边长51米，封土高31米。陵顶中央塌陷一坑，深3米",
+      "source": {
+        "class": "curated",
+        "credit": "Jiao Nanfeng · 2020 (via Institute of Archaeology CASS, kaogu.cn)",
+        "title": "焦南峰：汉成帝延陵名位补证",
+        "url": "https://www.sohu.com/a/383068085_199807"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yanling-a887368d",
+      "kind": "observation",
+      "note": "The outer enclosure is an irregular rectangle with main sides of 1,820 m (north and south), 1,534 m (west) and 1,531 m (east), five gates and two encircling moats.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Yanling",
+      "quote": "The main side lengths are 1820 meters for the north wall, 1534 meters for the west wall, 1820 meters for the south wall, and 1531 meters for the east wall.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Yanling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Yanling%20Mausoleum/926174"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yanling-b46e7715",
+      "kind": "observation",
+      "note": "Three outer pits inside the inner enclosure, 17.4 to 37.5 m long and 4.4 to 9.2 m deep, hold burnt red earth and charcoal; 17 more pits lie around the inner enclosure walls.",
+      "old": -1,
+      "part": "pits",
+      "place": "Emperor Cheng mound",
+      "quote": "Evidence of burnt red earth and charcoal was found inside the pits, and the pit floors typically bear traces of white ash or lacquer residue.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Yanling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Yanling%20Mausoleum/926174"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yanling-d8a5fb23",
+      "kind": "phase",
+      "note": "Work on the tomb began in spring 31 BC, when the Yanling pavilion district of Weicheng was set aside for it.",
+      "old": 2031,
+      "part": "dating",
+      "place": "Yanling",
+      "quote": "《汉书·成帝纪》载：建始二年（公元前31年）春，“以渭城延陵亭部为初陵”。",
+      "source": {
+        "class": "curated",
+        "credit": "Jiao Nanfeng · 2020 (via Institute of Archaeology CASS, kaogu.cn)",
+        "title": "焦南峰：汉成帝延陵名位补证",
+        "url": "https://www.sohu.com/a/383068085_199807"
+      },
+      "young": 2031
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "yanling-e7155586",
+      "kind": "observation",
+      "note": "Another published measurement gives the main mound a height of 25.7 m and base sides of 160 to 170 m, with two collapse grooves on its south and west faces.",
+      "old": -1,
+      "part": "mound",
+      "place": "Emperor Cheng mound",
+      "quote": "除南面、西面有两道塌陷凹痕以外，其余部分都保存较好。封土高25.7米",
+      "source": {
+        "class": "independent",
+        "credit": "Qinhan Xinsilu (Sohu) · 2018",
+        "title": "【汉成帝刘骜 延陵】一座一度被废止又没有后陵的帝陵",
+        "url": "https://www.sohu.com/a/276084446_99939235"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "yanling-fda00e9b",
+      "kind": "observation",
+      "note": "The main mound is a truncated pyramid with base sides of 156 to 159 m, top sides of 52 to 54 m and a height of 26 to 27 m; a collapse hollow lies just south of the centre of its top.",
+      "old": -1,
+      "part": "mound",
+      "place": "Emperor Cheng mound",
+      "quote": "The base sides measure 156 to 159 meters, the top sides measure 52 to 54 meters, and the height is 26 to 27 meters.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Yanling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Yanling%20Mausoleum/926174"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "steppyr",
+        "tumulus"
+      ],
+      "id": "yanling-ff1cdf89",
+      "kind": "observation",
+      "note": "The second mound, in its own walled enclosure to the west, is a truncated pyramid about 87 m a side at the base, 23 to 25 m at the top and 21.5 m high, stepped in to a terrace 2 to 3 m wide about 2.5 m below the top on the east, south and west sides.",
+      "old": -1,
+      "part": "mound",
+      "place": "Empress Xu mound",
+      "quote": "On the eastern, southern, and western sides of the mound, a terrace was formed by stepping the structure inward about 2.5 meters below the top.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Yanling Mausoleum",
+        "url": "https://baike.baidu.com/en/item/Yanling%20Mausoleum/926174"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Legolas1024",
+      "credit": "Legolas1024 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yanling · 飛機俯拍漢孝成皇帝延陵，陵在渭河北·咸陽。圖中，上為東南，下為西北。",
+      "license": "CC BY-SA 4.0",
+      "place": "Yanling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/%E6%BC%A2%E5%AD%9D%E6%88%90%E7%9A%87%E5%B8%9D%E9%99%B5%C2%B7%E5%BB%B6%E9%99%B5%C2%B7%E5%92%B8%E9%99%BD%C2%B7%EF%BC%88%E4%BF%AF%EF%BC%89.jpg/500px-%E6%BC%A2%E5%AD%9D%E6%88%90%E7%9A%87%E5%B8%9D%E9%99%B5%C2%B7%E5%BB%B6%E9%99%B5%C2%B7%E5%92%B8%E9%99%BD%C2%B7%EF%BC%88%E4%BF%AF%EF%BC%89.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%BC%A2%E5%AD%9D%E6%88%90%E7%9A%87%E5%B8%9D%E9%99%B5%C2%B7%E5%BB%B6%E9%99%B5%C2%B7%E5%92%B8%E9%99%BD%C2%B7%EF%BC%88%E4%BF%AF%EF%BC%89.jpg"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Yanling · Yanling - Grab des Kaisers",
+      "license": "CC0",
+      "place": "Yanling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Yanling_1.jpg/500px-Yanling_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yanling_1.jpg"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Yanling · Yanling - Grab der Kaiserin",
+      "license": "CC0",
+      "place": "Yanling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Yanling_2.jpg/500px-Yanling_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yanling_2.jpg"
+    },
+    {
+      "author": "申威隆",
+      "credit": "申威隆 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Yanling · 此照片拍摄于2012年冬天，图中形似金字塔的建筑，位于陕西省咸阳市北的五陵塬，是西汉成帝刘骜的陵墓",
+      "license": "CC BY-SA 3.0",
+      "place": "Yanling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/%E4%BA%94%E9%99%B5%E7%91%9E%E9%9B%AA.jpg/500px-%E4%BA%94%E9%99%B5%E7%91%9E%E9%9B%AA.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E4%BA%94%E9%99%B5%E7%91%9E%E9%9B%AA.jpg"
+    }
+  ],
+  "site": "Yanling"
+}

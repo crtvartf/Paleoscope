@@ -1,0 +1,307 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "poverty-point-00be1fd3",
+      "kind": "interpretation",
+      "note": "The Park Service puts the earthworks at five million hours of labor.",
+      "old": -1,
+      "part": "construction effort",
+      "place": "Poverty Point",
+      "quote": "It was - and is - also an engineering marvel, the product of five million hours of labor.",
+      "source": {
+        "class": "curated",
+        "credit": "U.S. National Park Service",
+        "title": "Poverty Point National Monument",
+        "url": "https://www.nps.gov/popo/index.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "poverty-point-0f33590d",
+      "kind": "observation",
+      "note": "The earthworks include six concentric C-shaped ridges and several mounds inside and outside them.",
+      "old": -1,
+      "part": "layout",
+      "place": "Poverty Point",
+      "quote": "The earthworks include six concentric, C-shaped ridges that extend to the edge of the Macon Ridge and several mounds outside and inside of the earthen ridges.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "poverty-point-27ff9653",
+      "kind": "interpretation",
+      "note": "Haag read the aisles between ridge sectors as aligned to the solstices.",
+      "old": -1,
+      "part": "alignment",
+      "place": "Poverty Point",
+      "quote": "Archaeologist William Haag, who excavated at the site in the 1970s, interpreted the aisles that divide the ridge sectors as having astronomical significance aligned to the solstices.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "poverty-point-479b9e30",
+      "kind": "phase",
+      "note": "The vegetation under Mound A was burned between 1450 and 1250 BCE, by radiocarbon.",
+      "old": 3450,
+      "part": "burnt layer",
+      "place": "Poverty Point",
+      "quote": "According to radiocarbon analysis, this burning occurred between 1450 and 1250 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": 3250
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "poverty-point-56333a60",
+      "kind": "observation",
+      "note": "Mound B is roughly conical, about 6.5 m high with a 55 m basal diameter.",
+      "old": -1,
+      "part": "Mound B",
+      "place": "Poverty Point",
+      "quote": "The mound is roughly conical in form and is approximately 21 ft (6.5 m) in height with a 180 ft (55 m) basal diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "poverty-point-58b53b2d",
+      "kind": "observation",
+      "note": "Most artifacts are small baked shapes made of loess.",
+      "old": -1,
+      "part": "finds",
+      "place": "Poverty Point",
+      "quote": "The vast majority of artifacts recovered at Poverty Point are small, baked shapes made of loess, found in a wide variety of forms",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "poverty-point-6efc8aac",
+      "kind": "observation",
+      "note": "Mound A holds about 238,000 cubic meters of fill.",
+      "old": -1,
+      "part": "Mound A",
+      "place": "Poverty Point",
+      "quote": "In total volume, Mound A is made up of approximately 8,400,000 cubic feet  (238,000 cubic meters) of fill",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "poverty-point-7a630547",
+      "kind": "interpretation",
+      "note": "Ortmann and Kidder argue from the unweathered fill that Mound A went up in under 90 days, perhaps 30.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Poverty Point",
+      "quote": "offers compelling evidence that one of the massive earthen mounds at Poverty Point was constructed in less than 90 days, and perhaps as quickly as 30 days",
+      "source": {
+        "class": "curated",
+        "credit": "Everding · Washington University in St. Louis · 2013",
+        "title": "Archaic Native Americans built massive Louisiana mound in less than 90 days, research confirms",
+        "url": "https://source.washu.edu/2013/01/archaic-native-americans-built-massive-louisiana-mound-in-less-than-90-days-research-confirms/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "poverty-point-80e75ce7",
+      "kind": "observation",
+      "note": "The ground under Mound A was cleared by burning and quickly covered with fine silt before the heavier fill was dumped in piles.",
+      "old": -1,
+      "part": "burnt layer",
+      "place": "Poverty Point",
+      "quote": "Tests confirm that the site was first cleared for construction by burning and quickly covered with a layer of fine silt soil.",
+      "source": {
+        "class": "curated",
+        "credit": "Everding · Washington University in St. Louis · 2013",
+        "title": "Archaic Native Americans built massive Louisiana mound in less than 90 days, research confirms",
+        "url": "https://source.washu.edu/2013/01/archaic-native-americans-built-massive-louisiana-mound-in-less-than-90-days-research-confirms/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "poverty-point-be6e4a2b",
+      "kind": "phase",
+      "note": "Radiocarbon dates place most of the ridges between 1600 and 1300 BCE.",
+      "old": 3600,
+      "part": "construction sequence and reuse",
+      "place": "Poverty Point",
+      "quote": "Radiocarbon dates suggest that most of the ridges were constructed between 1600 and 1300 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": 3300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "poverty-point-cecca990",
+      "kind": "observation",
+      "note": "The outer ridge is about 1.2 km across and the innermost about 0.6 km.",
+      "old": -1,
+      "part": "ridges",
+      "place": "Poverty Point",
+      "quote": "The approximate diameter of the outside ridge is three-quarters of a mile (1.2 km), while the innermost ridge's diameter is about three-eighths of a mile (0.6 km).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "poverty-point-ef8cad10",
+      "kind": "observation",
+      "note": "Geophysical survey found complex circular magnetic features 25 to 63 m across in the southern half of the plaza.",
+      "old": -1,
+      "part": "plaza",
+      "place": "Poverty Point",
+      "quote": "Later geophysical survey identified several complex circular magnetic features, ranging from about 82 ft (25 m) to 206 ft (63 m) in diameter, in the southern half of the plaza.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "poverty-point-f4d76dfc",
+      "kind": "interpretation",
+      "note": "Purrington holds the ridges were aligned geometrically, not astronomically.",
+      "old": -1,
+      "part": "alignment",
+      "place": "Poverty Point",
+      "quote": "Astronomer Robert Purrington believes the ridges at Poverty Point were geometrically, rather than astronomically, aligned.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "poverty-point-fad311da",
+      "kind": "observation",
+      "note": "Mound A is 22 m tall at its highest point and about 215 x 200 m at its base.",
+      "old": -1,
+      "part": "Mound A",
+      "place": "Poverty Point",
+      "quote": "The largest of these, Mound A, is 72 ft (22 m) tall at its highest point and about 705 x 660 ft (215 x 200 m) at its base.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Poverty Point",
+        "url": "https://en.wikipedia.org/wiki/Poverty_Point"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Bart Everson",
+      "credit": "Bart Everson · CC BY 2.0",
+      "kind": "Images",
+      "label": "Poverty Point · \"Poverty Point\" archaeological site, Louisiana. \"Bird Mound\".",
+      "license": "CC BY 2.0",
+      "place": "Poverty Point",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Bird_Mound_at_Poverty_Point.jpg/500px-Bird_Mound_at_Poverty_Point.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bird_Mound_at_Poverty_Point.jpg"
+    },
+    {
+      "author": "Billy Hathorn",
+      "credit": "Billy Hathorn · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Poverty Point · I took photo of circular structures with Canon camera at Poverty Point, LA.",
+      "license": "CC BY-SA 3.0",
+      "place": "Poverty Point",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Circular_structures_at_Poverty_Point_IMG_7433.JPG/500px-Circular_structures_at_Poverty_Point_IMG_7433.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Circular_structures_at_Poverty_Point_IMG_7433.JPG"
+    },
+    {
+      "author": "Jonathunder",
+      "credit": "Jonathunder · Public domain",
+      "kind": "Images",
+      "label": "Poverty Point · Plaque declaring \"this property has been placed on the National Register of Historic Places by the United States Department of the Interior\"",
+      "license": "Public domain",
+      "place": "Poverty Point",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/HistoricPlacesNationalRegisterPlaque.JPG/500px-HistoricPlacesNationalRegisterPlaque.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:HistoricPlacesNationalRegisterPlaque.JPG"
+    },
+    {
+      "author": "Billy Hathorn",
+      "credit": "Billy Hathorn · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Poverty Point · I took photo of Mound B at Poverty Point with Canon camera.",
+      "license": "CC BY-SA 3.0",
+      "place": "Poverty Point",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Mound_B_at_Poverty_Point_IMG_7424.JPG/500px-Mound_B_at_Poverty_Point_IMG_7424.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Mound_B_at_Poverty_Point_IMG_7424.JPG"
+    }
+  ],
+  "site": "Poverty Point"
+}

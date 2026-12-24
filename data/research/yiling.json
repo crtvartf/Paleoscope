@@ -1,0 +1,311 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yiling-09aa2af1",
+      "kind": "interpretation",
+      "note": "Empress Fu was ordered to guard her husband's tomb and killed herself the same day; the texts do not say where she was buried, so the northeastern mound is hers only by position.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Empress Fu mound",
+      "quote": "he had her demoted to commoner status and ordered her to guard her husband's tomb—even though she was not personally involved in any of the political intrigues. She committed suicide that day.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Empress Fu (Ai)",
+        "url": "https://en.wikipedia.org/wiki/Empress_Fu_(Ai)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yiling-155d2e99",
+      "kind": "observation",
+      "note": "Apart from Yangling, no Western Han imperial tomb has been excavated.",
+      "old": -1,
+      "part": "general",
+      "place": "Yiling",
+      "quote": "With the exception of the Yangling tomb, none of the tombs have been archaeologically excavated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Han dynasty imperial tombs",
+        "url": "https://en.wikipedia.org/wiki/Western_Han_dynasty_imperial_tombs"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "yiling-17a297fb",
+      "kind": "observation",
+      "note": "The Western Han imperial mounds are square or rectangular truncated pyramids of packed earth with a flat top.",
+      "old": -1,
+      "part": "mound",
+      "place": "Yiling",
+      "quote": "The emperor's burial chamber is covered with a large square or rectangular truncated packed earth pyramid with a flat plateau as the top surface.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Han dynasty imperial tombs",
+        "url": "https://en.wikipedia.org/wiki/Western_Han_dynasty_imperial_tombs"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yiling-1a592f8b",
+      "kind": "observation",
+      "note": "An outer enclosure 1,864 by 1,538 m has gate-tower sites on its west and north sides; the east and south walls are destroyed in their middle sections.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Yiling",
+      "quote": "义陵陵园东西长1864米,南北宽1538米,其西、北两侧有门阙遗址，东、南墙中部因遭破坏，情况不明。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "yiling-44ad9707",
+      "kind": "observation",
+      "note": "Another count gives 15 surviving satellite tombs: 3 east, 5 south and 4 west of the main mound, plus 3 more.",
+      "old": -1,
+      "part": "satellite tombs",
+      "place": "Yiling",
+      "quote": "There are 15 extant satellite tombs, with 3 located east of the Yi Mausoleum, 5 south, and 4 west.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Imperial Mausoleums of the Western Han Dynasty",
+        "url": "https://baike.baidu.com/en/item/Imperial%20Mausoleums%20of%20the%20Western%20Han%20Dynasty/884654"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yiling-725c5beb",
+      "kind": "observation",
+      "note": "Seventeen long pits with sloping ramps lie between the outer and inner enclosures, 7 to 17 m long, 3 to 5 m wide and about 8 to 9 m deep, holding lacquer and plank ash.",
+      "old": -1,
+      "part": "pits",
+      "place": "Yiling",
+      "quote": "17座外藏坑均在义陵陵园与帝陵陵园之间，为长条形竖穴坑道，带有斜坡道，坑长7～17米，宽3～5米，深约8～9米，坑内有包含物有漆皮及板灰等。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yiling-74635c34",
+      "kind": "observation",
+      "note": "Five building sites lie north of the main enclosure; the largest, 330 by 160 m, has rammed earth and tile heaps.",
+      "old": -1,
+      "part": "buildings",
+      "place": "Yiling",
+      "quote": "义陵陵园内的5处建筑遗址均分布于汉哀帝陵园以北,其中位于帝陵陵园北墙外西侧的1号遗址面积最大，南北长330米,东西宽160米，遗址内发现有夯土及瓦片堆积等。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yiling-917df77e",
+      "kind": "interpretation",
+      "note": "The English Wikipedia overview says the mounds are identified mainly from the steles in front of them.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Yiling",
+      "quote": "The identification of the burial mounds is mainly based on texts from the stele erected in front of each grave.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Han dynasty imperial tombs",
+        "url": "https://en.wikipedia.org/wiki/Western_Han_dynasty_imperial_tombs"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yiling-ab0d93f5",
+      "kind": "observation",
+      "note": "The main mound stands in a square enclosure 418 m a side with 3.5 m walls and a gate tower site in the middle of each wall.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Emperor Ai mound",
+      "quote": "汉哀帝陵园呈正方形，边长418米，四墙中部均有门阙遗址。墙宽为3.5米。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "yiling-ad7b7b23",
+      "kind": "observation",
+      "note": "Chinese Wikipedia gives a square enclosure 420 m a side and a truncated mound 175 m at the base, 55 m at the top and 30 m high, with a second mound 620 m northeast and 15 satellite tombs nearby.",
+      "old": -1,
+      "part": "mound",
+      "place": "Yiling",
+      "quote": "陵园平面方形，边长420米。墓为覆斗形，底边长175米，顶部边长55米，高30米。其东北620米为傅皇后陵。附近有董贤等15座陪葬墓。",
+      "source": {
+        "class": "curated",
+        "credit": "中文维基百科 contributors",
+        "title": "漢義陵",
+        "url": "https://zh.wikipedia.org/wiki/%E6%BC%A2%E7%BE%A9%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "yiling-d020d936",
+      "kind": "observation",
+      "note": "Of 77 small graves inside the outer enclosure, only 5 are judged Han by their form; the rest are Warring States Qin graves.",
+      "old": -1,
+      "part": "earlier graves",
+      "place": "Yiling",
+      "quote": "义陵陵园内還发现有77座小型墓葬，根据其形制判断，除5座为汉墓外，其余皆为战国秦墓。",
+      "source": {
+        "class": "curated",
+        "credit": "Shaanxi Provincial Local Chronicles Office (from Shaanxi Academy of Archaeology Han mausoleum team) · 2010",
+        "title": "陕西西汉帝陵考古调查及发掘",
+        "url": "https://dfz.shaanxi.gov.cn/zslm/sxsq/msgj/201004/t20100412_2620332.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "yiling-d26c5a4b",
+      "kind": "observation",
+      "note": "Outside the enclosure 16 satellite tombs are known, 12 with mounds that are truncated, round or irregular, all with a single ramp.",
+      "old": -1,
+      "part": "satellite tombs",
+      "place": "Yiling",
+      "quote": "陵园外陪葬墓分布在义陵陵园外东侧、南侧，确定的陪葬墓共16座，12座保存有封土，封土形状有覆斗状、圆丘状和不规则状三种，墓葬形制均为“甲”字形竖穴土圹墓。",
+      "source": {
+        "class": "independent",
+        "credit": "The Paper (澎湃新闻), Sichuan University Han-Tang workshop summary · 2021",
+        "title": "研习会︱汉唐陵墓有哪些考古新发现？",
+        "url": "https://m.thepaper.cn/newsDetail_forward_12218104"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yiling-d7b75bd0",
+      "kind": "phase",
+      "note": "Work on Yiling began in 5 BC.",
+      "old": 2005,
+      "part": "construction sequence and reuse",
+      "place": "Emperor Ai mound",
+      "quote": "In the 2nd year of the Jianping era of Emperor Ai of Han (5 BCE), construction of the Yi Mausoleum began.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Imperial Mausoleums of the Western Han Dynasty",
+        "url": "https://baike.baidu.com/en/item/Imperial%20Mausoleums%20of%20the%20Western%20Han%20Dynasty/884654"
+      },
+      "young": 2005
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yiling-f3ee2b68",
+      "kind": "phase",
+      "note": "Emperor Ai was buried at Yiling on 27 November 1 BC.",
+      "old": 2001,
+      "part": "construction sequence and reuse",
+      "place": "Emperor Ai mound",
+      "quote": "On the 12th day of the 10th month of the same year (November 27, 1 BCE), he was buried in the Yiling Mausoleum.",
+      "source": {
+        "class": "independent",
+        "credit": "Baidu Baike contributors",
+        "title": "Liu Xin (the thirteenth emperor of the Western Han Dynasty)",
+        "url": "https://baike.baidu.com/en/item/Liu%20Xin/13297"
+      },
+      "young": 2001
+    }
+  ],
+  "images": [
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Yiling · Yiling - Tomb of the Emperor",
+      "license": "CC0",
+      "place": "Yiling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Yiling_1.jpg/500px-Yiling_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yiling_1.jpg"
+    },
+    {
+      "author": "申威隆",
+      "credit": "申威隆 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Yiling · Han Yiling, tomb of the emperor Ai Di (哀帝). Located in Weicheng district, Xianyang, Shaanxi province, China",
+      "license": "CC BY-SA 3.0",
+      "place": "Yiling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/%E6%B1%89%E5%93%80%E5%B8%9D%E5%88%98%E6%AC%A3%E4%B9%89%E9%99%B5.png/500px-%E6%B1%89%E5%93%80%E5%B8%9D%E5%88%98%E6%AC%A3%E4%B9%89%E9%99%B5.png",
+      "url": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E5%93%80%E5%B8%9D%E5%88%98%E6%AC%A3%E4%B9%89%E9%99%B5.png"
+    },
+    {
+      "author": "Brücke-Osteuropa",
+      "credit": "Brücke-Osteuropa · CC0",
+      "kind": "Images",
+      "label": "Yiling · Yiling - Grab der Kaiserin",
+      "license": "CC0",
+      "place": "Yiling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Yiling_2.jpg/500px-Yiling_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yiling_2.jpg"
+    },
+    {
+      "author": "申威隆",
+      "credit": "申威隆 · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Yiling · 位于汉哀帝义陵东侧",
+      "license": "CC BY-SA 3.0",
+      "place": "Yiling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/%E5%82%85%E7%9A%87%E5%90%8E%E5%A2%93.png/500px-%E5%82%85%E7%9A%87%E5%90%8E%E5%A2%93.png",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%82%85%E7%9A%87%E5%90%8E%E5%A2%93.png"
+    }
+  ],
+  "site": "Yiling"
+}

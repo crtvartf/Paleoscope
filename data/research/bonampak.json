@@ -1,0 +1,319 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bonampak-0b8f33df",
+      "kind": "observation",
+      "note": "Structure 1 measures 16 meters long, four meters deep and seven meters tall and stands on a T-shaped platform.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "Structure 1 at Bonampak, built at the end of the eighth century A.D. measures 16 meters long, four meters deep, and seven meters tall, and is constructed atop a T-shaped platform.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bonampak - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bonampak"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "bonampak-1189330b",
+      "kind": "observation",
+      "note": "Some 281 human figures are painted in the three rooms, many with captions.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "In total, there are some 281 human figures represented within the three rooms, many with captions",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bonampak - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bonampak"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bonampak-26413f7c",
+      "kind": "interpretation",
+      "note": "Claudia Brittenham argues the three rooms tell largely independent stories rather than one linear narrative.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "The story in the Bonampak murals is not a simple linear narrative, starting in Room 1 and ending in Room 3. Instead, the three rooms are fairly independent, each telling a self-contained story",
+      "source": {
+        "class": "independent",
+        "credit": "Claudia Brittenham · Mexicolore",
+        "title": "The Bonampak Murals",
+        "url": "https://www.mexicolore.co.uk/maya/home/the-bonampak-murals"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bonampak-27e13b7b",
+      "kind": "observation",
+      "note": "Each doorway is only about 1.75 meters high and about 3 feet wide.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "It is worth noting that the height of each doorway is only roughly 5’ 7” (1.75 meters), and around 3 feet wide.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bonampak - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bonampak"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "bonampak-49a2c6ca",
+      "kind": "interpretation",
+      "note": "Wikipedia reports general agreement that the murals read in order from Room 1 to Room 3.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "Although there has been some disagreement as to the temporal sequence of events, it is generally agreed that the narrative should be viewed in chronological order, beginning in Room 1",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bonampak - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bonampak"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "bonampak-4c16ecff",
+      "kind": "phase",
+      "note": "Lintel 1 records a capture on 12 January AD 787 (9.17.16.3.12).",
+      "old": 1213,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "Lintel 1 (Room 1) depicts Yajaw Chaan Muwan, ruler of Bonampak, capturing an enemy on January 12, A.D. 787 (Longcount date: 9.17.16.3.12, 8 Eb 10 K’umk’u)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bonampak - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bonampak"
+      },
+      "young": 1213
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "bonampak-a527d206",
+      "kind": "observation",
+      "note": "The exterior carries stucco reliefs of seated figures and the taking of captives.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "The outside of the building is decorated with stucco reliefs showing seated rulers and the taking of captives",
+      "source": {
+        "class": "independent",
+        "credit": "Claudia Brittenham · Mexicolore",
+        "title": "The Bonampak Murals",
+        "url": "https://www.mexicolore.co.uk/maya/home/the-bonampak-murals"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "bonampak-b10d1925",
+      "kind": "phase",
+      "note": "A painted text in Room 1 records the dedication of the building in AD 792.",
+      "old": 1208,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "A text running between the two registers records the dedication of the building in AD 792.",
+      "source": {
+        "class": "independent",
+        "credit": "Claudia Brittenham · Mexicolore",
+        "title": "The Bonampak Murals",
+        "url": "https://www.mexicolore.co.uk/maya/home/the-bonampak-murals"
+      },
+      "young": 1208
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "bonampak-b88f98a9",
+      "kind": "observation",
+      "note": "Each doorway has a carved lintel showing a warrior subduing a captive.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "Finally, the doorway to each room features a carved lintel of a warrior subduing a captive.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bonampak - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bonampak"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "bonampak-c2ba9770",
+      "kind": "observation",
+      "note": "Stela 1 is about 20 feet (6.1 metres) tall, among the tallest Maya stelae.",
+      "old": -1,
+      "part": "Stela 1",
+      "place": "Bonampak",
+      "quote": "The entire Stela is one of the tallest of the Mayan period at 20 feet (6.1 metres).",
+      "source": {
+        "class": "curated",
+        "credit": "ICCROM Archives · 2023",
+        "title": "Mexico: Stela 1, Bonampak",
+        "url": "https://archives.iccrom.org/news/mexico-stela-1-bonampak"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "bonampak-c6b06eec",
+      "kind": "observation",
+      "note": "The exterior of Structure 1 was painted Maya blue, blue-green, red and yellow.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "The exterior of Structure 1, although poorly preserved, was once richly painted in bright hues of Maya blue, blue-green, red, and yellow.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bonampak - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bonampak"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "bonampak-cbb84c2a",
+      "kind": "observation",
+      "note": "The murals use over thirty distinct pigment combinations.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "Over thirty distinct pigment combinations grace the walls of Bonampak, more than in any other surviving Maya painting.",
+      "source": {
+        "class": "independent",
+        "credit": "Claudia Brittenham · Mexicolore",
+        "title": "The Bonampak Murals",
+        "url": "https://www.mexicolore.co.uk/maya/home/the-bonampak-murals"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "bonampak-cbffb519",
+      "kind": "observation",
+      "note": "A small tomb beneath Room 2 held the complete skeleton, minus cranium, of a man aged 35 to 42.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "During a radar survey of Structure 1 in 2010, archaeologists discovered a tomb beneath Room 2. It is small and relatively simple. It contained the body of one man between the ages of 35 and 42.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Bonampak - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bonampak"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "bonampak-ddff4222",
+      "kind": "observation",
+      "note": "Nearly every surface inside Structure 1 is painted, from the bench riser to the vault capstones.",
+      "old": -1,
+      "part": "Structure 1",
+      "place": "Bonampak",
+      "quote": "Nearly every available surface is painted, from the riser of the bench to the capstones of the roof vault",
+      "source": {
+        "class": "independent",
+        "credit": "Claudia Brittenham · Mexicolore",
+        "title": "The Bonampak Murals",
+        "url": "https://www.mexicolore.co.uk/maya/home/the-bonampak-murals"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Adrian Hernandez",
+      "credit": "Adrian Hernandez · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bonampak · Estela 1 de Bonampak representa Chan Muwan II",
+      "license": "CC BY-SA 4.0",
+      "place": "Bonampak",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Bonampak_Estela_1.jpg/500px-Bonampak_Estela_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bonampak_Estela_1.jpg"
+    },
+    {
+      "author": "Photo © 2004 Jacob Rus",
+      "credit": "Photo © 2004 Jacob Rus · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Bonampak · A picture of one of the paintings at Bonampak Photo © 2004 Jacob Rus",
+      "license": "CC BY-SA 2.0",
+      "place": "Bonampak",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Bonampak_painting.jpg/500px-Bonampak_painting.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bonampak_painting.jpg"
+    },
+    {
+      "author": "Jami Dwyer",
+      "credit": "Jami Dwyer · Public domain",
+      "kind": "Images",
+      "label": "Bonampak · Murals at Maya site of Bonampak",
+      "license": "Public domain",
+      "place": "Bonampak",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Bonampakmural3.jpg/500px-Bonampakmural3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bonampakmural3.jpg"
+    },
+    {
+      "author": "Dbannasch",
+      "credit": "Dbannasch · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Bonampak · This is a photo of a monument in Mexico, identified by ID",
+      "license": "CC BY-SA 4.0",
+      "place": "Bonampak",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Zona_arqueologica_Bonampak_01_ID_ZA30_DBannasch.jpg/500px-Zona_arqueologica_Bonampak_01_ID_ZA30_DBannasch.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Zona_arqueologica_Bonampak_01_ID_ZA30_DBannasch.jpg"
+    }
+  ],
+  "site": "Bonampak"
+}

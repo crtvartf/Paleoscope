@@ -1,0 +1,311 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "chogha-zanbil-12552e8f",
+      "kind": "observation",
+      "note": "Excavations revealed an ancient system for managing surface water at the site.",
+      "old": -1,
+      "part": "water management",
+      "place": "Chogha Zanbil",
+      "quote": "Archaeological studies have revealed an ancient system for managing surface water at this site which could be compatible and adaptable for further development of the current management system.",
+      "source": {
+        "class": "curated",
+        "credit": "Nakhaei Ashtari, Correia · 2020",
+        "title": "Water-risk management in Tchogha Zanbil World Heritage Site in Iran, with a focus on the ancient management system",
+        "url": "https://doi.org/10.5194/isprs-archives-xliv-m-1-2020-683-2020"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chogha-zanbil-2442c239",
+      "kind": "interpretation",
+      "note": "Wikipedia notes that some researchers instead place the end of occupation in the late 12th century BC.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Chogha Zanbil",
+      "quote": "The city is currently believed to have been destroyed by the Neo-Assyrian ruler Assurbanipal in about 645 BC, along with the Elamite capital of Susa, though some researchers place the end of occupation in the late 12th century BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chogha Zanbil",
+        "url": "https://en.wikipedia.org/wiki/Chogha_Zanbil"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chogha-zanbil-31dbbc1c",
+      "kind": "phase",
+      "note": "UNESCO dates the foundation to the reign of Untash-Napirisha, 1275-1240 BC.",
+      "old": 3275,
+      "part": "construction sequence and reuse",
+      "place": "Chogha Zanbil",
+      "quote": "Tchogha Zanbil (Dur-Untash, or City of Untash, in Elamite) was founded by the Elamite king Untash-Napirisha (1275-1240 BCE) as the religious centre of Elam.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Tchogha Zanbil",
+        "url": "https://whc.unesco.org/en/list/113/"
+      },
+      "young": 3240
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chogha-zanbil-32d1235c",
+      "kind": "observation",
+      "note": "The corners of the five-stage ziggurat point to the cardinal directions.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Chogha Zanbil",
+      "quote": "The five stage ziggurat stood at its center, with the corners oriented to the cardinal points.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chogha Zanbil",
+        "url": "https://en.wikipedia.org/wiki/Chogha_Zanbil"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "chogha-zanbil-33cdd893",
+      "kind": "observation",
+      "note": "Of five tombs, one held partially burned remains of five individuals and one an undisturbed adult female aged 40-60 with grave goods.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Chogha Zanbil",
+      "quote": "Tomb 1 was apparently never used, Tomb V was robbed out in antiquity, Tomb II contained partially burned remains of five individuals (cremated elsewhere), and Tomb IV, completely undisturbed, contained an adult female between 40–60 years old accompanied by grave goods.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chogha Zanbil",
+        "url": "https://en.wikipedia.org/wiki/Chogha_Zanbil"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chogha-zanbil-412a692b",
+      "kind": "phase",
+      "note": "UNESCO states the city was never completed and was destroyed about 640 BC.",
+      "old": 2640,
+      "part": "construction sequence and reuse",
+      "place": "Chogha Zanbil",
+      "quote": "it was never completed and only a few priests lived there until it was destroyed by the Assyrian king Ashurbanipal about 640 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Tchogha Zanbil",
+        "url": "https://whc.unesco.org/en/list/113/"
+      },
+      "young": 2640
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chogha-zanbil-5c92ebdb",
+      "kind": "observation",
+      "note": "The ziggurat now stands 24.75 m high, less than half its estimated original height.",
+      "old": -1,
+      "part": "present state",
+      "place": "Chogha Zanbil",
+      "quote": "Though the ziggurat now stands only 24.75 m high, less than half its estimated original height, its state of preservation is unsurpassed.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Tchogha Zanbil",
+        "url": "https://whc.unesco.org/en/list/113/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "chogha-zanbil-8664f74a",
+      "kind": "observation",
+      "note": "The ziggurat originally measured 105.2 m on each side and about 53 m high, in five levels.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Chogha Zanbil",
+      "quote": "The ziggurat originally measured 105.2 m on each side and about 53 m in height, in five levels, and was crowned with a temple.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Tchogha Zanbil",
+        "url": "https://whc.unesco.org/en/list/113/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "chogha-zanbil-8df937ed",
+      "kind": "observation",
+      "note": "Half-life-sized statues stood at the gates; one is of blue-glazed terracotta with an inscription.",
+      "old": -1,
+      "part": "finds",
+      "place": "Chogha Zanbil",
+      "quote": "At each gate there were half life sized statues, one, of blue-glazed terracotta with an inscription dedicated to the god Inshushinak.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chogha Zanbil",
+        "url": "https://en.wikipedia.org/wiki/Chogha_Zanbil"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chogha-zanbil-a84c1857",
+      "kind": "interpretation",
+      "note": "Akhlaghi Amiri and colleagues read the ziggurat as both a ceremonial centre and a rudimentary solar observatory.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Chogha Zanbil",
+      "quote": "Chogha Zanbil (circa 1250 BC) functioned as both a ceremonial center and a rudimentary solar observatory",
+      "source": {
+        "class": "curated",
+        "credit": "Akhlaghi Amiri, Nataj Majd, Janpourtaher et al. · 2025",
+        "title": "Architectural and astronomical heritage of Iran: a study of Chogha Zanbil and Radkan Tower",
+        "url": "https://doi.org/10.1007/s43995-025-00126-z"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chogha-zanbil-b89b6b1a",
+      "kind": "observation",
+      "note": "The vaults of five underground tombs are built of brick, lime mortar, plaster and bitumen.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Chogha Zanbil",
+      "quote": "this paper puts forward a structural analyse of the vaults of five Chogha Zanbil underground tombs, which were built inside the ground by brick, lime mortar, plaster and bitumen materials.",
+      "source": {
+        "class": "curated",
+        "credit": "Niroumand, Hosseini, Gültekin et al. · 2020",
+        "title": "Structural analysis of earth construction's vaults: Case of underground tombs of Chogha Zanbil",
+        "url": "https://doi.org/10.7764/rdlc.19.3.366-380"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layered"
+      ],
+      "id": "chogha-zanbil-c062711d",
+      "kind": "observation",
+      "note": "The ziggurat was built in two phases: first to the 2nd level with two temples, then up to the 5th level.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Chogha Zanbil",
+      "quote": "Excavation showed that the ziggurat was built in two phases, to the 2nd level first, with two temples, then subsequently to the 5th level.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Chogha Zanbil",
+        "url": "https://en.wikipedia.org/wiki/Chogha_Zanbil"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "chogha-zanbil-c789bbb4",
+      "kind": "observation",
+      "note": "Mud brick is the main material; the ziggurat has a facing of baked bricks, some with cuneiform names of deities in Elamite and Akkadian.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Chogha Zanbil",
+      "quote": "Mud brick was the basic material of the whole ensemble. The ziggurat was given a facing of baked bricks, a number of which have cuneiform characters giving the names of deities in the Elamite and Akkadian languages.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Tchogha Zanbil",
+        "url": "https://whc.unesco.org/en/list/113/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chogha-zanbil-ddf7a122",
+      "kind": "observation",
+      "note": "Three concentric walls enclose the complex; the outer wall is about 4 km around and encloses three large palaces.",
+      "old": -1,
+      "part": "layout",
+      "place": "Chogha Zanbil",
+      "quote": "The complex was protected by three concentric enclosure walls: an outer wall about 4 km in circumference enclosing a vast complex of residences and the royal quarter, where three monumental palaces have been unearthed",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Tchogha Zanbil",
+        "url": "https://whc.unesco.org/en/list/113/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Faqscl",
+      "credit": "Faqscl · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Chogha Zanbil · Bull with elamite inscription - Late 2nd millen BC - National museum of Iran - inventory number 3213 - From northeastern entrance of Dur-Untash ziggurat ( Chogha Zanbil), Khuzestan.",
+      "license": "CC BY-SA 4.0",
+      "place": "Chogha Zanbil",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Bull_with_elamite_inscription_-_Late_2nd_millen_BC_-_National_museum_of_Iran_-_inventory_number_3213.JPG/500px-Bull_with_elamite_inscription_-_Late_2nd_millen_BC_-_National_museum_of_Iran_-_inventory_number_3213.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Bull_with_elamite_inscription_-_Late_2nd_millen_BC_-_National_museum_of_Iran_-_inventory_number_3213.JPG"
+    },
+    {
+      "author": "Jona Lendering",
+      "credit": "Jona Lendering · CC0",
+      "kind": "Images",
+      "label": "Chogha Zanbil · Chogha Zanbil, Ziggurat (model)",
+      "license": "CC0",
+      "place": "Chogha Zanbil",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Chogha_Zanbil%2C_Ziggurat_%28model%29.jpg/500px-Chogha_Zanbil%2C_Ziggurat_%28model%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chogha_Zanbil,_Ziggurat_(model).jpg"
+    },
+    {
+      "author": "Mehdi Pedramkhoo",
+      "credit": "Mehdi Pedramkhoo · CC BY 4.0",
+      "kind": "Images",
+      "label": "Chogha Zanbil · Chogha Zanbil in 2022",
+      "license": "CC BY 4.0",
+      "place": "Chogha Zanbil",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Chogha_Zanbil2022-04-03_13.jpg/500px-Chogha_Zanbil2022-04-03_13.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chogha_Zanbil2022-04-03_13.jpg"
+    },
+    {
+      "author": "ninara",
+      "credit": "ninara · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Chogha Zanbil · Choqa Zanbil, Ziggurat, Dur Untash, 13th century BC",
+      "license": "CC BY-SA 2.0",
+      "place": "Chogha Zanbil",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Choqa_Zanbil_2.jpg/500px-Choqa_Zanbil_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Choqa_Zanbil_2.jpg"
+    }
+  ],
+  "site": "Chogha Zanbil"
+}

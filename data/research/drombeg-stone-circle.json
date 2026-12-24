@@ -1,0 +1,321 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "drombeg-stone-circle-01ea25dd",
+      "kind": "observation",
+      "note": "Five pits lay inside the circle beneath the floor.",
+      "old": -1,
+      "part": "interior",
+      "place": "Drombeg stone circle",
+      "quote": "Drombeg Stone Circle was excavated in 1957 where five pits were found within the circle, beneath the floor.",
+      "source": {
+        "class": "curated",
+        "credit": "Office of Public Works, Heritage Ireland",
+        "title": "Drombeg Stone Circle",
+        "url": "https://heritageireland.ie/unguided-sites/drombeg-stone-circle/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "drombeg-stone-circle-0fd38f99",
+      "kind": "observation",
+      "note": "Another account gives the recumbent as 2.1 m long, at the western edge of the 17-stone circle.",
+      "old": -1,
+      "part": "recumbent stone",
+      "place": "Drombeg stone circle",
+      "quote": "The site is classified as a “recumbent stone circle,” due to the one long (2.1 m or 6.9 ft) horizontal stone at the western edge of the 17-stone circle.",
+      "source": {
+        "class": "independent",
+        "credit": "Voices from the Dawn",
+        "title": "Drombeg Stone Circle",
+        "url": "https://voicesfromthedawn.com/drombeg/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "drombeg-stone-circle-31cabf65",
+      "kind": "observation",
+      "note": "A causeway runs from the huts to the fulacht fiadh, which has a hearth, a well and a water trough.",
+      "old": -1,
+      "part": "huts and fulacht fiadh",
+      "place": "Drombeg stone circle",
+      "quote": "A causeway leads from the huts to the fulacht fiadh, which has a hearth, well and a water trough.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Drombeg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Drombeg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "drombeg-stone-circle-4b7d3d0b",
+      "kind": "observation",
+      "note": "The circle is aligned north-east to south-west toward the setting sun at the solstices.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Drombeg stone circle",
+      "quote": "Drombeg has a north-east to south-west alignment, allowing for the setting sun marking the winter and summer solstices.",
+      "source": {
+        "class": "curated",
+        "credit": "Office of Public Works, Heritage Ireland",
+        "title": "Drombeg Stone Circle",
+        "url": "https://heritageireland.ie/unguided-sites/drombeg-stone-circle/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "drombeg-stone-circle-65fc173a",
+      "kind": "observation",
+      "note": "About 40 m west are two round stone-walled huts and a fulacht fiadh.",
+      "old": -1,
+      "part": "huts and fulacht fiadh",
+      "place": "Drombeg stone circle",
+      "quote": "Near the stone circle, approximately 40m to the west, are two round stone-walled prehistoric huts and a fulacht fiadh.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Drombeg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Drombeg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "drombeg-stone-circle-6ff19873",
+      "kind": "observation",
+      "note": "The last rays of the winter solstice sunset run from the portal to the centre of the recumbent and toward a hillside notch.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Drombeg stone circle",
+      "quote": "The last rays of the setting sun on the winter solstice align from the portal to the center of the recumbent and nearly fit into a conspicuous notch in a hillside a mile away.",
+      "source": {
+        "class": "independent",
+        "credit": "Voices from the Dawn",
+        "title": "Drombeg Stone Circle",
+        "url": "https://voicesfromthedawn.com/drombeg/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "drombeg-stone-circle-8abb7df7",
+      "kind": "observation",
+      "note": "The westernmost stone is a 1.9 m recumbent with two egg-shaped cup-marks, one ringed.",
+      "old": -1,
+      "part": "recumbent stone",
+      "place": "Drombeg stone circle",
+      "quote": "The most westerly stone (1.9m long) is the long recumbent and has two egg shaped cup-marks, one with a ring around it.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Drombeg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Drombeg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "drombeg-stone-circle-9c4ac518",
+      "kind": "phase",
+      "note": "The fulacht fiadh dates to AD 109-349 and its pit to AD 368-608.",
+      "old": 1891,
+      "part": "huts and fulacht fiadh",
+      "place": "Drombeg stone circle",
+      "quote": "Remnants from the fulacht fiadh date to 109 to 349 AD and a second radiocarbon analysis of the cooking pit dates to 368 to 608 AD.",
+      "source": {
+        "class": "curated",
+        "credit": "Office of Public Works, Heritage Ireland",
+        "title": "Drombeg Stone Circle",
+        "url": "https://heritageireland.ie/unguided-sites/drombeg-stone-circle/"
+      },
+      "young": 1392
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle"
+      ],
+      "id": "drombeg-stone-circle-a61f8ade",
+      "kind": "observation",
+      "note": "Two taller entrance stones stand opposite a recumbent axial stone.",
+      "old": -1,
+      "part": "layout",
+      "place": "Drombeg stone circle",
+      "quote": "As an axial or \"Cork–Kerry\" stone circle, it contains two taller entrance stones placed opposite a recumbent axial stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Drombeg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Drombeg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "ceramic"
+      ],
+      "id": "drombeg-stone-circle-c7a4b669",
+      "kind": "observation",
+      "note": "An inverted pot in the centre held the cremated remains of a young adolescent wrapped in thick cloth.",
+      "old": -1,
+      "part": "burial",
+      "place": "Drombeg stone circle",
+      "quote": "An inverted pot, found in the centre of the circle, contained the cremated remains of a young adolescent wrapped with thick cloth.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Drombeg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Drombeg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "circle",
+        "stonetype"
+      ],
+      "id": "drombeg-stone-circle-c8266109",
+      "kind": "observation",
+      "note": "The circle had seventeen closely spaced local sandstone stones, 13 survive, and it is 9.3 m in diameter.",
+      "old": -1,
+      "part": "general",
+      "place": "Drombeg stone circle",
+      "quote": "The stone circle originally consisted of seventeen closely spaced stones of which 13 survive. The stones are made from local sandstone. The circle spans 9.3 metres (31 ft) in diameter.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Drombeg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Drombeg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "drombeg-stone-circle-cc43afee",
+      "kind": "interpretation",
+      "note": "Terence Meaden reads the stone placement as casting sunrise shadows on eight festival dates.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Drombeg stone circle",
+      "quote": "At Drombeg specific standing stones play critical roles at sunrise for all eight of the festival dates as known traditionally and historically for agricultural communities",
+      "source": {
+        "class": "curated",
+        "credit": "Meaden · 2017",
+        "title": "Drombeg Stone Circle, Ireland, analyzed with respect to sunrises and lithic shadow-casting for the eight traditional agricultural festival dates and further validated by photography",
+        "url": "https://journals.ed.ac.uk/lithicstudies/article/view/1919"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "drombeg-stone-circle-d361a88f",
+      "kind": "observation",
+      "note": "A pair of 1.8 m high portal stones marks the entrance and faces the recumbent stone.",
+      "old": -1,
+      "part": "portal stones",
+      "place": "Drombeg stone circle",
+      "quote": "it is flanked by a pair of 1.8m high axial portal stones, which mark the entrance to the stone circle, and face the recumbent altar stone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Drombeg stone circle",
+        "url": "https://en.wikipedia.org/wiki/Drombeg_stone_circle"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "drombeg-stone-circle-e5972bc1",
+      "kind": "phase",
+      "note": "The circle, huts and fulacht fiadh were in use from 1124-794 BC.",
+      "old": 3124,
+      "part": "construction sequence and reuse",
+      "place": "Drombeg stone circle",
+      "quote": "Combined with the nearby fulacht fiadh and hut site, Drombeg has been in use since 1124-794 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Office of Public Works, Heritage Ireland",
+        "title": "Drombeg Stone Circle",
+        "url": "https://heritageireland.ie/unguided-sites/drombeg-stone-circle/"
+      },
+      "young": 2794
+    }
+  ],
+  "images": [
+    {
+      "author": "David Kernan",
+      "credit": "David Kernan · CC BY 4.0",
+      "kind": "Images",
+      "label": "Drombeg stone circle · Drombeg Stone Circle, Cork - looking south.",
+      "license": "CC BY 4.0",
+      "place": "Drombeg stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Drombeg_Stone_Circle%2C_Cork.jpg/500px-Drombeg_Stone_Circle%2C_Cork.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Drombeg_Stone_Circle,_Cork.jpg"
+    },
+    {
+      "author": "Ingo Mehling",
+      "credit": "Ingo Mehling · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Drombeg stone circle · Drombeg Stone Circle / Eastern part",
+      "license": "CC BY-SA 3.0",
+      "place": "Drombeg stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Drombeg_Stone_Circle_East.jpg/500px-Drombeg_Stone_Circle_East.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Drombeg_Stone_Circle_East.jpg"
+    },
+    {
+      "author": "Ingo Mehling",
+      "credit": "Ingo Mehling · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Drombeg stone circle · Drombeg Stone Circle / Fireplace",
+      "license": "CC BY-SA 3.0",
+      "place": "Drombeg stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Drombeg_Stone_Circle_Fireplace.jpg/500px-Drombeg_Stone_Circle_Fireplace.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Drombeg_Stone_Circle_Fireplace.jpg"
+    },
+    {
+      "author": "Ingo Mehling",
+      "credit": "Ingo Mehling · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Drombeg stone circle · Drombeg Stone Circle / Portal Stones",
+      "license": "CC BY-SA 3.0",
+      "place": "Drombeg stone circle",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Drombeg_Stone_Circle_Portal.jpg/500px-Drombeg_Stone_Circle_Portal.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Drombeg_Stone_Circle_Portal.jpg"
+    }
+  ],
+  "site": "Drombeg stone circle"
+}

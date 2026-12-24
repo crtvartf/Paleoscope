@@ -1,0 +1,315 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "al-saflieni-hypogeum-09da8143",
+      "kind": "observation",
+      "note": "The hypogeum originally held the remains of about 7,000 individuals.",
+      "old": -1,
+      "part": "burials",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "It is a unique prehistoric monument, which seems to have been conceived as an underground cemetery, originally containing the remains of about 7,000 individuals.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://whc.unesco.org/en/list/130/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "stonetype"
+      ],
+      "id": "al-saflieni-hypogeum-45cf5384",
+      "kind": "observation",
+      "note": "The hypogeum has three superimposed levels of chambers cut into soft globigerina limestone with chert, flint and obsidian tools and antlers.",
+      "old": -1,
+      "part": "host rock and cutting",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "The plan of the Hypogeum itself is a series of three superimposed levels of chambers cut into soft globigerina limestone, using only chert, flint and obsidian tools and antlers.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://whc.unesco.org/en/list/130/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "al-saflieni-hypogeum-4953f710",
+      "kind": "observation",
+      "note": "A porthole within a trilithon, framed by two larger trilithons, is carved in the rock of one middle-level chamber.",
+      "old": -1,
+      "part": "middle level",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "The focal point is a porthole within a trilithon, or structure consisting of two large vertical stones, which is in turn framed within a larger trilithon and yet another large trilithon.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://en.wikipedia.org/wiki/%C4%A6al_Saflieni_Hypogeum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "painting"
+      ],
+      "id": "al-saflieni-hypogeum-4e179fd6",
+      "kind": "observation",
+      "note": "Walls and ceilings carry spiral and honeycomb designs in red ochre, the only prehistoric wall paintings on the Maltese Islands.",
+      "old": -1,
+      "part": "wall paintings",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "Some of the walls and ceilings of the chambers were decorated with spiral and honey-comb designs in red ochre, a mineral pigment. These decorations are the only prehistoric wall paintings found on the Maltese Islands.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://whc.unesco.org/en/list/130/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "al-saflieni-hypogeum-53b67ad6",
+      "kind": "interpretation",
+      "note": "Wikipedia relays that the Holy of Holies chamber appears oriented so that winter solstice light lit its facade; no measurement is cited.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "One of the main chambers, called \"The Holy of Holies\", appears to be oriented so that light from the winter solstice illuminated its facade from the original opening above.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://en.wikipedia.org/wiki/%C4%A6al_Saflieni_Hypogeum"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "al-saflieni-hypogeum-70f2d40f",
+      "kind": "interpretation",
+      "note": "Till notes that earlier claims about dramatic acoustic effects lacked rigour; his measurements confirm some but not all of them.",
+      "old": -1,
+      "part": "acoustics",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "The remarkable subterranean architecture of the Ħal Saflieni Hypogeum on Malta has generated many claims about its dramatic acoustic effects, but previous studies have lacked rigour.",
+      "source": {
+        "class": "curated",
+        "credit": "Till R. · 2017",
+        "title": "An archaeoacoustic study of the Ħal Saflieni hypogeum on Malta",
+        "url": "https://doi.org/10.15184/aqy.2016.258"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "al-saflieni-hypogeum-89c329a9",
+      "kind": "observation",
+      "note": "A small niche in one decorated chamber echoes when someone speaks into it.",
+      "old": -1,
+      "part": "acoustics",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "In one of these decorated chambers, there is a small niche which echoes when someone speaks into it.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://whc.unesco.org/en/list/130/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "al-saflieni-hypogeum-8dfc0f9c",
+      "kind": "phase",
+      "note": "Heritage Malta gives use from 4000 BC to 1500 BC and an extent of 500 square metres.",
+      "old": 6000,
+      "part": "dating",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "It was in use between 4000 BC and 1500BC. Covering a remarkable 500 square metres",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/"
+      },
+      "young": 3500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under"
+      ],
+      "id": "al-saflieni-hypogeum-a5736304",
+      "kind": "observation",
+      "note": "The deepest room has four side niches and lies 10.6 metres below road level.",
+      "old": -1,
+      "part": "lower level",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "The deepest room in the lower level has four side niches and lies 10.6 metres under road level.",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "al-saflieni-hypogeum-a9b837b6",
+      "kind": "observation",
+      "note": "The upper level suffered irreversible damage from houses built over the site.",
+      "old": -1,
+      "part": "condition",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "As a consequence, the upper level of the monument sustained irreversible damage.",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "al-saflieni-hypogeum-bf36af08",
+      "kind": "observation",
+      "note": "Some ceilings are carved as rings of stone overhanging the one below, copying a corbelled roof.",
+      "old": -1,
+      "part": "middle level",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "Most importantly, some of the chambers have ceilings with one ring of carved stone overhanging the one below to imitate a roof of corbelled masonry.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://whc.unesco.org/en/list/130/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "al-saflieni-hypogeum-e612f127",
+      "kind": "interpretation",
+      "note": "Till argues the acoustics had particular significance and ritual power for the builders.",
+      "old": -1,
+      "part": "acoustics",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "It is argued that for the people who created the Hypogeum, the acoustics must have had particular significance and ritual power.",
+      "source": {
+        "class": "curated",
+        "credit": "Till R. · 2017",
+        "title": "An archaeoacoustic study of the Ħal Saflieni hypogeum on Malta",
+        "url": "https://doi.org/10.15184/aqy.2016.258"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "al-saflieni-hypogeum-f51f4ecb",
+      "kind": "observation",
+      "note": "The upper level is a large hollow with a central passage and burial chambers on each side; one chamber still holds original burial deposits.",
+      "old": -1,
+      "part": "upper level",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "The upper level consists of a large hollow with a central passage and burial chambers cut on each side. One of the chambers still contains original burial deposits.",
+      "source": {
+        "class": "curated",
+        "credit": "Heritage Malta",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://heritagemalta.mt/explore/hal-saflieni-hypogeum/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "bead",
+        "jewel"
+      ],
+      "id": "al-saflieni-hypogeum-f59f7afd",
+      "kind": "observation",
+      "note": "Finds include decorated pottery, shell buttons, stone and clay beads, amulets and small carved stone animals and birds.",
+      "old": -1,
+      "part": "finds",
+      "place": "Ħal Saflieni Hypogeum",
+      "quote": "Artefacts recovered from the site include pottery vessels decorated in intricate designs, shell buttons, stone and clay beads and amulets, as well as little stone carved animals and birds that may have originally been worn as pendants.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Ħal Saflieni Hypogeum",
+        "url": "https://whc.unesco.org/en/list/130/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Hamelin de Guettelet",
+      "credit": "Hamelin de Guettelet · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ħal Saflieni Hypogeum · Hypogée Hal Salfieni patrimoine mondiale de l'Unesco",
+      "license": "CC BY-SA 3.0",
+      "place": "Ħal Saflieni Hypogeum",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hypog%C3%A9e_Hal_Saflieni.jpg/500px-Hypog%C3%A9e_Hal_Saflieni.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hypog%C3%A9e_Hal_Saflieni.jpg"
+    },
+    {
+      "author": "-jkb-",
+      "credit": "-jkb- · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ħal Saflieni Hypogeum · * Hypogeum Ħal Saflieni (Malta), das Heiligtum Holy of Holies'",
+      "license": "CC BY-SA 3.0",
+      "place": "Ħal Saflieni Hypogeum",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Malta_04_Hypogeum_Hal_Saflieni.jpg/500px-Malta_04_Hypogeum_Hal_Saflieni.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Malta_04_Hypogeum_Hal_Saflieni.jpg"
+    },
+    {
+      "author": "Richard Ellis",
+      "credit": "Richard Ellis · Public domain",
+      "kind": "Images",
+      "label": "Ħal Saflieni Hypogeum · Photograph of the Hypogeum of Ħal-Saflieni made before 1910.",
+      "license": "Public domain",
+      "place": "Ħal Saflieni Hypogeum",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Photo_Ellis_Hal_Salflieni.jpg/500px-Photo_Ellis_Hal_Salflieni.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Photo_Ellis_Hal_Salflieni.jpg"
+    },
+    {
+      "author": "Photographer: Jan van der Crabben ( Jvdc )",
+      "credit": "Photographer: Jan van der Crabben ( Jvdc ) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Ħal Saflieni Hypogeum · This clay figure of a reclining lady was found in one of the pits of the Hypogeum in Hal Saflieni in Malta. It has traces of red ochre paint and is thought to represent a \"mother goddess\". Temple…",
+      "license": "CC BY-SA 3.0",
+      "place": "Ħal Saflieni Hypogeum",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/The_Sleeping_Lady%2C_2009.jpg/500px-The_Sleeping_Lady%2C_2009.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Sleeping_Lady,_2009.jpg"
+    }
+  ],
+  "site": "Ħal Saflieni Hypogeum"
+}

@@ -1,0 +1,328 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "remains"
+      ],
+      "id": "huaca-rajada-0f416444",
+      "kind": "observation",
+      "note": "A cache of 1,137 ceramic pots overlay the skeleton of a seated man.",
+      "old": -1,
+      "part": "burial platform",
+      "place": "Huaca Rajada",
+      "quote": "When excavations at Huaca Rajada began, researchers first discovered an enormous cache of 1,137 ceramic pots, which overlaid the skeleton of a man in a sitting position.",
+      "source": {
+        "class": "independent",
+        "credit": "Holloway · Ancient Origins",
+        "title": "The spectacular Mochican tomb complex of Huaca Rajada, Peru",
+        "url": "https://www.ancient-origins.net/ancient-places-americas/spectacular-mochican-tomb-complex-huaca-rajada-peru-001985"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "huaca-rajada-1225d511",
+      "kind": "observation",
+      "note": "Fourteen tombs have been found at the site.",
+      "old": -1,
+      "part": "burial platform",
+      "place": "Huaca Rajada",
+      "quote": "A total of fourteen tombs have been found at Sipán.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Lord of Sipán",
+        "url": "https://en.wikipedia.org/wiki/Lord_of_Sip%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "huaca-rajada-127060e9",
+      "kind": "observation",
+      "note": "Objects are thin copper-alloy sheet with gold or silver films 0.5 to 2.0 μm thick.",
+      "old": -1,
+      "part": "metalwork",
+      "place": "Huaca Rajada",
+      "quote": "Moche smiths made these artifacts out of thin sheets of copper alloys, using electrochemical processes to purify an extremely thin (0.5–2.0 μm) layers of gold or silver coating.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Huaca Rajada",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Rajada"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "huaca-rajada-34a38193",
+      "kind": "observation",
+      "note": "The monument has two small adobe pyramids and a low platform.",
+      "old": -1,
+      "part": "general",
+      "place": "Huaca Rajada",
+      "quote": "The Huaca Rajada monument consists of two small adobe pyramids plus a low platform.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Lord of Sipán",
+        "url": "https://en.wikipedia.org/wiki/Lord_of_Sip%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal",
+        "bead",
+        "jewel"
+      ],
+      "id": "huaca-rajada-5554554d",
+      "kind": "observation",
+      "note": "Silver head-shaped beads measure about 4.0 cm by 5.1 cm.",
+      "old": -1,
+      "part": "metalwork",
+      "place": "Huaca Rajada",
+      "quote": "Some of the silver artifacts (namely individually made head-shaped beads, about 4.0 cm by 5.1 cm)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Huaca Rajada",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Rajada"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huaca-rajada-571de298",
+      "kind": "observation",
+      "note": "Looters tunnelled into one of the pyramids in February 1987.",
+      "old": -1,
+      "part": "present state",
+      "place": "Huaca Rajada",
+      "quote": "In February 1987, a man by the name of Ernil Bernal led a band of huaqueros (tomb looters) who tunneled into one of the pyramids located at Huaca Rajada.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Huaca Rajada",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Rajada"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "mudbrick"
+      ],
+      "id": "huaca-rajada-7ff5d984",
+      "kind": "observation",
+      "note": "The two mud-brick pyramids are given as 35 m and 37 m high, beside a low mud-brick platform.",
+      "old": -1,
+      "part": "general",
+      "place": "Huaca Rajada",
+      "quote": "consists of two mud-brick pyramids measuring 35m and 37m in height, plus a low mud-brick platform.",
+      "source": {
+        "class": "independent",
+        "credit": "Holloway · Ancient Origins",
+        "title": "The spectacular Mochican tomb complex of Huaca Rajada, Peru",
+        "url": "https://www.ancient-origins.net/ancient-places-americas/spectacular-mochican-tomb-complex-huaca-rajada-peru-001985"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "huaca-rajada-83d89079",
+      "kind": "observation",
+      "note": "The adobe pyramidal structures are eroded, a wear linked to repeated El Niño rains.",
+      "old": -1,
+      "part": "present state",
+      "place": "Huaca Rajada",
+      "quote": "The tombs in the area are of adobe construction, of pyramidal shape, and have now shown erosion which could have been exacerbated over time by successive El Niño events.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Huaca Rajada",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Rajada"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "huaca-rajada-93eeb436",
+      "kind": "observation",
+      "note": "The main tomb held 451 objects and offerings and the remains of a dog and two llamas.",
+      "old": -1,
+      "part": "burial platform",
+      "place": "Huaca Rajada",
+      "quote": "In addition to the people, archeologists found in the tomb a total of 451 ceremonial items and offerings (burial goods), and the remains of several animals, including a dog and two llamas.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Lord of Sipán",
+        "url": "https://en.wikipedia.org/wiki/Lord_of_Sip%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huaca-rajada-b8233a3c",
+      "kind": "phase",
+      "note": "The platform and one pyramid predate AD 300; the second pyramid dates to about AD 700.",
+      "old": 1700,
+      "part": "construction sequence and reuse",
+      "place": "Huaca Rajada",
+      "quote": "The platform and one of the pyramids were built before 300 AD by the Moche; the second pyramid at Huaca Rajada was built about 700 AD by a later culture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Lord of Sipán",
+        "url": "https://en.wikipedia.org/wiki/Lord_of_Sip%C3%A1n"
+      },
+      "young": 1300
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "huaca-rajada-bc321d45",
+      "kind": "observation",
+      "note": "Platforms and other adobe structures are often built of marked adobe bricks, read as labour tallies.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Huaca Rajada",
+      "quote": "These platforms and other adobe structures are often made with marked adobe bricks which tracked this labor in order to pay off taxes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Huaca Rajada",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Rajada"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "huaca-rajada-beb4fd05",
+      "kind": "phase",
+      "note": "The gold and silver objects date to AD 50 to 300.",
+      "old": 1950,
+      "part": "construction sequence and reuse",
+      "place": "Huaca Rajada",
+      "quote": "During the excavations in 1987–1990, a spectacular treasure of gold and silver ornamental and ceremonial artifacts was recovered, dating to AD 50–300.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Huaca Rajada",
+        "url": "https://en.wikipedia.org/wiki/Huaca_Rajada"
+      },
+      "young": 1700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "huaca-rajada-d3bf3088",
+      "kind": "observation",
+      "note": "The main skeleton was about 1.63 m tall, aged 35 to 45 at death.",
+      "old": -1,
+      "part": "burial platform",
+      "place": "Huaca Rajada",
+      "quote": "Scientific analysis of the skeleton of the Lord of Sipán shows that he was approximately 1.63 meters tall and was about 35–45 years old at the time of his death.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Lord of Sipán",
+        "url": "https://en.wikipedia.org/wiki/Lord_of_Sip%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "huaca-rajada-ebaab219",
+      "kind": "observation",
+      "note": "The twin adobe pyramids, joined by a platform, held five rich tombs.",
+      "old": -1,
+      "part": "burial platform",
+      "place": "Huaca Rajada",
+      "quote": "The twin adobe pyramids, connected by a platform, held five royal tombs.",
+      "source": {
+        "class": "independent",
+        "credit": "Frommer's",
+        "title": "Templo de Sipán",
+        "url": "https://www.frommers.com/destinations/chiclayo/attractions/templo-de-sipn/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Huaca Rajada · Funerary mask in the Museo de Sitio Huaca Rajada - Sipán, Peru",
+      "license": "CC BY-SA 3.0",
+      "place": "Huaca Rajada",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Funerary_mask%2C_Sip%C3%A1n_01.jpg/500px-Funerary_mask%2C_Sip%C3%A1n_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Funerary_mask,_Sip%C3%A1n_01.jpg"
+    },
+    {
+      "author": "Adrian Hernandez",
+      "credit": "Adrian Hernandez · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Huaca Rajada · Reconstrucción de la Tumba del Señor de Sipan",
+      "license": "CC BY-SA 4.0",
+      "place": "Huaca Rajada",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Se%C3%B1or_de_Sipan_%28Detalle%29.jpg/500px-Se%C3%B1or_de_Sipan_%28Detalle%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Se%C3%B1or_de_Sipan_(Detalle).jpg"
+    },
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Huaca Rajada · Reconstruction of the tomb of the Lord of Sipán in Huaca Rajada, Peru",
+      "license": "CC BY-SA 3.0",
+      "place": "Huaca Rajada",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Tomb_of_Lord_of_Sip%C3%A1n_01.jpg/500px-Tomb_of_Lord_of_Sip%C3%A1n_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tomb_of_Lord_of_Sip%C3%A1n_01.jpg"
+    },
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Huaca Rajada · Tumbas Reales de Sipán Museum, Lambayeque, Peru",
+      "license": "CC BY-SA 3.0",
+      "place": "Huaca Rajada",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Tumbas_Reales_de_Sip%C3%A1n_Museum_01.jpg/500px-Tumbas_Reales_de_Sip%C3%A1n_Museum_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tumbas_Reales_de_Sip%C3%A1n_Museum_01.jpg"
+    }
+  ],
+  "site": "Huaca Rajada"
+}

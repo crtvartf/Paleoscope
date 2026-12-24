@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dolmen-de-bagneux-05e3efa5",
+      "kind": "observation",
+      "note": "An upright slab set at right angles to the end slab probably formed an internal partition.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Dolmen de Bagneux",
+      "quote": "Une dalle verticale, perpendiculaire à la dalle de chevet, constitue vraisemblablement une cloison intérieure.",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Dolmen de Bagneux",
+        "url": "https://fr.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "dolmen-de-bagneux-32897427",
+      "kind": "observation",
+      "note": "Four capstones roof the chamber; the last and largest is split.",
+      "old": -1,
+      "part": "roof",
+      "place": "Dolmen de Bagneux",
+      "quote": "La chambre est recouverte de quatre tables de couverture, dont la dernière, qui est aussi la plus grande, est fendue.",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Dolmen de Bagneux",
+        "url": "https://fr.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dolmen-de-bagneux-3bc5a11e",
+      "kind": "observation",
+      "note": "The entrance, narrowed to 1.30 m, is framed by two slabs; only the left one is original.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Dolmen de Bagneux",
+      "quote": "L'entrée, réduite à 1,30 m de large, est délimitée par deux dalles, dont seule celle de gauche est d'origine",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Dolmen de Bagneux",
+        "url": "https://fr.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "tool"
+      ],
+      "id": "dolmen-de-bagneux-4b75b565",
+      "kind": "observation",
+      "note": "An 1839 account mentions a skeleton with a stone knife in its flank found at the foot of the dolmen.",
+      "old": -1,
+      "part": "finds",
+      "place": "Dolmen de Bagneux",
+      "quote": "au pied duquel on a trouvé un squelette avec un couteau de pierre dans le flanc",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Dolmen de Bagneux",
+        "url": "https://fr.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "dolmen-de-bagneux-4e160dbc",
+      "kind": "observation",
+      "note": "The slabs are Senonian sandstone from local beds.",
+      "old": -1,
+      "part": "stone",
+      "place": "Dolmen de Bagneux",
+      "quote": "Les dalles en grès sénonien qui constituent le monument sont issues de gisements locaux.",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Dolmen de Bagneux",
+        "url": "https://fr.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dolmen-de-bagneux-51bf8249",
+      "kind": "interpretation",
+      "note": "The slabs were probably pushed down from the nearby hill slopes and moved about 200 to 400 m.",
+      "old": -1,
+      "part": "stone",
+      "place": "Dolmen de Bagneux",
+      "quote": "The flagstones of the dolmen were probably scattered on the slopes of the hill from where they were pushed down, being transported about 200 to 400 metres.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dolmen de Bagneux",
+        "url": "https://en.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dolmen-de-bagneux-55730a9e",
+      "kind": "observation",
+      "note": "The thin right-hand entrance stone is recent and hides a modern wall.",
+      "old": -1,
+      "part": "entrance",
+      "place": "Dolmen de Bagneux",
+      "quote": "The stone on the right and side, when you look at the monument, is very thin and not very old. It is used to hide a recent wall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dolmen de Bagneux",
+        "url": "https://en.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "dolmen-de-bagneux-7a7769b8",
+      "kind": "observation",
+      "note": "The local tourist office gives the dolmen as 15 slabs weighing more than 500 tons.",
+      "old": -1,
+      "part": "general",
+      "place": "Dolmen de Bagneux",
+      "quote": "Impressive monument dating from the Neolithic period, the dolmen of Bagneux comprises 15 slabs and weighs more than 500 tons.",
+      "source": {
+        "class": "independent",
+        "credit": "Office de Tourisme Saumur Val de Loire",
+        "title": "Bagneux dolmen",
+        "url": "https://www.ot-saumur.fr/en/chips/bagneux-dolmen-5376808/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dolmen-de-bagneux-872aee06",
+      "kind": "phase",
+      "note": "The owner dates the dolmen to between 4000 and 2000 BCE and describes it as built of local sandstone.",
+      "old": 6000,
+      "part": "dating",
+      "place": "Dolmen de Bagneux",
+      "quote": "Like all dolmens, its a funeral chamber, built of local sandstone between 4000 BCE and 2000 BCE,",
+      "source": {
+        "class": "independent",
+        "credit": "Stone Pages",
+        "title": "Stone Pages archaeo news",
+        "url": "https://www.stonepages.com/news/archives/001463.html"
+      },
+      "young": 4000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dolmen-de-bagneux-89a3cd87",
+      "kind": "observation",
+      "note": "The chamber opens to the south-east.",
+      "old": -1,
+      "part": "orientation",
+      "place": "Dolmen de Bagneux",
+      "quote": "La chambre ouvre au sud-est.",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Dolmen de Bagneux",
+        "url": "https://fr.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "dolmen-de-bagneux-908ce081",
+      "kind": "observation",
+      "note": "The chamber is made of 15 slabs and two wedging stones.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Dolmen de Bagneux",
+      "quote": "The chamber is thus made of 15 flagstones and two wedging stones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dolmen de Bagneux",
+        "url": "https://en.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "dolmen-de-bagneux-97a751f2",
+      "kind": "observation",
+      "note": "The dolmen is 4.25 m wide at the entrance and widens to 5.4 m at the end of a chamber 17.3 m long.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Dolmen de Bagneux",
+      "quote": "The dolmen measures 4.25 metres wide at the entrance and widens to 5.4 metres at the end of the chamber, which stretches 17.3 metres in length.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dolmen de Bagneux",
+        "url": "https://en.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "dolmen-de-bagneux-c4ce3fec",
+      "kind": "observation",
+      "note": "Remains of a mound around the dolmen were still visible in 1847.",
+      "old": -1,
+      "part": "mound",
+      "place": "Dolmen de Bagneux",
+      "quote": "L'existence d'un tumulus est attestée autour du dolmen, ses vestiges étaient encore visibles en 1847.",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Dolmen de Bagneux",
+        "url": "https://fr.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "megablock"
+      ],
+      "id": "dolmen-de-bagneux-d3469931",
+      "kind": "observation",
+      "note": "Four orthostats line each side of the chamber, closed by an end slab 7.30 m long.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Dolmen de Bagneux",
+      "quote": "La chambre est délimitée par quatre orthostates de chaque côté et une dalle de chevet de 7,30 m de long.",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Dolmen de Bagneux",
+        "url": "https://fr.wikipedia.org/wiki/Dolmen_de_Bagneux"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Séraphin-Médéric Mieusement",
+      "credit": "Séraphin-Médéric Mieusement · Public domain",
+      "kind": "Images",
+      "label": "Dolmen de Bagneux · Vue d'ensemble du côté de l'entrée de l’ allée couverte de Bagneux à Saumur . Photographie de Séraphin-Médéric Mieusement .",
+      "license": "Public domain",
+      "place": "Dolmen de Bagneux",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Saumur_-_All%C3%A9e_couverte_de_Bagneux_-_Mieusement_02.jpg/500px-Saumur_-_All%C3%A9e_couverte_de_Bagneux_-_Mieusement_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saumur_-_All%C3%A9e_couverte_de_Bagneux_-_Mieusement_02.jpg"
+    },
+    {
+      "author": "Séraphin-Médéric Mieusement",
+      "credit": "Séraphin-Médéric Mieusement · Public domain",
+      "kind": "Images",
+      "label": "Dolmen de Bagneux · Vue extérieure côté est de l’ allée couverte de Bagneux à Saumur . Photographie de Séraphin-Médéric Mieusement .",
+      "license": "Public domain",
+      "place": "Dolmen de Bagneux",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Saumur_-_All%C3%A9e_couverte_de_Bagneux_-_Mieusement_04.jpg/500px-Saumur_-_All%C3%A9e_couverte_de_Bagneux_-_Mieusement_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saumur_-_All%C3%A9e_couverte_de_Bagneux_-_Mieusement_04.jpg"
+    },
+    {
+      "author": "Manfred Heyde",
+      "credit": "Manfred Heyde · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Dolmen de Bagneux · The largest dolmen in a fine state of preservation which France perhaps possesses is the Great Dolmen of Bagneux, near Saumur, in the valley of the Loire.",
+      "license": "CC BY-SA 3.0",
+      "place": "Dolmen de Bagneux",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Saumur_Dolmen_Bagneux_2007.jpg/500px-Saumur_Dolmen_Bagneux_2007.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saumur_Dolmen_Bagneux_2007.jpg"
+    },
+    {
+      "author": "Manfred Heyde",
+      "credit": "Manfred Heyde · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Dolmen de Bagneux · Interior of the \"Great Dolmen of Bagneux\", near the village of Saumur, in the valley of the Loire/France.",
+      "license": "CC BY-SA 3.0",
+      "place": "Dolmen de Bagneux",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Saumur_Dolmen_Bagneux_2007a.jpg/500px-Saumur_Dolmen_Bagneux_2007a.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Saumur_Dolmen_Bagneux_2007a.jpg"
+    }
+  ],
+  "site": "Dolmen de Bagneux"
+}

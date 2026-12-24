@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "torre-d-en-galmes-3b5abbbc",
+      "kind": "interpretation",
+      "note": "Wikipedia reads the talayots as watchtowers from their views; the Menorca Talaiòtica agency calls their function unclear.",
+      "old": -1,
+      "part": "talayots",
+      "place": "Torre d'en Galmés",
+      "quote": "The top of these stone towers provides the best views over the surrounding countryside, indicating their use as watchtowers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Torre d'en Galmés",
+        "url": "https://en.wikipedia.org/wiki/Torre_d'en_Galmés"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "torre-d-en-galmes-4ecee6fb",
+      "kind": "phase",
+      "note": "The three talayots date to 1000-700 BC and the taula enclosure to 650-123 BC.",
+      "old": 3000,
+      "part": "talayots",
+      "place": "Torre d'en Galmés",
+      "quote": "Consta de una zona pública, donde se hallan los tres talayots (1000 – 700 a.C.) situados en la cima de la colina y el recinto de taula junto al talayot central, ya del periodo post-talayótico (650 – 123 a. C.).",
+      "source": {
+        "class": "curated",
+        "credit": "Fundació Foment del Turisme de Menorca",
+        "title": "Poblado talayótico de Torre d'en Galmés",
+        "url": "https://www.menorca.es/Contingut.aspx?IDIOMA=3&IdPub=8446"
+      },
+      "young": 2700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "torre-d-en-galmes-a6a48bb0",
+      "kind": "observation",
+      "note": "A bronze figurine 15 cm long representing Imhotep was found in the taula enclosure.",
+      "old": -1,
+      "part": "taula enclosure",
+      "place": "Torre d'en Galmés",
+      "quote": "an Egyptian bronze figurine that measures 15 cm in length and represents Imhotep, the Egyptian god of medicine.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Talayotic settlement of Torre d'en Galmés",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10660"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "torre-d-en-galmes-a7adfccc",
+      "kind": "phase",
+      "note": "Excavation dated the Cartailhac circle dwelling to the 3rd century BC.",
+      "old": 2300,
+      "part": "Cartailhac circle",
+      "place": "Torre d'en Galmés",
+      "quote": "Dating information obtained during excavation has shown that this dwelling was built in the 3rd century BC",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Talayotic settlement of Torre d'en Galmés",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10660"
+      },
+      "young": 2201
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "torre-d-en-galmes-a83a7f9c",
+      "kind": "observation",
+      "note": "Silos of different sizes are linked by a channel system that moves the water.",
+      "old": -1,
+      "part": "water management",
+      "place": "Torre d'en Galmés",
+      "quote": "There is a channelling system that interconnects the silos to siphon off water for purification.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Talayotic settlement of Torre d'en Galmés",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10660"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "torre-d-en-galmes-aa21f425",
+      "kind": "observation",
+      "note": "The hypostyle hall has columns of stone blocks narrower at the base than at the top, roofed with thin rectangular slabs.",
+      "old": -1,
+      "part": "hypostyle hall",
+      "place": "Torre d'en Galmés",
+      "quote": "Inside the Flaquer enclosure there are columns built from stone blocks that are narrower at the base than at the capital (known as Mediterranean columns). The structure is covered by stone slabs that are rectangular in shape and not especially thick.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Talayotic settlement of Torre d'en Galmés",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10660"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "torre-d-en-galmes-aa82a737",
+      "kind": "phase",
+      "note": "Use runs from a naviform-period hypogeum of 1700-1400 BC to late Roman times, with 12th-century AD Islamic remains.",
+      "old": 3700,
+      "part": "construction sequence and reuse",
+      "place": "Torre d'en Galmés",
+      "quote": "Cronológicamente, perduró desde el periodo naviforme (1700-1400 a.C.), del cual se conserva un hipogeo cerca de la zona de recogida de agua, hasta la época romana tardía, aunque también se han hallado restos de época islámica (siglo XII d. C).",
+      "source": {
+        "class": "curated",
+        "credit": "Fundació Foment del Turisme de Menorca",
+        "title": "Poblado talayótico de Torre d'en Galmés",
+        "url": "https://www.menorca.es/Contingut.aspx?IDIOMA=3&IdPub=8446"
+      },
+      "young": 800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "torre-d-en-galmes-b3a4d547",
+      "kind": "observation",
+      "note": "Three talayots stand in a row from east to west on the summit.",
+      "old": -1,
+      "part": "talayots",
+      "place": "Torre d'en Galmés",
+      "quote": "At the summit, we find three talayots lined up from east to west.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Talayotic settlement of Torre d'en Galmés",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10660"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "torre-d-en-galmes-b7333082",
+      "kind": "observation",
+      "note": "The island tourism foundation gives the settlement an area of 66,240 m2, the largest on Menorca.",
+      "old": -1,
+      "part": "general",
+      "place": "Torre d'en Galmés",
+      "quote": "Torre d'en Galmés es el poblado más grande de Menorca con una extensión de 66.240 m2.",
+      "source": {
+        "class": "curated",
+        "credit": "Fundació Foment del Turisme de Menorca",
+        "title": "Poblado talayótico de Torre d'en Galmés",
+        "url": "https://www.menorca.es/Contingut.aspx?IDIOMA=3&IdPub=8446"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "torre-d-en-galmes-da0a936b",
+      "kind": "observation",
+      "note": "The facade of the Cartailhac circle is large upright monolithic blocks on a stone base, topped by two courses of large blocks.",
+      "old": -1,
+      "part": "Cartailhac circle",
+      "place": "Torre d'en Galmés",
+      "quote": "The dwelling’s façade in truly spectacular, composed of large monolithic blocks placed vertically upon a stone base, upon which lie two horizontal courses of large blocks.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Talayotic settlement of Torre d'en Galmés",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10660"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cyclopean",
+        "megablock"
+      ],
+      "id": "torre-d-en-galmes-e6531822",
+      "kind": "observation",
+      "note": "The taula enclosure is apsidal with a slightly concave facade, double-faced cyclopean walls and inner pilasters; the taula is partly broken and its capital lies fallen.",
+      "old": -1,
+      "part": "taula enclosure",
+      "place": "Torre d'en Galmés",
+      "quote": "It is apsidal in shape with a slightly concave façade and double-sided cyclopean walls, surrounded by side pilasters attached to the interior. The vertical stone of the very taula is partly broken and the capital stone lies fallen before it.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Talayotic settlement of Torre d'en Galmés",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10660"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "torre-d-en-galmes-efa87233",
+      "kind": "observation",
+      "note": "Human skeletons lay in the courtyard of circle 7; some bones show carnivore tooth marks, indicating the bodies lay outdoors for weeks.",
+      "old": -1,
+      "part": "circle 7",
+      "place": "Torre d'en Galmés",
+      "quote": "Anthropological study has revealed that the bodies were left outdoors in the very spot where they died for several weeks, as some show signs of teeth marks from carnivores.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Talayotic settlement of Torre d'en Galmés",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10660"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "torre-d-en-galmes-f8bb10ae",
+      "kind": "observation",
+      "note": "The settlement covers 4.5 hectares.",
+      "old": -1,
+      "part": "general",
+      "place": "Torre d'en Galmés",
+      "quote": "The Talayotic settlement of Torre d’en Galmés, which covers 4.5 hectares, is one of the largest in Menorca and all of the Balearic Islands",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Talayotic settlement of Torre d'en Galmés",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10660"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "torre-d-en-galmes-fb15b193",
+      "kind": "observation",
+      "note": "The middle talayot, the largest, is partly dismantled, exposing its build of overlapping concentric walls.",
+      "old": -1,
+      "part": "talayots",
+      "place": "Torre d'en Galmés",
+      "quote": "The middle talayot, the largest in the settlement, was at some undetermined point partially dismantled, allowing for the observation of the construction technique used, based on overlapping concentric walls.",
+      "source": {
+        "class": "curated",
+        "credit": "Agència Menorca Talaiòtica · Consell Insular de Menorca",
+        "title": "Talayotic settlement of Torre d'en Galmés",
+        "url": "https://www.menorcatalayotica.info/Contingut.aspx?IDIOMA=3&IdPub=10660"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Martin JW",
+      "credit": "Martin JW · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Torre d'en Galmés · Torre d'en Galmés, Minorca",
+      "license": "CC BY-SA 4.0",
+      "place": "Torre d'en Galmés",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Torre_d%27en_Galm%C3%A9s.jpg/500px-Torre_d%27en_Galm%C3%A9s.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_d%27en_Galm%C3%A9s.jpg"
+    },
+    {
+      "author": "User:Ivan_bea",
+      "credit": "User:Ivan_bea · Public domain",
+      "kind": "Images",
+      "label": "Torre d'en Galmés · poblat talaiotic Menorca",
+      "license": "Public domain",
+      "place": "Torre d'en Galmés",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Torre_d%27en_Galm%C3%A9s_4.jpg/500px-Torre_d%27en_Galm%C3%A9s_4.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_d%27en_Galm%C3%A9s_4.jpg"
+    },
+    {
+      "author": "Bestiasonica",
+      "credit": "Bestiasonica · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Torre d'en Galmés · ﻿System of collection, filtration and storage of water of the talaiòtic period in Torre d'en Galmés (Menorca).",
+      "license": "CC BY-SA 3.0",
+      "place": "Torre d'en Galmés",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Torre_d%27en_Gaum%C3%A9s_basses.JPG/500px-Torre_d%27en_Gaum%C3%A9s_basses.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_d%27en_Gaum%C3%A9s_basses.JPG"
+    },
+    {
+      "author": "Bestiasonica",
+      "credit": "Bestiasonica · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Torre d'en Galmés · View of the promontory about what was built the talaiòtic village of Torre d'en Gaumés. Two of the talayots can be observed.",
+      "license": "CC BY-SA 3.0",
+      "place": "Torre d'en Galmés",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Torre_d%27en_Gaum%C3%A9s_vista_general.JPG/500px-Torre_d%27en_Gaum%C3%A9s_vista_general.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Torre_d%27en_Gaum%C3%A9s_vista_general.JPG"
+    }
+  ],
+  "site": "Torre d'en Galmés"
+}

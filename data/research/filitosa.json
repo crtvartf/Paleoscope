@@ -1,0 +1,304 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "filitosa-037a0974",
+      "kind": "interpretation",
+      "note": "De Lanfranchi, Weiss and Camps disputed Grosjean's invasion theory.",
+      "old": -1,
+      "part": "interpretation",
+      "place": "Filitosa",
+      "quote": "This theory had been disputed by later works of F. De Lanfranchi, M.C. Weiss and Gabriel Camps.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Filitosa",
+        "url": "https://en.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "filitosa-247fc8cf",
+      "kind": "observation",
+      "note": "The quarry from which the megaliths were taken lies behind the olive tree below the hill.",
+      "old": -1,
+      "part": "quarry",
+      "place": "Filitosa",
+      "quote": "Behind the olive tree is the quarry from which the megaliths were extracted.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Filitosa",
+        "url": "https://en.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "filitosa-2ae0da65",
+      "kind": "observation",
+      "note": "Corsican statue-menhirs are 2 to 3 m tall, larger than life.",
+      "old": -1,
+      "part": "statue-menhirs",
+      "place": "Filitosa",
+      "quote": "These Corsican monumental statues are 2 to 3 m. in height",
+      "source": {
+        "class": "curated",
+        "credit": "Roger Grosjean · 1966",
+        "title": "Recent Work in Corsica",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/recent-work-in-corsica/1E582FE7620983A03B5331CAB2ED2E26"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "filitosa-2fe00f8c",
+      "kind": "interpretation",
+      "note": "Grosjean thought the menhirs were raised against invading Torreans, who broke them and reused them as building stone in towers he read as temples; later authors dispute this.",
+      "old": -1,
+      "part": "interpretation",
+      "place": "Filitosa",
+      "quote": "Roger Grosjean thought the menhirs may have been erected to ward off an invasion of a group of people called the Torréens (Torreans).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Filitosa",
+        "url": "https://en.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "filitosa-64b1a1e0",
+      "kind": "observation",
+      "note": "The castellu is an enclosure of large rock blocks around a flat area of about 6 000 m2, with towers at its east and west ends.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Filitosa",
+      "quote": "Le « castellu » correspond à une enceinte constituée de gros blocs rocheux délimitant un espace tabulaire d'environ 6 000 m2, encadrée à ses extrémités est et ouest par deux tours (« torre »).",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Filitosa",
+        "url": "https://fr.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "filitosa-8900c01f",
+      "kind": "observation",
+      "note": "The hill is about 60 m above sea level, 128 m long and on average 40 m wide.",
+      "old": -1,
+      "part": "layout",
+      "place": "Filitosa",
+      "quote": "Il correspond à une colline haute (environ 60 m d'altitude) longue de 128 m et d'une largeur moyenne de 40 m",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Filitosa",
+        "url": "https://fr.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "reuse"
+      ],
+      "id": "filitosa-920d0d59",
+      "kind": "observation",
+      "note": "Excavating the central tower revealed 45 fragments of monoliths, 13 of them statue-menhirs, and stone tools reused in its wall.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Filitosa",
+      "quote": "La fouille de la torra centrale a permis de découvrir quarante-cinq fragments de monolithes, dont treize statues-menhirs qui devaient provenir d'un ou plusieurs alignements situés à proximité",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Filitosa",
+        "url": "https://fr.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "filitosa-a5dec7d6",
+      "kind": "observation",
+      "note": "On the backs, shoulder blades are carved in relief and the spine is incised; ribs show on Filitosa X.",
+      "old": -1,
+      "part": "statue-menhirs",
+      "place": "Filitosa",
+      "quote": "Au dos, les omoplates sont figurées en relief et la colonne vertébrale en creux ; sur la statue Filitosa X les côtes sont visibles.",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Filitosa",
+        "url": "https://fr.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "relief"
+      ],
+      "id": "filitosa-b522ef91",
+      "kind": "observation",
+      "note": "Faces have hollowed eyes and mouth with nose and chin in relief.",
+      "old": -1,
+      "part": "statue-menhirs",
+      "place": "Filitosa",
+      "quote": "Le visage est bien représenté ((Filitosa VI, IX et XIII) avec les yeux et la bouche en creux, le nez et le menton en relief.",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Filitosa",
+        "url": "https://fr.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "filitosa-bc1eca7b",
+      "kind": "observation",
+      "note": "The present arrangement of statue-menhirs is a modern display for visitors.",
+      "old": -1,
+      "part": "present state",
+      "place": "Filitosa",
+      "quote": "La disposition des statues-menhirs actuellement visibles sur le site correspond uniquement à un aménagement touristique.",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Filitosa",
+        "url": "https://fr.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "relief"
+      ],
+      "id": "filitosa-bf79cc13",
+      "kind": "observation",
+      "note": "Filitosa I and VI carry swords and Filitosa V a dagger.",
+      "old": -1,
+      "part": "statue-menhirs",
+      "place": "Filitosa",
+      "quote": "Plusieurs personnages sont armés, soit d'une épée (Filitosa I et VI), soit d'un poignard (Filitosa V)",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Filitosa",
+        "url": "https://fr.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "menhir"
+      ],
+      "id": "filitosa-c79f7d91",
+      "kind": "observation",
+      "note": "Menhirs 2-3 m tall, carved with human faces, armour and weapons, were set up around 1500 BC.",
+      "old": -1,
+      "part": "statue-menhirs",
+      "place": "Filitosa",
+      "quote": "Around 1500 BC, 2-3 metre menhirs were erected. They have been carved with representations of human faces, armour and weapons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Filitosa",
+        "url": "https://en.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "filitosa-d81a7c9a",
+      "kind": "interpretation",
+      "note": "Grosjean held that Corsican statue-menhirs are almost all of very hard granite and were worked without metal tools.",
+      "old": -1,
+      "part": "statue-menhirs",
+      "place": "Filitosa",
+      "quote": "These statue-menhirs of which at least 60 are now known from all over the island, are almost all of a very hard granite: all were worked without the use of metal tools.",
+      "source": {
+        "class": "curated",
+        "credit": "Roger Grosjean · 1966",
+        "title": "Recent Work in Corsica",
+        "url": "https://www.cambridge.org/core/journals/antiquity/article/recent-work-in-corsica/1E582FE7620983A03B5331CAB2ED2E26"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "stonetype"
+      ],
+      "id": "filitosa-d8a18bbc",
+      "kind": "observation",
+      "note": "A central round building is surrounded by oblong houses with curved granite rubble walls; a hearth with a clay floor was found inside.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Filitosa",
+      "quote": "Il comporte un édifice circulaire central entouré de maisons oblongues juxtaposées, aux murs curvilignes construit en moellons de granite.",
+      "source": {
+        "class": "curated",
+        "credit": "Contributeurs de Wikipédia",
+        "title": "Filitosa",
+        "url": "https://fr.wikipedia.org/wiki/Filitosa"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Juergen E. Walkowitz",
+      "credit": "Juergen E. Walkowitz · Public domain",
+      "kind": "Images",
+      "label": "Filitosa · Filitosa",
+      "license": "Public domain",
+      "place": "Filitosa",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/7/75/Filitosa.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Filitosa.jpg"
+    },
+    {
+      "author": "Jean-Pol GRANDMONT",
+      "credit": "Jean-Pol GRANDMONT · CC BY 3.0",
+      "kind": "Images",
+      "label": "Filitosa · Filitosa ( Corse-du-Sud ), France , the menhir Filitosa V.",
+      "license": "CC BY 3.0",
+      "place": "Filitosa",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Filitosa_V_JPG2.jpg/500px-Filitosa_V_JPG2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Filitosa_V_JPG2.jpg"
+    }
+  ],
+  "site": "Filitosa"
+}

@@ -1,0 +1,296 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "altun-ha-014a9ded",
+      "kind": "observation",
+      "note": "The Early Classic tomb F8/1 was capped with more than 8,000 chert flakes and 163 formal chert tools.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Altun Ha",
+      "quote": "The burial was capped with over 8,000 pieces of chert debitage and 163 formal chert tools.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Altun Ha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Altun_Ha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "altun-ha-1ae6227c",
+      "kind": "observation",
+      "note": "The site covers about 8 square kilometres.",
+      "old": -1,
+      "part": "layout",
+      "place": "Altun Ha",
+      "quote": "The site covers an area of about 8 square kilometres (3.1 sq mi).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Altun Ha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Altun_Ha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "altun-ha-1c9d52c1",
+      "kind": "interpretation",
+      "note": "The Belize National Institute of Culture and History identifies the jade head from Structure B-4 as the sun god Kinich Ahau.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Structure B-4",
+      "quote": "The Jade Head, depicting the sun god, Kinich Ahau, was found in Structure B4, at this site.",
+      "source": {
+        "class": "curated",
+        "credit": "National Institute of Culture and History (NICH) Belize",
+        "title": "Altun Ha - National Institute of Culture and History",
+        "url": "https://nichbelize.org/ia-sites/altun-ha/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal",
+        "bead"
+      ],
+      "id": "altun-ha-1f4beabc",
+      "kind": "observation",
+      "note": "An Early Classic offering held a claw-shaped bead of tumbaga, a gold-copper alloy.",
+      "old": -1,
+      "part": "finds",
+      "place": "Altun Ha",
+      "quote": "Excavations at Altun Ha, British Honduras (Belize), have yielded a claw-shaped bead of tumbaga, a gold-copper alloy, occurring as part of an Early Classic offering.",
+      "source": {
+        "class": "curated",
+        "credit": "Pendergast · 1970",
+        "title": "Tumbaga object from the Early Classic Period, found at Altun Ha, British Honduras (Belize)",
+        "url": "https://doi.org/10.1126/science.168.3927.116"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "altun-ha-50a90db6",
+      "kind": "phase",
+      "note": "Construction phase VII of Structure B-4, which contains Tomb B-4/7, is dated to about AD 600-650.",
+      "old": 1400,
+      "part": "construction sequence and reuse",
+      "place": "Structure B-4",
+      "quote": "Phase VII, the level where this tomb is, is dated to about 600−650, which is at the beginning of the Late Classic period.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Altun Ha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Altun_Ha"
+      },
+      "young": 1350
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "altun-ha-5495e38a",
+      "kind": "interpretation",
+      "note": "Pendergast dates the tumbaga cache to AD 500 or earlier by stratigraphy and radiocarbon and attributes the bead to the Cocle culture of central Panama by style.",
+      "old": -1,
+      "part": "finds",
+      "place": "Altun Ha",
+      "quote": "Stratigraphic evidence plus radiocarbon dates place the cache at or before A.D. 500, and stylistic elements indicate a source for the bead in the Coclé culture of central Panama.",
+      "source": {
+        "class": "curated",
+        "credit": "Pendergast · 1970",
+        "title": "Tumbaga object from the Early Classic Period, found at Altun Ha, British Honduras (Belize)",
+        "url": "https://doi.org/10.1126/science.168.3927.116"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "altun-ha-59395faf",
+      "kind": "phase",
+      "note": "Two round platforms in Zone C, structures C13 and C17, are the earliest structures and date to about 900-800 BC.",
+      "old": 2900,
+      "part": "construction sequence and reuse",
+      "place": "Altun Ha",
+      "quote": "The earliest structures found at Altun Ha, found in Zone C, are two round platforms that date to about BC 900−800, structures C13 and C17.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Altun Ha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Altun_Ha"
+      },
+      "young": 2800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel",
+        "remains"
+      ],
+      "id": "altun-ha-5b767051",
+      "kind": "observation",
+      "note": "The carved jade head from Tomb B-4/7 is 14.9 cm high, 45.9 cm round and weighs 4.42 kg; it lay at the pelvis of the skeleton.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Structure B-4",
+      "quote": "The head has a height of 14.9 cm, a circumference of 45.9 cm and a weight of 4.42 kg. It was placed at the pelvis of the body, with the face of the jade boulder facing the skull.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Altun Ha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Altun_Ha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "altun-ha-6680a22f",
+      "kind": "observation",
+      "note": "More than 500 mounds are recorded, in two main complexes and smaller mostly residential groups.",
+      "old": -1,
+      "part": "layout",
+      "place": "Altun Ha",
+      "quote": "Altun Ha contains over 500 identified mounds containing two main complexes with smaller groups, mostly residential, located within the site.",
+      "source": {
+        "class": "independent",
+        "credit": "The Mayan Ruins Website",
+        "title": "Altun Ha - The Mayan Ruins Website",
+        "url": "https://www.themayanruinswebsite.com/altun-ha.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "altun-ha-726d9f3a",
+      "kind": "observation",
+      "note": "A large reservoir at the site has a clay-lined bottom.",
+      "old": -1,
+      "part": "water management",
+      "place": "Altun Ha",
+      "quote": "There is a large reservoir that was constructed by the Maya, and lined with a clay bottom to hold water.",
+      "source": {
+        "class": "independent",
+        "credit": "The Mayan Ruins Website",
+        "title": "Altun Ha - The Mayan Ruins Website",
+        "url": "https://www.themayanruinswebsite.com/altun-ha.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "altun-ha-93d13810",
+      "kind": "observation",
+      "note": "More than 800 pieces of jade come from the site, over 60 of them carved.",
+      "old": -1,
+      "part": "finds",
+      "place": "Altun Ha",
+      "quote": "Over 800 pieces of jade have been recovered at the site. More than 60 of these pieces are carved.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Altun Ha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Altun_Ha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "altun-ha-9500652d",
+      "kind": "interpretation",
+      "note": "Later iconographic work cited on Wikipedia reads the jade head as the Jester God rather than the Sun God.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Structure B-4",
+      "quote": "More recent research, however, has shown that this interpretation may be incorrect: it suggests that this giant jade head is a Jester God.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Altun Ha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Altun_Ha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "relief"
+      ],
+      "id": "altun-ha-bd1321d6",
+      "kind": "observation",
+      "note": "Structure B-4 rises in tiers to 17 m; a broad stair leads to rooms divided by rectangular pillars on the first level, with stone masks along one riser.",
+      "old": -1,
+      "part": "architecture",
+      "place": "Structure B-4",
+      "quote": "This multi-tiered structure rises to a height of 55 feet/17 meters. A broad stairways lead to a number of rooms divided by rectangular pillars on the first level.A series of stone masks are interspersed across one of the risers.",
+      "source": {
+        "class": "independent",
+        "credit": "The Mayan Ruins Website",
+        "title": "Altun Ha - The Mayan Ruins Website",
+        "url": "https://www.themayanruinswebsite.com/altun-ha.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "altun-ha-d0f1fb74",
+      "kind": "observation",
+      "note": "Structure B-4 (the Temple of the Masonry Altars), the largest temple-pyramid at Altun Ha, is 16 m high.",
+      "old": -1,
+      "part": "general",
+      "place": "Structure B-4",
+      "quote": "The largest of Altun Ha's temple-pyramids, the \"Temple of the Masonry Altars\", is 16 metres (52 ft) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Altun Ha - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Altun_Ha"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Dylanpack",
+      "credit": "Dylanpack · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Altun Ha · Altun Ha face in rocks",
+      "license": "CC BY-SA 3.0",
+      "place": "Altun Ha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Altun_Ha_face.jpg/500px-Altun_Ha_face.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Altun_Ha_face.jpg"
+    },
+    {
+      "author": "DinkY2K",
+      "credit": "DinkY2K · CC BY 3.0",
+      "kind": "Images",
+      "label": "Altun Ha · Overview pan of Altun Ha site in Belize",
+      "license": "CC BY 3.0",
+      "place": "Altun Ha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Altun_Ha_overlook2009.jpg/500px-Altun_Ha_overlook2009.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Altun_Ha_overlook2009.jpg"
+    }
+  ],
+  "site": "Altun Ha"
+}

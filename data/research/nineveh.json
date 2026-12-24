@@ -1,0 +1,319 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nineveh-1fb3d810",
+      "kind": "interpretation",
+      "note": "Wikipedia's account, based on the palace reliefs, has the figures brought 50 km from quarries at Balatai and lifted 20 m, presumably by a ramp.",
+      "old": -1,
+      "part": "South West Palace",
+      "place": "Nineveh",
+      "quote": "These were transported 50 kilometres (31 mi) from quarries at Balatai, and they had to be lifted up 20 metres (66 ft) once they arrived at the site, presumably by a ramp.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nineveh",
+        "url": "https://en.wikipedia.org/wiki/Nineveh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "nineveh-2972ba61",
+      "kind": "observation",
+      "note": "Stone towers project from the retaining wall about every 18 m, topped with three-step merlons.",
+      "old": -1,
+      "part": "city wall",
+      "place": "Nineveh",
+      "quote": "The stone retaining wall had projecting stone towers spaced about every 18 metres (59 ft). The stone wall and towers were topped by three-step merlons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nineveh",
+        "url": "https://en.wikipedia.org/wiki/Nineveh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "nineveh-2eb56098",
+      "kind": "observation",
+      "note": "Sixteen bodies, eight adult males, four adolescents and four children, lay in the narrowed Halzi Gate passage.",
+      "old": -1,
+      "part": "Halzi Gate",
+      "place": "Nineveh",
+      "quote": "Within the reduced width of the gate passage were eight adult males, four adolescents and four children including one infant.",
+      "source": {
+        "class": "curated",
+        "credit": "Pickworth · 2005",
+        "title": "Excavations at Nineveh: The Halzi Gate",
+        "url": "https://doi.org/10.1017/S0021088900001406"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "nineveh-38c53545",
+      "kind": "observation",
+      "note": "The South West Palace measures about 503 by 242 m and had at least 80 rooms, many lined with sculpture.",
+      "old": -1,
+      "part": "South West Palace",
+      "place": "Nineveh",
+      "quote": "the plan of which has been mostly recovered and has overall dimensions of about 503 by 242 metres (1,650 ft × 794 ft). It had at least 80 rooms, many of which were lined with sculpture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nineveh",
+        "url": "https://en.wikipedia.org/wiki/Nineveh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "nineveh-5ad2cfab",
+      "kind": "observation",
+      "note": "The palace foundation of limestone blocks and mud bricks stood 22 m tall.",
+      "old": -1,
+      "part": "South West Palace",
+      "place": "Nineveh",
+      "quote": "The solid foundation was made out of limestone blocks and mud bricks; it was 22 metres (72 ft) tall.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nineveh",
+        "url": "https://en.wikipedia.org/wiki/Nineveh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar",
+        "mudbrick"
+      ],
+      "id": "nineveh-70b6ac2c",
+      "kind": "observation",
+      "note": "The wall is an ashlar stone retaining wall about 6 m high under a mudbrick wall about 10 m high and 15 m thick.",
+      "old": -1,
+      "part": "city wall",
+      "place": "Nineveh",
+      "quote": "the wall system consisted of an ashlar stone retaining wall about 6 metres (20 ft) high surmounted by a mudbrick wall about 10 metres (33 ft) high and 15 metres (49 ft) thick",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nineveh",
+        "url": "https://en.wikipedia.org/wiki/Nineveh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "megablock"
+      ],
+      "id": "nineveh-85607379",
+      "kind": "observation",
+      "note": "Colossal stone lamassu door figures weigh up to 30 t.",
+      "old": -1,
+      "part": "South West Palace",
+      "place": "Nineveh",
+      "quote": "Some of the principal doorways were flanked by colossal stone lamassu door figures weighing up to 30,000 kilograms (30 t)",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nineveh",
+        "url": "https://en.wikipedia.org/wiki/Nineveh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "nineveh-86b80267",
+      "kind": "observation",
+      "note": "Tell Kuyunjiq rises about 20 m above the plain and measures about 800 by 500 m.",
+      "old": -1,
+      "part": "Tell Kuyunjiq",
+      "place": "Nineveh",
+      "quote": "The ruin mound of Tell Kuyunjiq rises about 20 metres (66 ft) above the surrounding plain of the ancient city. It is quite broad, measuring about 800 by 500 metres",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nineveh",
+        "url": "https://en.wikipedia.org/wiki/Nineveh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nineveh-95a797c8",
+      "kind": "observation",
+      "note": "The ruins cover 750 hectares inside a 12 km fortification wall.",
+      "old": -1,
+      "part": "general",
+      "place": "Nineveh",
+      "quote": "within an area of 750 hectares (1,900 acres) circumscribed by a 12-kilometre (7.5 mi) fortification wall",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nineveh",
+        "url": "https://en.wikipedia.org/wiki/Nineveh"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "nineveh-bc1b560e",
+      "kind": "observation",
+      "note": "In the inner court of the Halzi Gate smoothly dressed orthostats lined the lower walls and bitumen-soaked reed membranes protected the mudbrick above.",
+      "old": -1,
+      "part": "Halzi Gate",
+      "place": "Nineveh",
+      "quote": "smoothly dressed orthostats lined the lower walls of the gate's large inner court and sophisticated waterproof membranes of bitumen-soaked reeds protected the mud-brick superstructures",
+      "source": {
+        "class": "curated",
+        "credit": "Pickworth · 2005",
+        "title": "Excavations at Nineveh: The Halzi Gate",
+        "url": "https://doi.org/10.1017/S0021088900001406"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nineveh-c81869c1",
+      "kind": "observation",
+      "note": "Imagery from 2013 shows surface damage over some 375 ha, about 35 per cent of the 1067 ha city.",
+      "old": -1,
+      "part": "present state",
+      "place": "Nineveh",
+      "quote": "The full extent of the ancient city was calculated to be approximately 1067ha, and the 2013 imagery shows surface damage of various types across some 375ha—around 35 per cent of the city.",
+      "source": {
+        "class": "curated",
+        "credit": "Campana, Sordini, Berlioz et al. · 2022",
+        "title": "Remote sensing and ground survey of archaeological damage and destruction at Nineveh during the ISIS occupation",
+        "url": "https://doi.org/10.15184/aqy.2022.14"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "nineveh-cbd4444e",
+      "kind": "observation",
+      "note": "A water tunnel 135 feet long passes through a 100-foot-thick section of the defensive wall.",
+      "old": -1,
+      "part": "water management",
+      "place": "Nineveh",
+      "quote": "they unearthed a 135-foot-long water tunnel that passed directly through a section of the 100-foot-thick defensive wall",
+      "source": {
+        "class": "curated",
+        "credit": "Urbanus, Archaeology Magazine · 2024",
+        "title": "The Assyrian Renaissance",
+        "url": "https://archaeology.org/issues/july-august-2024/features/the-assyrian-renaissance/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nineveh-d147eca7",
+      "kind": "phase",
+      "note": "Building work at the Halzi Gate is dated to the reign of Sennacherib, 704-681 BC.",
+      "old": 2704,
+      "part": "construction sequence and reuse",
+      "place": "Nineveh",
+      "quote": "the earlier attention to detail seen in building work of Sennacherib's reign (704–681 BC)",
+      "source": {
+        "class": "curated",
+        "credit": "Pickworth · 2005",
+        "title": "Excavations at Nineveh: The Halzi Gate",
+        "url": "https://doi.org/10.1017/S0021088900001406"
+      },
+      "young": 2681
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nineveh-d696097b",
+      "kind": "phase",
+      "note": "Between 4500 and 4000 BC the settlement grew to 40 hectares.",
+      "old": 6500,
+      "part": "construction sequence and reuse",
+      "place": "Nineveh",
+      "quote": "During the period between 4500 and 4000 BC it grew to 40 hectares in size.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nineveh",
+        "url": "https://en.wikipedia.org/wiki/Nineveh"
+      },
+      "young": 6000
+    }
+  ],
+  "images": [
+    {
+      "author": "Anthony Huan",
+      "credit": "Anthony Huan · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Nineveh · 2018 Ashurbanipal - Nineveh",
+      "license": "CC BY-SA 2.0",
+      "place": "Nineveh",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/2018_Ashurbanipal_-_Nineveh.jpg/500px-2018_Ashurbanipal_-_Nineveh.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2018_Ashurbanipal_-_Nineveh.jpg"
+    },
+    {
+      "author": "Vassil",
+      "credit": "Vassil · CC0",
+      "kind": "Images",
+      "label": "Nineveh · Beveled rim bowl. Clay, from Nineveh, Late Uruk Period, 3300-3100 BC. British Museum, room 56, ME 138746.",
+      "license": "CC0",
+      "place": "Nineveh",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/British_Museum_Middle_east_14022019_Beveled_rim_bowl_Nineveh_Late_Uruk_Period_3672.jpg/500px-British_Museum_Middle_east_14022019_Beveled_rim_bowl_Nineveh_Late_Uruk_Period_3672.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:British_Museum_Middle_east_14022019_Beveled_rim_bowl_Nineveh_Late_Uruk_Period_3672.jpg"
+    },
+    {
+      "author": "(Mu-tamajo) むーたんじょ",
+      "credit": "(Mu-tamajo) むーたんじょ · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nineveh · John Martin, C.E.1829 (H.E.11,829)",
+      "license": "CC BY-SA 4.0",
+      "place": "Nineveh",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Fall_of_nineveh.jpg/500px-Fall_of_nineveh.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Fall_of_nineveh.jpg"
+    },
+    {
+      "author": "Omar Siddeeq Yousif",
+      "credit": "Omar Siddeeq Yousif · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nineveh · Nineveh - Mashki Gate",
+      "license": "CC BY-SA 4.0",
+      "place": "Nineveh",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Nineveh_-_Mashki_Gate.jpg/500px-Nineveh_-_Mashki_Gate.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nineveh_-_Mashki_Gate.jpg"
+    }
+  ],
+  "site": "Nineveh"
+}

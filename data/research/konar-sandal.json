@@ -1,0 +1,285 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "konar-sandal-0ec0eefb",
+      "kind": "phase",
+      "note": "Construction on the North mound dates only generally to the 3rd millennium BC.",
+      "old": 5000,
+      "part": "Konar Sandal North platforms",
+      "place": "Konar Sandal",
+      "quote": "The dating of construction on Konar Sandal North is unclear aside from generally being from the 3rd millennium BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Konar Sandal",
+        "url": "https://en.wikipedia.org/wiki/Konar_Sandal"
+      },
+      "young": 4000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "konar-sandal-17fc9e48",
+      "kind": "interpretation",
+      "note": "Madjidzadeh estimates the platform required four to five million bricks and reads it as a sacred structure like Sumerian ziggurats.",
+      "old": -1,
+      "part": "Konar Sandal North platforms",
+      "place": "Konar Sandal",
+      "quote": "the enormous ziggurat at Konar Sandal A was a tremendous feat of engineering that required four to five million bricks",
+      "source": {
+        "class": "independent",
+        "credit": "Covington, Saudi Aramco World · 2004",
+        "title": "What Was Jiroft?",
+        "url": "https://archive.aramcoworld.com/issue/200405/what.was.jiroft.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "konar-sandal-22b48fc2",
+      "kind": "observation",
+      "note": "The 2004 account reports a city 1.5 km across, a two-story citadel and a fortress wall 10.5 m thick.",
+      "old": -1,
+      "part": "Konar Sandal South",
+      "place": "Konar Sandal",
+      "quote": "the remains of a city a kilometer and a half (.92 mi) in diameter, an unusual two-story citadel surrounded by a fortress wall 10.5 meters (34') thick",
+      "source": {
+        "class": "independent",
+        "credit": "Covington, Saudi Aramco World · 2004",
+        "title": "What Was Jiroft?",
+        "url": "https://archive.aramcoworld.com/issue/200405/what.was.jiroft.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "konar-sandal-3149aeca",
+      "kind": "observation",
+      "note": "Konar Sandal South has an upper town with a medium-sized mudbrick building and a large lower town mostly under farmland.",
+      "old": -1,
+      "part": "Konar Sandal South",
+      "place": "Konar Sandal",
+      "quote": "This mound consist of an upper town, with a medium-sized mudbrick building (termed a Citadel by the excavators), and a sizable surrounding lower town. The lower town is largely covered by modern agriculture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Konar Sandal",
+        "url": "https://en.wikipedia.org/wiki/Konar_Sandal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "mudbrick"
+      ],
+      "id": "konar-sandal-4023a512",
+      "kind": "phase",
+      "note": "The South citadel was ringed by a monumental brick wall; several rooms date by radiocarbon to 2500-2200 BC.",
+      "old": 4500,
+      "part": "Konar Sandal South",
+      "place": "Konar Sandal",
+      "quote": "the citadel there had once been surrounded by a monumental wall of brick and had several rooms that through radiocarbon analysis have been dated to between 2500 and 2200 B.C.",
+      "source": {
+        "class": "independent",
+        "credit": "Ratti, National Geographic · 2021",
+        "title": "Buried for 4,000 years, this ancient culture could expand the 'Cradle of Civilization'",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/jiroft-culture-iran-lost-civilzation"
+      },
+      "young": 4200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick",
+        "steppyr"
+      ],
+      "id": "konar-sandal-7a5754fe",
+      "kind": "observation",
+      "note": "The top of the North mound holds two mudbrick platforms, the upper 150 by 150 m, the lower 300 by 300 m and 6.5 m high.",
+      "old": -1,
+      "part": "Konar Sandal North platforms",
+      "place": "Konar Sandal",
+      "quote": "The top of the mound holds two mudbrick platforms, the upper 150 meters by 150 meters and the lower 300 meters by 300 meters and 6.5 meters high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Konar Sandal",
+        "url": "https://en.wikipedia.org/wiki/Konar_Sandal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "konar-sandal-85a10c91",
+      "kind": "observation",
+      "note": "Niched buttresses projecting 4 m and 8 m wide face the upper platform; semicircular buttresses 4 m across, 1 m apart, face the lower.",
+      "old": -1,
+      "part": "Konar Sandal North platforms",
+      "place": "Konar Sandal",
+      "quote": "The upper platform is faced by niched buttresses that extend 4 meters and are 8 meters wide. The lower platform is faced by engaged semi-circular buttresses with a diameter of 4 meters spaced 1 meter apart.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Konar Sandal",
+        "url": "https://en.wikipedia.org/wiki/Konar_Sandal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "konar-sandal-93c8acc8",
+      "kind": "observation",
+      "note": "The site has two mounds a few km apart, North 13 m and South 21 m high; North is about 300 by 300 m.",
+      "old": -1,
+      "part": "general",
+      "place": "Konar Sandal",
+      "quote": "The site consists of two mounds a few kilometers apart, called Konar Sandal North and Konar Sandal South with a height of 13 and 21 meters, respectively. Konar Sandal North, the larger of the two, has an area of about 300 meters by 300 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Konar Sandal",
+        "url": "https://en.wikipedia.org/wiki/Konar_Sandal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "konar-sandal-beb5c593",
+      "kind": "observation",
+      "note": "The excavator's 2004 account gives the platform as 17 m high and 400 m a side at the base.",
+      "old": -1,
+      "part": "Konar Sandal North platforms",
+      "place": "Konar Sandal",
+      "quote": "a ziggurat resembling Sumerian ones that is among the largest in the ancient world—17 meters (54') high and 400 meters (1280') on each side at the base",
+      "source": {
+        "class": "independent",
+        "credit": "Covington, Saudi Aramco World · 2004",
+        "title": "What Was Jiroft?",
+        "url": "https://archive.aramcoworld.com/issue/200405/what.was.jiroft.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "konar-sandal-bf38c92a",
+      "kind": "observation",
+      "note": "A fragment of a baked clay tablet with writing lay in an entrance to the South citadel.",
+      "old": -1,
+      "part": "Konar Sandal South",
+      "place": "Konar Sandal",
+      "quote": "In one of the entrances to the citadel of Konar Sandal South, scholars found a fragment from a baked clay tablet inscribed with writing.",
+      "source": {
+        "class": "independent",
+        "credit": "Ratti, National Geographic · 2021",
+        "title": "Buried for 4,000 years, this ancient culture could expand the 'Cradle of Civilization'",
+        "url": "https://www.nationalgeographic.com/history/history-magazine/article/jiroft-culture-iran-lost-civilzation"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "konar-sandal-c3902412",
+      "kind": "interpretation",
+      "note": "The authenticity of the 'geometric' inscribed bricks from a nearby garden kiln is disputed.",
+      "old": -1,
+      "part": "finds",
+      "place": "Konar Sandal",
+      "quote": "There has been controversy as well about whether the tables themselves are forgeries.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Konar Sandal",
+        "url": "https://en.wikipedia.org/wiki/Konar_Sandal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "konar-sandal-ce51ecd4",
+      "kind": "observation",
+      "note": "Flash floods in 2000 stripped topsoil from thousands of tombs along the Halil River.",
+      "old": -1,
+      "part": "general",
+      "place": "Konar Sandal",
+      "quote": "In 2000, flash floods along the Halil River swept the topsoil off thousands of previously unknown tombs.",
+      "source": {
+        "class": "independent",
+        "credit": "Covington, Saudi Aramco World · 2004",
+        "title": "What Was Jiroft?",
+        "url": "https://archive.aramcoworld.com/issue/200405/what.was.jiroft.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "konar-sandal-d58e2d98",
+      "kind": "observation",
+      "note": "Three sides of the North mound have been cut away by mining of agricultural material.",
+      "old": -1,
+      "part": "present state",
+      "place": "Konar Sandal",
+      "quote": "Three sides of the mound have been heavily damaged by the mining of agricultural material.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Konar Sandal",
+        "url": "https://en.wikipedia.org/wiki/Konar_Sandal"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "konar-sandal-f61a2756",
+      "kind": "phase",
+      "note": "Radiocarbon dates place Konar Sandal South between 2880 and 2200 BC.",
+      "old": 4880,
+      "part": "Konar Sandal South",
+      "place": "Konar Sandal",
+      "quote": "Radiocarbon dating (calibration method is unclear) date it to between 2880 and 2200 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Konar Sandal",
+        "url": "https://en.wikipedia.org/wiki/Konar_Sandal"
+      },
+      "young": 4200
+    }
+  ],
+  "images": [
+    {
+      "author": "Mhsheikholeslami",
+      "credit": "Mhsheikholeslami · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Konar Sandal · This is a photo of a monument in Iran identified by the ID",
+      "license": "CC BY-SA 4.0",
+      "place": "Konar Sandal",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Konar_Sandal_B-_South_mound-_Jiroft-Kerman-ID510-_%D8%AA%D9%85_%DA%A9%D9%86%D8%A7%D8%B1_%D8%B5%D9%86%D8%AF%D9%84_%D8%A8_-%D8%AA%D9%BE%D9%87_%D8%AA%D9%88%D8%AC%D8%A7-%D8%AA%D9%BE%D9%87_%DA%86%D9%86%D9%88%D8%A8%DB%8C.jpg/500px-Konar_Sandal_B-_South_mound-_Jiroft-Kerman-ID510-_%D8%AA%D9%85_%DA%A9%D9%86%D8%A7%D8%B1_%D8%B5%D9%86%D8%AF%D9%84_%D8%A8_-%D8%AA%D9%BE%D9%87_%D8%AA%D9%88%D8%AC%D8%A7-%D8%AA%D9%BE%D9%87_%DA%86%D9%86%D9%88%D8%A8%DB%8C.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Konar_Sandal_B-_South_mound-_Jiroft-Kerman-ID510-_%D8%AA%D9%85_%DA%A9%D9%86%D8%A7%D8%B1_%D8%B5%D9%86%D8%AF%D9%84_%D8%A8_-%D8%AA%D9%BE%D9%87_%D8%AA%D9%88%D8%AC%D8%A7-%D8%AA%D9%BE%D9%87_%DA%86%D9%86%D9%88%D8%A8%DB%8C.jpg"
+    }
+  ],
+  "site": "Konar Sandal"
+}

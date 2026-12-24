@@ -1,0 +1,318 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "sanxingdui-0f6d8f78",
+      "kind": "observation",
+      "note": "Canals 20 to 25 m wide and 2 to 3 m deep surround the walls.",
+      "old": -1,
+      "part": "water management",
+      "place": "Sanxingdui",
+      "quote": "The walls were surrounded by canals 25–20 metres (82–66 ft) wide and 2–3 metres (6 ft 7 in – 9 ft 10 in) deep.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Sanxingdui",
+        "url": "https://en.wikipedia.org/wiki/Sanxingdui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "metal"
+      ],
+      "id": "sanxingdui-123166c3",
+      "kind": "observation",
+      "note": "Many bronze faces carry paint traces: black on the eyes and eyebrows, vermilion on the lips, nostrils and ear holes.",
+      "old": -1,
+      "part": "bronzes",
+      "place": "Sanxingdui",
+      "quote": "Many Sanxingdui bronze faces had traces of paint smears: black on the disproportionately large eyes and eyebrows, and vermilion on the lips, nostrils, and ear holes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Sanxingdui",
+        "url": "https://en.wikipedia.org/wiki/Sanxingdui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "sanxingdui-1827e6ba",
+      "kind": "observation",
+      "note": "Buildings were timber-framed adobe halls; the largest was about 200 m2.",
+      "old": -1,
+      "part": "buildings",
+      "place": "Sanxingdui",
+      "quote": "The structures were timber-framed adobe rectangular halls. The largest was a meeting hall about 200 m2 (2,200 sq ft).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Sanxingdui",
+        "url": "https://en.wikipedia.org/wiki/Sanxingdui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sanxingdui-19b64032",
+      "kind": "observation",
+      "note": "The walls are 40 m wide at the base and 20 m at the top, and 8 to 10 m high.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Sanxingdui",
+      "quote": "The city walls were 40 metres (130 ft) at the base and 20 metres (66 ft) at the top, varying in height from 8–10 metres (26–33 ft).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Sanxingdui",
+        "url": "https://en.wikipedia.org/wiki/Sanxingdui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sanxingdui-3160507f",
+      "kind": "observation",
+      "note": "Silk residues and silk traces survive on the surfaces of bronzes and jades in the pits.",
+      "old": -1,
+      "part": "pits",
+      "place": "Sanxingdui",
+      "quote": "At the Sanxingdui sacrificial pits, post-incineration silk residues and silk traces attached to the surfaces of bronzes and jades were found",
+      "source": {
+        "class": "curated",
+        "credit": "Zheng Hailing, Yang Ruling, Guo Jianbo et al. · 2024",
+        "title": "Evidence of the use of silk by bronze age civilization for sacrificial purposes in the Yangtze River basin of China",
+        "url": "https://doi.org/10.1038/s41598-024-78687-7"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "sanxingdui-5cbf38a6",
+      "kind": "phase",
+      "note": "Radiocarbon dating of pit K4 gives 3,148 to 2,966 cal BP.",
+      "old": 3198,
+      "part": "chronology",
+      "place": "Sanxingdui",
+      "quote": "The brief excavation reports of the sacrificial area and sacrificial pit K4 have been published, respectively, confirming that the 14 C dating of K4 is 3,148–2,966 cal",
+      "source": {
+        "class": "curated",
+        "credit": "Chen Ruru, Xie Zhenbin, Xiao Qing et al. · 2024",
+        "title": "Insight into the microbial diversity and community in the sacrificial pits of Sanxingdui site (Sichuan, China)",
+        "url": "https://doi.org/10.3389/fmicb.2024.1489025"
+      },
+      "young": 3016
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sanxingdui-8e601afa",
+      "kind": "phase",
+      "note": "Excavation shows a walled city founded about 1600 BC.",
+      "old": 3600,
+      "part": "chronology",
+      "place": "Sanxingdui",
+      "quote": "Archaeological digs at the site showed evidence of a walled city founded c. 1,600 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Sanxingdui",
+        "url": "https://en.wikipedia.org/wiki/Sanxingdui"
+      },
+      "young": 3600
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "sanxingdui-8f02bada",
+      "kind": "observation",
+      "note": "A gold mask found in 2021 is about 84% gold and weighs 280 grams.",
+      "old": -1,
+      "part": "pits",
+      "place": "Sanxingdui",
+      "quote": "The mask is estimated to be made from 84% gold and weighs 280 grams (9.9 oz).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Sanxingdui",
+        "url": "https://en.wikipedia.org/wiki/Sanxingdui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sanxingdui-a76ca385",
+      "kind": "interpretation",
+      "note": "A 2023 soil study found the objects were burned elsewhere before burial, which is read as support for the pits being offering deposits.",
+      "old": -1,
+      "part": "interpretation",
+      "place": "Sanxingdui",
+      "quote": "A 2023 soil study found that the objects had been burned elsewhere before they were buried, which supports the view that the pits were used for ritual offerings.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Sanxingdui",
+        "url": "https://en.wikipedia.org/wiki/Sanxingdui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "metal"
+      ],
+      "id": "sanxingdui-b8d197c5",
+      "kind": "observation",
+      "note": "A bronze standing figure is 260 cm high and weighs 180 kg; a bronze tree with birds is 396 cm high.",
+      "old": -1,
+      "part": "bronzes",
+      "place": "Sanxingdui",
+      "quote": "such as the world's oldest life-sized standing human statue (260 centimetres [100 in] high, 180 kilograms (400 lb)), and a bronze tree with birds, flowers, and ornaments (396 centimetres [156 in])",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Sanxingdui",
+        "url": "https://en.wikipedia.org/wiki/Sanxingdui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal",
+        "ceramic"
+      ],
+      "id": "sanxingdui-db9bc854",
+      "kind": "observation",
+      "note": "Six further pits, K3 to K8, were found by 2019 and excavated in 2020; the pits contain ivory, seashells, bronzes, pottery, jade, stone, gold, bone and horn.",
+      "old": -1,
+      "part": "pits",
+      "place": "Sanxingdui",
+      "quote": "The artifacts unearthed from the sacrificial pits include ivory, seashells, bronzes, pottery, jade, stone, gold, bone, and horn products.",
+      "source": {
+        "class": "curated",
+        "credit": "Chen Ruru, Xie Zhenbin, Xiao Qing et al. · 2024",
+        "title": "Insight into the microbial diversity and community in the sacrificial pits of Sanxingdui site (Sichuan, China)",
+        "url": "https://doi.org/10.3389/fmicb.2024.1489025"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sanxingdui-dbdafc2b",
+      "kind": "interpretation",
+      "note": "Proposed causes for the end of the culture include flooding and an earthquake, for which evidence is reported, or invasion.",
+      "old": -1,
+      "part": "interpretation",
+      "place": "Sanxingdui",
+      "quote": "Speculation regarding the end of the Sanxingdui culture includes that it might have been the result of natural disasters (evidence of massive flooding and an earthquake were found), or invasion by another culture.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Sanxingdui",
+        "url": "https://en.wikipedia.org/wiki/Sanxingdui"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "sanxingdui-f1ffc7ac",
+      "kind": "observation",
+      "note": "Most objects in the pits show burning, and layers of ash lie above the layers of objects in several pits.",
+      "old": -1,
+      "part": "pits",
+      "place": "Sanxingdui",
+      "quote": "Most of the artifacts showed signs of burning, and layers of ash were found above layers of artifacts in several pits",
+      "source": {
+        "class": "curated",
+        "credit": "Zheng Hailing, Yang Ruling, Guo Jianbo et al. · 2024",
+        "title": "Evidence of the use of silk by bronze age civilization for sacrificial purposes in the Yangtze River basin of China",
+        "url": "https://doi.org/10.1038/s41598-024-78687-7"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sanxingdui-f8179a80",
+      "kind": "observation",
+      "note": "The trapezoidal walled city has east and south walls 2,000 m long and a west wall 1,600 m long, enclosing 3.6 km2.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Sanxingdui",
+      "quote": "The trapezoidal city has an east wall 2,000 metres (6,600 ft), south wall 2,000 metres (6,600 ft), west wall 1,600 metres (5,200 ft) enclosing 3.6 square kilometres (1.4 sq mi), similar in scale to the inner city of the Zhengzhou Shang City.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Sanxingdui",
+        "url": "https://en.wikipedia.org/wiki/Sanxingdui"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Gary Todd",
+      "credit": "Gary Todd · CC0",
+      "kind": "Images",
+      "label": "Sanxingdui · Sanxingdui Museum Gallery 1, Sichuan Province, 2010. Complete indexed photo collection at WorldHistoryPics.com.",
+      "license": "CC0",
+      "place": "Sanxingdui",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Bronze_Ge_Dagger-axe%2C_Sanxingdui_1.jpg/500px-Bronze_Ge_Dagger-axe%2C_Sanxingdui_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bronze_Ge_Dagger-axe,_Sanxingdui_1.jpg"
+    },
+    {
+      "author": "momo",
+      "credit": "momo · CC BY 2.0",
+      "kind": "Images",
+      "label": "Sanxingdui · The figure is hollow inside with a total height of 2.62 m and the height of the human part measures 1.72 m. The figure wore three layers of clothing with a ribbon, and bracelets on both hands and…",
+      "license": "CC BY 2.0",
+      "place": "Sanxingdui",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Bronze_Standing_Figure.jpg/500px-Bronze_Standing_Figure.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bronze_Standing_Figure.jpg"
+    },
+    {
+      "author": "Nishanshaman",
+      "credit": "Nishanshaman · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Sanxingdui · Bronze head from the thirteenth or twelfth century BCE, excavated in 1986 from Sanxingdui Pit 1 near Chengdu in Sichuan province, China. Height 27 cm, greatest width 22.8 cm, width at top of head 15…",
+      "license": "CC BY-SA 3.0",
+      "place": "Sanxingdui",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Bronze_head_from_Sanxingdui.JPG/500px-Bronze_head_from_Sanxingdui.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Bronze_head_from_Sanxingdui.JPG"
+    },
+    {
+      "author": "momo",
+      "credit": "momo · CC BY 2.0",
+      "kind": "Images",
+      "label": "Sanxingdui · Sanxingdui bronze head wearing a gold foil mask.",
+      "license": "CC BY 2.0",
+      "place": "Sanxingdui",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Gold_Mask_%28%E9%BB%84%E9%87%91%E9%9D%A2%E7%BD%A9%29.jpg/500px-Gold_Mask_%28%E9%BB%84%E9%87%91%E9%9D%A2%E7%BD%A9%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Gold_Mask_(%E9%BB%84%E9%87%91%E9%9D%A2%E7%BD%A9).jpg"
+    }
+  ],
+  "site": "Sanxingdui"
+}

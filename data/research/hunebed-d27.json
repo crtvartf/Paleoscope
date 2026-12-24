@@ -1,0 +1,314 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "megablock"
+      ],
+      "id": "hunebed-d27-0dcd5c22",
+      "kind": "observation",
+      "note": "D27 is the biggest hunebed of the Netherlands: 22.5 metres long, with 9 capstones, 26 side stones and 2 end stones.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Hunebed D27",
+      "quote": "The hunebed dolmen D27 is the biggest hunebed of the Netherlands. It measures 22.5 metres (74 ft) and has 9 capstones, 26 side stones and 2 keystones.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Borger, Netherlands",
+        "url": "https://en.wikipedia.org/wiki/Borger,_Netherlands"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "hunebed-d27-2139e334",
+      "kind": "phase",
+      "note": "The funnel beaker pottery falls in Brindley stages 2-5 and 7, about 3470-2760 BC.",
+      "old": 5470,
+      "part": "construction sequence and reuse",
+      "place": "Hunebed D27",
+      "quote": "Die Keramik datiert in die Stufen 2–5 und 7 des von Anna Brindley aufgestellten typologischen Systems der Trichterbecher-Westgruppe. Dies entspricht etwa dem Zeitraum 3470–2760 v. Chr.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Großsteingrab Borger (de)",
+        "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fsteingrab_Borger"
+      },
+      "young": 4760
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "hunebed-d27-2b9f901f",
+      "kind": "observation",
+      "note": "Cremated bone weighing 223 g came from the tomb, from two individuals of undetermined sex.",
+      "old": -1,
+      "part": "burials",
+      "place": "Hunebed D27",
+      "quote": "Aus dem Grab stammen Reste von Leichenbrand. Die geborgene Menge betrug 223 g. Die Knochen gehörten zu zwei Individuen unbestimmten Geschlechts.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Großsteingrab Borger (de)",
+        "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fsteingrab_Borger"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "hunebed-d27-3429d9d6",
+      "kind": "observation",
+      "note": "A ground scan shows a cobble floor 30 or 40 centimetres below the hunebed, with structures beneath it.",
+      "old": -1,
+      "part": "floor",
+      "place": "Hunebed D27",
+      "quote": "Het toont aan dat er dertig of veertig centimeter onder het hunebed een keienvloer is met daaronder structuren.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "D27 (hunebed) (nl)",
+        "url": "https://nl.wikipedia.org/wiki/D27_(hunebed)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hunebed-d27-3700f358",
+      "kind": "observation",
+      "note": "The tomb was restored in 1937 and 1992.",
+      "old": -1,
+      "part": "present state",
+      "place": "Hunebed D27",
+      "quote": "1937 und 1992 wurde das Grab restauriert.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Großsteingrab Borger (de)",
+        "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fsteingrab_Borger"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "hunebed-d27-6f66cf83",
+      "kind": "observation",
+      "note": "The largest stone ever used in a Dutch hunebed lies here, estimated at 20,000 kilo.",
+      "old": -1,
+      "part": "capstones",
+      "place": "Hunebed D27",
+      "quote": "De grootste steen die ooit in een Nederlands hunebed is verwerkt, ligt hier en hij weegt naar schatting 20.000 kilo.",
+      "source": {
+        "class": "curated",
+        "credit": "Museumvereniging · Hunebedcentrum",
+        "title": "D27, het grootste hunebed van Nederland",
+        "url": "https://www.museum.nl/en/hunebedcentrum/showpiece/hunebed-d27"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "hunebed-d27-9e7de611",
+      "kind": "observation",
+      "note": "Cup-marks were found on the hunebed in 2018.",
+      "old": -1,
+      "part": "surface",
+      "place": "Hunebed D27",
+      "quote": "In 2018 werden napjes op het hunebed ontdekt",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "D27 (hunebed) (nl)",
+        "url": "https://nl.wikipedia.org/wiki/D27_(hunebed)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hunebed-d27-a1575855",
+      "kind": "observation",
+      "note": "In 1878 the three eastern capstones had slipped off their uprights and the fourth lay on the ground.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Hunebed D27",
+      "quote": "De drie dekstenen aan de oostkant waren van de draagstenen gegleden, de vierde lag op de grond.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "D27 (hunebed) (nl)",
+        "url": "https://nl.wikipedia.org/wiki/D27_(hunebed)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "hunebed-d27-c05233d6",
+      "kind": "observation",
+      "note": "The kerb stones were all removed by 1835, though their sockets were still visible then.",
+      "old": -1,
+      "part": "kerb",
+      "place": "Hunebed D27",
+      "quote": "Nach einem Bericht von R. Westerhoff waren die Steine 1835 bereits alle entfernt worden, ihre Standspuren waren aber noch deutlich zu erkennen.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Großsteingrab Borger (de)",
+        "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fsteingrab_Borger"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen",
+        "megablock"
+      ],
+      "id": "hunebed-d27-c6a6493c",
+      "kind": "observation",
+      "note": "The chamber is 22.6 m long and about 4.1 m wide, of 26 side stones, one end stone at each short side and nine capstones.",
+      "old": -1,
+      "part": "chamber",
+      "place": "Hunebed D27",
+      "quote": "Die Grabkammer hat eine Länge von 22,6 m und eine Breite von etwa 4,1 m. Sie besteht aus 26 Wandsteinen an den Langseiten, je einem Abschlussstein an den Schmalseiten und neun Decksteinen.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Großsteingrab Borger (de)",
+        "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fsteingrab_Borger"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "hunebed-d27-d214f741",
+      "kind": "observation",
+      "note": "In 1685 Brongersma found pebbles laid side by side like a pavement, with many round pots beneath.",
+      "old": -1,
+      "part": "floor",
+      "place": "Hunebed D27",
+      "quote": "Ze vond veel kiezelstenen die straatgewijs naast elkaar waren gelegd. Daaronder trof ze vele ronde potten met een bruinblauwe of donkerrode kleur.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "D27 (hunebed) (nl)",
+        "url": "https://nl.wikipedia.org/wiki/D27_(hunebed)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "hunebed-d27-edf9f514",
+      "kind": "observation",
+      "note": "Capstones 5 and 6 are two halves of one stone.",
+      "old": -1,
+      "part": "capstones",
+      "place": "Hunebed D27",
+      "quote": "Van Giffen vermeldt dat dekstenen 5 en 6 twee helften van één steen zijn.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "D27 (hunebed) (nl)",
+        "url": "https://nl.wikipedia.org/wiki/D27_(hunebed)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "dolmen"
+      ],
+      "id": "hunebed-d27-f4b6497f",
+      "kind": "observation",
+      "note": "The entrance is in the middle of the south side, fronted by a passage of two pairs of uprights and a capstone.",
+      "old": -1,
+      "part": "passage",
+      "place": "Hunebed D27",
+      "quote": "An der Mitte der südlichen Langseite befindet sich der Zugang zur Kammer. Diesem ist ein Gang aus zwei Wandsteinpaaren und einem Deckstein vorgelagert.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Großsteingrab Borger (de)",
+        "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fsteingrab_Borger"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "remains"
+      ],
+      "id": "hunebed-d27-fcc7c885",
+      "kind": "observation",
+      "note": "Pottery and bones found in 1984 were dated to the Bronze Age, later than expected.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Hunebed D27",
+      "quote": "In 1984, a local youth found some pottery and bones. The artefacts were analysed and surprisingly dated from the Bronze Age which was much later than expected.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Borger, Netherlands",
+        "url": "https://en.wikipedia.org/wiki/Borger,_Netherlands"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Gouwenaar",
+      "credit": "Gouwenaar · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Hunebed D27 · Tumulus between Borger and Drouwen",
+      "license": "CC BY-SA 4.0",
+      "place": "Hunebed D27",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/20192206_Grafheuvel_tussen_Borger_en_Drouwen.jpg/500px-20192206_Grafheuvel_tussen_Borger_en_Drouwen.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:20192206_Grafheuvel_tussen_Borger_en_Drouwen.jpg"
+    },
+    {
+      "author": "Michielverbeek",
+      "credit": "Michielverbeek · CC BY 4.0",
+      "kind": "Images",
+      "label": "Hunebed D27 · Borger, reformed church: the Willibrorduskerk",
+      "license": "CC BY 4.0",
+      "place": "Hunebed D27",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Borger%2C_de_Hervormde_Willibrorduskerk_RM9897_IMG_1038_2024-05-12_12.23.jpg/500px-Borger%2C_de_Hervormde_Willibrorduskerk_RM9897_IMG_1038_2024-05-12_12.23.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Borger,_de_Hervormde_Willibrorduskerk_RM9897_IMG_1038_2024-05-12_12.23.jpg"
+    },
+    {
+      "author": "Alex Hoekerd",
+      "credit": "Alex Hoekerd · CC0",
+      "kind": "Images",
+      "label": "Hunebed D27 · Hunebedcentrum",
+      "license": "CC0",
+      "place": "Hunebed D27",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Het_grootste_Hunebed.jpg/500px-Het_grootste_Hunebed.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Het_grootste_Hunebed.jpg"
+    }
+  ],
+  "site": "Hunebed D27"
+}

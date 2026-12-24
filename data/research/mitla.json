@@ -1,0 +1,319 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mitla-0630ba7c",
+      "kind": "phase",
+      "note": "The INAH-UNAM geophysical team dates the South Group, probably the earliest, to the Classic period (200 to 800 AD), followed by the Calvario and Arroyo groups and then the Columns and Church groups.",
+      "old": 1800,
+      "part": "construction sequence and reuse",
+      "place": "Mitla",
+      "quote": "“El Grupo del Sur es, probablemente, el más antiguo de Mitla, y data del periodo Clásico (200-800 d.C.), de ahí que el asentamiento se expandió hacia el otro lado del río, en los grupos del Calvario y El Arroyo; después, vendrían los grupos de las Columnas y de la Iglesia.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Determinan la configuración subterránea de Mitla, la antigua ciudad zapoteca de Lyobaa o “Casa de tumbas”",
+        "url": "https://inah.gob.mx/boletines/determinan-la-configuracion-subterranea-de-mitla-la-antigua-ciudad-zapoteca-de-lyobaa-o-casa-de-tumbas"
+      },
+      "young": 1200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "mitla-1892d14e",
+      "kind": "observation",
+      "note": "Part of the settlement is buried under a large rock-avalanche deposit laid down between 900 and 1520 AD.",
+      "old": 1100,
+      "part": "landslide deposits",
+      "place": "Mitla",
+      "quote": "Moreover, our data indicate that part of the original Mitla settlement lies buried under a large rock‐avalanche deposit produced sometime during the post‐Classic period (900–1520 AD).",
+      "source": {
+        "class": "curated",
+        "credit": "Garduño-Monroy, Macías, Morelli, Figueroa-Soto et al. · 2020",
+        "title": "Landslide impact on the archaeological site of Mitla, Oaxaca",
+        "url": "https://doi.org/10.1002/gea.21790"
+      },
+      "young": 480
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "stonetype"
+      ],
+      "id": "mitla-4c4dfb14",
+      "kind": "observation",
+      "note": "Facades and inner walls of the halls are richly decorated with limestone mosaics forming step-fret patterns (grecas).",
+      "old": -1,
+      "part": "stone mosaics",
+      "place": "Mitla",
+      "quote": "La principal característica de esta zona es que las fachadas de los salones y sus muros interiores están ricamente decorados con mosaicos de roca caliza formando grecas.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Zona Arqueológica de Mitla",
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-mitla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mitla-7050cba0",
+      "kind": "interpretation",
+      "note": "The INAH zone page attributes the fretwork to the Zapotec lineage that lived there after the fall of Monte Albán, not to Mixtec influence as commonly thought.",
+      "old": -1,
+      "part": "stone mosaics",
+      "place": "Mitla",
+      "quote": "A diferencia de lo que comúnmente se piensa, esta característica no es Mixteca, cultura que influyó de manera importante hacia el Posclásico Tardío, sino que se trata de un sello distintivo del linaje Zapoteca que habitó ahí a la caída de Monte Albán.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Zona Arqueológica de Mitla",
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-mitla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "mitla-73a2b062",
+      "kind": "observation",
+      "note": "The fifth group is a single courtyard surrounded by stepped platforms made of adobe.",
+      "old": -1,
+      "part": "Adobe Group",
+      "place": "Mitla",
+      "quote": "El otro conjunto es un solo patio rodeado por basamentos escalonados elaborados con adobe.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Zona Arqueológica de Mitla",
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-mitla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mitla-944f96e2",
+      "kind": "interpretation",
+      "note": "Garduño-Monroy and colleagues read the landslides as dry rock avalanches set off by earthquakes on the Tehuacan-Oaxaca fault system, not by rainfall.",
+      "old": -1,
+      "part": "landslide deposits",
+      "place": "Mitla",
+      "quote": "We instead propose that the landslides were triggered by earthquake activity.",
+      "source": {
+        "class": "curated",
+        "credit": "Garduño-Monroy, Macías, Morelli, Figueroa-Soto et al. · 2020",
+        "title": "Landslide impact on the archaeological site of Mitla, Oaxaca",
+        "url": "https://doi.org/10.1002/gea.21790"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "mitla-9dd7099a",
+      "kind": "observation",
+      "note": "The fretwork mosaics are made of small, finely cut and polished stones fitted together without mortar.",
+      "old": -1,
+      "part": "stone mosaics",
+      "place": "Mitla",
+      "quote": "These mosaics are made with small, finely cut and polished stone pieces that have been fitted together without the use of mortar.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mitla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mitla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "mitla-ae291594",
+      "kind": "observation",
+      "note": "Cross-shaped stone chambers lie under some buildings, reached by stairs from the patio and decorated inside with mosaics.",
+      "old": -1,
+      "part": "underground chambers",
+      "place": "Mitla",
+      "quote": "There are lithic tombs, shaped as a cruciform or cross, under some of the buildings. They are reached by stairs that descend from the patio area. Inside they are decorated with mosaics.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mitla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mitla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "mitla-b2f481a3",
+      "kind": "observation",
+      "note": "Stone blocks from the site were reused to build Spanish churches, including the Church of San Pablo built on part of the ruins.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Mitla",
+      "quote": "The stone blocks and remains were used as building materials for Spanish churches, including the Church of San Pablo, which was constructed on top of part of the ruins.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mitla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mitla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "stonetype",
+        "column"
+      ],
+      "id": "mitla-d136c623",
+      "kind": "observation",
+      "note": "Walls have a core of mud and stone faced with plaster or well-cut trachyte; columns and lintels weigh up to 18 tons.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Mitla",
+      "quote": "The construction of the stone walls appears to have had similar techniques for all groups: a core of mud and stone covered with plaster or well-cut trachyte rock. Some of the large stones, such as those used as columns and lintels, weigh as much as 18 tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mitla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mitla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mitla-d845bb3a",
+      "kind": "observation",
+      "note": "The visitable monuments form five groups; four of them consist of two square courtyards surrounded by large halls on every side.",
+      "old": -1,
+      "part": "layout",
+      "place": "Mitla",
+      "quote": "Los monumentos que pueden visitarse aquí están distribuidos en cinco conjuntos, cuatro de los cuales son muy parecidos entre sí, al estar formados por dos patios cuadrangulares rodeados por grandes salones en cada uno de sus lados.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Zona Arqueológica de Mitla",
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-mitla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mitla-da2712f0",
+      "kind": "observation",
+      "note": "The Columns and Church groups consist of rectangular courtyards surrounded by one-story buildings with long, narrow rooms.",
+      "old": -1,
+      "part": "layout",
+      "place": "Mitla",
+      "quote": "Both consist of rectangular courtyards surrounded by one-story rectangular buildings, with long, narrow rooms.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mitla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mitla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "stonetype"
+      ],
+      "id": "mitla-e20d1b32",
+      "kind": "observation",
+      "note": "The main hall of the Columns Group measures 36.6 by 6.4 m and has six volcanic-stone columns that once carried the roof.",
+      "old": -1,
+      "part": "Columns Group",
+      "place": "Mitla",
+      "quote": "It measures 120 by 21 feet (36.6 by 6.4 m) and has six columns of volcanic stone that once supported the roof.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mitla - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mitla"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mitla-f75cc151",
+      "kind": "phase",
+      "note": "The heritage body dates the zone from 200 to 1521 AD, with the main phase in the Late Postclassic, 1200 to 1521 AD.",
+      "old": 800,
+      "part": "chronology",
+      "place": "Mitla",
+      "quote": "Cronología: 200 1521 d. C. Ubicación cronológica principal: Posclásico Tardío 1200 a 1521 d. C.",
+      "source": {
+        "class": "curated",
+        "credit": "Instituto Nacional de Antropología e Historia",
+        "title": "Zona Arqueológica de Mitla",
+        "url": "https://www.inah.gob.mx/zonas/zona-arqueologica-de-mitla"
+      },
+      "young": 479
+    }
+  ],
+  "images": [
+    {
+      "author": "Uploaded into English Wikipedia by en:User:Bobak Ha'Eri",
+      "credit": "Uploaded into English Wikipedia by en:User:Bobak Ha'Eri · CC BY 2.0",
+      "kind": "Images",
+      "label": "Mitla · Palace in Mitla, Mexico, with original paint on the walls",
+      "license": "CC BY 2.0",
+      "place": "Mitla",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/12-05oaxaca076.jpg/500px-12-05oaxaca076.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:12-05oaxaca076.jpg"
+    },
+    {
+      "author": "Uploaded into English Wikipedia by en:User:Bobak Ha'Eri",
+      "credit": "Uploaded into English Wikipedia by en:User:Bobak Ha'Eri · CC BY 2.0",
+      "kind": "Images",
+      "label": "Mitla · The wall mosaic of the palace in Mitla, Mexico, Oaxaca",
+      "license": "CC BY 2.0",
+      "place": "Mitla",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/12-05oaxaca077.jpg/500px-12-05oaxaca077.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:12-05oaxaca077.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Mitla · Ancient frescos in Mitla",
+      "license": "CC BY-SA 4.0",
+      "place": "Mitla",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Ancient_frescos_in_Mitla.JPG/500px-Ancient_frescos_in_Mitla.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Ancient_frescos_in_Mitla.JPG"
+    },
+    {
+      "author": "Thayne Tuason",
+      "credit": "Thayne Tuason · CC BY 4.0",
+      "kind": "Images",
+      "label": "Mitla · Mitla- palace column room",
+      "license": "CC BY 4.0",
+      "place": "Mitla",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Mitla-_palace_column_room.jpg/500px-Mitla-_palace_column_room.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Mitla-_palace_column_room.jpg"
+    }
+  ],
+  "site": "Mitla"
+}

@@ -1,0 +1,281 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhousanling-0d827b05",
+      "kind": "interpretation",
+      "note": "The Wei-period Huanglan and the Northern Wei Shuijing zhu both say these are the graves of King Ling and of Kings Jing, Dao and Ding (or Jing), and most scholars follow them; the attribution is traditional, not proven by finds.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Zhousanling",
+      "quote": "至于周山大墓，曹魏《皇览》及北魏《水经注》皆云是周灵王和景王、悼王、定（敬）王墓，学者多从之",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "zhousanling-16af2821",
+      "kind": "observation",
+      "note": "The same description gives the single western mound as 115 m across and 50 m high, far above the 20 m recorded by the survey.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tomb of King Ling of Zhou",
+      "quote": "孤冢直径115米，高50米，世称周灵王冢。",
+      "source": {
+        "class": "independent",
+        "credit": "Sohu · 2023",
+        "title": "隋唐城遗址植物园、邙山陵墓群遗址",
+        "url": "https://www.sohu.com/a/741106660_433989"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "zhousanling-28199cd9",
+      "kind": "phase",
+      "note": "If the traditional attribution holds, these truncated mounds show that Zhou royal graves already had such mounds in the late Spring and Autumn period (King Ling died 545 BC, King Jing 476 BC).",
+      "old": 2545,
+      "part": "construction sequence and reuse",
+      "place": "Zhousanling",
+      "quote": "周山大墓地面有高大的覆斗形封土，如果此说不误，那么春秋晚期的周王陵已经采用了这种坟冢形式。",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": 2476
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "zhousanling-363bd965",
+      "kind": "observation",
+      "note": "The three joined mounds are also truncated pyramids, with 6 long sloping ramps found on their north and south sides in facing pairs; the south ramps survive for 15 to 16.5 m and the north ramps for 24.5 to 40 m.",
+      "old": -1,
+      "part": "mound and ramps",
+      "place": "Zhousanling",
+      "quote": "“三王冢”封土亦为覆斗形，南北两侧都发现长斜坡墓道，共6条，南北两两相对，南墓道残长15～16.5米，北墓道残长24.5～40米",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhousanling-59048db1",
+      "kind": "observation",
+      "note": "Coring shows the mounds cover north-south shaft graves with two ramps or one ramp.",
+      "old": -1,
+      "part": "ramps",
+      "place": "Zhousanling",
+      "quote": "从钻探情况看，周山大墓形制为南北向中字型或甲字型。",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "zhousanling-976e5c90",
+      "kind": "observation",
+      "note": "A review of a book on the Luoyang Eastern Zhou royal tombs gives the western mound as 11 m high, over a grave with a single ramp to the south, and the three joined mounds as covering three graves with two ramps each.",
+      "old": -1,
+      "part": "mound and ramps",
+      "place": "Tomb of King Ling of Zhou",
+      "quote": "西侧灵王冢下为甲字形墓葬，东侧周三王陵下有三座中字形大墓。灵王冢，封土高11米，单墓道南向。",
+      "source": {
+        "class": "independent",
+        "credit": "Douban review",
+        "title": "洛邑东周王陵（东周王城遗址与东周车马坑研究）书评",
+        "url": "https://m.douban.com/book/review/17073430"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhousanling-ab723002",
+      "kind": "interpretation",
+      "note": "The traditional name comes from a stele that the Luoyang magistrate Gong Songlin set up before the western mound in the Qianlong reign, inscribed King Ling of Zhou.",
+      "old": -1,
+      "part": "stele",
+      "place": "Tomb of King Ling of Zhou",
+      "quote": "它俗称“灵王陵”，清乾隆年间洛阳知县龚松林在这座墓前立碑并书写“周灵王陵”。",
+      "source": {
+        "class": "independent",
+        "credit": "China Daily · 2021",
+        "title": "行走中原丨东周王城“天子驾六”",
+        "url": "https://cn.chinadaily.com.cn/a/202102/26/WS6038549ca3101e7ce97411b7.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "zhousanling-c0167ab3",
+      "kind": "observation",
+      "note": "The western mound is a truncated pyramid about 100 m a side and 20 m high; coring found a ramp at the middle of its south side, preserved for 40 m.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tomb of King Ling of Zhou",
+      "quote": "“灵王冢”封土为覆斗形，边长约100米，高20米，在封土南侧正中钻出墓道，残长40米。",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhousanling-c927ffdd",
+      "kind": "interpretation",
+      "note": "Accounts disagree over which three kings the joined mounds are named for: Jing, Dao and Ding, or Jing, Dao and Jing.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Zhousanling",
+      "quote": "有三个土冢相连，俗称“三山”。也有不同说法认为三王是周景王、周悼王、周定王，或周景王、周悼王、周敬王。",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "周山森林公园",
+        "url": "https://zh.wikipedia.org/wiki/%E5%91%A8%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "zhousanling-c9757e47",
+      "kind": "observation",
+      "note": "Four large mounds stand on top of Zhoushan, 3.5 km southwest of the Eastern Zhou royal city: a single western mound (ZSM1) and an eastern group of three joined mounds (ZSM2 to ZSM4), the middle one larger than the two beside it.",
+      "old": -1,
+      "part": "general",
+      "place": "Zhousanling",
+      "quote": "周山位于王城遗址西南约3.5公里，山顶有4个大冢，西部为一独立大冢（编号ZSM1），俗称“灵王冢”（图九）；东部三冢连为一组（编号ZSM2、ZSNM3、ZSM4），中间1座大，两侧的两座较小，俗称“三王冢”（图十）。",
+      "source": {
+        "class": "independent",
+        "credit": "Liang Yun · 2017",
+        "title": "梁云：战国王陵形制的东西差别",
+        "url": "https://www.sohu.com/a/206100162_713036"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "zhousanling-d5b95549",
+      "kind": "observation",
+      "note": "The mound field lies on a loess ridge running southwest to northeast, with four tall earthen mounds in an east-west row on its crest; the westernmost and largest is more than 100 m a side and about 20 m high.",
+      "old": -1,
+      "part": "general",
+      "place": "Zhousanling",
+      "quote": "周山王陵区位于洛阳市区西南1000米处，是一条西南至东北向的黄土丘陵，今周山顶部有4座东西一字排列的高大封土冢，最西部独立冢最大，边长100多米，高约20米",
+      "source": {
+        "class": "independent",
+        "credit": "China Daily · 2021",
+        "title": "行走中原丨东周王城“天子驾六”",
+        "url": "https://cn.chinadaily.com.cn/a/202102/26/WS6038549ca3101e7ce97411b7.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "zhousanling-da43d262",
+      "kind": "interpretation",
+      "note": "A dissenting reading: because the three joined graves overlap and differ in rank as one planned build, they are better taken as one king, probably King Jing, buried with two consorts, not three kings.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Zhousanling",
+      "quote": "三王冢结构上，三座大墓相连好似为同一规划的整体构建，相互之间既有叠压关系更有主次差别，这与父子或祖孙合葬的礼制差异极大，因此认定为三座王陵并不妥当，三王冢可能是周景王和两位夫人的合葬墓。",
+      "source": {
+        "class": "independent",
+        "credit": "Douban review",
+        "title": "洛邑东周王陵（东周王城遗址与东周车马坑研究）书评",
+        "url": "https://m.douban.com/book/review/17073430"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "zhousanling-f23a8822",
+      "kind": "observation",
+      "note": "An older description puts the single mound 750 m west of the three joined mounds and gives the middle mound of the three as 75 m across and 34 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Zhousanling",
+      "quote": "三山西750米处，孤冢。三山中间一冢最高，直径75米，高34米，为周三王陵。",
+      "source": {
+        "class": "independent",
+        "credit": "Sohu · 2023",
+        "title": "隋唐城遗址植物园、邙山陵墓群遗址",
+        "url": "https://www.sohu.com/a/741106660_433989"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Ma3r",
+      "credit": "Ma3r · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Zhousanling · 位于周山森林公园内的周三王陵",
+      "license": "CC BY-SA 4.0",
+      "place": "Zhousanling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/%E5%91%A8%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD-%E5%91%A8%E4%B8%89%E7%8E%8B%E9%99%B5.jpg/500px-%E5%91%A8%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD-%E5%91%A8%E4%B8%89%E7%8E%8B%E9%99%B5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%91%A8%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD-%E5%91%A8%E4%B8%89%E7%8E%8B%E9%99%B5.jpg"
+    },
+    {
+      "author": "Ma3r",
+      "credit": "Ma3r · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Zhousanling · 位于周山森林公园内的周灵王陵",
+      "license": "CC BY-SA 4.0",
+      "place": "Zhousanling",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/%E5%91%A8%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD-%E5%91%A8%E7%81%B5%E7%8E%8B%E9%99%B5.jpg/500px-%E5%91%A8%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD-%E5%91%A8%E7%81%B5%E7%8E%8B%E9%99%B5.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E5%91%A8%E5%B1%B1%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD-%E5%91%A8%E7%81%B5%E7%8E%8B%E9%99%B5.jpg"
+    }
+  ],
+  "site": "Zhousanling"
+}

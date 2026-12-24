@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "petra-01194966",
+      "kind": "observation",
+      "note": "An earthquake in 363 destroyed many buildings and damaged the water system.",
+      "old": 1637,
+      "part": "catastrophe trace",
+      "place": "Petra",
+      "quote": "In 363, an earthquake destroyed many buildings and crippled the vital water management system.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Petra",
+        "url": "https://en.wikipedia.org/wiki/Petra"
+      },
+      "young": 1637
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "petra-08476dfd",
+      "kind": "interpretation",
+      "note": "Belmonte and colleagues read the measured orientations of Nabataean monuments as a deliberate astronomical plan tied to an astral religion.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Petra",
+      "quote": "A statistical analysis of the orientation of their sacred monuments demonstrates that astronomical orientations were often part of an elaborated plan and possibly a trace of the astral nature of Nabataean religion.",
+      "source": {
+        "class": "curated",
+        "credit": "Juan Antonio Belmonte, A. César González-García et al. · 2013",
+        "title": "Light and Shadows over Petra: astronomy and landscape in Nabataean lands",
+        "url": "https://arxiv.org/abs/1209.1540"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "petra-27242a33",
+      "kind": "observation",
+      "note": "The Umm al Amad copper mines and underground galleries date from the fourth millennium BC.",
+      "old": -1,
+      "part": "mining",
+      "place": "Petra",
+      "quote": "The Umm al Amad copper mines and underground galleries are an outstanding example of mining structures dating from the fourth millennium BC.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Petra (UNESCO World Heritage List entry, archived copy)",
+        "url": "https://web.archive.org/web/20260109032051/https://whc.unesco.org/en/list/326"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "petra-2d593e11",
+      "kind": "phase",
+      "note": "Petra flourished in the 1st century AD when Al-Khazneh was carved; Wikipedia says it was possibly the mausoleum of Aretas IV.",
+      "old": 2000,
+      "part": "construction date",
+      "place": "Al-Khazneh",
+      "quote": "Petra flourished in the 1st century AD, when its Al-Khazneh structure, possibly the mausoleum of Nabataean king Aretas IV, was constructed, and its population peaked at an estimated 20,000 inhabitants.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Petra",
+        "url": "https://en.wikipedia.org/wiki/Petra"
+      },
+      "young": 1900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "petra-37d36021",
+      "kind": "observation",
+      "note": "The Siq is a natural gorge, in places only 3-4 m wide, formed by a split in the sandstone.",
+      "old": -1,
+      "part": "Siq",
+      "place": "Petra",
+      "quote": "The impressive eastern entrance leads steeply down through a dark, narrow gorge, in places only 3–4 m (10–13 ft) wide, called the Siq (\"shaft\"), a natural geological feature formed from a deep split in the sandstone rocks and serving as a waterway flowing into Wadi Musa.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Petra",
+        "url": "https://en.wikipedia.org/wiki/Petra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "petra-3e4b2d31",
+      "kind": "observation",
+      "note": "The remains of the diversion dam, Muthlim tunnel, channels, aqueducts, reservoirs and cisterns date from the first centuries BC to AD.",
+      "old": -1,
+      "part": "water management",
+      "place": "Petra",
+      "quote": "The remnants of the diversion dam, Muthlim tunnel, water channels, aqueducts, reservoirs and cisterns are an outstanding example of water engineering dating from the first centuries BC to AD.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Petra (UNESCO World Heritage List entry, archived copy)",
+        "url": "https://web.archive.org/web/20260109032051/https://whc.unesco.org/en/list/326"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "petra-7d9e0172",
+      "kind": "observation",
+      "note": "The theatre was cut into the hillside and through several existing tombs.",
+      "old": -1,
+      "part": "theatre",
+      "place": "Petra",
+      "quote": "The theatre was cut into the hillside and into several of the tombs during its construction.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Petra",
+        "url": "https://en.wikipedia.org/wiki/Petra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "petra-94b867f8",
+      "kind": "observation",
+      "note": "At the winter solstice the setting sun produces light and shadow around a podium in Ad Deir.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Ad Deir",
+      "quote": "For example, during the winter solstice, lights and shadows are produced around a sacred podium in Ad Deir, the Monastery, by the setting sun.",
+      "source": {
+        "class": "independent",
+        "credit": "Archaeology Magazine · 2014",
+        "title": "Architecture Analysis Offers New Clues to Petra's Culture",
+        "url": "https://archaeology.org/news/2014/03/18/140318-petra-al-deir-sun/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "petra-aa6114bc",
+      "kind": "observation",
+      "note": "Excavation in front of the Treasury found an empty tomb structure below its forecourt; its intended use is uncertain.",
+      "old": -1,
+      "part": "forecourt",
+      "place": "Al-Khazneh",
+      "quote": "Recent excavations of this area revealed an empty tomb structure below the front part of the Treasury ( Figure 7 ), although the intended use remains conjectural.",
+      "source": {
+        "class": "curated",
+        "credit": "Charles R. Ortloff · 2020",
+        "title": "Hydraulic Engineering at 100 BC-AD 300 Nabataean Petra (Jordan)",
+        "url": "https://www.mdpi.com/2073-4441/12/12/3498"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "petra-bbda07b1",
+      "kind": "observation",
+      "note": "The Monastery interior is lit only by its entrance, which is 8 m high.",
+      "old": -1,
+      "part": "interior",
+      "place": "Ad Deir",
+      "quote": "Its only source of light is its entrance standing at 8 meters (26 ft) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Petra",
+        "url": "https://en.wikipedia.org/wiki/Petra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "petra-cb242957",
+      "kind": "observation",
+      "note": "Petra is partly built and partly carved into the rock, surrounded by mountains cut by passages and gorges.",
+      "old": -1,
+      "part": "general",
+      "place": "Petra",
+      "quote": "Petra is half-built, half-carved into the rock, and is surrounded by mountains riddled with passages and gorges.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Petra (UNESCO World Heritage List entry, archived copy)",
+        "url": "https://web.archive.org/web/20260109032051/https://whc.unesco.org/en/list/326"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "ceramic"
+      ],
+      "id": "petra-cde23976",
+      "kind": "observation",
+      "note": "Pipeline paths from distant springs now survive mostly as empty channels that once held interlocked terracotta pipes.",
+      "old": -1,
+      "part": "water management",
+      "place": "Petra",
+      "quote": "Solid lines represent original pipeline paths originating from distant springs which in many cases now show only barren channels that once contained interlocked terracotta piping elements.",
+      "source": {
+        "class": "curated",
+        "credit": "Charles R. Ortloff · 2020",
+        "title": "Hydraulic Engineering at 100 BC-AD 300 Nabataean Petra (Jordan)",
+        "url": "https://www.mdpi.com/2073-4441/12/12/3498"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "petra-f1a53e2f",
+      "kind": "observation",
+      "note": "The Treasury façade is 24 m wide and 37 m tall, with a broken pediment framing a central tholos.",
+      "old": -1,
+      "part": "facade",
+      "place": "Al-Khazneh",
+      "quote": "Perhaps the best example of the Hellenistic style is seen in the Treasury, which is 24 meters (79 ft) wide and 37 meters (121 ft) tall and refers to the architecture of Alexandria.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Petra",
+        "url": "https://en.wikipedia.org/wiki/Petra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "facade"
+      ],
+      "id": "petra-f5c75667",
+      "kind": "observation",
+      "note": "The Monastery façade stands 45 m tall and 50 m wide, the largest monument at Petra, carved into the rock face.",
+      "old": -1,
+      "part": "facade",
+      "place": "Ad Deir",
+      "quote": "Another prime example of Hellenistic architecture featured in Petra is its Monastery, which stands at 45 meters (148 ft) tall and 50 meters (160 ft) wide; this is Petra's largest monument and is similarly carved into the rock face.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Petra",
+        "url": "https://en.wikipedia.org/wiki/Petra"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Jean Housen",
+      "credit": "Jean Housen · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Petra · Le Triclinium coloré, dans le Wadi al-Farasa à Pétra.",
+      "license": "CC BY-SA 3.0",
+      "place": "Petra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/20100926_petra150.JPG/500px-20100926_petra150.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:20100926_petra150.JPG"
+    },
+    {
+      "author": "hikinginjordan",
+      "credit": "hikinginjordan · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Petra · Petra Monastery Trail - Magnificent Views in Petra",
+      "license": "CC BY-SA 3.0",
+      "place": "Petra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/31_Petra_Monastery_Trail_-_Magnificent_Views_in_Petra_-_panoramio.jpg/500px-31_Petra_Monastery_Trail_-_Magnificent_Views_in_Petra_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:31_Petra_Monastery_Trail_-_Magnificent_Views_in_Petra_-_panoramio.jpg"
+    },
+    {
+      "author": "Azurfrog",
+      "credit": "Azurfrog · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Petra · Al Deir, \"The Monastery\", a monument closely resembling Al Khazneh though less ornate. It can be accessed climbing a long flight of stairs carved in the mountain above Petra. A man can be seen at…",
+      "license": "CC BY-SA 3.0",
+      "place": "Petra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/500px-Al_Deir_Petra.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Al_Deir_Petra.JPG"
+    },
+    {
+      "author": "Susanahajer",
+      "credit": "Susanahajer · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Petra · This is a photo of a monument in Jordan identified by the ID",
+      "license": "CC BY-SA 3.0",
+      "place": "Petra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Al_khazneh.jpg/500px-Al_khazneh.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Al_khazneh.jpg"
+    }
+  ],
+  "site": "Petra"
+}

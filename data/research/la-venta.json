@@ -1,0 +1,324 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "la-venta-0e9657e8",
+      "kind": "observation",
+      "note": "A petroleum refinery covers and has largely destroyed the southern end of the site.",
+      "old": -1,
+      "part": "present state",
+      "place": "La Venta",
+      "quote": "Today, the entire southern end of the site is covered by a petroleum refinery and has been largely demolished, making excavations difficult or impossible.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "layered"
+      ],
+      "id": "la-venta-179bc545",
+      "kind": "observation",
+      "note": "Massive Offering 3 holds about 50 tons of finished serpentine blocks under 4,000 tons of clay fill.",
+      "old": -1,
+      "part": "Complex A",
+      "place": "La Venta",
+      "quote": "It is estimated that Massive Offering 3 contains 50 tons of carefully finished serpentine blocks, covered by 4,000 tons of clay fill.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "la-venta-3258b87d",
+      "kind": "observation",
+      "note": "Complex A faces within 8 degrees of true north and the site is laid out almost symmetrically east and west.",
+      "old": -1,
+      "part": "layout",
+      "place": "La Venta",
+      "quote": "not only does Complex A face within 8 degrees of true North, but the east and west sides of the site are almost identical, showing bilateral symmetry.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "la-venta-4d06e906",
+      "kind": "interpretation",
+      "note": "González-Lauck reconstructs the conical pyramid as originally rectangular with stepped sides, eroded to its present shape.",
+      "old": -1,
+      "part": "Great Pyramid",
+      "place": "La Venta",
+      "quote": "recent work by Rebecca Gonzalez-Lauck has shown that the pyramid was in fact a rectangular pyramid with stepped sides and inset corners, and the current shape is most likely due to 2,500 years of erosion.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "la-venta-54affd36",
+      "kind": "observation",
+      "note": "The basalt-column chamber in Mound A-2 held traces of long bones, a burned skullcap and milk teeth.",
+      "old": -1,
+      "part": "Mound A-2",
+      "place": "La Venta",
+      "quote": "The only organics recovered at the site include traces of long bones, a burned skullcap, a few milk teeth, a shark's tooth, and stingray spines—all found in the basalt tomb [Structure A-2].",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "megablock"
+      ],
+      "id": "la-venta-5acebd16",
+      "kind": "observation",
+      "note": "Four colossal basalt heads come from La Venta; such heads reach 2.84 m in height and weigh several tons.",
+      "old": -1,
+      "part": "colossal heads",
+      "place": "La Venta",
+      "quote": "The colossal heads can measure up to 9 feet 4 inches (2.84 m) in height and weigh several tons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "la-venta-5c872f9e",
+      "kind": "phase",
+      "note": "A burned area on the pyramid surface gave a radiocarbon date of 394 ± 30 BCE.",
+      "old": 2424,
+      "part": "Great Pyramid",
+      "place": "La Venta",
+      "quote": "A carbon sample from a burned area of the Structure C-1's surface resulted in the date of 394 ± 30 BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": 2364
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "stonetype"
+      ],
+      "id": "la-venta-5ea8b69a",
+      "kind": "observation",
+      "note": "The basalt for the heads came from Cerro Cintepec, over 80 km away.",
+      "old": -1,
+      "part": "colossal heads",
+      "place": "La Venta",
+      "quote": "The major basalt quarry for the colossal heads at La Venta was found at Cerro Cintepec in the Tuxtla Mountains, over 80 km away.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "quarry"
+      ],
+      "id": "la-venta-5efea28a",
+      "kind": "observation",
+      "note": "Basalt columns around Complex A were quarried at Punta Roca Partida on the Gulf coast.",
+      "old": -1,
+      "part": "Complex A",
+      "place": "La Venta",
+      "quote": "For example, the basalt columns that surround Complex A were quarried from Punta Roca Partida, on the Gulf coast north of the San Andres Tuxtla volcano.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "la-venta-92a0ee12",
+      "kind": "observation",
+      "note": "The Great Pyramid is 34 m high and holds about 100,000 cubic meters of earth fill.",
+      "old": -1,
+      "part": "Great Pyramid",
+      "place": "La Venta",
+      "quote": "One of the earliest pyramids known in Mesoamerica, the Great Pyramid is 110 ft (34 m) high and contains an estimated 100,000 cubic meters of earth fill.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "la-venta-b30e7692",
+      "kind": "interpretation",
+      "note": "Gillespie and Volk argue the Mound A-2 tomb-like features were built in one short phase, not as successive royal burials.",
+      "old": -1,
+      "part": "Mound A-2",
+      "place": "La Venta",
+      "quote": "Analysis of the stratigraphy of Mound A-2, aided, by computer-enhanced imaging of field drawings, demonstrates its tomb-like features were erected in a single, short construction phase, not over a span of decades as individual kings died.",
+      "source": {
+        "class": "curated",
+        "credit": "Susan D. Gillespie, Michael Volk · 2022",
+        "title": "An archaeological evaluation of the Olmec \"royal tombs\" at La Venta, Mexico",
+        "url": "https://doi.org/10.1017/S0956536122000232"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "la-venta-bfadd474",
+      "kind": "observation",
+      "note": "Field records show no traces of bodily decay in the Complex A \"tombs\".",
+      "old": -1,
+      "part": "Mound A-2",
+      "place": "La Venta",
+      "quote": "Field data indicate the absence of expected taphonomic evidence of bodily decay.",
+      "source": {
+        "class": "curated",
+        "credit": "Susan D. Gillespie, Michael Volk · 2022",
+        "title": "An archaeological evaluation of the Olmec \"royal tombs\" at La Venta, Mexico",
+        "url": "https://doi.org/10.1017/S0956536122000232"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "la-venta-d58734bd",
+      "kind": "observation",
+      "note": "Three mosaic pavements, each about 4.5 by 6 metres, are made of up to 485 serpentine blocks each.",
+      "old": -1,
+      "part": "Complex A",
+      "place": "La Venta",
+      "quote": "Also unearthed in Complex A were three rectangular mosaics (also known as \"Pavements\") each roughly 4.5 by 6 metres (15 by 20 feet) and each consisting of up to 485 blocks of serpentine.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "stonetype"
+      ],
+      "id": "la-venta-fe4f4a31",
+      "kind": "observation",
+      "note": "Seven basalt blocks about 2 meters high and twice as wide have a carved figure on the front.",
+      "old": -1,
+      "part": "altars",
+      "place": "La Venta",
+      "quote": "Seven basalt \"altars\" were found at La Venta, including Altar 4 and Altar 5. These altars, roughly 2 meters high and twice as wide, feature an elaborately dressed and sculpted figure on the center front.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "La Venta",
+        "url": "https://en.wikipedia.org/wiki/La_Venta"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Mario E. Fuente Cid",
+      "credit": "Mario E. Fuente Cid · CC BY 4.0",
+      "kind": "Images",
+      "label": "La Venta · Altar 8, at the La Venta Tabasco site museum. This altar was reused.",
+      "license": "CC BY 4.0",
+      "place": "La Venta",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Altar_8_Museo_de_sitio_La_Venta_Tabasco.jpg/500px-Altar_8_Museo_de_sitio_La_Venta_Tabasco.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Altar_8_Museo_de_sitio_La_Venta_Tabasco.jpg"
+    },
+    {
+      "author": "Mario E. Fuente Cid",
+      "credit": "Mario E. Fuente Cid · CC BY 4.0",
+      "kind": "Images",
+      "label": "La Venta · Photograph of Complex A at the Olmec site of La Venta, showing the basalt columns and Monuments (Colossal Heads) 2 and 3.",
+      "license": "CC BY 4.0",
+      "place": "La Venta",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Complejo_A%2C_Monumentos_2_y_3%2C_sitio_la_Venta_Tabasco.jpg/500px-Complejo_A%2C_Monumentos_2_y_3%2C_sitio_la_Venta_Tabasco.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Complejo_A,_Monumentos_2_y_3,_sitio_la_Venta_Tabasco.jpg"
+    },
+    {
+      "author": "Mario E. Fuente Cid",
+      "credit": "Mario E. Fuente Cid · CC BY 4.0",
+      "kind": "Images",
+      "label": "La Venta · Photograph of Monument 4 (Cabeza Colosal) in Complex A at the site of La Venta, Tabasco.",
+      "license": "CC BY 4.0",
+      "place": "La Venta",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Complejo_A%2C_Monumentos_4_sitio_la_Venta_Tabasco.jpg/500px-Complejo_A%2C_Monumentos_4_sitio_la_Venta_Tabasco.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Complejo_A,_Monumentos_4_sitio_la_Venta_Tabasco.jpg"
+    },
+    {
+      "author": "Mario E. Fuente Cid",
+      "credit": "Mario E. Fuente Cid · CC BY 4.0",
+      "kind": "Images",
+      "label": "La Venta · Stela 1 of the Olmec site of La Venta, Tabasco.",
+      "license": "CC BY 4.0",
+      "place": "La Venta",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Estela_1_sitio_la_Venta_Tabasco.jpg/500px-Estela_1_sitio_la_Venta_Tabasco.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Estela_1_sitio_la_Venta_Tabasco.jpg"
+    }
+  ],
+  "site": "La Venta"
+}

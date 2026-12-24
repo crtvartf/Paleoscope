@@ -1,0 +1,311 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mudbrick"
+      ],
+      "id": "uruk-1c3e844f",
+      "kind": "observation",
+      "note": "The Stone-Cone Temple has coloured stone cones driven into its adobe brick facade.",
+      "old": -1,
+      "part": "facade",
+      "place": "Eanna",
+      "quote": "The Stone-Cone Temple, named for the mosaic of colored stone cones driven into the adobe brick façade",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uruk-1e543bb0",
+      "kind": "observation",
+      "note": "Proto-cuneiform tablets come from levels Uruk V, IV and III: about 190, 1776 and 3,094.",
+      "old": -1,
+      "part": "finds",
+      "place": "Uruk",
+      "quote": "Around 190 were Uruk V period (c. 3500 BC) \"numerical tablets\" or \"impressed tablets\", 1776 were from the Uruk IV period (c. 3300 BC), 3,094 from the Uruk III period",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "uruk-3a4c68e2",
+      "kind": "observation",
+      "note": "The limestone came from an outcrop about 60 km east; it is unclear whether the whole building or only its foundation was limestone.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Eanna",
+      "quote": "The stone was quarried from an outcrop at Umayyad about 60 km east of Uruk. It is unclear if the entire temple or just the foundation was built of this limestone.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uruk-47765056",
+      "kind": "observation",
+      "note": "The site lies on an ancient, now-dried channel of the Euphrates.",
+      "old": -1,
+      "part": "landscape",
+      "place": "Uruk",
+      "quote": "located east of the current bed of the Euphrates River, on an ancient, now-dried channel of the river in Muthanna Governorate, Iraq.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell"
+      ],
+      "id": "uruk-4fd298c6",
+      "kind": "observation",
+      "note": "The site covers about 5.5 km2, 3 km north-south and 2.5 km east-west.",
+      "old": -1,
+      "part": "general",
+      "place": "Uruk",
+      "quote": "is one of the largest in the region at around 5.5 km2 (2.1 sq mi) in area. The maximum extent is 3 km (1.9 miles) north/south, and 2.5 km (1.6 miles) east/west.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uruk-5a0e79ee",
+      "kind": "observation",
+      "note": "A brick wall 12 to 15 m high encircles the city over 9 km.",
+      "old": -1,
+      "part": "city wall",
+      "place": "Uruk",
+      "quote": "It was later discovered that this 40-to-50-foot (12 to 15 m) high brick wall, probably utilized as a defense mechanism, totally encompassed the city at a length of 9 km (5.6 mi).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uruk-5b8d0bc7",
+      "kind": "observation",
+      "note": "Most of the Uruk-Warka site has never been investigated.",
+      "old": -1,
+      "part": "present state",
+      "place": "Uruk",
+      "quote": "a digital twin of the Uruk-Warka archaeological site, most of which has never been investigated.",
+      "source": {
+        "class": "curated",
+        "credit": "Haibt · 2024",
+        "title": "End-to-end digital twin creation of the archaeological landscape in Uruk-Warka (Iraq)",
+        "url": "https://doi.org/10.1080/17538947.2024.2324964"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "uruk-64e1e08b",
+      "kind": "phase",
+      "note": "Sedimentary strata place the wall around 3000 BC.",
+      "old": 5100,
+      "part": "city wall",
+      "place": "Uruk",
+      "quote": "Utilizing sedimentary strata dating techniques, this wall is estimated to have been erected around 3000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": 4900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "uruk-8d26c85c",
+      "kind": "observation",
+      "note": "Much of the dating at the site is disputed because the stratigraphy is complex.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Uruk",
+      "quote": "The site's stratigraphy is complex, and as a result, much of the dating is disputed.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uruk-b675d3f3",
+      "kind": "interpretation",
+      "note": "UNESCO links a sea regression after 2000 BC and the drying of the marshes to the decline of the southern cities.",
+      "old": -1,
+      "part": "landscape",
+      "place": "Uruk",
+      "quote": "Starting in 2000 BC, the sea regressed towards the south. This led to another climatic change towards a more arid environment leading to the drying up of the ancient marshes and in turn to the decline of the great cities of southern Mesopotamia.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "The Ahwar of Southern Iraq: Refuge of Biodiversity and the Relict Landscape of the Mesopotamian Cities",
+        "url": "https://whc.unesco.org/en/list/1481/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uruk-be655c7a",
+      "kind": "phase",
+      "note": "The earliest monumental buildings of Eanna belong to levels Uruk V-IV, 3400-3100 BC.",
+      "old": 5400,
+      "part": "construction sequence and reuse",
+      "place": "Eanna",
+      "quote": "Uruk V–IV Late Uruk period (3400–3100 BC): the earliest monumental temples of Eanna District are built",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": 5100
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "uruk-c471ce02",
+      "kind": "observation",
+      "note": "The Great Court is a sunken courtyard ringed by two tiers of cone-mosaic benches, drained by a small aqueduct.",
+      "old": -1,
+      "part": "water management",
+      "place": "Eanna",
+      "quote": "the Great Court, a sunken courtyard surrounded by two tiers of benches covered in cone mosaic, was built. A small aqueduct drains into the Great Courtyard, which may have irrigated a garden at one time.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uruk-c84a1c69",
+      "kind": "observation",
+      "note": "The Anu district is a single massive terrace.",
+      "old": -1,
+      "part": "Anu district",
+      "place": "Uruk",
+      "quote": "The area traditionally called the Anu district consists of a single massive terrace, the Anu ziggurat",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "uruk-f4012e42",
+      "kind": "observation",
+      "note": "All buildings of level Eanna IVa were destroyed during Uruk III for unclear reasons.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Eanna",
+      "quote": "All the buildings of Eanna IVa were destroyed sometime in Uruk III, for unclear reasons.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Uruk",
+        "url": "https://en.wikipedia.org/wiki/Uruk"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Jastrow",
+      "credit": "Jastrow · Public domain",
+      "kind": "Images",
+      "label": "Uruk · Bull sculpture, Jemdet Nasr period, c. 3000 BC",
+      "license": "Public domain",
+      "place": "Uruk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Bull_Warka_Louvre_AO8218.jpg/500px-Bull_Warka_Louvre_AO8218.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bull_Warka_Louvre_AO8218.jpg"
+    },
+    {
+      "author": "Schauschgamuwa",
+      "credit": "Schauschgamuwa · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Uruk · Bevelled-rim bowl from Habuba Kabira South, Syria. Late Uruk period, ca. 3400-3200 BC. Institute for Ancient Studies, University of Mainz, Germany.",
+      "license": "CC BY-SA 4.0",
+      "place": "Uruk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Glockentopf.jpg/500px-Glockentopf.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Glockentopf.jpg"
+    },
+    {
+      "author": "Osama Shukir Muhammed Amin FRCP(Glasg)",
+      "credit": "Osama Shukir Muhammed Amin FRCP(Glasg) · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Uruk · Limestone foundation peg of Lugal-kisal-si, the King of Uruk and Ur. From the temple of goddess Nammu (also Namma) at Uruk, Iraq. Early Dynastic period, c. 2380 BCE. Pergamon Museum, Berlin, Germany.",
+      "license": "CC BY-SA 4.0",
+      "place": "Uruk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Limestone_foundation_peg_of_Lugal-kisal-si%2C_from_Uruk%2C_Iraq._C._2380_BCE._Pergamon_Museum.jpg/500px-Limestone_foundation_peg_of_Lugal-kisal-si%2C_from_Uruk%2C_Iraq._C._2380_BCE._Pergamon_Museum.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Limestone_foundation_peg_of_Lugal-kisal-si,_from_Uruk,_Iraq._C._2380_BCE._Pergamon_Museum.jpg"
+    },
+    {
+      "author": "Hilprecht, H. V. (Hermann Vollrat), 1859-1925",
+      "credit": "Hilprecht, H. V. (Hermann Vollrat), 1859-1925 · Public domain",
+      "kind": "Images",
+      "label": "Uruk · This image has been extracted from another file",
+      "license": "Public domain",
+      "place": "Uruk",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Lugalzagesi_king_of_Uruk_king_of_the_Land_son_of_Ukush.jpg/500px-Lugalzagesi_king_of_Uruk_king_of_the_Land_son_of_Ukush.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Lugalzagesi_king_of_Uruk_king_of_the_Land_son_of_Ukush.jpg"
+    }
+  ],
+  "site": "Uruk"
+}

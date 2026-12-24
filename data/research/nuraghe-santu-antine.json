@@ -1,0 +1,315 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nuraghe-santu-antine-0f289779",
+      "kind": "interpretation",
+      "note": "Studies of the Cabu Abbas plain treat Santu Antine as the centre of a settlement system placed along pathways, soils and resources.",
+      "old": -1,
+      "part": "landscape",
+      "place": "Nuraghe Santu Antine",
+      "quote": "with the analysis of the Nuragic settlement system centered around the complex Nuraghe Santu Antine: a key motif of this work is the assumption of locational properties of nuraghi in relation to “natural” pathways, soils and resources.",
+      "source": {
+        "class": "curated",
+        "credit": "Schirru D., Vanzetti A. · 2023",
+        "title": "Climbing the Giara: A quantitative reassessment of movement and visibility in the Nuragic landscape of the Gesturi plateau",
+        "url": "https://doi.org/10.1371/journal.pone.0289023"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nuraghe-santu-antine-14cc285f",
+      "kind": "interpretation",
+      "note": "Archaeoastronomical studies, backed by Ercole Contu, Zedda, Belmonte and Hoskin, report that the structure is oriented to the solstices.",
+      "old": -1,
+      "part": "sky alignment",
+      "place": "Nuraghe Santu Antine",
+      "quote": "The nuraghe has been studied several times from an archaeoastronomic point of view, and these studies have shown how its structure is oriented following the solstices.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://en.wikipedia.org/wiki/Nuraghe_Santu_Antine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "stonetype"
+      ],
+      "id": "nuraghe-santu-antine-411525aa",
+      "kind": "observation",
+      "note": "The basalt blocks are shaped and get smaller from base to top; the masonry is entirely dry stone.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Nuraghe Santu Antine",
+      "quote": "It is very large and is made of huge, perfectly shaped basalt blocks which gradually get smaller from the base towards the top of the building. Its masonry is entirely of dry stone.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://www.sardegnaturismo.it/en/explore/nuraghe-santu-antine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "stonetype"
+      ],
+      "id": "nuraghe-santu-antine-58bdf3f2",
+      "kind": "observation",
+      "note": "Santu Antine is built of huge basalt blocks.",
+      "old": -1,
+      "part": "masonry",
+      "place": "Nuraghe Santu Antine",
+      "quote": "Santu Antine is constructed of huge basalt blocks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://en.wikipedia.org/wiki/Nuraghe_Santu_Antine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "nuraghe-santu-antine-5c857166",
+      "kind": "observation",
+      "note": "A storage room in front of a large hut held bronze 'breads'.",
+      "old": -1,
+      "part": "village",
+      "place": "Nuraghe Santu Antine",
+      "quote": "In front of it, there is a storage room containing bronze 'breads', currently on display at the Sanna Museum in Sassari",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://www.sardegnaturismo.it/en/explore/nuraghe-santu-antine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nuraghe-santu-antine-7085d11d",
+      "kind": "phase",
+      "note": "The main structure is dated around the 19th to 18th century BC and the other parts to the 17th to 15th century BC.",
+      "old": 3900,
+      "part": "dating",
+      "place": "Nuraghe Santu Antine",
+      "quote": "The main structure was built around the 19-18th century BC, and the other parts of the nuraghe date back to the 17th–15th century BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://en.wikipedia.org/wiki/Nuraghe_Santu_Antine"
+      },
+      "young": 3400
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "nuraghe-santu-antine-73ada94b",
+      "kind": "observation",
+      "note": "Passages and a long tunnel link the towers; 14 circular huts stand in front of the bastion.",
+      "old": -1,
+      "part": "village",
+      "place": "Nuraghe Santu Antine",
+      "quote": "They are connected to the courtyard by short passageways and to the tower at the back by a long tunnel. In front of the bastion, there are 14 circular huts, in which the population of the village lived.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://www.sardegnaturismo.it/en/explore/nuraghe-santu-antine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "nuraghe-santu-antine-a0a589a4",
+      "kind": "observation",
+      "note": "The bastion has 40-metre sides and three round towers 6 metres in diameter with slits.",
+      "old": -1,
+      "part": "bastion",
+      "place": "Nuraghe Santu Antine",
+      "quote": "The square bastion, the side of which is 40 metres long, has two towers at the front and a third one at the back. All three are circular, 6 metres in diameter and contain slits.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://www.sardegnaturismo.it/en/explore/nuraghe-santu-antine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "nuraghe-santu-antine-c1196e48",
+      "kind": "observation",
+      "note": "The nuraghe had three wells in addition to its towers.",
+      "old": -1,
+      "part": "water management",
+      "place": "Nuraghe Santu Antine",
+      "quote": "In addition to the towers, the nuraghe featured three wells.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://en.wikipedia.org/wiki/Nuraghe_Santu_Antine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nuraghe-santu-antine-d1d5bd60",
+      "kind": "observation",
+      "note": "A helicoidal staircase lit by slits leads to rooms on the first and second floors; a last flight led to the terrace.",
+      "old": -1,
+      "part": "central tower",
+      "place": "Nuraghe Santu Antine",
+      "quote": "From a helicoidal staircase, also lit up via slits, you will reach two rooms on the first and second floors, the first of which is equipped with a counter-seat and two niches. A final flight of steps originally led to the terrace.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://www.sardegnaturismo.it/en/explore/nuraghe-santu-antine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "nuraghe-santu-antine-e9556293",
+      "kind": "observation",
+      "note": "The central tower is 17 metres high and 15 metres in diameter, originally had three floors, and is enclosed by a trilobed bastion with three towers.",
+      "old": -1,
+      "part": "central tower",
+      "place": "Nuraghe Santu Antine",
+      "quote": "Its central tower is 17 metres high and has a diameter of 15 metres. It originally had three floors and is protected by a trilobed bastion (with three towers).",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://www.sardegnaturismo.it/en/explore/nuraghe-santu-antine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nuraghe-santu-antine-f4bd2415",
+      "kind": "observation",
+      "note": "A corridor around the rooms of the tower is lit by nine regularly spaced slits.",
+      "old": -1,
+      "part": "central tower",
+      "place": "Nuraghe Santu Antine",
+      "quote": "The entrance leads to a passageway where there is a corridor that runs around the rooms and is lit up via nine slits positioned at a regular distance from each other.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://www.sardegnaturismo.it/en/explore/nuraghe-santu-antine"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nuraghe-santu-antine-f9a35943",
+      "kind": "phase",
+      "note": "Sardegna Turismo dates construction from the 16th century to the 9th century BC.",
+      "old": 3600,
+      "part": "dating",
+      "place": "Nuraghe Santu Antine",
+      "quote": "was built between the Middle Bronze Age (16th century) and the Iron Age (9th century BC).",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://www.sardegnaturismo.it/en/explore/nuraghe-santu-antine"
+      },
+      "young": 2800
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "nuraghe-santu-antine-fb3827fa",
+      "kind": "phase",
+      "note": "Roman-era traces in some huts show use between the 1st century BC and the 4th century AD.",
+      "old": 2100,
+      "part": "construction sequence and reuse",
+      "place": "Nuraghe Santu Antine",
+      "quote": "In some huts, traces of the Roman era have been found, bearing witness to the fact that the buildings were also used long after the Nuragic period, between the 1st century BC and the 4th century AD.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Nuraghe Santu Antine",
+        "url": "https://www.sardegnaturismo.it/en/explore/nuraghe-santu-antine"
+      },
+      "young": 1600
+    }
+  ],
+  "images": [
+    {
+      "author": "Giovi77",
+      "credit": "Giovi77 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nuraghe Santu Antine · Nuraghe Santu Antine, Torralba.",
+      "license": "CC BY-SA 4.0",
+      "place": "Nuraghe Santu Antine",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Nuraghe_Santu_Antine.jpg/500px-Nuraghe_Santu_Antine.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nuraghe_Santu_Antine.jpg"
+    },
+    {
+      "author": "Cristiano Cani",
+      "credit": "Cristiano Cani · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Nuraghe Santu Antine · Nuraghe Santu Antine - MIBAC",
+      "license": "CC BY-SA 3.0",
+      "place": "Nuraghe Santu Antine",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Nuraghe_Santu_Antine_-_cortile_02.jpg/500px-Nuraghe_Santu_Antine_-_cortile_02.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nuraghe_Santu_Antine_-_cortile_02.jpg"
+    },
+    {
+      "author": "Ninobix",
+      "credit": "Ninobix · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Nuraghe Santu Antine · Nuraghe Santu Antine",
+      "license": "CC BY-SA 4.0",
+      "place": "Nuraghe Santu Antine",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Nuraghe_Santu_Antine_5.JPG/500px-Nuraghe_Santu_Antine_5.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Nuraghe_Santu_Antine_5.JPG"
+    },
+    {
+      "author": "Michael Koch / Narukat at German Wikipedia",
+      "credit": "Michael Koch / Narukat at German Wikipedia · Public domain",
+      "kind": "Images",
+      "label": "Nuraghe Santu Antine · Hauptzelle Erdgeschoß Hauptturm",
+      "license": "Public domain",
+      "place": "Nuraghe Santu Antine",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Santa_antine_%286%29.JPG/500px-Santa_antine_%286%29.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Santa_antine_(6).JPG"
+    }
+  ],
+  "site": "Nuraghe Santu Antine"
+}

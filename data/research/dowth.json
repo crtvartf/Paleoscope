@@ -1,0 +1,311 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "dowth-013365ce",
+      "kind": "observation",
+      "note": "Around 21 December, at about 3pm, the setting sun enters Dowth South and reaches into the chamber.",
+      "old": -1,
+      "part": "Dowth South",
+      "place": "Dowth",
+      "quote": "Dowth South is aligned on the setting sun at the winter solstice. In the days around 21 December, at approximately 3pm, sunlight enters the passage and reaches into the chamber.",
+      "source": {
+        "class": "independent",
+        "credit": "knowth.com",
+        "title": "Dowth Megalithic Passage Tomb",
+        "url": "https://www.knowth.com/dowth.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "dowth-0a1e28f9",
+      "kind": "observation",
+      "note": "The mound is about 85 m in diameter and 15 m high and surrounded by large kerbstones, some decorated.",
+      "old": -1,
+      "part": "mound",
+      "place": "Dowth",
+      "quote": "The cairn or tumulus is about 85 metres (280 ft) in diameter and 15 metres (50 ft) high, and surrounded by large kerbstones, some of which are decorated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dowth",
+        "url": "https://en.wikipedia.org/wiki/Dowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "dowth-368004ff",
+      "kind": "observation",
+      "note": "The beam enters between kerbstone K1 and the lintel, crosses the sill stone and lights the back stones; stone C7 reflects it into a recess with decorated stones.",
+      "old": -1,
+      "part": "Dowth South",
+      "place": "Dowth",
+      "quote": "The sunlight is also reflected from stone C7 into a dark recess on the southern side of the chamber, where it illuminates decorated stones.",
+      "source": {
+        "class": "independent",
+        "credit": "knowth.com, on observations by Anne-Marie Moroney",
+        "title": "Dowth Winter Sunsets",
+        "url": "https://www.knowth.com/dowth-sunsets.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "sky"
+      ],
+      "id": "dowth-6205dd32",
+      "kind": "interpretation",
+      "note": "University of Galway researchers read the Boyne tombs, with Dowth aligned to the winter solstice sunset, as solar observatories.",
+      "old": -1,
+      "part": "alignment",
+      "place": "Dowth",
+      "quote": "The alignment of Newgrange to winter and summer solstice phenomena, Knowth to a ‘perceived’ autumnal equinox and Dowth to a winter solstice sunset",
+      "source": {
+        "class": "curated",
+        "credit": "University of Galway · 2025",
+        "title": "New research suggests passage tombs of Brú na Bóinne served as sophisticated solar observatories",
+        "url": "https://universityofgalway.ie/about-us/news-and-events/news-archive/2025/april/new-research-suggests-passage-tombs-of-bru-na-boinne-served-as-sophisticated-solar-observatories-.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dowth-7d8f8a59",
+      "kind": "observation",
+      "note": "A single stone basin 1.4 m by 1 m stands on the floor of the Dowth North chamber.",
+      "old": -1,
+      "part": "Dowth North",
+      "place": "Dowth",
+      "quote": "On the floor stands a single stone basin, 1.4m x 1m in size.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dowth",
+        "url": "https://en.wikipedia.org/wiki/Dowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dowth-8329fba9",
+      "kind": "observation",
+      "note": "Another account gives the Dowth North passage as about 14 m long with a corbelled roof about 3 m high, in conflict with the figure above.",
+      "old": -1,
+      "part": "Dowth North",
+      "place": "Dowth",
+      "quote": "Dowth North has a passage approximately 14 metres (46 feet) long leading to a cruciform chamber with three recesses and an annex opening from the right-hand recess.",
+      "source": {
+        "class": "independent",
+        "credit": "knowth.com",
+        "title": "Dowth Megalithic Passage Tomb",
+        "url": "https://www.knowth.com/dowth.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dowth-8c99dd81",
+      "kind": "observation",
+      "note": "The middle of the mound was dug out and blasted in 1847 and the crater was never filled; stone was then quarried from it.",
+      "old": -1,
+      "part": "mound",
+      "place": "Dowth",
+      "quote": "In this botched investigation, the middle of the mound was almost completely dug out and dynamited. It was not filled in again, and some of the stone was then quarried.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dowth",
+        "url": "https://en.wikipedia.org/wiki/Dowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dowth-b2f7b97f",
+      "kind": "phase",
+      "note": "The large Boyne passage tombs, Dowth among them, were built towards the end of the 4th millennium BC.",
+      "old": 5200,
+      "part": "construction",
+      "place": "Dowth",
+      "quote": "especially the large developed tombs of Knowth, Dowth, and Newgrange, which were constructed towards the end of the 4th millennium bc",
+      "source": {
+        "class": "curated",
+        "credit": "Stephen Davis, Knut Rassmann · 2021",
+        "title": "Beyond Newgrange: Brú na Bóinne in the later Neolithic",
+        "url": "https://doi.org/10.1017/ppr.2021.6"
+      },
+      "young": 5000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "dowth-b9c2d4c5",
+      "kind": "observation",
+      "note": "Orthostats of the Dowth North passage and chamber are carved with spirals, chevrons, lozenges and rayed circles.",
+      "old": -1,
+      "part": "Dowth North",
+      "place": "Dowth",
+      "quote": "In Dowth North, several of the orthostats (upright stones) of the passage and chamber are decorated with spirals, chevrons, lozenges and rayed circles.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dowth",
+        "url": "https://en.wikipedia.org/wiki/Dowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dowth-d3110a34",
+      "kind": "observation",
+      "note": "Dowth South has a 3.5 m passage ending in a roughly circular chamber whose original roof collapsed and was replaced by modern concrete.",
+      "old": -1,
+      "part": "Dowth South",
+      "place": "Dowth",
+      "quote": "Dowth South is 3.5 metres long and ends in a roughly circular chamber with a modern concrete roof (the original roof having collapsed).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dowth",
+        "url": "https://en.wikipedia.org/wiki/Dowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dowth-d483b660",
+      "kind": "observation",
+      "note": "Dowth North has an 18.2 m passage crossed by 3 sill-stones and ends in a cruciform chamber with a lintelled roof.",
+      "old": -1,
+      "part": "Dowth North",
+      "place": "Dowth",
+      "quote": "The longest of the passages (Dowth North) is 18.2 metres in length and is crossed by 3 sill-stones and ends in a cruciform chamber with a lintelled (not corbelled as in Newgrange or Knowth) roof.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dowth",
+        "url": "https://en.wikipedia.org/wiki/Dowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dowth-ef696c29",
+      "kind": "phase",
+      "note": "In 1970 Peter Harbison dated the tomb to 2500-2000 BC, later than the usual estimate.",
+      "old": 4500,
+      "part": "dating",
+      "place": "Dowth",
+      "quote": "In 1970, archaeologist Peter Harbison dated the tomb at 2500 – 2000 BC.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dowth",
+        "url": "https://en.wikipedia.org/wiki/Dowth"
+      },
+      "young": 4000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "dowth-f2d0ad2e",
+      "kind": "observation",
+      "note": "The mound originally had about 115 kerbstones; Kerbstone 51 carries radial circular carvings.",
+      "old": -1,
+      "part": "kerb",
+      "place": "Dowth",
+      "quote": "The mound originally had about 115 kerbstones surrounding it. Kerbstone 51, sometimes called the Stone of the Seven Suns, features a number of radial circular carvings",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dowth",
+        "url": "https://en.wikipedia.org/wiki/Dowth"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dowth-f7defaa3",
+      "kind": "observation",
+      "note": "The annex of Dowth North is floored with a 2.4 m flagstone holding an oval artificial hollow (bullaun).",
+      "old": -1,
+      "part": "Dowth North",
+      "place": "Dowth",
+      "quote": "This annex is floored with a 2.4 metre-long flagstone containing an oval bullaun (artificial depression).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Dowth",
+        "url": "https://en.wikipedia.org/wiki/Dowth"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Jotempe",
+      "credit": "Jotempe · Public domain",
+      "kind": "Images",
+      "label": "Dowth · Dowth passage tomb - kerbstone named \"Stone of the Seven Suns\"",
+      "license": "Public domain",
+      "place": "Dowth",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Dowth-Stone_of_the_Seven_Suns.JPG/500px-Dowth-Stone_of_the_Seven_Suns.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dowth-Stone_of_the_Seven_Suns.JPG"
+    },
+    {
+      "author": "Yvonne Ní Mhuiregán",
+      "credit": "Yvonne Ní Mhuiregán · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Dowth · Dowth Megalithic Tomb, Co. Meath",
+      "license": "CC BY-SA 4.0",
+      "place": "Dowth",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Dowth.jpg/500px-Dowth.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dowth.jpg"
+    },
+    {
+      "author": "Raemond Carolan",
+      "credit": "Raemond Carolan · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Dowth · Dowth Passage Tomb",
+      "license": "CC BY-SA 4.0",
+      "place": "Dowth",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Dowth_Passage_Tomb.2.JPG/500px-Dowth_Passage_Tomb.2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Dowth_Passage_Tomb.2.JPG"
+    },
+    {
+      "author": "Kafka Liz at English Wikipedia",
+      "credit": "Kafka Liz at English Wikipedia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Dowth · West entrance chamber at Dowth",
+      "license": "CC BY-SA 3.0",
+      "place": "Dowth",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Dowth_chamber_entrance_2014_2.jpg/500px-Dowth_chamber_entrance_2014_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dowth_chamber_entrance_2014_2.jpg"
+    }
+  ],
+  "site": "Dowth"
+}

@@ -1,0 +1,339 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "yangling-mausoleum-of-han-02d17618",
+      "kind": "observation",
+      "note": "Western Han imperial mounds are truncated packed-earth pyramids with flat tops, bases usually 150 to 170 m a side and 20 to 30 m high.",
+      "old": -1,
+      "part": "mound form",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "The emperor's burial chamber is covered with a large square or rectangular truncated packed earth pyramid with a flat plateau as the top surface. The sides of the base are usually 150 to 170 meters and the height 20 to 30 meters.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Western Han dynasty imperial tombs",
+        "url": "https://en.wikipedia.org/wiki/Western_Han_dynasty_imperial_tombs"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "yangling-mausoleum-of-han-09211ff7",
+      "kind": "observation",
+      "note": "Theanine and caffeine identify a dark brown brick-shaped bundle of leaves (sample DK15-1) from pit DK15 as tea.",
+      "old": -1,
+      "part": "outer burial pits",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "the significant relative abundance of both theanine and caffeine found in the archeological samples (DK15-1, XZ-1) vis-à-vis similar retention times and mass fragmentation to SRM indicates that the two plant residues from the Han Yangling Mausoleum and Gurgyam Cemetery are examples of ancient tea.",
+      "source": {
+        "class": "curated",
+        "credit": "Lu H, Zhang J, Yang Y et al. · 2016",
+        "title": "Earliest tea as evidence for one branch of the Silk Road across the Tibetan Plateau",
+        "url": "https://doi.org/10.1038/srep18955"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "yangling-mausoleum-of-han-1fc93dd3",
+      "kind": "observation",
+      "note": "The empress's mound lies about 450 m northeast of the emperor's, is smaller, 26 m high, approximately square and walled in rammed earth.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tomb of Empress Wang",
+      "quote": "Similarly, the empress’s tomb is also surrounded by rammed-earth walls in four directions and the 26-meter-high (85-feet) soil mound on the tomb is also approximately square-shaped.",
+      "source": {
+        "class": "independent",
+        "credit": "Travel China Guide",
+        "title": "Han Yang Ling Museum - Yangling Mausoleum of Han Dynasty",
+        "url": "https://www.travelchinaguide.com/attraction/shaanxi/xian/hanyang.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "yangling-mausoleum-of-han-3d31fc6c",
+      "kind": "observation",
+      "note": "The complex has two large burial mounds, 86 smaller burial pits and a graveyard of convicts.",
+      "old": -1,
+      "part": "general",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "The Han Yang Ling is composed of two large burial mounds, 86 smaller burial pits and a criminals' graveyard.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yangling Mausoleum of Han",
+        "url": "https://en.wikipedia.org/wiki/Yangling_Mausoleum_of_Han"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "pyramid"
+      ],
+      "id": "yangling-mausoleum-of-han-47e0af2a",
+      "kind": "observation",
+      "note": "The emperor's tomb lies under a nearly square soil mound 32 m high.",
+      "old": -1,
+      "part": "mound",
+      "place": "Tomb of Emperor Jing",
+      "quote": "Covered and sealed by a 32-meter-high (105 feet) nearly square mound of soil, the emperor’s tomb is in the center of the whole mausoleum area.",
+      "source": {
+        "class": "independent",
+        "credit": "Travel China Guide",
+        "title": "Han Yang Ling Museum - Yangling Mausoleum of Han Dynasty",
+        "url": "https://www.travelchinaguide.com/attraction/shaanxi/xian/hanyang.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yangling-mausoleum-of-han-601ce084",
+      "kind": "phase",
+      "note": "Construction began in 153 BCE and lasted 28 years.",
+      "old": 2153,
+      "part": "construction sequence and reuse",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "The mausoleum was initially built in 153BC and the whole construction lasted for 28 years.",
+      "source": {
+        "class": "independent",
+        "credit": "Travel China Guide",
+        "title": "Han Yang Ling Museum - Yangling Mausoleum of Han Dynasty",
+        "url": "https://www.travelchinaguide.com/attraction/shaanxi/xian/hanyang.htm"
+      },
+      "young": 2125
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yangling-mausoleum-of-han-6f509461",
+      "kind": "observation",
+      "note": "Eighty-one (81) outer pits surround the larger mound; ten are shown under a protective hall.",
+      "old": -1,
+      "part": "outer burial pits",
+      "place": "Tomb of Emperor Jing",
+      "quote": "Eighty-one outer burial pits surround the emperor's burial mound; the museum's underground exhibition hall displays ten of them.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yangling Mausoleum of Han",
+        "url": "https://en.wikipedia.org/wiki/Yangling_Mausoleum_of_Han"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "ceramic"
+      ],
+      "id": "yangling-mausoleum-of-han-80c71fc3",
+      "kind": "observation",
+      "note": "The figurines are about 50 cm tall.",
+      "old": -1,
+      "part": "outer burial pits",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "the terracotta statues of Yangling are much smaller in size (about 50 centimeters in height), but also much less militaristic, softer in style, and give a bigger weight to daily life.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yangling Mausoleum of Han",
+        "url": "https://en.wikipedia.org/wiki/Yangling_Mausoleum_of_Han"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yangling-mausoleum-of-han-8ef5613d",
+      "kind": "interpretation",
+      "note": "Wikipedia identifies the mausoleum as that of Emperor Jing (ruled 157–141 BCE) and Empress Wang; the tea paper calls him the fourth Western Han emperor rather than the sixth.",
+      "old": -1,
+      "part": "general",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "is the mausoleum of Emperor Jing (ruled 157–141 BCE), the sixth emperor of the Western Han dynasty and his Empress Wang.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yangling Mausoleum of Han",
+        "url": "https://en.wikipedia.org/wiki/Yangling_Mausoleum_of_Han"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yangling-mausoleum-of-han-a7844579",
+      "kind": "observation",
+      "note": "Outer pit DK15 is 21 m long and 2.6 to 2.7 m wide, divided by wooden boards.",
+      "old": -1,
+      "part": "outer burial pits",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "Pit DK15 is 21 m in length and 2.6–2.7 m in width",
+      "source": {
+        "class": "curated",
+        "credit": "Lu H, Zhang J, Yang Y et al. · 2016",
+        "title": "Earliest tea as evidence for one branch of the Silk Road across the Tibetan Plateau",
+        "url": "https://doi.org/10.1038/srep18955"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "yangling-mausoleum-of-han-a7cefd2e",
+      "kind": "phase",
+      "note": "Direct AMS radiocarbon dating of the tea sample DK15-1 gave about 255 ± 80 BCE.",
+      "old": 2335,
+      "part": "outer burial pits",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "Direct AMS 14 C dating of part of this sample has yielded ~255 ± 80 BCE",
+      "source": {
+        "class": "curated",
+        "credit": "Lu H, Zhang J, Yang Y et al. · 2016",
+        "title": "Earliest tea as evidence for one branch of the Silk Road across the Tibetan Plateau",
+        "url": "https://doi.org/10.1038/srep18955"
+      },
+      "young": 2175
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yangling-mausoleum-of-han-b12d7934",
+      "kind": "interpretation",
+      "note": "The human figurines are now naked; Wikipedia editors read them as originally dressed in fabric that has decayed.",
+      "old": -1,
+      "part": "outer burial pits",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "The human figurines are naked but were originally clothed with exquisite fabrics that decayed in the space of two millennia.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yangling Mausoleum of Han",
+        "url": "https://en.wikipedia.org/wiki/Yangling_Mausoleum_of_Han"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "yangling-mausoleum-of-han-b9f6e3e9",
+      "kind": "observation",
+      "note": "A mass of plant remains about 13 by 2 m and 2 to 8 cm thick lay in the eastern part of pit DK15.",
+      "old": -1,
+      "part": "outer burial pits",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "Plant remains were noted as a large mass in the eastern part of the pit, measuring ~13 × 2 m in area and 2–8 cm in thickness and composed of various finer lamellae.",
+      "source": {
+        "class": "curated",
+        "credit": "Lu H, Zhang J, Yang Y et al. · 2016",
+        "title": "Earliest tea as evidence for one branch of the Silk Road across the Tibetan Plateau",
+        "url": "https://doi.org/10.1038/srep18955"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "statue"
+      ],
+      "id": "yangling-mausoleum-of-han-fbc984ed",
+      "kind": "observation",
+      "note": "The pits hold more than 50,000 small terracotta figures of people, tools and domestic animals.",
+      "old": -1,
+      "part": "outer burial pits",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "The pits display more than 50,000 miniature terracotta figures reflecting the daily life of the Han emperor's court, including eunuchs, servants, tools and domesticated animals.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Yangling Mausoleum of Han",
+        "url": "https://en.wikipedia.org/wiki/Yangling_Mausoleum_of_Han"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment",
+        "ceramic"
+      ],
+      "id": "yangling-mausoleum-of-han-ffab74cd",
+      "kind": "observation",
+      "note": "Raman analysis of painted figurines found a barium copper silicate (BaCuSi2O6) in the purple paint, with haematite and cinnabar reds, goethite yellow, calcite white and azurite blue.",
+      "old": -1,
+      "part": "pigments",
+      "place": "Yangling Mausoleum of Han",
+      "quote": "It was found that BaCuSi2O6 is included in the purple pigment, which was first synthesized by ancient people 1845 years ago. The red pigments were identified as haematite and cinnabar, the yellow pigment as goethite, the white pigment as calcite, the blue pigment as azurite",
+      "source": {
+        "class": "curated",
+        "credit": "Zuo J, Zhao X, Wu R, Du G · 2003",
+        "title": "Analysis of the pigments on painted pottery figurines from the Han Dynasty's Yangling Tombs by Raman microscopy",
+        "url": "https://doi.org/10.1002/jrs.963"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Gary Lee Todd, Ph.D.",
+      "credit": "Gary Lee Todd, Ph.D. · CC0",
+      "kind": "Images",
+      "label": "Yangling Mausoleum of Han · Han Yang Ling, Mausoleum of Han Emperor Jingdi, Xi'an. Complete indexed photo collection at www.WorldHistoryPics.com.",
+      "license": "CC0",
+      "place": "Yangling Mausoleum of Han",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/2011_Han_Yang_Ling%2C_Tomb_of_Han_Jingdi_01.jpg/500px-2011_Han_Yang_Ling%2C_Tomb_of_Han_Jingdi_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2011_Han_Yang_Ling,_Tomb_of_Han_Jingdi_01.jpg"
+    },
+    {
+      "author": "Anagoria",
+      "credit": "Anagoria · CC BY 3.0",
+      "kind": "Images",
+      "label": "Yangling Mausoleum of Han · Han Yang Ling - Mausoleum of Jingdi, Han Emperor, Xianyang, near Xi'an",
+      "license": "CC BY 3.0",
+      "place": "Yangling Mausoleum of Han",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/2016-05-18_174_Han_Yang_Ling_Mausoleum_anagoria.JPG/500px-2016-05-18_174_Han_Yang_Ling_Mausoleum_anagoria.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:2016-05-18_174_Han_Yang_Ling_Mausoleum_anagoria.JPG"
+    },
+    {
+      "author": "Hannu Makarainen",
+      "credit": "Hannu Makarainen · CC BY-SA 2.0",
+      "kind": "Images",
+      "label": "Yangling Mausoleum of Han · China's Yangling Terracotta army",
+      "license": "CC BY-SA 2.0",
+      "place": "Yangling Mausoleum of Han",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/China%27s_Yangling_Terracotta_army.jpg/500px-China%27s_Yangling_Terracotta_army.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:China%27s_Yangling_Terracotta_army.jpg"
+    },
+    {
+      "author": "Cotopaxi5897",
+      "credit": "Cotopaxi5897 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Yangling Mausoleum of Han · Emperor Jing burial mound",
+      "license": "CC BY-SA 4.0",
+      "place": "Yangling Mausoleum of Han",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Emperor_Jing_burial_mound.jpg/500px-Emperor_Jing_burial_mound.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Emperor_Jing_burial_mound.jpg"
+    }
+  ],
+  "site": "Yangling Mausoleum of Han"
+}

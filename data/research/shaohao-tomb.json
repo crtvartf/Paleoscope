@@ -1,0 +1,317 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shaohao-tomb-2c4ba2fc",
+      "kind": "phase",
+      "note": "Stones were first stacked on the mound in 1012, with carved stone figures and railings set on a stone platform.",
+      "old": 988,
+      "part": "construction sequence",
+      "place": "Shaohao Tomb",
+      "quote": "万石山始建于宋真宗大中祥符五年（公元1012年），真宗大修少昊陵墓，叠石固之，并雕刻了石像、石栏置于石台之上",
+      "source": {
+        "class": "curated",
+        "credit": "Qufu Sankong Ancient Architecture Engineering Office · 2016",
+        "title": "曲阜寿丘、少昊陵",
+        "url": "https://www.qfskgj.com/qufu/13.html"
+      },
+      "young": 988
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "shaohao-tomb-56139d4a",
+      "kind": "observation",
+      "note": "The platform is a truncated square pyramid faced with smooth large stone strips: 28.5 m a side at the base, 114 m around the base, 8.73 m high and 12 m square at the top.",
+      "old": -1,
+      "part": "mound",
+      "place": "Shaohao Tomb",
+      "quote": "陵台呈正四棱覆斗状，表面是平滑的大石条，北宋时用石块叠砌而成，陵墓下底边长28.5米，底周长114米，高8.73米，顶方12米",
+      "source": {
+        "class": "curated",
+        "credit": "Jining Municipal Bureau of Culture and Tourism · 2025",
+        "title": "济宁市全国重点文物保护单位之三十八少昊陵及景灵宫遗址",
+        "url": "https://whlyj.jining.gov.cn/art/2025/6/4/art_70690_2706028.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shaohao-tomb-5df6741f",
+      "kind": "interpretation",
+      "note": "The Jining heritage bureau treats the pyramid-shaped structure as the tomb of the legendary Shaohao and calls it rare among Chinese royal tombs.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Shaohao Tomb",
+      "quote": "少昊陵墓呈金字塔状，这在中国古代帝王陵寝中别具一格，实为罕见",
+      "source": {
+        "class": "curated",
+        "credit": "Jining Municipal Bureau of Culture and Tourism · 2025",
+        "title": "济宁市全国重点文物保护单位之三十八少昊陵及景灵宫遗址",
+        "url": "https://whlyj.jining.gov.cn/art/2025/6/4/art_70690_2706028.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "shaohao-tomb-6eefcbec",
+      "kind": "phase",
+      "note": "In 1111 the mound was faced with 2,662 polished stone blocks, which gave it the name Wanshishan (Ten-thousand-stone hill).",
+      "old": 889,
+      "part": "construction sequence",
+      "place": "Shaohao Tomb",
+      "quote": "宋徽宗政和元年（公元1111年），将陵园四周用2662块磨光石块修砌起来，为形容用石块之多，故称之为万石山",
+      "source": {
+        "class": "curated",
+        "credit": "Qufu Sankong Ancient Architecture Engineering Office · 2016",
+        "title": "曲阜寿丘、少昊陵",
+        "url": "https://www.qfskgj.com/qufu/13.html"
+      },
+      "young": 889
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "shaohao-tomb-730f0fd2",
+      "kind": "observation",
+      "note": "A visitor describes a small stone-faced pyramid, probably an earth structure, with an earth tumulus next to it.",
+      "old": -1,
+      "part": "mound",
+      "place": "Shaohao Tomb",
+      "quote": "the Shaohao Tomb site indeed has a small pyramid (probably, just an earth structure faced with stones), and an earth tumulus next to it",
+      "source": {
+        "class": "independent",
+        "credit": "The Tumbleweed Farm (blog) · 2011",
+        "title": "In the Yellow Emperor's hometown",
+        "url": "https://vmenkov.blogspot.com/2011/03/at-yellow-emperors-hometown.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "shaohao-tomb-794b251c",
+      "kind": "observation",
+      "note": "The restored eastern stele at Shou Qiu stands 16.45 m tall overall, with a crown 5.80 m and a body 7.10 m high.",
+      "old": -1,
+      "part": "stelae",
+      "place": "Shou Qiu",
+      "quote": "1991年由曲阜文管会修起了东碑，碑首高5.80米，宽4.42米，厚1.20米，碑身高7.10米，宽3.72米，厚1.20米，龟跌高2.80米，座高0.75米，整碑通高16.45米",
+      "source": {
+        "class": "curated",
+        "credit": "Qufu Sankong Ancient Architecture Engineering Office · 2016",
+        "title": "曲阜寿丘、少昊陵",
+        "url": "https://www.qfskgj.com/qufu/13.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shaohao-tomb-a6d5b4e1",
+      "kind": "phase",
+      "note": "In 1738 the complex was rebuilt and a stone gateway and enclosure walls were added.",
+      "old": 262,
+      "part": "construction sequence and reuse",
+      "place": "Shaohao Tomb",
+      "quote": "清乾隆三年（公元1738年），派曲阜知县孔毓琚监工重修，添建了石坊、围墙，并对其他建筑进行了揭瓦重修",
+      "source": {
+        "class": "curated",
+        "credit": "Qufu Sankong Ancient Architecture Engineering Office · 2016",
+        "title": "曲阜寿丘、少昊陵",
+        "url": "https://www.qfskgj.com/qufu/13.html"
+      },
+      "young": 262
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shaohao-tomb-aaf91730",
+      "kind": "interpretation",
+      "note": "Chinese Wikipedia says Shou Qiu lay only thirty paces in front of the tomb and, after the 1738 hall was built in front of it, was taken into the enclosure and mistaken for the tomb.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Shaohao Tomb",
+      "quote": "因寿丘在少昊陵前仅仅三十步，没有足够的空间，故将享殿建在寿丘之前，寿丘就被并入少昊陵园内，此后寿丘常被误以为是少昊陵",
+      "source": {
+        "class": "curated",
+        "credit": "Chinese Wikipedia contributors",
+        "title": "少昊陵",
+        "url": "https://zh.wikipedia.org/wiki/%E5%B0%91%E6%98%8A%E9%99%B5"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shaohao-tomb-b24e2d62",
+      "kind": "interpretation",
+      "note": "English Wikipedia reads the stone pyramid as the Shou Qiu monument standing in front of the tomb, not the tomb itself.",
+      "old": -1,
+      "part": "attribution",
+      "place": "Shaohao Tomb",
+      "quote": "The mausoleum complex is best known for the pyramidal monument which stands in front of the tomb itself, and which is often mistaken for the tomb.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mausoleum of Shaohao",
+        "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Shaohao"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "shaohao-tomb-b3540f62",
+      "kind": "observation",
+      "note": "The enclosure measures 231 m north-south by 90 m east-west and keeps 17 old buildings, 26 inscribed steles and 391 old trees.",
+      "old": -1,
+      "part": "enclosure",
+      "place": "Shaohao Tomb",
+      "quote": "少昊陵陵园南北长231米，东西宽90米，占地面积25亩，现存古建筑17间，碑刻26通，古树391株",
+      "source": {
+        "class": "curated",
+        "credit": "Jining Municipal Bureau of Culture and Tourism · 2025",
+        "title": "济宁市全国重点文物保护单位之三十八少昊陵及景灵宫遗址",
+        "url": "https://whlyj.jining.gov.cn/art/2025/6/4/art_70690_2706028.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "shaohao-tomb-b72782f9",
+      "kind": "observation",
+      "note": "An earthen tumulus stands behind the stone pyramid; English Wikipedia calls it the tomb proper.",
+      "old": -1,
+      "part": "tumulus",
+      "place": "Shaohao Tomb",
+      "quote": "The tomb itself is the large earthen tumulus behind the pyramidal monument.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mausoleum of Shaohao",
+        "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Shaohao"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "shaohao-tomb-bea8732a",
+      "kind": "observation",
+      "note": "Qufu's ancient-building office gives the pyramid as 28.5 m across, with a slope 15 m long and a top 11 m square.",
+      "old": -1,
+      "part": "mound",
+      "place": "Shaohao Tomb",
+      "quote": "此陵墓底大上小，呈棱台形，陵墓阔28.5米，坡高15米，上顶方11米",
+      "source": {
+        "class": "curated",
+        "credit": "Qufu Sankong Ancient Architecture Engineering Office · 2016",
+        "title": "曲阜寿丘、少昊陵",
+        "url": "https://www.qfskgj.com/qufu/13.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool",
+        "ceramic"
+      ],
+      "id": "shaohao-tomb-e80ed31c",
+      "kind": "observation",
+      "note": "Digging in the enclosure grounds in 1978 recovered stone axes, shovels and ceramics identified as Neolithic.",
+      "old": -1,
+      "part": "finds",
+      "place": "Shaohao Tomb",
+      "quote": "in 1978 excavations of the grounds of the enclosure uncovered various artefacts identified as Neolithic stone axes and shovels, and ceramics.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mausoleum of Shaohao",
+        "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Shaohao"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "shaohao-tomb-e8700aeb",
+      "kind": "observation",
+      "note": "Slightly north of the centre of the top stands a small yellow-glazed-tile building rebuilt in 1738, holding a white marble statue.",
+      "old": -1,
+      "part": "summit",
+      "place": "Shaohao Tomb",
+      "quote": "顶端的中间偏北建有清乾隆三年改建的黄琉璃瓦小庙，内供汉白玉雕少昊像",
+      "source": {
+        "class": "curated",
+        "credit": "Jining Municipal Bureau of Culture and Tourism · 2025",
+        "title": "济宁市全国重点文物保护单位之三十八少昊陵及景灵宫遗址",
+        "url": "https://whlyj.jining.gov.cn/art/2025/6/4/art_70690_2706028.html"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "User:Vmenkov",
+      "credit": "User:Vmenkov · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Shaohao Tomb · Shaohao Tomb site, east of Qufu. From the south to the north, includes a gate. a temple, a stone-faced pyramid, and an earth tumulus with the stele that says \"Shaohao Ling\" (Shaohao's Tomb) in front…",
+      "license": "CC BY-SA 3.0",
+      "place": "Shaohao Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Shaohao_Tomb_-_stone-faced_pyramid_-_P1050755.JPG/500px-Shaohao_Tomb_-_stone-faced_pyramid_-_P1050755.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Shaohao_Tomb_-_stone-faced_pyramid_-_P1050755.JPG"
+    },
+    {
+      "author": "User:Vmenkov",
+      "credit": "User:Vmenkov · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Shaohao Tomb · Shaohao Tomb site, east of Qufu. From the south to the north, includes a gate. a temple, a stone-faced pyramid, and an earth tumulus with the stele that says \"Shaohao Ling\" (Shaohao's Tomb) in front…",
+      "license": "CC BY-SA 3.0",
+      "place": "Shaohao Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Shaohao_-_pyramid_-_P1050739.JPG/500px-Shaohao_-_pyramid_-_P1050739.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Shaohao_-_pyramid_-_P1050739.JPG"
+    },
+    {
+      "author": "User:Vmenkov",
+      "credit": "User:Vmenkov · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Shaohao Tomb · Shaohao Tomb site, east of Qufu. From the south to the north, includes a gate. a temple, a stone-faced pyramid, and an earth tumulus with the stele that says \"Shaohao Ling\" (Shaohao's Tomb) in front…",
+      "license": "CC BY-SA 3.0",
+      "place": "Shaohao Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Shaohao_-_pyramid_-_P1050740.JPG/500px-Shaohao_-_pyramid_-_P1050740.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Shaohao_-_pyramid_-_P1050740.JPG"
+    },
+    {
+      "author": "User:Vmenkov",
+      "credit": "User:Vmenkov · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Shaohao Tomb · Shaohao Tomb site, east of Qufu. From the south to the north, includes a gate. a temple, a stone-faced pyramid, and an earth tumulus with the stele that says \"Shaohao Ling\" (Shaohao's Tomb) in front…",
+      "license": "CC BY-SA 3.0",
+      "place": "Shaohao Tomb",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Shaohao_-_tumulus_with_a_Shaohao_Ling_stele_in_front_of_it_and_the_pyramid_-_P1050744.JPG/500px-Shaohao_-_tumulus_with_a_Shaohao_Ling_stele_in_front_of_it_and_the_pyramid_-_P1050744.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Shaohao_-_tumulus_with_a_Shaohao_Ling_stele_in_front_of_it_and_the_pyramid_-_P1050744.JPG"
+    }
+  ],
+  "site": "Shaohao Tomb"
+}

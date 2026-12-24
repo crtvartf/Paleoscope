@@ -1,0 +1,311 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-alban-08a30db4",
+      "kind": "phase",
+      "note": "The 300 m esplanade with its end platforms was built during Monte Albán II (c. 300 BC-AD 100) and III.",
+      "old": 2300,
+      "part": "Main Plaza",
+      "place": "Monte Albán",
+      "quote": "The main part of the ceremonial centre which forms a 300 m esplanade running north-south with a platform at either end was constructed during the Monte Albán II (c. 300 BC-AD 100) and the Monte Albán III phases.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Historic Centre of Oaxaca and Archaeological Site of Monte Albán",
+        "url": "https://whc.unesco.org/en/list/415/"
+      },
+      "young": 1900
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-alban-120bfd44",
+      "kind": "interpretation",
+      "note": "Winter reads the Danzantes Wall instead as portraying founding participants, including chiefs of valley communities, and notes it was soon dismantled and its stones reused.",
+      "old": -1,
+      "part": "Danzantes",
+      "place": "Monte Albán",
+      "quote": "One of the earliest architectural monuments at Monte Alban is the Danzantes Wall with carved stones that portray founding participants, including many chiefs from valley communities",
+      "source": {
+        "class": "curated",
+        "credit": "Winter · 2011",
+        "title": "Social Memory and the Origins of Monte Alban",
+        "url": "https://doi.org/10.1017/s0956536111000332"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "monte-alban-1647932b",
+      "kind": "observation",
+      "note": "Terraces on the hillsides and a system of dams and conduits date to Monte Albán II.",
+      "old": -1,
+      "part": "water management",
+      "place": "Monte Albán",
+      "quote": "Phase II corresponds to the urbanization of the site and the domination of the environment by the construction of terraces on the sides of the hills, and the development of a system of dams and conduits.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Historic Centre of Oaxaca and Archaeological Site of Monte Albán",
+        "url": "https://whc.unesco.org/en/list/415/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-alban-16812be7",
+      "kind": "interpretation",
+      "note": "Wikipedia reports that Building J's steps are aligned perpendicular to the rising of the star Capella.",
+      "old": -1,
+      "part": "Building J",
+      "place": "Monte Albán",
+      "quote": "Its steps are aligned perpendicular to the rising of the star of Capella at that time, so that a person looking out a doorway on the building would have faced it directly.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monte Albán",
+        "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-alban-257beaf2",
+      "kind": "interpretation",
+      "note": "Wikipedia, citing Blanton and others, reads the Danzantes as sacrificed war prisoners.",
+      "old": -1,
+      "part": "Danzantes",
+      "place": "Monte Albán",
+      "quote": "These monuments, dating to the earliest period of occupation at the site (Monte Albán I), are now interpreted as representing tortured, sacrificed war prisoners, some identified by name.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monte Albán",
+        "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "reuse"
+      ],
+      "id": "monte-alban-3ea4c741",
+      "kind": "observation",
+      "note": "More than 300 carved stones once formed the facade of Building L-sub; it was covered by Building L and many stones were reused elsewhere.",
+      "old": -1,
+      "part": "Danzantes",
+      "place": "Monte Albán",
+      "quote": "Archaeologists believe there were originally more than 300 carved stones here, but the facade was later covered by Building L and many of the stones removed and reused in other structures at the site.",
+      "source": {
+        "class": "curated",
+        "credit": "Levine, Badillo · 2018",
+        "title": "Monte Albán, \"Danzantes\" from Building L-sub",
+        "url": "https://doi.org/10.15763/dbs.madap.008"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-alban-44a41c2c",
+      "kind": "phase",
+      "note": "Monte Albán was founded around 500 BC and grew quickly in size and monumentality.",
+      "old": 2500,
+      "part": "general",
+      "place": "Monte Albán",
+      "quote": "Monte Albán was founded in the Valley of Oaxaca (Mexico) around 500 bc and grew quickly in size and monumentality.",
+      "source": {
+        "class": "curated",
+        "credit": "Feinman, Blanton, Nicholas, Kowalewski · 2022",
+        "title": "Reframing the Foundation of Monte Albán",
+        "url": "https://doi.org/10.1484/j.jua.5.129847"
+      },
+      "young": 2500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "monte-alban-4bf45e8c",
+      "kind": "observation",
+      "note": "The Main Plaza measures about 300 by 150 meters, made by levelling the mountaintop and covering it with white plaster.",
+      "old": -1,
+      "part": "Main Plaza",
+      "place": "Monte Albán",
+      "quote": "The monumental center of Monte Albán is the Main Plaza, which measures approximately 300 meters by 150 meters. The Main Plaza was created through artificial levelling of the mountaintop, being covered in white plaster afterwards.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monte Albán",
+        "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "monte-alban-63dc1443",
+      "kind": "observation",
+      "note": "The Danzantes stones show naked men in contorted, twisted poses.",
+      "old": -1,
+      "part": "Danzantes",
+      "place": "Monte Albán",
+      "quote": "The earliest examples are the so-called \"Danzantes\" (literally, dancers), found mostly in the vicinity of Building L. These represent naked men in contorted and twisted poses, some of them genitally mutilated.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monte Albán",
+        "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-alban-87b78c07",
+      "kind": "interpretation",
+      "note": "Peeler and Winter's remeasurement of Building J found its pointer angle did not point to any prominent star.",
+      "old": -1,
+      "part": "Building J",
+      "place": "Monte Albán",
+      "quote": "A remeasurement that corrects the previously reported orientation of Building J at Monte Albán, Mexico, suggests that the “pointer” angle did not point to any prominent star or group of stars.",
+      "source": {
+        "class": "curated",
+        "credit": "Peeler, Winter · 1995",
+        "title": "Building J at Monte Alban: A Correction and Reassessment of the Astronomical Hypothesis",
+        "url": "https://doi.org/10.2307/971838"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "monte-alban-90c2ac37",
+      "kind": "observation",
+      "note": "Building J has an arrow-like shape and an orientation unlike most other buildings, and more than 40 large carved slabs are set in its walls.",
+      "old": -1,
+      "part": "Building J",
+      "place": "Monte Albán",
+      "quote": "Inserted within the building walls are more than 40 large, carved slabs dating to Monte Albán II. They depict place-names, occasionally accompanied by additional writing and in many cases characterized by upside-down heads.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monte Albán",
+        "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-alban-a4adce3e",
+      "kind": "observation",
+      "note": "Several hundred artificial terraces and about a dozen clusters of mounds cover the ridge and its flanks.",
+      "old": -1,
+      "part": "terraces",
+      "place": "Monte Albán",
+      "quote": "In addition to the monumental core, the site is characterized by several hundred artificial terraces, and a dozen clusters of mounded architecture covering the entire ridgeline and surrounding flanks.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monte Albán",
+        "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-alban-c0cc90b4",
+      "kind": "observation",
+      "note": "The civic centre sits on an artificially levelled ridge about 1,940 m above sea level, rising some 400 m from the valley floor.",
+      "old": -1,
+      "part": "setting",
+      "place": "Monte Albán",
+      "quote": "It has an elevation of about 1,940 m (6,400 ft) above mean sea level and rises some 400 m (1,300 ft) from the valley floor, in an easily defensible location.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monte Albán",
+        "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "monte-alban-d1069f44",
+      "kind": "observation",
+      "note": "Large platforms with monumental staircases close the north and south ends of the plaza.",
+      "old": -1,
+      "part": "Main Plaza",
+      "place": "Monte Albán",
+      "quote": "To the north and south the Main Plaza is delimited by large platforms accessible from the plaza via monumental staircases.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Monte Albán",
+        "url": "https://en.wikipedia.org/wiki/Monte_Alb%C3%A1n"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "AlejandroLinaresGarcia",
+      "credit": "AlejandroLinaresGarcia · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Monte Albán · One view of Building X on North Platform in Monte Alban Oaxaca Mexico",
+      "license": "CC BY-SA 3.0",
+      "place": "Monte Albán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/BuildingX1MonteAlban.jpg/500px-BuildingX1MonteAlban.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:BuildingX1MonteAlban.jpg"
+    },
+    {
+      "author": "CyArk",
+      "credit": "CyArk · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Monte Albán · Built during Period IIIa-IIIb around 450-500 CE atop earlier constructions, System IV features talud-tablero (slope-panel) constructions similar to those found in Teotiuhacan, as well as numerous…",
+      "license": "CC BY-SA 3.0",
+      "place": "Monte Albán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Cyark_monte_alban_1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cyark_monte_alban_1.jpg"
+    },
+    {
+      "author": "CyArk",
+      "credit": "CyArk · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Monte Albán · Built during Period IIIa-IIIb around 450-500 CE atop earlier constructions, System IV features talud-tablero (slope-panel) constructions similar to those found in Teotiuhacan, as well as numerous…",
+      "license": "CC BY-SA 3.0",
+      "place": "Monte Albán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Cyark_monte_alban_2.jpg/500px-Cyark_monte_alban_2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cyark_monte_alban_2.jpg"
+    },
+    {
+      "author": "Uspn",
+      "credit": "Uspn · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Monte Albán · The stairs up to the South Platform in the Zapotec ruins of Monte Alban near Oaxaca, Mexico. The person sitting in the middle of the stairs to demonstrate the dimensions of the stairs is a friend of…",
+      "license": "CC BY-SA 3.0",
+      "place": "Monte Albán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Monte-Alban-South-Platform.jpg/500px-Monte-Alban-South-Platform.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Monte-Alban-South-Platform.jpg"
+    }
+  ],
+  "site": "Monte Albán"
+}

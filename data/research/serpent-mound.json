@@ -1,0 +1,308 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serpent-mound-30c4198b",
+      "kind": "observation",
+      "note": "The mound is 22 to 24 ft (6.7 to 7.3 m) wide depending on the section.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Serpent Mound",
+      "quote": "The mound stands with a width varying between 22 and 24 ft (6.7 and 7.3 m) based on the section.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Serpent Mound",
+        "url": "https://en.wikipedia.org/wiki/Serpent_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "serpent-mound-318238c8",
+      "kind": "phase",
+      "note": "Two charcoal pieces from the mound dated to about 1070 CE; a third, from below the mound, to 2920 +/- 65 years BP.",
+      "old": 930,
+      "part": "construction sequence and reuse",
+      "place": "Serpent Mound",
+      "quote": "When the team conducted carbon dating studies on the charcoal pieces, two yielded a date of ca. 1070 CE, with the third piece dating to 2920+/-65 years BP (before the present).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Serpent Mound",
+        "url": "https://en.wikipedia.org/wiki/Serpent_Mound"
+      },
+      "young": 930
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "serpent-mound-3efd2023",
+      "kind": "phase",
+      "note": "Sediment dates put the original construction between 381 and 44 BCE, mean 321 BCE.",
+      "old": 2381,
+      "part": "construction sequence and reuse",
+      "place": "Serpent Mound",
+      "quote": "The investigators conjecture that the mound was originally built between 381 BCE and 44 BCE, with a mean date of 321 BCE.",
+      "source": {
+        "class": "independent",
+        "credit": "ICT News",
+        "title": "History Got it Wrong: Scientists Now Say Serpent Mound as Old as Aristotle",
+        "url": "https://ictnews.org/?p=53915"
+      },
+      "young": 2044
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serpent-mound-46ab0e75",
+      "kind": "observation",
+      "note": "The effigy mound is 1,348 feet (411 m) long and about four feet high.",
+      "old": -1,
+      "part": "general",
+      "place": "Serpent Mound",
+      "quote": "The Great Serpent Mound is a 1,348-feet-long (411m), four-feet-high precontact effigy mound located in Peebles, Ohio, United States.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Serpent Mound",
+        "url": "https://en.wikipedia.org/wiki/Serpent_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serpent-mound-77aaf1c6",
+      "kind": "observation",
+      "note": "The embankment is 411 meters long with an oval embankment at one end, read as an eye, head or egg in the jaws.",
+      "old": -1,
+      "part": "general",
+      "place": "Serpent Mound",
+      "quote": "It is a sinuous earthen embankment 411 meters long, including an oval embankment at one end, which has been interpreted variously as the serpent's eye, part of its head, or a secondary object, such as an egg, grasped in the serpent's open jaws.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Serpent Mound (Tentative List)",
+        "url": "https://whc.unesco.org/en/tentativelists/5248/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains",
+        "tumulus"
+      ],
+      "id": "serpent-mound-905497ce",
+      "kind": "observation",
+      "note": "Nine intrusive burials came from an ash bed with many artifacts north of a conical mound.",
+      "old": -1,
+      "part": "conical mound and ash bed",
+      "place": "Serpent Mound",
+      "quote": "Putnam found and excavated nine intrusive burials in the mound through his discovery of an ash bed containing many prehistoric artifacts, north of the conical mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Serpent Mound",
+        "url": "https://en.wikipedia.org/wiki/Serpent_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serpent-mound-aeed5057",
+      "kind": "interpretation",
+      "note": "Clark and Marjorie Hardman reported in 1987 that the oval-to-head line points to the summer solstice sunset; others call the sight lines too short to decide.",
+      "old": -1,
+      "part": "alignment",
+      "place": "Serpent Mound",
+      "quote": "In 1987, Clark and Marjorie Hardman published their findings that the oval-to-head area of the serpent is aligned to the summer solstice sunset.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Serpent Mound",
+        "url": "https://en.wikipedia.org/wiki/Serpent_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serpent-mound-b266cb91",
+      "kind": "interpretation",
+      "note": "Lepper and colleagues judge the three radiometric dating attempts inconclusive.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Serpent Mound",
+      "quote": "There have been three attempts to obtain radiometric ages for the effigy, but they have yielded inconclusive results.",
+      "source": {
+        "class": "curated",
+        "credit": "Lepper, Duncan, Diaz-Granádos, Frolking · 2018",
+        "title": "Arguments for the Age of Serpent Mound",
+        "url": "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/arguments-for-the-age-of-serpent-mound/52318DAD1CF14EA426D1B6D286A91930"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serpent-mound-b427d28b",
+      "kind": "observation",
+      "note": "The mound has three parts and varies from 9 in (23 cm) to more than 3 ft (91 cm) high.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Serpent Mound",
+      "quote": "Made up of three parts, Serpent Mound extends over 1,348 ft (411 m) in length, varying from 9 in (23 cm) to more than 3 ft (91 cm) in height.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Serpent Mound",
+        "url": "https://en.wikipedia.org/wiki/Serpent_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serpent-mound-c72ac219",
+      "kind": "observation",
+      "note": "The tail end of the mound is coiled three times.",
+      "old": -1,
+      "part": "general",
+      "place": "Serpent Mound",
+      "quote": "The mound features a triple-coiled tail at the end of the structure, often viewed as a benchmark of the mound.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Serpent Mound",
+        "url": "https://en.wikipedia.org/wiki/Serpent_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serpent-mound-cceb0ad1",
+      "kind": "interpretation",
+      "note": "Lepper and colleagues read the serpent, a female figure and a vulvoid in the original layout and place construction in the Early Fort Ancient period.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Serpent Mound",
+      "quote": "We argue that these same three elements are represented in the original configuration of Serpent Mound and therefore situate its design and original construction in the Early Fort Ancient period.",
+      "source": {
+        "class": "curated",
+        "credit": "Lepper, Duncan, Diaz-Granádos, Frolking · 2018",
+        "title": "Arguments for the Age of Serpent Mound",
+        "url": "https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/arguments-for-the-age-of-serpent-mound/52318DAD1CF14EA426D1B6D286A91930"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serpent-mound-e01e4a26",
+      "kind": "observation",
+      "note": "The mound stands on the Serpent Mound crater, an impact structure about 8.7 miles (14 km) across formed 252 to 330 million years ago.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Serpent Mound",
+      "quote": "The mound is located on the site of a meteorite impact site known as the Serpent Mound crater. The crater is around 8.7 miles (14 km) in diameter and was formed 252–330 million years ago.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Serpent Mound",
+        "url": "https://en.wikipedia.org/wiki/Serpent_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layers"
+      ],
+      "id": "serpent-mound-fc26bf25",
+      "kind": "observation",
+      "note": "The mound is built of yellowish clay and ash with an outer layer of rocks and soil.",
+      "old": -1,
+      "part": "construction fill",
+      "place": "Serpent Mound",
+      "quote": "Yellowish clay and ash make up the main constituents of the mound, with a layer of rocks and soil reinforcing the outer layer.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Serpent Mound",
+        "url": "https://en.wikipedia.org/wiki/Serpent_Mound"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "serpent-mound-fe01e2e7",
+      "kind": "observation",
+      "note": "The effigy is 1.2 to 1.5 meters high and 6 to 7.6 meters wide, a larger height than other measurements give.",
+      "old": -1,
+      "part": "dimensions",
+      "place": "Serpent Mound",
+      "quote": "The effigy ranges from 1.2 to 1.5 meters in height and from 6 to 7.6 meters in width.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Serpent Mound (Tentative List)",
+        "url": "https://whc.unesco.org/en/tentativelists/5248/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Heironymous Rowe",
+      "credit": "Heironymous Rowe · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Serpent Mound · Gorgets and points from the en:Adena culture , found at the en:Serpent Mound site",
+      "license": "CC BY-SA 3.0",
+      "place": "Serpent Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Adena_SerpMd_gorget_points_HRoe_2009.jpg/500px-Adena_SerpMd_gorget_points_HRoe_2009.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Adena_SerpMd_gorget_points_HRoe_2009.jpg"
+    },
+    {
+      "author": "Heironymous Rowe at English Wikipedia ( Original text: Herb Roe )",
+      "credit": "Heironymous Rowe at English Wikipedia ( Original text: Herb Roe ) · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Serpent Mound · A photo of the en:Serpent Mound , specifically the spiral at the end of the tail. Photo taken by Herb Roe.",
+      "license": "CC BY-SA 3.0",
+      "place": "Serpent Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Chromesun_serpent_mound_spiral01.jpg/500px-Chromesun_serpent_mound_spiral01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chromesun_serpent_mound_spiral01.jpg"
+    },
+    {
+      "author": "Heironymous Rowe",
+      "credit": "Heironymous Rowe · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Serpent Mound · Pipe, points and earspools from en:Hopewell tradition on display at en:Serpent Mound",
+      "license": "CC BY-SA 3.0",
+      "place": "Serpent Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Hopewell_SerpMd_pipe_points_earspool_HRoe_2009.jpg/500px-Hopewell_SerpMd_pipe_points_earspool_HRoe_2009.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hopewell_SerpMd_pipe_points_earspool_HRoe_2009.jpg"
+    },
+    {
+      "author": "Stephanie A. Terry",
+      "credit": "Stephanie A. Terry · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Serpent Mound · Serpent Mound atop a plateau above the Serpent Mound crater, an ancient meteor crater along Ohio Brush Creek.",
+      "license": "CC BY-SA 4.0",
+      "place": "Serpent Mound",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Serpent_Mound%2C_Peebles%2C_Ohio_04.jpg/500px-Serpent_Mound%2C_Peebles%2C_Ohio_04.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Serpent_Mound,_Peebles,_Ohio_04.jpg"
+    }
+  ],
+  "site": "Serpent Mound"
+}

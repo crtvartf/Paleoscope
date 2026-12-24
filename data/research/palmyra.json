@@ -1,0 +1,326 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "palmyra-00f75b54",
+      "kind": "observation",
+      "note": "The later wall built after 273 enclosed about 80 hectares, much less than the earlier city.",
+      "old": -1,
+      "part": "city walls",
+      "place": "Palmyra",
+      "quote": "After 273, Aurelian erected the rampart known as the wall of Diocletian; it enclosed about 80 hectares, a much smaller area than the original pre-273 city.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palmyra",
+        "url": "https://en.wikipedia.org/wiki/Palmyra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "palmyra-1a120dce",
+      "kind": "observation",
+      "note": "The agora measures 71 by 84 m with 11 entrances, and 200 column bases for statues were found inside.",
+      "old": -1,
+      "part": "Agora",
+      "place": "Palmyra",
+      "quote": "The agora is a massive 71-by-84-metre (233 by 276 ft) structure with 11 entrances. Inside the agora, 200 columnar bases that used to hold statues of prominent citizens were found.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palmyra",
+        "url": "https://en.wikipedia.org/wiki/Palmyra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "palmyra-21f0c555",
+      "kind": "observation",
+      "note": "The Monumental Arch, built in the third century, was destroyed in 2015.",
+      "old": -1,
+      "part": "Monumental Arch",
+      "place": "Palmyra",
+      "quote": "The Monumental Arch was built in the third century and destroyed in 2015 by IS.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palmyra",
+        "url": "https://en.wikipedia.org/wiki/Palmyra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower",
+        "remains"
+      ],
+      "id": "palmyra-2e306fee",
+      "kind": "observation",
+      "note": "The Valley of Tombs is a one-kilometre necropolis of more than 50 monuments, mostly towers up to four stories high.",
+      "old": -1,
+      "part": "Valley of Tombs",
+      "place": "Palmyra",
+      "quote": "West of the ancient walls, the Palmyrenes built a number of large-scale funerary monuments which now form the Valley of Tombs, a one-kilometre-long (0.62 mi) necropolis. The more than 50 monuments were primarily tower-shaped and up to four stories high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palmyra",
+        "url": "https://en.wikipedia.org/wiki/Palmyra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "palmyra-442b6e62",
+      "kind": "phase",
+      "note": "The Temple of Bel was dedicated in AD 32.",
+      "old": 1968,
+      "part": "construction date",
+      "place": "Temple of Bel",
+      "quote": "The Temple of Bel was dedicated in AD 32; it consisted of a large precinct lined by porticos; it had a rectangular shape and was oriented north-south.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palmyra",
+        "url": "https://en.wikipedia.org/wiki/Palmyra"
+      },
+      "young": 1968
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "palmyra-4b136c75",
+      "kind": "observation",
+      "note": "The Great Colonnade columns are each 9.50 m high; most date to the second century AD.",
+      "old": -1,
+      "part": "street plan",
+      "place": "Great Colonnade",
+      "quote": "The Great Colonnade was Palmyra's 1.1-kilometre-long (0.68 mi) main street; most of the columns date to the second century AD and each is 9.50 metres (31.2 ft) high.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palmyra",
+        "url": "https://en.wikipedia.org/wiki/Palmyra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower",
+        "remains"
+      ],
+      "id": "palmyra-85e737ac",
+      "kind": "observation",
+      "note": "The tower tombs were tall buildings of several storeys that could hold hundreds of burials.",
+      "old": -1,
+      "part": "Valley of Tombs",
+      "place": "Palmyra",
+      "quote": "The tower tombs were tall buildings in several stories, which could house hundreds of burials",
+      "source": {
+        "class": "curated",
+        "credit": "Rubina Raja, Olympia Bobou, Iza Romanowska · 2021",
+        "title": "Three hundred years of Palmyrene history. Unlocking archaeological data for studying past societal transformations",
+        "url": "https://doi.org/10.1371/journal.pone.0256081"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief",
+        "stonetype"
+      ],
+      "id": "palmyra-90f83a93",
+      "kind": "observation",
+      "note": "Portrait reliefs on local limestone slabs closed the burial shelves (loculi) in the tombs.",
+      "old": -1,
+      "part": "tombs",
+      "place": "Palmyra",
+      "quote": "Palmyrene funerary reliefs, commonly referred to as Palmyrene portraits, are depictions of deceased carved on local limestone slabs, which were located in front of the burial shelves, the so-called loculi, in the graves functioning as grave markers.",
+      "source": {
+        "class": "curated",
+        "credit": "Rubina Raja, Olympia Bobou, Iza Romanowska · 2021",
+        "title": "Three hundred years of Palmyrene history. Unlocking archaeological data for studying past societal transformations",
+        "url": "https://doi.org/10.1371/journal.pone.0256081"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "megablock"
+      ],
+      "id": "palmyra-990ffe26",
+      "kind": "observation",
+      "note": "Each tetrapylon column group carries a 150-ton cornice; only one of its sixteen columns is original, the rest concrete replacements of 1963.",
+      "old": -1,
+      "part": "Tetrapylon",
+      "place": "Palmyra",
+      "quote": "Each column group supports a 150-ton cornice and contains a pedestal in its center that originally carried a statue. Out of sixteen columns, only one is original while the rest are from reconstruction work by the Syrian Directorate-General of Antiquities in 1963, using concrete.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palmyra",
+        "url": "https://en.wikipedia.org/wiki/Palmyra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "palmyra-9f3a0ce7",
+      "kind": "phase",
+      "note": "The earliest dated tower tomb is from 9 BCE and the latest was founded in 128 CE.",
+      "old": 2009,
+      "part": "Valley of Tombs",
+      "place": "Palmyra",
+      "quote": "The earliest of these is dated to 9 BCE, while the latest tower tomb was founded in 128 CE",
+      "source": {
+        "class": "curated",
+        "credit": "Rubina Raja, Olympia Bobou, Iza Romanowska · 2021",
+        "title": "Three hundred years of Palmyrene history. Unlocking archaeological data for studying past societal transformations",
+        "url": "https://doi.org/10.1371/journal.pone.0256081"
+      },
+      "young": 1872
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tell",
+        "mudbrick"
+      ],
+      "id": "palmyra-b65846a7",
+      "kind": "phase",
+      "note": "A sounding beneath the Temple of Bel reached a mud-brick structure built around 2500 BC.",
+      "old": 4500,
+      "part": "tell",
+      "place": "Temple of Bel",
+      "quote": "Archaeological sounding in the tell beneath the Temple of Bel uncovered a Bronze Age mud-brick structure built around 2500 BC, followed by different Bronze Age and Iron Age structures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palmyra",
+        "url": "https://en.wikipedia.org/wiki/Palmyra"
+      },
+      "young": 4500
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "megablock",
+        "stonetype"
+      ],
+      "id": "palmyra-c17fec51",
+      "kind": "observation",
+      "note": "Four Egyptian granite columns, each 1.3 m in diameter, 12.5 m high and 20 tonnes, mark the entrance of the baths.",
+      "old": -1,
+      "part": "Baths of Diocletian",
+      "place": "Palmyra",
+      "quote": "The complex's entrance is marked by four massive Egyptian granite columns each 1.3 metres (4 ft 3 in) in diameter, 12.5 metres (41 ft) high and weigh 20 tonnes.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palmyra",
+        "url": "https://en.wikipedia.org/wiki/Palmyra"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "palmyra-d38fd5c5",
+      "kind": "observation",
+      "note": "A colonnaded street 1100 m long forms the main axis and links the main public monuments.",
+      "old": -1,
+      "part": "street plan",
+      "place": "Great Colonnade",
+      "quote": "A grand, colonnaded street of 1100 metres' length forms the monumental axis of the city, which together with secondary colonnaded cross streets links the major public monuments including the Temple of Ba'al, Diocletian's Camp, the Agora, Theatre, other temples and urban quarters.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Site of Palmyra (UNESCO World Heritage List entry, archived copy)",
+        "url": "https://web.archive.org/web/20251221120655/https://whc.unesco.org/en/list/23"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "palmyra-ebd9ba5c",
+      "kind": "observation",
+      "note": "The Temple of Bel precinct wall was 205 m long with a propylaea, and the cella stood on a podium; the temple was destroyed in 2015.",
+      "old": -1,
+      "part": "precinct",
+      "place": "Temple of Bel",
+      "quote": "The exterior wall was 205-metre (673 ft) long with a propylaea, and the cella stood on a podium in the middle of the enclosure. The temple was destroyed by IS in 2015.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Palmyra",
+        "url": "https://en.wikipedia.org/wiki/Palmyra"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "File:01426r village Tadmor.jpg : Photo dept., American Colony (Jerusalem) derivative work: User:Attar-Aram syria",
+      "credit": "File:01426r village Tadmor.jpg : Photo dept., American Colony (Jerusalem) derivative work: User:Attar-Aram syria · Public domain",
+      "kind": "Images",
+      "label": "Palmyra · Palmyra (Tadmor). Street of village in Temple of the Sun.",
+      "license": "Public domain",
+      "place": "Palmyra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/01_tadmor_old_village.jpg/500px-01_tadmor_old_village.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:01_tadmor_old_village.jpg"
+    },
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Palmyra · The agora of Palmyra , Syria",
+      "license": "CC BY-SA 3.0",
+      "place": "Palmyra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Agora_of_Palmyra.jpg/500px-Agora_of_Palmyra.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Agora_of_Palmyra.jpg"
+    },
+    {
+      "author": "Jerzy Strzelecki",
+      "credit": "Jerzy Strzelecki · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Palmyra · Palmyra, Zenobia's Bath",
+      "license": "CC BY-SA 3.0",
+      "place": "Palmyra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Bath_of_Zenobia%28js%29.jpg/500px-Bath_of_Zenobia%28js%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Bath_of_Zenobia(js).jpg"
+    },
+    {
+      "author": "Bernard Gagnon",
+      "credit": "Bernard Gagnon · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Palmyra · Diocletian's camp in Palmyra , Syria",
+      "license": "CC BY-SA 3.0",
+      "place": "Palmyra",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Diocletian%27s_Camp%2C_Palmyra_01.jpg/500px-Diocletian%27s_Camp%2C_Palmyra_01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Diocletian%27s_Camp,_Palmyra_01.jpg"
+    }
+  ],
+  "site": "Palmyra"
+}

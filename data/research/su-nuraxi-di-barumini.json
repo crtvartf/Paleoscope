@@ -1,0 +1,327 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "su-nuraxi-di-barumini-065d1446",
+      "kind": "observation",
+      "note": "The central tower had three chambers linked by a spiral staircase and was originally over 18.5 metres high; its top chamber no longer stands.",
+      "old": -1,
+      "part": "central tower",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "The Su Nuraxi nuraghe consisted of a massive central tower of three chambers connected by a spiral staircase, originally over 18.5 metres high. The uppermost chamber is no longer standing.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Su Nuraxi di Barumini",
+        "url": "https://whc.unesco.org/en/list/833/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "su-nuraxi-di-barumini-2193ab74",
+      "kind": "observation",
+      "note": "In the final Bronze Age the quadrilobed bastion was strengthened with walls 3 metres thick.",
+      "old": -1,
+      "part": "bastion",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "The quadrilobed bastion was also strengthened with 3 metre-thick walls.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Su Nuraxi",
+        "url": "https://www.sardegnaturismo.it/en/explore/su-nuraxi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "su-nuraxi-di-barumini-2614b5f6",
+      "kind": "phase",
+      "note": "Parts of the settlement were reused for Roman burials in the 2nd to 1st century BC; it was inhabited until the 3rd century AD.",
+      "old": 2200,
+      "part": "construction sequence and reuse",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "In II-I BC, some areas of the settlement were reused by the Romans as burials. The site was inhabited until the III century AD and was frequented in the Early Middle Ages (VII century).",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Su Nuraxi",
+        "url": "https://www.sardegnaturismo.it/en/explore/su-nuraxi"
+      },
+      "young": 1700
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house",
+        "waterworks"
+      ],
+      "id": "su-nuraxi-di-barumini-2a9a470a",
+      "kind": "observation",
+      "note": "The complex is surrounded by 50 huts, wells and cisterns.",
+      "old": -1,
+      "part": "village",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "The complex consists of a central tower (keep) and four corners connected by a bastion, surrounded by a labyrinth of 50 huts, wells and cisterns.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Su Nuraxi",
+        "url": "https://www.sardegnaturismo.it/en/explore/su-nuraxi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower",
+        "stonetype"
+      ],
+      "id": "su-nuraxi-di-barumini-2af36cd1",
+      "kind": "phase",
+      "note": "The central tower, 18.6 m high with three superposed chambers, was built of basalt blocks between the 17th and 13th centuries BCE.",
+      "old": 3700,
+      "part": "central tower",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "The oldest part of the Nuraghe consists of a central tower with three superposed chambers (18.6m high). It was built in blocks of basalt between the seventeenth and thirteenth centuries BCE.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Su Nuraxi (Barumini)",
+        "url": "https://en.wikipedia.org/wiki/Su_Nuraxi_(Barumini)"
+      },
+      "young": 3200
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "su-nuraxi-di-barumini-3b24b03f",
+      "kind": "observation",
+      "note": "In the Iron Age a seven-lobed curtain wall was built around the complex.",
+      "old": -1,
+      "part": "outer wall",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "During the Iron Age, the complex was surrounded by a curtain wall with seven lobes (heptalobate).",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Su Nuraxi (Barumini)",
+        "url": "https://en.wikipedia.org/wiki/Su_Nuraxi_(Barumini)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "su-nuraxi-di-barumini-455167ca",
+      "kind": "phase",
+      "note": "In the late Bronze Age (14th to 12th century BC) four smaller towers, then 14 metres high, were built around the single tower and linked by battlements.",
+      "old": 3400,
+      "part": "bastion",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "Subsequently, in the late Bronze Age (XIV-XII BC), a strong body wall was built at the single-tower nuraghe with four smaller towers - then 14 metres high - connected by battlements and oriented according to the cardinal points.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Su Nuraxi",
+        "url": "https://www.sardegnaturismo.it/en/explore/su-nuraxi"
+      },
+      "young": 3101
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "layers"
+      ],
+      "id": "su-nuraxi-di-barumini-54f7d0e2",
+      "kind": "observation",
+      "note": "The complex is built of basalt from the nearby Giara and spans layers from the 16th century BC to the 7th century AD.",
+      "old": -1,
+      "part": "general",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "made of basalt, volcanic stone from the nearby Giara park, has a stratification of two thousand years, from the 16th century BC to the 7th century AD.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Su Nuraxi",
+        "url": "https://www.sardegnaturismo.it/en/explore/su-nuraxi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "su-nuraxi-di-barumini-5cdb672f",
+      "kind": "observation",
+      "note": "A sewerage system, a paved square and streets were built in the 9th to 8th century BC.",
+      "old": -1,
+      "part": "water management",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "During the 9-8th century BC a sewerage system was built along with a paved square and streets.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Su Nuraxi (Barumini)",
+        "url": "https://en.wikipedia.org/wiki/Su_Nuraxi_(Barumini)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower",
+        "waterworks"
+      ],
+      "id": "su-nuraxi-di-barumini-5e6daf6d",
+      "kind": "observation",
+      "note": "The bastion opens onto a courtyard with a well; each of the four towers has two superimposed corbelled chambers.",
+      "old": -1,
+      "part": "bastion",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "From the four-lobed bastion it was possible to access a courtyard with a well, which connected the rooms of the four towers, all composed of two superimposed chambers, also covered by tholos",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Su Nuraxi",
+        "url": "https://www.sardegnaturismo.it/en/explore/su-nuraxi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "su-nuraxi-di-barumini-9e48ecb9",
+      "kind": "observation",
+      "note": "At the start of the Iron Age the village was almost destroyed and a new settlement was built on its ruins.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "At the beginning of the Iron Age (IX-VI BC), the village was almost destroyed; on the ruins a settlement was built using innovative techniques and furnishings",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Su Nuraxi",
+        "url": "https://www.sardegnaturismo.it/en/explore/su-nuraxi"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "su-nuraxi-di-barumini-aedc4032",
+      "kind": "interpretation",
+      "note": "The function of the nuraghe is debated; Giovanni Lilliu held to the fortress reading, while others propose religious, refuge or assembly uses.",
+      "old": -1,
+      "part": "purpose",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "The real function of the nuraghe is still debated. The discoverer of Su Nuraxi, the archaeologist Giovanni Lilliu, confirmed the traditional interpretation of fortress-site.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Su Nuraxi (Barumini)",
+        "url": "https://en.wikipedia.org/wiki/Su_Nuraxi_(Barumini)"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "su-nuraxi-di-barumini-ba73a85c",
+      "kind": "observation",
+      "note": "Four subsidiary towers linked by a massive curtain wall enclose the central tower; their courtyard was later roofed over.",
+      "old": -1,
+      "part": "bastion",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "The central tower was enclosed within a quadrilobate structure consisting of four subsidiary towers linked by a massive stone curtain wall. The courtyard created by this wall was later sealed with a roof thereby restricting access to the central tower.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Su Nuraxi di Barumini",
+        "url": "https://whc.unesco.org/en/list/833/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "su-nuraxi-di-barumini-ede02d7e",
+      "kind": "phase",
+      "note": "Sardegna Turismo dates the keep to the 16th to 14th century BC and describes three rooms on three floors under a corbelled false dome.",
+      "old": 3600,
+      "part": "central tower",
+      "place": "Su Nuraxi di Barumini",
+      "quote": "The keep is the oldest tower; it was originally 18.5 metres tall and built in the Middle Bronze Age (XVI-XIV century BC). It is composed of three linked rooms on three floors, with protruding walls that get thinner as you climb.",
+      "source": {
+        "class": "curated",
+        "credit": "SardegnaTurismo, Regione Autonoma della Sardegna",
+        "title": "Su Nuraxi",
+        "url": "https://www.sardegnaturismo.it/en/explore/su-nuraxi"
+      },
+      "young": 3300
+    }
+  ],
+  "images": [
+    {
+      "author": "Sailko",
+      "credit": "Sailko · CC BY 3.0",
+      "kind": "Images",
+      "label": "Su Nuraxi di Barumini · Ichnussa (2014 exhibition)",
+      "license": "CC BY 3.0",
+      "place": "Su Nuraxi di Barumini",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Arte_nuragica%2C_modello_di_nuraghe_in_pietra%2C_da_barumini%2C_su_nuraxi.jpg/500px-Arte_nuragica%2C_modello_di_nuraghe_in_pietra%2C_da_barumini%2C_su_nuraxi.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Arte_nuragica,_modello_di_nuraghe_in_pietra,_da_barumini,_su_nuraxi.jpg"
+    },
+    {
+      "author": "Francesco ghiani",
+      "credit": "Francesco ghiani · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Su Nuraxi di Barumini · Complesso archeologico Su Nuraxi - MIBAC",
+      "license": "CC BY-SA 3.0",
+      "place": "Su Nuraxi di Barumini",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Il_Nuraghe_Su_Nuraxi_incantato_%22_Tra_Fiaba_e_Realt%C3%A0_%22_01.JPG/500px-Il_Nuraghe_Su_Nuraxi_incantato_%22_Tra_Fiaba_e_Realt%C3%A0_%22_01.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Il_Nuraghe_Su_Nuraxi_incantato_%22_Tra_Fiaba_e_Realt%C3%A0_%22_01.JPG"
+    },
+    {
+      "author": "Norbert Nagel",
+      "credit": "Norbert Nagel · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Su Nuraxi di Barumini · Su Nuraxi is a nuragic archaeological site in Barumini, Sardinia, Italy. The complex is centred around a three-storey tower built around the 16th century BC.",
+      "license": "CC BY-SA 3.0",
+      "place": "Su Nuraxi di Barumini",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Nuraghe_Su_Nuraxi_-_Barumini_-_Sardinia_-_Italy_-_07.jpg/500px-Nuraghe_Su_Nuraxi_-_Barumini_-_Sardinia_-_Italy_-_07.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nuraghe_Su_Nuraxi_-_Barumini_-_Sardinia_-_Italy_-_07.jpg"
+    },
+    {
+      "author": "Norbert Nagel",
+      "credit": "Norbert Nagel · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Su Nuraxi di Barumini · Su Nuraxi is a nuragic archaeological site in Barumini, Sardinia, Italy. The complex is centred around a three-storey tower built around the 16th century BC.",
+      "license": "CC BY-SA 3.0",
+      "place": "Su Nuraxi di Barumini",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Nuraghe_Su_Nuraxi_-_Barumini_-_Sardinia_-_Italy_-_30.jpg/500px-Nuraghe_Su_Nuraxi_-_Barumini_-_Sardinia_-_Italy_-_30.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Nuraghe_Su_Nuraxi_-_Barumini_-_Sardinia_-_Italy_-_30.jpg"
+    }
+  ],
+  "site": "Su Nuraxi di Barumini"
+}

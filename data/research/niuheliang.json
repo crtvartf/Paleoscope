@@ -1,0 +1,290 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "niuheliang-0ffca88f",
+      "kind": "observation",
+      "note": "Some clay figures are up to three times life size and were built over wood and straw.",
+      "old": -1,
+      "part": "Goddess Temple",
+      "place": "Niuheliang",
+      "quote": "Some of the figurines are up to three times the size of real-life humans; the interior of the figurines was structured from wood and straw.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Niuheliang",
+        "url": "https://en.wikipedia.org/wiki/Niuheliang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "niuheliang-125f6e8a",
+      "kind": "observation",
+      "note": "The northern unit of the semi-subterranean building is 18 m long and 2 to 9 m wide.",
+      "old": -1,
+      "part": "Goddess Temple",
+      "place": "Niuheliang",
+      "quote": "measuring 18 m in length from north to south, with a maximum width of 9 m and a minimum width of 2 m from east to west",
+      "source": {
+        "class": "curated",
+        "credit": "Wang Qian · 2026",
+        "title": "Animal Symbolism and Sacred Landscape from the Goddess Temple at Niuheliang: The Bear, Eagle, and Owl in Perspective",
+        "url": "https://www.mdpi.com/2077-1444/17/3/333"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus",
+        "remains"
+      ],
+      "id": "niuheliang-41a15193",
+      "kind": "observation",
+      "note": "Six groups of cairns lie south and west of the semi-subterranean building; their grave goods were mostly jade, and most graves had been looted.",
+      "old": -1,
+      "part": "cairns",
+      "place": "Niuheliang",
+      "quote": "Six groups of cairns were discovered nearby, south and west of the temple site. The primary burial goods accompanying the graves were jade artifacts, although most of the excavated graves had already been looted.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Niuheliang",
+        "url": "https://en.wikipedia.org/wiki/Niuheliang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "niuheliang-50889bf6",
+      "kind": "observation",
+      "note": "Burials are scattered over hilltops across an area of 50 square kilometers.",
+      "old": -1,
+      "part": "general",
+      "place": "Niuheliang",
+      "quote": "Niuheliang is a large burial site scattered over hill tops over a 50 square kilometer area.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Niuheliang",
+        "url": "https://en.wikipedia.org/wiki/Niuheliang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "niuheliang-5651911c",
+      "kind": "phase",
+      "note": "A wooden post from the semi-subterranean building gave radiocarbon dates calibrated to 3625 and 3630 BCE.",
+      "old": 5630,
+      "part": "Goddess Temple",
+      "place": "Niuheliang",
+      "quote": "radiocarbon analysis of a wooden post from the Goddess Temple yielding 4970 ± 80 BP and 4975 ± 85 BP, calibrated to 3625 BCE and 3630 BCE",
+      "source": {
+        "class": "curated",
+        "credit": "Wang Qian · 2026",
+        "title": "Animal Symbolism and Sacred Landscape from the Goddess Temple at Niuheliang: The Bear, Eagle, and Owl in Perspective",
+        "url": "https://www.mdpi.com/2077-1444/17/3/333"
+      },
+      "young": 5625
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "niuheliang-62ce42ce",
+      "kind": "observation",
+      "note": "No houses or settlements have been found at the site.",
+      "old": -1,
+      "part": "general",
+      "place": "Niuheliang",
+      "quote": "No residential settlements have been discovered here so far.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Niuheliang",
+        "url": "https://en.wikipedia.org/wiki/Niuheliang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "pigment"
+      ],
+      "id": "niuheliang-7ccea9ea",
+      "kind": "observation",
+      "note": "A life-size clay head has eyes made from round stones and a face once painted red.",
+      "old": -1,
+      "part": "Goddess Temple",
+      "place": "Niuheliang",
+      "quote": "Her sparkling eyes were made from lucent round stones. The face, originally painted red, had faded.",
+      "source": {
+        "class": "independent",
+        "credit": "Fang Aiqing, Yuan Hui, Wu Yong · 2024",
+        "title": "Hongshan stakes foundation claim",
+        "url": "https://www.chinadaily.com.cn/a/202412/24/WS6769ed33a310f1265a1d4812_4.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid"
+      ],
+      "id": "niuheliang-8c19cbb6",
+      "kind": "observation",
+      "note": "A pyramidal mound of earth and imported stone stands on a hill called Zhuanshanzi.",
+      "old": -1,
+      "part": "pyramidal mound",
+      "place": "Niuheliang",
+      "quote": "Built with earth and imported stone, its structure is more elaborate than the cairns.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Niuheliang",
+        "url": "https://en.wikipedia.org/wiki/Niuheliang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "niuheliang-9798b0ca",
+      "kind": "interpretation",
+      "note": "Wang Qian notes that some scholars date the building between the upper and lower cairn layers, others before the cairns or to the middle Hongshan period.",
+      "old": -1,
+      "part": "chronology",
+      "place": "Niuheliang",
+      "quote": "Other proposals include the argument that the temple was constructed between the upper and lower layers of stone cairn burials",
+      "source": {
+        "class": "curated",
+        "credit": "Wang Qian · 2026",
+        "title": "Animal Symbolism and Sacred Landscape from the Goddess Temple at Niuheliang: The Bear, Eagle, and Owl in Perspective",
+        "url": "https://www.mdpi.com/2077-1444/17/3/333"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "niuheliang-c9eda7a9",
+      "kind": "observation",
+      "note": "The northern unit is laid out as seven interconnected chambers.",
+      "old": -1,
+      "part": "Goddess Temple",
+      "place": "Niuheliang",
+      "quote": "This unit is laid out as seven interconnected chambers",
+      "source": {
+        "class": "curated",
+        "credit": "Wang Qian · 2026",
+        "title": "Animal Symbolism and Sacred Landscape from the Goddess Temple at Niuheliang: The Bear, Eagle, and Owl in Perspective",
+        "url": "https://www.mdpi.com/2077-1444/17/3/333"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "niuheliang-dbeda449",
+      "kind": "observation",
+      "note": "The platforms carry ramps, symmetrical curved retaining walls and drainage ditches.",
+      "old": -1,
+      "part": "platforms",
+      "place": "Niuheliang",
+      "quote": "It was on these platforms that various constructions were built, including ramps, symmetrical water-retaining curved walls and drainage ditches",
+      "source": {
+        "class": "independent",
+        "credit": "Fang Aiqing, Yuan Hui, Wu Yong · 2024",
+        "title": "Hongshan stakes foundation claim",
+        "url": "https://www.chinadaily.com.cn/a/202412/24/WS6769ed33a310f1265a1d4812_4.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "niuheliang-dee54510",
+      "kind": "observation",
+      "note": "South of the rectangular building stand a three-tiered round platform and rubble mound tombs.",
+      "old": -1,
+      "part": "cairns",
+      "place": "Niuheliang",
+      "quote": "To the south of the rectangular goddess temple, there stood a three-tiered, round sacrificial altar and rubble mound tombs.",
+      "source": {
+        "class": "independent",
+        "credit": "Fang Aiqing, Yuan Hui, Wu Yong · 2024",
+        "title": "Hongshan stakes foundation claim",
+        "url": "https://www.chinadaily.com.cn/a/202412/24/WS6769ed33a310f1265a1d4812_5.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "pigment"
+      ],
+      "id": "niuheliang-eab95ae0",
+      "kind": "observation",
+      "note": "The altar is made of stone platforms supported by painted clay cylinders.",
+      "old": -1,
+      "part": "platforms",
+      "place": "Niuheliang",
+      "quote": "The altar at Niuheliang was made of stone platforms, supported by painted, clay cylinders.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Niuheliang",
+        "url": "https://en.wikipedia.org/wiki/Niuheliang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "niuheliang-f960bc06",
+      "kind": "observation",
+      "note": "Nine platforms were built of layers of earth and crushed stone, according to the excavation leader.",
+      "old": -1,
+      "part": "platforms",
+      "place": "Niuheliang",
+      "quote": "At Niuheliang, Hongshan residents constructed nine platforms using layers of earth and crushed stones to hold public ritual ceremonies.",
+      "source": {
+        "class": "independent",
+        "credit": "Fang Aiqing, Yuan Hui, Wu Yong · 2024",
+        "title": "Hongshan stakes foundation claim",
+        "url": "https://www.chinadaily.com.cn/a/202412/24/WS6769ed33a310f1265a1d4812_4.html"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Prof. Gary Lee Todd",
+      "credit": "Prof. Gary Lee Todd · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Niuheliang · Neolithic pottery pregnant woman, 3500 BC, Hongshan Culture (4100-3000), Liaoning, 1982. H. 7.8 cm. Red brown terracotta. National Musem, Beijing",
+      "license": "CC BY-SA 4.0",
+      "place": "Niuheliang",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Neolithic_pottery_pregnant_woman%2C_Hongshan_Culture%2C_Liaoning%2C_1982.JPG/500px-Neolithic_pottery_pregnant_woman%2C_Hongshan_Culture%2C_Liaoning%2C_1982.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Neolithic_pottery_pregnant_woman,_Hongshan_Culture,_Liaoning,_1982.JPG"
+    }
+  ],
+  "site": "Niuheliang"
+}

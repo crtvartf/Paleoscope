@@ -1,0 +1,609 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-02aa6ac0",
+      "kind": "observation",
+      "note": "At its top the stepped terrace measures 124 by 107 m on the inside and 168 by 142 m on the outside; its walls are 16 to 22 m wide at the top.",
+      "old": -1,
+      "part": "internal structure",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "台阶式墙状夯土台顶部内侧东西长124米，南北宽107米；外侧东西长168米，南北宽142米；南墙顶宽16米，北墙顶宽19米，东西墙顶宽22米",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo · Journal of Northwest University · 2018",
+        "title": "秦始皇陵所见帝国文明宇宙观 (The Cosmos View of the Qin Empire of the Tomb Complex of Emperor Qin)",
+        "url": "https://html.rhhz.net/XBDXXBZSKXB/file-2018-3-24-2.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-08ac9e85",
+      "kind": "observation",
+      "note": "The trench was filled with rammed blue clay 17 m thick under 21 m of rammed sandy loess, turning it into a buried dam.",
+      "old": -1,
+      "part": "water management",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "将加工过的青膏泥(质地细密类似湖底淤泥，隔水性强)填充在前段沟渠内并逐层夯实，夯层厚达17米；在青膏泥之上，再以21米厚的含沙黄土夯填。",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo · Chinese National Geography · 2009",
+        "title": "秦始皇陵：万世帝国大梦",
+        "url": "https://www.dili360.com/ch/article/p5350c3d85fba390.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "metal"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-08c3f24f",
+      "kind": "observation",
+      "note": "Nearly 200 pits hold life-size terracotta soldiers and horses with bronze chariots and weapons; with tombs and building remains there are over 600 sites in 56.25 square kilometers.",
+      "old": -1,
+      "part": "general",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "Nearly 200 accompanying pits containing thousands of life-size terra cotta soldiers, terra cotta horses and bronze chariots and weapons - a world-renowned discovery - together with burial tombs and architectural remains total over 600 sites within the property area of 56.25 square kilometers.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Mausoleum of the First Qin Emperor - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/441/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-1ab99658",
+      "kind": "observation",
+      "note": "Soil covering the mound reached up to 1440 ppb mercury, with an average of 205 ppb, in one study.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "Systematic measurements of the soil covering the Qin mausoleum mound have actually revealed elevated levels of mercury, up to 1440 ppb and with an average value of 205 ppb in one study",
+      "source": {
+        "class": "curated",
+        "credit": "Zhao, Zhang, Duan, Lian, Hou, Li, Zhu, Svanberg · 2020",
+        "title": "Mercury as a Geophysical Tracer Gas - Emissions from the Emperor Qin Tomb in Xi´an Studied by Laser Radar",
+        "url": "https://doi.org/10.1038/s41598-020-67305-x"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-1af40cfb",
+      "kind": "observation",
+      "note": "Published measurements of the present mound height range from 35.5 m to 87 m, more than ten different results.",
+      "old": -1,
+      "part": "general",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "可多年来努力得到的封土堆现存高度，竟然有从35.5米到87米不下10余种的结果，数值也相差到最大两倍有余。",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo · Chinese National Geography · 2009",
+        "title": "秦始皇陵：万世帝国大梦",
+        "url": "https://www.dili360.com/ch/article/p5350c3d85fba390.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr",
+        "ceramic"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-1bc603ea",
+      "kind": "observation",
+      "note": "The outer face of the buried terrace forms nine steps, covered with ceramic roof-tile fragments that are densest on the highest steps.",
+      "old": -1,
+      "part": "internal structure",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "The exterior face of the four-sided rammed-earth construction forms a nine stepped platform. On the steps, we discovered a rather thick deposit of ceramic roof tile fragments, and upon the highest steps, near the apex of the platform, the tile fragments were particularly plentiful.",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo, trans. Barbieri-Low · Journal of Chinese History · 2022",
+        "title": "Sino-Western Cultural Exchange as Seen through the Archaeology of the First Emperor's Necropolis",
+        "url": "https://doi.org/10.1017/jch.2022.25"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-2bafe4b1",
+      "kind": "observation",
+      "note": "Figures in Pits 1 and 2 show fire damage, and burnt ceiling rafters were found.",
+      "old": -1,
+      "part": "catastrophe",
+      "place": "Terracotta Army",
+      "quote": "Some of the figures in Pits 1 and 2 show fire damage, while the remains of burnt ceiling rafters have also been found.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Terracotta Army - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-32dcfb73",
+      "kind": "interpretation",
+      "note": "Another view holds that the mercury comes from local industrial pollution.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "There is also a claim that the mercury content is actually a result of local industrial pollution.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mausoleum of Qin Shi Huang - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-4251f74f",
+      "kind": "observation",
+      "note": "Flood-cut stream channels from the Lishan hills cross the precinct; one entered from the east and eroded the southeast corner of the outer wall.",
+      "old": -1,
+      "part": "catastrophe",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "這條河道由外城東側進入陵園，沖刷破壞了陵園外城的東南角，並進入陵園東部",
+      "source": {
+        "class": "independent",
+        "credit": "CNTV · 2012",
+        "title": "秦始皇陵暗藏神秘數字“1.63”",
+        "url": "https://big5.cctv.com/gate/big5/kejiao.cntv.cn/20121026/100378.shtml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-65bfc8f6",
+      "kind": "interpretation",
+      "note": "Duan Qingbo reads the recorded fifty zhang as the design height, never reached because work stopped when war broke out at the end of Qin.",
+      "old": -1,
+      "part": "construction sequence and reuse",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "我认为文献记载的“五十丈”，其实只是当年的设计高度，它和实际成品之间之所以存在巨大差异，是因为秦末战争爆发致使持续多年的工程戛然而止。",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo · Chinese National Geography · 2009",
+        "title": "秦始皇陵：万世帝国大梦",
+        "url": "https://www.dili360.com/ch/article/p5350c3d85fba390.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-704dce56",
+      "kind": "interpretation",
+      "note": "The fire damage and missing weapons are read as the looting and burning by Xiang Yu, which brought the roof down on the figures.",
+      "old": -1,
+      "part": "catastrophe",
+      "place": "Terracotta Army",
+      "quote": "These, together with the missing weapons, have been taken as evidence of the reported looting by Xiang Yu and the subsequent burning of the site, which is thought to have caused the roof to collapse and crush the army figures below.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Terracotta Army - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "steppyr"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-81afa473",
+      "kind": "observation",
+      "note": "Geophysical survey and coring found a rectangular rammed-earth structure inside the mound around the tomb pit, rising about 30 m above the ground in nine wall-like steps.",
+      "old": -1,
+      "part": "internal structure",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "这组呈矩形的夯土建筑环绕墓圹周边，顶部高出地表 30米左右，呈九级台阶式墙状夯土台结构",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo · Journal of Northwest University · 2018",
+        "title": "秦始皇陵所见帝国文明宇宙观 (The Cosmos View of the Qin Empire of the Tomb Complex of Emperor Qin)",
+        "url": "https://html.rhhz.net/XBDXXBZSKXB/file-2018-3-24-2.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-832491dd",
+      "kind": "interpretation",
+      "note": "The Book of Han (Liu Xiang's memorial) records the mound as over fifty zhang high and over five li around; Duan Qingbo converts fifty zhang to 115 m.",
+      "old": -1,
+      "part": "historical record",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "秦始皇帝葬於驪山之阿，下錮三泉，上崇山墳，其高五十餘丈，周回五里有餘",
+      "source": {
+        "class": "curated",
+        "credit": "Ban Gu · Wikisource",
+        "title": "漢書 卷036 楚元王傳 (Book of Han, ch. 36)",
+        "url": "https://zh.wikisource.org/wiki/%E6%BC%A2%E6%9B%B8/%E5%8D%B7036"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-8b815c8a",
+      "kind": "observation",
+      "note": "Survey shows the chamber lies 30 m below the surface, a rectangle 80 m east-west by 50 m north-south and 15 m high, with stone walls and roof, not collapsed and not flooded.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "地宫位于封土之下，距地表深30米；底部呈长方形，东西长80米、南北宽50米。墓室四周、顶部、东墓道顶部均为石质结构，地宫的空间高度为15米，没有坍塌，没有进水",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo · Journal of Northwest University · 2018",
+        "title": "秦始皇陵所见帝国文明宇宙观 (The Cosmos View of the Qin Empire of the Tomb Complex of Emperor Qin)",
+        "url": "https://html.rhhz.net/XBDXXBZSKXB/file-2018-3-24-2.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tumulus"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-8ca24436",
+      "kind": "observation",
+      "note": "UNESCO: the grave mound survives to 51.3 m inside a rectangular, double-walled enclosure oriented north-south.",
+      "old": -1,
+      "part": "general",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "Begun in 246 BCE the grave mound survives to a height of 51.3 meters within a rectangular, double-walled enclosure oriented north-south.",
+      "source": {
+        "class": "curated",
+        "credit": "UNESCO World Heritage Centre",
+        "title": "Mausoleum of the First Qin Emperor - UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/441/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-92f82418",
+      "kind": "phase",
+      "note": "The mausoleum was built over 38 years, 246-208 BC, under a mound 76 m tall shaped like a truncated pyramid.",
+      "old": 2246,
+      "part": "construction sequence and reuse",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "It was constructed over 38 years from 246 to 208 BC, and is situated underneath a 76-metre-tall (249 ft) tomb mound shaped like a truncated pyramid.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mausoleum of Qin Shi Huang - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang"
+      },
+      "young": 2208
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-a3095930",
+      "kind": "observation",
+      "note": "Seen from the Qin ground level on the north side, the truncated (inverted-dou shaped) mound of rammed earth is 55 m high.",
+      "old": -1,
+      "part": "general",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "从封土北侧秦代地面看，由夯土构建的覆斗形秦陵封土高55米。",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo · Journal of Northwest University · 2018",
+        "title": "秦始皇陵所见帝国文明宇宙观 (The Cosmos View of the Qin Empire of the Tomb Complex of Emperor Qin)",
+        "url": "https://html.rhhz.net/XBDXXBZSKXB/file-2018-3-24-2.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks",
+        "channel"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-a55dc96d",
+      "kind": "observation",
+      "note": "A U-shaped drainage trench 778 m long runs around three sides of the tomb pit; on the south it is 84 m wide at the top, 9.4 m at the base and 39.4 m deep.",
+      "old": -1,
+      "part": "water management",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "这条长778米的排水渠环绕墓圹的三侧，是整套系统的前段。南侧水渠最宽，上口宽达84米，底宽9.4米，渠中心处深39.4米。",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo · Chinese National Geography · 2009",
+        "title": "秦始皇陵：万世帝国大梦",
+        "url": "https://www.dili360.com/ch/article/p5350c3d85fba390.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "ceramic"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-a7b80abe",
+      "kind": "observation",
+      "note": "About 7000 warriors, generals and horses weigh 150-200 kg each.",
+      "old": -1,
+      "part": "statues",
+      "place": "Terracotta Army",
+      "quote": "Moving the delicate 7000 or so 150–200kg warriors, generals and horses would also have been a huge operation",
+      "source": {
+        "class": "curated",
+        "credit": "Quinn, Zhang, Xia, Li · 2017",
+        "title": "Building the Terracotta Army: ceramic craft technology and organisation of production at Qin Shihuang's mausoleum complex",
+        "url": "https://doi.org/10.15184/aqy.2017.126"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-acb3e86f",
+      "kind": "observation",
+      "note": "No scorched earth or charcoal was found on the terrace top or its steps.",
+      "old": -1,
+      "part": "catastrophe",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "There was no scorched red earth found atop the platform or on any of the steps, nor any remains of charcoal from burned timber.",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo, trans. Barbieri-Low · Journal of Chinese History · 2022",
+        "title": "Sino-Western Cultural Exchange as Seen through the Archaeology of the First Emperor's Necropolis",
+        "url": "https://doi.org/10.1017/jch.2022.25"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pigment"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-b29c81a8",
+      "kind": "observation",
+      "note": "Soil sampling found a strong mercury anomaly of about 12,000 square metres in the centre of the mound.",
+      "old": -1,
+      "part": "host rock and sediment",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "在陵墓封土的中心区域有一个约1.2万平方米的强汞异常区",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo · Journal of Northwest University · 2018",
+        "title": "秦始皇陵所见帝国文明宇宙观 (The Cosmos View of the Qin Empire of the Tomb Complex of Emperor Qin)",
+        "url": "https://html.rhhz.net/XBDXXBZSKXB/file-2018-3-24-2.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-b762fcbd",
+      "kind": "observation",
+      "note": "Survey shows the two enclosure walls: the outer east and west walls are about 2187 m long and the inner ones about 1337 m; the outer south and north walls are 969-972 m and the inner ones 591-598 m.",
+      "old": -1,
+      "part": "enclosure walls",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "經測量，秦始皇帝陵園的外城東、西墻的長度約為2187米，內城東、西墻長度約為1337米，其比例系數為1.63；外城南、北墻的長度為969－972米，內城南、北墻的長度為591－598米，其比例系數為1.63。",
+      "source": {
+        "class": "independent",
+        "credit": "CNTV · 2012",
+        "title": "秦始皇陵暗藏神秘數字“1.63”",
+        "url": "https://big5.cctv.com/gate/big5/kejiao.cntv.cn/20121026/100378.shtml"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-bafb03c9",
+      "kind": "interpretation",
+      "note": "The Records of the Grand Historian say mercury was made into the hundred rivers, the Yangtze, the Yellow River and the sea, set to flow mechanically, with the heavens shown above and the land below.",
+      "old": -1,
+      "part": "historical record",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "以水銀為百川江河大海，機相灌輸，上具天文，下具地理。",
+      "source": {
+        "class": "curated",
+        "credit": "Sima Qian · Wikisource",
+        "title": "史記 卷006 秦始皇本紀 (Records of the Grand Historian, ch. 6)",
+        "url": "https://zh.wikisource.org/wiki/%E5%8F%B2%E8%A8%98/%E5%8D%B7006"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "remains"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-c1504095",
+      "kind": "observation",
+      "note": "A grave pit with 121 skeletons was excavated in 2003.",
+      "old": -1,
+      "part": "burials",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "A grave pit was discovered and excavated in 2003 with 121 skeletons retrieved which has been identified by scholars to be attributable to the site workers.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Terracotta Army - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-ca5a65e0",
+      "kind": "observation",
+      "note": "Survey and magnetic anomaly studies show a brick wall 4 m high, 460 m north-south and 390 m east-west, around the buried chamber.",
+      "old": -1,
+      "part": "burial chamber",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "Archaeological survey and magnetic anomaly studies indicate a 4-meter high perimeter wall, measuring 460 meters north to south and 390 meters east to west, which is made of bricks and serves as the wall of the underground palace.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mausoleum of Qin Shi Huang - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-cc67ee68",
+      "kind": "observation",
+      "note": "The mound is a flat-topped pyramid of earth on a square base about 350 m on a side.",
+      "old": -1,
+      "part": "general",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "两千年来人们所能看到的只是一个高耸如平顶金字塔(覆斗状)的封土堆。它的方形底边长350米左右",
+      "source": {
+        "class": "curated",
+        "credit": "Duan Qingbo · Chinese National Geography · 2009",
+        "title": "秦始皇陵：万世帝国大梦",
+        "url": "https://www.dili360.com/ch/article/p5350c3d85fba390.htm"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-e2acafb3",
+      "kind": "observation",
+      "note": "Pit 1 is 230 m long and 62 m wide and holds more than 3,000 figures.",
+      "old": -1,
+      "part": "pits",
+      "place": "Terracotta Army",
+      "quote": "Pit 1, which is 230 m (750 ft) long and 62 m (203 ft) wide, contains the main army of more than 3,000 figures.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Terracotta Army - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "mausoleum-of-the-first-qin-emperor-eaee5158",
+      "kind": "phase",
+      "note": "Duan Qingbo dates the construction to 219-213 BCE, about seven years.",
+      "old": 2219,
+      "part": "construction sequence and reuse",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "He believed the project started after the emperor unified the country, and that the construction time lasted from the 28th to the 34th year of the First Emperor reign (219–213 BCE), with the project completed in about seven years.",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors",
+        "title": "Mausoleum of Qin Shi Huang - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang"
+      },
+      "young": 2213
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "pyramid",
+        "tumulus"
+      ],
+      "id": "mausoleum-of-the-first-qin-emperor-fa496b4a",
+      "kind": "observation",
+      "note": "Measured on the ground, the mound base was originally 515 m north-south by 485 m east-west; today it is 350 m by 345 m, reduced by erosion and field levelling.",
+      "old": -1,
+      "part": "general",
+      "place": "Mausoleum of the First Qin Emperor",
+      "quote": "根据实测，秦始皇帝陵原封土底边南北长515米，东西宽485米，占地面积近25万平方米，而现存陵墓封土的底边南北长350米，东西宽345米，占地面积12万多平方米。",
+      "source": {
+        "class": "independent",
+        "credit": "Chen Ding · China Youth Daily · 2020",
+        "title": "沉默的军团",
+        "url": "https://zqb.cyol.com/html/2020-11/03/nw.D110000zgqnb_20201103_1-10.htm"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "sylvannus",
+      "credit": "sylvannus · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mausoleum of the First Qin Emperor · Emperor Qin Shihuang's tomb",
+      "license": "CC BY-SA 3.0",
+      "place": "Mausoleum of the First Qin Emperor",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Emperor_Qin_Shihuang%27s_tomb_-_panoramio_%281%29.jpg/500px-Emperor_Qin_Shihuang%27s_tomb_-_panoramio_%281%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Emperor_Qin_Shihuang%27s_tomb_-_panoramio_(1).jpg"
+    },
+    {
+      "author": "Legolas1024",
+      "credit": "Legolas1024 · CC BY-SA 4.0",
+      "kind": "Images",
+      "label": "Mausoleum of the First Qin Emperor · 秦始皇帝陵封土北側正面",
+      "license": "CC BY-SA 4.0",
+      "place": "Mausoleum of the First Qin Emperor",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%B8%9D%E9%99%B5%C2%B7%E7%A7%A6%E5%A7%8B%E7%9A%87%E9%99%B5%C2%B7%E8%A5%BF%E5%AE%89%E8%87%A8%E6%BD%BC%C2%B7%EF%BC%88%E5%B0%81%E5%9C%9F%E6%AD%A3%E5%8C%97%E5%81%B4%EF%BC%89.jpg/500px-%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%B8%9D%E9%99%B5%C2%B7%E7%A7%A6%E5%A7%8B%E7%9A%87%E9%99%B5%C2%B7%E8%A5%BF%E5%AE%89%E8%87%A8%E6%BD%BC%C2%B7%EF%BC%88%E5%B0%81%E5%9C%9F%E6%AD%A3%E5%8C%97%E5%81%B4%EF%BC%89.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E5%A7%8B%E7%9A%87%E5%B8%9D%E9%99%B5%C2%B7%E7%A7%A6%E5%A7%8B%E7%9A%87%E9%99%B5%C2%B7%E8%A5%BF%E5%AE%89%E8%87%A8%E6%BD%BC%C2%B7%EF%BC%88%E5%B0%81%E5%9C%9F%E6%AD%A3%E5%8C%97%E5%81%B4%EF%BC%89.jpg"
+    },
+    {
+      "author": "Gary Todd from Xinzheng, China",
+      "credit": "Gary Todd from Xinzheng, China · CC0",
+      "kind": "Images",
+      "label": "Mausoleum of the First Qin Emperor · 2011 visit. Complete indexed photo collection at WorldHistoryPics.com.",
+      "license": "CC0",
+      "place": "Mausoleum of the First Qin Emperor",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Qin_Shihuang_Tomb%2C_Lintong%2C_Shaanxi_%289894953236%29.jpg/500px-Qin_Shihuang_Tomb%2C_Lintong%2C_Shaanxi_%289894953236%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Qin_Shihuang_Tomb,_Lintong,_Shaanxi_(9894953236).jpg"
+    },
+    {
+      "author": "sylvannus",
+      "credit": "sylvannus · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Mausoleum of the First Qin Emperor · Emperor Qin Shihuang's tomb",
+      "license": "CC BY-SA 3.0",
+      "place": "Mausoleum of the First Qin Emperor",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Emperor_Qin_Shihuang%27s_tomb_-_panoramio.jpg/500px-Emperor_Qin_Shihuang%27s_tomb_-_panoramio.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Emperor_Qin_Shihuang%27s_tomb_-_panoramio.jpg"
+    }
+  ],
+  "site": "Mausoleum of the First Qin Emperor"
+}
