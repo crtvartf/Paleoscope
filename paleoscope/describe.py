@@ -7,6 +7,7 @@ model writer, dataset merge and the tests, and apply() the one way a batch of re
 
     python3 -m paleoscope.describe check            # every description in the default dataset
     python3 -m paleoscope.describe draft SITE [--send]
+    python3 -m paleoscope.describe draft EVENT_ID --event [--send]
     python3 -m paleoscope.describe apply FILE       # [{"site"|"event": ..., "text": ...}, ...]
 """
 import argparse, json, re, sys
@@ -14,7 +15,7 @@ from pathlib import Path
 from . import atlas, dataset as ds
 from . import research as r
 from .dataset import refresh_seeds
-from .description_rules import (MAX_CHARS, MAX_SENTENCES, RULES, SCHEMA, USE_WORDS, check, fallback,  # noqa: F401
+from .description_rules import (EVENT_RULES, MAX_CHARS, MAX_SENTENCES, RULES, SCHEMA, USE_WORDS, check, fallback,  # noqa: F401
                                 sentences, ungrounded)
 
 
@@ -73,20 +74,28 @@ def check_dataset(paths=None):
 
 # ---- the writer ----------------------------------------------------------------------------------------------
 
-def draft(site, *, claims, names=(), places=(), features=(), current='', send=False, provider='venice'):
-    """Ask the writer for a description of one site. Dry run unless send. Returns {'text', 'problems', 'input'}:
-    text is None on a dry run or when both attempts fail the checks."""
-    usable = [c for c in claims if c.get('kind') in ('observation', 'interpretation')]
+def draft(site, *, claims, names=(), places=(), features=(), current='', send=False, provider='venice', kind='site'):
+    """Ask the writer for a description of one site, or with kind='event' of one catastrophe (its claims carry
+    a stance, not a kind). Dry run unless send. Returns {'text', 'problems', 'input'}: text is None on a dry run
+    or when both attempts fail the checks."""
+    event = kind == 'event'
+    usable = list(claims) if event else [c for c in claims if c.get('kind') in ('observation', 'interpretation')]
     trace = re.compile(r'burn|ash|flood|tsunami|collaps|subsid|submerg|drown|earthquake|landslide|eruption|silt', re.I)
     usable.sort(key=lambda c: (c.get('kind') != 'observation', not trace.search(c.get('note', ''))))
-    data = dict(site=site, claims=[dict(kind=c['kind'], note=c.get('note', '')) for c in usable[:60]],
-                monuments=list(places)[:30], features=list(features)[:30], current_description=current)
+    if event:
+        data = dict(event=site, claims=[dict(stance=c.get('stance', ''), note=c.get('note', '')) for c in usable[:60]],
+                    current_description=current)
+    else:
+        data = dict(site=site, claims=[dict(kind=c['kind'], note=c.get('note', '')) for c in usable[:60]],
+                    monuments=list(places)[:30], features=list(features)[:30], current_description=current)
     if not send:
         return dict(text=None, problems=[], input=data)
     facts = ' '.join(c.get('note', '') + ' ' + c.get('quote', '') for c in claims) + ' ' + ' '.join(
         map(str, [*places, *features]))
     base, model = r.WORKERS[provider]
-    messages = [dict(role='system', content=RULES), dict(role='user', content=json.dumps(data, ensure_ascii=False))]
+    messages = [dict(role='system', content=EVENT_RULES if event else RULES),
+                dict(role='user', content=json.dumps(data, ensure_ascii=False))]
+    limit = '450 characters' if event else '500 characters and four sentences'
     problems = []
     for attempt in range(2):
         payload = dict(model=model, max_completion_tokens=1200, temperature=0.2, messages=messages,
@@ -104,13 +113,13 @@ def draft(site, *, claims, names=(), places=(), features=(), current='', send=Fa
         while len(text) > MAX_CHARS and len(parts) > 2:   # too long: the last sentences carry the least
             parts = parts[:-1]
             text = ' '.join(parts)
-        found = check(text, names=[site, *names], claims=claims, facts=facts, strict=True)
+        found = check(text, kind=kind, names=[site, *names], claims=None if event else claims, facts=facts, strict=True)
         problems = found['errors'] + found['warnings']
         if not problems:
             return dict(text=text, problems=[], input=data)
         messages = [*messages, dict(role='assistant', content=content),
                     dict(role='user', content=f'Rewrite it: it is {len(text)} characters in {len(sentences(text))} '
-                         'sentences; keep it under 500 characters and four sentences. Problems: ' + '; '.join(problems))]
+                         f'sentences; keep it under {limit}. Problems: ' + '; '.join(problems))]
     return dict(text=None, problems=problems, input=data)
 
 
@@ -202,7 +211,8 @@ def main(argv=None):
     sub = p.add_subparsers(dest='cmd', required=True)
     sub.add_parser('check', help='check every description in the default dataset')
     d = sub.add_parser('draft', help='draft one site description from its claims')
-    d.add_argument('site')
+    d.add_argument('site', help='a site name, or with --event a catastrophe id from data/events.json')
+    d.add_argument('--event', action='store_true', help='draft a catastrophe description')
     d.add_argument('--send', action='store_true', help='call the model (default: dry run)')
     a = sub.add_parser('apply', help='write a reviewed batch of descriptions into the dataset')
     a.add_argument('file')
@@ -217,6 +227,14 @@ def main(argv=None):
             bad += bool(out['errors'])
         print(f'{bad} with errors')
         return 1 if bad else 0
+    if args.cmd == 'draft' and args.event:
+        events = {e['id']: e for e in json.loads(ds.EVENTS.read_text(encoding='utf-8'))['events']}
+        e = events.get(args.site)
+        if not e:
+            p.error(f'no catastrophe with id {args.site!r}')
+        print(json.dumps(draft(e['title'], claims=e.get('claims') or [], current=e.get('summary', ''),
+                               send=args.send, kind='event'), ensure_ascii=False, indent=2))
+        return
     if args.cmd == 'draft':
         entry = site_data().get(args.site)
         if entry is None:

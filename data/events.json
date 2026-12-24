@@ -188,7 +188,7 @@
       },
       "scope": "global",
       "source": "https://www.nature.com/articles/nature10902",
-      "summary": "Fossil reef corals cored off Tahiti and Barbados, which grow only close to the sea surface, step upward by tens of metres in a few centuries around 14,600 years ago, recording a sudden rise in sea level. The global sea-level curve used on this map smooths over that short step. Its exact timing, and which ice sheets supplied the water, are disputed.",
+      "summary": "Global sea level jumped by many metres within a few centuries as the ice sheets of the last glaciation broke up, drowning low coastal plains and continental shelves worldwide. The collapse of the ice saddle between the two North American ice sheets alone may have added about 10 m; how much came from Antarctica is unresolved. The map's sea-level curve smooths over this short step.",
       "title": "Meltwater pulse 1A"
     },
     {
@@ -361,6 +361,188 @@
           },
           "stance": "alternative",
           "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-701d80e6",
+          "note": "Microspherules lie at the base of the black mat at Murray Springs, Arizona, though the author calls the impact evidence not yet compelling.",
+          "quote": "So far, by preliminary examinations, I have found microspherules in magnetic fractions separated from microstratigraphic samples at the base of the black mat at Murray Springs.",
+          "source": {
+            "class": "curated",
+            "credit": "Haynes · 2008",
+            "title": "Younger Dryas \"black mats\" and the Rancholabrean termination in North America",
+            "url": "https://doi.org/10.1073/pnas.0800560105"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-4929718a",
+          "note": "A black, carbon-rich layer in Lake Cuitzeo, Mexico, dated to the early Younger Dryas, holds nanodiamonds, microspherules and a charcoal peak.",
+          "quote": "We report the discovery in Lake Cuitzeo in central Mexico of a black, carbon-rich, lacustrine layer, containing nanodiamonds, microspherules, and other unusual materials that date to the early Younger Dryas",
+          "source": {
+            "class": "curated",
+            "credit": "Israde-Alcántara, Bischoff, Domínguez-Vázquez, Li et al. · 2012",
+            "title": "Evidence from central Mexico supporting the Younger Dryas extraterrestrial impact hypothesis",
+            "url": "https://doi.org/10.1073/pnas.1110614109"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-60561c18",
+          "note": "The Younger Dryas boundary layer at Abu Hureyra, Syria, holds peak amounts of melt glass, nanodiamonds, microspherules and charcoal.",
+          "quote": "At Abu Hureyra (AH), Syria, the 12,800-year-old Younger Dryas boundary layer (YDB) contains peak abundances in meltglass, nanodiamonds, microspherules, and charcoal.",
+          "source": {
+            "class": "curated",
+            "credit": "Moore, Kennett, Napier, Bunch et al. · 2020",
+            "title": "Evidence of Cosmic Impact at Abu Hureyra, Syria at the Younger Dryas Onset (~12.8 ka): High-temperature melting at >2200 °C",
+            "url": "https://doi.org/10.1038/s41598-020-60867-w"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-b304f9d8",
+          "note": "A sequence about 12,800 years old at Pilauco, Chile, has peaks of platinum, gold, high-temperature spherules and native iron at the Younger Dryas boundary.",
+          "quote": "we report on a ~12,800-year-old sequence at Pilauco, Chile (~40°S), that exhibits peak YD boundary concentrations of platinum, gold, high-temperature iron- and chromium-rich spherules, and native iron particles rarely found in nature.",
+          "source": {
+            "class": "curated",
+            "credit": "Pino, Abarzúa, Astorga, Martel-Cea et al. · 2019",
+            "title": "Sedimentary record from Patagonia, southern Chile supports cosmic-impact triggering of biomass burning, climate change, and megafaunal extinctions at 12.8 ka",
+            "url": "https://doi.org/10.1038/s41598-018-38089-y"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-8e5d732d",
+          "note": "A 2 cm layer of White Pond sediment, South Carolina, dated to the Younger Dryas onset, holds a large platinum anomaly, followed by a soot peak.",
+          "quote": "We identified large Pt and Pt/Pd anomalies within a 2-cm section dated to the YD onset (12,785 ± 58 cal yr BP).",
+          "source": {
+            "class": "curated",
+            "credit": "Moore, Brooks, Goodyear, Ferguson et al. · 2019",
+            "title": "Sediment Cores from White Pond, South Carolina, contain a Platinum Anomaly, Pyrogenic Carbon Peak, and Coprophilous Spore Decline at 12.8 ka",
+            "url": "https://doi.org/10.1038/s41598-019-51552-8"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-c795c7aa",
+          "note": "The GISP2 Greenland ice core has a large platinum spike at the Younger Dryas boundary with no matching iridium peak.",
+          "quote": "We found a large Pt anomaly at the YDB, not accompanied by a prominent Ir anomaly, with the Pt/Ir ratios at the Pt peak exceeding those in known terrestrial and extraterrestrial materials.",
+          "source": {
+            "class": "curated",
+            "credit": "Petaev, Huang, Jacobsen, Zindler · 2013",
+            "title": "Large Pt anomaly in the Greenland ice core points to a cataclysm at the onset of Younger Dryas",
+            "url": "https://doi.org/10.1073/pnas.1303924110"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-9c4db1f7",
+          "note": "Sediment from a Carolina Bay rim at Blackville, South Carolina, holds high-temperature melt glass and glassy spherules at the Younger Dryas boundary.",
+          "quote": "High-temperature melt products consisting of SLOs (420–2,700 μm) and glassy spherules (15–1,940 μm) were collected at a depth of 1.75–1.9 m.",
+          "source": {
+            "class": "curated",
+            "credit": "Bunch, Hermes, Moore, Kennett et al. · 2012",
+            "title": "Very high-temperature impact melt products as evidence for cosmic airbursts and impacts 12,900 years ago",
+            "url": "https://doi.org/10.1073/pnas.1204453109"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-b103fdde",
+          "note": "Younger Dryas boundary sediments at Arlington Canyon, Santa Rosa Island, California, contain hexagonal nanodiamonds with charcoal, carbon spherules and soot.",
+          "quote": "we report the presence of shock-synthesized hexagonal nanodiamonds (lonsdaleite) in YDB sediments dating to ≈12,950 ± 50 cal BP at Arlington Canyon, Santa Rosa Island, California.",
+          "source": {
+            "class": "curated",
+            "credit": "Kennett, Kennett, West, West et al. · 2009",
+            "title": "Shock-synthesized hexagonal diamonds in Younger Dryas boundary sediments",
+            "url": "https://doi.org/10.1073/pnas.0906374106"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-db046b17",
+          "note": "Carbon dioxide in Taylor Glacier ice, Antarctica, shifts at the Younger Dryas onset, which the authors read as burning of about 9% of Earth's land biomass.",
+          "quote": "In support of widespread wildfires, the perturbations in CO2 records from Taylor Glacier, Antarctica, suggest that biomass burning at the YD onset may have consumed ∼10 million km2, or ∼9% of Earth’s terrestrial biomass.",
+          "source": {
+            "class": "curated",
+            "credit": "Wolbach, Ballard, Mayewski, Adedeji et al. · 2018",
+            "title": "Extraordinary Biomass-Burning Episode and Impact Winter Triggered by the Younger Dryas Cosmic Impact ∼12,800 Years Ago. 1. Ice Cores and Glaciers",
+            "url": "https://doi.org/10.1086/695703"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-3f5013bb",
+          "note": "Buried soils on the Viso Massif in the Western Alps show a platinum anomaly at every site studied, with raised osmium, iridium, ruthenium and rhodium at several.",
+          "quote": "Paleosol evidence supporting the Younger Dryas Impact Hypothesis (YDIH) on the Viso Massif of France and Italy is expanded by a Pt anomaly at all sites investigated, accompanied by elevated Os, Ir, Ru, and Rh concentrations at several sites",
+          "source": {
+            "class": "curated",
+            "credit": "Mahaney, Somelar, West · 2024",
+            "title": "An Extraterrestrial Pt Anomaly during the Late Glacial-Younger Dryas: Viso Massif (Italy and France)",
+            "url": "https://doi.org/10.14293/aci.2024.0006"
+          },
+          "stance": "alternative",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-2fbc1622",
+          "note": "Resampling seven sites of the same age, two of them used by the impact team, the authors could not reproduce the reported spherule and magnetic-grain peaks.",
+          "quote": "We were unable to reproduce any results of the Firestone et al. study and find no support for Younger Dryas extraterrestrial impact.",
+          "source": {
+            "class": "curated",
+            "credit": "Surovell, Holliday, Gingerich, Ketron et al. · 2009",
+            "title": "An independent evaluation of the Younger Dryas extraterrestrial impact hypothesis",
+            "url": "https://doi.org/10.1073/pnas.0907857106"
+          },
+          "stance": "disputes",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-80d77f98",
+          "note": "Carbon spherules in Channel Islands sediments occur before, during and after the boundary and match fungal sclerotia, not wildfire or impact products.",
+          "quote": "Microscopic studies show that carbon spherules have morphologies and internal structures identical to fungal sclerotia (such as Sclerotium and Cenococcum).",
+          "source": {
+            "class": "curated",
+            "credit": "Scott, Pinter, Collinson, Hardiman et al. · 2010",
+            "title": "Fungus, not comet or catastrophe, accounts for carbonaceous spherules in the Younger Dryas “impact layer”",
+            "url": "https://doi.org/10.1029/2010gl043345"
+          },
+          "stance": "disputes",
+          "topic": "cause"
+        },
+        {
+          "author": "researcher",
+          "id": "younger-dryas-onset-7a2c86c7",
+          "note": "A review finds identification, measurement and dating problems in every proposed impact marker and rejects the impact hypothesis.",
+          "quote": "The physical evidence offered in support of an impact is nano to microscopic in scale, e.g., charcoal, carbon spherules, magnetic grains/spherules, nanodiamonds, and Pt minerals to name a few. However, many have critical issues with their identification, measurement, and interpretation.",
+          "source": {
+            "class": "curated",
+            "credit": "Holliday, Daulton, Bartlein, Boslough et al. · 2023",
+            "title": "Comprehensive refutation of the Younger Dryas Impact Hypothesis (YDIH)",
+            "url": "https://doi.org/10.1016/j.earscirev.2023.104502"
+          },
+          "stance": "disputes",
+          "topic": "cause"
         }
       ],
       "evidence": [
@@ -381,15 +563,75 @@
           -66.233,
           "Hiawatha crater · once linked to the Younger Dryas, dated 58 million years old in 2022",
           "https://doi.org/10.1126/sciadv.abm2434"
+        ],
+        [
+          31.55,
+          -110.15,
+          "Murray Springs · microspherules at the base of the black mat",
+          "https://doi.org/10.1073/pnas.0800560105"
+        ],
+        [
+          19.94,
+          -101.14,
+          "Lake Cuitzeo · black carbon-rich layer with nanodiamonds",
+          "https://doi.org/10.1073/pnas.1110614109"
+        ],
+        [
+          35.87,
+          38.4,
+          "Abu Hureyra · melt glass and nanodiamonds at the boundary",
+          "https://doi.org/10.1038/s41598-020-60867-w"
+        ],
+        [
+          -40.57,
+          -73.1,
+          "Pilauco · platinum, spherules and a charcoal peak",
+          "https://doi.org/10.1038/s41598-018-38089-y"
+        ],
+        [
+          34.17,
+          -80.78,
+          "White Pond · platinum spike and soot peak at 12.8 ka",
+          "https://doi.org/10.1038/s41598-019-51552-8"
+        ],
+        [
+          72.6,
+          -38.48,
+          "Greenland GISP2 ice · large platinum spike at the boundary",
+          "https://doi.org/10.1073/pnas.1303924110"
+        ],
+        [
+          33.36,
+          -81.28,
+          "Blackville · vesicular melt glass in a Carolina Bay rim",
+          "https://doi.org/10.1073/pnas.1204453109"
+        ],
+        [
+          33.99,
+          -120.09,
+          "Arlington Canyon · hexagonal nanodiamonds with soot and charcoal",
+          "https://doi.org/10.1073/pnas.0906374106"
+        ],
+        [
+          -77.75,
+          161.7,
+          "Taylor Glacier, Antarctica · CO2 signal of huge fires at the onset",
+          "https://doi.org/10.1086/695703"
+        ],
+        [
+          44.67,
+          7.09,
+          "Viso Massif, Alps · platinum anomaly in buried soils",
+          "https://doi.org/10.14293/aci.2024.0006"
         ]
       ],
       "glyph": "cold",
       "id": "younger-dryas-onset",
       "map": {
         "evidence_view": [
-          62,
-          -60,
-          1.8
+          30,
+          -75,
+          1.0
         ],
         "view": [
           72.58,
@@ -399,7 +641,7 @@
       },
       "scope": "global",
       "source": "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=noaa-lake-9717",
-      "summary": "Ice cores from Greenland, lake sediments and pollen across the Northern Hemisphere record a sharp return to near-glacial cold about 12,900 years ago, lasting about 1,200 years. This marks the approximate start of that cold layer. Its cause is disputed: a flood of meltwater into the North Atlantic is the leading explanation, and a comet airburst is a contested alternative.",
+      "summary": "The Northern Hemisphere fell abruptly back into near-glacial cold for about 1,200 years, interrupting the warming at the end of the last ice age. Atlantic overturning weakened, and sea ice persisted as far south as 60°N. A flood of meltwater from Lake Agassiz is the leading explanation. A comet airburst is a contested alternative, argued from a dark boundary layer with soot, platinum, nanodiamonds and melt glass on several continents.",
       "title": "Younger Dryas onset"
     },
     {
@@ -540,7 +782,7 @@
       },
       "scope": "global",
       "source": "https://en.wikipedia.org/wiki/Meltwater_pulse_1B",
-      "summary": "Reef-crest corals off Barbados record about 14 m of sea-level rise between roughly 11,450 and 11,100 years ago, at the end of the Younger Dryas cold. Corals from Tahiti and the Great Barrier Reef show a smaller or gradual rise, so its size is disputed.",
+      "summary": "A second, later burst of global sea-level rise at the end of the Younger Dryas cold. One reading makes it a step of about 15 m, twice the water now held in the Greenland ice sheet; others find a much smaller or gradual rise, so whether it was a sudden global jump is disputed.",
       "title": "Meltwater pulse 1B"
     },
     {
@@ -757,7 +999,7 @@
       },
       "scope": "regional",
       "source": "https://www.cambridge.org/core/journals/antiquity/article/great-wave-the-storegga-tsunami-and-the-end-of-doggerland/CB2E132445086D868BF508041CC1B827",
-      "summary": "A layer of marine sand laid inside coastal peat and lake beds around the North Sea, from Shetland and Scotland to Norway and the drowned Dogger Bank, marks a tsunami about 8,200 years ago. It came from one of the largest known underwater landslides, 2,400 to 3,200 cubic kilometres of sediment that slid off the Norwegian margin. Low ground flooded, but some Doggerland islands may have survived until around 5500 BCE; the global shoreline estimate cannot resolve their extent.",
+      "summary": "An underwater landslide of 2,400 to 3,200 cubic kilometres of sediment slid off the Norwegian continental margin and sent a tsunami across the North Sea and North Atlantic. The wave flooded low coasts around the North Sea and large parts of Doggerland, the low plain now under the sea; some of its islands may have survived until around 5500 BCE, beyond what the map's shoreline can show.",
       "title": "Storegga tsunami"
     },
     {
@@ -977,275 +1219,8 @@
       },
       "scope": "regional",
       "source": "https://www.usgs.gov/volcanoes/crater-lake/science/eruption-history-mount-mazama-and-crater-lake-caldera",
-      "summary": "A collapse caldera 8 by 10 km across and more than 1 km deep, now partly filled by Crater Lake in Oregon, formed when Mount Mazama erupted about 7,700 years ago. Its ash forms a distinct layer in soils, lakes and glacier moraines across much of western North America, and was carried 600 to 700 km along the Pacific seafloor.",
+      "summary": "Mount Mazama blew out in a rapid series of explosive eruptions and collapsed into itself, leaving a caldera 8 by 10 km across and more than 1 km deep that now holds Crater Lake. Its ash fell across much of western North America and reached Greenland, and underwater flows carried it 600 to 700 km across the Pacific seafloor.",
       "title": "Mount Mazama eruption"
-    },
-    {
-      "bp": 4750,
-      "claims": [
-        {
-          "author": "researcher",
-          "id": "burckle-impact-878290f8",
-          "note": "Burckle Crater's position was determined in 2006 by the Holocene Impact Working Group using prehistoric chevron dune formations in Australia and Madagascar.",
-          "quote": "Burckle Crater's position was determined in 2006 by the Holocene Impact Working Group using prehistoric chevron dune formations in Australia and Madagascar .",
-          "source": {
-            "class": "curated",
-            "credit": "Wikipedia contributors · CC BY-SA 4.0",
-            "title": "Burckle Crater",
-            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
-          },
-          "stance": "supports",
-          "topic": "extent"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-69b4ab53",
-          "note": "The Holocene Impact Working Group proposes the Burckle feature to be an impact crater.",
-          "quote": "A team of Earth scientists called the Holocene Impact Working Group proposes the feature to be an impact crater",
-          "source": {
-            "class": "curated",
-            "credit": "Wikipedia contributors · CC BY-SA 4.0",
-            "title": "Burckle Crater",
-            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
-          },
-          "stance": "supports",
-          "topic": "cause"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-e6e6a998",
-          "note": "Other geologists dispute the claims that the Burckle feature is an impact crater.",
-          "quote": "these claims are disputed by other geologists",
-          "source": {
-            "class": "curated",
-            "credit": "Wikipedia contributors · CC BY-SA 4.0",
-            "title": "Burckle Crater",
-            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
-          },
-          "stance": "disputes",
-          "topic": "cause"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-a6155d27",
-          "note": "The Burckle crater is an undersea topographic feature about 29 kilometres (18 mi; 16 nmi) in diameter in the southwestern Indian Ocean.",
-          "quote": "The Burckle crater is an undersea topographic feature about 29 kilometres (18 mi; 16 nmi) in diameter in the southwestern Indian Ocean .",
-          "source": {
-            "class": "curated",
-            "credit": "Wikipedia contributors · CC BY-SA 4.0",
-            "title": "Burckle Crater",
-            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
-          },
-          "stance": "supports",
-          "topic": "extent"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-1f7c971b",
-          "note": "Burckle Crater lies about 3,810 metres (12,500 ft) below the surface in the southern Indian Ocean.",
-          "quote": "Burckle Crater lies 3,810 metres (12,500 ft) below the surface in the southern Indian Ocean at 30°51′54″S 61°21′54″E ﻿ / ﻿ 30.865°S 61.365°E ﻿ / -30.865; 61.365 .",
-          "source": {
-            "class": "curated",
-            "credit": "Wikipedia contributors · CC BY-SA 4.0",
-            "title": "Burckle Crater",
-            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
-          },
-          "stance": "supports",
-          "topic": "extent"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-01bb79ec",
-          "note": "In southern Madagascar the chevron deposits record tsunami run-up of up to 205 m above sea level, reaching 45 km inland along the chevron axis.",
-          "quote": "In southern Madagascar we have documented evidence for tsunami wave run-up reaching 205 m above the sea-level and penetrating up to 45 km inland along the strike of the chevron axis.",
-          "source": {
-            "class": "curated",
-            "credit": "Abbott et al. · AvH6 conference 2010",
-            "title": "Largest natural catastrophes in Holocene and their possible connection with comet-asteroid impacts on the Earth",
-            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2010_Abstract_Largest_Catastrophes.html"
-          },
-          "stance": "supports",
-          "topic": "effect"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-03baa946",
-          "note": "Chevron dunes do not follow the prevailing wind, form where there are no beaches and hold grains over 2 mm, which the authors read as tsunami deposits rather than wind-blown sand.",
-          "quote": "Chevron dunes are not oriented in the direction of the prevailing wind, they can form where there are no beaches, and they contain grains larger than 2 mm in diameter.",
-          "source": {
-            "class": "curated",
-            "credit": "Abbott et al. · GSA Annual Meeting 2006",
-            "title": "Impact craters as sources of megatsunami generated chevron dunes",
-            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Chevrons_Megatsunami.html"
-          },
-          "stance": "supports",
-          "topic": "effect"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-adb29481",
-          "note": "Ejecta attributed to the Burckle crater contain meteorite fragments, impact glass, oceanic mantle fragments and impact spherules.",
-          "quote": "The impact ejecta from Burckle crater contain meteorite fragments, impact glass, oceanic mantle fragments, and impact spherules.",
-          "source": {
-            "class": "curated",
-            "credit": "Abbott et al. · GSA Annual Meeting 2006",
-            "title": "Impact craters as sources of megatsunami generated chevron dunes",
-            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Chevrons_Megatsunami.html"
-          },
-          "stance": "supports",
-          "topic": "cause"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-bc68425d",
-          "note": "The impact glasses contain no potassium, so they cannot come from continental rock.",
-          "quote": "The impact glasses have no K and cannot be continental in origin.",
-          "source": {
-            "class": "curated",
-            "credit": "Abbott et al. · GSA Annual Meeting 2006",
-            "title": "Impact craters as sources of megatsunami generated chevron dunes",
-            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Chevrons_Megatsunami.html"
-          },
-          "stance": "supports",
-          "topic": "cause"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-d9cf3c85",
-          "note": "A deep-sea core layer near the crater holds pure nickel with melted droplets; pure nickel melts at 1453°C, which the authors attribute to an impact.",
-          "quote": "One sample contains pure Ni with drops of oxidized Ni. Because pure Ni melts at 1453°C, it is very likely that the drops formed during an impact.",
-          "source": {
-            "class": "curated",
-            "credit": "Abbott et al. · The Atlantis Hypothesis 2006",
-            "title": "Burckle abyssal impact crater: Did this impact produce a global deluge?",
-            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Burckle.html"
-          },
-          "stance": "supports",
-          "topic": "cause"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-2657a43a",
-          "note": "Abbott and colleagues date the event to around 2807 BC.",
-          "quote": "We date the event to around 2807 B.C.",
-          "source": {
-            "class": "curated",
-            "credit": "Abbott et al. · The Atlantis Hypothesis 2006",
-            "title": "Burckle abyssal impact crater: Did this impact produce a global deluge?",
-            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Burckle.html"
-          },
-          "stance": "supports",
-          "topic": "date"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-56595eaf",
-          "note": "A 2010 summary by the same group places the Indian Ocean impact at about 2300–2800 BC.",
-          "quote": "one in the Indian Ocean about 2300-2800 BC",
-          "source": {
-            "class": "curated",
-            "credit": "Abbott et al. · AvH6 conference 2010",
-            "title": "Largest natural catastrophes in Holocene and their possible connection with comet-asteroid impacts on the Earth",
-            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2010_Abstract_Largest_Catastrophes.html"
-          },
-          "stance": "supports",
-          "topic": "date"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-dbd370ca",
-          "note": "The top layer of cores near the proposed craters in the Indian Ocean and the Gulf of Carpentaria holds quench-textured magnetite spherules, carbon spherules, teardrop tektites and glassy material.",
-          "quote": "the presence of high magnetic susceptibility, quench textured magnetite spherules and nearly pure carbon spherules, teardrop-shaped tektites with a trail of ablation, and a vitreous material",
-          "source": {
-            "class": "curated",
-            "credit": "Abbott et al. · AvH6 conference 2010",
-            "title": "Largest natural catastrophes in Holocene and their possible connection with comet-asteroid impacts on the Earth",
-            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2010_Abstract_Largest_Catastrophes.html"
-          },
-          "stance": "supports",
-          "topic": "cause"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-841d6531",
-          "note": "Chevron dunes were first described as wind-blown landforms, in southwestern Egypt and northern Sudan.",
-          "quote": "V-shaped chevron dunes were first described as a wind-blown formation by Maxwell and Haynes (1989) in south-western Egypt and the northern Sudan",
-          "source": {
-            "class": "curated",
-            "credit": "Abbott et al. · AvH6 conference 2010",
-            "title": "Largest natural catastrophes in Holocene and their possible connection with comet-asteroid impacts on the Earth",
-            "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2010_Abstract_Largest_Catastrophes.html"
-          },
-          "stance": "alternative",
-          "topic": "cause"
-        },
-        {
-          "author": "researcher",
-          "id": "burckle-impact-ed7c9d82",
-          "note": "Bourgeois and Weiss (2009) modelled a tsunami and argued that the chevrons fit wind-blown deposition better than a megatsunami.",
-          "quote": "Using a computer model to simulate a tsunami, they argued that the structures are more consistent with aeolian processes.",
-          "source": {
-            "class": "curated",
-            "credit": "Wikipedia contributors · CC BY-SA 4.0",
-            "title": "Burckle Crater",
-            "url": "https://en.wikipedia.org/wiki/Burckle_Crater"
-          },
-          "stance": "disputes",
-          "topic": "cause"
-        }
-      ],
-      "evidence": [
-        [
-          -30.865,
-          61.365,
-          "Burckle crater · proposed 29 km impact crater, 3.8 km deep",
-          "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Burckle.html"
-        ],
-        [
-          -25.0167,
-          44.1771,
-          "Fenambosy chevron · proposed megatsunami deposit",
-          "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Chevrons_Megatsunami.html"
-        ]
-      ],
-      "glyph": "comet",
-      "id": "burckle-impact",
-      "map": {
-        "caption": "Stripes sketch the proposed path from the crater to the Madagascar chevrons. They are not a modelled wave path, and the impact is unconfirmed.",
-        "credit": "Abbott et al. 2006 · proposed crater and chevrons",
-        "origin": [
-          -30.865,
-          61.365
-        ],
-        "url": "https://www.ldeo.columbia.edu/~dallas/abbott_publications/Abbott_et_al_2006_Abstract_Chevrons_Megatsunami.html",
-        "view": [
-          -28,
-          53,
-          2.0
-        ],
-        "zone": [
-          [
-            -30.6,
-            61.6
-          ],
-          [
-            -24.4,
-            43.6
-          ],
-          [
-            -25.9,
-            45.4
-          ],
-          [
-            -31.1,
-            61.1
-          ]
-        ]
-      },
-      "scope": "regional",
-      "source": "https://en.wikipedia.org/wiki/Burckle_Crater",
-      "summary": "A depression about 29 km across lies 3.8 km deep on the floor of the southern Indian Ocean. Giant wedge-shaped sand ridges in southern Madagascar, reaching 205 m above sea level and 45 km inland, point toward it and hold coarse grains and marine microfossils. A research group reads the depression as an impact crater about 2800 BC and the ridges as megatsunami deposits; the crater has never been sampled, and critics argue the ridges are wind-blown dunes.",
-      "title": "Burckle impact"
     }
   ]
 }
