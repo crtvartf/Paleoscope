@@ -10,6 +10,7 @@ MAX_CHARS = 600
 
 WORDS = json.loads((atlas.BASE / 'data/descriptions.json').read_text(encoding='utf-8'))
 RULES = '\n'.join(WORDS['rules'])
+EVENT_RULES = '\n'.join(WORDS['event_rules'])   # catastrophes: the change itself, not its records
 
 SCHEMA = {'type': 'object', 'additionalProperties': False, 'required': ['text'],
           'properties': {'text': {'type': 'string'}}}
@@ -33,6 +34,8 @@ AGE_AND_TASTE = re.compile(
 PRESENT = re.compile(r"\b(tourism|tourists?|tickets?|open(ed)? to the public|reopened|"
                      r"opened in \d{4}|visitor cent(re|er))\b", re.I)
 POSSESSIVE = re.compile(r"\b[A-Z][\w-]+(?: [IVX]+)?['’]s\b")   # "Teti's pyramid": a builder's name
+RECORDS = re.compile(r'\b(' + '|'.join(map(re.escape, WORDS['event_records'])) + r')\b', re.I)
+EVENT_DATE = re.compile(r'\b\d[\d,.]*\s*(?:years ago|(?:cal\s*)?(?:yr\s*)?BP|BC|BCE|ka)\b|\byears ago\b')
 LEAD_IN = re.compile(r'^\s*(the\s+)?[A-Z][^.]{0,60}?\b(is|was)\s+(a|an|the)\b')
 NUMBER = re.compile(r'(?<![\w.])\d{1,3}(?:,\d{3})+(?:\.\d+)?(?![\d])|(?<![\w.])\d+(?:\.\d+)?(?![\d])')
 
@@ -102,6 +105,12 @@ def check(text, *, kind='site', names=(), claims=None, facts=None, strict=False)
         hits = sorted({m.group(0) for m in pattern.finditer(words)})
         if hits and not (pattern is LABELS and kind == 'event'):
             warnings.append(f'{what}: ' + ', '.join(hits))
+    if kind == 'event':
+        records = sorted({m.group(0).lower() for m in RECORDS.finditer(words)})
+        if records:
+            warnings.append('lists the records that show the event (the Evidence tab has them): ' + ', '.join(records))
+        if EVENT_DATE.search(words):
+            warnings.append('gives the date; the card prints it in front of the text')
     owners = sorted({m.group(0) for m in POSSESSIVE.finditer(words)})
     if owners:
         warnings.append('a possessive that may name a builder or owner: ' + ', '.join(owners))

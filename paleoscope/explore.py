@@ -675,7 +675,8 @@ def explore_event(name, *, topic='', send=False, dataset=False, fetch=None):
                              f'Wikipedia infobox; no event created ('
                              + (f'report kept at {kept})' if kept else
                                 'the report could not be saved anywhere, so its claims were lost)'))
-        summary = wikipedia_intro(subject, fetch) or ' '.join(c['note'] for c in claims[:2])
+        summary = _event_summary(subject, claims) or wikipedia_intro(subject, fetch) or \
+            ' '.join(c['note'] for c in claims[:2])
         event = dict(id=event_id, title=subject, bp=bp, scope=_event_scope(claims),
                      glyph=_event_glyph(subject + ' ' + summary), summary=summary, source=flagship.wiki(wiki))
     path = ds.EVENTS if dataset else ds.LOCAL / ds.EVENTS.name
@@ -687,6 +688,16 @@ def explore_event(name, *, topic='', send=False, dataset=False, fetch=None):
                 seconds=(report.get('usage') or {}).get('wallSeconds'),
                 cost=(report.get('tokens') or {}).get('cost'), path=str(path) if path.exists() else None,
                 report=kept and str(kept))
+
+
+def _event_summary(subject, claims):
+    """A new catastrophe's description: the change itself, drafted from its claims by the writer
+    (paleoscope/describe.py); None when the draft fails, so the Wikipedia intro stands in."""
+    try:
+        return describe.draft(subject, claims=claims, send=True, kind='event')['text']
+    except Exception as e:   # the claims are paid for; a failed description must not lose them
+        log.warning('%s: description not drafted: %s: %s', subject, type(e).__name__, e)
+        return None
 
 
 def _print_event(out, send):

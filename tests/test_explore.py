@@ -853,6 +853,14 @@ class ExploreEvent(unittest.TestCase):
         dated = [e for e in self.local_events() if e['id'] == 'younger-dryas'][0]
         self.assertEqual((dated['bp'], [c['topic'] for c in dated['claims']]), (13000, ['date']))
 
+    def test_new_event_is_described_by_the_writer_in_event_mode(self):
+        text = 'A volcano blew out and collapsed into a caldera now filled by a lake.'
+        with patch.object(explore.describe, 'draft', return_value=dict(text=text, problems=[], input={})) as draft:
+            explore.explore_event('Laacher See', send=True)
+        new = [e for e in self.local_events() if e['id'] == 'laacher-see'][0]
+        self.assertEqual(new['summary'], text)
+        self.assertEqual(draft.call_args.kwargs['kind'], 'event')
+
     def test_event_queries_cover_all_sides(self):
         out = explore.explore_event('Younger Dryas', topic='impact')
         terms = self.run.call_args.kwargs['terms']

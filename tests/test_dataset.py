@@ -683,7 +683,7 @@ class Events(unittest.TestCase):
 
     def test_events_file_valid(self):
         events = dataset.read(Path(__file__).resolve().parents[1] / 'data/events.json')['events']
-        self.assertEqual([e['bp'] for e in events], [14600, 12900, 11300, 8150, 7700, 4750])
+        self.assertEqual([e['bp'] for e in events], [14600, 12900, 11300, 8150, 7700])
         for e in events:
             self.assertIsNone(dataset.validate_event(e), e['id'])
             ids = [c['id'] for c in e['claims']]

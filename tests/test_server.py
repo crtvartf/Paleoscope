@@ -57,7 +57,7 @@ class Preview(unittest.TestCase):
                 conn.request('GET','/api/atlas',headers={'Host':f'127.0.0.1:{self.port}'})
                 payload=json.loads(conn.getresponse().read())
                 sites=payload['sites']
-        self.assertEqual([e['bp'] for e in payload['events']],[14600,12900,11300,8150,7700,4750])
+        self.assertEqual([e['bp'] for e in payload['events']],[14600,12900,11300,8150,7700])
         site=next(s for s in sites if s['name']=='Zzyzx Hall')
         self.assertTrue(site['researchOnly'])
         self.assertEqual([r['id'] for r in site['research']],['x-1'])

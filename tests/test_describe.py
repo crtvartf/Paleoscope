@@ -154,6 +154,27 @@ class Writer(unittest.TestCase):
         self.assertEqual(describe.fallback([]), '')
 
 
+class Events(unittest.TestCase):
+    CLAIMS = [dict(id='e1', stance='supports', note='The sea level step change is approximately 15 m.'),
+              dict(id='e2', stance='disputes', note='The Tahiti record shows the pulse as essentially absent.')]
+
+    def test_event_text_that_lists_records_or_the_date_warns(self):
+        out = describe.check('Corals off Barbados record 14 m of rise about 11,300 years ago.', kind='event')
+        self.assertEqual(len(out['warnings']), 2)
+        self.assertEqual(describe.check('Global sea level rose by about 15 m in a few centuries.', kind='event'),
+                         dict(errors=[], warnings=[]))
+
+    def test_event_draft_uses_the_catastrophe_rules_and_every_claim(self):
+        text = 'A sudden global sea-level step of about 15 m; whether it happened at all is disputed.'
+        reply = dict(choices=[dict(message=dict(content=json.dumps(dict(text=text))))])
+        with patch.object(describe.r, 'request', return_value=reply) as call:
+            out = describe.draft('Meltwater pulse 1B', claims=self.CLAIMS, send=True, kind='event')
+        self.assertEqual(out['text'], text)
+        sent = call.call_args[0][1]['messages']
+        self.assertEqual(sent[0]['content'], describe.EVENT_RULES)
+        self.assertIn('essentially absent', sent[1]['content'])
+
+
 class Apply(unittest.TestCase):
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
