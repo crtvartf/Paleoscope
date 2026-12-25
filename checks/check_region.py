@@ -100,6 +100,28 @@ def check(page):
     assert page.inner_text('#regionName')=='World'
     assert page.inner_text('#counts')=='430 sites'
     assert not page.is_visible('#region')
+    # Imagery reaches past the generalized outline: Orongo lies outside Easter Island's six-point polygon.
+    magenta=page.evaluate("""()=>{
+        const c=document.createElement('canvas'),ctx=c.getContext('2d')
+        c.width=c.height=256;ctx.fillStyle='#ff00ff';ctx.fillRect(0,0,256,256)
+        return c.toDataURL().split(',')[1]
+    }""")
+    page.unroute('https://tiles.maps.eox.at/**')
+    page.route('https://tiles.maps.eox.at/**',lambda route:route.fulfill(
+        content_type='image/png',headers={'Access-Control-Allow-Origin':'*'},body=b64decode(magenta)))
+    page.evaluate("async name=>(await import('./region.js?v=2')).select(name)",'Chile')
+    page.fill('#query','Orongo')
+    page.keyboard.press('Enter')
+    page.check('#satellite')
+    wait_until(page,"document.querySelector('#tiles').dataset.state==='ready'",timeout=8000)
+    red,green,blue=page.evaluate("""async()=>{
+        const {project}=await import('./region.js?v=2')
+        const canvas=document.querySelector('#region'),box=canvas.getBoundingClientRect()
+        const [x,y]=project(-27.1894,-109.4425),d=canvas.width/box.width
+        return [...canvas.getContext('2d').getImageData(Math.round(x*d),Math.round(y*d),1,1).data].slice(0,3)
+    }""")
+    assert red>150 and blue>150 and green<120,(red,green,blue)
+    page.keyboard.press('Escape')
     page.set_viewport_size(dict(width=390,height=820))
     page.reload()
     page.click('#countries summary')
