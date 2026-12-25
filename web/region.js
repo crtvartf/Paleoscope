@@ -8,7 +8,7 @@ export const selectedCountries=new Set()
 export const countryName=name=>name==='China'?"People's Republic of China":name
 const selected=p=>selectedCountries.size?selectedCountries.has(p.name):active?.name===p.name
 const parts=[],cache=new Map(),hit=document.createElement('canvas').getContext('2d')
-const water='#152733',border='#d7cfad70'
+const water='#152733',border='#d7cfad70',land='#89745e'
 const relief=new Image()
 function shadeMap(context,x,y,width,height){
   if(!relief.naturalWidth)return
@@ -273,7 +273,7 @@ function tileList(mask){
   }
   const c=check.getContext('2d',{willReadFrequently:true})
   c.reset()
-  c.scale(1/8,1/8);c.fill(mask,'evenodd');c.lineWidth=8;c.stroke(mask)
+  c.scale(1/8,1/8);c.fill(mask,'evenodd');c.lineWidth=Math.max(8,2*margin());c.stroke(mask)
   const pixels=c.getImageData(0,0,check.width,check.height).data
   function overlaps(x,y){
     for(let j=Math.max(0,Math.floor(y/8));j<Math.min(check.height,(y+dy)/8);j++)
@@ -291,39 +291,110 @@ function tileList(mask){
   return tiles
 }
 
+// The 1:50m outlines cut corners off coasts and turn small islands into polygons of a few
+// points: Easter Island loses Orongo. Let imagery run a few kilometres past the outline.
+const margin=()=>Math.max(1,5*scale/111.32)
+const layer=document.createElement('canvas'),cover=document.createElement('canvas')
 function paint(mask,tiles){
+  if(tiles.length)paintTiles(mask,tiles)
+  // The generalized outline drifts off the real coast at close zoom, so fade it out there.
   ctx.save()
-  ctx.clip(mask,'evenodd')
-  ctx.globalAlpha=Number($('blend').value)/100
+  ctx.globalAlpha=clamp((8-margin())/6,0,1)
+  ctx.strokeStyle='#ffae87';ctx.lineWidth=1.5;ctx.stroke(mask)
+  ctx.restore()
+}
+function paintTiles(mask,tiles){
+  for(const c of [layer,cover])if(c.width!==canvas.width||c.height!==canvas.height){c.width=canvas.width;c.height=canvas.height}
+  const pen=layer.getContext('2d'),shape=cover.getContext('2d')
+  for(const c of [pen,shape]){c.setTransform(ctx.getTransform());c.clearRect(0,0,w,h)}
   for(const {key,x,y,dx,dy} of tiles){
-    // Retain matching lower-resolution pixels while sharper tiles arrive.
-    const [z,row,col]=key.split('/').map(Number)
-    for(let i=0;i<=z;i++){
-      const factor=2**i,source=256/factor
+    // Retain matching lower-resolution pixels while sharper tiles arrive, and under a tile's holes.
+    const [z,row,col]=key.split('/').map(Number),stack=[]
+    for(let i=0;i<=z&&stack.length<3;i++){
       const image=cache.get([z-i,row>>i,col>>i].join('/'))
       if(!image)continue
-      ctx.drawImage(image,col%factor*source,row%factor*source,source,source,x,y,dx+.5,dy+.5)
-      break
+      stack.unshift([image,i])
+      if(!image.holes)break
+    }
+    for(const [image,i] of stack){
+      const factor=2**i,source=256/factor
+      pen.drawImage(image,col%factor*source,row%factor*source,source,source,x,y,dx+.5,dy+.5)
     }
   }
+  // Feather the outer edge of the margin so imagery fades into the sea instead of ending in tile corners.
+  const ratio=ctx.getTransform().a
+  shape.filter='blur('+margin()*ratio/3+'px)'
+  shape.fill(mask,'evenodd')
+  shape.lineWidth=2*margin()*2/3;shape.lineJoin='round';shape.stroke(mask)
+  shape.filter='none'
+  pen.globalCompositeOperation='destination-in'
+  pen.resetTransform();pen.drawImage(cover,0,0)
+  pen.globalCompositeOperation='source-over'
+  // Under the margin, lay the selected-land colour wherever imagery exists, so the semi-transparent
+  // imagery shows one base on both sides of the generalized outline.
+  shape.resetTransform();shape.globalCompositeOperation='copy';shape.drawImage(layer,0,0)
+  shape.globalCompositeOperation='source-in';shape.fillStyle=land;shape.fillRect(0,0,cover.width,cover.height)
+  shape.setTransform(ctx.getTransform());shape.globalCompositeOperation='destination-out';shape.fill(mask,'evenodd')
+  shape.globalCompositeOperation='source-over'
+  ctx.save()
+  ctx.resetTransform()
+  ctx.drawImage(cover,0,0)
+  ctx.globalAlpha=Number($('blend').value)/100
+  ctx.drawImage(layer,0,0)
   ctx.restore()
-  ctx.strokeStyle='#ffae87';ctx.lineWidth=1.5;ctx.stroke(mask)
 }
 
-// A missing EOX tile can be a successful response containing an opaque white PNG.
-const sample=document.createElement('canvas').getContext('2d',{willReadFrequently:true})
+// EOX answers areas without data, mostly open sea, with white pixels, from a whole tile to a
+// sliver. Make them transparent so the map's own water or lower-resolution pixels show through.
+const sample=Object.assign(document.createElement('canvas'),{width:256,height:256}).getContext('2d',{willReadFrequently:true})
+const white=new Uint8Array(65536),seen=new Uint8Array(65536),queue=new Int32Array(65536)
 async function tile(key,signal){
-  const url='https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless-2017/default/WGS84/'+key+'.jpg'
+  const url='https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless/default/WGS84/'+key+'.jpg'
   const response=await fetch(url,{signal,referrerPolicy:'no-referrer'})
   if(!response.ok)return
   const image=await createImageBitmap(await response.blob())
-  sample.clearRect(0,0,16,16)
-  sample.drawImage(image,0,0,16,16)
-  const pixels=sample.getImageData(0,0,16,16).data
-  for(let i=0;i<pixels.length;i+=4){
-    if(pixels[i+3]&&Math.min(pixels[i],pixels[i+1],pixels[i+2])<254)return image
-  }
+  sample.clearRect(0,0,256,256)
+  sample.drawImage(image,0,0,256,256)
   image.close()
+  const data=sample.getImageData(0,0,256,256),pixels=data.data
+  let count=0
+  for(let p=0;p<65536;p++){
+    const i=p*4
+    white[p]=!pixels[i+3]||Math.min(pixels[i],pixels[i+1],pixels[i+2])>=254?1:0
+    count+=white[p]
+  }
+  if(count===65536)return
+  if(!count)return createImageBitmap(data)
+  // Clear white that reaches the tile edge, as open sea does, in patches of at least 25 pixels.
+  // White enclosed by land may be salt or bright sand and stays.
+  seen.fill(0)
+  for(let k=0;k<1024;k++){
+    const side=k>>8,t=k&255,start=[t,65280+t,t*256,t*256+255][side]
+    if(!white[start]||seen[start])continue
+    let head=0,tail=0
+    queue[tail++]=start;seen[start]=1
+    while(head<tail){
+      const p=queue[head++],x=p&255
+      for(const q of [x?p-1:-1,x<255?p+1:-1,p-256,p+256]){
+        if(q>=0&&q<65536&&white[q]&&!seen[q]){seen[q]=1;queue[tail++]=q}
+      }
+    }
+    if(tail>=25)for(let j=0;j<tail;j++)pixels[queue[j]*4+3]=0
+  }
+  // Grow through the rest of the gap and the pale JPEG fringe around it.
+  for(let pass=0;pass<5;pass++){
+    const clear=[]
+    for(let y=0;y<256;y++)for(let x=0;x<256;x++){
+      const i=(y*256+x)*4
+      if(!pixels[i+3]||Math.min(pixels[i],pixels[i+1],pixels[i+2])<215)continue
+      if((x&&!pixels[i-1])||(x<255&&!pixels[i+7])||(y&&!pixels[i-1021])||(y<255&&!pixels[i+1027]))clear.push(i)
+    }
+    if(!clear.length)break
+    for(const i of clear)pixels[i+3]=0
+  }
+  const holed=await createImageBitmap(data)
+  holed.holes=true
+  return holed
 }
 
 async function load(tiles,id){
@@ -388,7 +459,7 @@ export function drawRegion(width,height,settled=false){
       const matrix=new DOMMatrix([sx,0,0,-sy,w/2+(offset-longitude)*sx,h/2+latitude*sy])
       const path=new Path2D()
       path.addPath(part.path,matrix)
-      ctx.fillStyle=selected(part)?'#89745e':part.shade
+      ctx.fillStyle=selected(part)?land:part.shade
       ctx.fill(path,'evenodd');ctx.lineWidth=.8;ctx.strokeStyle=border;ctx.stroke(path)
       if(selected(part))mask.addPath(path)
     }
