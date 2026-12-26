@@ -117,14 +117,16 @@
     },
     {
       "author": "researcher",
-      "glyphs": [],
+      "glyphs": [
+        "obelisk"
+      ],
       "id": "karahan-tepe-2cff84e5",
       "kind": "observation",
       "note": "Excavation restarted in the year before the 2019 statement, with special structures, obelisks, animal sculptures and symbolism encountered.",
       "old": -1,
       "part": "2018 restart of excavation",
       "place": "Karahan Tepe",
-      "quote": "Last year, excavation work restarted in Karahan tepe [Kectepe]",
+      "quote": "we encountered traces of special structures, obelisks, animal sculptures",
       "source": {
         "class": "curated",
         "credit": "Wikipedia contributors · CC BY-SA 4.0",

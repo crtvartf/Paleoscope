@@ -58,12 +58,14 @@
     },
     {
       "author": "researcher",
-      "glyphs": [],
+      "glyphs": [
+        "obelisk"
+      ],
       "id": "luxor-temple-684bd04d",
       "kind": "observation",
       "note": "The two obelisks flanking the entrance were not the same height, but created the illusion that they were.",
       "old": -1,
-      "part": "tunnels and passages",
+      "part": "",
       "place": "Luxor Temple",
       "quote": "the two obelisks (the smaller one closer to the west is now at the Place de la Concorde in Paris ) flanking the entrance were not the same height, but they created the illusion that they were",
       "source": {

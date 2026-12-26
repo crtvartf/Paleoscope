@@ -3,11 +3,11 @@
 <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="panels.css"><link rel="stylesheet" href="ai.css"><link rel="stylesheet" href="history.css"><link rel="stylesheet" href="board.css"><link rel="stylesheet" href="study.css"><link rel="icon" href="mark.svg?v=4"></head>
 <body>
 <header>
-<button id="brand"><img src="mark.svg?v=4" width="32" alt="">Paleoscope</button>
+<button id="brand"><img src="mark.svg?v=4" width="32" alt="">Paleoscope<span class="beta">Beta</span></button>
 <nav><button data-tab="atlas" class="active"><i data-icon="globe"></i>Atlas</button><button data-tab="saved"><i data-icon="bookmark"></i>Saved</button><button id="addSite" aria-pressed="false"><i data-icon="plus"></i>Add site</button></nav>
 <label id="searchBox"><i data-icon="search"></i><input id="query" type="search" placeholder="Search sites, finds, evidence…" aria-label="Search sites, countries, finds" autocomplete="off"><kbd>/</kbd></label>
 <button id="backup" aria-label="Private workspace" title="Private workspace"><i data-icon="backup"></i></button>
-<button id="feedback" aria-label="Report an issue" title="Report an issue"><i data-icon="feedback"></i></button>
+<button id="feedback" aria-label="Give feedback" title="Give feedback"><i data-icon="feedback"></i></button>
 <button id="about" aria-label="About and sources" title="About and sources"><i data-icon="info"></i></button>
 </header>
 <main>
@@ -285,14 +285,16 @@
 </dialog>
 <dialog id="issues" aria-labelledby="issueTitle">
 <button class="close" aria-label="Close"><i data-icon="x"></i></button>
-<h2 id="issueTitle">Report an issue</h2>
-<p>Saved in this browser only. Nothing is sent to the team.</p>
+<h2 id="issueTitle">Give feedback</h2>
+<p>To reach the team, copy your feedback and paste it into a new public GitHub issue. Sign-in required. Leave out personal details.</p>
 <form id="issueForm">
-<label for="issueText">What happened?</label>
+<label for="issueText">What happened or what would you change?</label>
 <textarea id="issueText" required maxlength="4000" rows="5" placeholder="What did you try, and what did you expect?"></textarea>
-<div><button id="saveIssue">Save report locally</button></div>
+<div><button type="button" id="copyIssue">Copy feedback</button>
+<a href="https://github.com/crtvartf/Paleoscope/issues/new" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
+<button id="saveIssue">Save locally only</button></div>
 <output role="status" id="issueResult"></output></form>
-<section id="reports"></section>
+<h3>Saved on this device</h3><section id="reports"></section>
 </dialog>
 <dialog id="info"><button aria-label="Close" class="close"><i data-icon="x"></i></button>
 <small>PALEOSCOPE / FIELD GUIDE</small><h2>Reading the atlas</h2>

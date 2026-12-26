@@ -227,6 +227,12 @@ class Apply(unittest.TestCase):
         self.assertIn('Serapeum', str(e.exception))
         self.assertEqual(self.paths['sites'].read_text(encoding='utf-8'), before)
 
+    def test_site_separator_rejects_the_whole_batch(self):
+        before = self.paths["sites"].read_bytes()
+        with self.assertRaisesRegex(ValueError, "Stone Ring.*separator"):
+            self.run_apply([dict(site="Stone Ring", text="Stone walls enclose a courtyard | a stairway leads down to a chamber.")])
+        self.assertEqual(self.paths["sites"].read_bytes(), before)
+
     def test_unknown_site_is_refused(self):
         with self.assertRaises(ValueError):
             self.run_apply([dict(site='Nowhere', text='A ring of sarsen stones.')])

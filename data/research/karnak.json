@@ -20,13 +20,15 @@
     },
     {
       "author": "researcher",
-      "glyphs": [],
+      "glyphs": [
+        "obelisk"
+      ],
       "id": "karnak-1bb42359",
       "kind": "observation",
       "note": "Twin obelisks, at the time the tallest in the world, were erected at the entrance to the temple.",
       "old": -1,
-      "part": "tunnels and passages",
-      "place": "Tunnels",
+      "part": "",
+      "place": "Karnak",
       "quote": "She had twin obelisks , at the time the tallest in the world, erected at the entrance to the temple.",
       "source": {
         "class": "curated",
@@ -228,14 +230,14 @@
     {
       "author": "researcher",
       "glyphs": [
-        "cave"
+        "obelisk"
       ],
       "id": "karnak-be007597",
       "kind": "observation",
       "note": "Karnak's Red Chapel (Chapelle Rouge) was intended as a barque shrine and may originally have stood between two obelisks.",
       "old": -1,
-      "part": "tunnels and passages",
-      "place": "Church",
+      "part": "",
+      "place": "Karnak",
       "quote": "Another of her projects at the site, Karnak's Red Chapel or Chapelle Rouge , was intended as a barque shrine and originally may have stood between her two obelisks.",
       "source": {
         "class": "curated",

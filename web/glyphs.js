@@ -22,6 +22,7 @@ const paths = {
   circle: 'M19.5 10.6a1.4 1.4 0 1 1 0 2.8a1.4 1.4 0 1 1 0-2.8M17.3 15.9a1.4 1.4 0 1 1 0 2.8a1.4 1.4 0 1 1 0-2.8M12.0 18.1a1.4 1.4 0 1 1 0 2.8a1.4 1.4 0 1 1 0-2.8M6.7 15.9a1.4 1.4 0 1 1 0 2.8a1.4 1.4 0 1 1 0-2.8M4.5 10.6a1.4 1.4 0 1 1 0 2.8a1.4 1.4 0 1 1 0-2.8M6.7 5.3a1.4 1.4 0 1 1 0 2.8a1.4 1.4 0 1 1 0-2.8M12.0 3.1a1.4 1.4 0 1 1 0 2.8a1.4 1.4 0 1 1 0-2.8M17.3 5.3a1.4 1.4 0 1 1 0 2.8a1.4 1.4 0 1 1 0-2.8M12 10.8a1.2 1.2 0 1 1 0 2.4a1.2 1.2 0 1 1 0-2.4',
   column: 'M5.5 2H18.5 C23.1 2 23.2 9 18.9 9 C15.6 9 15.4 4.7 18.1 4.7 Q19.5 4.7 19.35 6.1 M5.5 2 C.9 2 .8 9 5.1 9 C8.4 9 8.6 4.7 5.9 4.7 Q4.5 4.7 4.65 6.1 M7.5 7H16.5 M9 7L8.3 19H15.7L15 7 M12 10V19 M5.7 21.5H18.3',
   tpillar: 'M9 6h6v3h-1.5v10h-3V9H9zM3 19c0-5 1.5-9 4-11.5M21 19c0-5-1.5-9-4-11.5M2 19h20',
+  obelisk: 'M9 6l3-4 3 4 1 13H8zM9 6h6M12 6v13M6 22v-3h12v3z',
   pyramid: 'M12 3l10 17H2zM12 3l3 17',
   steppyr: 'M3 20h18M5 20v-4h14v4M7 16v-4h10v4M9 12V8h6v4M11 8V5h2v3',
   tower: 'M7 21V6h10v15M6 6h12M7 10.5h10M7 15h10M10 21v-3a2 2 0 0 1 4 0v3M4 21h16',
@@ -67,6 +68,7 @@ export const names = {
   circle: 'Stone circle',
   tpillar: 'T-pillar enclosure',
   column: 'Columns',
+  obelisk: 'Obelisk',
   pyramid: 'Pyramid',
   steppyr: 'Step pyramid',
   tower: 'Tower',
@@ -102,7 +104,7 @@ export const names = {
   outcrop: 'Carved outcrop',
   channel: 'Water channel' };
 const groups = [
-  ['Architecture','form','menhir dolmen circle tpillar column pyramid steppyr tower facade under cave tell tumulus quarry house shaft trapdoor'],
+  ['Architecture','form','menhir dolmen circle tpillar column obelisk pyramid steppyr tower facade under cave tell tumulus quarry house shaft trapdoor'],
   ['Masonry & construction','stone','masonry ashlar megablock cyclopean fieldstone mudbrick reuse layered'],
   ['Tool marks','marks','chisel sawcut arcsaw core hole pound boss'],
   ['Art & symbolism','art','relief petro painting statue sky outcrop'],
@@ -112,6 +114,7 @@ const groups = [
 ].map(([title,tone,list])=>[title,tone,list.split(' ')])
 const tones=new Map(groups.flatMap(([,tone,keys])=>keys.map(key=>[key,tone])))
 const definitions={
+  obelisk:'Stone shafts described as obelisks, including unfinished, relocated and lost examples',
   menhir:'Upright stones placed in the landscape',dolmen:'A capstone on upright supports',circle:'Stones arranged in a ring',
   column:'Architectural supports, including bases and column drums',
   tpillar:'Enclosures with T-shaped stone pillars',pyramid:'Sloping faces rising to an apex',steppyr:'A pyramid built in tiers',

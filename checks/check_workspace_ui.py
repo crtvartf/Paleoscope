@@ -60,6 +60,8 @@ with sync_playwright() as pw:
         page.click('#aiDesk .close')
         page.click('#feedback')
         page.fill('#issueText','<test> sample')
+        assert page.locator('#issues a').get_attribute('href') == 'https://github.com/crtvartf/Paleoscope/issues/new'
+        assert page.is_visible('#copyIssue') and page.is_visible('#brand .beta')
         page.click('#saveIssue')
         page.locator('#reports summary',has_text='<test> sample').wait_for()
         page.reload()

@@ -158,6 +158,8 @@ def apply(path, *, paths=None, review=None):
             problems.append(f'entry {n} ({key}): no such site or event')
             continue
         errors = check(text, kind='site' if target != 'event' else 'event', names=[key])['errors']
+        if target == 'sites' and '|' in text:
+            errors.append('summary cannot contain the | column separator')
         if errors:
             problems.append(f'entry {n} ({key}): ' + '; '.join(errors))
             continue

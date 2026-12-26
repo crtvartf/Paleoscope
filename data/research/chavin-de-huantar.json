@@ -59,6 +59,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "obelisk"
+      ],
+      "id": "chavin-de-huantar-5c9fb9e5",
+      "kind": "observation",
+      "note": "The Old Temple contained obelisks and carved stone monuments.",
+      "old": -1,
+      "part": "Old Temple",
+      "place": "Chavín de Huántar",
+      "quote": "The structure contained obelisks and stone monuments with relief carvings",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "chavin-de-huantar-76c24690",
       "kind": "observation",

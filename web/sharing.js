@@ -148,6 +148,17 @@ function setupFeedback(){
       }
     }catch{failed()}
   }
+  el('copyIssue').onclick=async()=>{
+    if(!field.value.trim()){field.reportValidity();field.focus();return}
+    try{
+      await navigator.clipboard.writeText(field.value.trim())
+      status.textContent='Copied. Paste into GitHub and submit there.'
+    }catch{
+      field.focus()
+      field.select()
+      status.textContent='Copy the selected text manually.'
+    }
+  }
   el('issueForm').onsubmit=e=>{
     e.preventDefault()
     const text=field.value.trim()
