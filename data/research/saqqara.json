@@ -1741,7 +1741,8 @@
     {
       "author": "researcher",
       "glyphs": [
-        "pyramid"
+        "pyramid",
+        "obelisk"
       ],
       "id": "saqqara-3f41239e",
       "kind": "interpretation",
@@ -5123,7 +5124,8 @@
       "author": "researcher",
       "glyphs": [
         "column",
-        "pyramid"
+        "pyramid",
+        "obelisk"
       ],
       "id": "saqqara-ee4966be",
       "kind": "observation",

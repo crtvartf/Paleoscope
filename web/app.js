@@ -37,6 +37,8 @@ document.querySelectorAll('i').forEach(el=>el.innerHTML=icon(el.dataset.icon))
 const results=$('#results'),detail=$('#detail'),query=$('#query'),limit=$('#limitAge')
 let historyPanel,sites=[],filtered=[],tab='atlas',selected,selectedPlace,age=0
 // Saved keys are site names, or 'site › monument' for a monument saved on its own.
+const storageNotice='Saved sites, notes and personal research stay in this browser on this device. Save a backup in Private workspace before clearing site data or switching devices.'
+$('#workspaceTitle').after(Object.assign(document.createElement('p'),{textContent:storageNotice}))
 const saved=new Set(JSON.parse(localStorage.getItem('paleoscope.saved')||'[]'))
 const placeKey=(s,p)=>s.name+' › '+p.name
 const savedPlaces=s=>(s.places||[]).filter(p=>saved.has(placeKey(s,p)))
@@ -279,6 +281,7 @@ function render(){
     `<button class="row">${p.tags?.length?glyph(p.tags[0]):''}<b class="dot"></b><span>${escapeText(p.name)}<em>${escapeText(s.name+' · '+s.country)}</em></span><time></time></button>`:
     `<button class="row">${s.tags.length?glyph(s.tags[0]):''}<b class="dot"></b><span>${escapeText(s.name)}<em>${escapeText([s.country,kind(s)].filter(Boolean).join(' · '))}</em></span><time>${s.match.display}${s.match.phase.old==null?'':' yr'}${s.match.label?'<em>'+s.match.label+'</em>':''}</time></button>`
   results.innerHTML=`<div class="top"><h2>${nearby?'Nearby sites':tab==='saved'?'Saved':'Search results'} · ${entries.length}</h2>${close}</div>
+  ${tab==='saved'?'<p>'+storageNotice+'</p>':''}
   ${entries.map(row).join('')||
   '<p>'+(tab==='saved'&&!saved.size?'Open a site or monument and choose Save to keep it here.':'No matches. Check search, age and map layers.')+'</p>'}`
   $('#results .close').onclick=()=>switchTab(nearby?tab:'atlas')

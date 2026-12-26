@@ -16,6 +16,11 @@ class PublicSnapshot(unittest.TestCase):
             build(out)
             self.assertGreaterEqual(len(json.loads((out/'atlas.json').read_text())['sites']),207)
             sites=json.loads((out/'atlas.json').read_text())['sites']
+            obelisks = {site['name'] for site in sites
+                        for place in [site, *site.get('places', [])]
+                        for item in place['evidence'] if 'obelisk' in item['keys'] and item['url']}
+            self.assertTrue({'Aswan Quarry', 'Karnak', 'Luxor Temple', 'Nimrud', 'Saqqara',
+                             "Dra' Abu el-Naga", 'Karahan Tepe', 'Chavín de Huántar'} <= obelisks)
             events=json.loads((out/'atlas.json').read_text())['events']
             self.assertEqual([e['bp'] for e in events],[14600,12900,11300,8150,7700])
             self.assertFalse(any(e.get('local') or any(c.get('local') for c in e['claims']) for e in events))
