@@ -35,6 +35,18 @@ class PublicSnapshot(unittest.TestCase):
             urls={c['source']['url'] for c in dataset.read(publish.ROOT/'data/research/baalbek.json')['claims']}
             self.assertTrue(urls&{r['url'] for r in groups['References']})
             self.assertIn('data-public',(out/'index.html').read_text())
+            self.assertTrue((out/'assets/relative-sea.png').is_file())
+            for tile in json.loads((out/'assets/calibration.json').read_text()):
+                self.assertTrue((out/'assets/shelf'/(tile+'.png')).is_file())
+            area = next(s for s in sites if s['name']=='Gulf of Cádiz')
+            self.assertTrue(area['areaOnly'])
+            self.assertIsNone(area['age'])
+            self.assertFalse(area['phases'])
+            keys = {key for row in area['evidence'] for key in row['keys']}
+            self.assertTrue({'megablock', 'submerged'} <= keys)
+            self.assertNotIn('masonry', keys)
+            harbour = next(s for s in sites if s['name']=='Adilcevaz')
+            self.assertTrue(any('ashlar' in row['keys'] for row in harbour['evidence']))
             self.assertIn('frame-ancestors',(out/'_headers').read_text())
             # Hosts that ignore _headers (GitHub Pages) still get the policy from the page itself.
             policy=next(l.split(':',1)[1].strip() for l in (out/'_headers').read_text().splitlines()

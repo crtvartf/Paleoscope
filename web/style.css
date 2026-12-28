@@ -416,3 +416,6 @@ html[data-public] :is(#areaNearby,#draftShot){display:none!important}
  #query,#issues textarea{font-size:16px}
  #issues form :is(button,a){min-height:44px}
 }
+
+.pin.areaMarker{border:2px dashed #88dfd6;border-radius:50%;background:#16333499}
+.pin.areaMarker:before{display:none}

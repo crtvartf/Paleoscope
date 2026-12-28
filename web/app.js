@@ -154,12 +154,6 @@ function placeCard(s,p){
   }
   const images=records.filter(r=>r.kind==='Images')
   gallery(p.name,images,images.length,records)
-  if(images.length&&!$('#photoStrip').children.length){
-    const button=document.createElement('button')
-    button.textContent='View '+images.length+' photographs in the excavation report ↗'
-    button.onclick=()=>openLibrary(p.name,'Images','',null,records)
-    $('#photoStrip').after(button)
-  }
   $('#openLibrary').onclick=()=>openLibrary(p.name,'References','',null,records)
   mountFinds(s,p)
   saveButton($('.save'),placeKey(s,p),'monument')

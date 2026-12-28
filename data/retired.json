@@ -388,13 +388,13 @@
       "site": "Atlit Yam",
       "column": "summary",
       "old": "Off the Carmel coast, divers recorded Neolithic buildings and wells on what is now the seabed.",
-      "new": "Stone house foundations, wells, stone settings and burials lie 8 to 12 m underwater off the Carmel coast, sealed beneath sand on what was dry land before the sea rose. The layers lie 0.7 to 0.9 m below the seabed. A stone-lined well is filled with marine sediment holding heat-cracked pebbles, animal bones, stone tools and charred plants. Bone needles, fishhooks, points and carved ornaments come from the site."
+      "new": "Seven large stones curve around a freshwater spring off the Carmel coast. Some bear carved hollows. House foundations, burials and wells lie 8 to 12 m underwater. Sand covers layers of settlement debris, including flint tools, fishing hooks, charred plants and animal bones."
     },
     {
       "site": "Bouldnor Cliff",
       "column": "summary",
       "old": "Mesolithic timber and worked flint survive underwater in the Solent, off the Isle of Wight.",
-      "new": "A drowned land surface of peat and the stumps and roots of a submerged forest lies about 11 m under the Solent, off the Isle of Wight. A mound of worked timbers, split planks and a structure of wooden posts survive in the peat beside burnt clay, burnt flint and charcoal. The sea is eroding the deposits, washing them out as the forest roots decay."
+      "new": "About 11 m below the Solent, peat preserves stumps and roots from a forest on a former riverbank. Split planks, stakes and upright posts survive among the worked wood. One post was made from three pieces. As the peat erodes, timbers emerge from the seabed and break away."
     },
     {
       "site": "Aşıklı Höyük",
@@ -412,7 +412,7 @@
       "site": "Nevalı Çori",
       "column": "summary",
       "old": "Near-square buildings held a pair of tall T-shaped pillars inside a perimeter of smaller uprights. The excavated settlement now lies beneath the Atatürk reservoir.",
-      "new": "Near-square stone buildings, cut into a hillside, each held two tall T-shaped limestone pillars inside a bench and a ring of smaller pillars, with terrazzo-like floors of lime. Carved arms and hands on the pillars give them human form, and a more-than-life-size carved head bears a snake-like lock of hair. Black and red paint survives on the plaster. The site now lies under the Atatürk Dam reservoir and cannot be visited."
+      "new": "The Atatürk Dam reservoir covers Nevalı Çori. Before flooding, the hillside settlement held long houses crossed by slab-covered passages. Near-square buildings had lime floors, benches and pairs of tall limestone pillars with carved arms and hands. A sculpted head bears a snake-like lock of hair."
     },
     {
       "site": "Boncuklu Höyük",
@@ -436,7 +436,7 @@
       "site": "Hallan Çemi",
       "column": "summary",
       "old": "Chipped stone implements, wild animal bones, nuts and pulses document life beside the Sason stream. Researchers have debated whether the pig remains show early management.",
-      "new": "Round huts with floors of carefully placed sandstone blocks stand on a small mound beside the Sason stream; one has a flagstone floor, and the open entrance sides were closed by a second, semicircular wall. Chipped stone tools, wild animal bones, nuts and pulses fill the layers. The site now lies under a dam lake."
+      "new": "The reservoir now covers a mound beside the Sason stream. Small round huts at Hallan Çemi had stone foundations and plastered surfaces outside. Two larger buildings, each about 6 m across, had benches and plastered hearths. A wild cattle skull lay in one of them."
     },
     {
       "site": "Karain Cave",
@@ -1817,6 +1817,174 @@
       "column": "summary",
       "old": "A ruined mudbrick structure about 146 by 136 m, with walls up to 35 m thick that slope inward and survive to about 4 m. A corridor from the north face runs into a descending gallery lined with limestone, roofed by eleven arches and reinforced with pilasters, to a chamber 3.5 by 7 m cut 8.8 m below ground. A block with a cartouche lies in the ruins, and the building's original form, pyramid or flat-topped tomb, is unclear.",
       "new": "A ruined mudbrick structure about 146 by 136 m, with walls up to 35 m thick that slope inward and survive to about 4 m. A corridor from the north face runs into a descending gallery lined with limestone, roofed by eleven arches and reinforced with pilasters, to a chamber 3.5 by 7 m cut 8.8 m below ground. A block with a cartouche lies in the ruins, and the building's original form, pyramid or flat-topped mastaba, is unclear."
+    },
+    {
+      "site": "Thonis-Heracleion",
+      "column": "summary",
+      "old": "Canals branch between harbour basins on the floor of Aboukir Bay. A red granite basin and three statues more than 5 m high lay beside the remains of a large building.",
+      "new": "In Aboukir Bay, canals once carried boats between islands around the sanctuary of Thonis-Heracleion. More than 700 anchors and 125 wrecks mark the old port. A 5.4 m red granite figure of Hapy stood at the temple. A decree carved into a stone stele names the city itself."
+    },
+    {
+      "site": "Canopus",
+      "column": "summary",
+      "old": "Broken red granite columns and blocks of limestone extend for about 150 m east of Aboukir. Sand nearly 2 m thick covered the foundations of a wall 103 m long.",
+      "new": "At Canopus, divers removed 2.7 m of sand to expose a limestone wall. Granite columns and blocks extend about 150 m along the seabed east of Aboukir. A marble head of Sarapis is larger than life. Coins, crosses and jewellery record activity here centuries later."
+    },
+    {
+      "site": "Antirhodos",
+      "column": "summary",
+      "old": "Paving and foundations cover part of a sunken island in the Eastern Harbour of Alexandria. A jetty and two arms of the island enclose a small basin lined with quays.",
+      "new": "Two arms of Antirhodos and a jetty enclosed a small harbour in Alexandria’s eastern bay. Mud preserved the timbers of a wreck beside the quays. On the island, divers found a priest holding a vessel, two sphinxes and a marble torso of Hermes. Red granite column shafts lie among the foundations."
+    },
+    {
+      "site": "Pavlopetri",
+      "column": "summary",
+      "old": "Rows of walls separated by streets lie under 1 to 4 m of water off the coast of Laconia. The seabed also holds two chambers and at least 37 stone-lined graves.",
+      "new": "Streets connect rooms and courtyards on the seabed opposite Elafonisos. In 2009, surveyors mapped another street and a large rectangular hall. A burial in a storage jar lay beside stone-lined graves. Pottery reaches back to the fourth millennium BCE, though individual buildings may be much younger."
+    },
+    {
+      "site": "Baiae",
+      "column": "summary",
+      "old": "A rectangular room with a curved recess at one end lies about 7 m below the surface off Punta Epitaffio. Two sculptures stood in the recess.",
+      "new": "At the Villa a Protiro, black and white tiles form hexagons in a room facing the atrium. Near Punta Epitaffio, a water channel runs around a dining room with niches for statues. A paved road lies about 6 m underwater. The volcanic ground around the bay has repeatedly risen and sunk."
+    },
+    {
+      "site": "Loch Bhorghastail",
+      "column": "summary",
+      "old": "A submerged wooden platform underlies an island of timber and stone about 23 m across in a loch on Lewis. A line of stones extends from its northwest side to the shore.",
+      "new": "On Lewis, willow and birch logs laid on lake mud support a stone islet. Timbers extend 7.5 m beyond its edge. A submerged causeway runs about 35 m towards the shore. Among the pottery are decorated sherds and a small plain bowl."
+    },
+    {
+      "site": "Blinkerwall",
+      "column": "summary",
+      "old": "A line of 1,673 stones runs for 971 m along a submerged ridge in the Bay of Mecklenburg. The seabed lies about 21 m below the Baltic surface here.",
+      "new": "At 21 m depth in the Bay of Mecklenburg, 1,673 stones run for 971 m beside a former lakeshore. The line bends sharply at a boulder weighing an estimated 11.4 tonnes. Hunters may have used the line to steer reindeer along the shore. No stone gives a direct construction date."
+    },
+    {
+      "site": "Lake İznik Basilica",
+      "column": "summary",
+      "old": "Foundation walls surround a central aisle and a curved recess about 50 m off the shore of Lake İznik. The masonry and fallen blocks lie under 2 to 3 m of water.",
+      "new": "About 50 m off İznik, three aisles and a curved apse are visible through 2 to 3 m of water. A well filled with stones extends below the atrium foundations. The 2019 finds include iron nails, glass bracelets and 82 coins."
+    },
+    {
+      "site": "Adilcevaz",
+      "column": "summary",
+      "old": "A stone wall runs from the harbour at Adilcevaz into Lake Van along the northern shore. Courses of blocks remain visible underwater.",
+      "new": "At Adilcevaz, a submerged wall runs towards the breakwater past two octagonal towers and a round tower. Dressed stone faces enclose a rubble core in the round tower’s 2.3 m thick walls. Lake Van divers report stonework down to about 23 m, including a possible causeway. How these remains relate to the harbour walls remains unclear."
+    },
+    {
+      "site": "Dwarka",
+      "column": "summary",
+      "old": "Three fallen walls and an L-shaped wall lie among stone blocks opposite the mouth of the Gomati. The two arms of the standing wall measure 3.25 m and 2.5 m.",
+      "new": "Off the mouth of the Gomati, divers found rectangular blocks and semicircular arrangements in shallow water. Some stones have L-shaped cuts and sockets for dowels. Farther offshore, anchors lie wedged among rocks. The finds include limestone and basalt anchors. Their age cannot establish when the walls were built."
+    },
+    {
+      "site": "Godavaya wreck",
+      "column": "summary",
+      "old": "Glass ingots, ceramic bowls and worked stones shaped like low benches lie together on the seabed at a depth of about 33 m off southern Sri Lanka.",
+      "new": "At about 33 m depth off southern Sri Lanka, divers found ceramic bowls and low stone benches beside glass ingots. One ingot is blue and shaped like half a sphere. An inscription survives on a worked stone. Wood from the wreck gives a provisional date between the second century BCE and the first century CE."
+    },
+    {
+      "site": "Adilcevaz",
+      "column": "summary",
+      "old": "A wall about 2 m wide runs from the shore at Adilcevaz towards the modern breakwater. Two octagonal towers and a round tower stand along the submerged walls. The round tower has walls about 2.3 m thick with dressed stone faces around a rubble core. Carved plant motifs survive near the top. Elsewhere small stones are set in mortar.",
+      "new": "At Adilcevaz, a submerged wall runs towards the breakwater past two octagonal towers and a round tower. Dressed stone faces enclose a rubble core in the round tower’s 2.3 m thick walls. Lake Van divers report stonework down to about 23 m, including a possible causeway. How these remains relate to the harbour walls remains unclear."
+    },
+    {
+      "site": "Thonis-Heracleion",
+      "column": "summary",
+      "old": "Channels divide the floor of Aboukir Bay into islands around a temple precinct. Broad basins open to the north and east, and a narrow passage runs from the outer harbour towards the Nile. Three red granite figures more than 5 m high lay beside the remains of a building. Hundreds of anchors and the timbers of wrecked vessels lie in the harbour deposits.",
+      "new": "In Aboukir Bay, canals once carried boats between islands around the sanctuary of Thonis-Heracleion. More than 700 anchors and 125 wrecks mark the old port. A 5.4 m red granite figure of Hapy stood at the temple. A decree carved into a stone stele names the city itself."
+    },
+    {
+      "site": "Canopus",
+      "column": "summary",
+      "old": "Red granite column shafts and limestone blocks form a line about 150 m long east of Aboukir. To the north, nearly 2 m of sand covered a foundation extending for 103 m. Smaller finds include jewellery, crosses, coins and seals.",
+      "new": "At Canopus, divers removed 2.7 m of sand to expose a limestone wall. Granite columns and blocks extend about 150 m along the seabed east of Aboukir. A marble head of Sarapis is larger than life. Coins, crosses and jewellery record activity here centuries later."
+    },
+    {
+      "site": "Antirhodos",
+      "column": "summary",
+      "old": "Two arms of a paved island and a jetty enclose a small harbour in Alexandria’s eastern bay. Quays line the water beside a broad esplanade with buried foundations and scattered red granite columns. Two sphinxes and a carved figure carrying a vase lay on the smaller arm.",
+      "new": "Two arms of Antirhodos and a jetty enclosed a small harbour in Alexandria’s eastern bay. Mud preserved the timbers of a wreck beside the quays. On the island, divers found a priest holding a vessel, two sphinxes and a marble torso of Hermes. Red granite column shafts lie among the foundations."
+    },
+    {
+      "site": "Pavlopetri",
+      "column": "summary",
+      "old": "Streets run between clusters of rooms and open courtyards on the seabed off southern Laconia. The early survey traced at least fifteen buildings, two chamber tombs and more than thirty stone-lined graves. Among the pottery were obsidian and chert blades and a small bronze figure.",
+      "new": "Streets connect rooms and courtyards on the seabed opposite Elafonisos. In 2009, surveyors mapped another street and a large rectangular hall. A burial in a storage jar lay beside stone-lined graves. Pottery reaches back to the fourth millennium BCE, though individual buildings may be much younger."
+    },
+    {
+      "site": "Baiae",
+      "column": "summary",
+      "old": "Near Punta Epitaffio a paved road runs between buildings about 6 m below the surface. Two sculptures stood in the curved end of a rectangular room when a storm exposed them. Decorated floors, a porch, fishponds and piers survive elsewhere along the drowned shore.",
+      "new": "At the Villa a Protiro, black and white tiles form hexagons in a room facing the atrium. Near Punta Epitaffio, a water channel runs around a dining room with niches for statues. A paved road lies about 6 m underwater. The volcanic ground around the bay has repeatedly risen and sunk."
+    },
+    {
+      "site": "Loch Bhorghastail",
+      "column": "summary",
+      "old": "A submerged platform about 23 m across rests on the silty bed of a loch on Lewis. Large stones lie on willow and birch logs. Brushwood and stone rise above the western side to form a smaller islet. A stone causeway runs about 35 m northwest to the shore.",
+      "new": "On Lewis, willow and birch logs laid on lake mud support a stone islet. Timbers extend 7.5 m beyond its edge. A submerged causeway runs about 35 m towards the shore. Among the pottery are decorated sherds and a small plain bowl."
+    },
+    {
+      "site": "Blinkerwall",
+      "column": "summary",
+      "old": "At a depth of 21 m in the Bay of Mecklenburg, a line of 1,673 stones follows a ridge beside the edge of a former lake or bog. The line extends for 971 m. Most stones stand less than a metre high, set side by side along the seabed.",
+      "new": "At 21 m depth in the Bay of Mecklenburg, 1,673 stones run for 971 m beside a former lakeshore. The line bends sharply at a boulder weighing an estimated 11.4 tonnes. Hunters may have used the line to steer reindeer along the shore. No stone gives a direct construction date."
+    },
+    {
+      "site": "Lake İznik Basilica",
+      "column": "summary",
+      "old": "About 50 m offshore at İznik, foundation walls outline a central aisle and a curved recess in 2 to 3 m of water. In the courtyard a stone-filled well continues below foundation level. Pottery, glass bracelets and cup-shaped coins lay in the fill.",
+      "new": "About 50 m off İznik, three aisles and a curved apse are visible through 2 to 3 m of water. A well filled with stones extends below the atrium foundations. The 2019 finds include iron nails, glass bracelets and 82 coins."
+    },
+    {
+      "site": "Dwarka",
+      "column": "summary",
+      "old": "Opposite the mouth of the Gomati, three fallen walls and an L-shaped wall lie among blocks of stone. The two arms of the standing wall measure 3.25 m and 2.5 m. Some curved arrangements contain blocks cut with sockets. Farther down the seabed, stone anchors lie wedged among rocks at depths of 10 to 14 m.",
+      "new": "Off the mouth of the Gomati, divers found rectangular blocks and semicircular arrangements in shallow water. Some stones have L-shaped cuts and sockets for dowels. Farther offshore, anchors lie wedged among rocks. The finds include limestone and basalt anchors. Their age cannot establish when the walls were built."
+    },
+    {
+      "site": "Godavaya wreck",
+      "column": "summary",
+      "old": "Off Sri Lanka’s southern coast, low bench-shaped stones lie beside ceramic bowls and glass ingots on the seabed about 33 m down. One of the stones carries an inscription. Wood survives among the remains of the cargo.",
+      "new": "At about 33 m depth off southern Sri Lanka, divers found ceramic bowls and low stone benches beside glass ingots. One ingot is blue and shaped like half a sphere. An inscription survives on a worked stone. Wood from the wreck gives a provisional date between the second century BCE and the first century CE."
+    },
+    {
+      "site": "Atlit Yam",
+      "column": "summary",
+      "old": "Stone house foundations, wells, stone settings and burials lie 8 to 12 m underwater off the Carmel coast, sealed beneath sand on what was dry land before the sea rose. The layers lie 0.7 to 0.9 m below the seabed. A stone-lined well is filled with marine sediment holding heat-cracked pebbles, animal bones, stone tools and charred plants. Bone needles, fishhooks, points and carved ornaments come from the site.",
+      "new": "Seven large stones curve around a freshwater spring off the Carmel coast. Some bear carved hollows. House foundations, burials and wells lie 8 to 12 m underwater. Sand covers layers of settlement debris, including flint tools, fishing hooks, charred plants and animal bones."
+    },
+    {
+      "site": "Bouldnor Cliff",
+      "column": "summary",
+      "old": "A drowned land surface of peat and the stumps and roots of a submerged forest lies about 11 m under the Solent, off the Isle of Wight. A mound of worked timbers, split planks and a structure of wooden posts survive in the peat beside burnt clay, burnt flint and charcoal. The sea is eroding the deposits, washing them out as the forest roots decay.",
+      "new": "About 11 m below the Solent, peat preserves stumps and roots from a forest on a former riverbank. Split planks, stakes and upright posts survive among the worked wood. One post was made from three pieces. As the peat erodes, timbers emerge from the seabed and break away."
+    },
+    {
+      "site": "Nevalı Çori",
+      "column": "summary",
+      "old": "Near-square stone buildings, cut into a hillside, each held two tall T-shaped limestone pillars inside a bench and a ring of smaller pillars, with terrazzo-like floors of lime. Carved arms and hands on the pillars give them human form, and a more-than-life-size carved head bears a snake-like lock of hair. Black and red paint survives on the plaster. The site now lies under the Atatürk Dam reservoir and cannot be visited.",
+      "new": "The Atatürk Dam reservoir covers Nevalı Çori. Before flooding, the hillside settlement held long houses crossed by slab-covered passages. Near-square buildings had lime floors, benches and pairs of tall limestone pillars with carved arms and hands. A sculpted head bears a snake-like lock of hair."
+    },
+    {
+      "site": "Nuri",
+      "column": "summary",
+      "old": "More than 20 sandstone pyramids stand in an arc, the largest 51.75 m square at the base and 40 or 50 m high. Stairs cut into the bedrock lead to chambers beneath them, many now standing in groundwater; in one, the first chamber is flooded to the ceiling and the ceiling of the second has collapsed. Granite stone boxes lie below, one of 15.5 tons with a four-ton lid, and thin gold foil survives in the water.",
+      "new": "More than twenty sandstone pyramids stand above the Nile at Nuri. Groundwater fills many of the rock-cut chambers below them. In the tomb of Nastasen, divers follow a stairway down to a chamber flooded to the ceiling. Small funerary figures and fragile pieces of gold foil have survived inside."
+    },
+    {
+      "site": "Mahabalipuram",
+      "column": "summary",
+      "old": "Two granite boulders 27 m long and 9 m high carry one continuous open-air relief. Five monoliths cut from boulders of diorite and granite copy buildings in stone, square, rectangular and apsidal in plan; the Dharmaraja Ratha stands 35.67 feet high. The Shore Temple rises 60 feet as a stepped tower of five tiers. Unfinished halls keep the deep grooves cut to block out their columns, and on the seabed 800 meters offshore lie a 10-meter-long wall, a short flight of steps and chiselled blocks.",
+      "new": "On shore, five monoliths reproduce buildings in stone. Two granite boulders carry a continuous relief 27 m long. About 700 m east of the Shore Temple, divers found dressed granite blocks with projecting joints. A wall about 25 m long survives in two to four courses. Steps rise towards a platform."
+    },
+    {
+      "site": "Hallan Çemi",
+      "column": "summary",
+      "old": "Round huts with floors of carefully placed sandstone blocks stand on a small mound beside the Sason stream; one has a flagstone floor, and the open entrance sides were closed by a second, semicircular wall. Chipped stone tools, wild animal bones, nuts and pulses fill the layers. The site now lies under a dam lake.",
+      "new": "The reservoir now covers a mound beside the Sason stream. Small round huts at Hallan Çemi had stone foundations and plastered surfaces outside. Two larger buildings, each about 6 m across, had benches and plastered hearths. A wild cattle skull lay in one of them."
     }
   ],
   "phases": [

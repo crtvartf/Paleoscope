@@ -38,6 +38,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "neval-cori-7873d161",
+      "kind": "observation",
+      "note": "Slab-covered passages crossed the long axis of the houses, with openings at the sides. Their function remains uncertain.",
+      "old": -1,
+      "part": "",
+      "place": "Nevalı Çori",
+      "quote": "at right angles to the main axis",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Nevalı Çori",
+        "url": "https://en.wikipedia.org/wiki/Neval%C4%B1_%C3%87ori"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "neval-cori-859c6808",
       "kind": "observation",

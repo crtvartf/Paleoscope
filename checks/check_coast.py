@@ -43,7 +43,7 @@ def check(page):
     page.wait_for_selector('#shelf:not([hidden])')
     assert page.inner_text('#counts')==count
     # At intermediate zoom Rockall Bank and the adjacent deep water used to
-    # blend into one pixel. These neighbouring ETOPO samples are 28 and 213 m.
+    # blend into one pixel. Check the 6 m bank, the partially covered 28 m edge and 213 m deep water.
     wait_until(page,"document.querySelector('#shelf').innerText.includes('Dashed')")
     page.evaluate("""async()=>{
       const {paintShelf}=await import('./coast.js')
@@ -64,7 +64,7 @@ def check(page):
     page.wait_for_selector('#shelf:not([hidden])')
     page.locator('#sea').fill('24000')
     for width,height in [(500,400),(3072,2048)]:
-        bank,sea=page.evaluate("""async ([width,height])=>{
+        bank,edge,sea=page.evaluate("""async ([width,height])=>{
           const {paintShelf}=await import('./coast.js')
           const canvas=document.createElement('canvas')
           canvas.width=width;canvas.height=height
@@ -72,10 +72,10 @@ def check(page):
           // Align grid nodes with pixel centres.
           const x=width/2+.5-2484,y=height/2+.5-466
           paintShelf(ctx,x,y,5400,2700)
-          const pixels=ctx.getImageData(width/2,height/2,2,1).data
-          return [pixels[3],pixels[7]]
+          const pixels=ctx.getImageData(width/2-1,height/2,3,1).data
+          return [pixels[3],pixels[7],pixels[11]]
         }""",[width,height])
-        assert bank>200 and sea<120,(bank,sea)
+        assert bank>200 and edge>sea+80 and sea<120,(bank,edge,sea)
     # Follow the outer Black Sea shelf from 29°E to 32°E, including the
     # tile join at 30°E. Thin dashes should alternate with clear gaps.
     for width,height in [(4096,2048),(7560,4500)]:
@@ -167,22 +167,53 @@ def check_worker(page):
     page.locator('#sea').fill('23500')
     page.wait_for_selector('#shelf:not([hidden])',timeout=10000)
     page.locator('#sea').fill('24000')
-    # Tiles load on first paint, so paint until the Black Sea bank appears.
+    # Tiles load on first paint, so paint until Rockall Bank appears.
     paint="""async ()=>{
       const {paintShelf}=await import('./coast.js')
       const canvas=document.createElement('canvas')
       canvas.width=500;canvas.height=400
       const ctx=canvas.getContext('2d')
       paintShelf(ctx,250.5-2484,200.5-466,5400,2700)
-      const pixels=ctx.getImageData(250,200,2,1).data
-      return [pixels[3],pixels[7]]
+      const pixels=ctx.getImageData(249,200,3,1).data
+      return [pixels[3],pixels[7],pixels[11]]
     }"""
     try:
-        wait_until(page,f"async()=>{{const [bank,sea]=await ({paint})();return bank>200&&sea<120}}",timeout=10000)
+        wait_until(page,f"async()=>{{const [bank,edge,sea]=await ({paint})();return bank>200&&edge>sea+80&&sea<120}}",timeout=10000)
     except AssertionError:
         raise AssertionError(page.evaluate(paint))
-    bank,sea=page.evaluate(paint)
-    assert bank>200 and sea<120,(bank,sea)
+    bank,edge,sea=page.evaluate(paint)
+    assert bank>200 and edge>sea+80 and sea<120,(bank,edge,sea)
+
+
+def check_regional(page):
+    """Regional movement within the last 5 kyr and all four fine terrain grids."""
+    # Keep tile requests on the page so Resource Timing can observe them.
+    page.add_init_script("delete window.OffscreenCanvas")
+    page.goto(URL)
+    page.wait_for_selector('.pin:visible')
+    page.evaluate("""async()=>{
+      document.querySelector('#glaciers').click()
+      const {paintShelf}=await import('./coast.js')
+      const canvas=document.createElement('canvas'),ctx=canvas.getContext('2d')
+      canvas.width=250;canvas.height=250
+      window.sampleCoast=([lat,lon])=>{
+        ctx.clearRect(0,0,250,250)
+        paintShelf(ctx,125-(180+lon)*240,125-(90-lat)*240,86400,43200)
+        return Array.from(ctx.getImageData(125,125,1,1).data)
+      }
+    }""")
+    # Both ages have the same rounded global reference. Rebound changes the local coast.
+    page.fill('#sea','5000')
+    wait_until(page,"sampleCoast([59.9,17.4])[3]===255")
+    page.fill('#sea','2500')
+    wait_until(page,"sampleCoast([59.9,17.4])[3]===0")
+    page.fill('#sea','21000')
+    for lat,lon,name in [(38.55,-28.55,'azores'),(36.6,-6.4,'cadiz'),(9.1,79.55,'palk'),(54.7,2.4,'northsea')]:
+        wait_until(page,"""([lat,lon,name])=>{
+          const [red,green,blue,alpha]=sampleCoast([lat,lon])
+          return performance.getEntriesByType('resource').some(r=>r.name.endsWith('/shelf/'+name+'.png')) &&
+            alpha===255 && red<blue && blue<green
+        }""",[lat,lon,name])
 
 
 if __name__=='__main__':
@@ -191,5 +222,6 @@ if __name__=='__main__':
             browser=pw.chromium.launch(executable_path=BROWSER,args=[flag])
             check(browser.new_page(viewport={'width':1280,'height':800}))
             check_worker(browser.new_page(viewport={'width':1280,'height':800}))
+            check_regional(browser.new_page(viewport={'width':390,'height':844},has_touch=True,is_mobile=True))
             browser.close()
             print(flag,'passed')

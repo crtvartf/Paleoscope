@@ -189,3 +189,6 @@ body:has(#aiDesk[open]) #dogInfo,body.researchPicking #dogInfo{visibility:hidden
  #options:not(:has(details[open])) :is(summary,#featurePicker) i{display:none}
 }
 @media(max-width:740px){#dogInfo{top:144px;max-height:calc(100% - 166px);z-index:6}}
+
+#photoStrip button:not(:has(img)){display:block;height:auto;padding:9px;background:#325254}
+#photoStrip button:not(:has(img)) span{position:static;background:none}

@@ -1,0 +1,170 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "thonis-heracleion-28475b9c",
+      "kind": "observation",
+      "note": "A confined passage linked the eastern outer harbour and its quays to the Nile.",
+      "old": -1,
+      "part": "Eastern passage",
+      "place": "Thonis-Heracleion",
+      "quote": "led to the Nile by a narrow passage",
+      "source": {
+        "class": "curated",
+        "credit": "IEASM",
+        "title": "An ideal port location?",
+        "url": "https://www.ieasm.institute/etudes-long.php?lang=en&region=canopique&xkey=IP"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "thonis-heracleion-52c02fb7",
+      "kind": "observation",
+      "note": "The inscription on the stele of Nectanebo I names Thonis-Heracleion as its intended location.",
+      "old": -1,
+      "part": "",
+      "place": "Thonis-Heracleion",
+      "quote": "inscribed with the decree",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio · IEASM",
+        "title": "Thonis-Heracleion · expedition photograph captions",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/heracleion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged",
+        "anchor"
+      ],
+      "id": "thonis-heracleion-60dc4ec2",
+      "kind": "observation",
+      "note": "The survey recorded over 700 anchors of different shapes across the port.",
+      "old": -1,
+      "part": "",
+      "place": "Thonis-Heracleion",
+      "quote": "700 discovered ancient anchors",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio",
+        "title": "Thonis-Heracleion",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/heracleion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype"
+      ],
+      "id": "thonis-heracleion-97226304",
+      "kind": "observation",
+      "note": "The figure of Hapy, god of the Nile flood, stands 5.4 m tall and was carved from red granite.",
+      "old": -1,
+      "part": "",
+      "place": "Thonis-Heracleion",
+      "quote": "red granite (5.4 m)",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio · IEASM",
+        "title": "Thonis-Heracleion · expedition photograph captions",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/heracleion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel"
+      ],
+      "id": "thonis-heracleion-a136756a",
+      "kind": "observation",
+      "note": "Canals divided the settlement into islands around the central sanctuary.",
+      "old": -1,
+      "part": "",
+      "place": "Thonis-Heracleion",
+      "quote": "a network of canals",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio",
+        "title": "Thonis-Heracleion",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/heracleion"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "thonis-heracleion-c14dd0ce",
+      "kind": "observation",
+      "note": "Harbour basins lay north and east of the central buildings.",
+      "old": -1,
+      "part": "Harbours",
+      "place": "Thonis-Heracleion",
+      "quote": "large harbour basins",
+      "source": {
+        "class": "curated",
+        "credit": "IEASM",
+        "title": "An ideal port location?",
+        "url": "https://www.ieasm.institute/etudes-long.php?lang=en&region=canopique&xkey=IP"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shipwreck"
+      ],
+      "id": "thonis-heracleion-c3ad6949",
+      "kind": "observation",
+      "note": "Goddio reports 125 wrecks and places them between the sixth and second centuries BCE.",
+      "old": -1,
+      "part": "",
+      "place": "Thonis-Heracleion",
+      "quote": "125 identified wrecks",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio",
+        "title": "Thonis-Heracleion",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/heracleion"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "©Franck Goddio/Hilti Foundation, photo: Christoph Gerigk",
+      "label": "Diver beside the upright decree of Nectanebo I",
+      "url": "https://www.franckgoddio.org/fileadmin/pics/2_projects/heracleion/09%20HERACG001.jpg"
+    },
+    {
+      "credit": "©Franck Goddio/Hilti Foundation, photo: Christoph Gerigk",
+      "label": "Measuring the feet of a colossal statue on the seabed",
+      "url": "https://www.franckgoddio.org/fileadmin/pics/2_projects/heracleion/07%20CG-Abou-H3.jpg"
+    },
+    {
+      "credit": "©Franck Goddio/Hilti Foundation, photo: Christoph Gerigk",
+      "label": "The granite figure of Hapy secured for lifting",
+      "url": "https://www.franckgoddio.org/fileadmin/pics/2_projects/heracleion/15%20HERACG115.jpg"
+    },
+    {
+      "author": "World Imaging",
+      "credit": "World Imaging · Public domain",
+      "label": "Temple stele of Ptolemy VIII from Heracleion",
+      "license": "Public domain",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/PtolemyVIIIStela.jpg/500px-PtolemyVIIIStela.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:PtolemyVIIIStela.jpg"
+    }
+  ],
+  "site": "Thonis-Heracleion"
+}

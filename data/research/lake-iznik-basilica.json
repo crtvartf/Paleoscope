@@ -1,0 +1,131 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "lake-iznik-basilica-0a78cec9",
+      "kind": "observation",
+      "note": "Excavators counted 82 coins. The series includes a bronze coin of Helena and cup-shaped coins of Theodore I.",
+      "old": -1,
+      "part": "",
+      "place": "Lake İznik Basilica",
+      "quote": "82 coins were found",
+      "source": {
+        "class": "curated",
+        "credit": "Mustafa Şahin · İznik excavation",
+        "title": "Underwater Excavation at the Basilica Church in İznik Lake – 2019",
+        "url": "https://dergipark.org.tr/en/download/article-file/1273512#page=6"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "lake-iznik-basilica-697af14d",
+      "kind": "observation",
+      "note": "The foundations lie in 2–3 m of water roughly 50 m beyond the lakeshore, outside the ancient city walls.",
+      "old": -1,
+      "part": "",
+      "place": "Lake İznik Basilica",
+      "quote": "50 m from the shore",
+      "source": {
+        "class": "curated",
+        "credit": "İznik excavation team · 2019 season",
+        "title": "Underwater Excavation at the Basilica Church in İznik Lake",
+        "url": "https://dergipark.org.tr/en/pub/ijegeo/article/790313"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shaft"
+      ],
+      "id": "lake-iznik-basilica-7454c118",
+      "kind": "observation",
+      "note": "The atrium trench went 60 cm below foundation level without reaching the bottom of the well.",
+      "old": -1,
+      "part": "Atrium",
+      "place": "Lake İznik Basilica",
+      "quote": "60 cm deeper than the foundation walls",
+      "source": {
+        "class": "curated",
+        "credit": "İznik excavation team · 2019 season",
+        "title": "Underwater Excavation at the Basilica Church in İznik Lake",
+        "url": "https://dergipark.org.tr/en/pub/ijegeo/article/790313"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "metal"
+      ],
+      "id": "lake-iznik-basilica-83080acf",
+      "kind": "observation",
+      "note": "The finds include iron nails in several sizes and fragments of glass.",
+      "old": -1,
+      "part": "",
+      "place": "Lake İznik Basilica",
+      "quote": "Iron nails of different sizes",
+      "source": {
+        "class": "curated",
+        "credit": "Mustafa Şahin · İznik excavation",
+        "title": "Underwater Excavation at the Basilica Church in İznik Lake – 2019",
+        "url": "https://dergipark.org.tr/en/download/article-file/1273512#page=7"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic",
+        "jewel"
+      ],
+      "id": "lake-iznik-basilica-ff9ed588",
+      "kind": "observation",
+      "note": "Pottery, glass bracelets and cup-shaped coins indicate thirteenth-century activity in the atrium. They do not date the original walls.",
+      "old": -1,
+      "part": "",
+      "place": "Lake İznik Basilica",
+      "quote": "ceramics, glass bracelets",
+      "source": {
+        "class": "curated",
+        "credit": "İznik excavation team · 2019 season",
+        "title": "Underwater Excavation at the Basilica Church in İznik Lake",
+        "url": "https://dergipark.org.tr/en/pub/ijegeo/article/790313"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "Mustafa Şahin · İznik excavation",
+      "label": "Three aisles and the curve of the apse seen from above",
+      "url": "https://dergipark.org.tr/en/download/article-file/1273512#page=4"
+    },
+    {
+      "credit": "Mustafa Şahin · İznik excavation",
+      "label": "Aerial view of the submerged atrium",
+      "url": "https://dergipark.org.tr/en/download/article-file/1273512#page=5"
+    },
+    {
+      "credit": "Mustafa Şahin · İznik excavation",
+      "label": "Cup-shaped coins of Theodore I",
+      "url": "https://dergipark.org.tr/en/download/article-file/1273512#page=6"
+    },
+    {
+      "author": "Arif miletli",
+      "credit": "Arif miletli · CC BY-SA 4.0",
+      "label": "İznik and the lakeshore seen from above the town",
+      "license": "CC BY-SA 4.0",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/%C4%B0znik%27e_panoramik_bir_bak%C4%B1%C5%9F.jpg/500px-%C4%B0znik%27e_panoramik_bir_bak%C4%B1%C5%9F.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:%C4%B0znik%27e_panoramik_bir_bak%C4%B1%C5%9F.jpg"
+    }
+  ],
+  "site": "Lake İznik Basilica"
+}

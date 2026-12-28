@@ -279,6 +279,26 @@
     {
       "author": "researcher",
       "glyphs": [
+        "statue"
+      ],
+      "id": "nuri-fc46f13d",
+      "kind": "observation",
+      "note": "A small pit in the tomb of Nastasen yielded shabtis, figurines made to serve the deceased.",
+      "old": -1,
+      "part": "",
+      "place": "Nuri",
+      "quote": "a handful of shabtis",
+      "source": {
+        "class": "curated",
+        "credit": "Kristin Romey · National Geographic",
+        "title": "Dive beneath the pyramids of Sudan’s black pharaohs",
+        "url": "https://www.nationalgeographic.com/culture/article/dive-ancient-pyramid-nuri-sudan"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "pigment"
       ],
       "id": "nuri-ffac03f6",
@@ -298,6 +318,16 @@
     }
   ],
   "images": [
+    {
+      "credit": "Justin Schneider · Nuri Pyramids Expedition",
+      "label": "Diver in the flooded chamber under the pyramid",
+      "url": "https://i.natgeofe.com/n/b0c67ce1-99d2-4c27-a902-70180e63acd6/22-nuri-pyramid-sudan.jpg"
+    },
+    {
+      "credit": "Stephanie Denkowicz · Nuri Pyramids Expedition",
+      "label": "Stairway descending to the tomb of Nastasen",
+      "url": "https://i.natgeofe.com/n/095d3271-7589-4ce1-984a-75f26ed5658d/24-nuri-pyramid-sudan.jpg"
+    },
     {
       "author": "Sue Fleckney",
       "credit": "Sue Fleckney · CC BY-SA 2.0",

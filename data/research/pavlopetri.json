@@ -1,0 +1,170 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "metal",
+        "ceramic",
+        "tool",
+        "stonetype"
+      ],
+      "id": "pavlopetri-26029aaa",
+      "kind": "observation",
+      "note": "The 1968 surface collection included pottery, blades of obsidian and chert and a small bronze figure.",
+      "old": -1,
+      "part": "",
+      "place": "Pavlopetri",
+      "quote": "a bronze figurine",
+      "source": {
+        "class": "curated",
+        "credit": "University of Nottingham",
+        "title": "Pavlopetri survey background",
+        "url": "https://www.nottingham.ac.uk/pavlopetri/background.aspx"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "pavlopetri-4bad4bc6",
+      "kind": "observation",
+      "note": "The early survey distinguished at least fifteen buildings, with rooms opening onto courtyards and streets.",
+      "old": -1,
+      "part": "",
+      "place": "Pavlopetri",
+      "quote": "fifteen separate buildings",
+      "source": {
+        "class": "curated",
+        "credit": "University of Nottingham",
+        "title": "Pavlopetri survey background",
+        "url": "https://www.nottingham.ac.uk/pavlopetri/background.aspx"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "pavlopetri-6e0a0308",
+      "kind": "observation",
+      "note": "Late Neolithic pottery points to activity by the middle of the fourth millennium BCE. The pots do not date every building.",
+      "old": -1,
+      "part": "",
+      "place": "Pavlopetri",
+      "quote": "Final Neolithic pottery",
+      "source": {
+        "class": "curated",
+        "credit": "University of Nottingham",
+        "title": "Pavlopetri · 2009 season",
+        "url": "https://www.nottingham.ac.uk/pavlopetri/2009season.aspx"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "pavlopetri-a1893f13",
+      "kind": "observation",
+      "note": "Beside newly recorded stone-lined graves, the survey identified a burial in a large storage jar.",
+      "old": -1,
+      "part": "",
+      "place": "Pavlopetri",
+      "quote": "recently exposed pithos burial",
+      "source": {
+        "class": "curated",
+        "credit": "University of Nottingham",
+        "title": "Pavlopetri · 2009 season",
+        "url": "https://www.nottingham.ac.uk/pavlopetri/2009season.aspx"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pavlopetri-b1b9ab0d",
+      "kind": "interpretation",
+      "note": "Comparison with other sites suggested a mainly Mycenaean date for the buildings. The survey alone could not confirm it.",
+      "old": -1,
+      "part": "",
+      "place": "Pavlopetri",
+      "quote": "could not be confirmed",
+      "source": {
+        "class": "curated",
+        "credit": "University of Nottingham",
+        "title": "Pavlopetri survey background",
+        "url": "https://www.nottingham.ac.uk/pavlopetri/background.aspx"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "pavlopetri-c7cedf25",
+      "kind": "observation",
+      "note": "The 2009 survey mapped a rectangular hall and another street lined with buildings.",
+      "old": -1,
+      "part": "",
+      "place": "Pavlopetri",
+      "quote": "a large rectangular hall",
+      "source": {
+        "class": "curated",
+        "credit": "University of Nottingham",
+        "title": "Pavlopetri · 2009 season",
+        "url": "https://www.nottingham.ac.uk/pavlopetri/2009season.aspx"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pavlopetri-f2e32908",
+      "kind": "observation",
+      "note": "Two chamber tombs and at least 37 stone-lined graves were mapped together with the buildings.",
+      "old": -1,
+      "part": "",
+      "place": "Pavlopetri",
+      "quote": "thirty-seven cist graves",
+      "source": {
+        "class": "curated",
+        "credit": "University of Nottingham",
+        "title": "Pavlopetri survey background",
+        "url": "https://www.nottingham.ac.uk/pavlopetri/background.aspx"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "University of Nottingham",
+      "label": "Snorkellers surveying the town in 1968",
+      "url": "https://www.nottingham.ac.uk/Pavlopetri/images-multimedia/background-1968snorkellers.jpg"
+    },
+    {
+      "credit": "University of Nottingham",
+      "label": "Early plan of the settlement and graves",
+      "url": "https://www.nottingham.ac.uk/Pavlopetri/images-multimedia/background-plan.jpg"
+    },
+    {
+      "credit": "University of Nottingham",
+      "label": "Sector-scan sonar view of the street and building outlines",
+      "url": "https://www.nottingham.ac.uk/Pavlopetri/images-multimedia/2009season-sectorscansurvey.jpg"
+    },
+    {
+      "author": "1 Pierrot de la Lune",
+      "credit": "1 Pierrot de la Lune · Public domain",
+      "label": "Pavlopetri and the nearby shore",
+      "license": "Public domain",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Pavlopetri-map.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pavlopetri-map.jpg"
+    }
+  ],
+  "site": "Pavlopetri"
+}

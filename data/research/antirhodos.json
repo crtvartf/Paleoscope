@@ -1,0 +1,150 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "antirhodos-12666f81",
+      "kind": "observation",
+      "note": "A jetty and two arms of the island enclosed a harbour edged with quays.",
+      "old": -1,
+      "part": "Harbour",
+      "place": "Antirhodos",
+      "quote": "two arms of the island and a jetty",
+      "source": {
+        "class": "curated",
+        "credit": "IEASM",
+        "title": "Alexandria and the Canopic region",
+        "url": "https://www.ieasm.institute/egypt.php?lang=en"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shipwreck"
+      ],
+      "id": "antirhodos-266013fa",
+      "kind": "observation",
+      "note": "Removing sediment exposed preserved ship timbers in the island harbour.",
+      "old": -1,
+      "part": "",
+      "place": "Antirhodos",
+      "quote": "wreck discovered in the ancient port",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio · IEASM",
+        "title": "Antirhodos · expedition photograph captions",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/alexandria"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype"
+      ],
+      "id": "antirhodos-60902c6a",
+      "kind": "observation",
+      "note": "A marble torso of Hermes came from the southern arm of the island.",
+      "old": -1,
+      "part": "",
+      "place": "Antirhodos",
+      "quote": "White marble torso of Hermes",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio · IEASM",
+        "title": "Antirhodos · expedition photograph captions",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/alexandria"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column",
+        "stonetype"
+      ],
+      "id": "antirhodos-67fcc52a",
+      "kind": "observation",
+      "note": "Red granite column shafts lie scattered across the island.",
+      "old": -1,
+      "part": "",
+      "place": "Antirhodos",
+      "quote": "shafts of red granite columns",
+      "source": {
+        "class": "curated",
+        "credit": "IEASM",
+        "title": "Alexandria and the Canopic region",
+        "url": "https://www.ieasm.institute/egypt.php?lang=en"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "antirhodos-cd635226",
+      "kind": "observation",
+      "note": "A priest figure holds a vessel. Two sphinxes lay nearby on a smaller arm of the island.",
+      "old": -1,
+      "part": "",
+      "place": "Antirhodos",
+      "quote": "bearing an Osirian vase",
+      "source": {
+        "class": "curated",
+        "credit": "IEASM",
+        "title": "Alexandria and the Canopic region",
+        "url": "https://www.ieasm.institute/egypt.php?lang=en"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "antirhodos-d0f2d3d6",
+      "kind": "observation",
+      "note": "Excavation exposed foundations beneath the paved esplanade.",
+      "old": -1,
+      "part": "Esplanade",
+      "place": "Antirhodos",
+      "quote": "foundations of a palace",
+      "source": {
+        "class": "curated",
+        "credit": "IEASM",
+        "title": "Alexandria and the Canopic region",
+        "url": "https://www.ieasm.institute/egypt.php?lang=en"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "©Franck Goddio/Hilti Foundation, photo: Christoph Gerigk",
+      "label": "Ship timbers exposed beneath harbour sediments",
+      "url": "https://www.franckgoddio.org/fileadmin/pics/2_projects/alexandria/b08-ALEX98_CG109.jpg"
+    },
+    {
+      "credit": "©Franck Goddio/Hilti Foundation, photo: Jérôme Delafosse",
+      "label": "Marble torso of Hermes from the southern arm of the island",
+      "url": "https://www.franckgoddio.org/fileadmin/pics/2_projects/alexandria/b01-ALEX-JD-051.jpg"
+    },
+    {
+      "credit": "©Franck Goddio/Hilti Foundation, photo: Christoph Gerigk",
+      "label": "Priest and sphinxes re-erected at their findspot",
+      "url": "https://www.franckgoddio.org/fileadmin/_processed_/2/f/csm_3_b_gerigk_1106_febc3b75b1.jpg"
+    },
+    {
+      "author": "Richard Pococke",
+      "credit": "Richard Pococke · Public domain",
+      "label": "Alexandria and its harbours in Richard Pococke’s 1743 plan",
+      "license": "Public domain",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/A_Plan_of_Alexandria_-_Pococke_Richard_-_1743.jpg/500px-A_Plan_of_Alexandria_-_Pococke_Richard_-_1743.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Plan_of_Alexandria_-_Pococke_Richard_-_1743.jpg"
+    }
+  ],
+  "site": "Antirhodos"
+}

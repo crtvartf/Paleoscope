@@ -1,5 +1,8 @@
 // Lithic atlas glyphs and the reviewed Paleoscope designs.
 const paths = {
+  anchor:'M12 7a2.5 2.5 0 1 1 0-5 2.5 2.5 0 1 1 0 5v15M6 10h12M3 14q1 6 9 8 8-2 9-8M2 18l1-4 4 2m10 0 4-2 1 4',
+  mosaic:'M3 3h18v18H3zM3 12l9-9 9 9-9 9zM8 12l4-4 4 4-4 4z',
+  alignment:'M2 16l1-4 4 1v4zM9 15l1-5h4l1 5zM17 13V8l4-1 1 5z',
   carbon:'M2 7l2-2v8M12 13V5l-5 6h7M22 10a6 6 0 1 0 0 9',
   remains:'M7 16a8 7 0 1 1 10 0v5H7zM10 19v2m4-2v2M7 11a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0m7 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0M12 14v1',
   ceramic:'M8 3h8l-1 4c0 2 5 2 5 7 0 3-3 6-4 7H8c-1-1-4-4-4-7 0-5 5-5 5-7zM5 11h14M5 16h14M7 13l2 1 3-1 3 1 2-1',
@@ -57,6 +60,7 @@ const paths = {
   outcrop: 'M2 20c0-6 3-12 9-13s11 5 11 13zM6 20v-3h3v-3h3v-3h4',
   channel: 'M3 3v9h8v9M8 3v4h8v14' };
 export const names = {
+  anchor:'Anchor',mosaic:'Mosaic',alignment:'Stone alignment',
   carbon:'Radiocarbon',
   remains:'Human remains',ceramic:'Ceramics',jewel:'Jewelry',metal:'Metal',stonetype:'Stone type',midden:'Midden & human waste',
   pigment:'Notable chemicals',shaft:'Underground shaft',
@@ -104,16 +108,18 @@ export const names = {
   outcrop: 'Carved outcrop',
   channel: 'Water channel' };
 const groups = [
-  ['Architecture','form','menhir dolmen circle tpillar column obelisk pyramid steppyr tower facade under cave tell tumulus quarry house shaft trapdoor'],
+  ['Architecture','form','menhir dolmen circle tpillar column obelisk pyramid steppyr tower facade under cave tell tumulus quarry alignment house shaft trapdoor'],
   ['Masonry & construction','stone','masonry ashlar megablock cyclopean fieldstone mudbrick reuse layered'],
   ['Tool marks','marks','chisel sawcut arcsaw core hole pound boss'],
-  ['Art & symbolism','art','relief petro painting statue sky outcrop'],
+  ['Art & symbolism','art','relief petro painting mosaic statue sky outcrop'],
   ['Objects & materials','objects','tool bead point ceramic jewel metal stonetype pigment carbon'],
   ['Human activity','human','track layers remains midden'],
-  ['Water & landscape','water','submerged shipwreck channel waterworks']
+  ['Water & landscape','water','submerged shipwreck anchor channel waterworks']
 ].map(([title,tone,list])=>[title,tone,list.split(' ')])
 const tones=new Map(groups.flatMap(([,tone,keys])=>keys.map(key=>[key,tone])))
 const definitions={
+  anchor:'Anchors used to moor vessels',mosaic:'A surface patterned with small pieces of stone, glass or tile',
+  alignment:'A line of stones or boulders',
   obelisk:'Stone shafts described as obelisks, including unfinished, relocated and lost examples',
   menhir:'Upright stones placed in the landscape',dolmen:'A capstone on upright supports',circle:'Stones arranged in a ring',
   column:'Architectural supports, including bases and column drums',

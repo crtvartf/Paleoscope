@@ -74,10 +74,10 @@ export async function countries(redraw){
   return ()=>{
     context.fillStyle=water
     context.fillRect(0,0,map.width,map.height)
-    paintShelf(context,0,0,map.width,map.height)
     context.drawImage(map,0,0)
     shadeMap(context,0,0,map.width,map.height)
     highlight(context,0,0,map.width,map.height)
+    paintShelf(context,0,0,map.width,map.height)
     paintIce(context,0,0,map.width,map.height)
     return composite
   }
@@ -449,9 +449,6 @@ export function drawRegion(width,height,settled=false){
   ctx.fillStyle=water;ctx.fillRect(0,0,w,h)
   const mask=new Path2D()
   const sx=aspect*scale,sy=scale
-  for(const offset of [-360,0,360]){
-    paintShelf(ctx,w/2+(offset-longitude-180)*sx,h/2+(latitude-90)*sy,360*sx,180*sy)
-  }
   for(const part of parts){
     if(part.south>latitude+h/2/sy||part.north<latitude-h/2/sy)continue
     for(const offset of [-360,0,360]){
@@ -474,6 +471,9 @@ export function drawRegion(width,height,settled=false){
     if(item){cache.delete(key);cache.set(key,item)}
   }
   paint(mask,tiles)
+  for(const offset of [-360,0,360]){
+    paintShelf(ctx,w/2+(offset-longitude-180)*sx,h/2+(latitude-90)*sy,360*sx,180*sy)
+  }
   if(settled)return
   clearTimeout(timer)
   const id=++revision
@@ -515,7 +515,6 @@ export function localMap(invalidate){
     pen.strokeStyle=border;pen.lineWidth=1.1
     for(const offset of [-360,0,360]){
       const west=lon-width/2-offset,north=lat+height/2
-      paintShelf(pen,(-180-west)*sx,(north-90)*sy,360*sx,180*sy)
       const matrix=new DOMMatrix([sx,0,0,-sy,-west*sx,north*sy])
       for(const part of parts){
         if(part.east<west||part.west>west+width||part.south>north||part.north<north-height)continue
@@ -533,6 +532,7 @@ export function localMap(invalidate){
     })
     for(const offset of [-360,0,360]){
       highlight(pen,(-180-lon+width/2+offset)*sx,(lat+height/2-90)*sy,360*sx,180*sy)
+      paintShelf(pen,(-180-lon+width/2+offset)*sx,(lat+height/2-90)*sy,360*sx,180*sy)
       paintIce(pen,(-180-lon+width/2+offset)*sx,(lat+height/2-90)*sy,360*sx,180*sy)
     }
     return patch={image,lat,lon,width,height,sx,sy}

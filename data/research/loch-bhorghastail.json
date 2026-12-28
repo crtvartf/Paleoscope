@@ -1,0 +1,138 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "loch-bhorghastail-282819b3",
+      "kind": "observation",
+      "note": "The 2023 trench traced laid timbers 7.5 m beyond the edge of the stone islet.",
+      "old": -1,
+      "part": "",
+      "place": "Loch Bhorghastail",
+      "quote": "7.5 m out from the stone islet edge",
+      "source": {
+        "class": "curated",
+        "credit": "Blankshein, Garrow & Sturt · 2024",
+        "title": "Loch Bhorgastail · 2023 excavation and survey",
+        "url": "https://generic.wordpress.soton.ac.uk/crannogs/wp-content/uploads/sites/220/2024/10/BHO23-Interim-Report.pdf"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "loch-bhorghastail-7579e75a",
+      "kind": "observation",
+      "note": "Later builders laid brushwood and more stones on the west side, reducing the area of the exposed island.",
+      "old": -1,
+      "part": "",
+      "place": "Loch Bhorghastail",
+      "quote": "a smaller stone-built island",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Crannog, Loch Bhorghastail · SM13819",
+        "url": "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CSM13819"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "loch-bhorghastail-ac49a0a2",
+      "kind": "observation",
+      "note": "A submerged causeway runs about 35 m northwest from the islet to the shore.",
+      "old": -1,
+      "part": "Causeway",
+      "place": "Loch Bhorghastail",
+      "quote": "about 35m in length",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Crannog, Loch Bhorghastail · SM13819",
+        "url": "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CSM13819"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "loch-bhorghastail-e024898d",
+      "kind": "interpretation",
+      "note": "The stones may have held the timber platform against the lakebed.",
+      "old": -1,
+      "part": "",
+      "place": "Loch Bhorghastail",
+      "quote": "probably to weight them down",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Crannog, Loch Bhorghastail · SM13819",
+        "url": "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CSM13819"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "loch-bhorghastail-e1933e08",
+      "kind": "observation",
+      "note": "The pottery includes a small plain cup or bowl, recorded as vessel 245.",
+      "old": -1,
+      "part": "",
+      "place": "Loch Bhorghastail",
+      "quote": "Small, undecorated cup/small bowl",
+      "source": {
+        "class": "curated",
+        "credit": "Blankshein, Garrow & Sturt · 2024",
+        "title": "Loch Bhorgastail · 2023 excavation and survey",
+        "url": "https://generic.wordpress.soton.ac.uk/crannogs/wp-content/uploads/sites/220/2024/10/BHO23-Interim-Report.pdf#page=20"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "loch-bhorghastail-e8c9e61d",
+      "kind": "observation",
+      "note": "Willow and birch trunks rest directly on lake mud beneath large stones.",
+      "old": -1,
+      "part": "",
+      "place": "Loch Bhorghastail",
+      "quote": "willow and birch logs",
+      "source": {
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Crannog, Loch Bhorghastail · SM13819",
+        "url": "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CSM13819"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "Blankshein, Garrow & Sturt · 2024",
+      "label": "Islet and its submerged margins seen from above",
+      "url": "https://generic.wordpress.soton.ac.uk/crannogs/wp-content/uploads/sites/220/2024/10/BHO23-Interim-Report.pdf#page=1"
+    },
+    {
+      "credit": "Blankshein, Garrow & Sturt · 2024",
+      "label": "Underwater timber platform · excavation mosaic and section",
+      "url": "https://generic.wordpress.soton.ac.uk/crannogs/wp-content/uploads/sites/220/2024/10/BHO23-Interim-Report.pdf#page=13"
+    },
+    {
+      "credit": "Blankshein, Garrow & Sturt · 2024",
+      "label": "Vessel 245 · plain ceramic cup or bowl",
+      "url": "https://generic.wordpress.soton.ac.uk/crannogs/wp-content/uploads/sites/220/2024/10/BHO23-Interim-Report.pdf#page=20"
+    }
+  ],
+  "site": "Loch Bhorghastail"
+}

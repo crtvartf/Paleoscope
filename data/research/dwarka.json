@@ -1,0 +1,143 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "anchor",
+        "stonetype"
+      ],
+      "id": "dwarka-166a2726",
+      "kind": "observation",
+      "note": "The survey distinguishes limestone anchors from two grapnel anchors made of basalt.",
+      "old": -1,
+      "part": "",
+      "place": "Dwarka",
+      "quote": "2 grapnel anchors are made-up of basalt",
+      "source": {
+        "class": "curated",
+        "credit": "Palaeoscience Today · September 2025",
+        "title": "Underwater explorations off Dwarka",
+        "url": "https://www.bsip.res.in/assets-new/assets/paleoscienceToday/Palaeoscience%20Today%20Sep%202025.pdf#page=94"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "dwarka-5cd32aeb",
+      "kind": "observation",
+      "note": "One surveyed group of structures lies around 200 m offshore in 3–4 m of water.",
+      "old": -1,
+      "part": "",
+      "place": "Dwarka",
+      "quote": "opposite the mouth of Gomati creek",
+      "source": {
+        "class": "curated",
+        "credit": "Birbal Sahni Institute · 2025",
+        "title": "Palaeoscience Today · Dwarka investigations",
+        "url": "https://www.bsip.res.in/assets-new/assets/paleoscienceToday/Palaeoscience%20Today%20Sep%202025.pdf#page=94"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged",
+        "anchor"
+      ],
+      "id": "dwarka-5f34d385",
+      "kind": "observation",
+      "note": "Divers recovered a group of stone anchors at depths of 10–14 m in the 1998–99 season.",
+      "old": -1,
+      "part": "",
+      "place": "Dwarka",
+      "quote": "water depth of 10–14 m",
+      "source": {
+        "class": "curated",
+        "credit": "International Journal of Nautical Archaeology",
+        "title": "A group of 20 stone anchors from the waters of Dwarka",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1057241401800108"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "dwarka-6be53adc",
+      "kind": "observation",
+      "note": "One block in a semicircular arrangement measured 95 by 55 by 25 cm. The report also records scattered rectangular blocks.",
+      "old": -1,
+      "part": "",
+      "place": "Dwarka",
+      "quote": "95 X 55 X 25",
+      "source": {
+        "class": "curated",
+        "credit": "Palaeoscience Today · September 2025",
+        "title": "Underwater explorations off Dwarka",
+        "url": "https://www.bsip.res.in/assets-new/assets/paleoscienceToday/Palaeoscience%20Today%20Sep%202025.pdf#page=94"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dwarka-8ec33719",
+      "kind": "observation",
+      "note": "The semicircular structures include L-shaped blocks with sockets for connecting dowels.",
+      "old": -1,
+      "part": "",
+      "place": "Dwarka",
+      "quote": "provision for dowels",
+      "source": {
+        "class": "curated",
+        "credit": "Birbal Sahni Institute · 2025",
+        "title": "Palaeoscience Today · Dwarka investigations",
+        "url": "https://www.bsip.res.in/assets-new/assets/paleoscienceToday/Palaeoscience%20Today%20Sep%202025.pdf#page=94"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "dwarka-941a134a",
+      "kind": "interpretation",
+      "note": "Anchors wedged among rocks suggest a former anchorage. They cannot establish a construction date for nearby walls.",
+      "old": -1,
+      "part": "",
+      "place": "Dwarka",
+      "quote": "trapped between the rocks",
+      "source": {
+        "class": "curated",
+        "credit": "International Journal of Nautical Archaeology",
+        "title": "A group of 20 stone anchors from the waters of Dwarka",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1057241401800108"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "Palaeoscience Today · September 2025",
+      "label": "Diver beside a block with an L-shaped cut",
+      "url": "https://www.bsip.res.in/assets-new/assets/paleoscienceToday/Palaeoscience%20Today%20Sep%202025.pdf#page=94"
+    },
+    {
+      "credit": "Palaeoscience Today · September 2025",
+      "label": "Triangular stone anchor on the seabed",
+      "url": "https://www.bsip.res.in/assets-new/assets/paleoscienceToday/Palaeoscience%20Today%20Sep%202025.pdf#page=93"
+    },
+    {
+      "author": "Ashwin chandrasegaran",
+      "credit": "Ashwin chandrasegaran · CC BY-SA 4.0",
+      "label": "The present beach at Dwarka",
+      "license": "CC BY-SA 4.0",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Dwarka_beach_when_the_sea_and_sun_sets.jpg/500px-Dwarka_beach_when_the_sea_and_sun_sets.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Dwarka_beach_when_the_sea_and_sun_sets.jpg"
+    }
+  ],
+  "site": "Dwarka"
+}

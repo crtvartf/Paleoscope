@@ -1,7 +1,51 @@
 import unittest
+from paleoscope import dataset
 from paleoscope.atlas import database, catalogue
 
 class Atlas(unittest.TestCase):
+    def test_submerged_evidence_and_dating(self):
+        with database(':memory:') as db:
+            sites = {s['name']: s for s in catalogue(db)}
+        docs = dataset.load(local=False)
+        dataset.attach(list(sites.values()), docs)
+        expected = {
+            'Thonis-Heracleion': 'anchor', 'Canopus': 'statue', 'Antirhodos': 'shipwreck',
+            'Pavlopetri': 'stonetype', 'Baiae': 'mosaic', 'Lake İznik Basilica': 'metal',
+            'Loch Bhorghastail': 'ceramic', 'Godavaya wreck': 'carbon', 'Blinkerwall': 'alignment',
+            'Adilcevaz': 'ashlar', 'Dwarka': 'anchor',
+        }
+        for name in expected:
+            site = sites[name]
+            self.assertGreaterEqual(len(docs[name]['images']), 2, name)
+            keys = {k for e in site['evidence'] for k in e['keys']}
+            self.assertIn('submerged', keys, name)
+            self.assertIn(expected[name], keys, name)
+            self.assertNotIn("masonry", keys, name)
+            self.assertGreaterEqual(len(site.get('research', [])), 3, name)
+            self.assertTrue(all(c['quote'] for c in site['research']), name)
+            if name in ('Adilcevaz', 'Dwarka'):
+                self.assertIsNone(site['age'], name)
+            else:
+                self.assertGreater(site['age'], 1000, name)
+
+    def test_submerged_landscapes(self):
+        docs = dataset.load(local=False)
+        with database(':memory:') as db:
+            sites = catalogue(db)
+        dataset.attach(sites, docs)
+        by_name = {site['name']: site for site in sites}
+        for name in ('Atlit Yam', 'Bouldnor Cliff', 'Nevalı Çori', 'Nuri', 'Mahabalipuram',
+                     'Doggerland', 'Hallan Çemi', 'Yonaguni'):
+            self.assertGreaterEqual(len(docs[name]['images']), 2, name)
+            site = by_name[name]
+            keys = {k for part in [site, *site.get('places', [])]
+                    for e in part['evidence'] for k in e['keys']}
+            self.assertIn('submerged', keys, name)
+            if name == 'Yonaguni':
+                self.assertNotIn('outcrop', keys)
+            if name == 'Mahabalipuram':
+                self.assertIn('ashlar', keys)
+
     def test_sites(self):
         with database(':memory:') as db:
             sites = catalogue(db)

@@ -5,6 +5,46 @@
       "glyphs": [
         "submerged"
       ],
+      "id": "bouldnor-cliff-575c43df",
+      "kind": "observation",
+      "note": "One of two upright posts recovered from the seabed consisted of three pieces of wood.",
+      "old": -1,
+      "part": "",
+      "place": "Bouldnor Cliff",
+      "quote": "two upright posts",
+      "source": {
+        "class": "curated",
+        "credit": "Maritime Archaeology Trust",
+        "title": "Bouldnor Cliff underwater excavations",
+        "url": "https://maritimearchaeologytrust.org/projects-research/bouldnor-cliff/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "bouldnor-cliff-6c35ab4c",
+      "kind": "observation",
+      "note": "A timber fragment measured 94 cm long and up to 40 cm across, with a maximum thickness of 3 cm.",
+      "old": -1,
+      "part": "",
+      "place": "Bouldnor Cliff",
+      "quote": "94cm long by 40cm",
+      "source": {
+        "class": "curated",
+        "credit": "Maritime Archaeology Trust",
+        "title": "Bouldnor Cliff underwater excavations",
+        "url": "https://maritimearchaeologytrust.org/projects-research/bouldnor-cliff/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
       "id": "bouldnor-cliff-992d81d6",
       "kind": "interpretation",
       "note": "Investigations suggest that between 8000 and 4000 BC the western Solent was a sheltered, wooded river basin fed by a river at Lymington and drained by the Western Yar at Freshwater.",
@@ -83,6 +123,16 @@
     }
   ],
   "images": [
+    {
+      "credit": "Maritime Archaeology Trust",
+      "label": "Exposed posts at Bouldnor Cliff V",
+      "url": "https://maritimearchaeologytrust.org/wp-content/uploads/2021/03/BCV_exposed_posts.jpg"
+    },
+    {
+      "credit": "Maritime Archaeology Trust",
+      "label": "Diver examining the seabed at Bouldnor Cliff",
+      "url": "https://maritimearchaeologytrust.org/wp-content/uploads/2021/03/BCII_adze_seabed.jpg"
+    },
     {
       "author": "Ranger Steve",
       "credit": "Ranger Steve · CC BY-SA 3.0",

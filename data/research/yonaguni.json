@@ -102,9 +102,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "outcrop"
-      ],
+      "glyphs": [],
       "id": "yonaguni-3eac5a9f",
       "kind": "observation",
       "note": "Ogata and colleagues note similar features at Sanninudai geosite and commonly on the south coast of Yonaguni.",
@@ -162,6 +160,24 @@
     },
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "yonaguni-5aa62daf",
+      "kind": "interpretation",
+      "note": "Schoch attributes the steps to horizontal and vertical fractures. He describes comparable formations above water on the same island.",
+      "old": -1,
+      "part": "",
+      "place": "Yonaguni",
+      "quote": "horizontal and vertical planes",
+      "source": {
+        "class": "curated",
+        "credit": "Robert M. Schoch",
+        "title": "The Underwater Monument at Yonaguni, Japan",
+        "url": "https://www.robertschoch.com/yonaguni.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
         "petro"
       ],
@@ -182,9 +198,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "layers"
-      ],
+      "glyphs": [],
       "id": "yonaguni-6455e839",
       "kind": "observation",
       "note": "The formations lie below the Arakawabana cliff at the southern tip of Yonaguni, with the main face oriented south-southeast.",
@@ -278,9 +292,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "outcrop"
-      ],
+      "glyphs": [],
       "id": "yonaguni-759b62e6",
       "kind": "observation",
       "note": "Schoch reports similar formations on the northeast coast of Yonaguni.",
@@ -318,9 +330,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "outcrop"
-      ],
+      "glyphs": [],
       "id": "yonaguni-85e09696",
       "kind": "observation",
       "note": "At Sanninudai there are onshore step-like sandstone formations similar to those at Yonaguni, which Schoch and Nunn note are purely natural.",
@@ -358,9 +368,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "layers"
-      ],
+      "glyphs": [],
       "id": "yonaguni-a0ba0c91",
       "kind": "observation",
       "note": "Ogata and other researchers in 2019 used a digital elevation model and field investigation of strata, rocks and microtopography at Tindabana, Kube Ryofurishi and Sanninudai.",
@@ -378,9 +386,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "outcrop"
-      ],
+      "glyphs": [],
       "id": "yonaguni-a13d97f3",
       "kind": "observation",
       "note": "At Sanninudai, onshore step-like sandstone formations similar to those of Yonaguni occur.",
@@ -478,9 +484,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "outcrop"
-      ],
+      "glyphs": [],
       "id": "yonaguni-c87b0e40",
       "kind": "observation",
       "note": "Most rocks in the formations remain connected to the underlying rock mass rather than being assembled from freestanding blocks.",
@@ -558,9 +562,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "outcrop"
-      ],
+      "glyphs": [],
       "id": "yonaguni-e016928d",
       "kind": "observation",
       "note": "Ogata and colleagues in 2019 used a digital elevation model and field investigation of strata, rocks and microtopography at Tindabana, Kube Ryofurishi and Sanninudai.",
@@ -578,9 +580,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "submerged"
-      ],
+      "glyphs": [],
       "id": "yonaguni-e0c33f4b",
       "kind": "observation",
       "note": "Neither the Japanese Agency for Cultural Affairs nor the Okinawa Prefecture government recognises the features as important cultural artifacts or has carried out research or preservation there.",
@@ -638,9 +638,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "layers"
-      ],
+      "glyphs": [],
       "id": "yonaguni-fce10f7b",
       "kind": "observation",
       "note": "Schoch attributes regular fracturing to earthquakes in this earthquake-prone region and notes similar formations on the northeast coast of Yonaguni.",
@@ -687,13 +685,21 @@
       "place": "Yonaguni Monument",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Yonaguni_Monument_Terraces_midpart_NWW.jpg/500px-Yonaguni_Monument_Terraces_midpart_NWW.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Yonaguni_Monument_Terraces_midpart_NWW.jpg"
+    },
+    {
+      "author": "Melkov",
+      "credit": "Melkov · CC0",
+      "label": "Diver’s view through a submerged rock arch",
+      "license": "CC0",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Yonaguni_Monument_Arch.jpg/500px-Yonaguni_Monument_Arch.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Yonaguni_Monument_Arch.jpg"
     }
   ],
   "record": {
     "country": "Japan",
     "lat": 24.435833,
     "lon": 123.011389,
-    "summary": "Under the sea off the southern cliff of Yonaguni island, sandstone and mudstone rock forms a series of flat terraces, sharp vertical faces and right-angled steps, down to about 25 m deep. The rock splits naturally along parallel bedding planes and vertical joints into rectangular blocks, and similar step-shaped formations occur on land along the island's coast.",
+    "summary": "Broad terraces descend to about 25 m below the water off southern Yonaguni. Sandstone and mudstone split along bedding planes and vertical joints, forming sharp corners. Similar steps occur on land. Some divers see traces of human shaping, but the geometry alone cannot establish that the rock was carved.",
     "wikipedia": "Yonaguni_Monument"
   },
   "site": "Yonaguni"

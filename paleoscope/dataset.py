@@ -481,6 +481,11 @@ def library_items(doc):
     return items
 
 
+def preview_path(url):
+    """Optional local report photograph keyed by the full citation, including the figure fragment."""
+    return atlas.MEDIA / (hashlib.sha256(url.encode()).hexdigest() + '.jpg')
+
+
 def extra_library(payload, site, kind, query, page, docs):
     items = library_items(docs[site]) if site in docs else []
     matches = []
@@ -488,6 +493,10 @@ def extra_library(payload, site, kind, query, page, docs):
         k = item['kind']
         payload['counts'][k] = payload['counts'].get(k, 0) + 1
         if k == kind and query.casefold() in ' '.join(str(v) for v in item.values()).casefold():
+            if k == 'Images':
+                photo = preview_path(item['url'])
+                if photo.is_file() and not photo.is_symlink():
+                    item['thumbnail'] = '/media/' + photo.name
             matches.append(item)
     size = payload['size']
     start = max(0, (page - 1) * size - payload['total'])

@@ -1,0 +1,284 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "adilcevaz-05fb3315",
+      "kind": "observation",
+      "note": "The survey mapped two octagonal structures and a circular one connected by walls.",
+      "old": -1,
+      "part": "",
+      "place": "Adilcevaz",
+      "quote": "2 adet sekizgen planlı yapı",
+      "source": {
+        "class": "curated",
+        "credit": "Serkan Gündüz · 2020",
+        "title": "Adilcevaz Sualtı Araştırmaları",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1305643"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "adilcevaz-0f519181",
+      "kind": "interpretation",
+      "note": "Seismic and core evidence suggests low stands roughly 200 m below modern level around 15,000 BP and 70 m below during the Younger Dryas. A shelf now 30 m deep could have been dry then. This does not date masonry.",
+      "old": -1,
+      "part": "Lake history",
+      "place": "Adilcevaz",
+      "quote": "−200 m and −70 m, respectively",
+      "source": {
+        "class": "curated",
+        "credit": "Quaternary International",
+        "title": "Chronological evolution of morphological, tectonic and volcanic features in Lake Van",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1040618217313162"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "adilcevaz-1e710128",
+      "kind": "interpretation",
+      "note": "Growth of Nemrut volcano restricted drainage towards the Muş Basin around 600,000 years ago. This concerns the origin of the basin, not the age of the walls.",
+      "old": -1,
+      "part": "Lake history",
+      "place": "Adilcevaz",
+      "quote": "outflow to the Muş Basin was blocked",
+      "source": {
+        "class": "curated",
+        "credit": "Quaternary International",
+        "title": "Discrimination of Holocene tephra units in Lake Van",
+        "url": "https://www.sciencedirect.com/science/article/pii/S1040618217308881"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower",
+        "ashlar"
+      ],
+      "id": "adilcevaz-28425d2a",
+      "kind": "observation",
+      "note": "The round structure has walls approximately 2.3 m thick with dressed stone faces around rubble fill.",
+      "old": -1,
+      "part": "",
+      "place": "Adilcevaz",
+      "quote": "cephe taşları kesme taşlar",
+      "source": {
+        "class": "curated",
+        "credit": "Serkan Gündüz · 2020",
+        "title": "Adilcevaz Sualtı Araştırmaları",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1305643"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "adilcevaz-3b438160",
+      "kind": "interpretation",
+      "note": "The long lake record links major falls primarily to climate, with volcanic and tectonic influences also possible.",
+      "old": -1,
+      "part": "Lake history",
+      "place": "Adilcevaz",
+      "quote": "climate forcing was the dominant cause",
+      "source": {
+        "class": "curated",
+        "credit": "Çukur et al. · Journal of Paleolimnology",
+        "title": "Water level changes in Lake Van during the past 600 ka",
+        "url": "https://edoc.unibas.ch/entities/publication/dd4ae6ad-4324-4281-b6bc-48ab29b78447"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone"
+      ],
+      "id": "adilcevaz-4319f962",
+      "kind": "observation",
+      "note": "The shoreward wall is about 2 m wide and consists of small stones set in mortar.",
+      "old": -1,
+      "part": "",
+      "place": "Adilcevaz",
+      "quote": "harçla birleştirilmiş küçük taşlardan",
+      "source": {
+        "class": "curated",
+        "credit": "Serkan Gündüz · 2020",
+        "title": "Adilcevaz Sualtı Araştırmaları",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1305643"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "adilcevaz-649b5b29",
+      "kind": "interpretation",
+      "note": "Gündüz identifies the submerged masonry as the missing southern defences of the outer castle.",
+      "old": -1,
+      "part": "",
+      "place": "Adilcevaz",
+      "quote": "southern walls of the Outer Castle",
+      "source": {
+        "class": "curated",
+        "credit": "Serkan Gündüz · 2020",
+        "title": "Adilcevaz Sualtı Araştırmaları",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1305643"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "adilcevaz-beab460a",
+      "kind": "observation",
+      "note": "The harbour survey describes water under 10 m deep where a wall runs from shore towards the breakwater.",
+      "old": -1,
+      "part": "Harbour",
+      "place": "Adilcevaz",
+      "quote": "Derinliğin 10 metreden az",
+      "source": {
+        "class": "curated",
+        "credit": "Serkan Gündüz · 2020",
+        "title": "Adilcevaz Sualtı Araştırmaları",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1305643"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "adilcevaz-dea4a240",
+      "kind": "interpretation",
+      "note": "Kemalettin Köroğlu argues that the material between blocks points to late antique or medieval construction rather than Urartian work.",
+      "old": -1,
+      "part": "",
+      "place": "Adilcevaz",
+      "quote": "medieval or late antique",
+      "source": {
+        "class": "curated",
+        "credit": "Owen Jarus · Live Science",
+        "title": "The true story behind the underwater castle",
+        "url": "https://www.livescience.com/61038-real-story-of-ancient-underwater-castle.html"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "adilcevaz-fd78cdb8",
+      "kind": "interpretation",
+      "note": "The survey considers local earthquake subsidence as an alternative to a lake-wide rise. When the walls went under remains unresolved.",
+      "old": -1,
+      "part": "",
+      "place": "Adilcevaz",
+      "quote": "bir deprem sonrası",
+      "source": {
+        "class": "curated",
+        "credit": "Serkan Gündüz · 2020",
+        "title": "Adilcevaz Sualtı Araştırmaları",
+        "url": "https://dergipark.org.tr/tr/download/article-file/1305643"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "adilcevaz-442fe469",
+      "kind": "observation",
+      "note": "The expedition reports Lake Van ruins reaching about 23 m (75 ft) deep. Its account does not identify which section reaches that depth or match it to the surveyed Adilcevaz harbour walls.",
+      "old": -1,
+      "part": "",
+      "place": "Lake Van",
+      "quote": "up to 75 feet below the modern lake surface",
+      "source": {
+        "class": "curated",
+        "credit": "The Stage of Time",
+        "title": "LCD II · Türkiye — Lake Van",
+        "url": "https://thestageoftime.com/lcd-ii"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "adilcevaz-03fefc95",
+      "kind": "observation",
+      "note": "Divers describe several courses of stone, a possible causeway and a circular structure. The expedition leaves the construction date open.",
+      "old": -1,
+      "part": "",
+      "place": "Lake Van",
+      "quote": "a long stone wall or causeway",
+      "source": {
+        "class": "curated",
+        "credit": "The Stage of Time",
+        "title": "LCD II · Türkiye — Lake Van",
+        "url": "https://thestageoftime.com/lcd-ii"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "adilcevaz-b28581e4",
+      "kind": "observation",
+      "note": "The dive report describes seven courses of stone and three steps approaching the circular structure.",
+      "old": -1,
+      "part": "",
+      "place": "Lake Van",
+      "quote": "seven levels of stonework",
+      "source": {
+        "class": "curated",
+        "credit": "Daily Mail · September 2026",
+        "title": "Lake Van underwater expedition",
+        "url": "https://www.dailymail.com/sciencetech/article-16157987/ancient-underwater-city-discovered-lake-van-turkey.html"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "Serkan Gündüz · 2020",
+      "label": "Submerged wall extending into the distance · figure 27",
+      "url": "https://dergipark.org.tr/tr/download/article-file/1305643#page=13"
+    },
+    {
+      "credit": "Serkan Gündüz · 2020",
+      "label": "Dressed stone courses beside a measuring rod · figures 19–24",
+      "url": "https://dergipark.org.tr/tr/download/article-file/1305643#page=12"
+    },
+    {
+      "credit": "Serkan Gündüz · 2020",
+      "label": "Wall seen from above with survey scale · figures 13–18",
+      "url": "https://dergipark.org.tr/tr/download/article-file/1305643#page=11"
+    },
+    {
+      "author": "Kamucu13",
+      "credit": "Kamucu13 · CC BY-SA 4.0",
+      "label": "Adilcevaz on the northern shore of Lake Van",
+      "license": "CC BY-SA 4.0",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Adilcevaz-genel-fotograf.jpg/500px-Adilcevaz-genel-fotograf.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Adilcevaz-genel-fotograf.jpg"
+    },
+    {
+      "credit": "Daily Mail · September 2026",
+      "label": "Lake Van landscape · open the expedition coverage for dive photographs",
+      "url": "https://www.dailymail.com/sciencetech/article-16157987/ancient-underwater-city-discovered-lake-van-turkey.html"
+    }
+  ],
+  "site": "Adilcevaz"
+}

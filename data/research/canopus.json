@@ -1,0 +1,150 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "canopus-582bc213",
+      "kind": "observation",
+      "note": "North of the ruins, nearly 2 m of sand covered a foundation extending 103 m.",
+      "old": -1,
+      "part": "Northern foundation",
+      "place": "Canopus",
+      "quote": "103 metres long",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio",
+        "title": "Canopus",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/canopus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "canopus-8ccfd094",
+      "kind": "observation",
+      "note": "Columns and blocks form a line of ruins about 150 m long east of Aboukir.",
+      "old": -1,
+      "part": "",
+      "place": "Canopus",
+      "quote": "row of ruins 150 metres long",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio",
+        "title": "Canopus",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/canopus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "layers"
+      ],
+      "id": "canopus-a7dab6d6",
+      "kind": "observation",
+      "note": "Divers exposed a limestone wall beneath 2.7 m of sand.",
+      "old": -1,
+      "part": "",
+      "place": "Canopus",
+      "quote": "Limestone blocks of a wall",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio · IEASM",
+        "title": "Canopus · expedition photograph captions",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/canopus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "canopus-c077a298",
+      "kind": "interpretation",
+      "note": "The excavators suggest the long foundation belonged to a temple enclosure.",
+      "old": -1,
+      "part": "Northern foundation",
+      "place": "Canopus",
+      "quote": "surrounded a temple",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio",
+        "title": "Canopus",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/canopus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "jewel"
+      ],
+      "id": "canopus-c2e0793b",
+      "kind": "observation",
+      "note": "Jewellery, crosses, seals and coins attest to Byzantine activity among the ruins.",
+      "old": -1,
+      "part": "",
+      "place": "Canopus",
+      "quote": "jewels, crosses, coins and seals",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio",
+        "title": "Canopus",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/canopus"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue",
+        "stonetype"
+      ],
+      "id": "canopus-cecdb7bf",
+      "kind": "observation",
+      "note": "Divers recovered a marble head of Sarapis larger than life size.",
+      "old": -1,
+      "part": "",
+      "place": "Canopus",
+      "quote": "marble head of the god Sarapis",
+      "source": {
+        "class": "curated",
+        "credit": "Franck Goddio · IEASM",
+        "title": "Canopus · expedition photograph captions",
+        "url": "https://www.franckgoddio.org/projects/sunken-civilizations/canopus"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "©Franck Goddio/Hilti Foundation, photo: Christoph Gerigk",
+      "label": "Limestone wall after removal of 2.7 m of sand",
+      "url": "https://www.franckgoddio.org/fileadmin/_migrated/pics/07-ca05_113_cgs.jpg"
+    },
+    {
+      "credit": "©Franck Goddio/Hilti Foundation, photo: Christoph Gerigk",
+      "label": "Measuring a granite column underwater",
+      "url": "https://www.franckgoddio.org/fileadmin/_migrated/pics/06-ca05_023_cgs.jpg"
+    },
+    {
+      "credit": "©Franck Goddio/Hilti Foundation, photo: Christoph Gerigk",
+      "label": "Diver holding the marble head of Sarapis",
+      "url": "https://www.franckgoddio.org/fileadmin/_migrated/pics/11-cgabou040.jpg"
+    },
+    {
+      "author": "ChrisOsenbrück",
+      "credit": "ChrisOsenbrück · CC0",
+      "label": "Locations of Canopus, Menouthis and Heracleion in the Nile delta",
+      "license": "CC0",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Canopus_Menouthis_Heracleion.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Canopus_Menouthis_Heracleion.jpg"
+    }
+  ],
+  "site": "Canopus"
+}

@@ -19,11 +19,13 @@ def check(p,width):
     p.goto(URL)
     p.wait_for_selector('.pin:visible')
     p.set_default_timeout(4500)
+    assert p.locator('.pin.areaMarker[aria-label*="Cádiz"]').count()==1
     select(p,'Yumuktepe')
     p.click('#openHistory')
     assert p.locator('.phaseBar').count()==2
     assert not p.locator('#rangeMode,#periodForm,#era,#chrono').count()
     assert p.is_visible('#historyCurve polyline')
+    assert p.locator('#axis span').last.inner_text()=='Today'
     fitted=p.inner_text('#axis')
     slider=p.locator('#earthCursor')
     rail=p.locator('#earthRail').bounding_box()
@@ -36,7 +38,8 @@ def check(p,width):
         p.wait_for_timeout(450)
         p.mouse.up()
         age=int(p.input_value('#sea'))
-        assert (age-before)*direction>0,(age,before)
+        assert age>before if direction>0 else age==before==0
+        assert p.locator('#axis span').last.inner_text()=='Today'
         # The window widens on the dragged side instead of sliding, so the fitted phases stay on screen.
         track=p.locator('#tracks').bounding_box()
         for bar in p.locator('.phaseBar').all():
@@ -116,6 +119,7 @@ def check(p,width):
     p.select_option('#phaseChoice',p.eval_on_selector('#phaseChoice','s=>[...s.options].find(o=>o.text.startsWith("Great Sphinx")).value'))
     assert 'Great Sphinx' in p.inner_text('#phaseInfo strong')
     p.click('#zoomPhase')
+    assert p.locator('#axis span').last.inner_text()=='Today'
     assert p.locator('.phaseTrack').count()==1
     assert p.locator('.phaseBar').count()>=1
     p.click('#closeHistory')

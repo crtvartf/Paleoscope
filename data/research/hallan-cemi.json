@@ -78,6 +78,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "hallan-cemi-8d7052de",
+      "kind": "observation",
+      "note": "Two round buildings about 6 m across contained stone benches and plastered hearths. One contained a wild cattle skull.",
+      "old": -1,
+      "part": "",
+      "place": "Hallan Çemi",
+      "quote": "stone benches and plastered hearths",
+      "source": {
+        "class": "curated",
+        "credit": "Brian L. Peasnall · Penn Museum, 2002",
+        "title": "Intricacies of Hallan Çemi",
+        "url": "https://www.penn.museum/sites/expedition?p=6557"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "hallan-cemi-8fd265d0",
       "kind": "observation",
@@ -115,7 +135,8 @@
     {
       "author": "researcher",
       "glyphs": [
-        "house"
+        "house",
+        "stonetype"
       ],
       "id": "hallan-cemi-b11d4b8c",
       "kind": "observation",
@@ -151,6 +172,18 @@
         "url": "https://www.penn.museum/sites/expedition/intricacies-of-hallan-cemi"
       },
       "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "Brian L. Peasnall · Penn Museum, 2002",
+      "label": "Excavated circular buildings and flagstone floor",
+      "url": "https://www.penn.museum/sites/expedition/files/2002/03/excavation-hallan-cemi.jpg"
+    },
+    {
+      "credit": "Brian L. Peasnall · Penn Museum, 2002",
+      "label": "Regional map of early Neolithic settlements",
+      "url": "https://www.penn.museum/sites/expedition/files/2002/03/early-neolithic-sites.jpg"
     }
   ],
   "site": "Hallan Çemi"

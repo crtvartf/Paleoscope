@@ -62,7 +62,7 @@ document.addEventListener('sourceschange',e=>{
 export function gallery(site,items,total,records=null){
   const strip=$('#photoStrip')
   const photos=items.filter(item=>item.frame||item.thumbnail).slice(0,3)
-  if(!photos.length)return
+  if(!total)return
   const button=document.createElement('button')
   button.setAttribute('aria-label','Browse sourced images of '+site)
   button.onclick=()=>openLibrary(site,'Images','',null,records)
@@ -70,12 +70,15 @@ export function gallery(site,items,total,records=null){
     const image=new Image()
     image.alt=image.title=photo.label
     image.loading='lazy';image.referrerPolicy='no-referrer'
-    image.onerror=()=>{image.remove();if(!button.querySelector('img'))strip.replaceChildren()}
+    image.onerror=()=>{
+      image.remove()
+      if(!button.querySelector('img'))caption.textContent='Image sources · '+total
+    }
     image.src=photo.thumbnail||'/api/thumbnail?frame='+encodeURIComponent(photo.frame)
     button.append(image)
   }
   const caption=document.createElement('span')
-  caption.textContent='Gallery · '+total
+  caption.textContent=(photos.length?'Gallery':'Image sources')+' · '+total
   button.append(caption)
   strip.append(button)
 }

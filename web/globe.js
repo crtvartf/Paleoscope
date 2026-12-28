@@ -293,7 +293,7 @@ export function update(list,features,labels,active,open,group,placeCard){
   names=labels
   // Sites with a lower data rank claim their label space first; unranked sites keep catalogue order.
   const rank=s=>s===active?-1e12:Number.isFinite(s.rank)?s.rank:1e9
-  sites=list.filter(s=>!s.areaOnly).sort((a,b)=>rank(a)-rank(b))
+  sites=[...list].sort((a,b)=>rank(a)-rank(b))
   const parents=new Map()
   for(const parent of list){
     for(const place of parent.places||[]){
@@ -306,7 +306,8 @@ export function update(list,features,labels,active,open,group,placeCard){
   for(const s of sites){
     const el=s.el=document.createElement('button')
     el.className='pin'+(s.site?' landmark':'')+(s.form?' megalith':'')+(s===active?' chosen':'')
-    const label=document.createElement('span');label.textContent=s.name;el.append(label)
+    if(s.areaOnly)el.classList.add('areaMarker')
+    const label=document.createElement('span');label.textContent=s.name+(s.areaOnly?' · Area':'');el.append(label)
     if(s.tags.length){
       el.classList.add('engraved')
       el.insertAdjacentHTML('beforeend',glyph(s.tags[0]))
@@ -322,7 +323,7 @@ export function update(list,features,labels,active,open,group,placeCard){
     tip.className='pinInfo'
     tip.textContent=s.site?s.site+" · "+symbols[s.tags[0]]:[s.country,symbols[s.tags[0]]||kind(s),s.match.display+(s.match.phase.old==null?'':' BP'),s.match.label].filter(Boolean).join(' · ')
     label.append(tip)
-    el.setAttribute('aria-label',s.name);el.onclick=s.site?()=>placeCard(parents.get(s),s):()=>open(s)
+    el.setAttribute('aria-label',s.name+(s.areaOnly?', approximate area':''));el.onclick=s.site?()=>placeCard(parents.get(s),s):()=>open(s)
     wrap.prepend(el)
   }
   draw()

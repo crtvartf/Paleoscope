@@ -1,0 +1,161 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baiae-4c929cd4",
+      "kind": "interpretation",
+      "note": "The park attributes submergence to gradual vertical ground movement in the volcanic area.",
+      "old": -1,
+      "part": "",
+      "place": "Baiae",
+      "quote": "ancient coastal strip suffered a sinking",
+      "source": {
+        "class": "curated",
+        "credit": "Parco archeologico sommerso di Baia",
+        "title": "History of the submerged park",
+        "url": "https://www.parcoarcheologicosommersodibaia.it/en/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "mosaic",
+        "house"
+      ],
+      "id": "baiae-528d7c9f",
+      "kind": "observation",
+      "note": "Black and white tesserae form hexagons in a room beside the central atrium of the Villa a Protiro.",
+      "old": -1,
+      "part": "",
+      "place": "Baiae",
+      "quote": "black and white tiles that create a hexagonal pattern",
+      "source": {
+        "class": "curated",
+        "credit": "Baia Submerged Archaeological Park",
+        "title": "Villa with Prothyrum Entrance",
+        "url": "https://www.parcoarcheologicosommersodibaia.it/en/the-dives/the-villa-with-prothyrum-entrance/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "baiae-827f7670",
+      "kind": "observation",
+      "note": "A villa with decorated floors faced a road near shops, fishponds and piers.",
+      "old": -1,
+      "part": "",
+      "place": "Baiae",
+      "quote": "fish ponds and piers",
+      "source": {
+        "class": "curated",
+        "credit": "Parco archeologico sommerso di Baia",
+        "title": "History of the submerged park",
+        "url": "https://www.parcoarcheologicosommersodibaia.it/en/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "statue"
+      ],
+      "id": "baiae-9b2f0edb",
+      "kind": "observation",
+      "note": "Two sculptures remained in the apse of a rectangular room when a storm exposed them.",
+      "old": -1,
+      "part": "Punta Epitaffio",
+      "place": "Baiae",
+      "quote": "apse of a rectangular building",
+      "source": {
+        "class": "curated",
+        "credit": "Parco archeologico sommerso di Baia",
+        "title": "History of the submerged park",
+        "url": "https://www.parcoarcheologicosommersodibaia.it/en/history/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "statue"
+      ],
+      "id": "baiae-aaa815d7",
+      "kind": "observation",
+      "note": "In the nymphaeum a water channel followed the room perimeter, with four statue niches in each side wall.",
+      "old": -1,
+      "part": "",
+      "place": "Baiae",
+      "quote": "a water channel ran around the perimeter",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Baiae",
+        "url": "https://en.wikipedia.org/wiki/Baiae"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "baiae-b4e8d72f",
+      "kind": "observation",
+      "note": "Buildings opened onto a paved road that now lies about 6 m deep off Punta Epitaffio.",
+      "old": -1,
+      "part": "",
+      "place": "Baiae",
+      "quote": "A paved road flanked by buildings",
+      "source": {
+        "class": "curated",
+        "credit": "Parco archeologico sommerso di Baia",
+        "title": "History of the submerged park",
+        "url": "https://www.parcoarcheologicosommersodibaia.it/en/history/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "Baia Submerged Archaeological Park",
+      "label": "Detail of an underwater mosaic in the park",
+      "url": "https://www.parcoarcheologicosommersodibaia.it/wp-content/uploads/2021/12/villa-dei-pisoni-parco-sommerso-baia-l.jpg"
+    },
+    {
+      "credit": "Baia Submerged Archaeological Park",
+      "label": "Snorkeller above the submerged ruins",
+      "url": "https://www.parcoarcheologicosommersodibaia.it/wp-content/uploads/2021/12/snorkeling-underwater-archaeological-park-baia-l.jpg"
+    },
+    {
+      "author": "Ruthven",
+      "credit": "Ruthven · CC0",
+      "label": "Statue from the nymphaeum at Punta Epitaffio",
+      "license": "CC0",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Parco_archeologico_di_Baia_-_Ninfeo_punta_Epitaffio_6_-_statua_Dionisio_con_corona_d%27Edera.jpg/500px-Parco_archeologico_di_Baia_-_Ninfeo_punta_Epitaffio_6_-_statua_Dionisio_con_corona_d%27Edera.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Parco_archeologico_di_Baia_-_Ninfeo_punta_Epitaffio_6_-_statua_Dionisio_con_corona_d%27Edera.jpg"
+    },
+    {
+      "author": "Mentnafunangann",
+      "credit": "Mentnafunangann · CC BY-SA 3.0",
+      "label": "Sosandra sector of the Roman complex above the bay",
+      "license": "CC BY-SA 3.0",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Settore_di_Sosandra_20.JPG/500px-Settore_di_Sosandra_20.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Settore_di_Sosandra_20.JPG"
+    },
+    {
+      "author": "Mentnafunangann",
+      "credit": "Mentnafunangann · CC BY-SA 3.0",
+      "kind": "Images",
+      "label": "Baiae · Mosaic in the baths of Venus",
+      "license": "CC BY-SA 3.0",
+      "place": "Baiae",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Settore_delle_Terme_di_Venere_1.JPG/500px-Settore_delle_Terme_di_Venere_1.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Settore_delle_Terme_di_Venere_1.JPG"
+    }
+  ],
+  "site": "Baiae"
+}

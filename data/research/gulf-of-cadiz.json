@@ -1,0 +1,202 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gulf-of-cadiz-35121f61",
+      "kind": "interpretation",
+      "note": "Donnellan’s team reports large features about 20 m below the surface. The photographs show long edges with heavy marine growth. They provide no construction date.",
+      "old": -1,
+      "part": "",
+      "place": "Gulf of Cádiz",
+      "quote": "around 65 feet below the surface",
+      "source": {
+        "class": "curated",
+        "credit": "Michael Donnellan · Internewscast, July 2025",
+        "title": "Underwater photographs from the Cádiz expedition",
+        "url": "https://internewscast.com/news/archaeologist-announces-discovery-of-atlantis-backed-by-video-evidence/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gulf-of-cadiz-354af385",
+      "kind": "interpretation",
+      "note": "The team considers a tsunami origin possible, with later reworking by bottom currents. The source of the sand remains uncertain.",
+      "old": -1,
+      "part": "",
+      "place": "Gulf of Cádiz",
+      "quote": "the source areas of the sandy sediments remain unclear",
+      "source": {
+        "class": "curated",
+        "credit": "Takashimizu et al. · Marine Geology · 2016",
+        "title": "Reworked tsunami deposits by bottom currents: Circumstantial evidences from Late Pleistocene to Early Holocene in the Gulf of Cádiz",
+        "url": "https://doi.org/10.1016/j.margeo.2015.09.009"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gulf-of-cadiz-7f3197b6",
+      "kind": "interpretation",
+      "note": "Donnellan interprets the broken alignments as fallen walls and the intervening gaps as channels. The photographs alone cannot establish that people built them.",
+      "old": -1,
+      "part": "",
+      "place": "Gulf of Cádiz",
+      "quote": "smaller walls toppled across the seabed",
+      "source": {
+        "class": "curated",
+        "credit": "Michael Donnellan · Internewscast, July 2025",
+        "title": "Underwater photographs from the Cádiz expedition",
+        "url": "https://internewscast.com/news/archaeologist-announces-discovery-of-atlantis-backed-by-video-evidence/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gulf-of-cadiz-ac5b43e0",
+      "kind": "interpretation",
+      "note": "The presenter interprets scans from about 3–5 km offshore as a possible ruined city. The episode withholds the scans, so viewers cannot verify that interpretation.",
+      "old": -1,
+      "part": "",
+      "place": "Gulf of Cádiz",
+      "quote": "destroyed ancient city",
+      "source": {
+        "class": "independent",
+        "credit": "The Cosmic Summit · English automatic captions",
+        "title": "Atlantis in Spain: Gulf of Cadiz Tsunami Evidence with Michael Donnellan",
+        "url": "https://www.youtube.com/watch?v=JisPJMKCNBU&t=99s"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gulf-of-cadiz-c695facf",
+      "kind": "observation",
+      "note": "At a roadside exposure, Donnellan breaks up reddish sediment and points out shell fragments. The exposure is on land.",
+      "old": -1,
+      "part": "",
+      "place": "Gulf of Cádiz",
+      "quote": "shells and broken material",
+      "source": {
+        "class": "independent",
+        "credit": "The Cosmic Summit · English automatic captions",
+        "title": "Atlantis in Spain: Gulf of Cadiz Tsunami Evidence with Michael Donnellan",
+        "url": "https://www.youtube.com/watch?v=JisPJMKCNBU&t=193s"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gulf-of-cadiz-c707eb8c",
+      "kind": "observation",
+      "note": "The documentary team places the search between Sanlúcar de Barrameda and Cádiz without publishing precise coordinates.",
+      "old": -1,
+      "part": "",
+      "place": "Gulf of Cádiz",
+      "quote": "en algún punto entre Sanlúcar y la capital gaditana",
+      "source": {
+        "class": "independent",
+        "credit": "20minutos · 2023",
+        "title": "Un documental sigue la búsqueda de la Atlántida en la costa de Cádiz",
+        "url": "https://www.20minutos.es/noticia/5179589/0/documental-sigue-busqueda-atlantida-costa-cadiz/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gulf-of-cadiz-cdb14e4d",
+      "kind": "interpretation",
+      "note": "Donnellan suggests stones in a second exposure form a floor. The footage gives no independent date for their placement.",
+      "old": -1,
+      "part": "",
+      "place": "Gulf of Cádiz",
+      "quote": "like a floor",
+      "source": {
+        "class": "independent",
+        "credit": "The Cosmic Summit · English automatic captions",
+        "title": "Atlantis in Spain: Gulf of Cadiz Tsunami Evidence with Michael Donnellan",
+        "url": "https://www.youtube.com/watch?v=JisPJMKCNBU&t=618s"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "gulf-of-cadiz-d80dabdc",
+      "kind": "observation",
+      "note": "Offshore drill cores contain sand layers from three different periods. These dates apply to the sediments and cannot date the proposed structures.",
+      "old": -1,
+      "part": "",
+      "place": "Gulf of Cádiz",
+      "quote": "the YSL formed at three distinct times",
+      "source": {
+        "class": "curated",
+        "credit": "Takashimizu et al. · Marine Geology · 2016",
+        "title": "Reworked tsunami deposits by bottom currents: Circumstantial evidences from Late Pleistocene to Early Holocene in the Gulf of Cádiz",
+        "url": "https://doi.org/10.1016/j.margeo.2015.09.009"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "submerged"
+      ],
+      "id": "gulf-of-cadiz-43397b16",
+      "kind": "observation",
+      "note": "Josep Guijarro describes submerged stone blocks roughly the size of a small car in the expedition footage. This is a visual estimate. Marine growth obscures the joints, so the photographs do not establish polygonal fitting.",
+      "old": -1,
+      "part": "",
+      "place": "Gulf of Cádiz",
+      "quote": "enormes bloques de piedra del tamaño de un coche pequeño",
+      "source": {
+        "class": "curated",
+        "credit": "Josep Guijarro · Espacio Misterio",
+        "title": "Hallan las ruinas del templo a Poseidón bajo las aguas de Cádiz",
+        "url": "https://www.espaciomisterio.com/historia-oculta/hallan-ruinas-templo-poseidon-bajo-aguas-cadiz_59085"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "Michael Donnellan · published by Daily Mail, July 2025",
+      "label": "Long straight edge with marine growth · interpreted by the team as a wall",
+      "url": "https://i.dailymail.co.uk/1s/2025/07/01/21/99889111-14862193-Massive_structures_were_found_around_65_feet_below_the_surface_T-a-35_1751401316613.jpg"
+    },
+    {
+      "credit": "Michael Donnellan · published by Daily Mail, July 2025",
+      "label": "Gap between raised features on the seabed",
+      "url": "https://i.dailymail.co.uk/1s/2025/07/01/17/99899539-14862193-Over_20_dives_Donnellan_and_his_team_uncovered_even_more_tantali-a-36_1751388868464.jpg"
+    },
+    {
+      "credit": "Michael Donnellan · published by Daily Mail, July 2025",
+      "label": "Parallel rock faces seen along a submerged passage",
+      "url": "https://i.dailymail.co.uk/1s/2025/07/01/20/99889113-14862193-Between_the_walls_sat_intricately_carved_canals_and_at_the_cente-a-27_1751397565687.jpg"
+    },
+    {
+      "author": "Serg!o",
+      "credit": "Serg!o · Public domain",
+      "label": "Landsat view of the Gulf of Cádiz, regional context only",
+      "license": "Public domain",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Golfo_de_C%C3%A1diz_-_ic_Landsat.jpg/500px-Golfo_de_C%C3%A1diz_-_ic_Landsat.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Golfo_de_C%C3%A1diz_-_ic_Landsat.jpg"
+    }
+  ],
+  "record": {
+    "area": true,
+    "country": "Spain",
+    "lat": 36.7,
+    "lon": -6.5,
+    "summary": "Off the coast between Sanlúcar de Barrameda and Cádiz, divers photographed long edges covered in marine growth and narrow gaps between raised rock faces. Michael Donnellan interprets them as walls and channels about 20 m below the surface. Their age and origin remain open."
+  },
+  "site": "Gulf of Cádiz"
+}

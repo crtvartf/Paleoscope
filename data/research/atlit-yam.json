@@ -63,7 +63,6 @@
     {
       "author": "researcher",
       "glyphs": [
-        "tool",
         "point"
       ],
       "id": "atlit-yam-7adb436c",
@@ -100,6 +99,27 @@
         "url": "https://en.wikipedia.org/wiki/Atlit_Yam"
       },
       "young": 7000
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "circle"
+      ],
+      "id": "atlit-yam-a653f665",
+      "kind": "observation",
+      "note": "Seven large stones form a semicircle around a freshwater spring. The reported weight is about 600 kg per stone.",
+      "old": -1,
+      "part": "",
+      "place": "Atlit Yam",
+      "quote": "seven 600 kg",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Atlit Yam",
+        "url": "https://en.wikipedia.org/wiki/Atlit_Yam"
+      },
+      "young": -1
     },
     {
       "author": "researcher",

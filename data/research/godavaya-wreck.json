@@ -1,0 +1,128 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged",
+        "shipwreck"
+      ],
+      "id": "godavaya-wreck-008687d4",
+      "kind": "observation",
+      "note": "Divers found stone benches, pottery and glass ingots together at roughly 33 m depth.",
+      "old": -1,
+      "part": "",
+      "place": "Godavaya wreck",
+      "quote": "approximately 33 m",
+      "source": {
+        "class": "curated",
+        "credit": "Institute of Nautical Archaeology",
+        "title": "Godavaya ancient shipwreck excavation",
+        "url": "https://nauticalarch.org/projects/godavaya-ancient-shipwreck-excavation/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shipwreck"
+      ],
+      "id": "godavaya-wreck-45d36e0b",
+      "kind": "observation",
+      "note": "One early recovery was a blue glass ingot shaped like half a sphere.",
+      "old": -1,
+      "part": "",
+      "place": "Godavaya wreck",
+      "quote": "hemispherical blue glass ingot",
+      "source": {
+        "class": "curated",
+        "credit": "Institute of Nautical Archaeology",
+        "title": "Godavaya ancient shipwreck excavation",
+        "url": "https://nauticalarch.org/projects/godavaya-ancient-shipwreck-excavation/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon"
+      ],
+      "id": "godavaya-wreck-57bebd68",
+      "kind": "observation",
+      "note": "Radiocarbon measurements on wood give a provisional date between the second century BCE and the first century CE.",
+      "old": -1,
+      "part": "",
+      "place": "Godavaya wreck",
+      "quote": "wood samples were collected",
+      "source": {
+        "class": "curated",
+        "credit": "Institute of Nautical Archaeology",
+        "title": "Godavaya ancient shipwreck excavation",
+        "url": "https://nauticalarch.org/projects/godavaya-ancient-shipwreck-excavation/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tool"
+      ],
+      "id": "godavaya-wreck-8482f732",
+      "kind": "observation",
+      "note": "Two fishermen brought a bench-shaped worked stone to the attention of archaeologists in 2003.",
+      "old": -1,
+      "part": "",
+      "place": "Godavaya wreck",
+      "quote": "small stone quern or bench",
+      "source": {
+        "class": "curated",
+        "credit": "Institute of Nautical Archaeology",
+        "title": "Godavaya ancient shipwreck excavation",
+        "url": "https://nauticalarch.org/projects/godavaya-ancient-shipwreck-excavation/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "shipwreck",
+        "metal",
+        "ceramic"
+      ],
+      "id": "godavaya-wreck-941d92ad",
+      "kind": "observation",
+      "note": "The cargo includes glass and possible iron ingots alongside stone querns and ceramic bowls.",
+      "old": -1,
+      "part": "",
+      "place": "Godavaya wreck",
+      "quote": "ingots of iron and others of glass",
+      "source": {
+        "class": "curated",
+        "credit": "Institute of Nautical Archaeology",
+        "title": "Godavaya ancient shipwreck excavation",
+        "url": "https://nauticalarch.org/projects/godavaya-ancient-shipwreck-excavation/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "S. H. Snowden · Institute of Nautical Archaeology",
+      "label": "Diver above the wreck site",
+      "url": "https://nauticalarch.org/wp-content/uploads/2015/07/S.H.SNOWDEN_140325_6318.jpg"
+    },
+    {
+      "credit": "R. Muthucumarana · Department of Archaeology, Sri Lanka",
+      "label": "Inscribed bench or grinding stone from the wreck",
+      "url": "https://nauticalarch.org/wp-content/uploads/2015/07/Figure-2.jpg"
+    },
+    {
+      "author": "Sara Weerarathne",
+      "credit": "Sara Weerarathne · CC BY-SA 4.0",
+      "label": "The present shore at Godawaya near the wreck",
+      "license": "CC BY-SA 4.0",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Rainy_Beach.jpg/500px-Rainy_Beach.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Rainy_Beach.jpg"
+    }
+  ],
+  "site": "Godavaya wreck"
+}

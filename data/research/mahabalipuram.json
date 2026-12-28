@@ -42,6 +42,27 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "stonetype",
+        "submerged"
+      ],
+      "id": "mahabalipuram-2e02cc24",
+      "kind": "observation",
+      "note": "Dressed granite blocks have projecting joints. Divers also recorded steps leading up to a platform.",
+      "old": -1,
+      "part": "",
+      "place": "Mahabalipuram",
+      "quote": "blocks having joinery projections",
+      "source": {
+        "class": "curated",
+        "credit": "Sundaresh et al. · Indian Journal of Geo-Marine Sciences, 2014",
+        "title": "Shoreline changes along Tamil Nadu coast",
+        "url": "https://nopr.niscpr.res.in/bitstream/123456789/34426/1/IJMS%2043%287%29%201167-1176.pdf#page=3"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "mahabalipuram-3a7558c0",
       "kind": "phase",
@@ -217,6 +238,27 @@
     {
       "author": "researcher",
       "glyphs": [
+        "ashlar",
+        "submerged"
+      ],
+      "id": "mahabalipuram-8f7345fd",
+      "kind": "observation",
+      "note": "A wall about 25 m long and 65 cm wide survives in two to four courses in the offshore complex.",
+      "old": -1,
+      "part": "",
+      "place": "Mahabalipuram",
+      "quote": "65 cm in width with two to four courses",
+      "source": {
+        "class": "curated",
+        "credit": "Sundaresh et al. · Indian Journal of Geo-Marine Sciences, 2014",
+        "title": "Shoreline changes along Tamil Nadu coast",
+        "url": "https://nopr.niscpr.res.in/bitstream/123456789/34426/1/IJMS%2043%287%29%201167-1176.pdf#page=3"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "stonetype",
         "outcrop"
       ],
@@ -275,6 +317,21 @@
     }
   ],
   "images": [
+    {
+      "credit": "Sundaresh et al. · Indian Journal of Geo-Marine Sciences, 2014",
+      "label": "Dressed granite block with projecting joint · figure 3",
+      "url": "https://nopr.niscpr.res.in/bitstream/123456789/34426/1/IJMS%2043%287%29%201167-1176.pdf#page=3&zoom=100,85,364"
+    },
+    {
+      "credit": "Sundaresh et al. · Indian Journal of Geo-Marine Sciences, 2014",
+      "label": "Fallen wall offshore · figure 4",
+      "url": "https://nopr.niscpr.res.in/bitstream/123456789/34426/1/IJMS%2043%287%29%201167-1176.pdf#page=3&zoom=100,327,253"
+    },
+    {
+      "credit": "Sundaresh et al. · Indian Journal of Geo-Marine Sciences, 2014",
+      "label": "Diver above the steps to the platform · figure 5",
+      "url": "https://nopr.niscpr.res.in/bitstream/123456789/34426/1/IJMS%2043%287%29%201167-1176.pdf#page=3&zoom=100,316,506"
+    },
     {
       "author": "Thurika",
       "credit": "Thurika · CC BY-SA 2.0",

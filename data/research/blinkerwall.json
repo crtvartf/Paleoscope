@@ -1,0 +1,141 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "blinkerwall-08ebd63f",
+      "kind": "observation",
+      "note": "The alignment follows the edge of a former lake or bog. The sediment date concerns that landscape.",
+      "old": -1,
+      "part": "",
+      "place": "Blinkerwall",
+      "quote": "sunken shoreline of a paleolake",
+      "source": {
+        "class": "curated",
+        "credit": "Geersen et al. · PNAS · 2024",
+        "title": "A submerged Stone Age hunting architecture from the Western Baltic Sea",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38346187/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "submerged"
+      ],
+      "id": "blinkerwall-40ff1e8f",
+      "kind": "observation",
+      "note": "Acoustic mapping and photography recorded a submerged stone alignment at 21 m depth.",
+      "old": -1,
+      "part": "",
+      "place": "Blinkerwall",
+      "quote": "21 m water depth",
+      "source": {
+        "class": "curated",
+        "credit": "Geersen et al. · PNAS · 2024",
+        "title": "A submerged Stone Age hunting architecture from the Western Baltic Sea",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38346187/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "alignment"
+      ],
+      "id": "blinkerwall-4f093359",
+      "kind": "observation",
+      "note": "All ten of the heaviest stones lie where the line changes direction.",
+      "old": -1,
+      "part": "",
+      "place": "Blinkerwall",
+      "quote": "the ten heaviest stones",
+      "source": {
+        "class": "curated",
+        "credit": "Geersen et al. · PNAS · 2024",
+        "title": "A submerged Stone Age hunting architecture from the Western Baltic Sea",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895374/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "alignment"
+      ],
+      "id": "blinkerwall-6f81ca4f",
+      "kind": "observation",
+      "note": "Most of the 1,673 stones along the 971 m alignment stand less than a metre high.",
+      "old": -1,
+      "part": "",
+      "place": "Blinkerwall",
+      "quote": "1,673 individual stones",
+      "source": {
+        "class": "curated",
+        "credit": "Geersen et al. · PNAS · 2024",
+        "title": "A submerged Stone Age hunting architecture from the Western Baltic Sea",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38346187/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "blinkerwall-94cad478",
+      "kind": "interpretation",
+      "note": "The proposed function is a barrier that channelled reindeer. Its age is inferred from the landscape and animal history.",
+      "old": -1,
+      "part": "",
+      "place": "Blinkerwall",
+      "quote": "hunting the Eurasian reindeer",
+      "source": {
+        "class": "curated",
+        "credit": "Geersen et al. · PNAS · 2024",
+        "title": "A submerged Stone Age hunting architecture from the Western Baltic Sea",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38346187/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "alignment"
+      ],
+      "id": "blinkerwall-fe864e28",
+      "kind": "observation",
+      "note": "A sharp turn in the alignment coincides with a boulder whose estimated mass is 11.4 tonnes. The measurement does not establish that people moved it.",
+      "old": -1,
+      "part": "",
+      "place": "Blinkerwall",
+      "quote": "calculated weight of 11,389 kg",
+      "source": {
+        "class": "curated",
+        "credit": "Geersen et al. · PNAS · 2024",
+        "title": "A submerged Stone Age hunting architecture from the Western Baltic Sea",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895374/#fig03"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "credit": "Philipp Hoy and J. Auer · Geersen et al., PNAS",
+      "label": "Photogrammetric model near the western boulder · figure 4",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895374/#fig04"
+    },
+    {
+      "credit": "Geersen et al. · PNAS · 2024",
+      "label": "Multibeam maps showing bends in the stone line · figure 3",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10895374/#fig03"
+    },
+    {
+      "author": "Ch.Pagenkopf",
+      "credit": "Ch.Pagenkopf · CC BY-SA 3.0",
+      "label": "Regional coastline at Salzhaff on the Bay of Mecklenburg",
+      "license": "CC BY-SA 3.0",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Am_Salzhaff_2.JPG/500px-Am_Salzhaff_2.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Am_Salzhaff_2.JPG"
+    }
+  ],
+  "site": "Blinkerwall"
+}

@@ -11,8 +11,8 @@ const types={personal:'Your hypothesis',hypothesis:'Alternative date',reference:
 export function setupHistory(sites,fold,closePanels,selected){
   const dock=el('historyDock'),tracks=el('tracks'),axis=el('axis'),info=el('phaseInfo')
   const sea=el('sea'),compare=el('compareSite'),results=el('compareResults')
-  let pinned=[],expanded,all,end=0,span=24000,focus
-  const x=age=>100*(end+span-age)/span
+  let pinned=[],expanded,all,span=24000,focus
+  const x=age=>100*(span-age)/span
   const date=age=>num(age)+' BP'
   const range=p=>p.old==null?'Undated':'≈ '+(p.old===p.young?'':num(p.old)+'–')+date(p.young)
   const choice=document.createElement('select')
@@ -25,7 +25,7 @@ export function setupHistory(sites,fold,closePanels,selected){
     choice.selectedIndex=group.indexOf(p)
     choice.onchange=()=>show(site,group[choice.selectedIndex],group)
     info.scrollTop=0
-    info.querySelector('strong').textContent=site.name+' · '+p.subject
+    info.querySelector('strong').textContent=p.subject===site.name?site.name:site.name+' · '+p.subject
     info.querySelector('small').textContent=[range(p),types[p.status],p.basis].join(' · ')
     const texts=info.querySelectorAll('p'),links=info.querySelectorAll('a')
     for(const [i,url] of [p.source,p.response].entries()){
@@ -40,7 +40,7 @@ export function setupHistory(sites,fold,closePanels,selected){
     el('zoomPhase').hidden=p.old==null
     el('zoomPhase').onclick=()=>{
       const pad=Math.max(50,Math.round((p.old-p.young)*.25))
-      view(p.young-pad,p.old-p.young+pad*2)
+      view(p.old+pad)
     }
     el('phaseEarth').hidden=p.old==null||mid>24000
     el('phaseEarth').onclick=()=>{
@@ -83,7 +83,7 @@ export function setupHistory(sites,fold,closePanels,selected){
       const pixel=100/Math.max(1,axis.clientWidth)
       let more=0
       for(const [i,p] of records.entries()){
-        const title=p.subject+' · '+(p.old==null?'':p.old===p.young?'Point · ':'Period · ')+range(p)
+        const title=p.subject+' · '+(p.old==null?'':p.old===p.young?'Single date · ':'Period · ')+range(p)
         if(expanded===site&&all!==site&&!shown(p,i))more++
         else if(expanded===site){
           const caption=document.createElement('button')
@@ -92,7 +92,7 @@ export function setupHistory(sites,fold,closePanels,selected){
           caption.onclick=()=>show(site,p)
           tracks.append(caption)
         }
-        if(p.old==null||p.old<end||p.young>end+span)continue
+        if(p.old==null||p.young>span)continue
         const start=clamp(x(p.old),0,100),stop=clamp(x(p.young),0,100)
         const last=marks.at(-1)
         if(last&&start<=last.stop+12*pixel){
@@ -130,12 +130,12 @@ export function setupHistory(sites,fold,closePanels,selected){
     cursor.value=age
     el('chronoAge').textContent=age?date(age):'Today'
     el('earthText').textContent=el('level').textContent
-    const inside=age>=end&&age<=end+span
+    const inside=age<=span
     dock.style.setProperty('--cursor',inside?x(age)+'%':'-100%')
     cursor.classList.toggle('outside',!inside)
   }
   function curve(){
-    const low=Math.ceil(end/50)*50,high=Math.min(24000,Math.floor((end+span)/50)*50)
+    const low=0,high=Math.min(24000,Math.floor((span)/50)*50)
     const points=[]
     if(high>=low){
       const samples=[high]
@@ -156,7 +156,7 @@ export function setupHistory(sites,fold,closePanels,selected){
     sea.value=cursor.value
     sea.dispatchEvent(new Event('input'))
   }
-  // The range covers only the visible dates. Holding past either edge widens the window on that side.
+  // The range covers only the visible dates. Dragging past the left edge extends the past. Today stays fixed.
   const rail=el('earthRail')
   cursor.onpointerdown=e=>{
     if(e.button!==0||!e.isPrimary||rail.onpointermove)return
@@ -168,20 +168,16 @@ export function setupHistory(sites,fold,closePanels,selected){
       if(dock.hidden||!rail.hasPointerCapture(e.pointerId))return
       const rect=rail.getBoundingClientRect()
       const fraction=(clientX-rect.left)/rect.width
-      const direction=fraction<=0?1:fraction>=1?-1:0
+      const direction=fraction<=0?1:0
       const speed=Math.max(500,Math.min(span,24000))*(.25+Math.min(1,Math.abs(fraction-clamp(fraction,0,1))*5))
       carry=direction?carry+direction*speed*Math.min(80,now-last)/1000:0
       last=now
       const shift=Math.trunc(carry/50)*50
       if(shift){
         carry-=shift
-        // Widen the window toward the drag and keep the far edge fixed, so the compared sites stay on screen and shrink.
-        const top=end+span
-        const low=direction>0?end:Math.max(0,end+shift)
-        const size=direction>0?Math.min(Math.max(span,24000-end),span+shift):top-low
-        if(low!==end||size!==span)view(low,size)
+        if(span<24000)view(Math.min(24000,span+shift))
       }
-      const age=clamp(Math.round((end+span*(1-fraction))/50)*50,+cursor.min,+cursor.max)
+      const age=clamp(Math.round((span*(1-fraction))/50)*50,+cursor.min,+cursor.max)
       if(age!==+sea.value){cursor.value=age;cursor.oninput()}
       if(direction)frame=requestAnimationFrame(scrub)
     }
@@ -205,26 +201,22 @@ export function setupHistory(sites,fold,closePanels,selected){
     const n=axis.clientWidth<540?2:4
     for(let i=0;i<=n;i++){
       const tick=document.createElement('span')
-      tick.textContent=date(Math.round(end+span*(1-i/n)))
+      tick.textContent=i===n?'Today':date(Math.round(span*(1-i/n)))
       tick.style.left=100*i/n+'%'
       axis.append(tick)
     }
     curve()
   }
-  function view(low,size){
+  function view(size){
     span=clamp(Math.round(size),100,max)
-    end=clamp(Math.round(low),0,max-span)
     info.hidden=true
     draw()
   }
   function fit(){
     const records=pinned.flatMap(s=>phases(s)).filter(p=>p.old!=null)
-    let low=records.length?Math.min(...records.map(p=>p.young)):0
-    let high=records.length?Math.max(...records.map(p=>p.old)):24000
-    const pad=records.length?Math.max(100,Math.round((high-low)*.12)):0
-    const unit=10**Math.max(0,Math.floor(Math.log10(high-low+2*pad))-1)
-    const start=Math.max(0,Math.floor((low-pad)/unit)*unit)
-    view(start,Math.ceil((high+pad-start)/(unit*4))*unit*4)
+    const oldest=records.length?Math.max(...records.map(p=>p.old)):24000
+    const unit=10**Math.max(0,Math.floor(Math.log10(Math.max(100,oldest)))-1)
+    view(Math.ceil(oldest*1.05/unit)*unit)
   }
   function clearSearch(){
     compare.value=''
@@ -289,21 +281,17 @@ export function setupHistory(sites,fold,closePanels,selected){
   }
   el('expandTime').onclick=()=>open(selected())
   el('closeHistory').onclick=close
-  function zoom(factor,anchor=.5){
-    const size=clamp(span*factor,100,max)
-    view(end+(span-size)*(1-anchor),size)
-  }
   el('fitHistory').onclick=fit
   el('sharedRuler').onwheel=e=>{
     e.preventDefault()
-    zoom(e.deltaY>0?1.25:.8,(e.clientX-axis.getBoundingClientRect().left)/axis.clientWidth)
+    view(span*(e.deltaY>0?1.25:.8))
   }
   axis.onpointerdown=e=>{
     if(e.button!==0)return
-    const initial=end
+    const initial=span
     axis.setPointerCapture(e.pointerId)
     axis.onpointermove=ev=>{
-      if(ev.pointerId===e.pointerId)view(initial+(ev.clientX-e.clientX)*span/axis.clientWidth,span)
+      if(ev.pointerId===e.pointerId)view(initial*2**((e.clientX-ev.clientX)/axis.clientWidth))
     }
     axis.onlostpointercapture=()=>axis.onpointermove=null
   }

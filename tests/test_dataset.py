@@ -363,6 +363,18 @@ class Serving(unittest.TestCase):
         images = [i for i in dataset.library_items(doc) if i['kind'] == 'Images']
         self.assertEqual([i['label'] for i in images], ['Bare'])
 
+    def test_local_report_photo_stays_out_of_public_rows(self):
+        doc = self.doc()
+        image = doc['images'][0]
+        del image['thumbnail']
+        with tempfile.TemporaryDirectory() as tmp, patch.object(atlas, 'MEDIA', Path(tmp)):
+            photo = dataset.preview_path(image['url'])
+            photo.touch()
+            payload = dict(counts={}, items=[], total=0, size=10)
+            dataset.extra_library(payload, 'Baalbek', 'Images', '', 1, {'Baalbek': doc})
+            self.assertEqual(payload['items'][0]['thumbnail'], '/media/' + photo.name)
+            self.assertNotIn('thumbnail', dataset.library_items(doc)[0])
+
     def test_extra_library_pages_and_counts(self):
         payload = dict(size=2, total=1, items=[{}], counts={})
         dataset.extra_library(payload, 'Baalbek', 'Features', '', 1, {'Baalbek': self.doc()})

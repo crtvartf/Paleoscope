@@ -2,9 +2,7 @@
   "claims": [
     {
       "author": "researcher",
-      "glyphs": [
-        "channel"
-      ],
+      "glyphs": [],
       "id": "doggerland-00cb07e9",
       "kind": "observation",
       "note": "A 3D seismic survey identified an extensive river system, named the Shotton River, draining the southeastern Dogger Bank area into the Outer Silver Pit lake.",
@@ -37,6 +35,27 @@
         "credit": "Jon Hill, Alexandros Avdis, Simon L. Mouradian, Gareth S. Collins et al. · 2017",
         "title": "Was Doggerland catastrophically flooded by the Mesolithic Storegga tsunami?",
         "url": "https://doi.org/10.48550/arxiv.1707.05593"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "carbon",
+        "point"
+      ],
+      "id": "doggerland-0a4dd48f",
+      "kind": "observation",
+      "note": "Direct radiocarbon measurements place 15 barbed points from Dutch Doggerland in the Mesolithic.",
+      "old": -1,
+      "part": "",
+      "place": "Doggerland",
+      "quote": "dates on 15 barbed points",
+      "source": {
+        "class": "curated",
+        "credit": "Aleo et al. · PLOS ONE, 2023",
+        "title": "The dynamic lives of osseous points from Late Palaeolithic/Early Mesolithic Doggerland",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288629"
       },
       "young": -1
     },
@@ -548,26 +567,6 @@
     {
       "author": "researcher",
       "glyphs": [
-        "submerged"
-      ],
-      "id": "doggerland-9b806404",
-      "kind": "interpretation",
-      "note": "The article concludes that the Anthropocene Ocean transforms masculine endurance into a sustained condition of shipwreck.",
-      "old": -1,
-      "part": "Shipwreck condition",
-      "place": "Doggerland",
-      "quote": "The article concludes that the Anthropocene Ocean transforms masculine endurance into a sustained condition of shipwreck.",
-      "source": {
-        "class": "curated",
-        "credit": "Selçuk ŞENTÜRK, Nurgül Gürsoy · 2026",
-        "title": "Masculinity at Sea: Environmental Exposure and Vulnerability in Doggerland",
-        "url": "https://doi.org/10.4312/an.59.1-2.51-65"
-      },
-      "young": -1
-    },
-    {
-      "author": "researcher",
-      "glyphs": [
         "layers"
       ],
       "id": "doggerland-9ba82ae6",
@@ -638,26 +637,6 @@
         "credit": "Hans Peeters · 2024",
         "title": "De ontdekking van Doggerland: de wetenschappelijke waarde van strandvondsten",
         "url": "https://doi.org/10.21827/pa.33.1-8"
-      },
-      "young": -1
-    },
-    {
-      "author": "researcher",
-      "glyphs": [
-        "submerged"
-      ],
-      "id": "doggerland-a48d4797",
-      "kind": "interpretation",
-      "note": "Ben Smith's 2019 novel Doggerland represents the North Sea as a dystopian maritime zone marked by ecological exhaustion and existential erosion.",
-      "old": -1,
-      "part": "Literary representation",
-      "place": "Doggerland",
-      "quote": "Ben Smith’s Doggerland (2019) represents the North Sea as a dystopian maritime zone marked by ecological exhaustion and existential erosion.",
-      "source": {
-        "class": "curated",
-        "credit": "Selçuk ŞENTÜRK, Nurgül Gürsoy · 2026",
-        "title": "Masculinity at Sea: Environmental Exposure and Vulnerability in Doggerland",
-        "url": "https://doi.org/10.4312/an.59.1-2.51-65"
       },
       "young": -1
     },
@@ -819,26 +798,6 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "submerged"
-      ],
-      "id": "doggerland-c9b01e50",
-      "kind": "interpretation",
-      "note": "In the novel two characters, the Old Man and the Boy, maintain a wind farm installation long after its technological and economic purpose has expired.",
-      "old": -1,
-      "part": "Wind farm installation",
-      "place": "Doggerland",
-      "quote": "The narrative follows two characters, the Old Man and the Boy, who are assigned to maintain a wind farm installation long after its technological and economic purpose has expired.",
-      "source": {
-        "class": "curated",
-        "credit": "Selçuk ŞENTÜRK, Nurgül Gürsoy · 2026",
-        "title": "Masculinity at Sea: Environmental Exposure and Vulnerability in Doggerland",
-        "url": "https://doi.org/10.4312/an.59.1-2.51-65"
-      },
-      "young": -1
-    },
-    {
-      "author": "researcher",
       "glyphs": [],
       "id": "doggerland-d2352a7e",
       "kind": "observation",
@@ -913,9 +872,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "midden"
-      ],
+      "glyphs": [],
       "id": "doggerland-d6d60fea",
       "kind": "observation",
       "note": "Kitchen middens and fishing-related tools from later groups such as the Ertebølle culture are cited as evidence of the transition.",
@@ -948,6 +905,27 @@
         "credit": "Robin G. Allaby, Rosie Ware, Becky Cribdon, Teri Hansford et al. · 2026",
         "title": "Early colonization before inundation consistent with northern glacial refugia in Southern Doggerland revealed by sedimentary ancient DNA",
         "url": "https://doi.org/10.1073/pnas.2508402123"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "point",
+        "tool"
+      ],
+      "id": "doggerland-e69ddda8",
+      "kind": "observation",
+      "note": "A study of wear and residues examined 17 barbed and unbarbed points from Dutch North Sea beaches.",
+      "old": -1,
+      "part": "",
+      "place": "Doggerland",
+      "quote": "a sample of 17 artefacts",
+      "source": {
+        "class": "curated",
+        "credit": "Aleo et al. · PLOS ONE, 2023",
+        "title": "The dynamic lives of osseous points from Late Palaeolithic/Early Mesolithic Doggerland",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288629"
       },
       "young": -1
     },
@@ -1202,6 +1180,11 @@
   ],
   "images": [
     {
+      "credit": "Aleo et al. · PLOS ONE · CC BY",
+      "label": "Barbed and unbarbed points from Dutch beaches · figure 1",
+      "url": "https://doi.org/10.1371/journal.pone.0288629.g001"
+    },
+    {
       "author": "Ogmios",
       "credit": "Ogmios · CC BY-SA 3.0",
       "kind": "Images",
@@ -1237,7 +1220,7 @@
     "country": "North Sea",
     "lat": 52.0,
     "lon": 3.0,
-    "summary": "A drowned plain under the southern North Sea, now covered by up to 22 m of sediment and water depths of tens of metres. Seismic surveys trace a buried landscape of river channels, lakes and dunes. Trawlers and dredgers have brought up peat, a barbed antler point 220 mm long, flint tools, and the bones of mammoth and other land animals. A sand layer in the buried channels records the Storegga tsunami.",
+    "summary": "Seismic surveys trace rivers, lakes and dunes beneath the southern North Sea. In 1931 a trawler lifted peat containing a barbed antler point 22 cm long. More points have washed onto Dutch beaches. Rising seas gradually divided the plain into islands. Sand buried in former river channels records the Storegga tsunami.",
     "wikipedia": "Doggerland"
   },
   "site": "Doggerland"

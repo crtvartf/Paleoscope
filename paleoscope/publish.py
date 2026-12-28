@@ -15,7 +15,7 @@ MODULES = """app areas backup board claims coast dates doggerland event-glyphs e
 glyphs grid grid-worker history impacts library moments notebook panels region relief sharing sites
 stills study terrain catalogue""".split()
 ASSETS = """OFL-cormorant.txt OFL-inter.txt OFL-mono.txt OFL-space.txt cormorant.woff2
-countries.json inter-ext.woff2 inter.woff2 mono.ttf relief.jpg shelf.png space.ttf terrain-credits.txt""".split()
+countries.json inter-ext.woff2 inter.woff2 mono.ttf relief.jpg relative-sea.png calibration.json shelf.png space.ttf terrain-credits.txt""".split()
 HEADERS = """/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
@@ -110,6 +110,10 @@ def build(out):
             for src in (web/'assets'/layer).iterdir():
                 if re.fullmatch(pattern,src.name):
                     copy(src,stage/'assets'/layer/src.name)
+        for key in json.loads((stage/'assets/calibration.json').read_text(encoding='utf8')):
+            if not re.fullmatch('[a-z0-9-]+',key):
+                raise ValueError('Invalid shelf tile name')
+            copy(web/'assets/shelf'/(key+'.png'),stage/'assets/shelf'/(key+'.png'))
         copy(web/'index.html',stage/'index.html')
         index=stage/'index.html'
         page=index.read_text(encoding='utf8').replace('<html lang="en">','<html lang="en" data-public>')
