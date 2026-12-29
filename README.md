@@ -1,35 +1,18 @@
 # Paleoscope
 
-Paleoscope is an open atlas of ancient sites and the catastrophes that shaped their world. A globe follows the last 24,000 years of changing coastlines and ice cover. Each site links what has been observed there to its sources: dates, features, monuments, photographs and cited research claims. Disputed ideas stay visible next to the evidence, each with its own citation. The app runs on the Python standard library and plain JavaScript, with no build step and no account.
+Paleoscope is an open, interactive atlas of ancient sites and changing landscapes. Move through **24,000 years** of coastlines and ice cover, trace former rivers and lakes, and compare the dates of archaeological sites with the evidence behind them.
 
-![Paleoscope at 12,900 years before present, showing northern European ice cover, exposed continental shelves and Mediterranean sites](docs/screenshots/ice-age.png)
+The public beta includes **442 sites**, **6,130 sourced research claims** and **five events** on the Earth timeline. You can explore the atlas without an account or API keys.
 
-*At 12,900 years before present, global sea level was about 65 metres below today. Teal shows the exposed shelf and pale blue shows modelled ice. The Younger Dryas onset is selected on the planetary timeline.*
+[Run locally](#run-it-locally) · [Explore ancient waters](#explore-ancient-waters) · [Atlas guide](docs/atlas.md) · [Host the beta](docs/hosting.md) · [Contribute](#contribute)
 
-## How it works
+![Younger Dryas onset on the timeline, with the exposed North Sea shelf and ice over Scandinavia](docs/screenshots/ice-age.png)
 
-Paleoscope is built on a few rules. They explain what you will see and how to read it.
-
-- **Observation comes before interpretation.** A site first shows what is there: its features, monuments, dates and photographs. Claims about what those mean are kept apart from them, so you can look before you read an argument.
-- **Every claim names its source.** A claim links to the page or paper it came from. Claims written by the researcher also carry a short quote, and are kept only if that quote appears word for word in the source.
-- **The app gives no verdicts.** It does not rank, approve or hide claims. Supporting, disputing and alternative readings sit side by side, so an idea most scholars reject appears next to its rebuttal, each with its own citation. Read the source before you rely on a claim.
-- **The landscape changes with the date.** The timeline covers the last 24,000 years. As you drag it, the coastlines and ice sheets move with sea level, and five catastrophes sit on it, from meltwater pulse 1A to the Mount Mazama eruption, each with the arguments about its dates, extent, effects and causes.
-- **Your own work stays on your machine.** Sites, notes and research you add are private to your browser and checkout until you export them. The public dataset changes only through a reviewed merge.
-
-## How to use it
-
-- **Find a place.** Search by name, country or feature, or pick feature glyphs such as tool marks or megalithic blocks to see where they occur. Set a date and choose **Hide younger sites** to see what already existed then.
-- **Explore ancient rivers and lakes.** Turn on **Layers → Ancient rivers & lakes** and choose Mega-Chad, the Sahara overview, Greater Adrar or the Richat Structure. Tap a lake, channel or sample to inspect the evidence.
-- **Compare ages.** Open **Chronology** to set the dated phases of several sites against each other and against the sea-level curve.
-- **Weigh the arguments.** Open a site's **Claims board** to lay out its claims, link those that support or challenge each other, and check each quote against its source.
-- **Follow a catastrophe.** Select an event on the timeline to see its outline, evidence, affected sites and claims.
-- **Research and contribute.** Research a site with your own model keys, then export what you found and propose it for the public dataset (see [Research with your own keys](#research-with-your-own-keys) and [Contribute](#contribute)).
-
-The dataset covers about two hundred sites and keeps growing, so the app shows the current counts. The formats are described in [Data files](docs/data.md).
+*At 12,900 BP, the atlas estimates global sea level at about 65 metres below today. Teal marks exposed shelf and pale blue shows modelled ice cover. The Earth timeline counts years before 1950.*
 
 ## Run it locally
 
-You need Python 3.11 or later and a modern browser. The offline test suite passes on Python 3.11 and 3.12. No other packages are needed.
+Use Python 3.11 or later and a modern browser. The app runs on the Python standard library and plain JavaScript with no build step.
 
 ```sh
 git clone https://github.com/crtvartf/Paleoscope.git paleoscope
@@ -37,7 +20,42 @@ cd paleoscope
 python3 atlas.py
 ```
 
-Open [http://127.0.0.1:8765](http://127.0.0.1:8765). Press Ctrl+C to stop the server. To use another port, run `python3 atlas.py --port 8800` or set `PORT=8800`; the server prints the address it serves. The first launch creates two private SQLite files in the checkout, `paleoscope.sqlite` and `paleoscope.core.sqlite`. Git ignores both. The globe, catalogue, ice and coastline layers work offline. Satellite imagery, close-up elevation tiles and photo previews load from external services. [Security and privacy](SECURITY.md) lists those services and what they can see.
+Open [the atlas](http://127.0.0.1:8765) or jump straight to [the Nile at 4,500 BP](http://127.0.0.1:8765/#bp=4500&rivers=1&river=ahramat) or [Greater Adrar at 8,800 BP](http://127.0.0.1:8765/#bp=8800&rivers=1&river=adrar&markers=0&blend=42). These links use the local server. Press Ctrl+C to stop it. To change the port, run `python3 atlas.py --port 8800` or set `PORT=8800`.
+
+The first launch creates two private SQLite files in the checkout, `paleoscope.sqlite` and `paleoscope.core.sqlite`. Git ignores both. The globe, catalogue, coastlines, ice and ancient waterways work offline. Satellite imagery, detailed elevation tiles and photo previews load from [external services](SECURITY.md#external-requests).
+
+To build the static beta, run `python3 -m paleoscope.publish local/public` with a new output directory. The [hosting guide](docs/hosting.md) explains how to serve the static website and what stays private.
+
+## Explore ancient waters
+
+Open **Layers → Ancient rivers & lakes** and choose **Sahara overview**. At 7,500 BP, look south of the Sahara for the two connected basins of Lake Mega-Chad. Move the timeline towards today to see which dated samples still overlap the selected year.
+
+![Sahara at 7,500 BP with Lake Mega-Chad, Lake Timbuktu, the Nile and river networks across North Africa](docs/screenshots/sahara.png)
+
+Solid lines follow mapped reaches. Dashes show inferred courses, including paths modelled from present terrain. Turquoise marks a broad date range, grey keeps undated or out-of-period features visible, and blue shows modern rivers. Lake shading represents a possible high-water extent. Tap a line, lake or sample to inspect its sources.
+
+| Choose a view | What to look for |
+| --- | --- |
+| **Ahramat** · 4,500 BP | Follow the former Nile branch past the pyramid fields. Look for gaps between mapped reaches. |
+| **Greater Adrar** · try 8,800 BP | Compare lake deposits at El Beyed, Ouadane and Tassarat. Their dates overlap, but whether the valleys carried water at the same time remains open. |
+| **Richat Structure** | Zoom into the rings to see smaller gullies. Tap the squares to examine the wadis and salt flats. |
+| **Mega-Chad** · 7,500 BP | Trace the connection between the Chad and Bodélé basins. Compare the reconstructed shoreline with the modern satellite image. |
+
+The layer includes five lake reconstructions and 1,209 dated observations at 462 locations. The [river and lake guide](docs/rivers.md) explains how the paths, lake footprints and age ranges were derived.
+
+## How to use it
+
+- **Find a site.** Search by name, country or evidence. Open **Features** to combine glyphs such as obelisks, submerged sites and megalithic blocks. Choose **Match all** to require every selection.
+- **Compare ages.** Open Giza, choose **Chronology** and add Saqqara. Bars mark periods and diamonds mark single date estimates. Today stays at the right edge as you widen the scale. [See the comparison](docs/screenshots/giza.png).
+- **Check a claim.** Open a site’s **Claims board** to compare observations and interpretations. Connect claims that support or challenge each other, then follow the citations to the original sources.
+- **Follow an event.** Select an icon on the Earth timeline to explore its evidence, affected sites and competing explanations.
+- **Explore Doggerland.** Choose **Countries & areas → Areas → Doggerland** to inspect [surveyed channels and sediment cores](docs/doggerland.md) beneath the North Sea.
+
+## How it works
+
+The site catalogue separates recorded observations from interpretations. Every research claim cites a source. The automated researcher also checks that a quoted passage appears in the source text. The atlas presents competing readings together so you can assess them yourself. See [Data files](docs/data.md) for the formats and date conventions.
+
+Personal sites, notes and boards live in your browser. **Private workspace → Save backup** downloads an encrypted copy. Back up before clearing browser data or switching devices. [Sharing a view](docs/atlas.md#sharing-and-backups) includes the map position, date and public selections while keeping notes and files private.
 
 ## Research with your own keys
 
@@ -62,7 +80,7 @@ python3 -m paleoscope.explore "Göbekli Tepe" --send     # research and write lo
 python3 -m paleoscope.explore --event "Younger Dryas" --topic impact   # a catastrophe, argued from every side
 ```
 
-The app offers the same research in a panel. Choose **Countries & areas → Areas → Research near map centre**, then **Preview sources**. Model calls start only when you choose **Run research**. Results go to your private local layer in `local/research/`. They appear in the site's claims marked **My research**. See the [research guide](docs/research.md) for details.
+The local app offers the same research in a panel. Choose **Countries & areas → Areas → Research near map centre**, then **Preview sources**. Model calls start only when you choose **Run research**. Results go to your private local layer in `local/research/`. They appear in the site's claims marked **My research**. See the [research guide](docs/research.md) for details.
 
 ## Contribute
 
@@ -80,7 +98,7 @@ Copyright (C) 2026 Paleoscope contributors.
 - **Data** in `data/` is licensed under CC BY-SA 4.0. This includes the research dataset in `data/research/` and the events in `data/events.json`. See [LICENSE-DATA](LICENSE-DATA).
 - **Quotes.** The verbatim quotes inside research claims are short quotations cited from their sources so that readers can check each claim. They are not covered by CC BY-SA 4.0. Their copyright stays with their authors.
 
-Third-party material keeps its own terms:
+Each third-party source retains its own terms.
 
 | Material | Files | Terms |
 | --- | --- | --- |

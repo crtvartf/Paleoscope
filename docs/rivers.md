@@ -59,6 +59,10 @@ Produced using Copernicus WorldDEM-90 © DLR e.V. 2010-2014 and © Airbus Defenc
 
 Select **Richat Structure** and follow the two valleys east of the rings. [CNES's Sentinel-2 interpretation](https://cnes.fr/geoimage/mauritanie-guelb-er-richat-loasis-de-ouadane-massif-de-ladrar) identifies the inner eastern salt flat as the terminus of Oued Akerdil and the outer one as the terminus of Oued Tililit. Sebkhet El Guelb lies southwest of the centre within the inner enclosure. Tap a square for the local evidence. These markers identify features approximately. They carry no water level or age.
 
+![Richat’s inner drainage and the separate wadis and salt flats along the eastern rim](screenshots/richat.png)
+
+*Look for Sebkhet El Guelb inside the rings and the two elongated salt flats to the east. [Satellite imagery credits](atlas.md#screenshot-credits).*
+
 [Fieldwork on the northern slopes](https://www.sciencedirect.com/science/article/pii/S0003552111000902) describes gravel deposited in pulses by torrents descending from sandstone cliffs to the plains of Akerdil and Bamouéré. Eleven AMS radiocarbon measurements on shells and calcite span approximately 15,000–7,730 BP as reported. The material dates do not fix individual channel ages or establish a period of continuous flow. The preset leaves the timeline unchanged and uses grey dashes at every date.
 
 All dashed paths here are modelled from present-day [Copernicus GLO-30](https://registry.opendata.aws/copernicus-dem/). The 1 arc-second surface covers the rings and adjacent plateau. We route to one of eight neighbouring cells, fill sinks up to 2.5 m deep and select catchments whose outlets fall within an ellipse centred on 21.119° N, 11.39° W with radii of 0.172° latitude and 0.222° longitude. This selection keeps separate interior depressions. A second pass interrupts lines where the relief across 19 × 19 cells is less than 1 m. Dunes and salt pans remain particularly uncertain.

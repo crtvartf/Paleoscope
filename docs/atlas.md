@@ -8,15 +8,15 @@
 
 **Explore Doggerland.** Choose **Countries & areas → Areas → Doggerland** to locate the North Sea survey. Select a channel or core to inspect the evidence. The [survey overlay](doggerland.md) spans several periods.
 
-**Open a site.** Choose Egypt, then Giza. Click the date to compare evidence, open a glyph to inspect its citations or use **Monuments → Show all 7 on map** to find individual pyramids, temples and the Osiris Shaft. **Finds** links to 3D scans. **Notebook** keeps personal notes and sources in your browser.
+**Open a site.** Choose Egypt, then Giza. Click the date to compare evidence, open a glyph to inspect its citations or use **Monuments → Show 16 places on map** to find individual pyramids, temples and the Osiris Shaft. **Finds** links to 3D scans. **Notebook** keeps personal notes and sources in your browser.
 
-![Egypt in satellite view with Giza selected and its photographs, evidence glyphs, date and site tabs open](screenshots/giza.png)
+![Giza’s gallery and evidence glyphs beside the Nile Delta, with Giza and Saqqara compared on the chronology panel](screenshots/giza.png)
 
 **Compare site histories.** Open Yumuktepe and choose [Chronology](#comparing-ages). Search for another site to compare its dates. Open the [Claims board](#claims-board) to drag claims onto the canvas, attach sources, write notes and connect competing interpretations.
 
 **Search by observation.** Open **Features** and select several glyphs. Try **Notable chemicals** and **Human remains**. Switch from **Match any** to **Match all** to narrow the results, then open **Sources** to compare citations.
 
-![The feature picker with colored glyphs for objects, human activity and water, and two features selected](screenshots/glyphs.png)
+![The Features panel with Notable chemicals and Human remains selected under Match any](screenshots/glyphs.png)
 
 **Open a catastrophe.** Select an event icon below the timeline, such as the Storegga tsunami, to see its outline, affected sites, evidence and [claims](#exploring-an-event).
 
@@ -89,7 +89,7 @@ Each row in `data/features.psv` links one observation and URL to one or more gly
 
 ## Places within sites
 
-Choose **Giza → Monuments → Show all 7 on map** to frame the complex in country view. The country map automatically switches between a site and its places as you zoom. A place has its own source, description, glyphs and personal observations. The parent shows each glyph once. Open it for site and monument citations with their location names. Edit personal citations at their original location. A search or glyph filter matches the parent once. The date filter selects sites. A disputed Sphinx date does not date the pyramids or shafts.
+Choose **Giza → Monuments → Show 16 places on map** to frame the complex in country view. The country map automatically switches between a site and its places as you zoom. A place has its own source, description, glyphs and personal observations. The parent shows each glyph once. Open it for site and monument citations with their location names. Edit personal citations at their original location. A search or glyph filter matches the parent once. The date filter selects sites. A disputed Sphinx date does not date the pyramids or shafts.
 
 The prototype uses approximate positions from `data/places.psv`. See the [plateau plan](https://commons.wikimedia.org/wiki/File:Giza_pyramid_complex_(multilingual_map).svg), [Valley Temple map](https://mapcarta.com/32903444) (© OpenStreetMap contributors) and [shaft excavation report](https://lah.ru/wp-content/uploads/2018/04/Zahi-Hawass-Shaft-of-Osiris.pdf). The Osiris Shaft pin marks a general area beneath the causeway. The terrain layer has limited detail at monument scale. Run `python3 checks/check_places.py` against the preview for desktop and phone checks.
 
@@ -122,6 +122,10 @@ python3 checks/check_coast.py
 ## Ancient rivers and lakes
 
 Enable **Layers → Ancient rivers & lakes** and choose **Ahramat** to compare the western Nile floodplain with the pyramid fields around 4,500 BP. The Sahara overview shows the region at 7,500 BP. Select **Mega-Chad** to see how its two basins joined. Choose **Greater Adrar** in Mauritania for the surrounding valleys. Try 8,800 BP to compare lake samples north, west and southeast of the rings. Choose **Richat Structure** to follow the wadis around the rings. Zoom in for gullies and tap the squares for named valleys and salt flats. Tap a lake, river or sample for the [evidence and dating limits](rivers.md).
+
+![Greater Adrar at 8,800 BP with the El Beyed Lake carbonate sample selected and undated drainage paths around Richat](screenshots/adrar.png)
+
+*The El Beyed Lake sample spans 8,979–8,460 BP. That date range applies to the carbonate. The surrounding grey paths follow present terrain and remain undated.*
 
 ## Comparing ages
 
@@ -172,4 +176,6 @@ Use **Give feedback** to copy a report and open GitHub. Posting there requires s
 
 ## Screenshot credits
 
-The Giza screenshot shows clipped [EOxCloudless imagery](https://cloudless.eox.at/) by EOX IT Services GmbH with modified Copernicus Sentinel data from 2016 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The cropped gallery previews show [the pyramids by KennyOMG](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and public-domain photographs by [Auguste Léon](https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg) and [Maison Bonfils](https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg). The ice-age screenshot shows the map layers credited in [Glaciers and past coastlines](#glaciers-and-past-coastlines).
+The Giza, Sahara, Greater Adrar and Richat screenshots use [EOxCloudless imagery](https://cloudless.eox.at/) by EOX IT Services GmbH with modified Copernicus Sentinel data from 2016 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The [river and lake guide](rivers.md) credits the water reconstructions, Copernicus elevation data and NOAA observations.
+
+The cropped Giza gallery previews show [the pyramids by KennyOMG](https://commons.wikimedia.org/wiki/File:Pyramids_of_the_Giza_Necropolis.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)) and public-domain photographs by [Auguste Léon](https://commons.wikimedia.org/wiki/File:Egypt%2C_Giza.jpg) and [Maison Bonfils](https://commons.wikimedia.org/wiki/File:Sphinx_partially_excavated2.jpg). The ice-age screenshot shows the map layers credited in [Glaciers and past coastlines](#glaciers-and-past-coastlines).
