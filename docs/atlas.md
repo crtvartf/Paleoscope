@@ -119,6 +119,10 @@ python3 tools/shelf.py ETOPO1_Ice_g_gmt4.grd ice_reconstruction/deformation/ices
 python3 checks/check_coast.py
 ```
 
+## Ancient rivers and lakes
+
+Enable **Layers → Ancient rivers & lakes** and choose **Ahramat** to compare the western Nile floodplain with the pyramid fields around 4,500 BP. The Sahara overview shows the region at 7,500 BP. Select **Mega-Chad** to see how its two basins joined. Choose **Greater Adrar** in Mauritania for the surrounding valleys. Try 8,800 BP to compare lake samples north, west and southeast of the rings. Choose **Richat Structure** to follow the wadis around the rings. Zoom in for gullies and tap the squares for named valleys and salt flats. Tap a lake, river or sample for the [evidence and dating limits](rivers.md).
+
 ## Comparing ages
 
 Open **Chronology** from a site or use the chevron above the Earth timeline. Search by site or country in **Compare sites**. The first eight matches appear as you type. Choose one to add it to the shared scale. Click a site name to reveal individual phases and dates.
@@ -139,7 +143,7 @@ Selecting a regional event automatically centres the map on its source and shows
 
 **Claims** lists the arguments about an event, grouped as **Supports**, **Disputes** and **Alternative**, each with its source. An event is a catastrophe that happened, or one whose summary says plainly that its occurrence is still argued. Its causes, effects, dates and extent are what people argue about, so those are claims on the event. An event researched before anyone has drawn its map geometry opens with its summary and claims only.
 
-The age filter asks whether any qualifying phase could meet the minimum. The oldest end of a range determines inclusion. A dashed amber ring and an index label flag partial overlaps and your own age hypotheses. A range may represent a period of activity, a reign or an estimated date. Read the attached evidence before interpreting it. BCE dates use a rounded 2000 CE reference and single estimates retain their approximate status.
+The age filter asks whether any qualifying phase could meet the minimum. The oldest end of a range determines inclusion. A dashed amber ring and an index label flag partial overlaps and your own age hypotheses. A range may represent a period of activity, a reign or an estimated date. Read the attached evidence before interpreting it. The Earth timeline uses 1950 as the BP reference. Calendar-based phases are aligned to that axis. Single estimates retain their approximate status.
 
 - A separately attributed proposal can keep an individual structure’s site visible beyond its reference age. The date on the card identifies disputed proposals and personal hypotheses. Open the date to compare them with the reference evidence.
 - **Hide younger sites** excludes undated records and uses the timeline value as the minimum. The slider, event markers and return to present button all update the cutoff.

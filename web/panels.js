@@ -20,6 +20,8 @@ export function resetLayers(){
     if(input.type==='range')input.value=input.defaultValue
     else input.checked=input.defaultChecked
   }
+  for(const input of document.querySelectorAll('#riverDock input'))input.checked=input.defaultChecked
+  $('#rivers').dispatchEvent(new Event('change'))
   $('#satellite').dispatchEvent(new Event('change',{bubbles:true}))
   $('#coasts').dispatchEvent(new Event('change'))
   $('#markers').dispatchEvent(new Event('change',{bubbles:true}))

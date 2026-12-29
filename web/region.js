@@ -6,7 +6,7 @@ const canvas=$('region'),ctx=canvas.getContext('2d')
 const picker=$('country'),toggle=$('satellite'),status=$('tiles')
 export const selectedCountries=new Set()
 export const countryName=name=>name==='China'?"People's Republic of China":name
-const selected=p=>selectedCountries.size?selectedCountries.has(p.name):active?.name===p.name
+const selected=p=>selectedCountries.size?selectedCountries.has(p.name):active?.landscape||active?.name===p.name
 const parts=[],cache=new Map(),hit=document.createElement('canvas').getContext('2d')
 const water='#152733',border='#d7cfad70',land='#89745e'
 const relief=new Image()
@@ -120,6 +120,7 @@ function proportions(lat,span){
 function setView(part){
   cancelRelief()
   active=part
+  $('clearMap').hidden=!selectedCountries.size&&!active?.landscape
   $('sample').hidden=true
   canvas.hidden=$('distance').hidden=!active
   $('satHint').hidden=!!active
@@ -300,7 +301,7 @@ function paint(mask,tiles){
   // The generalized outline drifts off the real coast at close zoom, so fade it out there.
   ctx.save()
   ctx.globalAlpha=clamp((8-margin())/6,0,1)
-  ctx.strokeStyle='#ffae87';ctx.lineWidth=1.5;ctx.stroke(mask)
+  if(!active.landscape){ctx.strokeStyle='#ffae87';ctx.lineWidth=1.5;ctx.stroke(mask)}
   ctx.restore()
 }
 function paintTiles(mask,tiles){
@@ -544,7 +545,8 @@ export function restoreRegion(names,view){
   selectedCountries.clear()
   for(const name of names)if(parts.some(p=>p.name===name))selectedCountries.add(name)
   changed()
-  const part=parts.find(p=>p.name===view[4])
+  // A cross-border study can use the regional projection without singling out one country.
+  const part=!names.length&&view[4]==='landscape'?{name:view[4],landscape:true}:parts.find(p=>p.name===view[4])
   if(!part)return false
   setView(part)
   latitude=view[0];longitude=view[1];scale=view[2];aspect=view[3]

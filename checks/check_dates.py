@@ -66,7 +66,8 @@ def check(page):
     assert page.locator('.row').count()==8
     page.fill('#query','Turkey')
     assert not page.is_checked('#limitAge')
-    assert page.locator('.row').count()==85
+    sites=page.request.get(URL+'/api/atlas').json()['sites']
+    assert page.locator('.row').count()==sum(s['country']=='Türkiye' for s in sites)
     page.click('#featurePicker')
     page.click('[data-glyph=under]')
     page.click('#doneFeatures')

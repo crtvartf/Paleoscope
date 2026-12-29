@@ -87,3 +87,55 @@ def to_bp(kind, young, old, text):
     if REFERENCE_YEAR - old > MODERN_AFTER:
         return 'observation', -1, -1
     return 'phase', max(young, 0), old
+
+
+EARTH_YEAR = 1950
+
+
+def earth_bounds(row, *, catalogue=False):
+    """Project a stored phase onto the Earth timeline. Never calibrate a measurement."""
+    bounds = row['young'], row['old']
+    text = ' '.join(str(row.get(k) or '') for k in ('evidence', 'note', 'quote'))
+    text = re.sub(r'(?<=\d),(?=\d{3}\b)', '', text)
+    # The source may already use cal BP, conventional BP, or a calendar conversion
+    # based on 1950. Keep those, even when a calendar equivalent is also cited.
+    text = re.sub(r'\bcal\.?\s+(?=BCE?\b)', '', text)
+    offset = REFERENCE_YEAR - EARTH_YEAR
+    corrected = tuple(max(0, n - offset) for n in bounds)
+    if re.search(r'\b(?:b2k|years before 2000)\b', text, re.I):
+        return corrected
+
+    # Some stored phases add the catalogue offset even to published cal BP dates.
+    if all(_era(n, text) == 'bp' for n in bounds):
+        return bounds
+    if all(_era(n, text) == 'bp' for n in corrected):
+        return corrected
+
+    def matches(value, anchor):
+        return _era(abs(value-anchor), text) == ('bce' if value > anchor else 'ce')
+
+    if all(matches(n, EARTH_YEAR) for n in bounds):
+        return bounds
+    if any(matches(n, REFERENCE_YEAR) for n in bounds):
+        # A mixed range can give one end as an age and the other as a calendar year.
+        return tuple(sorted(n if _era(n, text) == 'bp' else new for n, new in zip(bounds, corrected)))
+    if re.search(r'\b(?:BP|kyr|kya|ka|years ago|years old|radiocarbon years)\b', text, re.I):
+        return bounds
+    if catalogue and not re.search(r'\b(?:BCE?|CE|AD|centur\w*|reign\w*|dynasty|rul(?:ed|er))\b', text, re.I):
+        # Dated inscriptions can give CE years without spelling out the era.
+        if not any(n < REFERENCE_YEAR and next(_hits(REFERENCE_YEAR - n, text), None) for n in bounds):
+            return bounds
+    return corrected
+
+
+def align_sites(sites):
+    """Run once on fresh API and static-export rows, keeping the stored catalogue intact."""
+    for site in sites:
+        claims = {r['id']: r for r in site.get('research', []) if r['kind'] == 'phase'}
+        for phase in site['phases']:
+            if phase.get('young') is None or phase.get('basis') == 'Catalogue estimate':
+                continue
+            claim = claims.get(phase.get('claim'))
+            phase['young'], phase['old'] = earth_bounds(claim or phase, catalogue=not claim)
+            if claim:
+                claim['young'], claim['old'] = phase['young'], phase['old']

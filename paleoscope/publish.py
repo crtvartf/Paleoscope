@@ -8,14 +8,14 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parent.parent
-from . import dataset
+from . import dataset, eras
 SEEDS = """areas.json density.json descriptions.json doggerland.json retired.json features.psv gazetteer.psv media.psv
 parts.psv phases.psv places.psv references.psv samples.psv sites.psv""".split()
 MODULES = """app areas backup board claims coast dates doggerland event-glyphs export finds globe
-glyphs grid grid-worker history impacts library moments notebook panels region relief sharing sites
+glyphs grid grid-worker history impacts library moments notebook panels region relief rivers sharing sites
 stills study terrain catalogue""".split()
 ASSETS = """OFL-cormorant.txt OFL-inter.txt OFL-mono.txt OFL-space.txt cormorant.woff2
-countries.json inter-ext.woff2 inter.woff2 mono.ttf relief.jpg relative-sea.png calibration.json shelf.png space.ttf terrain-credits.txt""".split()
+countries.json rivers.json inter-ext.woff2 inter.woff2 mono.ttf relief.jpg relative-sea.png calibration.json shelf.png space.ttf terrain-credits.txt""".split()
 HEADERS = """/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
@@ -44,6 +44,7 @@ def snapshot(out):
     sites = atlas.catalogue(db)
     docs = dataset.load(local=False)
     dataset.attach(sites,docs)
+    eras.align_sites(sites)
     write('atlas.json',dict(sites=sites,events=dataset.load_events(local=False),areas=atlas.areas()))
     write('doggerland.json',core.doggerland(db))
     (out/'sources').mkdir()

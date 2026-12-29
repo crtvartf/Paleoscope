@@ -97,8 +97,9 @@ class Handler(SimpleHTTPRequestHandler):
             else:
                 payload=dict(sites=catalogue(db))
                 attach_support(db,payload['sites'])
-                from . import dataset
+                from . import dataset, eras
                 dataset.attach(payload['sites'],dataset.load(local=True))
+                eras.align_sites(payload['sites'])
                 payload['events']=dataset.load_events(local=True)
                 payload['areas']=areas()
         self.send_json(payload)

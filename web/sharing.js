@@ -3,7 +3,7 @@ import {selectedCountries,restoreRegion} from './region.js?v=2'
 import {names} from './glyphs.js'
 
 const el=id=>document.getElementById(id)
-const switches=['coasts','glaciers','labels','markers','limitAge','satellite']
+const switches=['coasts','glaciers','rivers','tracesAll','riverModern','riverSamples','labels','markers','limitAge','satellite']
 const emit=(id,type='change')=>el(id).dispatchEvent(new Event(type,{bubbles:true}))
 
 export function setupSharing({sites,site,placeCard,selected,place,historyPanel,chosen,render,any}){
@@ -78,6 +78,7 @@ export function setupSharing({sites,site,placeCard,selected,place,historyPanel,c
   if(area&&[...el('areaSelect').options].some(o=>o.value===area)){
     el('areaSelect').value=area;emit('areaSelect')
   }
+  if(p.has('river')&&!p.has('map')&&!p.has('site'))el('riverView').value=p.get('river')
   for(const id of switches)if(p.has(id)){
     el(id).checked=p.get(id)==='1'
     if(id==='satellite')el('relief').checked=!el(id).checked

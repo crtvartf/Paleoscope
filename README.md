@@ -19,6 +19,7 @@ Paleoscope is built on a few rules. They explain what you will see and how to re
 ## How to use it
 
 - **Find a place.** Search by name, country or feature, or pick feature glyphs such as tool marks or megalithic blocks to see where they occur. Set a date and choose **Hide younger sites** to see what already existed then.
+- **Explore ancient rivers and lakes.** Turn on **Layers → Ancient rivers & lakes** and choose Mega-Chad, the Sahara overview, Greater Adrar or the Richat Structure. Tap a lake, channel or sample to inspect the evidence.
 - **Compare ages.** Open **Chronology** to set the dated phases of several sites against each other and against the sea-level curve.
 - **Weigh the arguments.** Open a site's **Claims board** to lay out its claims, link those that support or challenge each other, and check each quote against its source.
 - **Follow a catastrophe.** Select an event on the timeline to see its outline, evidence, affected sites and claims.
@@ -84,12 +85,13 @@ Third-party material keeps its own terms:
 | Material | Files | Terms |
 | --- | --- | --- |
 | [p3k14c](https://www.p3k14c.org/download/) radiocarbon dates, Bird et al. 2022 | `data/samples.psv`, `data/density.json` | CC0 1.0 |
+| [Sahara and Nile sources](docs/rivers.md) including Ghoneim et al., Paillou, Lézine et al. and Natural Earth | `web/assets/rivers.json` | Figure adaptations CC BY 4.0, NOAA observations, public-domain Natural Earth, GeoNames CC BY 4.0 and Copernicus GLO-30 and GLO-90 derivatives |
 | [Unpath’d Waters](https://doi.org/10.5284/1126107) Doggerland survey layer, University of Bradford | `data/doggerland.json` | CC BY 4.0 |
 | [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) identifiers and coordinates | `data/gazetteer.psv` | CC0 1.0 |
 | Cormorant Garamond, Inter, IBM Plex Mono and Space Grotesk fonts | `web/assets/` | SIL Open Font License 1.1, see `web/assets/OFL-*.txt` |
 | Wikimedia Commons photographs | linked from `data/media.psv` and `data/research/` | Each photo keeps the licence and author in its own credit |
 
-The map layers use Natural Earth, NOAA ETOPO1, GEBCO_2026, the PaleoMIST ice and relative sea-level reconstruction (CC BY 4.0) and the Spratt–Lisiecki sea-level stack. Satellite imagery comes from EOX and elevation tiles from Mapzen on AWS when you zoom in. See the [landscape sources](docs/atlas.md#glaciers-and-past-coastlines) and the [terrain credits](web/assets/terrain-credits.txt). Credits for the screenshots are in [Using the atlas](docs/atlas.md#screenshot-credits).
+The map layers use Natural Earth, NOAA ETOPO1 and [ETOPO 2022](https://doi.org/10.25921/fd45-gt74), GEBCO_2026, the PaleoMIST ice and relative sea-level reconstruction (CC BY 4.0) and the Spratt–Lisiecki sea-level stack. Satellite imagery comes from EOX and elevation tiles from Mapzen on AWS when you zoom in. See the [landscape sources](docs/atlas.md#glaciers-and-past-coastlines) and the [terrain credits](web/assets/terrain-credits.txt). Credits for the screenshots are in [Using the atlas](docs/atlas.md#screenshot-credits).
 
 ## Documentation
 
@@ -98,6 +100,7 @@ The map layers use Natural Earth, NOAA ETOPO1, GEBCO_2026, the PaleoMIST ice and
 | [Using the atlas](docs/atlas.md) | Map controls, sites, claims board, chronology, catastrophes, sharing and backups |
 | [Research](docs/research.md) | `explore` for sites and catastrophes, the local layer, export and merge, video study |
 | [Data files](docs/data.md) | The dataset and event formats, catalogue files, map assets and their provenance |
+| [Ancient rivers and lakes](docs/rivers.md) | Sahara and Nile reconstructions, age windows and sample sources |
 | [Doggerland survey layer](docs/doggerland.md) | The North Sea survey overlay, its credit and how to rebuild it |
 | [Hosting](docs/hosting.md) | Building the static website and serving it from any static host |
 | [Contributing](CONTRIBUTING.md) | Adding sites and claims, claim rules, tests and browser checks |

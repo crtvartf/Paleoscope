@@ -62,13 +62,65 @@
 <h4>Landscape</h4>
 <label class="switch"><b class="shelfKey"></b>Coastlines <span id="seaHint"></span><input id="coasts" type="checkbox" checked></label>
 <label class="switch"><b class="iceKey"></b>Glaciers <input id="glaciers" type="checkbox" checked></label>
+<label class="switch"><b class="riverKey"></b>Ancient rivers &amp; lakes <input id="rivers" type="checkbox"></label>
 <h4>Annotations</h4>
 <label class="switch">Archaeological sites <input id="markers" type="checkbox" checked></label>
 <label class="switch">Site names <input id="labels" type="checkbox" checked></label>
 <button id="resetLayers">Reset layers</button>
 </details>
 <button id="allSites" hidden>Reset filters</button>
-</div></section>
+</div>
+<section id="riverDock" aria-label="Ancient rivers &amp; lakes" hidden>
+<div class="riverHead"><strong>Sahara &amp; Nile</strong><button id="leaveRivers" aria-label="Turn off ancient rivers and lakes">×</button></div>
+<select id="riverView" aria-label="Explore a river or lake and set the date">
+<option value="">Explore rivers and lakes…</option>
+<option value="overview">Sahara overview · 7,500 BP</option>
+<optgroup label="Ancient lakes">
+<option value="megachad">Mega-Chad · 7,500 BP</option>
+<option value="timbuktu">Timbuktu · 9,000 BP</option>
+<option value="nubia">West Nubian · 7,500 BP</option>
+<option value="faiyum">Faiyum · 9,000 BP</option>
+<option value="shati">Shati · 7,000 BP</option>
+</optgroup>
+<optgroup label="Nile valleys">
+<option value="ahramat">Ahramat · 4,500 BP</option>
+<option value="howar">Lower Howar · 7,500 BP</option>
+<option value="upperhowar">Upper Howar · undated</option>
+<option value="melik">Wadi el-Melik · undated</option>
+<option value="muqaddam">Muqaddam · undated</option>
+<option value="nile">Modern Nile · reference</option>
+</optgroup>
+<optgroup label="Mauritania · around Richat">
+<option value="adrar">Greater Adrar · overview</option>
+<option value="baten">North · El Beyyed &amp; Chemchane</option>
+<option value="seguellil">West · Seguellil &amp; El Abiod</option>
+<option value="ouarane">East · Ouarane &amp; Tassarat</option>
+<option value="khatt">South · Khatt &amp; Tagant</option>
+<option value="richat">Richat Structure · inner rings</option>
+</optgroup>
+<optgroup label="Sahara and Sahel">
+<option value="tamanrasett">Tamanrasett · 9,000 BP</option>
+<option value="kufrah">Kufrah · undated</option>
+<option value="tibesti">Southern Tibesti · 8,000 BP</option>
+<option value="azawagh">Azawagh · undated</option>
+<option value="tilemsi">Tilemsi · undated</option>
+<option value="taoudeni">Taoudeni · undated</option>
+<option value="igharghar">Igharghar · undated</option>
+<option value="saoura">Saoura &amp; Touat · undated</option>
+<option value="tanezzuft">Tanezzuft · 7,500 BP</option>
+<option value="agial">Wadi el-Agial · 5,500 BP</option>
+<option value="ashshati">Wadi ash Shati · 7,000 BP</option>
+</optgroup>
+</select>
+<div class="riverLegend"><span>Mapped</span><span>Inferred</span><span>Modern</span><span>Lake</span></div>
+<div id="riverStatus" role="status"></div>
+<div class="riverFilters">
+<label><input type="checkbox" id="tracesAll" checked>Other eras &amp; undated in grey</label>
+<label><input type="checkbox" id="riverModern" checked>Modern rivers</label>
+<label><input type="checkbox" id="riverSamples" checked>Samples</label>
+</div>
+<details id="riverInfo"><summary id="riverTitle">How to read this layer</summary><div id="riverText"></div></details>
+</section></section>
 <div class="glass" id="placement" hidden>
 <span role="status">Pick a point on the map</span>
 <button id="enterCoords">Enter coordinates</button><button id="cancelPlacement" aria-label="Cancel placement">×</button></div>
@@ -300,10 +352,11 @@
 <small>PALEOSCOPE / FIELD GUIDE</small><h2>Reading the atlas</h2>
 <p>Choose Countries &amp; areas → Areas to explore across borders and research nearby sites. Doggerland includes a seabed survey. Click a country to focus it. Shift-click or use Countries to combine regions. Right-click the map or tap the globe × button to clear country selection. Fit selection brings the chosen areas back into view. Satellite imagery appears inside selected borders in country view.</p>
 <h3>Explore</h3><p>Open Features to search the glyph legend, combine filters and compare citations. Open Layers for satellite opacity, coastlines, glaciers and site labels. Glyph counts cover the full atlas. Numbered circles group sites. Small badges indicate matching features. Scroll or pinch to zoom.</p>
-<h3>Dating</h3><p>Hide younger sites uses the oldest end of an eligible phase and excludes undated leads. Personal hypotheses can keep a site visible. The site date labels these matches. Reuse never extends construction dates. Select a date to inspect its evidence.</p>
+<h3>Dating</h3><p>Earth dates use years before 1950. Calendar-based phases are aligned to that reference for comparison. Catalogue estimates retain their approximate ages. A reported age in BP may be uncalibrated. Read the dating evidence before comparing it with calendar dates.</p><p>Hide younger sites uses the oldest end of an eligible phase and excludes undated leads. Personal hypotheses can keep a site visible. The site date labels these matches. Reuse never extends construction dates. Select a date to inspect its evidence.</p>
 <h3>Radiocarbon</h3><p>Open the ¹⁴C glyph for samples from <a href="https://www.p3k14c.org/download/">Bird et al., p3k14c 2022.06</a>. Measurements are uncalibrated years before 1950. They date organic material and do not determine timeline visibility.</p>
-<h3>Glaciers</h3><p>Pale blue shows estimated land ice. The timeline interpolates between <a href="https://doi.org/10.1594/PANGAEA.905800" target="_blank" rel="noopener">PaleoMIST 1.0</a> reconstructions by Gowan et al. at 2,500-year intervals. The outlines show major ice sheets and omit many mountain glaciers. They do not show seasonal snow or sea ice. Turn Glaciers off to see the terrain underneath. Adapted under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h3>Past coastlines</h3><p>Dashes trace the estimated shore. Teal shows exposed seabed. Water can also cover modern land. The map uses PaleoMIST relative sea levels at 2,500-year intervals, including ice loading and rebound, with <a href="https://doi.org/10.7289/V5C8276M">NOAA ETOPO1</a> and regional <a href="https://doi.org/10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa">GEBCO_2026</a> terrain. The timeline shows a <a href="https://doi.org/10.5194/cp-12-1079-2016">global reference</a>. Actual shores depend on local geology and sediments. Lake levels and tsunami inundation are outside this model. Borders and imagery are modern.</p>
-<h3>Map credits</h3><p>Close zoom loads visible <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen elevation tiles</a> from AWS. <a href="assets/terrain-credits.txt">Terrain data providers and licenses</a>.</p><p>Natural Earth country boundaries. Satellite tiles load from EOX only in country view with Terrain on. Saved records stay in this browser.</p></dialog>
+<h3>Ancient rivers &amp; lakes</h3><p>In Layers, turn on Ancient rivers &amp; lakes and choose a Sahara or Nile view. Tap a line, lake or sample for the evidence and sources. The timeline highlights broad periods of interest and samples whose age ranges overlap the selected date ±25 years. Shaded lakes show possible high-water areas within broad age windows. Rings mark lake deposits, diamonds mark wetlands and gold dots mark river terraces. The lines show approximate courses. Their width and colour do not estimate discharge. Grey keeps other periods and undated traces visible for comparison.</p>
+<h3>Glaciers</h3><p>Pale blue shows estimated land ice. The timeline interpolates between <a href="https://doi.org/10.1594/PANGAEA.905800" target="_blank" rel="noopener">PaleoMIST 1.0</a> reconstructions by Gowan et al. at 2,500-year intervals. The outlines show major ice sheets and omit many mountain glaciers. They do not show seasonal snow or sea ice. Turn Glaciers off to see the terrain underneath. Adapted under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h3>Past coastlines</h3><p>Dashes trace the estimated shore. Teal shows exposed seabed. Water can also cover modern land. The map uses PaleoMIST relative sea levels at 2,500-year intervals, including ice loading and rebound, with <a href="https://doi.org/10.7289/V5C8276M">NOAA ETOPO1</a> and regional <a href="https://doi.org/10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa">GEBCO_2026</a> terrain. The timeline shows a <a href="https://doi.org/10.5194/cp-12-1079-2016">global reference</a>. Actual shores depend on local geology and sediments. The separate rivers and lakes layer shows selected inland basins. The coastline model excludes lake levels and tsunami inundation. Borders and imagery are modern.</p>
+<h3>Map credits</h3><p>Close zoom loads visible <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen elevation tiles</a> from AWS. <a href="assets/terrain-credits.txt">Terrain data providers and licenses</a>.</p><p>Natural Earth country boundaries. Satellite tiles load from EOX in regional views when the satellite layer is on. Saved records stay in this browser.</p></dialog>
 <div id="aiPicking" class="glass" hidden>Choose an area centre on the map <button id="stopPicking">Cancel</button></div>
 <dialog id="aiDesk" aria-labelledby="aiHeading">
   <div class="top"><small>AI · Research</small><button class="close" aria-label="Close research"><i data-icon="x"></i></button></div>

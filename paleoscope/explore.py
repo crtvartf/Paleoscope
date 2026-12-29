@@ -556,14 +556,14 @@ def wikipedia_intro(title, fetch):
 
 def new_event_bp(report, infobox):
     """Years BP for a new event: the median of the researcher's phase claims, else the infobox date.
-    Claims count back from eras.REFERENCE_YEAR; event dates, like the infobox, use the radiocarbon 1950."""
+    Project stored calendar phases onto the 1950 axis and retain source BP ages."""
     middles = []
     for item in report.get('accepted') or []:
         if not isinstance(item, dict) or item.get('flagshipValid') is not True or item.get('kind') != 'phase':
             continue
         young, old = item.get('young'), item.get('old')
         if type(young) is int and type(old) is int and 0 <= young <= old:
-            middles.append((young + old) / 2 - (eras.REFERENCE_YEAR - 1950))
+            middles.append(sum(eras.earth_bounds(item)) / 2)
     return int(round(statistics.median(middles))) if middles else infobox
 
 

@@ -1,3 +1,4 @@
+import {setupRivers,drawRivers,inspectRiver} from './rivers.js'
 import {drawDoggerland,inspectSurvey} from './doggerland.js'
 import {setupAreas} from './areas.js'
 import {drawImpact} from './impacts.js'
@@ -221,6 +222,7 @@ function draw(){
     visible.push({el,name,x:px,y:py})
   }
   for(let i=count;i<clusters.length;i++)setHidden(clusters[i],true)
+  drawRivers(ink,point,w,h,visible,taken)
   const hits=(x,y,w,h,rect)=>x<rect[2]&&x+w>rect[0]&&y<rect[3]&&y+h>rect[1]
   ink.font='600 16px Lithic,serif'
   for(const {x,y,el,name} of visible){
@@ -421,7 +423,7 @@ earth.onpointerup=e=>{
       if(loc&&Math.abs(loc[0])<=90)earth.dispatchEvent(new CustomEvent('researchpoint',{detail:[loc[0],norm(loc[1])]}))
     }else if(earth.closest('.placing')){
       if(loc&&Math.abs(loc[0])<=90)earth.dispatchEvent(new CustomEvent('sitepoint',{detail:[loc[0],norm(loc[1])]}))
-    }else if(!e.shiftKey&&inspectSurvey(ink,e.offsetX,e.offsetY,loc)){
+    }else if(!e.shiftKey&&(inspectSurvey(ink,e.offsetX,e.offsetY,loc)||inspectRiver(ink,e.offsetX,e.offsetY))){
       hideSample()
     }else if(country&&(e.shiftKey||!region.inRegion()||!region.selectedCountries.has(country.name))){
       region.select(country.name,country,e.shiftKey)
@@ -490,6 +492,7 @@ export async function init(events){
   upload()
   coastlines(invalidate,timeline)
   setupAreas(move,refresh)
+  setupRivers(refresh)
   const stars=document.createElement('canvas');stars.width=820;stars.height=620
   const sky=stars.getContext('2d')
   for(let i=0;i<620;i++){

@@ -98,7 +98,8 @@ def check(page):
     page.evaluate("async name=>(await import('./region.js?v=2')).select(name)",'Egypt')
     page.mouse.click(640,420,button='right')
     assert page.inner_text('#regionName')=='World'
-    assert page.inner_text('#counts')=='430 sites'
+    sites=page.request.get(URL+'/api/atlas').json()['sites']
+    assert page.inner_text('#counts')==f'{len(sites)} sites'
     assert not page.is_visible('#region')
     # Imagery reaches past the generalized outline: Orongo lies outside Easter Island's six-point polygon.
     magenta=page.evaluate("""()=>{
