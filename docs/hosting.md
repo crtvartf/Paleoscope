@@ -31,6 +31,19 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory OUT
 
 Then open [http://127.0.0.1:8000](http://127.0.0.1:8000).
 
+## Optional Cloudflare feedback inbox
+
+The static build and local atlas hide the feedback button by default. To accept messages on a Cloudflare Worker, create a private Workers KV namespace for feedback. Copy [the example configuration](../cloudflare/wrangler.example.json) to `local/wrangler.json`, set your Worker name and replace the namespace ID. Keep the configuration and Worker code outside the assets folder.
+
+Build into a fresh output directory and test locally with Wrangler.
+
+```sh
+python3 -m paleoscope.publish local/public --feedback
+npx wrangler dev --local --config local/wrangler.json
+```
+
+Deploy the Worker and assets together with `npx wrangler deploy --config local/wrangler.json`. Uploading only the assets leaves the Send button without a receiver. Read messages in your private KV namespace on Cloudflare. Each entry expires after 30 days. The Worker limits submissions per IP and accepts only same-origin JSON posts to `/api/feedback`.
+
 ## What the website leaves out
 
 The local server's private endpoints, such as the research panel and the export of `local/research/`, accept requests only on loopback addresses and are not part of the static build. The website has no research panel. Visitors can still add personal sites, notes, boards and claims in their own browser, back them up, and use **Export my research** to download what they added there.

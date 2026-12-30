@@ -1,4 +1,4 @@
-"""Email feedback, gallery and panel checks in disposable browser profiles."""
+"""Offline, gallery and panel checks in disposable browser profiles."""
 import json
 from playwright.sync_api import sync_playwright
 from browser_checks import URL,BROWSER
@@ -58,12 +58,6 @@ with sync_playwright() as pw:
         assert [b['action'] for b in seen if b['action'] in ('preview','run')]==['preview','run']
         page.unroute('**/api/research')
         page.click('#aiDesk .close')
-        page.click('#feedback')
-        page.fill('#issueText','<test> sample')
-        assert page.is_visible('#brand .beta')
-        assert page.locator('#emailIssue').get_attribute('href').endswith('body=%3Ctest%3E%20sample')
-        page.click('#issues .close')
-        page.click('#feedback')
-        assert page.input_value('#issueText')=='<test> sample'
+        assert page.is_visible('#brand .beta') and page.is_hidden('#feedback')
         page.close()
         print(width,'workspace passed')

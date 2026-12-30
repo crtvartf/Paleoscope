@@ -113,16 +113,42 @@ export function setupSharing({sites,site,placeCard,selected,place,historyPanel,c
 }
 
 function setupFeedback(){
-  const dialog=el('issues'),field=el('issueText'),email=el('emailIssue')
-  el('feedback').onclick=()=>dialog.showModal()
+  const dialog=el('issues'),field=el('issueText'),send=el('sendIssue'),status=el('issueResult')
+  el('feedback').onclick=()=>{
+    if(!field.value)status.textContent=''
+    dialog.showModal()
+  }
   dialog.querySelector('.close').onclick=()=>dialog.close()
   field.oninput=()=>{
-    const text=field.value.trim()
-    email.setAttribute('aria-disabled',String(!text))
-    if(!text){email.removeAttribute('href');return}
-    const body=encodeURIComponent(text.replace(/\n/g,'\r\n'))
-    email.href='mailto:'+el('feedbackAddress').textContent+'?subject=Paleoscope%20feedback&body='+body
+    send.disabled=!field.value.trim()
+    status.textContent=''
+  }
+  send.onclick=async()=>{
+    const message=field.value.trim()
+    if(!message||send.disabled)return
+    field.readOnly=send.disabled=true
+    send.textContent='Sending…'
+    status.textContent=''
+    try{
+      const response=await fetch('/api/feedback',{
+        method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message}),
+        credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:AbortSignal.timeout(15000)
+      })
+      if(response.status===429){
+        status.textContent='Please wait a minute and try again.'
+        return
+      }
+      if(!response.ok||(await response.json()).ok!==true)throw Error()
+      field.value=''
+      status.textContent='Thank you for your feedback!'
+    }catch{
+      status.textContent='Couldn’t send feedback. Please try again.'
+    }finally{
+      field.readOnly=false
+      send.disabled=!field.value.trim()
+      send.textContent='Send'
+    }
   }
 }
 
-setupFeedback()
+if(!el('feedback').hidden)setupFeedback()

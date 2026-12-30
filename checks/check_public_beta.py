@@ -1,5 +1,4 @@
-"""Public build only. Point PALEOSCOPE_URL at a served static snapshot."""
-from urllib.parse import parse_qs, urlsplit
+"""Build with --feedback. Point PALEOSCOPE_URL at a served static snapshot."""
 from playwright.sync_api import sync_playwright
 from browser_checks import BROWSER, URL, wait_until
 
@@ -26,16 +25,25 @@ def check(browser,width):
     assert not errors,errors
     page.click('#feedback')
     assert page.locator('#issues :is(a,button:not(.close))').count()==1
-    email=page.locator('#emailIssue')
-    assert email.is_visible() and not email.get_attribute('href')
-    message='Ōmori & Perú? #1 + 50%\n&bcc=ignored@example.org'
-    page.fill('#issueText',message)
-    url=urlsplit(email.get_attribute('href'))
-    assert (url.scheme,url.path)==('mailto','paleoscope@proton.me')
-    assert parse_qs(url.query)=={'subject':['Paleoscope feedback'],'body':[message.replace('\n','\r\n')]}
-    assert email.bounding_box()['height']>=44
+    send=page.locator('#sendIssue')
+    assert send.is_visible() and send.is_disabled() and send.bounding_box()['height']>=44
+    message='Ōmori & Perú? #1 + 50%\nSecond line'
     page.fill('#issueText','   ')
-    assert not email.get_attribute('href')
+    assert send.is_disabled()
+    calls=[]
+    def feedback(route):
+        calls.append((route.request.method,route.request.post_data_json))
+        if len(calls)==1:route.fulfill(status=503,json={'ok':False})
+        else:route.fulfill(status=200,json={'ok':True})
+    page.route('**/api/feedback',feedback)
+    page.fill('#issueText',message)
+    send.click()
+    page.locator('#issueResult',has_text='try again').wait_for()
+    assert page.input_value('#issueText')==message and send.is_enabled()
+    send.click()
+    page.locator('#issueResult',has_text='Thank you').wait_for()
+    assert calls==[('POST',{'message':message})]*2
+    assert not page.input_value('#issueText') and send.is_disabled()
     page.keyboard.press('Escape')
     page.unroute('**/assets/relief.jpg')
     page.goto('about:blank')

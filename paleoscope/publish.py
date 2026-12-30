@@ -66,7 +66,7 @@ def snapshot(out):
     db.close()
 
 
-def build(out):
+def build(out, *, feedback=False):
     out = out.absolute()
     out.parent.mkdir(parents=True,exist_ok=True)
     if out.exists():
@@ -119,6 +119,8 @@ def build(out):
         index=stage/'index.html'
         page=index.read_text(encoding='utf8').replace('<html lang="en">','<html lang="en" data-public>')
         page=page.replace('<meta charset="utf-8">','<meta charset="utf-8">'+csp_meta(),1)
+        if feedback:
+            page=page.replace('<button id="feedback" hidden','<button id="feedback"')
         if csp_meta() not in page:
             raise ValueError('index.html has no <meta charset="utf-8"> to place the Content-Security-Policy after')
         index.write_text(page,encoding='utf8')
@@ -128,4 +130,8 @@ def build(out):
 
 
 if __name__=='__main__':
-    build(Path(sys.argv[1]) if len(sys.argv)>1 else ROOT/'local/public')
+    import argparse
+    parser=argparse.ArgumentParser()
+    parser.add_argument('out',nargs='?',type=Path,default=ROOT/'local/public')
+    parser.add_argument('--feedback',action='store_true',help='Enable the same-origin feedback Worker')
+    build(**vars(parser.parse_args()))

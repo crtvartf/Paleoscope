@@ -26,6 +26,8 @@ Store `VENICE_API_KEY`, `OPENROUTER_API_KEY` and the optional `TAVILY_API_KEY` i
 
 Opening a country can request EOX satellite tiles. Close zoom can request elevation tiles from AWS. A site may request preview images from Wikimedia Commons. These services can see the requested tiles or image and your IP address. For fully offline browsing, disconnect from the network and use the bundled layers.
 
+On the hosted beta, **Send** submits the feedback text to the site's Cloudflare Worker. The Worker uses the connection IP for rate limiting. The private inbox stores the message under a timestamp and random ID for 30 days. It does not record the IP, your view, or your workspace. There is no public inbox reader.
+
 Research makes these requests:
 
 - **A dry run** of `explore`, and **Preview sources** in the app, can send the site or event name to Wikipedia and OpenAlex to build a free seed packet, and to Wikidata to place a site that is not in the catalogue. They make no paid calls. When OpenAlex's daily allowance is spent, the same paper searches go to Europe PMC, Crossref and arXiv instead, and to Semantic Scholar and CORE if you set their keys. Each search sends the site name and search words only.

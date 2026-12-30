@@ -1,0 +1,28 @@
+{
+  "name": "paleoscope",
+  "main": "../cloudflare/feedback.mjs",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/feedback"
+    ]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "FEEDBACK",
+      "id": "REPLACE_WITH_FEEDBACK_NAMESPACE_ID"
+    }
+  ],
+  "ratelimits": [
+    {
+      "name": "LIMIT",
+      "namespace_id": "67102",
+      "simple": {
+        "limit": 5,
+        "period": 60
+      }
+    }
+  ]
+}

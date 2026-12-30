@@ -7,7 +7,7 @@
 <nav><button data-tab="atlas" class="active"><i data-icon="globe"></i>Atlas</button><button data-tab="saved"><i data-icon="bookmark"></i>Saved</button><button id="addSite" aria-pressed="false"><i data-icon="plus"></i>Add site</button></nav>
 <label id="searchBox"><i data-icon="search"></i><input id="query" type="search" placeholder="Search sites, finds, evidence…" aria-label="Search sites, countries, finds" autocomplete="off"><kbd>/</kbd></label>
 <button id="backup" aria-label="Private workspace" title="Private workspace"><i data-icon="backup"></i></button>
-<button id="feedback" aria-label="Give feedback" title="Give feedback"><i data-icon="feedback"></i></button>
+<button id="feedback" hidden aria-label="Give feedback" title="Give feedback"><i data-icon="feedback"></i></button>
 <button id="about" aria-label="About and sources" title="About and sources"><i data-icon="info"></i></button>
 </header>
 <main>
@@ -345,9 +345,9 @@
 <dialog id="issues" aria-labelledby="issueTitle">
 <button class="close" aria-label="Close"><i data-icon="x"></i></button>
 <h2 id="issueTitle">Give feedback</h2>
-<p>To <span id="feedbackAddress">paleoscope@proton.me</span></p>
 <textarea id="issueText" aria-label="Your feedback" autofocus maxlength="4000" rows="5" placeholder="What would you like us to know?"></textarea>
-<a id="emailIssue" aria-disabled="true">Open email ↗</a>
+<button id="sendIssue" disabled>Send</button>
+<output id="issueResult" role="status"></output>
 </dialog>
 <dialog id="info"><button aria-label="Close" class="close"><i data-icon="x"></i></button>
 <small>PALEOSCOPE / FIELD GUIDE</small><h2>Reading the atlas</h2>

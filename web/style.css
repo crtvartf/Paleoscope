@@ -391,9 +391,10 @@ html[data-public] :is(#areaNearby,#dogNearby,#draftShot){display:none!important}
 #backup,#feedback{width:28px;height:32px}
 #backup:hover,#feedback:hover,#share:hover{background:#ffffff12;border-radius:6px}
 #issues textarea{display:block;width:100%;margin:7px 0 12px;resize:vertical;font:inherit;color:inherit;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--inset)}
-#emailIssue{display:flex;align-items:center;justify-content:center;min-height:44px;background:#37595b;color:inherit;text-decoration:none;border-radius:6px}
-#emailIssue[href]:hover{background:#487477}
-#emailIssue[aria-disabled=true]{opacity:.6}
+#sendIssue{width:100%;min-height:44px;background:#37595b;border-radius:6px}
+#sendIssue:enabled:hover{background:#487477}
+#sendIssue:disabled{opacity:.6;cursor:default}
+#issueResult:not(:empty){display:block;color:var(--hot);margin-top:10px}
 @media(max-width:740px){
  header{gap:5px;padding-inline:9px}
  #searchBox{padding-inline:7px;gap:4px}
