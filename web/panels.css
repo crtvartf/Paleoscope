@@ -233,6 +233,8 @@ body:has(#aiDesk[open]) #dogInfo,body.researchPicking #dogInfo{visibility:hidden
 #riverDock [data-kind=P]:before{border-radius:0;background:#bdedac;transform:rotate(45deg)}
 @media(max-width:740px){
  #layers:has(#riverDock:not([hidden])){max-height:max(150px,calc(100% - 300px))}
+ /* Keep the layer active behind the phone's site or search panel. */
+ main:has(#detail:not([hidden]),#results:not([hidden])) #riverDock{display:none}
  #riverDock{padding:7px 10px}
  #riverView{width:calc(100% - 110px);margin:0 0 7px;padding:7px 2px}
  .riverHead{float:right;width:102px;height:33px}

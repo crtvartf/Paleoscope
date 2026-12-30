@@ -1,7 +1,7 @@
-import {setWreck} from './glyphs.js'
+import {defaultWreck,setWreck} from './glyphs.js'
 const designs={
   shipwreck:[
-    ['Listing hull','M3 9l18 6-5 3M3 9l1 5 3 2M11 11l3-9m-5 2 9 3M2 19q2-2 5 0t5 0 5 0 5 0'],
+    ['Listing hull',defaultWreck],
     ['Split keel','M2 2.5l8 4.08-2 2.72 3 5.44H7Q3 12.02 2 2.5ZM22 2.5l-8 4.08 2 2.72-3 5.44h4q4-2.72 5-12.24ZM2 20.18q2-2.72 5 0t5 0 5 0 5 0'],
     ['Sunken mast','M2 3.62q2-2.24 5 0t5 0 5 0 5 0M3 14.79l18 2.24-4 4.47H8zM11 14.79l3-7.82M9 9.21l8 2.24']
   ],

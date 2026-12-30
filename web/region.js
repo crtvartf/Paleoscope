@@ -24,11 +24,16 @@ let active,latitude,longitude,scale,aspect,w,h,refresh,timer,revision=0
 export const inRegion=()=>!!active
 export const center=()=>[latitude,longitude]
 
+// The vector globe works even if the full relief texture is slow or unavailable.
+export function loadRelief(redraw){
+  relief.fetchPriority='low'
+  relief.src='assets/relief.jpg'
+  relief.decode().then(()=>redraw(),()=>{})
+}
+
 export async function countries(redraw){
   refresh=redraw
-  relief.src='assets/relief.jpg'
   const data=await fetch('assets/countries.json').then(r=>r.json())
-  await relief.decode().catch(()=>{})
   const map=document.createElement('canvas')
   map.width=4096;map.height=2048
   const pen=map.getContext('2d')
@@ -171,7 +176,7 @@ export function select(name,part,add=false){
   changed()
 }
 
-function fitSelection(part){
+export function fitSelection(part){
   const list=[...selectedCountries].map(name=>part?.name===name?part:parts.find(p=>p.name===name))
   setView(list[0])
   if(!active)return

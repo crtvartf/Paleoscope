@@ -9,6 +9,7 @@ with sync_playwright() as pw:
         p.set_default_timeout(4000)
         p.goto(URL)
         p.wait_for_selector('.pin:visible')
+        initial_count=p.inner_text('#counts')
         assert p.is_visible('#addSite')
         p.click('#addSite')
         p.keyboard.press('Escape')
@@ -34,6 +35,7 @@ with sync_playwright() as pw:
         p.fill('#siteUrl','https://example.org/study')
         p.click('#siteForm [type=submit]')
         assert p.inner_text('#detail h2')==name and 'Undated' in p.inner_text('#match')
+        assert p.is_hidden('#shareMap') and not p.locator('#share').count()
         assert p.locator('.pin.chosen').count()==1
         assert p.is_visible('#detail [data-find=column]')
         p.click('#openLibrary')
@@ -51,7 +53,7 @@ with sync_playwright() as pw:
         p.click('#editSite')
         p.on('dialog',lambda msg:msg.accept())
         p.click('#removeSite')
-        assert p.inner_text('#counts')=='430 sites'
+        assert p.inner_text('#counts')==initial_count
         p.click('#addSite')
         p.click('#enterCoords')
         assert p.is_visible('#siteForm') and not p.input_value('#siteLat')

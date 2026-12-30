@@ -490,6 +490,7 @@ export async function init(events){
   document.querySelector('#country').addEventListener('selection',invalidate)
   document.querySelector('#country').addEventListener('wide',e=>move(...e.detail,.48))
   upload()
+  region.loadRelief(invalidate)
   coastlines(invalidate,timeline)
   setupAreas(move,refresh)
   setupRivers(refresh)

@@ -136,6 +136,7 @@
 <button id="north" title="Return to initial view" aria-label="Return to initial view"><svg width="26" height="30" viewBox="0 0 26 30"><path fill="#ff8068" d="M13 1L4 23L13 18Z"/><path fill="#efd4bf" d="M13 1L22 23L13 18Z"/></svg></button>
 <button id="plus" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button><button id="minus" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button>
 <button id="fit" title="Show whole globe" aria-label="Show whole globe"><i data-icon="fit"></i></button>
+<button id="shareMap" title="Share map view" aria-label="Share map view"><i data-icon="share"></i></button>
 </div>
 </div>
 <div id="distance" hidden></div>
@@ -187,7 +188,7 @@
 </section>
 <section id="results" class="glass" hidden></section>
 <aside id="detail" class="glass" hidden></aside>
-<div id="loading">Loading countries…</div>
+<div id="loading">Loading map and sites…</div>
 </main>
 <dialog id="siteEditor" aria-labelledby="siteEditorTitle">
 <button class="close" aria-label="Close site editor">×</button>
@@ -344,11 +345,12 @@
 <dialog id="issues" aria-labelledby="issueTitle">
 <button class="close" aria-label="Close"><i data-icon="x"></i></button>
 <h2 id="issueTitle">Give feedback</h2>
-<p>To reach the team, copy your feedback and paste it into a new public GitHub issue. Sign-in required. Leave out personal details.</p>
+<p>Copy your feedback and reply to the person who sent you the link. You can also post a public GitHub issue if you sign in. Leave out personal details.</p>
 <form id="issueForm">
 <label for="issueText">What happened or what would you change?</label>
 <textarea id="issueText" required maxlength="4000" rows="5" placeholder="What did you try, and what did you expect?"></textarea>
-<div><button type="button" id="copyIssue">Copy feedback</button>
+<div><button type="button" id="shareIssue" hidden>Share feedback</button>
+<button type="button" id="copyIssue">Copy feedback</button>
 <a href="https://github.com/crtvartf/Paleoscope/issues/new" target="_blank" rel="noopener noreferrer">Open GitHub ↗</a>
 <button id="saveIssue">Save locally only</button></div>
 <output role="status" id="issueResult"></output></form>

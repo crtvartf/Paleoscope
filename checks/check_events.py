@@ -17,6 +17,18 @@ with sync_playwright() as pw:
     assert len(set(paths))==4   # both meltwater pulses share the melt glyph
     for width in [1920,1280,961,740,390,320]:
         p.set_viewport_size(dict(width=width,height=820))
+        p.evaluate('document.fonts.ready')
+        # Scrubbing across sign and digit changes must not move the control under the pointer.
+        geometry=p.evaluate("""() => [0,12900,21000,0].map(bp=>{
+          const sea=document.querySelector('#sea')
+          sea.value=bp
+          sea.dispatchEvent(new Event('input'))
+          return ['#sea','#eventMarks','#reset'].map(id=>{
+            const {x,y,width,height}=document.querySelector(id).getBoundingClientRect()
+            return [x,y,width,height]
+          })
+        })""")
+        assert all(g==geometry[0] for g in geometry), (width,geometry)
         wait_until(p,"""() => {
           const strip=document.querySelector('#eventMarks').getBoundingClientRect()
           const rects=[...document.querySelectorAll('#eventMarks button')].map(e=>e.getBoundingClientRect())

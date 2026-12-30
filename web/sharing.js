@@ -1,6 +1,7 @@
 import {camera,move} from './globe.js?v=2'
-import {selectedCountries,restoreRegion} from './region.js?v=2'
+import {selectedCountries,restoreRegion,fitSelection} from './region.js?v=2'
 import {names} from './glyphs.js'
+import {shareRiver,restoreRiver} from './rivers.js'
 
 const el=id=>document.getElementById(id)
 const switches=['coasts','glaciers','rivers','tracesAll','riverModern','riverSamples','labels','markers','limitAge','satellite']
@@ -17,6 +18,7 @@ export function setupSharing({sites,site,placeCard,selected,place,historyPanel,c
       const [lat,lon,z,aspect,region]=camera()
       p.set('map',[lat,lon,z,aspect].filter(Number.isFinite).map(n=>+n.toFixed(6)).join(','))
       if(region)p.set('region',region)
+      shareRiver(p)
       for(const country of selectedCountries)p.append('country',country)
       // Areas added at runtime from research records stay out of links.
       if(el('areaSelect').value&&!('added' in el('areaSelect').selectedOptions[0].dataset))p.set('area',el('areaSelect').value)
@@ -30,12 +32,16 @@ export function setupSharing({sites,site,placeCard,selected,place,historyPanel,c
     return location.origin+location.pathname+'#'+p
   }
   const dialog=el('sharing'),field=el('viewLink'),result=el('shareResult')
-  el('detail').addEventListener('click',event=>{
-    if(!event.target.closest('#share'))return
+  function share(){
+    if(selected()?.local)return
     field.value=link()
     el('shareHint').textContent=selected()?.researchOnly?'The link includes the site name and map view. The recipient needs the same local catalogue to open the record.':'Includes map coordinates, date and public selections. Your notes, search and files stay private.'
     result.textContent=''
     dialog.showModal()
+  }
+  el('shareMap').onclick=share
+  el('detail').addEventListener('click',event=>{
+    if(event.target.closest('#share'))share()
   })
   const workspace=el('workspace')
   for(const modal of [dialog,workspace])modal.querySelector('.close').onclick=()=>modal.close()
@@ -78,7 +84,6 @@ export function setupSharing({sites,site,placeCard,selected,place,historyPanel,c
   if(area&&[...el('areaSelect').options].some(o=>o.value===area)){
     el('areaSelect').value=area;emit('areaSelect')
   }
-  if(p.has('river')&&!p.has('map')&&!p.has('site'))el('riverView').value=p.get('river')
   for(const id of switches)if(p.has(id)){
     el(id).checked=p.get(id)==='1'
     if(id==='satellite')el('relief').checked=!el(id).checked
@@ -86,6 +91,7 @@ export function setupSharing({sites,site,placeCard,selected,place,historyPanel,c
   }
   if(p.has('blend')){el('blend').value=p.get('blend');emit('blend','input')}
   if(p.has('bp')){el('sea').value=p.get('bp');emit('sea','input')}
+  if(p.get('rivers')==='1'&&(p.has('river')||p.has('sample')))restoreRiver(p)
   if(p.has('event'))for(const b of el('eventMarks').children)if(b.dataset.bp===el('sea').value)b.click()
   for(const k of p.getAll('feature'))if(Object.hasOwn(names,k))chosen.add(k)
   if(p.get('match')==='all')el('allFeatures').click()
@@ -96,9 +102,10 @@ export function setupSharing({sites,site,placeCard,selected,place,historyPanel,c
   const countries=p.getAll('country')
   const region=(regional||countries.length)&&restoreRegion(countries,regional?[...v.slice(0,4),p.get('region')]:[])
   const globe=valid&&z>=.48&&z<=9&&v.length===3
-  if(globe)move(lat,lon,z)
-  render()
   const s=published.get(p.get('site'))
+  if(globe)move(lat,lon,z)
+  else if(!region&&!s&&selectedCountries.size&&!p.has('area')&&!p.has('river'))fitSelection()
+  render()
   const monument=s?.places?.find(m=>m.name===p.get('place'))
   if(monument)placeCard(s,monument)
   else if(s)site(s,!globe&&!region)
@@ -149,11 +156,24 @@ function setupFeedback(){
       }
     }catch{failed()}
   }
+  if(navigator.share){
+    const share=el('shareIssue')
+    share.hidden=false
+    share.onclick=async()=>{
+      const text=field.value.trim()
+      if(!text){field.reportValidity();field.focus();return}
+      status.textContent=''
+      try{await navigator.share({title:'Paleoscope feedback',text})}
+      catch(error){
+        if(error.name!=='AbortError')status.textContent='Sharing unavailable. Copy your feedback instead.'
+      }
+    }
+  }
   el('copyIssue').onclick=async()=>{
     if(!field.value.trim()){field.reportValidity();field.focus();return}
     try{
       await navigator.clipboard.writeText(field.value.trim())
-      status.textContent='Copied. Paste into GitHub and submit there.'
+      status.textContent='Copied. Paste it into a message or a GitHub issue.'
     }catch{
       field.focus()
       field.select()

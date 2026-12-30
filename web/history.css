@@ -108,7 +108,9 @@ main #time,main #historyDock{width:min(888px,100% - 32px);left:50%;right:auto;tr
  main:has(#detail:not([hidden]),#results:not([hidden])) :is(#time,#historyDock){left:auto;right:390px;transform:none;width:min(max(728px,100% - 780px),888px,100% - 414px)}
 }
 #time #timelineTools{gap:7px;min-width:139px}
-#timelineTools .seaValue{display:flex;align-items:center;justify-content:space-between}
+/* Reserve the full three-digit sea-level reading and reset control while scrubbing. */
+#timelineTools .seaValue{display:flex;align-items:center;justify-content:space-between;width:176px}
+@media(max-width:370px){#timelineTools .seaValue{width:150px}}
 #time .seaValue #reset{display:flex}
 #time #curve{height:56px}
 #time #seaNeedle{height:63px}

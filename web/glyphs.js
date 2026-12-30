@@ -1,5 +1,7 @@
 // Lithic atlas glyphs and the reviewed Paleoscope designs.
+export const defaultWreck='M3 9l18 6-5 3M3 9l1 5 3 2M11 11l3-9m-5 2 9 3M2 19q2-2 5 0t5 0 5 0 5 0'
 const paths = {
+  shipwreck:defaultWreck,
   anchor:'M12 7a2.5 2.5 0 1 1 0-5 2.5 2.5 0 1 1 0 5v15M6 10h12M3 14q1 6 9 8 8-2 9-8M2 18l1-4 4 2m10 0 4-2 1 4',
   mosaic:'M3 3h18v18H3zM3 12l9-9 9 9-9 9zM8 12l4-4 4 4-4 4z',
   alignment:'M2 16l1-4 4 1v4zM9 15l1-5h4l1 5zM17 13V8l4-1 1 5z',

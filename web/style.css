@@ -28,7 +28,9 @@ canvas,#sky,#pins{position:absolute;inset:0;width:100%;height:100%}#traces,#pins
 #tools{display:flex;padding:3px}
 #tools button{height:36px;width:36px;color:#ddd;display:flex}
 #tools #clearMap{width:53px;gap:4px;color:var(--hot);border-right:1px solid var(--line);border-radius:0}
-#tools button:hover{color:var(--hot)}#plus,#fit{border-left:1px solid var(--line);border-radius:0}
+#tools #shareMap{color:var(--hot)}
+main:has(#detail:not([hidden])):not(:has(#detail #share)) #tools #shareMap{display:none}
+#tools button:hover{color:var(--hot)}#plus,#fit,#shareMap{border-left:1px solid var(--line);border-radius:0}
 #north{position:relative;border-radius:50%;background:#37312bec;border:1px solid #ffffff52}
 #north svg{transform:translateY(2px)}
 #time{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);width:min(748px,58vw);padding:11px 16px;display:flex;align-items:center;gap:18px}
@@ -384,7 +386,7 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 #backupResult,#issueResult,#shareResult{display:block;color:var(--hot);margin-top:10px}
 @media(max-width:1050px){header{gap:7px}#searchBox{min-width:0}nav button{white-space:nowrap}}
 @media(max-width:400px){#brand{font-size:0;gap:0}}
-html[data-public] :is(#areaNearby,#draftShot){display:none!important}
+html[data-public] :is(#areaNearby,#dogNearby,#draftShot){display:none!important}
 
 #backup,#feedback{width:28px;height:32px}
 #backup:hover,#feedback:hover,#share:hover{background:#ffffff12;border-radius:6px}

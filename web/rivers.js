@@ -140,6 +140,39 @@ function update(){
   describe()
 }
 
+export function shareRiver(p){
+  if(!toggle.checked||!selected)return
+  if(selected.rows)p.set('sample',selected.lon+','+selected.lat)
+  else{
+    p.set('river',selected.key)
+    if(selected.part)p.set('reach',selected.part)
+    if(selected.place)p.set('waterPlace',selected.place.name)
+  }
+  if(info.open)p.set('waterInfo',1)
+}
+
+// Restore the evidence without letting a preset overwrite the shared camera or date.
+export async function restoreRiver(p){
+  if(!loading)return
+  try{await loading}catch{return}
+  if(!toggle.checked||!data)return
+  const key=p.get('river'),part=p.get('reach')
+  if(!p.has('map')){
+    if(!p.has('site')&&Object.hasOwn(data.views,key))showView(key,!p.has('bp'))
+    return
+  }
+  if(p.has('sample'))selected=samples.find(s=>s.lon+','+s.lat===p.get('sample'))
+  else if(Object.hasOwn(data.systems,key)||Object.hasOwn(data.lakes,key)){
+    const item=feature(key)
+    selected={key,place:item.places?.find(place=>place.name===p.get('waterPlace'))}
+    if(['mapped','inferred','tributaries','gullies'].includes(part)&&item[part])selected.part=part
+  }
+  if(selected){
+    describe()
+    info.open=p.get('waterInfo')==='1'
+  }
+}
+
 export function setupRivers(refresh){
   const picker=el('riverView')
   dock.addEventListener('toggle',({target})=>{
@@ -164,7 +197,6 @@ export function setupRivers(refresh){
     }
     picker.disabled=false
     update();refresh()
-    if(toggle.checked&&picker.value)picker.onchange()
   }
   el('leaveRivers').onclick=()=>{toggle.checked=false;toggle.onchange()}
   all.onchange=showSamples.onchange=showModern.onchange=refresh
@@ -175,23 +207,27 @@ export function setupRivers(refresh){
     const key=picker.value
     if(!key)return
     picker.value=''
-    const [lat,lon,width,height,bp]=data.views[key]
-    const map=el('earth'),mobile=innerWidth<=740
-    el('riverKey').open=false
-    selected=key==='overview'?null:{key}
-    info.open=!!selected&&!mobile
-    if(selected&&feature(key).modern)showModern.checked=true
-    else if(selected&&!bp)all.checked=true
-    if(bp){
-      sea.value=bp
-      sea.dispatchEvent(new Event('input'))
-    }else update()
-    const aspect=Math.cos(lat*Math.PI/180)
-    const scale=Math.max(2,Math.min((map.clientWidth-(mobile?24:320))/width/aspect,
-      Math.max(130,map.clientHeight-(mobile?505:185))/height))
-    // Centre the study area in the gap between the controls and timeline.
-    restoreRegion([],[lat+(mobile?42:-22)/scale,lon-(mobile?0:112)/(scale*aspect),scale,aspect,'landscape'])
+    showView(key,true)
   }
+}
+
+function showView(key,useDate){
+  const [lat,lon,width,height,bp]=data.views[key]
+  const map=el('earth'),mobile=innerWidth<=740
+  el('riverKey').open=false
+  selected=key==='overview'?null:{key}
+  info.open=!!selected&&!mobile
+  if(selected&&feature(key).modern)showModern.checked=true
+  else if(selected&&!bp)all.checked=true
+  if(bp&&useDate){
+    sea.value=bp
+    sea.dispatchEvent(new Event('input'))
+  }else update()
+  const aspect=Math.cos(lat*Math.PI/180)
+  const scale=Math.max(2,Math.min((map.clientWidth-(mobile?24:320))/width/aspect,
+    Math.max(130,map.clientHeight-(mobile?505:185))/height))
+  // Centre the study area in the gap between the controls and timeline.
+  restoreRegion([],[lat+(mobile?42:-22)/scale,lon-(mobile?0:112)/(scale*aspect),scale,aspect,'landscape'])
 }
 
 export function drawRivers(ctx,project,w,h,pins,taken){

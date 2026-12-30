@@ -6,6 +6,16 @@ from browser_checks import BROWSER, URL
 
 with sync_playwright() as pw, TemporaryDirectory() as tmp:
     browser = pw.chromium.launch(executable_path=BROWSER, args=['--disable-webgl'])
+    phone = browser.new_page(viewport={'width':390,'height':844},has_touch=True,is_mobile=True)
+    phone.set_default_timeout(4500)
+    phone.goto(URL+'/#bp=4500&rivers=1&site=Giza')
+    phone.wait_for_selector('#riverView:enabled',state='attached')
+    phone.tap('#share')
+    assert 'site=Giza' in phone.input_value('#viewLink')
+    phone.tap('#sharing .close')
+    phone.tap('#detail .close')
+    assert phone.is_visible('#riverDock') and phone.is_checked('#rivers')
+    phone.close()
     page = browser.new_page()
     page.goto(URL)
     page.wait_for_selector('.pin:visible')

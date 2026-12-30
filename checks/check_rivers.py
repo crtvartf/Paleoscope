@@ -17,15 +17,27 @@ def check(p):
     errors=[]
     p.on('pageerror', lambda e: errors.append(str(e)))
     p.route('https://**', lambda r:r.abort())
-    p.goto(URL+'/#bp=4500&rivers=1&river=ahramat&markers=0&satellite=0')
+    p.goto(URL+'/#bp=4400&rivers=1&river=ahramat&markers=0&satellite=0')
     p.wait_for_selector('#riverView:enabled')
     wait_until(p,"document.querySelector('#riverTitle').textContent==='Ahramat branch'")
-    assert p.input_value('#sea')=='4500'
+    assert p.input_value('#sea')=='4400'
     assert 'within context' in p.text_content('#riverText')
     assert p.locator('#riverText a').count()==3
     p.locator('#riverInfo').evaluate('d=>d.open=false')
     tap(p,31.23958,29.71708)
     assert 'Mapped reach' in p.inner_text('#riverText')
+    assert p.is_visible('#shareMap')
+    p.click('#shareMap')
+    link=p.input_value('#viewLink')
+    assert 'site=' not in link and 'region=landscape' in link and 'markers=0' in link
+    other=p.context.browser.new_page(viewport=p.viewport_size)
+    other.route('https://**', lambda r:r.abort())
+    other.goto(link)
+    other.wait_for_selector('#riverInfo[open]')
+    assert 'Mapped reach' in other.inner_text('#riverText')
+    assert other.input_value('#sea')=='4400' and other.is_visible('#region')
+    other.close()
+    p.click('#sharing .close')
     p.locator('#riverInfo').evaluate('d=>d.open=false')
     p.locator('#sea').evaluate("e=>{e.value=7500;e.dispatchEvent(new Event('input'))}")
     assert 'outside context' in p.text_content('#riverText')
