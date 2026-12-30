@@ -1,18 +1,32 @@
 # Paleoscope
 
-Paleoscope is an open, interactive atlas of ancient sites and changing landscapes. Move through **24,000 years** of coastlines and ice cover, trace former rivers and lakes, and compare the dates of archaeological sites with the evidence behind them.
+Paleoscope is an open, interactive atlas for exploring ancient sites in the landscapes people knew. Which settlements once stood beside a river? Were two monuments in use at the same time? What did researchers actually date?
 
-The public beta includes **442 sites**, **6,130 sourced research claims** and **five events** on the Earth timeline. You can explore the atlas without an account or API keys.
+Use the map to find places, the timeline to compare them and the sources to check the evidence for yourself. You can explore without an account or API keys.
 
-[Run locally](#run-it-locally) · [Explore ancient waters](#explore-ancient-waters) · [Atlas guide](docs/atlas.md) · [Host the beta](docs/hosting.md) · [Contribute](#contribute)
+[Run locally](#run-locally) · [Atlas guide](docs/atlas.md) · [Host a copy](docs/hosting.md) · [Contribute](#contribute)
 
-![Younger Dryas onset on the timeline, with the exposed North Sea shelf and ice over Scandinavia](docs/screenshots/ice-age.png)
+![Giza on the map with photographs, evidence and a timeline comparing Giza and Saqqara](docs/screenshots/giza.png)
 
-*At 12,900 BP, the atlas estimates global sea level at about 65 metres below today. Teal marks exposed shelf and pale blue shows modelled ice cover. The Earth timeline counts years before 1950.*
+## What can you do with Paleoscope?
 
-## Run it locally
+**Explore a changing world.** Drag the Earth timeline to see where coastlines and ice sheets may once have been. Follow former river channels, explore submerged landscapes or select an event to see the evidence for it. Open a layer’s sources to learn which features were measured and which were reconstructed.
 
-Use Python 3.11 or later and a modern browser. The app runs on the Python standard library and plain JavaScript with no build step.
+**Find places that share a feature.** Search for a site or country, or use **Features** to look for things like standing stones, tunnels or tool marks. Combine filters, open a site and follow the symbols to the photographs and references behind them.
+
+**Compare dates.** Open **Chronology** on a site and add another to the same timeline. Select a period to see what the date refers to. A settlement can be much older than the walls standing there today.
+
+**Investigate an idea.** Open a site’s **Claims board** to compare observations with competing interpretations. Follow citations, connect claims that support or challenge each other, and add your own sources and notes. You can also mark a place missing from the catalogue.
+
+**Show someone what you found.** Use **Share map view** to send a link to the same place, date and layers. A reader, student or viewer can pick up where you left off and explore independently. Your private notes, boards and files stay out of the link.
+
+![The Earth timeline showing exposed land in the North Sea and ice over Scandinavia](docs/screenshots/ice-age.png)
+
+*Try tracing a route from Britain to mainland Europe. Move the timeline towards today and watch where the water cuts across your route. The [atlas guide](docs/atlas.md#things-to-try) has more starting points.*
+
+## Run locally
+
+With Git and Python 3.11 or later installed, run
 
 ```sh
 git clone https://github.com/crtvartf/Paleoscope.git paleoscope
@@ -20,75 +34,24 @@ cd paleoscope
 python3 atlas.py
 ```
 
-Open [the atlas](http://127.0.0.1:8765) or jump straight to [the Nile at 4,500 BP](http://127.0.0.1:8765/#bp=4500&rivers=1&river=ahramat) or [Greater Adrar at 8,800 BP](http://127.0.0.1:8765/#bp=8800&rivers=1&river=adrar&markers=0&blend=42). These links use the local server. Press Ctrl+C to stop it. To change the port, run `python3 atlas.py --port 8800` or set `PORT=8800`.
+Open [Paleoscope](http://127.0.0.1:8765) in a modern browser. Press Ctrl+C in the terminal to stop the server. To use another port, run `python3 atlas.py --port 8800`.
 
-The first launch creates two private SQLite files in the checkout, `paleoscope.sqlite` and `paleoscope.core.sqlite`. Git ignores both. The globe, catalogue, coastlines, ice and ancient waterways work offline. Satellite imagery, detailed elevation tiles and photo previews load from [external services](SECURITY.md#external-requests).
+The atlas runs on the Python standard library and plain JavaScript. The core map and catalogue work offline. Satellite imagery, detailed terrain and photo previews use [external services](SECURITY.md#external-requests).
 
-To build the static beta, run `python3 -m paleoscope.publish local/public` with a new output directory. The [hosting guide](docs/hosting.md) explains how to serve the static website and what stays private.
+**Sharing with others.** A link to your local server works only for someone running a copy at the same address. To give people a link they can open directly, [host the static website](docs/hosting.md). The public build excludes your local research, databases and keys.
 
-## Explore ancient waters
+**Keeping your work.** Personal sites, notes and boards live in this browser on this device. Choose **Private workspace → Save backup** before clearing browser data or switching devices. See [sharing and backups](docs/atlas.md#sharing-and-backups).
 
-Open **Layers → Ancient rivers & lakes** and choose **Sahara overview**. At 7,500 BP, look south of the Sahara for the two connected basins of Lake Mega-Chad. Move the timeline towards today to see which dated samples still overlap the selected year.
+## Go further
 
-![Sahara at 7,500 BP with Lake Mega-Chad, Lake Timbuktu, the Nile and river networks across North Africa](docs/screenshots/sahara.png)
-
-Solid lines follow mapped reaches. Dashes show inferred courses, including paths modelled from present terrain. Turquoise marks a broad date range, grey keeps undated or out-of-period features visible, and blue shows modern rivers. Lake shading represents a possible high-water extent. Tap a line, lake or sample to inspect its sources.
-
-| Choose a view | What to look for |
-| --- | --- |
-| **Ahramat** · 4,500 BP | Follow the former Nile branch past the pyramid fields. Look for gaps between mapped reaches. |
-| **Greater Adrar** · try 8,800 BP | Compare lake deposits at El Beyed, Ouadane and Tassarat. Their dates overlap, but whether the valleys carried water at the same time remains open. |
-| **Richat Structure** | Zoom into the rings to see smaller gullies. Tap the squares to examine the wadis and salt flats. |
-| **Mega-Chad** · 7,500 BP | Trace the connection between the Chad and Bodélé basins. Compare the reconstructed shoreline with the modern satellite image. |
-
-The layer includes five lake reconstructions and 1,209 dated observations at 462 locations. The [river and lake guide](docs/rivers.md) explains how the paths, lake footprints and age ranges were derived.
-
-## How to use it
-
-- **Find a site.** Search by name, country or evidence. Open **Features** to combine glyphs such as obelisks, submerged sites and megalithic blocks. Choose **Match all** to require every selection.
-- **Compare ages.** Open Giza, choose **Chronology** and add Saqqara. Bars mark periods and diamonds mark single date estimates. Today stays at the right edge as you widen the scale. [See the comparison](docs/screenshots/giza.png).
-- **Check a claim.** Open a site’s **Claims board** to compare observations and interpretations. Connect claims that support or challenge each other, then follow the citations to the original sources.
-- **Follow an event.** Select an icon on the Earth timeline to explore its evidence, affected sites and competing explanations.
-- **Explore Doggerland.** Choose **Countries & areas → Areas → Doggerland** to inspect [surveyed channels and sediment cores](docs/doggerland.md) beneath the North Sea.
-
-## How it works
-
-The site catalogue separates recorded observations from interpretations. Every research claim cites a source. The automated researcher also checks that a quoted passage appears in the source text. The atlas presents competing readings together so you can assess them yourself. See [Data files](docs/data.md) for the formats and date conventions.
-
-Personal sites, notes and boards live in your browser. **Private workspace → Save backup** downloads an encrypted copy. Back up before clearing browser data or switching devices. [Sharing a view](docs/atlas.md#sharing-and-backups) includes the map position, date and public selections while keeping notes and files private.
-
-## Research with your own keys
-
-Research is optional and uses paid model APIs with your own keys. The researcher reads Wikipedia and OpenAlex and asks a model for claims. It keeps a claim only if its quote occurs verbatim in the source. Put your keys in a `.env` file in the checkout root. Git ignores this file. Make it readable only by you (`chmod 600 .env`).
-
-```dotenv
-VENICE_API_KEY=
-OPENROUTER_API_KEY=
-TAVILY_API_KEY=
-OPENALEX_API_KEY=
-SEMANTIC_SCHOLAR_API_KEY=
-CORE_API_KEY=
-```
-
-Venice extracts the claims. OpenRouter inspects site photographs. You can skip that step with `--no-vision`. Tavily web search is optional. OpenAlex works without a key, but without one it allows only a few sites' paper searches a day. A free OpenAlex key raises that limit. When its daily allowance runs out, the paper search falls back to Europe PMC, Crossref and arXiv, which need no key, and to Semantic Scholar and CORE if you add their free keys. Variables set in your shell take precedence over the file.
-
-Every command is a dry run until you add `--send`. A dry run lists the sources it would read and the number of model calls it plans. It makes no paid calls.
-
-```sh
-python3 -m paleoscope.explore "Göbekli Tepe"            # dry run
-python3 -m paleoscope.explore "Göbekli Tepe" --send     # research and write local/research/gobekli-tepe.json
-python3 -m paleoscope.explore --event "Younger Dryas" --topic impact   # a catastrophe, argued from every side
-```
-
-The local app offers the same research in a panel. Choose **Countries & areas → Areas → Research near map centre**, then **Preview sources**. Model calls start only when you choose **Run research**. Results go to your private local layer in `local/research/`. They appear in the site's claims marked **My research**. See the [research guide](docs/research.md) for details.
+- [Using the atlas](docs/atlas.md) covers map controls, evidence, comparisons and personal research.
+- [Research tools](docs/research.md) explains how to study videos, add sources and run optional automated research using your own paid API keys.
+- [Data and methods](docs/data.md) describes the catalogue and its sources. The guides to [coastlines and ice](docs/atlas.md#glaciers-and-past-coastlines), [ancient waterways](docs/rivers.md) and [Doggerland](docs/doggerland.md) explain how to interpret the map.
+- [Security and privacy](SECURITY.md) explains what stays on your device and when the atlas contacts external services.
 
 ## Contribute
 
-1. Research a site with `explore` or the app, or add personal sites and claims in the browser.
-2. Open **Private workspace → Export my research**. The app downloads a plain JSON file in the `paleoscope-research/1` format.
-3. In your fork, run `python3 -m paleoscope.dataset merge FILE`. The command adds the new claims to `data/research/` and updates `public-seeds.json`. If any part of the file is invalid, it writes nothing. Open a pull request with the resulting diff.
-
-[CONTRIBUTING.md](CONTRIBUTING.md) explains the claim rules, the data files and the tests.
+Found a missing site, a better date or a different interpretation? Include a source so others can examine it. You can [export your research](docs/research.md#export-and-merge) for a contribution, suggest a correction or help improve the code. See the [contributing guide](CONTRIBUTING.md).
 
 ## Licence
 
@@ -98,7 +61,8 @@ Copyright (C) 2026 Paleoscope contributors.
 - **Data** in `data/` is licensed under CC BY-SA 4.0. This includes the research dataset in `data/research/` and the events in `data/events.json`. See [LICENSE-DATA](LICENSE-DATA).
 - **Quotes.** The verbatim quotes inside research claims are short quotations cited from their sources so that readers can check each claim. They are not covered by CC BY-SA 4.0. Their copyright stays with their authors.
 
-Each third-party source retains its own terms.
+<details>
+<summary>Third-party sources, licences and map credits</summary>
 
 | Material | Files | Terms |
 | --- | --- | --- |
@@ -111,15 +75,4 @@ Each third-party source retains its own terms.
 
 The map layers use Natural Earth, NOAA ETOPO1 and [ETOPO 2022](https://doi.org/10.25921/fd45-gt74), GEBCO_2026, the PaleoMIST ice and relative sea-level reconstruction (CC BY 4.0) and the Spratt–Lisiecki sea-level stack. Satellite imagery comes from EOX and elevation tiles from Mapzen on AWS when you zoom in. See the [landscape sources](docs/atlas.md#glaciers-and-past-coastlines) and the [terrain credits](web/assets/terrain-credits.txt). Credits for the screenshots are in [Using the atlas](docs/atlas.md#screenshot-credits).
 
-## Documentation
-
-| Guide | What it covers |
-| --- | --- |
-| [Using the atlas](docs/atlas.md) | Map controls, sites, claims board, chronology, catastrophes, sharing and backups |
-| [Research](docs/research.md) | `explore` for sites and catastrophes, the local layer, export and merge, video study |
-| [Data files](docs/data.md) | The dataset and event formats, catalogue files, map assets and their provenance |
-| [Ancient rivers and lakes](docs/rivers.md) | Sahara and Nile reconstructions, age windows and sample sources |
-| [Doggerland survey layer](docs/doggerland.md) | The North Sea survey overlay, its credit and how to rebuild it |
-| [Hosting](docs/hosting.md) | Building the static website and serving it from any static host |
-| [Contributing](CONTRIBUTING.md) | Adding sites and claims, claim rules, tests and browser checks |
-| [Security and privacy](SECURITY.md) | What stays private, external requests and keys |
+</details>

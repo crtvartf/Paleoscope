@@ -168,11 +168,13 @@ pdftoppm -f 22 -l 22 -singlefile -scale-to 1775 -x 114 -y 213 -W 692 -H 456 -jpe
 
 ## Sharing and backups
 
-Open a catalogue site and use the share icon beside its bookmark to copy a view with the current camera, date, layers, filters, selected catalogue site and chronology comparisons. Anyone with the link can see the included map position. Sharing is unavailable for personal sites. Shared links exclude search text, notes, boards and files. A loopback link requires a running local server. To reopen a site that exists only in your local layer, the recipient also needs that record. The link carries its name and map position, without its research files.
+Choose **Share map view** next to the zoom controls, or use the share icon beside a site’s bookmark. The link restores the camera, date, layers, filters, selected catalogue site and chronology comparisons. You can also share a river, lake or sample with its evidence open. On phones the river controls tuck away while site details or search results are open. Close the panel to see them again.
+
+Anyone with the link can see the included map position. Sharing is unavailable for personal sites. Shared links exclude search text, notes, boards and files. A loopback link requires a running local server. To reopen a site that exists only in your local layer, the recipient also needs that record. The link carries its name and map position, without its research files.
 
 Open **Private workspace** in the top right and choose **Save backup** to download an encrypted `.paleo` file. Keep its passphrase separately. To move browsers, close other Paleoscope tabs, back up the destination first and choose **Restore backup**. Restoration replaces this browser's Paleoscope workspace, including saved stills. Only restore trusted files you created. Original videos, the server database, API keys and queued research remain separate. **Export my research** is different: it saves a plain, unencrypted JSON file of your sources and claims for contributing to the dataset. See [Export and merge](research.md#export-and-merge).
 
-Use **Give feedback** to copy a report and open GitHub. Posting there requires sign-in and makes the report public. Choose **Save locally only** for a private draft. Only the text and creation time go into the browser’s `paleoscope.feedback` IndexedDB database. The dialog shows the latest 20 entries. Local drafts are never sent or included in workspace backups. Clearing site data removes these reports.
+Use **Give feedback** to copy a report and reply to the person who shared the link. On supported devices, **Share feedback** opens the system share menu with the report text. You can also open GitHub. Posting there requires sign-in and makes the report public. Choose **Save locally only** for a private draft. Only the text and creation time go into the browser’s `paleoscope.feedback` IndexedDB database. The dialog shows the latest 20 entries. Local drafts are never sent or included in workspace backups. Clearing site data removes these reports.
 
 ## Screenshot credits
 

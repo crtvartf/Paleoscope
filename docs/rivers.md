@@ -2,6 +2,10 @@
 
 Open **Layers → Ancient rivers & lakes**. Choose **Sahara overview** at 7,500 BP or **Mega-Chad** for a close view. A dated view moves the Earth timeline. Undated views keep the current date and enable grey traces. Tap a lake, channel or sample for its sources. You can hide modern rivers, undated and out-of-period traces, or samples independently.
 
+![Sahara at 7,500 BP with Lake Mega-Chad, Lake Timbuktu, the Nile and river networks across North Africa](screenshots/sahara.png)
+
+*Look for the two connected basins of Lake Mega-Chad. Move the timeline towards today to see which dated samples still overlap the selected year.*
+
 ## Five reconstructed lakes
 
 Shading shows a representative high-water footprint during a broad period of interest. A grey outline preserves the comparison outside that window. Neither the start nor the end of shading dates the filling or emptying of a basin. The slider does not interpolate water depth. Modern satellite imagery may show different shorelines.
@@ -43,7 +47,7 @@ The inferred networks are terrain models. The studies in each card motivate the 
 | --- | --- |
 | North | [Cyril Legros, pp. 7–9](https://ise.unige.ch/geomrapport/rapports/legros_cyril_memoire.pdf#page=8) describes a chain of largely separate basins at the foot of the cliffs, including Bir Ziri, El Beyyed, Tazazmout, Arhmakou and Chemchane. A line crossing a basin floor can reflect how the model handles a shallow depression. |
 | Ouadane and Chinguetti | [CNES satellite interpretation](https://cnes.fr/geoimage/mauritanie-massif-de-ladrar-atar-chinguetti-pays-maure-nomadisme-tourisme-saharien) identifies a broad wadi through Chinguetti. Follow the tributaries back to the plateau. Their continuation under dunes is uncertain. |
-| West | [Mauritania’s national report, p. 29](https://finance-verte.bcm.mr/download/Rapport_de_la_4ieme_communication_nationale_sur_le_changement_climatique.pdf#page=29) describes the Seguellil and El Abiod spreading onto the Amsaga plain. The [Seguellil dam](https://ami.mr/fr/archives/201532) alters the modern valley. Southern branches are separate drainage candidates. |
+| West | [Mauritania’s national report, p. 29](https://finance-verte.bcm.mr/download/Rapport_de_la_4ieme_communication_nationale_sur_le_changement_climatique.pdf#page=29) describes the Seguellil and El Abiod spreading onto the Amsaga plain. The [Seguellil dam](https://ami.mr/fr/archives/204862) alters the modern valley. Southern branches are separate drainage candidates. |
 | East and southeast | At the margin of the Ouarane sand sea, distinguish the tributaries near Tenouarad from the separate lows near Tassarat. Linear dunes and interdune troughs can mimic long channels. |
 | South | The national report describes Khatt as a buried drainage depression over 300 km long and 15–20 km wide. Those dimensions describe the lowland. Its proposed early Quaternary outlet to the Gorgol Blanc is outside the timeline. We display selected drainage paths in the surrounding terrain without drawing a continuous buried channel. |
 
