@@ -195,33 +195,51 @@ body:has(#aiDesk[open]) #dogInfo,body.researchPicking #dogInfo{visibility:hidden
 
 /* Sahara and Nile overlay */
 .switch .riverKey{background:none;border-bottom:3px solid #78ebe5;transform:skewY(-25deg)}
-#layers:has(#riverDock:not([hidden])){max-height:calc(100% - 155px);overflow:auto;scrollbar-width:thin}
+#layers:has(#riverDock:not([hidden])){max-height:calc(100% - 184px);overflow:auto;scrollbar-width:thin}
 #layers:has(#options details[open]) #riverDock{display:none}
-#riverDock{border-top:1px solid var(--line);padding:9px 13px 12px;font:12px/1.5 Space;color:#e4d7c5}
-.riverHead,.riverLegend{display:flex;justify-content:space-between;align-items:center}
-.riverHead strong{color:var(--gold);font:11px Mono;text-transform:uppercase;letter-spacing:.12em}
+@media(min-width:741px){#layers:has(#riverDock:not([hidden])){width:292px}}
+#riverDock{border-top:1px solid var(--line);padding:7px 13px;font:13px/1.5 Space;color:#eee3d6}
+.riverHead,.riverLegend,.riverFilters{display:flex;justify-content:space-between;align-items:center}
+.riverLegend,.riverFilters{gap:4px;flex-wrap:wrap}
+.riverHead strong{color:var(--gold);font:12px Mono;text-transform:uppercase;letter-spacing:.12em}
 #leaveRivers{font-size:19px;width:28px;height:26px;margin-right:-6px}
-#riverView{width:100%;padding:7px;margin:4px 0 10px;color:var(--hot);background:var(--inset);border:1px solid var(--line);border-radius:6px;cursor:pointer}
-.riverLegend{font-size:10px}
-.riverLegend span:before{display:inline-block;content:'';vertical-align:middle;border-top:3px solid #63f4dd;width:12px;margin-right:4px}
-.riverLegend span:nth-child(2):before{height:3px;border:0;background:linear-gradient(to right,#63f4dd 37%,transparent 37% 63%,#63f4dd 63%)}
-.riverLegend span:nth-child(3):before{border-color:#7bbaff}
-.riverLegend span:last-child:before{border:1px solid #8cebec;background:#299ba49c;height:7px;border-radius:3px}
-.riverFilters{display:flex;flex-wrap:wrap;gap:4px 12px}
-#riverStatus{font-size:11px;color:#f4cd8a;margin:5px 0}
-#riverDock label{display:flex;align-items:center;gap:6px;font-size:11px;cursor:pointer}
-#riverDock input{margin:0;accent-color:var(--hot)}
-#riverInfo{border-top:1px solid var(--line);margin-top:9px}
-#riverInfo summary{color:var(--hot);cursor:pointer;padding-top:8px;font-weight:500}
-#riverText p{margin:7px 0}
-#riverText a{display:block;color:var(--hot);padding:2px 0}
-#riverText strong{display:block;margin-top:8px;color:#c0e8df;font-weight:500}
+#riverView{width:100%;padding:7px;margin:4px 0;color:var(--hot);background:var(--inset);border:1px solid var(--line);border-radius:6px;cursor:pointer}
+#riverDock label{display:flex;align-items:center;gap:5px;font-size:12px;min-height:32px;cursor:pointer}
+#riverDock input{margin:0;accent-color:var(--hot);width:15px;height:15px}
+#riverDock details{border-top:1px solid var(--line)}
+#riverDock summary{display:flex;align-items:center;gap:8px;list-style:none;padding:8px 0;color:var(--hot);cursor:pointer;font-weight:500}
+#riverDock summary::-webkit-details-marker{display:none}
+#riverDock summary:after{content:'';width:6px;height:6px;flex:none;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(-45deg);margin:0 4px 0 auto}
+#riverDock details[open]>summary:after{transform:rotate(45deg)}
+#riverDock #riverTitle{font-size:17px;color:#fff4df;font-weight:600;padding-bottom:5px}
+#riverDock summary span,#riverDock small,#riverDock .waterNote,#riverDock #riverKey summary{color:#d3c4b5;font-size:12px}
+#riverDock p,#riverStatus:not(:empty){margin:6px 0 10px}
+#riverText strong,#riverCounts{color:#f4cd8a;font-weight:500}
+#riverText a{display:block;color:var(--hot);padding:6px 0}
+#riverText details[open],#riverKey[open]{padding-bottom:8px}
+#riverText small{display:block;text-transform:none;letter-spacing:0;font:12px/1.5 Space}
+.waterRecord{display:flow-root;padding:7px 10px;border-left:2px solid #8ddfde80;background:#211d1a85;margin:5px 0}
+.waterRecord b{font-weight:550;font-variant-numeric:tabular-nums}
+#riverText button{background:var(--inset);color:var(--hot);border-radius:5px;padding:7px 10px;margin:5px 0}
+#riverText .waterRecord button{float:right;margin:2px 0 0 5px}
+#riverText button:hover{background:#365250;color:white}
+.riverLegend{font-size:12px}
+.riverLegend:first-of-type span:before{display:inline-block;content:'';vertical-align:middle;border-top:3px solid #63f4dd;width:12px;margin-right:4px}
+.riverLegend:first-of-type span:nth-child(2):before{height:3px;border:0;background:linear-gradient(to right,#63f4dd 36%,transparent 36% 64%,#63f4dd 64%)}
+.riverLegend:first-of-type span:nth-child(3):before{border-color:#7bbaff}
+.riverLegend:first-of-type span:last-child:before{border:1px solid #8cebec;background:#299ba49c;height:7px;border-radius:3px}
+#riverDock [data-kind]:before{display:inline-block;content:'';width:9px;height:9px;box-sizing:border-box;border-radius:50%;background:#ffcf79;margin-right:6px}
+#riverDock [data-kind=L]:before{border:2px solid #bbfaff;background:#13404f}
+#riverDock [data-kind=P]:before{border-radius:0;background:#bdedac;transform:rotate(45deg)}
 @media(max-width:740px){
- #layers:has(#riverDock:not([hidden])){max-height:calc(100% - 224px)}
+ #layers:has(#riverDock:not([hidden])){max-height:max(150px,calc(100% - 300px))}
  #riverDock{padding:7px 10px}
  #riverView{width:calc(100% - 110px);margin:0 0 7px;padding:7px 2px}
  .riverHead{float:right;width:102px;height:33px}
  .riverHead strong{font-size:10px;letter-spacing:0}
- #riverInfo{margin-top:5px}
- #riverInfo summary{padding-top:5px}
+}
+@media(max-width:740px) and (max-height:680px){
+ #riverDock #riverTitle{padding-top:4px}
+ #riverDock .waterNote{margin:4px 0}
+ #riverText summary{padding:7px 0}
 }

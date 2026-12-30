@@ -112,14 +112,20 @@
 <option value="ashshati">Wadi ash Shati · 7,000 BP</option>
 </optgroup>
 </select>
-<div class="riverLegend"><span>Mapped</span><span>Inferred</span><span>Modern</span><span>Lake</span></div>
-<div id="riverStatus" role="status"></div>
 <div class="riverFilters">
-<label><input type="checkbox" id="tracesAll" checked>Other eras &amp; undated in grey</label>
-<label><input type="checkbox" id="riverModern" checked>Modern rivers</label>
+<label title="Other eras and undated traces in grey"><input type="checkbox" id="tracesAll" checked>Grey traces</label>
+<label><input type="checkbox" id="riverModern" checked>Modern</label>
 <label><input type="checkbox" id="riverSamples" checked>Samples</label>
 </div>
-<details id="riverInfo"><summary id="riverTitle">How to read this layer</summary><div id="riverText"></div></details>
+<div id="riverStatus" role="status"></div>
+<details id="riverInfo" hidden><summary id="riverTitle"></summary><div id="riverText"></div></details>
+<details id="riverKey" name="waterEvidence"><summary>Map key &amp; counts</summary>
+<div class="riverLegend"><span>Mapped</span><span>Inferred</span><span>Modern</span><span>Lake</span></div>
+<p>Turquoise marks a broad study period. Dashed lines include terrain models. Grey shows other periods and undated traces.</p>
+<div class="riverLegend"><span data-kind="F">River terrace</span><span data-kind="L">Lake deposit</span><span data-kind="P">Wetland</span></div>
+<p>Samples appear when their date ranges overlap the selected year ±25 years. BP means years before 1950.</p>
+<div id="riverCounts"></div>
+</details>
 </section></section>
 <div class="glass" id="placement" hidden>
 <span role="status">Pick a point on the map</span>

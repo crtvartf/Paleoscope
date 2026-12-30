@@ -34,7 +34,22 @@ def check(p):
     p.locator('#riverInfo').evaluate('d=>d.open=false')
     tap(p,29.07,17.42)
     assert '7,781–7,441' in p.inner_text('#riverText')
+    p.locator('#riverText summary').first.click()
     assert 'C14' in p.inner_text('#riverText')
+    p.locator('#riverInfo').evaluate('d=>d.open=false')
+    p.locator('#sea').evaluate("e=>{e.value=8000;e.dispatchEvent(new Event('input'))}")
+    tap(p,26.65,18.18)
+    assert p.inner_text('#riverTitle')=='Atrun'
+    assert '3 samples' in p.inner_text('#riverText') and 'Row 1191' not in p.inner_text('#riverText')
+    p.get_by_text('Sample dates',exact=False).first.click()
+    assert 'Row 1191' in p.inner_text('#riverText') and '8,344–7,878 BP' in p.inner_text('#riverText')
+    p.get_by_text('Other dates here',exact=False).first.click()
+    assert p.locator('#riverText button').count()==6
+    p.get_by_role('button',name='View 7,450 BP').click()
+    assert p.input_value('#sea')=='7450' and p.inner_text('#riverTitle')=='Atrun'
+    p.locator('#riverText summary').last.click()
+    assert p.is_visible('#riverText a') and p.locator('#riverDock').evaluate('d=>d.scrollWidth<=d.clientWidth')
+    p.locator('#sea').evaluate("e=>{e.value=7500;e.dispatchEvent(new Event('input'))}")
     p.select_option('#riverView','kufrah')
     assert p.is_checked('#tracesAll') and p.input_value('#sea')=='7500'
     assert 'Undated' in p.text_content('#riverText')
@@ -48,6 +63,7 @@ def check(p):
     p.uncheck('#riverModern')
     p.locator('#riverInfo').evaluate('d=>d.open=false')
     tap(p,16.9,16.4)
+    p.locator('#riverText summary').first.click()
     assert p.is_visible('#riverText') and 'Mayo Kebbi' in p.inner_text('#riverText')
     assert 'Modelled extent' in p.inner_text('#riverText')
     p.locator('#sea').evaluate("e=>{e.value=3500;e.dispatchEvent(new Event('input'))}")

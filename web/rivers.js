@@ -8,60 +8,118 @@ const number=n=>n.toLocaleString('en-US')
 const within=([young,old])=>young<=+sea.value&&+sea.value<=old
 const age=([young,old])=>number(old)+'–'+number(young)+' BP'
 const types={F:'River terrace',L:'Lake deposit',P:'Wetland deposit'}
+const methods={C14:'Radiocarbon','14C':'Radiocarbon','C14 AMS':'Radiocarbon','14C AMS':'Radiocarbon',OSL:'Optically stimulated luminescence',TL:'Thermoluminescence','U/Th':'Uranium–thorium'}
 const etopo=['NOAA · ETOPO 2022','https://doi.org/10.25921/fd45-gt74']
 const feature=key=>data.lakes[key]||data.systems[key]
 let data,loading,selected,samples=[],hits=[]
 
+function add(parent,tag,text){
+  const node=document.createElement(tag)
+  node.textContent=text
+  parent.append(node)
+  return node
+}
+
+function section(label,count){
+  const panel=add(body,'details','')
+  panel.name='waterEvidence'
+  const summary=add(panel,'summary',label)
+  if(count)add(summary,'span',count)
+  return panel
+}
+
+function viewDate(parent,bp){
+  const label='View '+number(bp)+' BP'
+  const button=add(parent,'button',parent===body?label:'View')
+  button.title=label
+  button.setAttribute('aria-label',label)
+  button.onclick=()=>{
+    sea.value=bp
+    sea.dispatchEvent(new Event('input'))
+    title.focus()
+    info.scrollIntoView({block:'nearest'})
+  }
+}
+
+function describeSamples({rows,lon,lat}){
+  const kinds=[...new Set(rows.map(r=>r[5]))]
+  const names=[...new Set(rows.map(r=>r[0]))]
+  title.textContent=names.length===1?names[0]:'Samples at this point'
+  const kind=add(body,'strong',kinds.map(k=>types[k]).join(' · '))
+  if(kinds.length===1)kind.dataset.kind=kinds[0]
+  if(rows.length===1){
+    const [,,,young,old,,,material]=rows[0]
+    add(body,'p',age([young,old])+(material==='N/A'?'':' · '+material))
+  }else{
+    add(body,'p',rows.length+' samples match '+number(+sea.value)+' BP (±'+sea.step/2+' years).')
+  }
+  add(body,'p','These ages cannot tell us how long water stayed here.').className='waterNote'
+
+  // Keep the exact archive ranges. Only the jump target snaps to a timeline step.
+  const here=data.samples.filter(r=>r[1]===lon&&r[2]===lat).sort((a,b)=>b[4]-a[4])
+  const matches=section(rows.length===1?'Sample details':'Sample dates',rows.length)
+  const other=here.length>rows.length?section('Other dates here',here.length-rows.length):null
+  if(other)add(other,'small','View moves the timeline to the step nearest the middle of a range.')
+  for(const row of here){
+    const [name,,,young,old,k,line,material,method]=row
+    const current=rows.includes(row)
+    const item=add(current?matches:other,'div','')
+    item.className='waterRecord'
+    if(!current)viewDate(item,Math.round((young+old)/2/sea.step)*sea.step)
+    add(item,'b',age([young,old]))
+    if(name!==title.textContent)add(item,'div',name)
+    const prefix=!current||kinds.length>1?types[k]+' · ':''
+    add(item,'div',prefix+(material==='N/A'?'Material unspecified':material))
+    if(current)add(item,'small',(methods[method]?methods[method]+' ('+method+')':method)+' · Row '+line)
+  }
+}
+
 function describe(){
   body.replaceChildren()
-  function add(tag,text){
-    const node=document.createElement(tag)
-    node.textContent=text
-    body.append(node)
-    return node
-  }
-  let sources=[data.archive,['Lézine et al. · study','https://doi.org/10.1016/j.quascirev.2011.07.006']]
-  if(selected?.rows){
-    const rows=selected.rows
-    title.textContent=rows[0][0]
-    add('strong','Sample ranges · BP (±25 yr selection)')
-    for(const [name,,,young,old,kind,line,material,method] of rows){
-      add('p',name+' · '+types[kind]+' · '+number(old)+'–'+number(young)+' BP · '+material+' · '+method+' · row '+line)
-    }
-    add('p','The date applies to sampled material. It cannot establish how long water flowed here.')
-  }else if(selected){
-    const {name,window,detail,extra,area,modern,model,dating,credit,places}=feature(selected.key)
+  info.hidden=!selected
+  el('riverStatus').textContent=selected?'':'Tap a river, lake or sample to see the evidence.'
+  if(!selected)return
+  let sources
+  if(selected.rows){
+    describeSamples(selected)
+    sources=[data.archive,['Original sample rows · text','https://www.ncei.noaa.gov/pub/data/paleo/paleolimnology/africa/sahara-sahel2011hydro.txt'],
+      ['Lézine et al. · study','https://doi.org/10.1016/j.quascirev.2011.07.006']]
+  }else{
+    const {name,window,detail,extra,area,modern,model,dating,credit,places,thresholds}=feature(selected.key)
     title.textContent=selected.place?.name||name
-    if(window)add('strong',age(window)+' · '+(within(window)?'within context':'outside context'))
-    else add('strong',modern?'Modern comparison':'Undated traces')
-    if(area)add('strong','Modelled extent ≈ '+number(Math.round(area/10)*10)+' km²')
+    const reach=selected.part==='mapped'?'Mapped reach':'Inferred course'
+    const kind=modern?'Modern comparison':area?'Modelled lake':model?'Terrain model':selected.part?reach:'River course'
+    add(body,'strong',selected.place?'Named location · channels undated':kind+(window?' · '+age(window):modern?'':' · Undated'))
+    if(area)add(body,'div','Modelled extent ≈ '+number(Math.round(area/10)*10)+' km²')
     if(places&&selected.part){
-      const [small,medium,large]=feature(selected.key).thresholds
+      const [small,medium,large]=thresholds
       const size={inferred:'Main drainage · ≥'+large+' km²',tributaries:'Tributary · '+medium+'–'+large+' km²',
         gullies:'Small branch · '+small+'–'+medium+' km²'}
-      add('strong',size[selected.part]+' upstream at the start of the segment')
+      add(body,'div',size[selected.part]+' upstream at the start of the segment')
     }
-    if(selected.place)add('p',selected.place.detail)
-    else if(model)add('p','Possible drainage paths modelled from present terrain. Individual reaches are unverified.')
-    else if(selected.part)add('p',selected.part==='mapped'?'Mapped reach':'Inferred course')
-    if(!selected.place){
-      add('p',detail)
-      if(extra)add('p',extra)
+    const text=selected.place?.detail||detail
+    const [lead,...rest]=text.split(/(?<=\.) /)
+    add(body,'p',lead)
+    if(window&&!within(window)){
+      add(body,'p','The selected year falls outside this study period.').className='waterNote'
+      viewDate(body,data.views[selected.key][4])
     }
-    if(dating)add('p',dating)
-    if(area)add('p','Shading shows a possible high-water footprint. The exact shoreline at the selected date is unknown.')
+    const evidence=section('Evidence & limits')
+    if(window)add(evidence,'p',number(+sea.value)+' BP · '+(within(window)?'within context':'outside context')+'. This period does not establish continuous water cover.')
+    if(rest.length)add(evidence,'p',rest.join(' '))
+    if(!selected.place&&extra)add(evidence,'p',extra)
+    if(dating)add(evidence,'p',dating)
+    if(model)add(evidence,'p','Present terrain suggests possible drainage paths. Individual reaches are unverified.')
+    if(area)add(evidence,'p','Shading shows a possible high-water footprint. The exact shoreline at the selected date is unknown.')
     sources=[...feature(selected.key).sources]
     if(!credit&&(area||model))sources.push(etopo)
-  }else{
-    title.textContent='How to read this layer'
-    add('p','Tap a line, shaded lake or deposit. Dashed paths include terrain models. Turquoise highlights a broad period of interest. Water could have flowed intermittently or shifted within that period.')
-    add('p','Gold dots mark river terraces, rings indicate lake deposits and diamonds show wetlands. Move the timeline to see which ranges overlap the date ±25 years. Counts cover the whole layer.')
   }
+  const links=section('Sources',sources.length)
   for(const [label,url] of sources){
-    const a=add('a',label+' ↗')
+    const a=add(links,'a',label+' ↗')
     a.href=url;a.rel='noopener';a.target='_blank'
   }
-  if(selected?.key&&feature(selected.key).credit)add('small',feature(selected.key).credit)
+  if(selected.key&&feature(selected.key).credit)add(links,'small',feature(selected.key).credit)
 }
 
 function update(){
@@ -77,16 +135,19 @@ function update(){
   samples=[...points.values()]
   const count=Object.values(data.systems).filter(s=>s.window&&within(s.window)).length
   const lakes=Object.values(data.lakes).filter(s=>within(s.window)).length
-  el('riverStatus').textContent='Dated · '+count+(count===1?' river':' rivers')+' · '+lakes+(lakes===1?' lake':' lakes')+' · '+samples.length+(samples.length===1?' site':' sites')
+  el('riverCounts').textContent='Across the layer at '+number(+sea.value)+' BP · '+count+(count===1?' river':' rivers')+' · '+lakes+(lakes===1?' lake':' lakes')+' · '+samples.length+(samples.length===1?' site':' sites')
   if(selected?.rows)selected=samples.find(p=>p.lon===selected.lon&&p.lat===selected.lat)
   describe()
 }
 
 export function setupRivers(refresh){
   const picker=el('riverView')
+  dock.addEventListener('toggle',({target})=>{
+    if(target.open)target.scrollIntoView({block:'nearest'})
+  },true)
   toggle.onchange=async()=>{
     dock.hidden=!toggle.checked
-    selected=null;info.open=false
+    selected=null;info.open=false;info.hidden=true;el('riverKey').open=false
     hits=[]
     refresh()
     if(!toggle.checked)return
@@ -116,6 +177,7 @@ export function setupRivers(refresh){
     picker.value=''
     const [lat,lon,width,height,bp]=data.views[key]
     const map=el('earth'),mobile=innerWidth<=740
+    el('riverKey').open=false
     selected=key==='overview'?null:{key}
     info.open=!!selected&&!mobile
     if(selected&&feature(key).modern)showModern.checked=true
@@ -295,6 +357,7 @@ export function inspectRiver(ctx,x,y){
   })
   ctx.restore()
   if(!hit)return false
+  el('riverKey').open=false
   selected=hit.sample||hit
   for(const panel of document.querySelectorAll('#options details[open]'))panel.open=false
   describe();info.open=true
