@@ -1,0 +1,241 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sillustani-0286d658",
+      "kind": "observation",
+      "note": "Dressed tower blocks have polished or cushion-shaped faces. The inventory records neither mortar nor small packing stones in these joints.",
+      "old": -1,
+      "part": "Fitted facing",
+      "place": "Sillustani",
+      "quote": "pulidas o almohadilladas",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 424",
+        "title": "Sillustani · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=424"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone"
+      ],
+      "id": "sillustani-4c70513f",
+      "kind": "observation",
+      "note": "Other towers have irregular courses of undressed stones bonded with clay mortar.",
+      "old": -1,
+      "part": "Rough masonry",
+      "place": "Sillustani",
+      "quote": "hiladas discontinuas",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 424",
+        "title": "Sillustani · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=424"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "petro"
+      ],
+      "id": "sillustani-656740d2",
+      "kind": "observation",
+      "note": "The account distinguishes reliefs on towers from stones carrying motifs in secondary positions.",
+      "old": -1,
+      "part": "Carved stones",
+      "place": "Sillustani",
+      "quote": "relieves de la chullpa del Lagarto",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sillustani",
+        "url": "https://es.wikipedia.org/wiki/Sillustani"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sillustani-8b56f55b",
+      "kind": "interpretation",
+      "note": "An Inca facing can cover an older tomb. The exterior finish alone may be a poor guide to the age of the chamber.",
+      "old": -1,
+      "part": "Later facing",
+      "place": "Sillustani",
+      "quote": "redressed with Inca stone blocks",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sillustani",
+        "url": "https://en.wikipedia.org/wiki/Sillustani"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sillustani-cce66dd5",
+      "kind": "observation",
+      "note": "The inventory describes small east-facing entrances to the tombs.",
+      "old": -1,
+      "part": "Entrances",
+      "place": "Sillustani",
+      "quote": "dirigida hacia el este",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 424",
+        "title": "Sillustani · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=424"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "sillustani-d71ba7b9",
+      "kind": "observation",
+      "note": "A lizard projects from one of the tower’s exterior blocks.",
+      "old": -1,
+      "part": "Animal relief",
+      "place": "Chullpa del Lagarto",
+      "quote": "un lagarto tallado",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 424",
+        "title": "Sillustani · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=424"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "sillustani-e94ce0e7",
+      "kind": "observation",
+      "note": "The national inventory records 91 funerary towers across the complex.",
+      "old": -1,
+      "part": "Tower count",
+      "place": "Sillustani",
+      "quote": "91 torres funerarias",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 424",
+        "title": "Sillustani · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=424"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "sillustani-f6ad518a",
+      "kind": "observation",
+      "note": "A site sign reports large stones still on the ramp to an unfinished tower.",
+      "old": -1,
+      "part": "Construction ramp",
+      "place": "Unfinished chullpa",
+      "quote": "large stones were found on a ramp",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Sillustani",
+        "url": "https://en.wikipedia.org/wiki/Sillustani"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "sillustani-f8319ee5",
+      "kind": "observation",
+      "note": "The tower reaches 12 m above a base 7.17 m in diameter.",
+      "old": -1,
+      "part": "Tower proportions",
+      "place": "Chullpa del Lagarto",
+      "quote": "12 metros de altura",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 424",
+        "title": "Sillustani · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=424"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Diego Delso",
+      "caption": "Dressed stone facing on a chullpa",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "frame": "8/89/Urna_funeraria%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_99.JPG",
+      "kind": "Images",
+      "label": "Dressed stone facing on a chullpa",
+      "license": "CC BY-SA 4.0",
+      "place": "Sillustani",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Urna_funeraria%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_99.JPG/500px-Urna_funeraria%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_99.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Urna_funeraria%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_99.JPG"
+    },
+    {
+      "author": "Diego Delso",
+      "caption": "Tower group beside Lake Umayo",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "frame": "a/ae/Urnas_funerarias%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_113.JPG",
+      "kind": "Images",
+      "label": "Tower group beside Lake Umayo",
+      "license": "CC BY-SA 4.0",
+      "place": "Sillustani",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Urnas_funerarias%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_113.JPG/500px-Urnas_funerarias%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_113.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Urnas_funerarias%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_113.JPG"
+    },
+    {
+      "author": "Diego Delso",
+      "caption": "A petroglyph at Sillustani",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "frame": "4/4b/Petroglifo%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_114.JPG",
+      "kind": "Images",
+      "label": "A petroglyph at Sillustani",
+      "license": "CC BY-SA 4.0",
+      "place": "Sillustani",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Petroglifo%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_114.JPG/500px-Petroglifo%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_114.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Petroglifo%2C_Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_114.JPG"
+    },
+    {
+      "author": "Diego Delso",
+      "caption": "The peninsula and tower complex",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "frame": "4/49/Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_87.JPG",
+      "kind": "Images",
+      "label": "The peninsula and tower complex",
+      "license": "CC BY-SA 4.0",
+      "place": "Sillustani",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_87.JPG/500px-Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_87.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sillustani%2C_Per%C3%BA%2C_2015-08-01%2C_DD_87.JPG"
+    },
+    {
+      "author": "Ingo Mehling",
+      "caption": "The setting of the cemetery",
+      "credit": "Ingo Mehling · CC BY-SA 3.0",
+      "frame": "2/2e/Sillustani_Overview.jpg",
+      "kind": "Images",
+      "label": "The setting of the cemetery",
+      "license": "CC BY-SA 3.0",
+      "place": "Sillustani",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Sillustani_Overview.jpg/500px-Sillustani_Overview.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sillustani_Overview.jpg"
+    }
+  ],
+  "site": "Sillustani"
+}

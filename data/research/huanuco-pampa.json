@@ -1,0 +1,270 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huanuco-pampa-02897e69",
+      "kind": "observation",
+      "note": "Excavation on the upper level in 2007 exposed a central pit.",
+      "old": -1,
+      "part": "Excavated pit",
+      "place": "Ushnu",
+      "quote": "el pozo central",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 46",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=46"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "huanuco-pampa-3065bbfd",
+      "kind": "observation",
+      "note": "Feline figures on the jambs have interlocking tails.",
+      "old": -1,
+      "part": "Jamb sculptures",
+      "place": "Ushnu",
+      "quote": "felinos entrelazados",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 46",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=46"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huanuco-pampa-34b7020a",
+      "kind": "interpretation",
+      "note": "The authors suggest that the projections helped workers manoeuvre stones during fitting. The knobs survive, but the operation was not observed.",
+      "old": -1,
+      "part": "Handling hypothesis",
+      "place": "Unfinished Temple",
+      "quote": "para maniobrarlas",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 48",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=48"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huanuco-pampa-4d966cf1",
+      "kind": "observation",
+      "note": "Clay mortar joins stones with different degrees of dressing around a filled core.",
+      "old": -1,
+      "part": "Wall core",
+      "place": "Eastern kallankas",
+      "quote": "mortero de tierra arcillosa",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 47",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=47"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "huanuco-pampa-52e308ba",
+      "kind": "observation",
+      "note": "Two channels admit water to the rectangular fountain. A third, lower channel drains it.",
+      "old": -1,
+      "part": "Flow paths",
+      "place": "Fuente del Inca",
+      "quote": "dos canaletas que permiten",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 47",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=47"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "huanuco-pampa-610e5364",
+      "kind": "observation",
+      "note": "The Ministry estimates about 3,500 buildings, including ceremonial halls, dwellings and stores.",
+      "old": -1,
+      "part": "Scale of settlement",
+      "place": "Huánuco Pampa",
+      "quote": "3 500 edificaciones",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 46",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=46"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "boss"
+      ],
+      "id": "huanuco-pampa-8027b5c8",
+      "kind": "observation",
+      "note": "Several stones have projecting knobs left on their faces.",
+      "old": -1,
+      "part": "Stone projections",
+      "place": "Unfinished Temple",
+      "quote": "presencia de protuberancias",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 48",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=48"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huanuco-pampa-8ab90b97",
+      "kind": "observation",
+      "note": "One hall east of the plaza measures 77.8 by 13.8 m. Its walls rise to 6.5 m.",
+      "old": -1,
+      "part": "Hall dimensions",
+      "place": "Eastern kallankas",
+      "quote": "77.80 metros de largo",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 47",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=47"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huanuco-pampa-a03726e0",
+      "kind": "observation",
+      "note": "Niche corner blocks retain incomplete dressing. Unset stones lie around the building.",
+      "old": -1,
+      "part": "Work in progress",
+      "place": "Unfinished Temple",
+      "quote": "labrado inconcluso",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 48",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=48"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "huanuco-pampa-a66b2e0e",
+      "kind": "observation",
+      "note": "Large dressed stones form the rectangular building. A double-jamb entrance interrupts the south wall.",
+      "old": -1,
+      "part": "Doorway",
+      "place": "Unfinished Temple",
+      "quote": "piedras labradas de gran tamaño",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 48",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=48"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huanuco-pampa-e9261aa2",
+      "kind": "observation",
+      "note": "The rectangular platform measures 48.5 by 32 m. Two staircases give access to its two levels.",
+      "old": -1,
+      "part": "Dimensions",
+      "place": "Ushnu",
+      "quote": "48.5 metros de largo",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 46",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=46"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "huanuco-pampa-f48dcafc",
+      "kind": "observation",
+      "note": "Two trapezoidal niches interrupt the fountain’s dressed double walls.",
+      "old": -1,
+      "part": "Niche openings",
+      "place": "Fuente del Inca",
+      "quote": "dos nichos de vano trapezoidal",
+      "source": {
+        "class": "curated",
+        "credit": "Ministerio de Cultura del Perú",
+        "title": "El Centro Administrativo-Ceremonial Inca de Huánuco Pampa · PDF 47",
+        "url": "https://cdn.www.gob.pe/uploads/document/file/8950/HP.pdf#page=47"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Walter Beteta Pacheco",
+      "caption": "The raised ushnu platform in the plaza",
+      "credit": "Walter Beteta Pacheco · CC BY 3.0",
+      "frame": "a/af/El_Ushno_02224.JPG",
+      "kind": "Images",
+      "label": "The raised ushnu platform in the plaza",
+      "license": "CC BY 3.0",
+      "place": "Ushnu",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/El_Ushno_02224.JPG/500px-El_Ushno_02224.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:El_Ushno_02224.JPG"
+    },
+    {
+      "author": "AgainErick",
+      "caption": "A dressed stone doorway at Huánuco Pampa",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "frame": "3/3f/Hu%C3%A1nuco_Pampa_Archaeological_site_-_doorway.jpg",
+      "kind": "Images",
+      "label": "A dressed stone doorway at Huánuco Pampa",
+      "license": "CC BY-SA 3.0",
+      "place": "Huánuco Pampa",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Hu%C3%A1nuco_Pampa_Archaeological_site_-_doorway.jpg/500px-Hu%C3%A1nuco_Pampa_Archaeological_site_-_doorway.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Hu%C3%A1nuco_Pampa_Archaeological_site_-_doorway.jpg"
+    },
+    {
+      "author": "Walter Beteta Pacheco",
+      "caption": "The masonry of Huánuco Marca",
+      "credit": "Walter Beteta Pacheco · CC BY-SA 4.0",
+      "frame": "d/d1/Ruinas_de_Hu%C3%A1nuco_Marca.jpg",
+      "kind": "Images",
+      "label": "The masonry of Huánuco Marca",
+      "license": "CC BY-SA 4.0",
+      "place": "Huánuco Pampa",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Ruinas_de_Hu%C3%A1nuco_Marca.jpg/500px-Ruinas_de_Hu%C3%A1nuco_Marca.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ruinas_de_Hu%C3%A1nuco_Marca.jpg"
+    }
+  ],
+  "site": "Huánuco Pampa"
+}

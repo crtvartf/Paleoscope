@@ -185,7 +185,7 @@
     {
       "author": "researcher",
       "glyphs": [
-        "masonry"
+        "reuse"
       ],
       "id": "cusco-182bed24",
       "kind": "phase",
@@ -279,7 +279,7 @@
     {
       "author": "researcher",
       "glyphs": [
-        "masonry"
+        "reuse"
       ],
       "id": "cusco-2a4c6086",
       "kind": "observation",
@@ -336,6 +336,46 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "cusco-31edae7b",
+      "kind": "observation",
+      "note": "Look for wedge stones at fairly regular intervals along the Ahuacpinta street wall. Protzen records them here in regular masonry as well as in the polygonal wall on Hatun Rumiyoq.",
+      "old": -1,
+      "part": "Ahuacpinta wall",
+      "place": "Qurikancha",
+      "quote": "mampostería regular del Qorikancha",
+      "source": {
+        "class": "curated",
+        "credit": "Jean-Pierre Protzen · Biblioteca Nacional del Perú",
+        "title": "Arquitectura y construcción incas · p. 236",
+        "url": "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/arquitectura-y-construccion-incas/237/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "cusco-32b2757a",
+      "kind": "observation",
+      "note": "Protzen identifies small wedge stones in the polygonal wall on Hatun Rumiyoq that contains the Twelve-Angled Stone.",
+      "old": -1,
+      "part": "Wall joints",
+      "place": "Twelve-Angled Stone",
+      "quote": "aparejo poligonal del muro",
+      "source": {
+        "class": "curated",
+        "credit": "Jean-Pierre Protzen · Biblioteca Nacional del Perú",
+        "title": "Arquitectura y construcción incas · p. 236",
+        "url": "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/arquitectura-y-construccion-incas/237/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "cusco-33699481",
       "kind": "interpretation",
@@ -372,9 +412,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "house"
-      ],
+      "glyphs": [],
       "id": "cusco-3901f18a",
       "kind": "observation",
       "note": "The city was declared a World Heritage Site by UNESCO in 1983 under the title City of Cusco.",
@@ -432,9 +470,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-3d3f98c1",
       "kind": "observation",
       "note": "The 1950 earthquake exposed Inca granite retaining walls at Qurikancha that had been hidden beneath colonial construction.",
@@ -490,9 +526,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "house"
-      ],
+      "glyphs": [],
       "id": "cusco-40753e6a",
       "kind": "phase",
       "note": "The city fell to Huáscar's sphere during the Inca Civil War after Huayna Capac died in 1528.",
@@ -546,9 +580,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "house"
-      ],
+      "glyphs": [],
       "id": "cusco-4776ae5d",
       "kind": "phase",
       "note": "Manco Inca Yupanqui besieged Cuzco in 1536; the ten-month siege ultimately failed and he retreated to Vilcabamba.",
@@ -584,9 +616,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-4b200a6a",
       "kind": "interpretation",
       "note": "Sacsayhuamán was later expanded by the Inca, after the initial Killke construction.",
@@ -622,9 +652,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-4bfccb75",
       "kind": "observation",
       "note": "Restoration at Santo Domingo revealed Inca masonry previously obscured by later superstructure without damaging the colonial heritage.",
@@ -678,9 +706,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-5fb787d8",
       "kind": "interpretation",
       "note": "The cathedral was built between 1560 and 1664, using stone from nearby quarries plus red granite blocks taken from Saksaywaman.",
@@ -718,9 +744,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-6371b82c",
       "kind": "interpretation",
       "note": "At Qurikancha only a curved outer wall and partial inner-temple ruins survive after Spanish plundering.",
@@ -758,9 +782,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "house"
-      ],
+      "glyphs": [],
       "id": "cusco-6634e428",
       "kind": "phase",
       "note": "The Spanish reestablished the city on 23 March 1534, with most of it constructed over monuments left from the Inca Empire.",
@@ -786,7 +808,7 @@
       "note": "The Stone of Twelve Angles on Hatun Rumiyoq street is cited as an emblem of ancient stonework near the former palace of Inca Roca.",
       "old": -1,
       "part": "Stone of Twelve Angles",
-      "place": "",
+      "place": "Twelve-Angled Stone",
       "quote": "one can see the Stone of Twelve Angles , which is viewed as a marvel of ancient stonework and has become emblematic of the city's history",
       "source": {
         "class": "curated",
@@ -966,9 +988,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "house"
-      ],
+      "glyphs": [],
       "id": "cusco-8595dd58",
       "kind": "phase",
       "note": "A violent earthquake in 1650 destroyed almost all the colonial-era buildings of the city.",
@@ -1024,9 +1044,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "house"
-      ],
+      "glyphs": [],
       "id": "cusco-8b60f126",
       "kind": "phase",
       "note": "Francisco Pizarro officially arrived in Cusco on 15 November 1533, nineteen months after the city's capture.",
@@ -1080,9 +1098,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-8f254ef8",
       "kind": "observation",
       "note": "The Inca urban plan adapted to the rugged Andean topography at 3,399 meters above sea level.",
@@ -1155,7 +1171,7 @@
     {
       "author": "researcher",
       "glyphs": [
-        "masonry"
+        "reuse"
       ],
       "id": "cusco-97de40be",
       "kind": "phase",
@@ -1175,7 +1191,7 @@
     {
       "author": "researcher",
       "glyphs": [
-        "relief"
+        "metal"
       ],
       "id": "cusco-9a087da1",
       "kind": "interpretation",
@@ -1194,9 +1210,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "house"
-      ],
+      "glyphs": [],
       "id": "cusco-9a54dbd9",
       "kind": "phase",
       "note": "Atahualpa's generals captured the city in April 1532 at the Battle of Quipaipan.",
@@ -1233,8 +1247,26 @@
     {
       "author": "researcher",
       "glyphs": [
-        "masonry"
+        "ashlar"
       ],
+      "id": "cusco-a148c3e1",
+      "kind": "observation",
+      "note": "The temple walls use blocks individually cut to similar sizes and laid in courses.",
+      "old": -1,
+      "part": "Wall courses",
+      "place": "Qurikancha",
+      "quote": "used ashlar masonry",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Coricancha",
+        "url": "https://en.wikipedia.org/wiki/Coricancha"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
       "id": "cusco-a21e67b3",
       "kind": "interpretation",
       "note": "A first complex founded in 1536 was destroyed by the 1650 earthquake and rebuilding was completed in 1675.",
@@ -1288,9 +1320,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-ad2dfe24",
       "kind": "phase",
       "note": "Pizarro sacked much of the Inca city in 1535, a terminus for the standing Inca buildings described.",
@@ -1326,9 +1356,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "house"
-      ],
+      "glyphs": [],
       "id": "cusco-af747e87",
       "kind": "phase",
       "note": "The first three Spaniards arrived in the city in May 1533, after the Battle of Cajamarca, collecting for Atahualpa's Ransom Room.",
@@ -1382,9 +1410,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-b89c2c1b",
       "kind": "phase",
       "note": "The San Blas parish church, the oldest in Cusco, was built in 1563 and holds a carved wooden pulpit.",
@@ -1420,9 +1446,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-badecd66",
       "kind": "observation",
       "note": "Inca architecture survived the 1950 earthquake while many colonial-era buildings were damaged.",
@@ -1534,9 +1558,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "house"
-      ],
+      "glyphs": [],
       "id": "cusco-d0bdb4a0",
       "kind": "phase",
       "note": "Alcaldes and regidores were established on 24 March 1534, including Gonzalo and Juan Pizarro.",
@@ -1590,9 +1612,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-dba0938f",
       "kind": "observation",
       "note": "The city center preserves buildings, squares and streets from pre-Columbian times alongside colonial constructions.",
@@ -1610,9 +1630,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "cusco-def6c3e2",
       "kind": "interpretation",
       "note": "The Killke walled complex at Sacsayhuamán is given a date of about 1100, before its later Inca expansion.",
@@ -1674,7 +1692,7 @@
       "note": "The Twelve-Angled Stone on Hatun Rumiyoq Street measures two metres long and weighs about six tonnes, according to Andina.",
       "old": -1,
       "part": "Twelve-Angled Stone",
-      "place": "",
+      "place": "Twelve-Angled Stone",
       "quote": "La Piedra de los doce ángulos mide dos metros de largo y pesa alrededor de seis toneladas.",
       "source": {
         "class": "curated",
@@ -1776,9 +1794,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "house"
-      ],
+      "glyphs": [],
       "id": "cusco-ff311570",
       "kind": "phase",
       "note": "The city was the capital of the Inca Empire from the 13th century until 1532.",
@@ -1809,6 +1825,27 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Cusco",
         "url": "https://en.wikipedia.org/wiki/Cusco"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry",
+        "reuse"
+      ],
+      "id": "cusco-ffe6abff",
+      "kind": "observation",
+      "note": "Twelve changes of direction define the outline of this block. The former Inca palace wall is now part of the archbishop’s palace.",
+      "old": -1,
+      "part": "Palace wall",
+      "place": "Twelve-Angled Stone",
+      "quote": "twelve-angled border",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Twelve-angled stone",
+        "url": "https://en.wikipedia.org/wiki/Twelve-angled_stone"
       },
       "young": -1
     }
@@ -1930,7 +1967,7 @@
       "kind": "Images",
       "label": "Cusco · View of Hatun Rumiyuq Street. Many of the colonial constructions used the city's Inca constructions as a base.",
       "license": "CC BY 2.0",
-      "place": "Cusco",
+      "place": "Twelve-Angled Stone",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Hatunrumiyoc_%287640968366%29.jpg/500px-Hatunrumiyoc_%287640968366%29.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Hatunrumiyoc_%287640968366%29.jpg"
     },
@@ -2133,6 +2170,42 @@
       "place": "Cusco",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Inside_Wanchaq_station.jpg_01.jpg/500px-Inside_Wanchaq_station.jpg_01.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Inside_Wanchaq_station.jpg_01.jpg"
+    },
+    {
+      "author": "WMrapids",
+      "caption": "Twelve-Angled Stone on Hatun Rumiyoq",
+      "credit": "WMrapids · CC0",
+      "frame": "3/3b/Twelve_angle_stone%2C_2021.jpg",
+      "kind": "Images",
+      "label": "Twelve-Angled Stone on Hatun Rumiyoq",
+      "license": "CC0",
+      "place": "Twelve-Angled Stone",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Twelve_angle_stone%2C_2021.jpg/500px-Twelve_angle_stone%2C_2021.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Twelve_angle_stone%2C_2021.jpg"
+    },
+    {
+      "author": "WMrapids",
+      "caption": "Trapezoidal windows at Qurikancha",
+      "credit": "WMrapids · CC0",
+      "frame": "6/6f/Qurikancha_windows.jpg",
+      "kind": "Images",
+      "label": "Trapezoidal windows at Qurikancha",
+      "license": "CC0",
+      "place": "Qurikancha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Qurikancha_windows.jpg/500px-Qurikancha_windows.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Qurikancha_windows.jpg"
+    },
+    {
+      "author": "WMrapids",
+      "caption": "Interior of a stone room at Qurikancha",
+      "credit": "WMrapids · CC0",
+      "frame": "9/97/Qurikancha_room.jpg",
+      "kind": "Images",
+      "label": "Interior of a stone room at Qurikancha",
+      "license": "CC0",
+      "place": "Qurikancha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Qurikancha_room.jpg/500px-Qurikancha_room.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Qurikancha_room.jpg"
     }
   ],
   "record": {

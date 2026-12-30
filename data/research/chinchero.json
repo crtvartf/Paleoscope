@@ -1,0 +1,208 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ceramic"
+      ],
+      "id": "chinchero-0750bfd2",
+      "kind": "observation",
+      "note": "Pottery excavated at Capellanpampa is assigned to the Killke occupation.",
+      "old": -1,
+      "part": "Earlier occupation",
+      "place": "Capellanpampa",
+      "quote": "excavaciones realizadas en Capellanpampa",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Chinchero",
+        "url": "https://www.culturacusco.gob.pe/parques/chinchero/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chinchero-4c6aeb57",
+      "kind": "interpretation",
+      "note": "The cultural authority interprets the palace complex as a residence for the Inca elite.",
+      "old": -1,
+      "part": "Palace use",
+      "place": "Palace and church",
+      "quote": "residencia destinada a la élite",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Chinchero",
+        "url": "https://www.culturacusco.gob.pe/parques/chinchero/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chinchero-4d815b80",
+      "kind": "observation",
+      "note": "The inventory distinguishes the plaza in the urban sector from the agricultural terraces.",
+      "old": -1,
+      "part": "Plaza",
+      "place": "Capellanpampa",
+      "quote": "Plaza de Capellanpampa",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 937",
+        "title": "Chinchero · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=937"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chinchero-7619676c",
+      "kind": "observation",
+      "note": "The stone foundations constrained the layout of the church above them.",
+      "old": -1,
+      "part": "Building plan",
+      "place": "Palace and church",
+      "quote": "moldearon el diseño",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 1830",
+        "title": "Iglesia de Chinchero · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=1830"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry"
+      ],
+      "id": "chinchero-81146d4d",
+      "kind": "observation",
+      "note": "The inventory places the quarries near the complex without identifying a source for each block.",
+      "old": -1,
+      "part": "Stone supply",
+      "place": "Chinchero",
+      "quote": "Las canteras se ubicaron cerca",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 937",
+        "title": "Chinchero · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=937"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "chinchero-9d7fa6e6",
+      "kind": "observation",
+      "note": "Enclosures, shrines and terrace walls follow the curves of the hillside.",
+      "old": -1,
+      "part": "Topography",
+      "place": "Chinchero",
+      "quote": "sinuosidad del terreno",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Chinchero",
+        "url": "https://www.culturacusco.gob.pe/parques/chinchero/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cyclopean",
+        "megablock"
+      ],
+      "id": "chinchero-ddffe150",
+      "kind": "observation",
+      "note": "Large stones make up the cyclopean fabric of the Inca complex.",
+      "old": -1,
+      "part": "Stone construction",
+      "place": "Chinchero",
+      "quote": "grandes bloques de piedra ciclópea",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Chinchero",
+        "url": "https://www.culturacusco.gob.pe/parques/chinchero/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "reuse"
+      ],
+      "id": "chinchero-e8d02dd3",
+      "kind": "observation",
+      "note": "The church on the main square rests on the Inca palace walls.",
+      "old": -1,
+      "part": "Foundations",
+      "place": "Palace and church",
+      "quote": "muros incas del palacio",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 1830",
+        "title": "Iglesia de Chinchero · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=1830"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Castellbo",
+      "caption": "Church above the palace foundations",
+      "credit": "Castellbo · CC BY-SA 4.0",
+      "frame": "c/c6/Templo_Nuestra_Se%C3%B1ora_de_la_Natividad_%28Chinchero%29.jpg",
+      "kind": "Images",
+      "label": "Church above the palace foundations",
+      "license": "CC BY-SA 4.0",
+      "place": "Palace and church",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Templo_Nuestra_Se%C3%B1ora_de_la_Natividad_%28Chinchero%29.jpg/500px-Templo_Nuestra_Se%C3%B1ora_de_la_Natividad_%28Chinchero%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Templo_Nuestra_Se%C3%B1ora_de_la_Natividad_%28Chinchero%29.jpg"
+    },
+    {
+      "author": "James Challco Palomino",
+      "caption": "Chinchero’s plaza",
+      "credit": "James Challco Palomino · CC BY-SA 4.0",
+      "frame": "d/dc/Plaza_Chinchero.jpg",
+      "kind": "Images",
+      "label": "Chinchero’s plaza",
+      "license": "CC BY-SA 4.0",
+      "place": "Chinchero",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Plaza_Chinchero.jpg/500px-Plaza_Chinchero.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Plaza_Chinchero.jpg"
+    },
+    {
+      "author": "Galleta322",
+      "caption": "The colonial church at Chinchero",
+      "credit": "Galleta322 · CC BY-SA 4.0",
+      "frame": "4/42/Iglesia_de_Chinchero%2C_Cusco.jpg",
+      "kind": "Images",
+      "label": "The colonial church at Chinchero",
+      "license": "CC BY-SA 4.0",
+      "place": "Palace and church",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Iglesia_de_Chinchero%2C_Cusco.jpg/500px-Iglesia_de_Chinchero%2C_Cusco.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Iglesia_de_Chinchero%2C_Cusco.jpg"
+    },
+    {
+      "author": "Garett Schromm",
+      "caption": "Terraces on the hillside at Chinchero",
+      "credit": "Garett Schromm · CC BY-SA 4.0",
+      "frame": "8/87/Plaza_de_Chinchero%2C_Cusco.jpg",
+      "kind": "Images",
+      "label": "Terraces on the hillside at Chinchero",
+      "license": "CC BY-SA 4.0",
+      "place": "Chinchero",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Plaza_de_Chinchero%2C_Cusco.jpg/500px-Plaza_de_Chinchero%2C_Cusco.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Plaza_de_Chinchero%2C_Cusco.jpg"
+    }
+  ],
+  "site": "Chinchero"
+}

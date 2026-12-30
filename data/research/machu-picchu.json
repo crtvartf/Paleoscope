@@ -3,6 +3,27 @@
     {
       "author": "researcher",
       "glyphs": [
+        "layered",
+        "ashlar"
+      ],
+      "id": "machu-picchu-0ddcec21",
+      "kind": "observation",
+      "note": "In the centre of the same wall, courses of rectangular blocks sit above much larger dressed stones. The change in technique alone cannot establish a second building period.",
+      "old": -1,
+      "part": "Upper courses",
+      "place": "Agricultural terraces",
+      "quote": "rectangular isódomo",
+      "source": {
+        "class": "curated",
+        "credit": "Jesús Puelles Escalante · Ministerio de Cultura del Perú",
+        "title": "Ingeniería inka de Machupijchu · PDF 22",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/15-Art.-Ingenier%C3%ADa-inka-de-Machupijchu.pdf#page=22"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "waterworks"
       ],
       "id": "machu-picchu-122f67b6",
@@ -17,6 +38,28 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Machu Picchu",
         "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry",
+        "cyclopean",
+        "megablock"
+      ],
+      "id": "machu-picchu-13cd55a6",
+      "kind": "observation",
+      "note": "Figure 11 shows a terrace face made of massive polygons. Follow the joints between courses to see where adjoining blocks change height.",
+      "old": -1,
+      "part": "Retaining wall",
+      "place": "Agricultural terraces",
+      "quote": "aparejo poligonal ciclópeo",
+      "source": {
+        "class": "curated",
+        "credit": "Jesús Puelles Escalante · Ministerio de Cultura del Perú",
+        "title": "Ingeniería inka de Machupijchu · PDF 22",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/15-Art.-Ingenier%C3%ADa-inka-de-Machupijchu.pdf#page=22"
       },
       "young": -1
     },
@@ -55,6 +98,44 @@
         "credit": "Tetsuya Kusuda, Ryujiro KONDO, Hideki Harada, Akiyosi Sakoda et al. · 2001",
         "title": "Sanitary and Ritual Meaning on Water Supply and Drainage System in Machu Picchu",
         "url": "https://doi.org/10.2208/journalhs1990.21.365"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "machu-picchu-523c7f89",
+      "kind": "observation",
+      "note": "The curved wall follows the underlying rock for about 10 m. Its south and east windows narrow towards the top.",
+      "old": -1,
+      "part": "Curved wall",
+      "place": "Torreón",
+      "quote": "contorno de la roca",
+      "source": {
+        "class": "curated",
+        "credit": "Luis Millones · Ministerio de Cultura del Perú",
+        "title": "Machu Picchu. Entre el cielo y la tierra · PDF 14",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/02-Art.-Machu-Picchu.-Entre-el-cielo-y-la-tierra.pdf#page=14"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "machu-picchu-58036ac5",
+      "kind": "observation",
+      "note": "A block supporting the Main Temple wall measures 4.25 × 1.40 × 1 m. Puelles gives an estimated mass of 16 tonnes.",
+      "old": -1,
+      "part": "Support block",
+      "place": "Main Temple",
+      "quote": "4.25 m de largo",
+      "source": {
+        "class": "curated",
+        "credit": "Jesús Puelles Escalante · Ministerio de Cultura del Perú",
+        "title": "Ingeniería inka de Machupijchu · PDF 41",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/15-Art.-Ingenier%C3%ADa-inka-de-Machupijchu.pdf#page=41"
       },
       "young": -1
     },
@@ -120,6 +201,66 @@
     {
       "author": "researcher",
       "glyphs": [
+        "megablock",
+        "cyclopean"
+      ],
+      "id": "machu-picchu-75efca15",
+      "kind": "observation",
+      "note": "Puelles identifies the finely worked blocks framing the three openings as an example of construction with exceptionally large stones.",
+      "old": -1,
+      "part": "Window wall",
+      "place": "Temple of the Three Windows",
+      "quote": "estilo megaciclópeo",
+      "source": {
+        "class": "curated",
+        "credit": "Jesús Puelles Escalante · Ministerio de Cultura del Perú",
+        "title": "Ingeniería inka de Machupijchu · PDF 33",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/15-Art.-Ingenier%C3%ADa-inka-de-Machupijchu.pdf#page=33"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "quarry",
+        "stonetype"
+      ],
+      "id": "machu-picchu-7831a225",
+      "kind": "observation",
+      "note": "Above the residential buildings, a granite quarry lies on the approach to the entrance to the inner settlement.",
+      "old": -1,
+      "part": "Granite",
+      "place": "Quarry",
+      "quote": "la cantera que pro- porcionó el granito",
+      "source": {
+        "class": "curated",
+        "credit": "Luis Millones · Ministerio de Cultura del Perú",
+        "title": "Machu Picchu. Entre el cielo y la tierra · PDF 15",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/02-Art.-Machu-Picchu.-Entre-el-cielo-y-la-tierra.pdf#page=15"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "machu-picchu-84c97912",
+      "kind": "observation",
+      "note": "The right corner has settled and the blocks have shifted relative to one another. Figure 37 records the resulting change in the joints.",
+      "old": -1,
+      "part": "Right corner",
+      "place": "Main Temple",
+      "quote": "hundimiento del muro",
+      "source": {
+        "class": "curated",
+        "credit": "Jesús Puelles Escalante · Ministerio de Cultura del Perú",
+        "title": "Ingeniería inka de Machupijchu · PDF 41",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/15-Art.-Ingenier%C3%ADa-inka-de-Machupijchu.pdf#page=41"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "waterworks"
       ],
       "id": "machu-picchu-8c9eb3fe",
@@ -134,6 +275,24 @@
         "credit": "Tetsuya Kusuda, Ryujiro KONDO, Hideki Harada, Akiyosi Sakoda et al. · 2001",
         "title": "Sanitary and Ritual Meaning on Water Supply and Drainage System in Machu Picchu",
         "url": "https://doi.org/10.2208/journalhs1990.21.365"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "machu-picchu-aeabb991",
+      "kind": "observation",
+      "note": "Each trapezoidal window has a single stone across the top and another at its base. Four terraces support the platform outside the wall.",
+      "old": -1,
+      "part": "Openings",
+      "place": "Temple of the Three Windows",
+      "quote": "umbrales y dinteles son de una pieza",
+      "source": {
+        "class": "curated",
+        "credit": "Luis Millones · Ministerio de Cultura del Perú",
+        "title": "Machu Picchu. Entre el cielo y la tierra · PDF 16",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/02-Art.-Machu-Picchu.-Entre-el-cielo-y-la-tierra.pdf#page=16"
       },
       "young": -1
     },
@@ -196,6 +355,44 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "cave"
+      ],
+      "id": "machu-picchu-d630f170",
+      "kind": "observation",
+      "note": "A single stone inside the cave beneath the curved wall rises in steps about half a metre high to a flat surface.",
+      "old": -1,
+      "part": "Cave",
+      "place": "Torreón",
+      "quote": "monolito formado por peldaños",
+      "source": {
+        "class": "curated",
+        "credit": "Luis Millones · Ministerio de Cultura del Perú",
+        "title": "Machu Picchu. Entre el cielo y la tierra · PDF 15",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/02-Art.-Machu-Picchu.-Entre-el-cielo-y-la-tierra.pdf#page=15"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "machu-picchu-dce2fe1d",
+      "kind": "interpretation",
+      "note": "Puelles suggests that a curved stone element wedged between two rocks at the cave entrance helped resist sideways movement under the Torreón.",
+      "old": -1,
+      "part": "Entrance",
+      "place": "Torreón",
+      "quote": "una cuña para evitar",
+      "source": {
+        "class": "curated",
+        "credit": "Jesús Puelles Escalante · Ministerio de Cultura del Perú",
+        "title": "Ingeniería inka de Machupijchu · PDF 33",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/15-Art.-Ingenier%C3%ADa-inka-de-Machupijchu.pdf#page=33"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "machu-picchu-e2697387",
       "kind": "phase",
@@ -211,6 +408,46 @@
         "url": "https://en.wikipedia.org/wiki/Machu_Picchu"
       },
       "young": 450
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor"
+      ],
+      "id": "machu-picchu-e2eb9969",
+      "kind": "observation",
+      "note": "A trapezoidal gateway marks the route from the quarry into the settlement.",
+      "old": -1,
+      "part": "Doorway",
+      "place": "Main gate",
+      "quote": "portada trapezoidal",
+      "source": {
+        "class": "curated",
+        "credit": "Luis Millones · Ministerio de Cultura del Perú",
+        "title": "Machu Picchu. Entre el cielo y la tierra · PDF 15",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/02-Art.-Machu-Picchu.-Entre-el-cielo-y-la-tierra.pdf#page=15"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "machu-picchu-ea5760ef",
+      "kind": "observation",
+      "note": "The granite sculpture stands on a terraced hill reached by climbing north from the west side of the Sacred Plaza. Its truncated upper form rises about 1.8 m.",
+      "old": -1,
+      "part": "Carved stone",
+      "place": "Intihuatana",
+      "quote": "prisma de granito",
+      "source": {
+        "class": "curated",
+        "credit": "Luis Millones · Ministerio de Cultura del Perú",
+        "title": "Machu Picchu. Entre el cielo y la tierra · PDF 16",
+        "url": "https://www.machupicchu.gob.pe/wp-content/uploads/2022/02/02-Art.-Machu-Picchu.-Entre-el-cielo-y-la-tierra.pdf#page=16"
+      },
+      "young": -1
     },
     {
       "author": "researcher",
@@ -258,7 +495,7 @@
       "kind": "Images",
       "label": "Machu Picchu · The andenes (terraces) were mostly used for slope stabilization and corn cultivation.",
       "license": "CC BY 2.0",
-      "place": "Machu Picchu",
+      "place": "Agricultural terraces",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Andenes_at_Machu_Picchu_%28cropped%29.jpg/500px-Andenes_at_Machu_Picchu_%28cropped%29.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Andenes_at_Machu_Picchu_%28cropped%29.jpg"
     },
@@ -308,7 +545,7 @@
       "kind": "Images",
       "label": "Machu Picchu · The Sacred Plaza, the Main Temple, and the Temple of the Three Windows after the 1912 clearing work. Above these structures is the Sacred Hill, which",
       "license": "Public domain",
-      "place": "Machu Picchu",
+      "place": "Main Temple",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/An_Architectural_Triumph_Machu_Picchu.jpg/500px-An_Architectural_Triumph_Machu_Picchu.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:An_Architectural_Triumph_Machu_Picchu.jpg"
     },
@@ -378,7 +615,7 @@
       "kind": "Images",
       "label": "Machu Picchu · The Intihuatana stone aligns with solar events and sacred mountains; its function as a solar calendar remains debated.",
       "license": "CC BY 2.0",
-      "place": "Machu Picchu",
+      "place": "Intihuatana",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/143_Intiwatana_Machu_Picchu_Peru_2406_%2814977268637%29.jpg/500px-143_Intiwatana_Machu_Picchu_Peru_2406_%2814977268637%29.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:143_Intiwatana_Machu_Picchu_Peru_2406_%2814977268637%29.jpg"
     },
@@ -398,7 +635,7 @@
       "kind": "Images",
       "label": "Machu Picchu · Interior of the Temple of the Three Windows, originally roofed and featuring the largest windows at Machu Picchu.",
       "license": "CC0",
-      "place": "Machu Picchu",
+      "place": "Temple of the Three Windows",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Room_of_the_Three_Windows_-_Machu_Picchu.jpg/500px-Room_of_the_Three_Windows_-_Machu_Picchu.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Room_of_the_Three_Windows_-_Machu_Picchu.jpg"
     },
@@ -418,7 +655,7 @@
       "kind": "Images",
       "label": "Machu Picchu · Inca quarry at Machu Picchu, where large irregular granite blocks from a natural granitic chaos were used as building stone.",
       "license": "CC BY-SA 2.0",
-      "place": "Machu Picchu",
+      "place": "Quarry",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Peru-190_%282217899833%29.jpg/500px-Peru-190_%282217899833%29.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Peru-190_%282217899833%29.jpg"
     },
@@ -441,6 +678,42 @@
       "place": "Machu Picchu",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Lascar_Avenue_of_the_Dead_and_the_Pyramid_of_the_Sun_in_the_background_%284566574277%29.jpg/500px-Lascar_Avenue_of_the_Dead_and_the_Pyramid_of_the_Sun_in_the_background_%284566574277%29.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Lascar_Avenue_of_the_Dead_and_the_Pyramid_of_the_Sun_in_the_background_%284566574277%29.jpg"
+    },
+    {
+      "author": "Hans Brian Brandsberg Berg",
+      "caption": "Curved wall of the Torreón",
+      "credit": "Hans Brian Brandsberg Berg · CC BY 2.0",
+      "frame": "1/1a/Machu_Picchu_Torre%C3%B3n.jpg",
+      "kind": "Images",
+      "label": "Curved wall of the Torreón",
+      "license": "CC BY 2.0",
+      "place": "Torreón",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Machu_Picchu_Torre%C3%B3n.jpg/500px-Machu_Picchu_Torre%C3%B3n.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Machu_Picchu_Torre%C3%B3n.jpg"
+    },
+    {
+      "author": "Jordan Klein from San Francisco, USA",
+      "caption": "Intihuatana on the hill above the Sacred Plaza",
+      "credit": "Jordan Klein from San Francisco, USA · CC BY 2.0",
+      "frame": "2/2d/Intihuatana_Solar_Clock.jpg",
+      "kind": "Images",
+      "label": "Intihuatana on the hill above the Sacred Plaza",
+      "license": "CC BY 2.0",
+      "place": "Intihuatana",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Intihuatana_Solar_Clock.jpg/500px-Intihuatana_Solar_Clock.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Intihuatana_Solar_Clock.jpg"
+    },
+    {
+      "author": "Pablopablo",
+      "caption": "Intihuatana hill and the temples below",
+      "credit": "Pablopablo · CC BY-SA 3.0",
+      "frame": "2/26/Intihuatanaytemplos.jpg",
+      "kind": "Images",
+      "label": "Intihuatana hill and the temples below",
+      "license": "CC BY-SA 3.0",
+      "place": "Intihuatana",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Intihuatanaytemplos.jpg/500px-Intihuatanaytemplos.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Intihuatanaytemplos.jpg"
     }
   ],
   "site": "Machu Picchu"

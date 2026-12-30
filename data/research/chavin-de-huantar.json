@@ -41,6 +41,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "stonetype"
+      ],
+      "id": "chavin-de-huantar-2f78c435",
+      "kind": "observation",
+      "note": "A dark line of limestone appears to cross the yellow paving along the east–west axis.",
+      "old": -1,
+      "part": "Paving",
+      "place": "Circular Plaza",
+      "quote": "black limestone blocks",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "chavin-de-huantar-5c918523",
       "kind": "observation",
@@ -79,6 +99,28 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "stonetype",
+        "relief"
+      ],
+      "id": "chavin-de-huantar-72b21f92",
+      "kind": "observation",
+      "note": "The Lanzón is carved from a single piece of granite 4.53 m tall. Its figure has a head nearly a metre high.",
+      "old": -1,
+      "part": "Carved monolith",
+      "place": "Lanzón",
+      "quote": "pieza de granito mide 4.53",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 654",
+        "title": "Chavín de Huántar · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=654"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "chavin-de-huantar-76c24690",
       "kind": "observation",
@@ -103,7 +145,7 @@
       "note": "The circular plaza is close to 20 m in diameter, with a floor of pillow-shaped pavers of yellow diatomite.",
       "old": -1,
       "part": "tunnels and passages",
-      "place": "Chavín de Huántar",
+      "place": "Circular Plaza",
       "quote": "The plaza is perfectly circular and is close to 20 metres (66 ft) in diameter, with a floor consisted of pillow-shaped pavers of yellow diatomite .",
       "source": {
         "class": "curated",
@@ -139,7 +181,7 @@
       "note": "Before 800-700 BC the plaza location had several functions, including serving as an atrium for entering Temple A by its north staircase.",
       "old": -1,
       "part": "tunnels and passages",
-      "place": "Chavín de Huántar",
+      "place": "Circular Plaza",
       "quote": "Prior to 800–700 BC, this location had a number of functions, including serving as an atrium for entering Temple A through the temple's north staircase.",
       "source": {
         "class": "curated",
@@ -151,14 +193,55 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "chavin-de-huantar-a2e1c894",
+      "kind": "observation",
+      "note": "The figure raises its right hand with the palm facing out. The lowered left hand shows its back to the viewer.",
+      "old": -1,
+      "part": "Hands",
+      "place": "Lanzón",
+      "quote": "el brazo derecho está levantado",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 654",
+        "title": "Chavín de Huántar · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=654"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "chavin-de-huantar-b8e0c4db",
       "kind": "observation",
       "note": "In the classic period, after 700 BC, the plaza is bounded on three sides by Temples A, B and C; it is perfectly circular, close to 20 m in diameter, and floored with pillow-shaped pavers of yellow diatomite.",
       "old": -1,
       "part": "tunnels and passages",
-      "place": "Chavín de Huántar",
+      "place": "Circular Plaza",
       "quote": "The plaza in the classic period, after 700 BC, is bounded on three sides by major Temples A, B, and C. The plaza is perfectly circular and is close to 20 metres (66 ft) in diameter, with a floor consisted of pillow-shaped pavers of yellow diatomite .",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Chavín de Huántar",
+        "url": "https://en.wikipedia.org/wiki/Chav%C3%ADn_de_Hu%C3%A1ntar"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar",
+        "stonetype"
+      ],
+      "id": "chavin-de-huantar-b8ee0ddc",
+      "kind": "observation",
+      "note": "Courses of dressed stone, mostly granite, vary in width around the circular court. The broad bands beside the western stairs follow its curve.",
+      "old": -1,
+      "part": "Wall courses",
+      "place": "Circular Plaza",
+      "quote": "courses of varying width",
       "source": {
         "class": "curated",
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
@@ -182,6 +265,26 @@
         "credit": "John W. Rick, Verónica Soledad Lema, Javier Echeverría, Giuseppe Alva Valverde et al. · 2025",
         "title": "Pre-Hispanic ritual use of psychoactive plants at Chavín de Huántar, Peru",
         "url": "https://doi.org/10.1073/pnas.2425125122"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "chavin-de-huantar-d813ddcb",
+      "kind": "observation",
+      "note": "The sculptor rendered the hair as twisting snakes, combining human and animal features.",
+      "old": -1,
+      "part": "Head",
+      "place": "Lanzón",
+      "quote": "serpientes en movimiento",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 654",
+        "title": "Chavín de Huántar · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=654"
       },
       "young": -1
     },
@@ -221,7 +324,7 @@
       "kind": "Images",
       "label": "Chavín de Huántar · The Circular Plaza at Chavín in 2005.",
       "license": "CC BY-SA 3.0",
-      "place": "Chavín de Huántar",
+      "place": "Circular Plaza",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Chavin_circular_plaza_cyark.jpg/500px-Chavin_circular_plaza_cyark.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Chavin_circular_plaza_cyark.jpg"
     },
@@ -231,7 +334,7 @@
       "kind": "Images",
       "label": "Chavín de Huántar · The Lanzón Stela at Chavín, still image from a video of a photo-textured point cloud using laser scan data collected by nonprofit CyArk .",
       "license": "CC BY-SA 3.0",
-      "place": "Chavín de Huántar",
+      "place": "Lanzón",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Chavin_lanzon_stela_cyark.jpg/500px-Chavin_lanzon_stela_cyark.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Chavin_lanzon_stela_cyark.jpg"
     },

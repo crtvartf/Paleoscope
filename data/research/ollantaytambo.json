@@ -454,6 +454,24 @@
     },
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-5bf4e34e",
+      "kind": "interpretation",
+      "note": "Protzen proposes that the structure called the Temple of the Sun was a platform built around a bedrock exposure. Its unfinished state leaves the intended layout uncertain.",
+      "old": -1,
+      "part": "Layout",
+      "place": "Temple Hill",
+      "quote": "probablemente una plataforma",
+      "source": {
+        "class": "curated",
+        "credit": "Jean-Pierre Protzen · Biblioteca Nacional del Perú",
+        "title": "Arquitectura y construcción incas · p. 111",
+        "url": "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/arquitectura-y-construccion-incas/112/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
         "fieldstone"
       ],
@@ -561,6 +579,45 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Ollantaytambo",
         "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry",
+        "stonetype"
+      ],
+      "id": "ollantaytambo-8a0e8daf",
+      "kind": "observation",
+      "note": "The builders fitted polygons of welded volcanic tuff together in the walls of the room.",
+      "old": -1,
+      "part": "Wall faces",
+      "place": "Room of the Ten Niches",
+      "quote": "mampostería poligonal",
+      "source": {
+        "class": "curated",
+        "credit": "Jean-Pierre Protzen · Biblioteca Nacional del Perú",
+        "title": "Arquitectura y construcción incas · p. 111",
+        "url": "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/arquitectura-y-construccion-incas/112/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "ollantaytambo-8b7dc1e9",
+      "kind": "observation",
+      "note": "On the adjacent wall, a short point projects down from the underside of many stones. Each point fits into a vertical joint between the stones below.",
+      "old": -1,
+      "part": "Keyed joints",
+      "place": "Wall of the Unfinished Gate",
+      "quote": "junta vertical de una hilera inferior",
+      "source": {
+        "class": "curated",
+        "credit": "Jean-Pierre Protzen · Biblioteca Nacional del Perú",
+        "title": "Arquitectura y construcción incas · p. 111",
+        "url": "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/arquitectura-y-construccion-incas/112/"
       },
       "young": -1
     },
@@ -698,6 +755,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "ollantaytambo-9979fdfa",
+      "kind": "observation",
+      "note": "Narrow stone strips separate the six upright monoliths. Protzen describes wedge-shaped cross sections and a fine lip along the edges of these inserts.",
+      "old": -1,
+      "part": "Joints",
+      "place": "Wall of the Six Monoliths",
+      "quote": "finas piedras fileteadas",
+      "source": {
+        "class": "curated",
+        "credit": "Jean-Pierre Protzen · Biblioteca Nacional del Perú",
+        "title": "Arquitectura y construcción incas · p. 236",
+        "url": "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/arquitectura-y-construccion-incas/237/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "ollantaytambo-9d9f5497",
       "kind": "interpretation",
@@ -729,6 +806,26 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Ollantaytambo",
         "url": "https://en.wikipedia.org/wiki/Ollantaytambo"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone"
+      ],
+      "id": "ollantaytambo-a77098d7",
+      "kind": "observation",
+      "note": "The middle and funerary sectors have walls of uncut stone set in clay mortar. The same distinction from the fine work in the temple sector extends to the terraces.",
+      "old": -1,
+      "part": "Terraces",
+      "place": "Temple Hill",
+      "quote": "mortero arcilloso",
+      "source": {
+        "class": "curated",
+        "credit": "Jean-Pierre Protzen · Biblioteca Nacional del Perú",
+        "title": "Arquitectura y construcción incas · p. 110",
+        "url": "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/arquitectura-y-construccion-incas/111/"
       },
       "young": -1
     },
@@ -773,7 +870,27 @@
     {
       "author": "researcher",
       "glyphs": [
-        "masonry"
+        "trapdoor"
+      ],
+      "id": "ollantaytambo-b4fc9a70",
+      "kind": "observation",
+      "note": "A trapezoidal entrance survives alongside the rear wall with its niches. Much of the front of the rectangular room can be traced only at foundation level.",
+      "old": -1,
+      "part": "Doorway",
+      "place": "Room of the Ten Niches",
+      "quote": "entradas trapezoidales",
+      "source": {
+        "class": "curated",
+        "credit": "Jean-Pierre Protzen · Biblioteca Nacional del Perú",
+        "title": "Arquitectura y construcción incas · p. 110",
+        "url": "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/arquitectura-y-construccion-incas/111/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone"
       ],
       "id": "ollantaytambo-c0b2b0c0",
       "kind": "interpretation",
@@ -905,7 +1022,27 @@
     {
       "author": "researcher",
       "glyphs": [
-        "ashlar"
+        "relief"
+      ],
+      "id": "ollantaytambo-f10cdf97",
+      "kind": "observation",
+      "note": "The national inventory records stepped crosses carved into the faces of the standing stones.",
+      "old": -1,
+      "part": "Carving",
+      "place": "Wall of the Six Monoliths",
+      "quote": "cruces escalonadas",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 938",
+        "title": "Ollantaytambo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=938"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone"
       ],
       "id": "ollantaytambo-f50d66b9",
       "kind": "observation",
@@ -986,7 +1123,7 @@
       "kind": "Images",
       "label": "Temple Hill · Wall of the Six Monoliths, Sun Temple, Temple Hill",
       "license": "CC BY-SA 3.0",
-      "place": "Temple Hill",
+      "place": "Wall of the Six Monoliths",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Ollantaytambo_Monolithen.jpg/500px-Ollantaytambo_Monolithen.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Ollantaytambo_Monolithen.jpg"
     },
@@ -996,7 +1133,7 @@
       "kind": "Images",
       "label": "Ollantaytambo · Fountain known as the Baño de la Ñusta at the base of the ruins",
       "license": "CC BY-SA 3.0",
-      "place": "Ollantaytambo",
+      "place": "Inkamisana",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Ollantaytambo_bath_of_the_princess_Stevage.jpg/500px-Ollantaytambo_bath_of_the_princess_Stevage.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Ollantaytambo_bath_of_the_princess_Stevage.jpg"
     },

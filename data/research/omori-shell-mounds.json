@@ -4,20 +4,21 @@
       "author": "researcher",
       "glyphs": [
         "midden",
-        "house"
+        "house",
+        "ceramic"
       ],
       "id": "omori-shell-mounds-12ddf323",
       "kind": "observation",
-      "note": "Morse's excavation report noted a shell layer and dwellings from the latter half of the Jomon period near where the Omori Shell Mounds Monument stands today.",
+      "note": "Excavations at the shell mound in 1984 and 1993 uncovered traces of dwellings, pottery, ornaments and fish and animal bones.",
       "old": -1,
-      "part": "reports and local archives",
+      "part": "later excavations",
       "place": "Ōmori Shell Mounds",
-      "quote": "The excavation report also noted that a shell layer and dwellings from the latter half of the Jomon period were discovered near the location where the Omori Shell Mounds Monument rests today.",
+      "quote": "住居址や土器・装身具・魚や動物の骨",
       "source": {
         "class": "curated",
-        "credit": "",
-        "title": "Morse’s excavation, naturalist Minakata Kumagusu collected earthenware and bones from the Omori Shell Mounds in 1885. Later in 1908, author Emi Suiin performed an unsanctioned exca",
-        "url": "https://www.city.shinagawa.tokyo.jp/jigyo/06/historyhp/en/midokoro/otona/kaisetsu/documents/cs02_eng.pdf"
+        "credit": "Shinagawa Historical Museum",
+        "title": "The excavation of the Ōmori Shell Mounds (in Japanese)",
+        "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html"
       },
       "young": -1
     },
@@ -26,16 +27,16 @@
       "glyphs": [],
       "id": "omori-shell-mounds-3920782d",
       "kind": "observation",
-      "note": "Morse's report \"The Shell Mounds of Omori\" was a standout survey report for its time, with a large catalogue of discoveries.",
+      "note": "In 1879 Edward Morse published Shell Mounds of Omori, the first archaeological excavation report in Japan.",
       "old": -1,
       "part": "reports and local archives",
       "place": "Ōmori Shell Mounds",
-      "quote": "“The Shell Mounds of Omori” was a standout survey report at the time, featuring a large catalogue of discoveries.",
+      "quote": "日本初の発掘報告書である“Shell Mounds of Omori”",
       "source": {
         "class": "curated",
-        "credit": "",
-        "title": "The Birthplace of Japanese Archaeology The Omori Shell Mounds are considered the birthplace of Japanese archaeology as they are the first place a scientific archeological survey wa",
-        "url": "https://www.city.shinagawa.tokyo.jp/jigyo/06/historyhp/en/pdf/tagengo_commentary_sheet/tagengo_commentary_sheet_eng/PDF_eng/eng02.pdf"
+        "credit": "Shinagawa Historical Museum",
+        "title": "The excavation of the Ōmori Shell Mounds (in Japanese)",
+        "url": "https://www.city.shinagawa.tokyo.jp/historyhp/shisetsuannai/1009746.html"
       },
       "young": -1
     },

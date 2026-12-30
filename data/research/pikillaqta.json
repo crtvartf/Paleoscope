@@ -41,6 +41,27 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "ashlar",
+        "megablock"
+      ],
+      "id": "pikillaqta-329d79ed",
+      "kind": "observation",
+      "note": "Large polished blocks with parallel faces form the jambs of the two openings at Rumiqolqa.",
+      "old": -1,
+      "part": "Gateways",
+      "place": "Rumicolca",
+      "quote": "enormes piedras paralelepípedas",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 943",
+        "title": "Parque Arqueológico de Pikillaqta · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=943"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "pikillaqta-455b41c1",
       "kind": "interpretation",
@@ -54,6 +75,45 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Pikillaqta",
         "url": "https://en.wikipedia.org/wiki/Pikillaqta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pikillaqta-55fdb563",
+      "kind": "interpretation",
+      "note": "One reconstruction places the channel in the original Wari structure. An alternative proposes that Inca builders added it while modifying an earlier gateway.",
+      "old": -1,
+      "part": "Construction sequence",
+      "place": "Rumicolca",
+      "quote": "part of the original structure",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Rumiqullqa",
+        "url": "https://en.wikipedia.org/wiki/Rumiqullqa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "pikillaqta-597c6d48",
+      "kind": "observation",
+      "note": "The inventory describes a water channel above the gateways leading towards Pikillaqta.",
+      "old": -1,
+      "part": "Channel",
+      "place": "Rumicolca",
+      "quote": "un canal conduciendo agua",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 943",
+        "title": "Parque Arqueológico de Pikillaqta · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=943"
       },
       "young": -1
     },
@@ -77,6 +137,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "layered"
+      ],
+      "id": "pikillaqta-70e11659",
+      "kind": "observation",
+      "note": "A layer of finely cut stone covers the rougher fabric. The two styles can be seen side by side where the outer facing ends.",
+      "old": -1,
+      "part": "Facing",
+      "place": "Rumicolca",
+      "quote": "finely carved Inca stone veneer",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Rumiqullqa",
+        "url": "https://en.wikipedia.org/wiki/Rumiqullqa"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "pikillaqta-751de9f0",
       "kind": "observation",
@@ -90,6 +170,26 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Pikillaqta",
         "url": "https://en.wikipedia.org/wiki/Pikillaqta"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "ashlar"
+      ],
+      "id": "pikillaqta-8c3a60f0",
+      "kind": "observation",
+      "note": "The inventory counts eight horizontal courses around the passageways and distinguishes their finish from the adjoining terraces.",
+      "old": -1,
+      "part": "Courses",
+      "place": "Rumicolca",
+      "quote": "Ocho hileras constituyen las paredes",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 943",
+        "title": "Parque Arqueológico de Pikillaqta · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=943"
       },
       "young": -1
     },
@@ -148,6 +248,26 @@
         "url": "https://en.wikipedia.org/wiki/Pikillaqta"
       },
       "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "fieldstone"
+      ],
+      "id": "pikillaqta-dadecda4",
+      "kind": "observation",
+      "note": "The Wari town has rectangular compounds of uncut stone set in earthen mortar, divided by straight streets.",
+      "old": -1,
+      "part": "Urban walls",
+      "place": "Pikillaqta",
+      "quote": "piedra sin tallar y barro",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Pikillaqta · Parque arqueológico",
+        "url": "https://www.culturacusco.gob.pe/parques/pikillaqta/"
+      },
+      "young": -1
     }
   ],
   "images": [
@@ -170,6 +290,30 @@
       "place": "Pikillaqta",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Piquillacta_view4.jpg/500px-Piquillacta_view4.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Piquillacta_view4.jpg"
+    },
+    {
+      "author": "Renniksdb",
+      "caption": "Channel and junction of the two wall faces at Rumicolca",
+      "credit": "Renniksdb · CC BY-SA 3.0",
+      "frame": "5/54/La_Portada_de_Rumicolca.JPG",
+      "kind": "Images",
+      "label": "Channel and junction of the two wall faces at Rumicolca",
+      "license": "CC BY-SA 3.0",
+      "place": "Rumicolca",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/La_Portada_de_Rumicolca.JPG/500px-La_Portada_de_Rumicolca.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Portada_de_Rumicolca.JPG"
+    },
+    {
+      "author": "Xauxa",
+      "caption": "Rumicolca gateway southeast of the Wari settlement",
+      "credit": "Xauxa · CC BY 2.5",
+      "frame": "9/98/Rumicolca.jpg",
+      "kind": "Images",
+      "label": "Rumicolca gateway southeast of the Wari settlement",
+      "license": "CC BY 2.5",
+      "place": "Rumicolca",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Rumicolca.jpg/500px-Rumicolca.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Rumicolca.jpg"
     }
   ],
   "site": "Pikillaqta"

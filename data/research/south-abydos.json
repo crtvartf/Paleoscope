@@ -31,12 +31,12 @@
       "old": 3550,
       "part": "cult complex",
       "place": "Pyramid of Ahmose",
-      "quote": "erected by pharaoh Ahmose I (ca. 1550-1525 B.C.)",
+      "quote": "erected by pharaoh Ahmose I",
       "source": {
         "class": "curated",
-        "credit": "Stephen Harvey · 1998",
-        "title": "The cults of King Ahmose at Abydos",
-        "url": "https://repository.upenn.edu/dissertations/AAI9829912"
+        "credit": "Stephen Phillip Harvey · University of Pennsylvania, 1998",
+        "title": "The Cults of King Ahmose at Abydos · vol. 1, abstract",
+        "url": "https://books.google.com/books/about/The_Cults_of_King_Ahmose_at_Abydos.html?id=mjsPHAAACAAJ"
       },
       "young": 3525
     },
@@ -149,12 +149,12 @@
       "old": -1,
       "part": "cult complex",
       "place": "Pyramid of Ahmose",
-      "quote": "was initially identified by Mace and Currelly between 1899 and 1902",
+      "quote": "identified by Mace and Currelly",
       "source": {
         "class": "curated",
-        "credit": "Stephen Harvey · 1998",
-        "title": "The cults of King Ahmose at Abydos",
-        "url": "https://repository.upenn.edu/dissertations/AAI9829912"
+        "credit": "Stephen Phillip Harvey · University of Pennsylvania, 1998",
+        "title": "The Cults of King Ahmose at Abydos · vol. 1, abstract",
+        "url": "https://books.google.com/books/about/The_Cults_of_King_Ahmose_at_Abydos.html?id=mjsPHAAACAAJ"
       },
       "young": -1
     },
@@ -523,16 +523,16 @@
       ],
       "id": "south-abydos-afb68d6e",
       "kind": "observation",
-      "note": "The complex was found to consist of the last known royal pyramid complex constructed in Egypt, as well as a variety of other contemporary structures.",
+      "note": "Harvey identifies the Ahmose complex as the last royal pyramid complex known to have been built in Egypt.",
       "old": -1,
       "part": "general",
       "place": "Pyramid of Ahmose",
-      "quote": "was found to consist of the last known royal pyramid complex constructed in Egypt, as well as a variety of other contemporary structures",
+      "quote": "last known royal pyramid complex",
       "source": {
         "class": "curated",
-        "credit": "Stephen Harvey · 1998",
-        "title": "The cults of King Ahmose at Abydos",
-        "url": "https://repository.upenn.edu/dissertations/AAI9829912"
+        "credit": "Stephen Phillip Harvey · University of Pennsylvania, 1998",
+        "title": "The Cults of King Ahmose at Abydos · vol. 1, abstract",
+        "url": "https://books.google.com/books/about/The_Cults_of_King_Ahmose_at_Abydos.html?id=mjsPHAAACAAJ"
       },
       "young": -1
     },
@@ -581,16 +581,16 @@
       ],
       "id": "south-abydos-df05bf31",
       "kind": "observation",
-      "note": "The author undertook selective re-excavation of previously documented portions of the South Abydos pyramid complex, as well as extensive survey and excavation in hitherto unexplored parts of the site.",
+      "note": "Harvey reopened parts of the pyramid complex and surveyed and excavated areas of South Abydos that earlier teams had left unexplored.",
       "old": -1,
       "part": "re-excavation",
       "place": "Pyramid of Ahmose",
-      "quote": "selective re-excavation of previously documented portions of the South Abydos pyramid complex, as well as extensive survey and excavation in hitherto unexplored parts of the site",
+      "quote": "selective re-excavation of previously documented portions",
       "source": {
         "class": "curated",
-        "credit": "Stephen Harvey · 1998",
-        "title": "The cults of King Ahmose at Abydos",
-        "url": "https://repository.upenn.edu/dissertations/AAI9829912"
+        "credit": "Stephen Phillip Harvey · University of Pennsylvania, 1998",
+        "title": "The Cults of King Ahmose at Abydos · vol. 1, abstract",
+        "url": "https://books.google.com/books/about/The_Cults_of_King_Ahmose_at_Abydos.html?id=mjsPHAAACAAJ"
       },
       "young": -1
     },

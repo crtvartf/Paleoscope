@@ -80,6 +80,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "tipon-48e559e9",
+      "kind": "observation",
+      "note": "Polygonal joints concentrate at the corners of Pukara’s enclosures. Most of the surrounding wall faces are simpler.",
+      "old": -1,
+      "part": "Corners",
+      "place": "Pukara",
+      "quote": "polygonal masonry is more frequent",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "tipon-6067035e",
       "kind": "interpretation",
@@ -156,6 +176,64 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "tipon-8c919bb5",
+      "kind": "observation",
+      "note": "The national inventory places very large blocks in the residential and garden sector. It gives no individual block weights.",
+      "old": -1,
+      "part": "Stonework",
+      "place": "Royal enclosures and gardens",
+      "quote": "megalíticos bloques de piedra",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 921",
+        "title": "Tipón · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=921"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tipon-8d1d0fa0",
+      "kind": "observation",
+      "note": "Clay mixed with straw covered the inside faces of the Pukara enclosures.",
+      "old": -1,
+      "part": "Wall finish",
+      "place": "Pukara",
+      "quote": "clay and straw mortar",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "tipon-968e0d1f",
+      "kind": "observation",
+      "note": "The outer wall steps up and down with the hill. Only some stretches have a polygonal face.",
+      "old": -1,
+      "part": "Wall face",
+      "place": "Perimeter wall",
+      "quote": "tends to be polygonal",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Tipón",
+        "url": "https://en.wikipedia.org/wiki/Tip%C3%B3n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "tipon-b51fc9a8",
       "kind": "observation",
@@ -216,6 +294,27 @@
     {
       "author": "researcher",
       "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "tipon-ce3846f0",
+      "kind": "observation",
+      "note": "Water still emerges from buried conduits to feed the fountains and channels of the garden complex.",
+      "old": -1,
+      "part": "Water supply",
+      "place": "Royal enclosures and gardens",
+      "quote": "secretos canales subterráneos",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 921",
+        "title": "Tipón · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=921"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
         "channel"
       ],
       "id": "tipon-e564c26f",
@@ -244,7 +343,7 @@
       "note": "An aqueduct just north of Intiwatana was built on a rocky outcrop, using the rocky promontories to carry the channel up to a level that lets water flow to Intiwatana.",
       "old": -1,
       "part": "water management",
-      "place": "Tipón",
+      "place": "Aqueduct",
       "quote": "Just north of intiwatana an aqueduct was built on the rocky outcrop , taking advantage of the rocky promontories for the design and projection of the channel, in this case a large structure was built, until reaching such a level as to allow the water to flow to Intiwatana.",
       "source": {
         "class": "curated",
@@ -430,7 +529,7 @@
       "kind": "Images",
       "label": "Tipón · Tipón - aqueduct north of Intiwatana",
       "license": "CC BY-SA 2.0",
-      "place": "Tipón",
+      "place": "Aqueduct",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Incan_aqueduct_at_Tipon._Cusco%2C_Peru.jpg/500px-Incan_aqueduct_at_Tipon._Cusco%2C_Peru.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Incan_aqueduct_at_Tipon._Cusco%2C_Peru.jpg"
     },

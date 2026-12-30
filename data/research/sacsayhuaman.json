@@ -2,9 +2,7 @@
   "claims": [
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "sacsayhuaman-0395b6c6",
       "kind": "interpretation",
       "note": "Vince Lee's attributed theory proposes pre-carving blocks and lowering them onto prepared pockets by removing logs one at a time, tested only at small scale.",
@@ -78,9 +76,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "sacsayhuaman-15ebc0ff",
       "kind": "interpretation",
       "note": "Rougher upper retaining walls were added in modern times for erosion control, absent from early 1900s photographs and sometimes bearing modern dates.",
@@ -99,7 +95,7 @@
     {
       "author": "researcher",
       "glyphs": [
-        "masonry"
+        "ceramic"
       ],
       "id": "sacsayhuaman-1b5ca667",
       "kind": "phase",
@@ -119,8 +115,26 @@
     {
       "author": "researcher",
       "glyphs": [
-        "masonry"
+        "cyclopean"
       ],
+      "id": "sacsayhuaman-2969234a",
+      "kind": "observation",
+      "note": "Three tiers of cyclopean retaining walls turn back and forth along the northeast side of the hill facing Chuquipampa.",
+      "old": -1,
+      "part": "Layout",
+      "place": "Zigzag walls",
+      "quote": "tres muros de contención",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 109",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=109"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
       "id": "sacsayhuaman-37f8ad0f",
       "kind": "observation",
       "note": "At Cruz Moqo, a partially dismantled sector, 138 dispersed stones were analysed by their façades, with computational matching inconclusive.",
@@ -177,7 +191,6 @@
     {
       "author": "researcher",
       "glyphs": [
-        "masonry",
         "megablock"
       ],
       "id": "sacsayhuaman-40573546",
@@ -185,7 +198,7 @@
       "note": "The zigzagging terrace walls are built of massive limestone and andesite blocks, some over 100 tonnes, fitted without mortar in ashlar polygonal masonry so precisely that a knife blade cannot pass between them.",
       "old": -1,
       "part": "construction sequence and reuse",
-      "place": "Sacsayhuamán",
+      "place": "Zigzag walls",
       "quote": "the site’s zigzagging terrace walls are composed of massive limestone and andesite blocks, some weighing over 100 tonnes, shaped and fitted together without mortar using a technique known as ashlar polygonal masonry — each irregular stone cut and dressed so precisely that a knife blade cannot pass",
       "source": {
         "class": "curated",
@@ -197,9 +210,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "sacsayhuaman-43506fd4",
       "kind": "interpretation",
       "note": "Inca oral history places the fortress's construction under Pachacuti and his successors, with the imperial expansion dated to the 15th century.",
@@ -274,7 +285,8 @@
     {
       "author": "researcher",
       "glyphs": [
-        "masonry"
+        "tower",
+        "megablock"
       ],
       "id": "sacsayhuaman-5911bdfc",
       "kind": "observation",
@@ -293,9 +305,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "sacsayhuaman-5c5ec12a",
       "kind": "observation",
       "note": "Heavy January 2010 rainfall damaged parts of the site, a modern episode distinct from the original construction.",
@@ -445,9 +455,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "sacsayhuaman-8ec0f40b",
       "kind": "observation",
       "note": "Blocks are cut and fitted so tightly that a sheet of paper will not pass between many of them, with rounded corners and inward-leaning walls.",
@@ -465,8 +473,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-95de1967",
+      "kind": "observation",
+      "note": "One circular building and two rectangular buildings can still be traced in the foundations and first courses on the upper platform.",
+      "old": -1,
+      "part": "Foundations",
+      "place": "Muyuq Marka",
+      "quote": "una estructura de forma circular",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 110",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=110"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
-        "masonry"
+        "reuse"
       ],
       "id": "sacsayhuaman-97797333",
       "kind": "interpretation",
@@ -485,9 +511,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "sacsayhuaman-99b829e9",
       "kind": "observation",
       "note": "Pedro Pizarro records storerooms within the complex filled with arms, lances, arrows, darts, clubs, shields and litters.",
@@ -500,6 +524,24 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Sacsayhuamán",
         "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-9c2074ba",
+      "kind": "observation",
+      "note": "Five carved rocks rise above the platform. The survey relates the arrangement of the open courts and surrounding structures to these rocks.",
+      "old": -1,
+      "part": "Carved rocks",
+      "place": "Muyuq Marka",
+      "quote": "cinco rocas que exhiben tallados",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 110",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=110"
       },
       "young": -1
     },
@@ -541,6 +583,26 @@
     },
     {
       "author": "researcher",
+      "glyphs": [
+        "megablock"
+      ],
+      "id": "sacsayhuaman-aec0ba40",
+      "kind": "observation",
+      "note": "The park survey gives 90–125 tonnes as possible masses for exceptionally large blocks on the first tier. These are estimates for selected stones.",
+      "old": -1,
+      "part": "Lowest tier",
+      "place": "Zigzag walls",
+      "quote": "entre 90 y 125 toneladas",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 109",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=109"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [],
       "id": "sacsayhuaman-b0314704",
       "kind": "observation",
@@ -560,7 +622,7 @@
     {
       "author": "researcher",
       "glyphs": [
-        "masonry"
+        "megablock"
       ],
       "id": "sacsayhuaman-b2deeefa",
       "kind": "interpretation",
@@ -597,9 +659,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "sacsayhuaman-b6764783",
       "kind": "observation",
       "note": "The large plaza could hold thousands and is described as designed for communal ceremonial activities, with some large structures possibly used in rituals.",
@@ -612,6 +672,24 @@
         "credit": "Wikipedia contributors · CC BY-SA 4.0",
         "title": "Sacsayhuamán",
         "url": "https://en.wikipedia.org/wiki/Sacsayhuam%C3%A1n"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-b86e0430",
+      "kind": "interpretation",
+      "note": "The survey suggests that curving passages linked the three courts along a ceremonial route.",
+      "old": -1,
+      "part": "Passages",
+      "place": "Muyuq Marka",
+      "quote": "recorridos rituales",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 110",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=110"
       },
       "young": -1
     },
@@ -771,6 +849,24 @@
     },
     {
       "author": "researcher",
+      "glyphs": [],
+      "id": "sacsayhuaman-e5f10319",
+      "kind": "observation",
+      "note": "Three separate routes crossed the wall platforms.",
+      "old": -1,
+      "part": "Access",
+      "place": "Zigzag walls",
+      "quote": "Tres caminos diferentes",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 109",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=109"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
       "glyphs": [
         "cave"
       ],
@@ -829,15 +925,13 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "sacsayhuaman-f123d819",
       "kind": "observation",
       "note": "The longest of the three terrace walls runs about 400 m and stands about 6 m tall, with an estimated stone volume over 6,000 cubic meters.",
       "old": -1,
       "part": "Three massive terrace walls",
-      "place": "Sacsayhuamán",
+      "place": "Zigzag walls",
       "quote": "The longest of the three walls is about 400 meters. They are about 6 meters tall. The estimated volume of stone is over 6,000 cubic meters.",
       "source": {
         "class": "curated",
@@ -869,9 +963,7 @@
     },
     {
       "author": "researcher",
-      "glyphs": [
-        "masonry"
-      ],
+      "glyphs": [],
       "id": "sacsayhuaman-f9f116d8",
       "kind": "observation",
       "note": "The stones were reportedly moved an estimated 35 km from Rumicolca, a transport distance rather than a construction date.",
@@ -915,7 +1007,7 @@
       "kind": "Images",
       "label": "Sacsayhuamán · Sideways view of the walls of Sacsayhuamán showing the details of the stonework and the angle of the walls.",
       "license": "CC BY-SA 4.0",
-      "place": "Sacsayhuamán",
+      "place": "Zigzag walls",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_05.JPG/500px-Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_05.JPG",
       "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_05.JPG"
     },
@@ -925,7 +1017,7 @@
       "kind": "Images",
       "label": "Sacsayhuamán · Close up of stone wall at Sacsayhuamán.",
       "license": "CC BY-SA 4.0",
-      "place": "Sacsayhuamán",
+      "place": "Zigzag walls",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Sacsayhuaman-Inca_stone.jpg/500px-Sacsayhuaman-Inca_stone.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuaman-Inca_stone.jpg"
     },
@@ -978,6 +1070,30 @@
       "place": "Sacsayhuamán",
       "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/From_above_Sacsayhuaman_ruins_%2823254347339%29.jpg/500px-From_above_Sacsayhuaman_ruins_%2823254347339%29.jpg",
       "url": "https://commons.wikimedia.org/wiki/File:From_above_Sacsayhuaman_ruins_%2823254347339%29.jpg"
+    },
+    {
+      "author": "Diego Delso",
+      "caption": "Large fitted blocks beside a stair in the retaining walls",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "frame": "0/00/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_40.JPG",
+      "kind": "Images",
+      "label": "Large fitted blocks beside a stair in the retaining walls",
+      "license": "CC BY-SA 4.0",
+      "place": "Zigzag walls",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_40.JPG/500px-Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_40.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_40.JPG"
+    },
+    {
+      "author": "Diego Delso",
+      "caption": "Sheltered passage through the stone walls at Sacsayhuamán",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "frame": "7/7a/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_32.JPG",
+      "kind": "Images",
+      "label": "Sheltered passage through the stone walls at Sacsayhuamán",
+      "license": "CC BY-SA 4.0",
+      "place": "Sacsayhuamán",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_32.JPG/500px-Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_32.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Sacsayhuam%C3%A1n%2C_Cusco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_32.JPG"
     }
   ],
   "site": "Sacsayhuamán"

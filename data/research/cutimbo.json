@@ -1,0 +1,173 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "painting",
+        "cave"
+      ],
+      "id": "cutimbo-1f9b4289",
+      "kind": "observation",
+      "note": "The cliff contains a painted cave with camelid figures. The paintings cannot date the towers above.",
+      "old": -1,
+      "part": "Painted rock",
+      "place": "Cliff cave",
+      "quote": "pinturas rupestres",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 430",
+        "title": "Cutimbo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=430"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower",
+        "stonetype"
+      ],
+      "id": "cutimbo-5989377c",
+      "kind": "observation",
+      "note": "A square tower uses two colours of andesite. It measures about 6.4 m across and 8.5 m high.",
+      "old": -1,
+      "part": "Dimensions",
+      "place": "Two-colour chullpa",
+      "quote": "andesítica de dos colores",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 430",
+        "title": "Cutimbo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=430"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "relief"
+      ],
+      "id": "cutimbo-5b0f37c8",
+      "kind": "observation",
+      "note": "Animal carvings include felines, vizcachas, monkeys and snakes in high relief.",
+      "old": -1,
+      "part": "Animal carvings",
+      "place": "Large chullpas",
+      "quote": "en alto relieve",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 430",
+        "title": "Cutimbo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=430"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "cutimbo-a56eab27",
+      "kind": "observation",
+      "note": "Towers of circular, square and rectangular plan share a hilltop bounded by rock cliffs.",
+      "old": -1,
+      "part": "Site plan",
+      "place": "Cutimbo",
+      "quote": "un morro circular",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 430",
+        "title": "Cutimbo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=430"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "cutimbo-cda9155c",
+      "kind": "observation",
+      "note": "The smaller tombs use partly dressed stones bedded in earth mortar.",
+      "old": -1,
+      "part": "Joints",
+      "place": "Small chullpas",
+      "quote": "mortero de barro",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 430",
+        "title": "Cutimbo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=430"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor"
+      ],
+      "id": "cutimbo-d941c90e",
+      "kind": "observation",
+      "note": "The smaller towers have east-facing trapezoidal openings.",
+      "old": -1,
+      "part": "Entrance",
+      "place": "Small chullpas",
+      "quote": "trapezoidal orientada al este",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 430",
+        "title": "Cutimbo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=430"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry",
+        "stonetype",
+        "tower"
+      ],
+      "id": "cutimbo-ec71a0db",
+      "kind": "observation",
+      "note": "Larger burial towers have fitted polygonal basalt masonry.",
+      "old": -1,
+      "part": "Basalt casing",
+      "place": "Large chullpas",
+      "quote": "de forma poligonal",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 430",
+        "title": "Cutimbo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=430"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "BrunoLocatelli",
+      "caption": "Chullpas on the Cutimbo plateau",
+      "credit": "BrunoLocatelli · CC BY-SA 4.0",
+      "frame": "3/36/Chullpas_of_Cutimbo_in_Peru.jpg",
+      "kind": "Images",
+      "label": "Chullpas on the Cutimbo plateau",
+      "license": "CC BY-SA 4.0",
+      "place": "Cutimbo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Chullpas_of_Cutimbo_in_Peru.jpg/500px-Chullpas_of_Cutimbo_in_Peru.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Chullpas_of_Cutimbo_in_Peru.jpg"
+    },
+    {
+      "author": "BrunoLocatelli",
+      "caption": "The burial ground at Cutimbo",
+      "credit": "BrunoLocatelli · CC BY-SA 4.0",
+      "frame": "2/2c/Cutimbo%2C_Peru.jpg",
+      "kind": "Images",
+      "label": "The burial ground at Cutimbo",
+      "license": "CC BY-SA 4.0",
+      "place": "Cutimbo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Cutimbo%2C_Peru.jpg/500px-Cutimbo%2C_Peru.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Cutimbo%2C_Peru.jpg"
+    }
+  ],
+  "site": "Cutimbo"
+}

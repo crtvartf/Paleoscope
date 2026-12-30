@@ -1,0 +1,253 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "q-enqo-3f65adae",
+      "kind": "observation",
+      "note": "A double-jamb entrance and a stair of more than thirteen steps lead to the upper carvings.",
+      "old": -1,
+      "part": "Access stair",
+      "place": "Q’enqo Chico",
+      "quote": "más de trece peldaños",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 111",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=111"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "menhir"
+      ],
+      "id": "q-enqo-5c995be4",
+      "kind": "observation",
+      "note": "An upright stone stands in the semicircular enclosure north of the rock.",
+      "old": -1,
+      "part": "Standing stone",
+      "place": "Q’enqo Grande",
+      "quote": "bloque pétreo dispuesto de manera vertical",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 112",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=112"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop",
+        "stonetype"
+      ],
+      "id": "q-enqo-82d95966",
+      "kind": "observation",
+      "note": "The main mass is limestone worked in place, distinct from the assembled terrace walls.",
+      "old": -1,
+      "part": "Rock fabric",
+      "place": "Q’enqo Grande",
+      "quote": "masas de roca caliza",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 906",
+        "title": "Qenqo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=906"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "q-enqo-85f44615",
+      "kind": "observation",
+      "note": "Terraces with fitted polygonal stone faces support the southern and southeastern slopes.",
+      "old": -1,
+      "part": "Southern terraces",
+      "place": "Q’enqo Grande",
+      "quote": "andenes de aparejo poligonal",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 112",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=112"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "q-enqo-9bfe6015",
+      "kind": "interpretation",
+      "note": "Pouring offerings is one proposed use of the grooves. The cut channels alone do not identify the liquid.",
+      "old": -1,
+      "part": "Channel use",
+      "place": "Q’enqo Grande",
+      "quote": "rituales de libación",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 906",
+        "title": "Qenqo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=906"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "q-enqo-a84e2f67",
+      "kind": "observation",
+      "note": "The inventory counts nineteen niches around the semicircle.",
+      "old": -1,
+      "part": "Recesses",
+      "place": "Q’enqo Grande",
+      "quote": "disponen 19 hornacinas",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 906",
+        "title": "Qenqo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=906"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "outcrop"
+      ],
+      "id": "q-enqo-ac262612",
+      "kind": "observation",
+      "note": "A winding groove on the upper surface ends in a circular depression.",
+      "old": -1,
+      "part": "Carved channel",
+      "place": "Q’enqo Grande",
+      "quote": "canal serpenteante",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 111",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=111"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "under",
+        "outcrop"
+      ],
+      "id": "q-enqo-b4a75be8",
+      "kind": "observation",
+      "note": "Galleries lead into rock-cut underground chambers.",
+      "old": -1,
+      "part": "Galleries",
+      "place": "Q’enqo Grande",
+      "quote": "cámaras subterráneas",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 111",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=111"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "megablock",
+        "cyclopean"
+      ],
+      "id": "q-enqo-c2246626",
+      "kind": "observation",
+      "note": "The smaller sector has a cyclopean stone enclosure partly surrounding a natural rock.",
+      "old": -1,
+      "part": "Enclosure",
+      "place": "Q’enqo Chico",
+      "quote": "elementos pétreos ciclópeos",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 111",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=111"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "q-enqo-da52691d",
+      "kind": "observation",
+      "note": "A chamber has a two-level table-like feature and recesses on its sides.",
+      "old": -1,
+      "part": "Interior carving",
+      "place": "Q’enqo Grande",
+      "quote": "mesa de dos niveles",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 906",
+        "title": "Qenqo · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=906"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Alfredobi",
+      "caption": "The subterranean rock-cut chamber",
+      "credit": "Alfredobi · CC BY-SA 3.0",
+      "frame": "8/81/Altar_subterraneo.JPG",
+      "kind": "Images",
+      "label": "The subterranean rock-cut chamber",
+      "license": "CC BY-SA 3.0",
+      "place": "Q’enqo Grande",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Altar_subterraneo.JPG/500px-Altar_subterraneo.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Altar_subterraneo.JPG"
+    },
+    {
+      "author": "Esmée Winnubst",
+      "caption": "The exposed stone at Q’enqo",
+      "credit": "Esmée Winnubst · CC BY 2.0",
+      "frame": "9/99/10.24_Cusco_Q%27enqo-18.jpg",
+      "kind": "Images",
+      "label": "The exposed stone at Q’enqo",
+      "license": "CC BY 2.0",
+      "place": "Q’enqo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/10.24_Cusco_Q%27enqo-18.jpg/500px-10.24_Cusco_Q%27enqo-18.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:10.24_Cusco_Q%27enqo-18.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "caption": "Steps cut into the rock at Q’enqo",
+      "credit": "Leon petrosyan · CC BY-SA 3.0",
+      "frame": "0/03/Qenko-1.jpg",
+      "kind": "Images",
+      "label": "Steps cut into the rock at Q’enqo",
+      "license": "CC BY-SA 3.0",
+      "place": "Q’enqo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Qenko-1.jpg/500px-Qenko-1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Qenko-1.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "caption": "Entrance to a rock-cut chamber",
+      "credit": "Leon petrosyan · CC BY-SA 3.0",
+      "frame": "d/d1/Qenko-3.jpg",
+      "kind": "Images",
+      "label": "Entrance to a rock-cut chamber",
+      "license": "CC BY-SA 3.0",
+      "place": "Q’enqo",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Qenko-3.jpg/500px-Qenko-3.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Qenko-3.jpg"
+    }
+  ],
+  "site": "Q’enqo"
+}

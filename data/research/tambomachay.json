@@ -1,0 +1,228 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "tambomachay-1a54869b",
+      "kind": "observation",
+      "note": "A second fountain in the agricultural terraces has a single outlet and uses a natural rock formation.",
+      "old": -1,
+      "part": "Rock spring",
+      "place": "Andenes",
+      "quote": "una sola vertiente",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 126",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=126"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "outcrop"
+      ],
+      "id": "tambomachay-1f26c4ef",
+      "kind": "observation",
+      "note": "Two conduits cut into the rock carry water down from a higher pool.",
+      "old": -1,
+      "part": "Water supply",
+      "place": "Tambomachay",
+      "quote": "Dos acueductos artísticamente tallados",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 905",
+        "title": "Tambomachay · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=905"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "tambomachay-25411ab8",
+      "kind": "observation",
+      "note": "The retaining walls use rounded polygonal blocks. The survey excludes the fountain itself from that description.",
+      "old": -1,
+      "part": "Wall joints",
+      "place": "Fountain terraces",
+      "quote": "poligonal almohadillado, a excepción de la fuente",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 125",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=125"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "tambomachay-533d0876",
+      "kind": "observation",
+      "note": "The Pukara sector on the left bank has a tower-like building supported by three terraces.",
+      "old": -1,
+      "part": "Terraced foundation",
+      "place": "Pukara",
+      "quote": "a modo de torreón",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 126",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=126"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tambomachay-671eee6e",
+      "kind": "observation",
+      "note": "Four niches face north on the upper wall. Two on the wall below face northeast.",
+      "old": -1,
+      "part": "Niche orientation",
+      "place": "Fountain terraces",
+      "quote": "cuatro nichos que se orientan",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 126",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=126"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tambomachay-687d2419",
+      "kind": "observation",
+      "note": "Four successive platforms form the fountain sector. The lower pair average 1.2 m high.",
+      "old": -1,
+      "part": "Platforms",
+      "place": "Fountain terraces",
+      "quote": "cuatro plataformas",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 125",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=125"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tambomachay-6ba7367f",
+      "kind": "observation",
+      "note": "The inventory gives the top wall a length of 15 m and a height of 4 m.",
+      "old": -1,
+      "part": "Upper wall",
+      "place": "Fountain terraces",
+      "quote": "15 metros de longitud",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 905",
+        "title": "Tambomachay · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=905"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tambomachay-99c049c0",
+      "kind": "interpretation",
+      "note": "The inventory proposes a role in water worship. Water moving through the channels establishes the hydraulic function alone.",
+      "old": -1,
+      "part": "Ritual interpretation",
+      "place": "Tambomachay",
+      "quote": "con el culto al agua",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 905",
+        "title": "Tambomachay · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=905"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "waterworks"
+      ],
+      "id": "tambomachay-f42dc747",
+      "kind": "observation",
+      "note": "Two outlets feed the fountain below the terraces.",
+      "old": -1,
+      "part": "Outlets",
+      "place": "Fountain terraces",
+      "quote": "por dos vertientes",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 125",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=125"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Diego Delso",
+      "caption": "The waterworks beside the stream",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "frame": "e/ee/Tambomachay%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_89.JPG",
+      "kind": "Images",
+      "label": "The waterworks beside the stream",
+      "license": "CC BY-SA 4.0",
+      "place": "Tambomachay",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Tambomachay%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_89.JPG/500px-Tambomachay%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_89.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Tambomachay%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_89.JPG"
+    },
+    {
+      "author": "PIERRE ANDRE LECLERCQ",
+      "caption": "View of the stone platforms",
+      "credit": "PIERRE ANDRE LECLERCQ · CC BY-SA 4.0",
+      "frame": "f/ff/Tambomachay_Cuzco_P%C3%A9rou_%283%29.jpg",
+      "kind": "Images",
+      "label": "View of the stone platforms",
+      "license": "CC BY-SA 4.0",
+      "place": "Tambomachay",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Tambomachay_Cuzco_P%C3%A9rou_%283%29.jpg/500px-Tambomachay_Cuzco_P%C3%A9rou_%283%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tambomachay_Cuzco_P%C3%A9rou_%283%29.jpg"
+    },
+    {
+      "author": "Diego Delso",
+      "caption": "Water and retaining walls at Tambomachay",
+      "credit": "Diego Delso · CC BY-SA 4.0",
+      "frame": "6/66/Tambomachay%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_90.JPG",
+      "kind": "Images",
+      "label": "Water and retaining walls at Tambomachay",
+      "license": "CC BY-SA 4.0",
+      "place": "Tambomachay",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Tambomachay%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_90.JPG/500px-Tambomachay%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_90.JPG",
+      "url": "https://commons.wikimedia.org/wiki/File:Tambomachay%2C_Cuzco%2C_Per%C3%BA%2C_2015-07-31%2C_DD_90.JPG"
+    },
+    {
+      "author": "Draceane",
+      "caption": "The stream valley beside the terraces",
+      "credit": "Draceane · CC BY-SA 4.0",
+      "frame": "2/23/Tambomachay%2C_2023_%2808%29.jpg",
+      "kind": "Images",
+      "label": "The stream valley beside the terraces",
+      "license": "CC BY-SA 4.0",
+      "place": "Tambomachay",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Tambomachay%2C_2023_%2808%29.jpg/500px-Tambomachay%2C_2023_%2808%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tambomachay%2C_2023_%2808%29.jpg"
+    }
+  ],
+  "site": "Tambomachay"
+}

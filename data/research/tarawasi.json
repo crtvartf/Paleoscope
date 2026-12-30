@@ -1,0 +1,212 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "trapdoor"
+      ],
+      "id": "tarawasi-1c6b506b",
+      "kind": "observation",
+      "note": "The trapezoidal doorway measures 2 m high and 3.20 m across at the sill.",
+      "old": -1,
+      "part": "Gateway",
+      "place": "Lower terrace",
+      "quote": "forma trapezoidal",
+      "source": {
+        "class": "curated",
+        "credit": "Jorge Luis Gamarra Gamio · UNSAAC, 2022",
+        "title": "Tarawasi, Limatambo · Descripción arquitectónica · PDF 66",
+        "url": "https://repositorio.unsaac.edu.pe/bitstream/handle/20.500.12918/7076/253T20221160_TC.pdf?isAllowed=y&sequence=1#page=66"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarawasi-545277df",
+      "kind": "interpretation",
+      "note": "Gamarra interprets the complex as a stopping place on the road to Chinchaysuyu as well as a ceremonial centre.",
+      "old": -1,
+      "part": "Road network",
+      "place": "Tarawasi",
+      "quote": "tambo de descanso",
+      "source": {
+        "class": "curated",
+        "credit": "Jorge Luis Gamarra Gamio · UNSAAC, 2022",
+        "title": "Tarawasi, Limatambo · Descripción arquitectónica · PDF 65",
+        "url": "https://repositorio.unsaac.edu.pe/bitstream/handle/20.500.12918/7076/253T20221160_TC.pdf?isAllowed=y&sequence=1#page=65"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "tarawasi-688abe40",
+      "kind": "observation",
+      "note": "The terrace masonry combines fitted polygonal faces with rounded fronts.",
+      "old": -1,
+      "part": "Stone joints",
+      "place": "Lower terrace",
+      "quote": "poligonales de aparejo fino almohadillado",
+      "source": {
+        "class": "curated",
+        "credit": "Jorge Luis Gamarra Gamio · UNSAAC, 2022",
+        "title": "Tarawasi, Limatambo · Descripción arquitectónica · PDF 65",
+        "url": "https://repositorio.unsaac.edu.pe/bitstream/handle/20.500.12918/7076/253T20221160_TC.pdf?isAllowed=y&sequence=1#page=65"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarawasi-774ae886",
+      "kind": "observation",
+      "note": "The first terrace wall varies from 3.5 to 3.8 m high in sectors 1A and 2A.",
+      "old": -1,
+      "part": "Wall height",
+      "place": "Lower terrace",
+      "quote": "3.5 metros a 3.80 metros",
+      "source": {
+        "class": "curated",
+        "credit": "Jorge Luis Gamarra Gamio · UNSAAC, 2022",
+        "title": "Tarawasi, Limatambo · Descripción arquitectónica · PDF 66",
+        "url": "https://repositorio.unsaac.edu.pe/bitstream/handle/20.500.12918/7076/253T20221160_TC.pdf?isAllowed=y&sequence=1#page=66"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "cyclopean",
+        "megablock"
+      ],
+      "id": "tarawasi-c1cb5789",
+      "kind": "observation",
+      "note": "Large blocks form the front of the terrace system.",
+      "old": -1,
+      "part": "Terrace front",
+      "place": "Lower terrace",
+      "quote": "terrazas de estilo ciclópeo",
+      "source": {
+        "class": "curated",
+        "credit": "Jorge Luis Gamarra Gamio · UNSAAC, 2022",
+        "title": "Tarawasi, Limatambo · Descripción arquitectónica · PDF 65",
+        "url": "https://repositorio.unsaac.edu.pe/bitstream/handle/20.500.12918/7076/253T20221160_TC.pdf?isAllowed=y&sequence=1#page=65"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarawasi-c93b95d0",
+      "kind": "observation",
+      "note": "The upper platform has twelve niches across the front and eight on each side.",
+      "old": -1,
+      "part": "Niche counts",
+      "place": "Upper platform",
+      "quote": "doce hornacinas",
+      "source": {
+        "class": "curated",
+        "credit": "Jorge Luis Gamarra Gamio · UNSAAC, 2022",
+        "title": "Tarawasi, Limatambo · Descripción arquitectónica · PDF 66",
+        "url": "https://repositorio.unsaac.edu.pe/bitstream/handle/20.500.12918/7076/253T20221160_TC.pdf?isAllowed=y&sequence=1#page=66"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarawasi-dca02742",
+      "kind": "observation",
+      "note": "The municipal survey describes the openings in the cut-stone platform as trapezoidal niches.",
+      "old": -1,
+      "part": "Niche shape",
+      "place": "Upper platform",
+      "quote": "nichos trapezoidales",
+      "source": {
+        "class": "curated",
+        "credit": "Municipalidad Distrital de Limatambo",
+        "title": "Turismo · Tarawasi",
+        "url": "https://munilimatambo.gob.pe/nuestros-servicios/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarawasi-dcf6f86c",
+      "kind": "observation",
+      "note": "Groups of stones form rosettes in the wall face. The pattern follows the joints between blocks.",
+      "old": -1,
+      "part": "Rosettes",
+      "place": "Lower terrace",
+      "quote": "conformando rosetones",
+      "source": {
+        "class": "curated",
+        "credit": "Jorge Luis Gamarra Gamio · UNSAAC, 2022",
+        "title": "Tarawasi, Limatambo · Descripción arquitectónica · PDF 65",
+        "url": "https://repositorio.unsaac.edu.pe/bitstream/handle/20.500.12918/7076/253T20221160_TC.pdf?isAllowed=y&sequence=1#page=65"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "tarawasi-ece58adf",
+      "kind": "observation",
+      "note": "The 2000 restoration extended the stair from four visible steps to seven.",
+      "old": -1,
+      "part": "Reconstructed stair",
+      "place": "Lower terrace",
+      "quote": "completadas hasta 7",
+      "source": {
+        "class": "curated",
+        "credit": "Jorge Luis Gamarra Gamio · UNSAAC, 2022",
+        "title": "Tarawasi, Limatambo · Descripción arquitectónica · PDF 66",
+        "url": "https://repositorio.unsaac.edu.pe/bitstream/handle/20.500.12918/7076/253T20221160_TC.pdf?isAllowed=y&sequence=1#page=66"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "AgainErick",
+      "caption": "Row of niches in the upper platform wall",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "frame": "f/fd/Tarahuasi_Archaeological_site_-_wall.jpg",
+      "kind": "Images",
+      "label": "Row of niches in the upper platform wall",
+      "license": "CC BY-SA 3.0",
+      "place": "Upper platform",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Tarahuasi_Archaeological_site_-_wall.jpg/500px-Tarahuasi_Archaeological_site_-_wall.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tarahuasi_Archaeological_site_-_wall.jpg"
+    },
+    {
+      "author": "AgainErick",
+      "caption": "Joints between the dressed stones",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "frame": "f/f7/Tarahuasi_Archaeological_site_-_stones.jpg",
+      "kind": "Images",
+      "label": "Joints between the dressed stones",
+      "license": "CC BY-SA 3.0",
+      "place": "Lower terrace",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Tarahuasi_Archaeological_site_-_stones.jpg/500px-Tarahuasi_Archaeological_site_-_stones.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tarahuasi_Archaeological_site_-_stones.jpg"
+    },
+    {
+      "author": "AgainErick",
+      "caption": "The two platforms at Limatambo",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "frame": "a/ae/Tarahuasi_Archaeological_site_-_overview.jpg",
+      "kind": "Images",
+      "label": "The two platforms at Limatambo",
+      "license": "CC BY-SA 3.0",
+      "place": "Tarawasi",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Tarahuasi_Archaeological_site_-_overview.jpg/500px-Tarahuasi_Archaeological_site_-_overview.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Tarahuasi_Archaeological_site_-_overview.jpg"
+    }
+  ],
+  "site": "Tarawasi"
+}

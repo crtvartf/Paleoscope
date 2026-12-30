@@ -1,0 +1,174 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "puka-pukara-14b9e0f2",
+      "kind": "observation",
+      "note": "The survey records both pillow-faced polygonal and rectangular masonry in this area.",
+      "old": -1,
+      "part": "Block shapes",
+      "place": "Western waterworks",
+      "quote": "poligonal almohadillado y rectangular",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 125",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=125"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "puka-pukara-28dc1c3a",
+      "kind": "interpretation",
+      "note": "The national inventory proposes administrative control as a stronger explanation than a purely military role.",
+      "old": -1,
+      "part": "Function",
+      "place": "Puka Pukara",
+      "quote": "control administrativo más que militar",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 907",
+        "title": "Puka Pukara · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=907"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "puka-pukara-3453547a",
+      "kind": "observation",
+      "note": "Five rectangular rooms surround a court west of the platform.",
+      "old": -1,
+      "part": "Court plan",
+      "place": "Western court",
+      "quote": "grupo de cinco recintos",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 124",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=124"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "puka-pukara-4d0fbdd9",
+      "kind": "observation",
+      "note": "The entrance has two successive jambs. The inventory also records fountains in front.",
+      "old": -1,
+      "part": "Entrance",
+      "place": "Puka Pukara",
+      "quote": "puerta de acceso de doble jamba",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 907",
+        "title": "Puka Pukara · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=907"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "puka-pukara-be326162",
+      "kind": "observation",
+      "note": "A high retaining wall supports structures above it and leaves the western side open.",
+      "old": -1,
+      "part": "Outer perimeter",
+      "place": "Puka Pukara",
+      "quote": "a excepción del lado oeste",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 124",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=124"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "puka-pukara-d87a46e3",
+      "kind": "observation",
+      "note": "One northern room has ten niches split between its rear wall and façade.",
+      "old": -1,
+      "part": "Wall recesses",
+      "place": "Northern rooms",
+      "quote": "disposición de diez nichos",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 124",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=124"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "channel",
+        "waterworks"
+      ],
+      "id": "puka-pukara-e833ed3e",
+      "kind": "observation",
+      "note": "A pair of fountains is connected to channels on the western side.",
+      "old": -1,
+      "part": "Fountains",
+      "place": "Western waterworks",
+      "quote": "dos fuentes articuladas",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Plan Maestro del Parque Arqueológico Nacional de Saqsaywaman 2024–2030 · PDF 125",
+        "url": "https://transparencia.cultura.gob.pe/sites/default/files/transparencia/2024/10/resoluciones-ministeriales/rmndeg380-2024-mcanexopan2024-2030parte1.pdf#page=125"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Leon petrosyan",
+      "caption": "Stone joints at Puka Pukara",
+      "credit": "Leon petrosyan · CC BY-SA 3.0",
+      "frame": "5/5c/Puka_Pukara-2.jpg",
+      "kind": "Images",
+      "label": "Stone joints at Puka Pukara",
+      "license": "CC BY-SA 3.0",
+      "place": "Puka Pukara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Puka_Pukara-2.jpg/500px-Puka_Pukara-2.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Puka_Pukara-2.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "caption": "Stone passage beside the rocky slope",
+      "credit": "Leon petrosyan · CC BY-SA 3.0",
+      "frame": "c/c4/Puka_Pukara-1.jpg",
+      "kind": "Images",
+      "label": "Stone passage beside the rocky slope",
+      "license": "CC BY-SA 3.0",
+      "place": "Puka Pukara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Puka_Pukara-1.jpg/500px-Puka_Pukara-1.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Puka_Pukara-1.jpg"
+    },
+    {
+      "author": "Christoph Strässler",
+      "caption": "View across the promontory",
+      "credit": "Christoph Strässler · CC BY-SA 2.0",
+      "frame": "a/ad/Puka_Pukara_Inca_site%2C_Peru.jpg",
+      "kind": "Images",
+      "label": "View across the promontory",
+      "license": "CC BY-SA 2.0",
+      "place": "Puka Pukara",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Puka_Pukara_Inca_site%2C_Peru.jpg/500px-Puka_Pukara_Inca_site%2C_Peru.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Puka_Pukara_Inca_site%2C_Peru.jpg"
+    }
+  ],
+  "site": "Puka Pukara"
+}

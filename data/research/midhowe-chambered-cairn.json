@@ -88,16 +88,16 @@
       ],
       "id": "midhowe-chambered-cairn-ef9e2694",
       "kind": "observation",
-      "note": "The cairn dates to the Neolithic and was built by the ancient people of Orkney.",
+      "note": "Midhowe preserves evidence of burial and ceremonial practices from the Neolithic onward.",
       "old": -1,
-      "part": "construction sequence and reuse",
+      "part": "burial and ceremony",
       "place": "",
-      "quote": "The cairn dates back to the Neolithic period, built by the ancient people of Orkney.",
+      "quote": "Neolithic and later burial and ceremonial rituals",
       "source": {
-        "class": "independent",
-        "credit": "",
-        "title": "Midhowe Chambered Cairn | The Brain Chamber",
-        "url": "https://thebrainchamber.com/midhowe-chambered-cairn"
+        "class": "curated",
+        "credit": "Historic Environment Scotland",
+        "title": "Midhowe, chambered cairn and remains nearby · SM90219",
+        "url": "https://portal.historicenvironment.scot/apex/f?p=1505%3A300%3A%3A%3A%3A%3AVIEWTYPE%2CVIEWREF%3Adesignation%2CSM90219"
       },
       "young": -1
     }

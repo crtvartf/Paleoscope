@@ -1,0 +1,217 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pisac-05d85aa6",
+      "kind": "observation",
+      "note": "Forty terraces at Acchapata narrow downslope into an inverted triangle.",
+      "old": -1,
+      "part": "Terrace layout",
+      "place": "Acchapata",
+      "quote": "40 Andenes de Acchapata",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 930",
+        "title": "Písac · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=930"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pisac-0e0421b1",
+      "kind": "interpretation",
+      "note": "The inventory proposes a June solstice sightline. The orientation by itself cannot establish how the building was used.",
+      "old": -1,
+      "part": "Proposed solar observation",
+      "place": "Intiwatana",
+      "quote": "solsticio de junio",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 930",
+        "title": "Písac · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=930"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pisac-1ee04fe3",
+      "kind": "interpretation",
+      "note": "The identification as a royal estate of Pachacuti rests in part on the account of Sarmiento de Gamboa.",
+      "old": -1,
+      "part": "Estate hypothesis",
+      "place": "Písac",
+      "quote": "hacienda real” del Inka",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Pisaq",
+        "url": "https://www.culturacusco.gob.pe/parques/pisaq/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "outcrop"
+      ],
+      "id": "pisac-375579c6",
+      "kind": "observation",
+      "note": "The approach includes steps cut into the rock itself.",
+      "old": -1,
+      "part": "Ridge approach",
+      "place": "Písac",
+      "quote": "gradas talladas en la roca madre",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Pisaq",
+        "url": "https://www.culturacusco.gob.pe/parques/pisaq/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pisac-c4d7ef9b",
+      "kind": "observation",
+      "note": "Finely dressed stone walls enclose the sector conventionally called the Temple of the Sun.",
+      "old": -1,
+      "part": "Stone walls",
+      "place": "Intiwatana",
+      "quote": "muros de roca tallada",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 930",
+        "title": "Písac · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=930"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "house"
+      ],
+      "id": "pisac-ea294a39",
+      "kind": "observation",
+      "note": "Domestic structures and isolated ceremonial buildings stand among separate groups of agricultural terraces.",
+      "old": -1,
+      "part": "Settlement pattern",
+      "place": "Písac",
+      "quote": "núcleos dispersos",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Pisaq",
+        "url": "https://www.culturacusco.gob.pe/parques/pisaq/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "pisac-f5dc6dae",
+      "kind": "observation",
+      "note": "Intiwatana is one of five named architectural groups spread along the ridge.",
+      "old": -1,
+      "part": "Sector layout",
+      "place": "Intiwatana",
+      "quote": "Barrio de Intiwatana",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 930",
+        "title": "Písac · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=930"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "tower"
+      ],
+      "id": "pisac-fef7657b",
+      "kind": "observation",
+      "note": "The inventory distinguishes two types of towers, including probable lookouts.",
+      "old": -1,
+      "part": "Tower forms",
+      "place": "Písac",
+      "quote": "torreones Atalaya",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 930",
+        "title": "Písac · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_ficha=930"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Bcasterline at English Wikipedia",
+      "caption": "The Temple of the Sun above the Sacred Valley",
+      "credit": "Bcasterline at English Wikipedia · Public domain",
+      "frame": "d/d9/Sun_Temple_at_Pisac%2C_Peru.jpg",
+      "kind": "Images",
+      "label": "The Temple of the Sun above the Sacred Valley",
+      "license": "Public domain",
+      "place": "Intiwatana",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Sun_Temple_at_Pisac%2C_Peru.jpg/500px-Sun_Temple_at_Pisac%2C_Peru.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Sun_Temple_at_Pisac%2C_Peru.jpg"
+    },
+    {
+      "author": "Bcasterline at English Wikipedia",
+      "caption": "Q’allaqasa and the terraces below",
+      "credit": "Bcasterline at English Wikipedia · Public domain",
+      "frame": "7/77/QAllaqasa_ruins_at_Pisac%2C_Peru.jpg",
+      "kind": "Images",
+      "label": "Q’allaqasa and the terraces below",
+      "license": "Public domain",
+      "place": "Písac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/QAllaqasa_ruins_at_Pisac%2C_Peru.jpg/500px-QAllaqasa_ruins_at_Pisac%2C_Peru.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:QAllaqasa_ruins_at_Pisac%2C_Peru.jpg"
+    },
+    {
+      "author": "Maasaak",
+      "caption": "Terraces seen from Q’allaqasa",
+      "credit": "Maasaak · CC BY-SA 4.0",
+      "frame": "3/36/Andenes_in_Pisac.jpg",
+      "kind": "Images",
+      "label": "Terraces seen from Q’allaqasa",
+      "license": "CC BY-SA 4.0",
+      "place": "Písac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Andenes_in_Pisac.jpg/500px-Andenes_in_Pisac.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Andenes_in_Pisac.jpg"
+    },
+    {
+      "author": "Leon Petrosyan",
+      "caption": "Courses of dressed blocks meeting bedrock beside the steps",
+      "credit": "Leon Petrosyan · CC BY-SA 3.0",
+      "frame": "6/68/Pisac_City_ruins.jpg",
+      "kind": "Images",
+      "label": "Courses of dressed blocks meeting bedrock beside the steps",
+      "license": "CC BY-SA 3.0",
+      "place": "Písac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Pisac_City_ruins.jpg/500px-Pisac_City_ruins.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Pisac_City_ruins.jpg"
+    },
+    {
+      "author": "Lmiguelrd",
+      "caption": "Path through the ruins",
+      "credit": "Lmiguelrd · Public domain",
+      "frame": "d/d7/Footpath_Pisac%2C_Peru.jpg",
+      "kind": "Images",
+      "label": "Path through the ruins",
+      "license": "Public domain",
+      "place": "Písac",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Footpath_Pisac%2C_Peru.jpg/500px-Footpath_Pisac%2C_Peru.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Footpath_Pisac%2C_Peru.jpg"
+    }
+  ],
+  "site": "Písac"
+}

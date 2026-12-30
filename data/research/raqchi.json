@@ -1,0 +1,248 @@
+{
+  "claims": [
+    {
+      "author": "researcher",
+      "glyphs": [
+        "masonry"
+      ],
+      "id": "raqchi-01b7d15a",
+      "kind": "observation",
+      "note": "Finely worked polygonal blocks form the base of the central wall.",
+      "old": -1,
+      "part": "Base course",
+      "place": "Temple of Wiracocha",
+      "quote": "muro poligonal de piedra",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Raqchi",
+        "url": "https://www.culturacusco.gob.pe/parques/raqchi/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "column"
+      ],
+      "id": "raqchi-01bf1390",
+      "kind": "observation",
+      "note": "Eleven columns stood on each side of the central wall. Circular bases remain visible.",
+      "old": -1,
+      "part": "Roof supports",
+      "place": "Temple of Wiracocha",
+      "quote": "a row of eleven columns",
+      "source": {
+        "class": "curated",
+        "credit": "Wikipedia contributors · CC BY-SA 4.0",
+        "title": "Raqch'i",
+        "url": "https://en.wikipedia.org/wiki/Raqch'i"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "raqchi-3478dfa0",
+      "kind": "interpretation",
+      "note": "Narrow openings and a repeated circular plan underpin the conventional identification as storehouses.",
+      "old": -1,
+      "part": "Function",
+      "place": "Storehouse enclosure",
+      "quote": "identificados como collcas",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Raqchi",
+        "url": "https://www.culturacusco.gob.pe/parques/raqchi/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "raqchi-3f69c0a5",
+      "kind": "observation",
+      "note": "One walled compound contains twelve pairs of symmetrically arranged rooms separated by passages and courtyards.",
+      "old": -1,
+      "part": "Courtyard plan",
+      "place": "Paired rooms",
+      "quote": "doce pares de habitaciones",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 933",
+        "title": "Raqchi · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=933"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "raqchi-6f8e59c2",
+      "kind": "observation",
+      "note": "The inventory records five or six trapezoidal recesses in each room of this group.",
+      "old": -1,
+      "part": "Niches",
+      "place": "Paired rooms",
+      "quote": "hornacinas trapezoidales",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 933",
+        "title": "Raqchi · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=933"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "raqchi-8b5a5e3d",
+      "kind": "observation",
+      "note": "The central roof support runs along a rectangular hall 92 m long.",
+      "old": -1,
+      "part": "Hall plan",
+      "place": "Temple of Wiracocha",
+      "quote": "92 metros de largo",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Raqchi",
+        "url": "https://www.culturacusco.gob.pe/parques/raqchi/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [
+        "layered",
+        "mudbrick"
+      ],
+      "id": "raqchi-98aa3ac9",
+      "kind": "observation",
+      "note": "Large rectangular adobe bricks rise above the fitted stone base.",
+      "old": -1,
+      "part": "Upper wall",
+      "place": "Temple of Wiracocha",
+      "quote": "grandes adobes rectangulares",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Raqchi",
+        "url": "https://www.culturacusco.gob.pe/parques/raqchi/"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "raqchi-98e40aa1",
+      "kind": "observation",
+      "note": "The national inventory gives a broader estimate of about 200 stores. Its coverage may differ from the regional count.",
+      "old": -1,
+      "part": "Inventory coverage",
+      "place": "Storehouse enclosure",
+      "quote": "alrededor de 200 colcas",
+      "source": {
+        "class": "curated",
+        "credit": "MINCETUR, Perú · ficha 933",
+        "title": "Raqchi · Inventario de Recursos Turísticos",
+        "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=933"
+      },
+      "young": -1
+    },
+    {
+      "author": "researcher",
+      "glyphs": [],
+      "id": "raqchi-caa32905",
+      "kind": "observation",
+      "note": "The regional inventory counts 152 round buildings in ten rows inside a walled sector.",
+      "old": -1,
+      "part": "Building count",
+      "place": "Storehouse enclosure",
+      "quote": "152 recintos circulares",
+      "source": {
+        "class": "curated",
+        "credit": "Dirección Desconcentrada de Cultura de Cusco",
+        "title": "Raqchi",
+        "url": "https://www.culturacusco.gob.pe/parques/raqchi/"
+      },
+      "young": -1
+    }
+  ],
+  "images": [
+    {
+      "author": "Hans Brian Brandsberg Berg",
+      "caption": "Adobe wall above the stone base and a row of circular column bases",
+      "credit": "Hans Brian Brandsberg Berg · CC BY 2.0",
+      "frame": "b/b4/Raqchi_2006.jpg",
+      "kind": "Images",
+      "label": "Adobe wall above the stone base and a row of circular column bases",
+      "license": "CC BY 2.0",
+      "place": "Temple of Wiracocha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Raqchi_2006.jpg/500px-Raqchi_2006.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Raqchi_2006.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "caption": "Close view of a recessed opening in the stonework",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "frame": "0/0c/Wiracocha_temple%2C_detail.jpg",
+      "kind": "Images",
+      "label": "Close view of a recessed opening in the stonework",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Wiracocha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Wiracocha_temple%2C_detail.jpg/500px-Wiracocha_temple%2C_detail.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Wiracocha_temple%2C_detail.jpg"
+    },
+    {
+      "author": "Leon petrosyan",
+      "caption": "View through two aligned openings in the stonework",
+      "credit": "Leon petrosyan · CC BY-SA 4.0",
+      "frame": "a/a2/In_Viracocha_temple.jpg",
+      "kind": "Images",
+      "label": "View through two aligned openings in the stonework",
+      "license": "CC BY-SA 4.0",
+      "place": "Temple of Wiracocha",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/In_Viracocha_temple.jpg/500px-In_Viracocha_temple.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:In_Viracocha_temple.jpg"
+    },
+    {
+      "author": "AgainErick",
+      "caption": "The temple precinct and surrounding ground",
+      "credit": "AgainErick · CC BY-SA 3.0",
+      "frame": "1/1e/Raqchi_archaeological_site_Peru_%28overview%29.jpg",
+      "kind": "Images",
+      "label": "The temple precinct and surrounding ground",
+      "license": "CC BY-SA 3.0",
+      "place": "Raqchi",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Raqchi_archaeological_site_Peru_%28overview%29.jpg/500px-Raqchi_archaeological_site_Peru_%28overview%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Raqchi_archaeological_site_Peru_%28overview%29.jpg"
+    },
+    {
+      "author": "PIERRE ANDRE LECLERCQ",
+      "caption": "Circular storehouses in rows",
+      "credit": "PIERRE ANDRE LECLERCQ · CC BY-SA 4.0",
+      "frame": "7/7c/Raqchi-colcas_%28Almacenes%29.jpg",
+      "kind": "Images",
+      "label": "Circular storehouses in rows",
+      "license": "CC BY-SA 4.0",
+      "place": "Storehouse enclosure",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Raqchi-colcas_%28Almacenes%29.jpg/500px-Raqchi-colcas_%28Almacenes%29.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Raqchi-colcas_%28Almacenes%29.jpg"
+    },
+    {
+      "author": "Fabrice KURZ at French Wikipedia",
+      "caption": "Storehouse walls and entrances",
+      "credit": "Fabrice KURZ at French Wikipedia · CC BY-SA 3.0",
+      "frame": "b/b9/Qolqas_raqchi.jpg",
+      "kind": "Images",
+      "label": "Storehouse walls and entrances",
+      "license": "CC BY-SA 3.0",
+      "place": "Storehouse enclosure",
+      "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Qolqas_raqchi.jpg/500px-Qolqas_raqchi.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Qolqas_raqchi.jpg"
+    }
+  ],
+  "site": "Raqchi"
+}
