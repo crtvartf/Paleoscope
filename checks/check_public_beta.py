@@ -11,15 +11,20 @@ def check(browser,width):
     page.on('console',lambda m: errors.append(m.text) if 'Expected moveto' in m.text else None)
     pending=[]
     page.route('**/assets/relief.jpg',lambda route:pending.append(route))
+    page.route('**/assets/terrain/*/*.jpg',lambda route:pending.append(route))
     page.goto(URL+'/#bp=0&country=Peru&feature=masonry&satellite=0',wait_until='domcontentloaded')
     assert page.locator('html[data-public]').count()==1
     page.wait_for_selector('#loading',state='hidden')
     page.wait_for_selector('.pin:visible')
     assert page.inner_text('#regionName')=='Peru' and page.is_visible('#region')
+    for _ in range(40):
+        if pending:break
+        page.wait_for_timeout(50)
     assert pending
     page.evaluate("window.beforeRelief=document.querySelector('#region').toDataURL()")
-    pending[0].continue_()
-    wait_until(page,"performance.getEntriesByType('resource').some(r=>r.name.endsWith('relief.jpg'))")
+    page.unroute('**/assets/terrain/*/*.jpg')
+    for route in pending:route.continue_()
+    wait_until(page,"document.querySelector('#earth').dataset.base==='ready'")
     wait_until(page,"document.querySelector('#region').toDataURL()!==window.beforeRelief",timeout=6000)
     assert page.locator('#dogNearby').evaluate("e=>getComputedStyle(e).display==='none'")
     assert not errors,errors

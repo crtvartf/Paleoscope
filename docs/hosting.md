@@ -21,6 +21,14 @@ python3 -m paleoscope.publish OUT
 
 The build reads only files in the repository. It never reads your SQLite databases, `.env` or `local/`, so your private research and keys stay out of it.
 
+## Faster first visit
+
+For the production build, install `jpegtran` from libjpeg-turbo and run `python3 -m paleoscope.publish OUT --fast-start`. The browser starts the catalogue and borders as soon as the page arrives. It loads the visible terrain at the original resolution and reuses tiles as you move. Shared map links start at the saved camera.
+
+The publisher crops the original JPEG without recompression and stores exact country coordinates as integer differences. Only the versioned files under `assets/terrain/` get a year of immutable caching. Keep the original country file and terrain image in the upload for browsers that cannot load the new files.
+
+To test a served build with Playwright, set `PALEOSCOPE_URL` to the site origin and run `python3 checks/check_first_view.py`.
+
 ## Serve
 
 Upload the contents of `OUT` to any static host. Some hosts apply `_headers` automatically. On others, set the same headers in the host's configuration. To try the build on your machine:
@@ -38,7 +46,7 @@ The static build and local atlas hide the feedback button by default. To accept 
 Build into a fresh output directory and test locally with Wrangler.
 
 ```sh
-python3 -m paleoscope.publish local/public --feedback
+python3 -m paleoscope.publish local/public --fast-start --feedback
 npx wrangler dev --local --config local/wrangler.json
 ```
 

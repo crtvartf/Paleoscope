@@ -59,6 +59,30 @@ class PublicSnapshot(unittest.TestCase):
             with self.assertRaises(FileExistsError):
                 build(out)
 
+    @unittest.skipUnless(shutil.which('jpegtran'),'fast build needs jpegtran')
+    def test_fast_start(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out=Path(tmp)/'public'
+            build(out,fast_start=True)
+            page=(out/'index.html').read_text()
+            folder,=(out/'assets/terrain').iterdir()
+            self.assertIn(folder.relative_to(out).as_posix(),page)
+            self.assertIn('rel="preload" as="fetch" href="atlas.json"',page)
+            self.assertIn('immutable',(out/'_headers').read_text())
+            self.assertEqual(len(list(folder.glob('*.jpg'))),128)
+            self.assertEqual((out/'assets/relief.jpg').read_bytes(),(publish.ROOT/'web/assets/relief.jpg').read_bytes())
+            countries=json.loads((folder/'borders.json').read_text())
+            for parts in countries.values():
+                for rings in parts:
+                    for i,coords in enumerate(rings):
+                        x=y=0
+                        rings[i]=[]
+                        for dx,dy in zip(coords[::2],coords[1::2]):
+                            x+=dx
+                            y+=dy
+                            rings[i].append([x/10000,y/10000])
+            self.assertEqual(countries,json.loads((out/'assets/countries.json').read_text()))
+
     def test_unreviewed_research_seed_refused(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)/'repo'

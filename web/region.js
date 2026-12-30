@@ -1,3 +1,4 @@
+import {borders,shadeMap} from './basemap.js'
 import {reliefTiles,cancelRelief} from './relief.js'
 import {paintShelf,paintIce} from './coast.js'
 // Natural Earth polygons are shared by the globe, hit testing and the terrain mask.
@@ -9,31 +10,15 @@ export const countryName=name=>name==='China'?"People's Republic of China":name
 const selected=p=>selectedCountries.size?selectedCountries.has(p.name):active?.landscape||active?.name===p.name
 const parts=[],cache=new Map(),hit=document.createElement('canvas').getContext('2d')
 const water='#152733',border='#d7cfad70',land='#89745e'
-const relief=new Image()
-function shadeMap(context,x,y,width,height){
-  if(!relief.naturalWidth)return
-  context.save()
-  context.globalCompositeOperation='overlay'
-  context.globalAlpha=.73*Math.min(1,10000/height)
-  context.drawImage(relief,x,y,width,height)
-  context.restore()
-}
 const clamp=(v,a,b)=>Math.max(a,Math.min(v,b))
 export const wrap=v=>((v+180)%360+360)%360-180
 let active,latitude,longitude,scale,aspect,w,h,refresh,timer,revision=0
 export const inRegion=()=>!!active
 export const center=()=>[latitude,longitude]
 
-// The vector globe works even if the full relief texture is slow or unavailable.
-export function loadRelief(redraw){
-  relief.fetchPriority='low'
-  relief.src='assets/relief.jpg'
-  relief.decode().then(()=>redraw(),()=>{})
-}
-
 export async function countries(redraw){
   refresh=redraw
-  const data=await fetch('assets/countries.json').then(r=>r.json())
+  const data=await borders()
   const map=document.createElement('canvas')
   map.width=4096;map.height=2048
   const pen=map.getContext('2d')

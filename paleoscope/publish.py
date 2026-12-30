@@ -1,4 +1,5 @@
 """Build a static beta from audited seed files. Never read a running atlas."""
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -11,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 from . import dataset, eras
 SEEDS = """areas.json density.json descriptions.json doggerland.json retired.json features.psv gazetteer.psv media.psv
 parts.psv phases.psv places.psv references.psv samples.psv sites.psv""".split()
-MODULES = """app areas backup board claims coast dates doggerland event-glyphs export finds globe
+MODULES = """app areas backup basemap board claims coast dates doggerland event-glyphs export finds globe
 glyphs grid grid-worker history impacts library moments notebook panels region relief rivers sharing sites
 stills study terrain catalogue""".split()
 ASSETS = """OFL-cormorant.txt OFL-inter.txt OFL-mono.txt OFL-space.txt cormorant.woff2
@@ -66,7 +67,48 @@ def snapshot(out):
     db.close()
 
 
-def build(out, *, feedback=False):
+def terrain_assets(stage,edge=344):
+    # jpegtran copies the original DCT coefficients. All interior edges align to 8-pixel blocks.
+    if not shutil.which('jpegtran'):
+        raise RuntimeError('--fast-start requires jpegtran from libjpeg-turbo')
+    assets=stage/'assets'
+    source=assets/'relief.jpg'
+    pixels=(5400,2700)
+    countries=json.loads((assets/'countries.json').read_bytes())
+    for parts in countries.values():
+        for rings in parts:
+            for i,ring in enumerate(rings):
+                x=y=0
+                offsets=[]
+                for lon,lat in ring:
+                    u,v=round(lon*10000),round(lat*10000)
+                    if u/10000!=lon or v/10000!=lat:
+                        raise ValueError('Country geometry exceeds four decimals')
+                    offsets.extend((u-x,v-y))
+                    x,y=u,v
+                rings[i]=offsets
+    folder=assets/'terrain'/'staging'
+    folder.mkdir(parents=True)
+    (folder/'borders.json').write_text(json.dumps(countries,separators=(',',':')))
+    width,height=pixels
+    for y in range(0,height,edge):
+        for x in range(0,width,edge):
+            path=folder/f'{x//edge}-{y//edge}.jpg'
+            bounds=f'{min(edge,width-x)}x{min(edge,height-y)}+{x}+{y}'
+            subprocess.run(['jpegtran','-optimize','-crop',bounds,'-outfile',str(path),str(source)],check=True)
+    digest=hashlib.sha256()
+    for path in sorted(folder.iterdir()):
+        digest.update(path.read_bytes())
+    version=digest.hexdigest()[:16]
+    folder.rename(folder.with_name(version))
+    base=f'assets/terrain/{version}'
+    return (f'<meta name="terrain" content="{base}" data-edge="{edge}">'
+            '<link rel="preload" as="fetch" href="atlas.json" crossorigin>'
+            f'<link rel="preload" as="fetch" href="{base}/borders.json" crossorigin>'
+            '<link rel="modulepreload" href="app.js?v=2">')
+
+
+def build(out, *, feedback=False, fast_start=False):
     out = out.absolute()
     out.parent.mkdir(parents=True,exist_ok=True)
     if out.exists():
@@ -119,12 +161,16 @@ def build(out, *, feedback=False):
         index=stage/'index.html'
         page=index.read_text(encoding='utf8').replace('<html lang="en">','<html lang="en" data-public>')
         page=page.replace('<meta charset="utf-8">','<meta charset="utf-8">'+csp_meta(),1)
+        headers=HEADERS
+        if fast_start:
+            page=page.replace("</head>",terrain_assets(stage)+"</head>",1)
+            headers+="/assets/terrain/*\n  Cache-Control: public, max-age=31536000, immutable\n"
         if feedback:
             page=page.replace('<button id="feedback" hidden','<button id="feedback"')
         if csp_meta() not in page:
             raise ValueError('index.html has no <meta charset="utf-8"> to place the Content-Security-Policy after')
         index.write_text(page,encoding='utf8')
-        (stage/'_headers').write_text(HEADERS)
+        (stage/'_headers').write_text(headers)
         (stage/'404.html').write_text('<title>Paleoscope</title>Page unavailable')
         stage.rename(out)
 
@@ -134,4 +180,5 @@ if __name__=='__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('out',nargs='?',type=Path,default=ROOT/'local/public')
     parser.add_argument('--feedback',action='store_true',help='Enable the same-origin feedback Worker')
+    parser.add_argument('--fast-start',action='store_true',help='Preload map data and tile relief with jpegtran')
     build(**vars(parser.parse_args()))

@@ -103,7 +103,7 @@ export function setupSharing({sites,site,placeCard,selected,place,historyPanel,c
   const region=(regional||countries.length)&&restoreRegion(countries,regional?[...v.slice(0,4),p.get('region')]:[])
   const globe=valid&&z>=.48&&z<=9&&v.length===3
   const s=published.get(p.get('site'))
-  if(globe)move(lat,lon,z)
+  if(globe)move(lat,lon,z,false)
   else if(!region&&!s&&selectedCountries.size&&!p.has('area')&&!p.has('river'))fitSelection()
   render()
   const monument=s?.places?.find(m=>m.name===p.get('place'))

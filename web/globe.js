@@ -1,3 +1,4 @@
+import {loadRelief,requestView} from './basemap.js'
 import {setupRivers,drawRivers,inspectRiver} from './rivers.js'
 import {drawDoggerland,inspectSurvey} from './doggerland.js'
 import {setupAreas} from './areas.js'
@@ -130,13 +131,18 @@ function draw(){
   if(!texture&&!renderGPU)return
   geometry()
   if(region.inRegion()){
+    const [lat,lon,scale,aspect]=region.camera()
+    requestView({regional:true,lat,lon,halfWidth:w/(2*scale*aspect),halfHeight:h/(2*scale)})
     if(lastView&&earth.dataset.relief==='loading'){
       lastView=null
       localMap=region.localMap(()=>{lastView=null;refresh()})
     }
     region.drawRegion(w,h)
   }
-  else terrain()
+  else{
+    requestView({lat:focus,lon,cos,sin,left:w/(2*r),top:cy/r,bottom:(cy-h)/r})
+    terrain()
+  }
   ink.clearRect(0,0,w,h)
   if(region.inRegion())region.regionalIce(ink)
   else{
@@ -330,10 +336,15 @@ export function update(list,features,labels,active,open,group,placeCard){
   }
   draw()
 }
-export function move(a=36,b=23,q=1){
+export function move(a=36,b=23,q=1,animate=true){
   hideSample()
   if(region.inRegion())region.leave()
   cancelAnimationFrame(animation)
+  if(!animate){
+    focus=a;lon=norm(b);zoom=q
+    refresh()
+    return
+  }
   const from=[focus,lon,zoom],start=performance.now()
   function tick(now){
     // A frame stamp can predate start after a long handler; negative t would extrapolate past the ease.
@@ -470,7 +481,6 @@ function resize(){
 }
 export async function init(events){
   const composite=await region.countries(refresh)
-  const timeline=await events
   renderGPU=terrainRenderer(earth)
   if(!renderGPU)ctx=earth.getContext('2d')
   function upload(){
@@ -490,8 +500,6 @@ export async function init(events){
   document.querySelector('#country').addEventListener('selection',invalidate)
   document.querySelector('#country').addEventListener('wide',e=>move(...e.detail,.48))
   upload()
-  region.loadRelief(invalidate)
-  coastlines(invalidate,timeline)
   setupAreas(move,refresh)
   setupRivers(refresh)
   const stars=document.createElement('canvas');stars.width=820;stars.height=620
@@ -504,6 +512,10 @@ export async function init(events){
   const layout=new ResizeObserver(refresh)
   for(const id of ['#layers','#historyDock'])layout.observe(document.querySelector(id))
   window.addEventListener('resize',resize);resize()
+  const timeline=await events
+  loadRelief(invalidate)
+  coastlines(invalidate,timeline)
+  refresh()
 }
 
 export const camera=()=>region.inRegion()?region.camera():[focus,norm(lon),zoom]
