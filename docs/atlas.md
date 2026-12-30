@@ -174,7 +174,7 @@ Anyone with the link can see the included map position. Sharing is unavailable f
 
 Open **Private workspace** in the top right and choose **Save backup** to download an encrypted `.paleo` file. Keep its passphrase separately. To move browsers, close other Paleoscope tabs, back up the destination first and choose **Restore backup**. Restoration replaces this browser's Paleoscope workspace, including saved stills. Only restore trusted files you created. Original videos, the server database, API keys and queued research remain separate. **Export my research** is different: it saves a plain, unencrypted JSON file of your sources and claims for contributing to the dataset. See [Export and merge](research.md#export-and-merge).
 
-Use **Give feedback** to copy a report and reply to the person who shared the link. On supported devices, **Share feedback** opens the system share menu with the report text. You can also open GitHub. Posting there requires sign-in and makes the report public. Choose **Save locally only** for a private draft. Only the text and creation time go into the browser’s `paleoscope.feedback` IndexedDB database. The dialog shows the latest 20 entries. Local drafts are never sent or included in workspace backups. Clearing site data removes these reports.
+Choose **Give feedback**, type your message and select **Open email**. Review the draft in your email app and press Send. If no app opens, send your message to paleoscope@proton.me. The draft includes only the text you enter. Earlier feedback saved on this device remains in browser storage.
 
 ## Screenshot credits
 

@@ -383,7 +383,7 @@ h2,h3,p{margin:0}h2{font:500 32px/1.1 Lithic,serif;letter-spacing:0;margin:16px 
 :is(#sharing,#workspace,#issues) input{width:100%;min-width:0;background:var(--inset);padding:10px;border:1px solid var(--line);border-radius:6px}
 :is(#sharing,#workspace,#issues) div button{white-space:nowrap;flex:auto;background:#37595b;padding:10px;border-radius:6px;font-size:13px}
 :is(#sharing,#workspace,#issues) div button:hover{background:#487477}
-#backupResult,#issueResult,#shareResult{display:block;color:var(--hot);margin-top:10px}
+#backupResult,#shareResult{display:block;color:var(--hot);margin-top:10px}
 @media(max-width:1050px){header{gap:7px}#searchBox{min-width:0}nav button{white-space:nowrap}}
 @media(max-width:400px){#brand{font-size:0;gap:0}}
 html[data-public] :is(#areaNearby,#dogNearby,#draftShot){display:none!important}
@@ -391,9 +391,9 @@ html[data-public] :is(#areaNearby,#dogNearby,#draftShot){display:none!important}
 #backup,#feedback{width:28px;height:32px}
 #backup:hover,#feedback:hover,#share:hover{background:#ffffff12;border-radius:6px}
 #issues textarea{display:block;width:100%;margin:7px 0 12px;resize:vertical;font:inherit;color:inherit;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--inset)}
-#reports summary{cursor:pointer;padding:9px 0;border-top:1px solid var(--line);font-size:12px}
-#reports{overflow-wrap:anywhere;max-height:28dvh;overflow:auto}
-#reports p{white-space:pre-wrap}
+#emailIssue{display:flex;align-items:center;justify-content:center;min-height:44px;background:#37595b;color:inherit;text-decoration:none;border-radius:6px}
+#emailIssue[href]:hover{background:#487477}
+#emailIssue[aria-disabled=true]{opacity:.6}
 @media(max-width:740px){
  header{gap:5px;padding-inline:9px}
  #searchBox{padding-inline:7px;gap:4px}
@@ -411,12 +411,10 @@ html[data-public] :is(#areaNearby,#dogNearby,#draftShot){display:none!important}
 .glyphSelect>button{display:flex!important;align-items:center;justify-content:flex-start!important;flex:1;min-width:0;background:none!important;border:0!important;padding:0!important;border-radius:0!important;box-shadow:none!important;color:inherit!important;min-height:0!important;font:inherit!important}
 
 #brand .beta{font:600 10px/1.3 system-ui;letter-spacing:.1em;color:var(--hot);border:1px solid #bc945d88;border-radius:4px;padding:2px 5px}
-#issues form a{display:flex;align-items:center;justify-content:center;flex:auto;padding:10px;color:#ffe1ac;border:1px solid var(--line);border-radius:6px}
 @media(max-width:490px),(min-width:741px) and (max-width:850px){#brand{font-size:0;gap:4px}}
 @media(max-width:740px){
  #backup,#feedback,#about{width:36px;height:40px}
  #query,#issues textarea{font-size:16px}
- #issues form :is(button,a){min-height:44px}
 }
 
 .pin.areaMarker{border:2px dashed #88dfd6;border-radius:50%;background:#16333499}

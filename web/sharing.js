@@ -112,90 +112,16 @@ export function setupSharing({sites,site,placeCard,selected,place,historyPanel,c
   for(const name of p.getAll('compare').slice(0,50).reverse())if(published.has(name))historyPanel.open(published.get(name))
 }
 
-// Feedback stays outside the workspace archive and the share URL.
 function setupFeedback(){
-  const dialog=el('issues'),reports=el('reports'),field=el('issueText'),status=el('issueResult')
+  const dialog=el('issues'),field=el('issueText'),email=el('emailIssue')
+  el('feedback').onclick=()=>dialog.showModal()
   dialog.querySelector('.close').onclick=()=>dialog.close()
-  let db
-  function history(){
-    const request=db.transaction('reports').objectStore('reports').openCursor(null,'prev')
-    reports.replaceChildren()
-    request.onsuccess=()=>{
-      const cursor=request.result
-      if(!cursor||reports.childElementCount>=20)return
-      const row=document.createElement('details')
-      const summary=document.createElement('summary')
-      const body=document.createElement('p')
-      summary.textContent=new Date(cursor.value.created).toLocaleString()+' · '+cursor.value.text.slice(0,40)
-      body.textContent=cursor.value.text
-      row.append(summary,body)
-      reports.append(row)
-      cursor.continue()
-    }
-  }
-  function failed(){
-    status.textContent='Browser storage unavailable. Copy your report before closing.'
-    el('saveIssue').disabled=true
-    db?.close()
-    db=null
-  }
-  el('feedback').onclick=()=>{
-    dialog.showModal()
-    status.textContent=''
-    if(db){history();return}
-    el('saveIssue').disabled=true
-    try{
-      const request=indexedDB.open('paleoscope.feedback',1)
-      request.onupgradeneeded=()=>request.result.createObjectStore('reports',{autoIncrement:true})
-      request.onerror=failed
-      request.onsuccess=()=>{
-        db=request.result
-        db.onversionchange=failed
-        el('saveIssue').disabled=false
-        history()
-      }
-    }catch{failed()}
-  }
-  if(navigator.share){
-    const share=el('shareIssue')
-    share.hidden=false
-    share.onclick=async()=>{
-      const text=field.value.trim()
-      if(!text){field.reportValidity();field.focus();return}
-      status.textContent=''
-      try{await navigator.share({title:'Paleoscope feedback',text})}
-      catch(error){
-        if(error.name!=='AbortError')status.textContent='Sharing unavailable. Copy your feedback instead.'
-      }
-    }
-  }
-  el('copyIssue').onclick=async()=>{
-    if(!field.value.trim()){field.reportValidity();field.focus();return}
-    try{
-      await navigator.clipboard.writeText(field.value.trim())
-      status.textContent='Copied. Paste it into a message or a GitHub issue.'
-    }catch{
-      field.focus()
-      field.select()
-      status.textContent='Copy the selected text manually.'
-    }
-  }
-  el('issueForm').onsubmit=e=>{
-    e.preventDefault()
+  field.oninput=()=>{
     const text=field.value.trim()
-    if(!text){status.textContent='Describe the issue first.';return}
-    try{
-      const tx=db.transaction('reports','readwrite')
-      tx.objectStore('reports').add({created:Date.now(),text})
-      el('saveIssue').disabled=true
-      tx.onabort=failed
-      tx.oncomplete=()=>{
-        if(field.value.trim()===text)field.value=''
-        status.textContent='Saved on this device.'
-        el('saveIssue').disabled=false
-        history()
-      }
-    }catch{failed()}
+    email.setAttribute('aria-disabled',String(!text))
+    if(!text){email.removeAttribute('href');return}
+    const body=encodeURIComponent(text.replace(/\n/g,'\r\n'))
+    email.href='mailto:'+el('feedbackAddress').textContent+'?subject=Paleoscope%20feedback&body='+body
   }
 }
 

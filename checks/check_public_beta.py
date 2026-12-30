@@ -1,4 +1,5 @@
 """Public build only. Point PALEOSCOPE_URL at a served static snapshot."""
+from urllib.parse import parse_qs, urlsplit
 from playwright.sync_api import sync_playwright
 from browser_checks import BROWSER, URL, wait_until
 
@@ -9,10 +10,6 @@ def check(browser,width):
     errors=[]
     page.on('pageerror',lambda e: errors.append(str(e)))
     page.on('console',lambda m: errors.append(m.text) if 'Expected moveto' in m.text else None)
-    page.add_init_script('''
-        Object.defineProperty(navigator,'share',{value:innerWidth<600?async data=>window.sent=data:undefined})
-        Object.defineProperty(navigator,'clipboard',{value:{writeText:async text=>window.copied=text}})
-    ''')
     pending=[]
     page.route('**/assets/relief.jpg',lambda route:pending.append(route))
     page.goto(URL+'/#bp=0&country=Peru&feature=masonry&satellite=0',wait_until='domcontentloaded')
@@ -28,14 +25,17 @@ def check(browser,width):
     assert page.locator('#dogNearby').evaluate("e=>getComputedStyle(e).display==='none'")
     assert not errors,errors
     page.click('#feedback')
-    page.fill('#issueText','Test feedback only')
-    if width<600:
-        page.click('#shareIssue')
-        assert page.evaluate('window.sent.text')=='Test feedback only'
-    else:
-        assert page.is_hidden('#shareIssue')
-    page.click('#copyIssue')
-    assert page.evaluate('window.copied')=='Test feedback only'
+    assert page.locator('#issues :is(a,button:not(.close))').count()==1
+    email=page.locator('#emailIssue')
+    assert email.is_visible() and not email.get_attribute('href')
+    message='Ōmori & Perú? #1 + 50%\n&bcc=ignored@example.org'
+    page.fill('#issueText',message)
+    url=urlsplit(email.get_attribute('href'))
+    assert (url.scheme,url.path)==('mailto','paleoscope@proton.me')
+    assert parse_qs(url.query)=={'subject':['Paleoscope feedback'],'body':[message.replace('\n','\r\n')]}
+    assert email.bounding_box()['height']>=44
+    page.fill('#issueText','   ')
+    assert not email.get_attribute('href')
     page.keyboard.press('Escape')
     page.unroute('**/assets/relief.jpg')
     page.goto('about:blank')
