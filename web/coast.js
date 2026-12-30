@@ -425,8 +425,8 @@ export function coastlines(redraw,all=[]){
   }
   control.oninput=update
   update()
-  // Decode the shelf while the page is idle, so the first change of sea level only has to trace contours.
+  // Start the historical grids on timeline intent. A dated link loads them directly in paint().
   const warm=()=>{shelfData().catch(()=>{loading=null})}
-  if('requestIdleCallback' in window)requestIdleCallback(warm,{timeout:4000})
-  else setTimeout(warm,1500)
+  $('ruler').addEventListener('pointerenter',warm,{once:true})
+  $('ruler').addEventListener('focusin',warm,{once:true})
 }

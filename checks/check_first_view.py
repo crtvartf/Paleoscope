@@ -31,6 +31,9 @@ def check(browser,width):
     assert sum(u.endswith('borders.json') for u in resources)==1
     count=sum('/terrain/' in u and u.endswith('.jpg') for u in resources)
     assert 0<count<(32 if width<600 else 50),count
+    assert not any(u.endswith('calibration.json') for u in resources)
+    page.focus('#sea')
+    wait_until(page,"performance.getEntriesByType('resource').some(e=>e.name.endsWith('calibration.json'))")
     print(width,count,'opening tiles')
     for lat,lon in [(84,179),(-62,-179),(36,23)]:
         page.evaluate("async ([a,b])=>(await import('./globe.js?v=2')).move(a,b,1)",[lat,lon])
