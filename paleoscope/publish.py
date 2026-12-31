@@ -161,6 +161,9 @@ def build(out, *, feedback=False, fast_start=False):
         index=stage/'index.html'
         page=index.read_text(encoding='utf8').replace('<html lang="en">','<html lang="en" data-public>')
         page=page.replace('<meta charset="utf-8">','<meta charset="utf-8">'+csp_meta(),1)
+        # Keep the connection form out of static exports. Fail closed if its boundaries move.
+        before, _, after=page.split('<!-- local research -->')
+        page=before+after
         headers=HEADERS
         if fast_start:
             page=page.replace("</head>",terrain_assets(stage)+"</head>",1)

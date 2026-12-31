@@ -55,6 +55,8 @@ class PublicSnapshot(unittest.TestCase):
             self.assertIn(f'<meta http-equiv="Content-Security-Policy" content="{meta}">',(out/'index.html').read_text())
             self.assertFalse((out/'media').exists())
             self.assertFalse((out/'ai.js').exists())
+            self.assertFalse('id="aiKey"' in (out/'index.html').read_text())
+            self.assertFalse('id="aiDesk"' in (out/'index.html').read_text())
             self.assertTrue(all(f.suffix not in {'.py','.sqlite','.psv','.env'} for f in out.rglob('*')))
             with self.assertRaises(FileExistsError):
                 build(out)

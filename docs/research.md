@@ -6,9 +6,13 @@ Paleoscope researches sites and catastrophes with one command, `python3 -m paleo
 
 ## Local field research
 
-Choose **Ask AI** in the top bar of the local atlas. The star on a site or monument opens the same panel with the site selected and the monument name filled in. Edit the question or use **Map area** to choose up to five places within a radius. **Preview sources** sends the site and question to public search services. Choose **Use cached text only** to keep both out of search and skip photo downloads. Expand a source to inspect its citation.
+1. Choose **AI** in the top bar or the star on a site or monument. Sign in with [OpenRouter](https://openrouter.ai/docs/guides/overview/auth/oauth), add an OpenAI or OpenRouter API key, or use models configured on your local server. A new provider connection defaults to GPT-5.4 mini for text and photos. **Add an API key → Models** accepts separate model IDs. Use `off` as the image model to skip photos.
+2. Click map pins to select or remove sites. **Area** lets you drag a rectangle around visible pins. Clusters include all their sites, and monument pins select their parent site. Drawing adds to the selection. If the total exceeds five, the selection stays unchanged. Zoom in or draw a smaller box. Press Escape to cancel drawing.
+3. Enter an optional question and select **Find papers**. Scripts search public indexes using the site names and question. **Cached text only** skips external discovery and photo downloads. No model runs during discovery.
+4. Review the number of distinct papers, how many have text or abstracts, and how many are links only. Expand the sources to check citations. Other sources such as Wikipedia and datasets are listed separately from the paper count.
+5. Check the estimated model calls and destinations. **Process with AI** sends selected passages and target details to the reader. The optional vision model gets the site name and up to three credited Commons thumbnails per site. This step may incur charges. Photo observations stay unverified and cannot create claims, dates or glyphs. Results stay on this computer pending review.
 
-**Run research** uses the previewed texts and photo links. Check the model destinations and estimated calls first. The reader receives selected passages and target details. The optional vision model gets the site name and up to three credited Commons thumbnails. Photo observations stay unverified and cannot create claims, dates or glyphs. Results stay on this computer pending review. Hosted models may charge for use.
+**Disconnect** ends the local connection. Browser sessions expire after eight hours or a server restart. Disconnecting does not revoke a key at the provider. See [credential handling](../SECURITY.md).
 
 ### Choose the models
 
@@ -24,7 +28,7 @@ PALEOSCOPE_VISION_MODEL=your-vision-model
 - A custom reader runs alone unless you also configure vision. Set `PALEOSCOPE_VISION_MODEL=off` to skip it explicitly. Both roles can use the same multimodal model.
 - Remote endpoints require HTTPS and their own `PALEOSCOPE_TEXT_API_KEY` or `PALEOSCOPE_VISION_API_KEY`. Local loopback servers can run without keys. Use the base URL without credentials or query parameters.
 - Strict JSON Schema is the default. For servers supporting JSON object mode instead, set `PALEOSCOPE_TEXT_FORMAT=json` or `PALEOSCOPE_VISION_FORMAT=json`. The schema then travels in the system prompt.
-- With no custom settings the reader uses Venice and the photo pass uses OpenRouter. The separate campaign, verification and video tools retain their own provider settings.
+- For configured server models and the CLI, with no custom settings the reader uses Venice and the photo pass uses OpenRouter. The separate campaign, verification and video tools retain their own provider settings.
 
 ### Sources and evidence
 
@@ -66,7 +70,7 @@ CORE_API_KEY=
 - [OpenAlex](https://openalex.org/) supplies papers for classic discovery. Empty responses, exhausted quotas and outages trigger fallbacks. Only nonempty OpenAlex results are cached for reuse by the discovery step.
 - Fallback paper sources, in order: [Europe PMC](https://europepmc.org/RestfulWebService) and [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) (no key; Crossref is asked without a contact address), [Semantic Scholar](https://www.semanticscholar.org/product/api) (used only with `SEMANTIC_SCHOLAR_API_KEY`, sent as a header), [CORE](https://core.ac.uk/services/api) (used only with `CORE_API_KEY`) and [arXiv](https://info.arxiv.org/help/api/) (no key). Coverage of archaeology is thinner than OpenAlex's, especially on Crossref and arXiv.
 
-Variables set in your shell take precedence over the file, including an explicitly empty variable. Use one literal value per line, optionally quoted, with no shell expansion or inline comments. Keys are read when a command needs them, so no restart is required. The browser never receives them. Never paste keys into a site, source, prompt or issue.
+Variables set in your shell take precedence over the file, including an explicitly empty variable. Use one literal value per line, optionally quoted, with no shell expansion or inline comments. Keys are read when a command needs them, so no restart is required. The server never sends these settings back to the browser as keys. Never paste keys into a site, source, prompt or issue.
 
 ## Explore a site with classic discovery
 

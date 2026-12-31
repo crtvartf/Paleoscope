@@ -15,7 +15,8 @@ with sync_playwright() as pw:
         p.wait_for_selector('.pin:visible')
         catalogue={s['name']:s for s in p.request.get(URL+'/api/atlas').json()['sites']}
         p.fill('#query','Turkey')
-        assert p.locator('.row').count()==85
+        matches=p.locator('.row span').evaluate_all("spans=>spans.map(s=>s.firstChild.textContent)")
+        assert {name for name,s in catalogue.items() if s['country']=='Türkiye'}<=set(matches)
         count=0
         for name in names:
             s=catalogue[name]
@@ -43,9 +44,8 @@ with sync_playwright() as pw:
         p.click('#countries > summary')
         p.click('#areasTab')
         p.click('#areaNearby')
-        p.wait_for_selector('#aiTargets label')
-        assert p.locator('#aiTargets section').count()==2
-        assert 'Yumuktepe' in p.inner_text('#aiTargets')
+        p.wait_for_selector('#aiSignIn')
+        assert not p.locator('#aiSite').count() and p.is_visible('#layers')
         assert not errors,errors
         print(width,len(names),'sites',count,'cited glyphs')
         p.close()

@@ -1,6 +1,7 @@
 """Local research workspace. Preview the sources before running any models."""
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
+from contextvars import copy_context
 from copy import deepcopy
 import json
 import secrets
@@ -114,7 +115,7 @@ class Workspace:
 
     def launch(self,paid):
         self.stop.clear()
-        threading.Thread(target=self.process,args=(paid,),daemon=True).start()
+        threading.Thread(target=copy_context().run,args=(self.process,paid),daemon=True).start()
         return self.state()
 
     def cancel(self,job):
@@ -134,7 +135,8 @@ class Workspace:
             except Exception as exc:
                 with self.lock:item.update(status=message(exc),failed=True)
         with ThreadPoolExecutor(3) as pool:
-            list(pool.map(work,self.job['items']))
+            tasks=[pool.submit(copy_context().run,work,item) for item in self.job['items']]
+            for task in tasks:task.result()
         with self.lock:
             if self.stop.is_set():
                 self.job['phase']='cancelled'

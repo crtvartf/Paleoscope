@@ -4,7 +4,7 @@
 .siteActions+#openLibrary{margin-top:8px}
 #time #expandTime{position:absolute;top:-23px;left:50%;transform:translateX(-50%);padding:3px 12px;height:23px;border:1px solid #ebc69b42;border-bottom:0;border-radius:9px 9px 0 0;background:#37302b;color:var(--hot);font-size:11px;white-space:nowrap;gap:2px}
 #expandTime i{transform:rotate(180deg)}
-main:has(#historyDock:not([hidden])) #time,main.placing #historyDock,.researchPicking #historyDock{display:none}
+main:has(#historyDock:not([hidden])) #time,main.placing #historyDock{display:none}
 #eventPicker{width:min(565px,96vw);padding:19px;scrollbar-width:thin}
 #eventPicker h2{margin:0;color:#ffdfa8;font:500 28px Lithic}
 #eventPicker p{font-size:12px;color:var(--dim);margin:7px 0 13px}

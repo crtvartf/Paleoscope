@@ -24,37 +24,13 @@ function point(a,b){
   const u=(b-lon)*rad,v=a*rad,z=Math.cos(v)*Math.cos(u),y=Math.sin(v)
   return [cx+r*Math.cos(v)*Math.sin(u),cy-r*(y*cos-z*sin),z*cos+y*sin]
 }
-export function mapCenter(){
-  const [a,b]=location(w/2,h/2)||[focus,lon]
-  return [a,norm(b)]
+let researchSites=new Set()
+export function highlightSites(names){
+  researchSites=new Set(names)
+  for(const pin of wrap.querySelectorAll('.pin:not([hidden])'))markSite(pin)
 }
-let survey
-export function surveyArea(area){
-  survey=area
-  refresh()
-}
-function drawSurvey(){
-  const {lat,lon,radius}=survey
-  const d=radius/6371,a=lat*rad
-  ink.save()
-  ink.lineWidth=1.6
-  ink.strokeStyle='#98edeb'
-  ink.fillStyle='#85dfde22'
-  ink.beginPath()
-  let previous,complete=true
-  for(let i=0;i<=96;i++){
-    const bearing=i*Math.PI/48
-    const y=Math.asin(Math.sin(a)*Math.cos(d)+Math.cos(a)*Math.sin(d)*Math.cos(bearing))
-    const dx=Math.atan2(Math.sin(bearing)*Math.sin(d)*Math.cos(a),Math.cos(d)-Math.sin(a)*Math.sin(y))
-    const [x,t,z]=point(y/rad,lon+dx/rad)
-    if(z<=0){previous=undefined;complete=false;continue}
-    if(previous===undefined||Math.abs(x-previous)>w/2){ink.moveTo(x,t);if(i)complete=false}
-    else ink.lineTo(x,t)
-    previous=x
-  }
-  if(complete)ink.fill()
-  ink.setLineDash([6,4]);ink.stroke()
-  ink.restore()
+function markSite(pin){
+  pin.classList.toggle('researchSelected',pin.researchSites.some(name=>researchSites.has(name)))
 }
 function location(x,y){
   if(region.inRegion())return region.unproject(x,y)
@@ -161,7 +137,6 @@ function draw(){
   }
   drawDoggerland(ink,point,w,h)
   drawImpact(ink,point,w,h)
-  if(survey)drawSurvey()
   // Reserve space for map controls before choosing a side for each label.
   const top=earth.getBoundingClientRect().top
   const taken=['#layers','#tools','#time','#historyDock'].map(id=>{
@@ -212,6 +187,7 @@ function draw(){
         el.setAttribute('aria-label',members.length+' sites: '+title)
         el.firstChild.textContent=name
       }
+      el.researchSites=members.map(s=>s.name)
       el.onclick=()=>openGroup(members)
     }
     let px=x,py=y
@@ -224,6 +200,7 @@ function draw(){
       ink.strokeStyle='#ffdec7c0';ink.lineWidth=1
       ink.beginPath();ink.moveTo(x,y);ink.lineTo(px,py);ink.stroke()
     }
+    markSite(el)
     place(el,px,py)
     visible.push({el,name,x:px,y:py})
   }
@@ -313,6 +290,7 @@ export function update(list,features,labels,active,open,group,placeCard){
   wrap.replaceChildren()
   for(const s of sites){
     const el=s.el=document.createElement('button')
+    el.researchSites=[s.site||s.name]
     el.className='pin'+(s.site?' landmark':'')+(s.form?' megalith':'')+(s===active?' chosen':'')
     if(s.areaOnly)el.classList.add('areaMarker')
     const label=document.createElement('span');label.textContent=s.name+(s.areaOnly?' · Area':'');el.append(label)
@@ -430,9 +408,7 @@ earth.onpointerup=e=>{
   if(tap&&tap.pointerId===e.pointerId){
     const loc=location(e.offsetX,e.offsetY)
     const country=loc&&region.countryAt(loc)
-    if(document.body.classList.contains('researchPicking')){
-      if(loc&&Math.abs(loc[0])<=90)earth.dispatchEvent(new CustomEvent('researchpoint',{detail:[loc[0],norm(loc[1])]}))
-    }else if(earth.closest('.placing')){
+    if(earth.closest('.placing')){
       if(loc&&Math.abs(loc[0])<=90)earth.dispatchEvent(new CustomEvent('sitepoint',{detail:[loc[0],norm(loc[1])]}))
     }else if(!e.shiftKey&&(inspectSurvey(ink,e.offsetX,e.offsetY,loc)||inspectRiver(ink,e.offsetX,e.offsetY))){
       hideSample()

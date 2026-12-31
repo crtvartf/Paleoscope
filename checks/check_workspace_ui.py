@@ -17,12 +17,46 @@ with sync_playwright() as pw:
         box=tip.bounding_box()
         assert box['x']>=0 and box['x']+box['width']<=width
         assert tip.evaluate("t=>t.matches(':popover-open')")
+        seen=[]
+        job=dict(id='job1',phase='idle')
+        def api(route):
+            body=json.loads(route.request.post_data)
+            seen.append(body)
+            action=body['action']
+            response=job
+            if action=='connection':
+                response=dict(provider='openai') if body.get('session')=='local' else {}
+            elif action=='connect':
+                assert body['provider']=='openai' and body['key']=='test-value'
+                response=dict(session='local',provider='openai')
+            elif action=='preview':
+                assert body['topic']=='Shaft depth' and not body['offline'],body
+                assert body['session']=='local' and body['targets']==[{'site':'Giza'}]
+                job.update(phase='ready',models=dict(text=dict(host='localhost',model='reader')),items=[dict(
+                    site='Giza',status='Ready',planned_calls=4,
+                    sources=[dict(url='https://example.org/a',kind='abstract'),dict(url='https://example.org/b')],
+                    leads=[dict(url='https://example.org/A',kind='paper'),dict(url='https://example.org/c',kind='paper'),
+                           dict(url='https://example.org/d',kind='dataset')])])
+            elif action=='run':
+                job.update(phase='done',items=[dict(i,status='Done',claims=3,seconds=12.4,cost=0.0213,path='local/x.json')
+                                               for i in job['items']])
+            route.fulfill(status=200,content_type='application/json',body=json.dumps(response))
+        page.route('**/api/research',api)
+        assert page.inner_text('nav #askAI')=='AI'
         page.click('nav #askAI')
-        assert page.input_value('#aiSite')=='Giza'
-        assert page.input_value('#aiQuestion')==''
+        assert page.is_visible('#aiSignIn') and page.is_hidden('#aiSetup')
+        page.click('#aiKeys summary')
+        page.select_option('#aiProvider','openai')
+        page.fill('#aiKey','test-value')
+        page.click('#aiSaveKey')
+        page.wait_for_selector('#aiArea')
+        assert page.input_value('#aiKey')==''
+        assert 'Giza' in page.inner_text('#aiTargets') and not page.input_value('#aiQuestion')
+        assert not page.locator('#aiSite,#aiSingle,#aiRadius').count()
         page.click('#aiDesk .close')
         page.click('#detail #askHere')
-        assert page.input_value('#aiSite')=='Giza'
+        page.wait_for_selector('#aiTargets button')
+        assert 'Giza' in page.inner_text('#aiTargets')
         page.click('#aiDesk .close')
         page.click('#siteTab1')
         page.locator('.placeLink',has_text='Osiris Shaft').click()
@@ -34,35 +68,17 @@ with sync_playwright() as pw:
             for img in page.locator('#sourceRows img').all():
                 img.evaluate('image=>image.decode()')
             page.click('#library .close')
-        # Research panel: preview lists sources, Start is the only paid step, rows show claims/seconds/cost.
-        seen=[]
-        job=dict(id='job1',phase='idle')
-        def api(route):
-            body=json.loads(route.request.post_data)
-            seen.append(body)
-            action=body['action']
-            if action=='preview':
-                assert body['topic']=='Shaft depth' and not body['offline'],body
-                job.update(phase='ready',models=dict(text=dict(host='localhost',model='reader')),items=[dict(site=t['site'],status='Ready',planned_calls=4,
-                    sources=[dict(url='https://example.org/a'),dict(url='https://example.org/b')]) for t in body['targets']])
-            elif action=='run':
-                job.update(phase='done',items=[dict(i,status='Done',claims=3,seconds=12.4,cost=0.0213,path='local/x.json')
-                                               for i in job['items']])
-            route.fulfill(status=200,content_type='application/json',body=json.dumps(job))
-        page.route('**/api/research',api)
         page.click('#detail #askHere')
-        page.wait_for_selector('#aiDesk[open]')
-        assert not page.locator('#aiFocus,#aiDepth').count()
-        assert page.input_value('#aiSite')=='Giza'
+        page.wait_for_selector('#aiTargets button')
+        assert 'Giza' in page.inner_text('#aiTargets')
         assert page.input_value('#aiQuestion')=='Osiris Shaft'
         assert not [b for b in seen if b['action'] in ('preview','run')]
-        page.select_option('#aiSite','Doggerland')
-        assert page.input_value('#aiQuestion')==''
-        page.select_option('#aiSite','Giza')
         page.fill('#aiQuestion','Shaft depth')
         page.click('#aiPreview')
         page.wait_for_selector('#aiRun:visible')
         text=page.inner_text('#aiReview')
+        assert '2 papers found' in text and '1 with text' in text and '1 link' in text,text
+        assert 'Process with AI' in text
         assert 'example.org' not in text and 'localhost' in text and 'reader' not in text,text
         page.click('#aiCards article summary')
         text=page.inner_text('#aiReview')
@@ -73,14 +89,29 @@ with sync_playwright() as pw:
         text=page.inner_text('#aiReview')
         assert '12 s' in text and '$0.0213' in text and '3 claims added' in text,text
         assert [b['action'] for b in seen if b['action'] in ('preview','run')]==['preview','run']
-        page.unroute('**/api/research')
+        page.click('#aiReset')
+        page.click('#aiTargets button')
+        assert page.is_disabled('#aiPreview') and not page.locator('#aiTargets button').count()
+        page.click('#aiArea')
+        assert page.is_visible('#layers') and page.is_visible('#pins .pin.chosen')
+        visible=page.locator('#pins .pin:visible').count()
+        rect=page.locator('#pins .pin.chosen').bounding_box()
+        x,y=rect['x']+rect['width']/2,rect['y']+rect['height']/2
+        page.mouse.move(x+12,y+12)
+        page.mouse.down()
+        page.mouse.move(x-12,y-12,steps=6)
+        assert page.is_visible('#aiDraw div')
+        page.mouse.up()
+        assert 'Giza' in page.inner_text('#aiTargets'),page.inner_text('#aiDesk')
+        assert page.locator('#pins .pin:visible').count()==visible
+        page.locator('#pins .pin[aria-label="Petra"]').click()
+        assert page.locator('#aiTargets button').count()==2
+        assert page.is_enabled('#aiPreview')
+        page.click('#aiArea')
+        page.keyboard.press('Escape')
+        assert page.is_hidden('#aiDraw') and page.is_visible('#aiDesk')
         page.click('#aiDesk .close')
         assert page.is_visible('#brand .beta') and page.is_hidden('#feedback')
-        page.click('#detail .close')
-        page.click('#askAI')
-        assert page.input_value('#aiSite')=='' and page.is_disabled('#aiPreview')
-        assert page.input_value('#aiQuestion')==''
-        page.select_option('#aiSite','Doggerland')
-        assert page.is_enabled('#aiPreview')
+        assert page.is_visible('#detail') and not page.locator('.researchSelected').count()
         page.close()
         print(width,'workspace passed')

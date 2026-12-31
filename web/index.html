@@ -351,36 +351,47 @@
 </dialog>
 <dialog id="info"><button aria-label="Close" class="close"><i data-icon="x"></i></button>
 <small>PALEOSCOPE / FIELD GUIDE</small><h2>Reading the atlas</h2>
-<p>Choose Countries &amp; areas → Areas to explore across borders and research nearby sites. Doggerland includes a seabed survey. Click a country to focus it. Shift-click or use Countries to combine regions. Right-click the map or tap the globe × button to clear country selection. Fit selection brings the chosen areas back into view. Satellite imagery appears inside selected borders in country view.</p>
+<p>Choose Countries &amp; areas → Areas to explore across borders. Doggerland includes a seabed survey. Click a country to focus it. Shift-click or use Countries to combine regions. Right-click the map or tap the globe × button to clear country selection. Fit selection brings the chosen areas back into view. Satellite imagery appears inside selected borders in country view.</p>
 <h3>Explore</h3><p>Open Features to search the glyph legend, combine filters and compare citations. Open Layers for satellite opacity, coastlines, glaciers and site labels. Glyph counts cover the full atlas. Numbered circles group sites. Small badges indicate matching features. Scroll or pinch to zoom.</p>
 <h3>Dating</h3><p>Earth dates use years before 1950. Calendar-based phases are aligned to that reference for comparison. Catalogue estimates retain their approximate ages. A reported age in BP may be uncalibrated. Read the dating evidence before comparing it with calendar dates.</p><p>Hide younger sites uses the oldest end of an eligible phase and excludes undated leads. Personal hypotheses can keep a site visible. The site date labels these matches. Reuse never extends construction dates. Select a date to inspect its evidence.</p>
 <h3>Radiocarbon</h3><p>Open the ¹⁴C glyph for samples from <a href="https://www.p3k14c.org/download/">Bird et al., p3k14c 2022.06</a>. Measurements are uncalibrated years before 1950. They date organic material and do not determine timeline visibility.</p>
 <h3>Ancient rivers &amp; lakes</h3><p>In Layers, turn on Ancient rivers &amp; lakes and choose a Sahara or Nile view. Tap a line, lake or sample for the evidence and sources. The timeline highlights broad periods of interest and samples whose age ranges overlap the selected date ±25 years. Shaded lakes show possible high-water areas within broad age windows. Rings mark lake deposits, diamonds mark wetlands and gold dots mark river terraces. The lines show approximate courses. Their width and colour do not estimate discharge. Grey keeps other periods and undated traces visible for comparison.</p>
 <h3>Glaciers</h3><p>Pale blue shows estimated land ice. The timeline interpolates between <a href="https://doi.org/10.1594/PANGAEA.905800" target="_blank" rel="noopener">PaleoMIST 1.0</a> reconstructions by Gowan et al. at 2,500-year intervals. The outlines show major ice sheets and omit many mountain glaciers. They do not show seasonal snow or sea ice. Turn Glaciers off to see the terrain underneath. Adapted under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p><h3>Past coastlines</h3><p>Dashes trace the estimated shore. Teal shows exposed seabed. Water can also cover modern land. The map uses PaleoMIST relative sea levels at 2,500-year intervals, including ice loading and rebound, with <a href="https://doi.org/10.7289/V5C8276M">NOAA ETOPO1</a> and regional <a href="https://doi.org/10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa">GEBCO_2026</a> terrain. The timeline shows a <a href="https://doi.org/10.5194/cp-12-1079-2016">global reference</a>. Actual shores depend on local geology and sediments. The separate rivers and lakes layer shows selected inland basins. The coastline model excludes lake levels and tsunami inundation. Borders and imagery are modern.</p>
 <h3>Map credits</h3><p>Close zoom loads visible <a href="https://registry.opendata.aws/terrain-tiles/">Mapzen elevation tiles</a> from AWS. <a href="assets/terrain-credits.txt">Terrain data providers and licenses</a>.</p><p>Natural Earth country boundaries. Satellite tiles load from EOX in regional views when the satellite layer is on. Saved records stay in this browser.</p></dialog>
-<div id="aiPicking" class="glass" hidden>Choose an area centre on the map <button id="stopPicking">Cancel</button></div>
+<!-- local research -->
+<div id="aiDraw" hidden><div hidden></div></div>
 <dialog id="aiDesk" aria-labelledby="aiHeading">
-  <div class="top"><small>AI · Research</small><button class="close" aria-label="Close research"><i data-icon="x"></i></button></div>
-  <h2 id="aiHeading">Field research</h2>
-  <section id="aiSetup">
-    <div class="aiModes">
-      <button id="aiSingle" aria-pressed="true"><i data-icon="tag"></i>One site</button>
-      <button id="aiArea" aria-pressed="false"><i data-icon="globe"></i>Map area</button>
+  <div class="top">
+    <h2 id="aiHeading">AI research</h2>
+    <button id="aiAccount" hidden title="Disconnect AI">Disconnect</button>
+    <button class="close" aria-label="Close research"><i data-icon="x"></i></button>
+  </div>
+  <section id="aiConnect">
+    <button id="aiSignIn" class="aiPrimary">Sign in with OpenRouter <i data-icon="arrow"></i></button>
+    <button id="aiServer" hidden>Use configured models</button>
+    <details id="aiKeys">
+      <summary>Add an API key</summary>
+      <select id="aiProvider" aria-label="Provider"><option value="openrouter">OpenRouter</option><option value="openai">OpenAI</option></select>
+      <input id="aiKey" type="password" placeholder="API key" autocomplete="off" aria-label="API key">
+      <details>
+        <summary>Models</summary>
+        <input id="aiTextModel" aria-label="Text model" placeholder="openai/gpt-5.4-mini">
+        <input id="aiVisionModel" aria-label="Image model" placeholder="Same model for photos, or off">
+      </details>
+      <button id="aiSaveKey" class="aiPrimary">Connect</button>
+    </details>
+    <p class="aiHint">Connecting runs no models. Session keys stay in server memory.</p>
+  </section>
+  <section id="aiSetup" hidden>
+    <div class="top">
+      <span id="aiPrompt">Click sites on the map</span>
+      <button id="aiArea" aria-pressed="false"><i data-icon="group"></i>Area</button>
     </div>
-    <label id="aiOne">Catalogue site<select id="aiSite"></select></label>
-    <div id="aiMany" hidden>
-      <strong id="aiOrigin"></strong>
-      <div class="aiLocation"><button id="aiPick" title="Pick a point on the map"><i data-icon="fit"></i><span></span></button>
-        <select id="aiRadius" aria-label="Radius"><option value="25">25 km</option><option value="75">75 km</option><option value="150" selected>150 km</option><option value="300">300 km</option><option value="500">500 km</option></select>
-      </div>
-      <div class="aiHint">Select up to five catalogue places. <span id="aiCount"></span></div>
-      <input id="aiFilter" type="search" aria-label="Filter nearby results" placeholder="Find a place or lab ID…" hidden>
-      <div id="aiTargets"></div>
-    </div>
+    <div id="aiTargets" aria-live="polite"></div>
     <div id="aiSettings">
-      <input id="aiQuestion" maxlength="240" aria-label="Research question" placeholder="What are you curious about? (optional)">
-      <label class="aiHint"><input type="checkbox" id="aiOffline"> Use cached text only</label>
-    <button id="aiPreview" class="aiPrimary">Preview sources <i data-icon="arrow"></i></button>
+      <input id="aiQuestion" maxlength="240" aria-label="Research question" placeholder="Ask a question (optional)">
+      <label class="aiHint"><input type="checkbox" id="aiOffline"> Cached text only</label>
+      <button id="aiPreview" class="aiPrimary" disabled>Find papers <i data-icon="arrow"></i></button>
     </div>
     <button id="aiPrevious" hidden>View last research</button>
   </section>
@@ -388,12 +399,13 @@
     <div id="aiProgress" role="status"></div>
     <div id="aiCards"></div>
     <p id="aiLimit" class="aiHint"></p>
-    <button id="aiRun" class="aiPrimary">Run research</button>
+    <button id="aiRun" class="aiPrimary">Process with AI</button>
     <button id="aiCancel">Stop after current request</button>
-    <button id="aiReset">New research</button>
+    <button id="aiReset">Edit selection</button>
   </section>
   <p id="aiError" role="alert"></p>
 </dialog>
+<!-- local research -->
 <dialog id="eventPicker" aria-labelledby="glyphHeading">
 <div class="top"><h2 id="glyphHeading">Atlas glyphs</h2><button class="close" aria-label="Cancel glyph choices"><i data-icon="x"></i></button></div>
 <p>Choose a design for each symbol. Small previews show how they read on the map.</p>

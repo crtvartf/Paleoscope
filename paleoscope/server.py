@@ -47,8 +47,27 @@ class Handler(SimpleHTTPRequestHandler):
             "connect-src 'self' https://tiles.maps.eox.at https://s3.amazonaws.com")
         super().end_headers()
 
+    def log_request(self,*args,**kwargs):
+        if not getattr(self,'path','').startswith('/ai/return/'):
+            super().log_request(*args,**kwargs)
+
     def do_GET(self):
         url=urlsplit(self.path)
+        if url.path.startswith('/ai/return/'):
+            from .ai_connection import connections
+            valid=connections.callback(url.path.split('/')[-1],parse_qs(url.query).get('code',[''])[0])
+            self.send_response(303)
+            self.send_header('Location','/ai/received' if valid else '/ai/expired')
+            self.send_header('Cache-Control','no-store')
+            self.end_headers()
+            return
+        if url.path in ('/ai/received','/ai/expired'):
+            self.send_response(200)
+            self.send_header('Content-Type','text/plain; charset=utf-8')
+            self.end_headers()
+            self.wfile.write(b'Return to Paleoscope to finish connecting. You can close this tab.'
+                             if url.path=='/ai/received' else b'Sign-in expired. Return to Paleoscope and try again.')
+            return
         if url.path=='/api/thumbnail':
             frame=parse_qs(url.query).get('frame',[''])[0]
             if (Path(frame).name!=frame or frame.startswith('.') or not frame.lower().endswith('.jpg')
@@ -138,14 +157,11 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.send_json(payload)
             from .workspace import workspace
             action=data.get('action')
-            if action=='status':payload=workspace.state()
-            elif action=='coverage':payload={'report':workspace.coverage(data.get('site'))}
+            if action=='coverage':payload={'report':workspace.coverage(data.get('site'))}
             elif action=='area':payload=workspace.area(data.get('lat'),data.get('lon'),data.get('radius'))
-            elif action=='preview':payload=workspace.preview(data.get('targets'),topic=data.get('topic',''),
-                                                               offline=data.get('offline',False))
-            elif action=='run':payload=workspace.start(data.get('id'))
-            elif action=='cancel':payload=workspace.cancel(data.get('id'))
-            else:raise ValueError('Unknown research action')
+            else:
+                from .ai_connection import handle
+                payload=handle(workspace,data,self.server.server_port)
         except (json.JSONDecodeError,UnicodeError):
             return self.send_json(dict(error='Invalid JSON'),400)
         except ValueError as exc:

@@ -158,7 +158,7 @@ main.placing :is(#layers,#results,#detail,#time,#mapBar,#sample){display:none}
 #areaNearby,#dogNearby{background:#75d7d51a;border:1px solid #75d7d538;border-radius:6px;color:var(--hot);width:100%;margin-top:7px;padding:7px}
 #areaNearby{margin:0 0 12px}
 #areaNearby:hover,#dogNearby:hover{background:#75d7d52b}
-body:has(#aiDesk[open]) #dogInfo,body.researchPicking #dogInfo{visibility:hidden}
+body:has(#aiDesk[open]) #dogInfo{visibility:hidden}
 #options #countries>summary span{font-size:11px}
 #options #countries .aiModes button[aria-pressed=false]{color:var(--dim)}
 #dogComparison{color:var(--gold);font-size:11px}

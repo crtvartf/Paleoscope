@@ -9,6 +9,7 @@ with sync_playwright() as pw:
         calls=[]; errors=[]
         page.on('request',lambda r:calls.append(r.url) if '/api/doggerland' in r.url else None)
         page.on('pageerror',lambda e:errors.append(str(e)))
+        page.route('**/api/research',lambda route:route.fulfill(json={'provider':'server','phase':'idle'}))
         page.goto(URL)
         page.wait_for_selector('.pin:visible')
         page.set_default_timeout(5000)
@@ -18,7 +19,8 @@ with sync_playwright() as pw:
         page.select_option('#areaSelect','doggerland')
         page.wait_for_selector('#dogKey',state='attached')
         page.click('#askAI')
-        assert page.input_value('#aiSite')=='Doggerland'
+        page.wait_for_selector('#aiTargets button')
+        assert 'Doggerland' in page.inner_text('#aiTargets')
         page.click('#aiDesk .close')
         wait_until(page,"document.querySelector('#dogSource').hasAttribute('href')")
         assert len(calls)==1
@@ -45,17 +47,10 @@ with sync_playwright() as pw:
         page.click('#dogInfo summary')
         assert 'measured' in page.inner_text('#dogInfo').lower()
         page.click('#dogNearby')
-        page.wait_for_selector('#aiTargets section')
-        assert page.input_value('#aiRadius')=='150'
-        assert page.inner_text('#aiOrigin') in page.text_content('#dogInfo')
-        assert not page.is_visible('#aiSettings')
-        if page.is_visible('#aiFilter'):
-            page.fill('#aiFilter','unlikely match 094831')
-            assert not page.locator('#aiTargets label:visible').count()
-            page.fill('#aiFilter','')
-            assert page.locator('#aiTargets label:visible').count()
-            page.locator('#aiTargets input').first.check()
-            assert page.is_visible('#aiSettings') and page.is_enabled('#aiPreview')
+        page.wait_for_selector('#aiArea')
+        page.click('#aiArea')
+        assert page.is_visible('#aiDraw') and page.is_visible('#layers')
+        page.keyboard.press('Escape')
         page.click('#aiDesk .close')
         page.click('#dogClose')
         if width<740:page.click('#countries > summary')
@@ -68,8 +63,8 @@ with sync_playwright() as pw:
         if width<740:page.click('#countries > summary')
         assert page.inner_text('#regionName')=='Azores'
         page.click('#areaNearby')
-        page.wait_for_selector('#aiTargets section')
-        assert page.inner_text('#aiOrigin')=='Azores'
+        page.wait_for_selector('#aiArea')
+        assert page.inner_text('#regionName')=='Azores' and page.is_disabled('#aiPreview')
         page.click('#aiDesk .close')
         page.select_option('#areaSelect','doggerland')
         if width<740:page.click('#countries > summary')

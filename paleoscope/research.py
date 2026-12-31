@@ -117,7 +117,13 @@ SCHEMA={'type':'object','additionalProperties':False,'required':['claims'],'prop
             'claim':{'type':'string'},'quote':{'type':'string'},'test':{'type':'string'}}}}}}
 
 
+session_settings=ContextVar('session_settings',default=None)
+
+
 def setting(name):
+    settings=session_settings.get()
+    if settings is not None and name.startswith(('PALEOSCOPE_TEXT_', 'PALEOSCOPE_VISION_')):
+        return settings.get(name)
     value=os.getenv(name)
     known=('VENICE_API_KEY','OPENROUTER_API_KEY','TAVILY_API_KEY','OPENALEX_API_KEY','OPENALEX',
            'SEMANTIC_SCHOLAR_API_KEY','CORE_API_KEY')
