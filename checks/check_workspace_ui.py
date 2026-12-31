@@ -29,10 +29,16 @@ with sync_playwright() as pw:
             elif action=='connect':
                 assert body['provider']=='openai' and body['key']=='test-value'
                 response=dict(session='local',provider='openai')
+            elif action=='survey':
+                response=dict(candidates=[dict(site='New archaeological find',kind='tomb',lead='map-1',lat=30,lon=31,
+                                              references=[dict(title='Wikidata',url='https://www.wikidata.org/wiki/Q1')])],
+                              warnings=['OpenStreetMap unavailable'])
             elif action=='discover':
                 assert body['view']['projection']=='globe'
                 response=dict(sites=[dict(site=name) for name in ['Giza','Saqqara','Abu Rawash','Abusir','Dahshur','Meidum']],
                               indexed=True,leads=[dict(site='Example lead',country='Egypt',lab='ID-1',lead='sample')])
+            elif action=='preview' and body['targets']==[{'lead':'map-1'}]:
+                response=dict(id='job3',phase='empty',items=[dict(site='New archaeological find',sources=[],status='No readable sources')])
             elif action=='preview' and body['targets']==[{'site':'Meidum'},{'lead':'sample'}]:
                 response=dict(id='job2',phase='empty',items=[dict(site='Meidum',sources=[],status='No readable sources')])
             elif action=='preview':
@@ -109,11 +115,20 @@ with sync_playwright() as pw:
         assert page.is_visible('#aiDraw div')
         page.mouse.up()
         page.wait_for_selector('#aiMatches:visible')
+        page.wait_for_selector('#aiNames a')
+        assert 'New archaeological find' in page.inner_text('#aiNames')
+        assert page.locator('#aiNames a').first.get_attribute('href')=='https://www.wikidata.org/wiki/Q1'
+        assert 'OpenStreetMap unavailable' in page.inner_text('#aiDesk')
+        assert seen[-1]['action']=='survey' and not seen[-1]['offline']
+        page.click('#aiPreview')
+        page.locator('#aiProgress',has_text='0 papers found').wait_for()
+        assert seen[-1]['targets']==[dict(lead='map-1')]
+        page.click('#aiReset')
+        page.click('#aiLocal')
         assert '6 sites' in page.inner_text('#aiDesk') and 'Giza' in page.inner_text('#aiMatches')
         assert '1 sample lead' in page.inner_text('#aiDesk')
         page.click('#aiNext')
         assert 'Meidum' in page.inner_text('#aiMatches') and 'Example lead' in page.inner_text('#aiMatches')
-        assert seen[-1]['action']=='discover'
         page.click('#aiPreview')
         page.locator('#aiProgress',has_text='0 papers found').wait_for()
         assert page.is_hidden('#aiRun')
@@ -121,7 +136,10 @@ with sync_playwright() as pw:
         assert 'Meidum' in page.inner_text('#aiNames')
         page.click('#aiPrev')
         assert page.locator('#pins .pin:visible').count()==visible
+        page.click('#aiFold')
+        assert page.is_hidden('#aiSetup')
         page.locator('#pins .pin[aria-label="Petra"]').click()
+        assert page.is_visible('#aiSetup')
         assert page.locator('#aiTargets button').count()==2
         assert page.is_enabled('#aiPreview')
         page.click('#aiArea')

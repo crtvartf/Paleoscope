@@ -25,8 +25,13 @@ function point(a,b){
   return [cx+r*Math.cos(v)*Math.sin(u),cy-r*(y*cos-z*sin),z*cos+y*sin]
 }
 let researchSites=new Set()
-export function highlightSites(names,outline){
-  if(boundary!==outline){boundary=outline;refresh()}
+let candidates=[]
+export function highlightSites(names,outline,places=[]){
+  if(boundary!==outline||candidates.length||places.length){
+    candidates=places
+    boundary=outline
+    refresh()
+  }
   researchSites=new Set(names)
   for(const pin of wrap.querySelectorAll('.pin:not([hidden]),.researchSelected'))markSite(pin)
 }
@@ -71,6 +76,27 @@ export function researchBox({left,top,width,height}){
   return {view:{projection:regional?'region':'globe',lat,lon:norm(b),box},outline}
 }
 let boundary
+function drawCandidates(){
+  if(!candidates.length)return
+  ink.save()
+  ink.font='600 12px Space'
+  ink.textAlign='center'
+  ink.textBaseline='middle'
+  candidates.forEach(({lat,lon},i)=>{
+    const [x,y,z]=point(lat,lon)
+    if(z<0)return
+    ink.beginPath()
+    ink.arc(x,y,10,0,Math.PI*2)
+    ink.fillStyle='#ffda91'
+    ink.fill()
+    ink.strokeStyle='#271f16'
+    ink.lineWidth=1.5
+    ink.stroke()
+    ink.fillStyle='#271f16'
+    ink.fillText(i+1,x,y)
+  })
+  ink.restore()
+}
 function drawBoundary(){
   if(!boundary)return
   ink.save()
@@ -256,6 +282,7 @@ function draw(){
   for(let i=count;i<clusters.length;i++)setHidden(clusters[i],true)
   drawRivers(ink,point,w,h,visible,taken)
   drawBoundary()
+  drawCandidates()
   const hits=(x,y,w,h,rect)=>x<rect[2]&&x+w>rect[0]&&y<rect[3]&&y+h>rect[1]
   ink.font='600 16px Lithic,serif'
   for(const {x,y,el,name} of visible){

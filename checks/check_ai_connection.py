@@ -40,6 +40,7 @@ with tempfile.TemporaryDirectory() as folder, ThreadingHTTPServer(('127.0.0.1',0
         patch.object(auth,'exchange',return_value='test-provider-secret') as exchange, \
         patch.object(research,'request',side_effect=model) as calls, \
         patch.object(workspace,'workspace',workspace.Workspace(home=Path(folder))), \
+        patch.object(workspace.Workspace,'survey',return_value=dict(candidates=[],warnings=[])), \
         patch.object(explore,'_open_packet',side_effect=packet), \
         patch.object(explore,'REPORTS',Path(folder)),patch.object(explore.ds,'LOCAL',Path(folder)/'findings'), \
         patch.object(explore.curiosity_v3,'db_import'),sync_playwright() as pw:

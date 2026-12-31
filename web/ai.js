@@ -24,7 +24,14 @@ async function request(action,options={}){
   if(!res.ok)throw Error(data.error||'Research request failed')
   return data
 }
+function fold(on){
+  desk.classList.toggle('folded',on)
+  el('aiFold').setAttribute('aria-expanded',String(!on))
+  el('aiFold').setAttribute('aria-label',on?'Show research':'Collapse research')
+}
 function panel(id){
+  fold(false)
+  el('aiFold').hidden=id!=='aiSetup'
   clearTimeout(poll)
   for(const name of ['aiConnect','aiSetup','aiReview'])el(name).hidden=name!==id
   el('aiHeading').textContent=id==='aiConnect'?'Connect AI':'AI research'
@@ -37,11 +44,25 @@ function panel(id){
 const batchSize=5
 let area,offset=0,nearby
 function batch(){
-  const all=Array.from(selection,site=>({site})).concat(area?.leads||[])
+  const all=area?.external?area.candidates:Array.from(selection,site=>({site})).concat(area?.leads||[])
   return all.slice(offset,offset+batchSize)
 }
+function canPreview(){
+  return !area?.loading&&batch().some(s=>!s.unnamed)
+}
+function reference(parent,record){
+  const url=citation(record.url)
+  if(!url)return
+  const link=append(parent,'a',record.title+' ↗')
+  link.href=url.href
+  link.rel='noopener'
+  link.target='_blank'
+}
 function update(){
-  const host=el('aiTargets'),leads=area?.leads.length||0,total=selection.size+leads
+  const host=el('aiTargets'),leads=area?.leads.length||0,local=selection.size+leads
+  const count=area?.candidates.length||0
+  if(area&&!local&&count)area.external=true
+  const total=area?.external?count:local
   host.replaceChildren()
   function chip(name,remove){
     const button=append(host,'button',name+' ×')
@@ -59,32 +80,77 @@ function update(){
   for(const name of selection){
     if(!area?.sites.has(name))chip(name,()=>selectSites([name],true))
   }
-  el('aiPreview').disabled=!total||!!area?.loading
+  el('aiPreview').disabled=!canPreview()
   const prompt=el('aiPrompt')
-  prompt.textContent=area?.loading?'Finding sites…':area?
+  prompt.textContent=area?.loading?'Finding sites…':area?.pending&&!area.interacted?'Searching open maps…':area?.external?
+    count+(count===1?' possible site':' possible sites'):area?
     selection.size+(selection.size===1?' site':' sites')+(leads?' · '+leads+(leads===1?' sample lead':' sample leads'):''):
     selection.size?selection.size+' of 5 sites selected':'Click sites on the map'
   el('aiMatches').hidden=!area||area.loading
+  el('aiGroups').hidden=!count||!local
+  el('aiNew').textContent='Candidates · '+count
+  el('aiLocal').textContent='Local · '+local
+  el('aiNew').setAttribute('aria-pressed',String(!!area?.external))
+  el('aiLocal').setAttribute('aria-pressed',String(!area?.external))
   el('aiBatch').hidden=total<=batchSize
   el('aiPrev').disabled=offset===0
   el('aiNext').disabled=offset+batchSize>=total
   el('aiRange').textContent='Search '+(offset+1)+'–'+Math.min(offset+batchSize,total)+' of '+total
   const names=el('aiNames'),rows=batch()
   names.textContent=rows.filter(s=>!s.lead).map(s=>s.site).join(' · ')
-  for(const s of rows.filter(s=>s.lead)){
-    append(names,'span',s.site+' · '+s.country+' · '+s.lab)
+  names.scrollTop=0
+  const status=el('aiSurvey')
+  status.textContent=area?.pending?(area.interacted?'Searching open maps…':''):area?.warnings.join(' · ')||''
+  if(area&&!area.pending&&!count&&total&&!area.warnings.length)status.textContent='No additional sites found.'
+  if(area?.external){
+    rows.forEach((s,i)=>{
+      const row=append(names,'div','','aiCandidate')
+      append(row,'strong',(i+1)+'  '+s.site)
+      if(!s.unnamed)append(row,'small',s.kind)
+      for(const source of new Map(s.references.map(r=>[r.title,r])).values())reference(row,source)
+    })
+    if(rows.some(s=>s.unnamed))append(status,'em','Paper search skips unnamed locations.')
+    if(rows.some(s=>s.references.some(r=>r.title==='OpenStreetMap'))){
+      reference(status,{title:'© OpenStreetMap contributors',url:'https://www.openstreetmap.org/copyright'})
+    }
+  }else{
+    for(const s of rows.filter(s=>s.lead))append(names,'span',s.site+' · '+s.country+' · '+s.lab)
+    if(leads&&rows.some(s=>s.lead))append(names,'em','p3k14c · Approximate sample locations. Verify before citing.')
+    if(area&&!area.loading&&!area.pending&&!total)names.textContent=area.warnings.length?
+      'No matches in the available records.':'No matches in the sources searched. Try a wider area.'
   }
-  if(rows.some(s=>s.lead))append(names,'em','p3k14c · Approximate sample locations. Verify before citing.')
-  if(area&&!area.loading&&!total)names.textContent=area.indexed?
-    'No sites or sample leads recorded here. Try a wider area.':'No catalogue sites here. Sample index unavailable.'
-  highlightSites(selection,area?.outline)
+  highlightSites(area?.external?[]:selection,area?.outline,area?.external?rows:[])
+}
+async function survey(current){
+  current.pending=true
+  const id=++current.request
+  const offline=el('aiOffline').checked
+  current.cached=offline
+  if(draw.hidden)update()
+  try{
+    const result=await request('survey',{view:current.view,offline})
+    if(area!==current||id!==current.request||!desk.open)return
+    area.candidates=result.candidates
+    area.warnings=result.warnings
+    if(!area.interacted){
+      area.external=!!area.candidates.length
+      offset=0
+    }
+  }catch(e){
+    if(area!==current||id!==current.request||!desk.open)return
+    area.warnings=[e.message]
+    if(e.message==='Connect AI to continue.')panel('aiConnect')
+  }
+  area.pending=false
+  if(draw.hidden&&!el('aiSetup').hidden)update()
 }
 async function discover(scope){
   selection.clear()
   offset=0
   if(question.value===focusPlace)question.value=''
   focusPlace=''
-  const current=area={sites:new Set(),leads:[],outline:scope.outline,
+  const current=area={sites:new Set(),leads:[],outline:scope.outline,candidates:[],warnings:[],request:0,
+    view:scope.view||{centre:scope.centre,radius:scope.radius},
     label:scope.radius?scope.name+' · '+scope.radius+' km':'Map area',loading:true}
   update()
   try{
@@ -95,7 +161,8 @@ async function discover(scope){
       area.sites.add(site)
       selection.add(site)
     }
-    Object.assign(area,{loading:false,leads:result.leads,indexed:result.indexed})
+    Object.assign(area,{loading:false,leads:result.leads})
+    return survey(current)
   }catch(e){
     if(area!==current||!desk.open)return
     area=null
@@ -118,6 +185,7 @@ function selectSites(names,toggle=false){
     return
   }
   error.textContent=''
+  if(area){area.external=false;area.interacted=true}
   offset=0
   selection.clear()
   for(const name of next)selection.add(name)
@@ -134,7 +202,7 @@ function drawing(on){
   el('aiArea').lastChild.textContent=on?'Cancel':'Area'
   if(on){
     el('aiError').textContent=''
-    el('aiPrompt').textContent='Drag to search an area'
+    el('aiPrompt').textContent=el('aiOffline').checked?'Drag to search cached sources':'Drag to search OSM + Wikidata'
     highlightSites([])
   }else if(desk.open&&!el('aiSetup').hidden)update()
 }
@@ -145,10 +213,26 @@ function bindMap(catalogue){
     const pin=e.target.closest('.pin')
     if(!pin||!desk.open||el('aiSetup').hidden)return
     e.stopPropagation()
+    fold(false)
     selectSites(sites(pin),true)
   },true)
-  el('aiPrev').onclick=()=>{offset-=batchSize;update()}
-  el('aiNext').onclick=()=>{offset+=batchSize;update()}
+  function results(external,start){
+    area.external=external
+    area.interacted=true
+    offset=start
+    update()
+  }
+  el('aiNew').onclick=()=>results(true,0)
+  el('aiLocal').onclick=()=>results(false,0)
+  el('aiPrev').onclick=()=>results(area.external,offset-batchSize)
+  el('aiNext').onclick=()=>results(area.external,offset+batchSize)
+  el('aiOffline').onchange=()=>{
+    if(area&&!area.loading&&!el('aiOffline').checked&&area.cached){
+      area.interacted=false
+      survey(area)
+    }
+  }
+  el('aiFold').onclick=()=>fold(!desk.classList.contains('folded'))
   el('aiArea').onclick=()=>drawing(draw.hidden)
   draw.onpointerdown=e=>{
     if(drag||e.button!==0)return
@@ -196,7 +280,10 @@ function papers(items){
 function card(section,item){
   const box=append(section,'article')
   append(box,'strong',item.site)
-  if(item.lead)append(box,'em','Unverified sample · '+item.country+' · '+item.lab)
+  if(item.references){
+    append(box,'em','Candidate · '+item.kind)
+    list('Map records',item.references.map(r=>({...r,title:r.title+' · '+r.url.split('/').pop()})))
+  }else if(item.lead)append(box,'em','Unverified sample · '+item.country+' · '+item.lab)
   if(item.status!=='Ready')append(box,'div',item.status,'aiStatus')
   if(item.claims!==undefined){
     const parts=[item.lead?(item.findings?.length?'Private report':'No verified findings'):item.claims+(item.claims===1?' claim':' claims')]
@@ -218,7 +305,7 @@ function card(section,item){
       for(const observation of row.visible||[])append(details,'p',observation)
     }
   }
-  list('Sample findings',item.findings)
+  list('Findings to verify',item.findings)
   list('Sources',item.sources)
   list('Photos',item.photos)
   list('Unverified observations',item.visionLeads)
@@ -240,7 +327,7 @@ function show(data){
   const {found,readable}=papers(items)
   const summary=found+(found===1?' paper':' papers')+' found'
   el('aiProgress').textContent=({searching:'Finding papers…',ready:summary,running:'Researching…',
-    done:items.every(s=>s.lead)?'Sample research complete':count+(count===1?' claim':' claims')+' added',cancelled:'Research stopped',empty:summary,stopping:'Stopping…'})[phase]
+    done:items.every(s=>s.lead)?'Lead research complete':count+(count===1?' claim':' claims')+' added',cancelled:'Research stopped',empty:summary,stopping:'Stopping…'})[phase]
   if((ready||phase==='empty')&&found){
     const links=found-readable
     append(cards,'p',readable+' with text or abstracts'+(links?' · '+links+(links===1?' link only':' links only'):''))
@@ -277,7 +364,7 @@ async function act(action,options={}){
     if(e.message==='Connect AI to continue.')panel('aiConnect')
     el('aiError').textContent=e.message
   }
-  finally{buttons.forEach(b=>b.disabled=false);el('aiPreview').disabled=!batch().length||!!area?.loading}
+  finally{buttons.forEach(b=>b.disabled=false);el('aiPreview').disabled=!canPreview()}
 }
 async function connected(data){
   if(data.session){
@@ -400,7 +487,10 @@ export function setupAI(catalogue,selected,icon){
     el('aiKey').value=''
     ask.setAttribute('aria-expanded','false')
   }
-  el('aiPreview').onclick=()=>act('preview',{targets:batch().map(({site,lead})=>lead?{lead}:{site}),topic:question.value.trim(),offline:el('aiOffline').checked})
+  el('aiPreview').onclick=()=>{
+    if(area)area.interacted=true
+    act('preview',{targets:batch().filter(s=>!s.unnamed).map(({site,lead})=>lead?{lead}:{site}),topic:question.value.trim(),offline:el('aiOffline').checked})
+  }
   el('aiRun').onclick=()=>act('run',{id:last.id})
   el('aiCancel').onclick=()=>act('cancel',{id:last.id})
   el('aiReset').onclick=()=>panel('aiSetup')

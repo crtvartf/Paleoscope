@@ -10,7 +10,7 @@ with sync_playwright() as pw:
         page.on('request',lambda r:calls.append(r.url) if '/api/doggerland' in r.url else None)
         page.on('pageerror',lambda e:errors.append(str(e)))
         page.route('**/api/research',lambda route:route.continue_() if route.request.post_data_json['action']=='area'
-                   else route.fulfill(json={'provider':'server','phase':'idle'}))
+                   else route.fulfill(json={'provider':'server','phase':'idle','candidates':[],'warnings':[]}))
         page.goto(URL)
         page.wait_for_selector('.pin:visible')
         page.set_default_timeout(5000)

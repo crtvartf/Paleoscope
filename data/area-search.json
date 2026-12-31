@@ -1,0 +1,93 @@
+{
+  "pleiades": [
+    "archaeological-site",
+    "settlement",
+    "villa",
+    "fort",
+    "fort-2",
+    "fortress",
+    "temple",
+    "temple-2",
+    "sanctuary",
+    "tomb",
+    "tumulus",
+    "aqueduct",
+    "cemetery",
+    "quarry",
+    "monument",
+    "mine",
+    "mine-2",
+    "palace",
+    "theatre",
+    "theater",
+    "amphitheatre",
+    "amphitheater",
+    "church",
+    "bath",
+    "bath-2",
+    "bridge",
+    "port",
+    "harbor",
+    "harbour",
+    "pyramid",
+    "wall",
+    "mausoleum",
+    "station",
+    "acropolis"
+  ],
+  "osm": [
+    "archaeological_site",
+    "ruins",
+    "tomb",
+    "megalith",
+    "hillfort",
+    "pyramid",
+    "ancient_city",
+    "burial_mound"
+  ],
+  "wikidata": {
+    "places": [
+      "Q839954",
+      "Q56320584",
+      "Q132732244",
+      "Q3363945",
+      "Q109607",
+      "Q20616831",
+      "Q15661340",
+      "Q755017"
+    ],
+    "defences": [
+      "Q744099",
+      "Q17715832",
+      "Q16748868",
+      "Q14601169",
+      "Q82137"
+    ],
+    "megaliths": [
+      "Q101659",
+      "Q164240",
+      "Q193475",
+      "Q1935728",
+      "Q1193753",
+      "Q2330559",
+      "Q1035294"
+    ],
+    "burials": [
+      "Q381885",
+      "Q200141",
+      "Q34023",
+      "Q5737",
+      "Q7321974",
+      "Q10521078",
+      "Q358316",
+      "Q1404229",
+      "Q1426772"
+    ],
+    "monuments": [
+      "Q12516",
+      "Q1211146",
+      "Q42195",
+      "Q45791"
+    ]
+  }
+}

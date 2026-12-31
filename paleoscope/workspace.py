@@ -10,7 +10,7 @@ import sqlite3
 import threading
 from urllib.error import HTTPError
 
-from . import atlas, dataset
+from . import area_search, atlas, dataset
 from .lead_index import HOME, km
 from . import explore, research as r
 
@@ -54,6 +54,7 @@ class Workspace:
         self.home,self.db=home,db
         self.lock=threading.RLock()
         self.stop=threading.Event()
+        self.candidates={}
         self.plan={}
         self.report=home/'latest.json'
         try:
@@ -63,8 +64,14 @@ class Workspace:
 
     def resolve(self,target):
         index=self.home/'index.sqlite'
-        if (isinstance(target,dict) and set(target)=={'lead'} and isinstance(target['lead'],str)
-                and index.is_file()):
+        if isinstance(target,dict) and set(target)=={'lead'} and isinstance(target['lead'],str):
+            if target['lead'].startswith('map-'):
+                with self.lock:
+                    candidate=self.candidates.get(target['lead'])
+                    if candidate and candidate.get('unnamed'):raise ValueError('Choose a named candidate for paper search')
+                    if candidate:return deepcopy(candidate)
+                raise ValueError('Search this area again to refresh the candidates')
+            if not index.is_file():raise ValueError('Sample index unavailable')
             with closing(sqlite3.connect(index)) as db:
                 db.row_factory=sqlite3.Row
                 row=db.execute('select * from leads where lead=?',(target['lead'],)).fetchone()
@@ -81,19 +88,41 @@ class Workspace:
         if not record:raise ValueError('Unknown research target')
         return dict(site=target['site'],country=record.get('country',''),lat=record['lat'],lon=record['lon'])
 
-    def area(self,lat,lon,radius):
+    @staticmethod
+    def radius_distance(lat,lon,radius):
         if (any(type(v) not in (int,float) for v in (lat,lon,radius)) or not -90<=lat<=90
                 or not -180<=lon<=180 or radius not in (25,50,75,150,300,500)):
             raise ValueError('Invalid search area')
         def distance(a,b):
             d=km(lat,lon,a,b)
             if d<=radius:return d
-        return self._locations(distance,radial=True)
+        return distance
+
+    def area(self,lat,lon,radius):
+        return self._locations(self.radius_distance(lat,lon,radius),radial=True)
 
     def discover(self,view):
         return self._locations(map_distance(view))
 
-    def _locations(self,distance,radial=False):
+    def survey(self,view,offline):
+        if type(offline) is not bool or not isinstance(view,dict):raise ValueError('Invalid area request')
+        if 'centre' in view:
+            if not isinstance(view['centre'],list) or len(view['centre'])!=2:raise ValueError('Invalid centre')
+            distance=self.radius_distance(*view['centre'],view.get('radius'))
+        else:
+            distance=map_distance(view)
+        known=[*self._records().values(),*(dict(site=p['name'],lat=p['lat'],lon=p['lon']) for p in atlas.PLACES)]
+        result=area_search.search(view,distance,known,self.home/'areas',offline)
+        with self.lock:
+            for candidate in result['candidates']:
+                candidate['lead']='map-'+secrets.token_urlsafe(16)
+                self.candidates[candidate['lead']]=candidate
+            # Retain recent selections across tabs without accepting browser-supplied names or URLs.
+            if len(self.candidates)>4*area_search.LIMIT:
+                self.candidates=dict(list(self.candidates.items())[-4*area_search.LIMIT:])
+        return result
+
+    def _records(self):
         with closing(sqlite3.connect(self.db)) as db:
             db.row_factory=sqlite3.Row
             records={row['site']:dict(row) for row in db.execute('select name site,country,lat,lon from sites')}
@@ -101,6 +130,10 @@ class Workspace:
             record=doc.get('record')
             if record and name not in records and not record.get('area'):
                 records[name]=dict(site=name,country=record.get('country',''),lat=record['lat'],lon=record['lon'])
+        return records
+
+    def _locations(self,distance,radial=False):
+        records=self._records()
         matches={}
         # A monument can fall inside the rectangle even when its parent marker is outside.
         for point in [*records.values(),*atlas.PLACES]:
@@ -221,7 +254,7 @@ class Workspace:
     def study(self,item,send=False):
         options=dict(send=send,topic=self.job['topic'],packet=self.plan[self.key(item)] if send else None)
         if 'lead' in item:
-            return explore.explore_sample(item,offline=self.job['sources']=='offline',**options)
+            return explore.explore_lead(item,offline=self.job['sources']=='offline',**options)
         # resolve() already matched the public record. Avoid rebuilding the catalogue for each site.
         return explore.explore_site(item['site'],sites=[dict(name=item['site'])],sources=self.job['sources'],
                                     vision='vision' in self.job['models'],**options)

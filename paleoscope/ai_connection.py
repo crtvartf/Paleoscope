@@ -160,6 +160,10 @@ def handle(workspace, data, port):
                 return {}
     if action=='status' and not token:
         return dict(phase='idle')
+    if action=='survey':
+        # Network discovery must not block status polling, cancellation or another selection.
+        with connections.use(token):
+            return workspace.survey(data.get('view'),data.get('offline',False))
     with connections.use(token), workspace.lock:
         if action=='discover':
             return workspace.discover(data.get('view'))

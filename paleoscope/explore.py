@@ -12,7 +12,7 @@ import argparse, json, logging, os, re, statistics, sys, tempfile, time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urlencode, urlsplit
-from . import atlas, curiosity, curiosity_v3, describe, eras, flagship, open_sources
+from . import area_search, atlas, curiosity, curiosity_v3, describe, eras, flagship, open_sources
 from . import dataset as ds
 from . import research as r
 
@@ -262,17 +262,36 @@ def _open_packet(site, topic, offline, evidence):
     return dict(packet, site=site, photos=list(photos.values()))
 
 
-def explore_sample(item, *, topic, offline, packet, send):
-    """A p3k14c location is a lead. Keep its evidence separate from similarly named sites."""
+def candidate_links(name, rows):
+    # A town, school or clinic may share the name. Require a research context for title-only hits.
+    mention = atlas.site_pattern(name)
+    context = re.compile(r'arqueol|ancient|antiqu|prehisp|settlement|asentamiento|excava|temple|tomb|totenfeld|'
+                         r'funera|ruin|architektur|megalith|monument|pyramid|piramide|empire|museo de sitio|'
+                         r'radiocarbon|petroglyph|rock art|dolmen|menhir|tumulus|necropolis|heritage')
+    for row in rows:
+        title = atlas.folded(row.get('title',''))
+        if mention.search(title) and (title==atlas.folded(name) or r.PAPER_CONTEXT.search(title) or context.search(title)):
+            yield row
+
+
+def explore_lead(item, *, topic, offline, packet, send):
+    """Keep unverified geographic evidence separate from similarly named sites."""
     site = item['site']
+    candidate = 'references' in item
+    kind = 'candidate' if candidate else 'sample'
     if packet is None:
         if send:
-            raise ValueError('Preview the sample first')
-        query = f"{item['country']} archaeology {topic}".strip()
-        sample = {k:item[k] for k in ('lead','country','lat','lon','lab','samples')}
-        packet = dict(open_sources.gather(site,query,offline=offline),site=site,photos=[],sample=sample)
-    if packet['sample']['lead'] != item['lead']:
-        raise ValueError('Preview the sample again')
+            raise ValueError('Preview the lead first')
+        location = item['country'] or area_search.country_at(item['lat'],item['lon'])
+        query = f"{location} archaeology {topic}".strip()
+        fields = ('references','kind') if candidate else ('lab','samples')
+        name = re.sub(r'^(?:zona arqueol[oó]gica|archaeological site of)\s+', '', site, flags=re.I) if candidate else site
+        packet = dict(open_sources.gather(name,query,offline=offline),site=site,photos=[])
+        if candidate:
+            packet['leads'] = list(candidate_links(name,packet['leads']))
+        packet[kind] = {k:item[k] for k in ('lead','country','lat','lon',*fields)}
+    if packet[kind]['lead'] != item['lead']:
+        raise ValueError('Preview the lead again')
     return _open_site(site,topic=topic,offline=offline,evidence=None,packet=packet,vision=False,send=send)
 
 
@@ -298,9 +317,10 @@ def _open_site(site, *, topic, offline, evidence, packet, vision, send):
         return dict(info, planned_calls=planned_calls(report, vision=vision),packet=packet)
     if not docs and not vision:
         raise ValueError('No readable evidence for this site')
-    if 'sample' in packet:
-        report['sample'] = packet['sample']
-        kept = _keep('sample-'+packet['sample']['lead'], report)
+    if 'sample' in packet or 'candidate' in packet:
+        kind = 'candidate' if 'candidate' in packet else 'sample'
+        report[kind] = packet[kind]
+        kept = _keep(kind+'-'+packet[kind]['lead'], report)
         findings = [dict(title=c['note'],url=c['source']['url']) for c in to_dataset(site,report)]
         out = dict(claims_added=0, findings=findings, path=kept and str(kept), failed_calls=_calls(report)[1],
                    seconds=report['usage'].get('wallSeconds'),cost=report['tokens'].get('cost'))

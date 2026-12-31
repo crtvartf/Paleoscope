@@ -65,3 +65,19 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiBatch button{font-size:20px;padding:2px 12px;color:var(--hot);background:#8ddfde16;border-radius:6px}
 #aiNames{max-height:15dvh;overflow:auto;scrollbar-width:thin}
 #aiNames span{display:block;color:var(--gold)}
+#aiSurvey{font-size:11px;color:var(--dim);margin-top:5px}
+#aiSurvey a{display:block;color:var(--dim)}
+#aiNames:has(.aiCandidate){max-height:30dvh}
+.aiCandidate{padding:5px 0;border-bottom:1px solid var(--line)}
+.aiCandidate strong{display:block;color:var(--gold);font-size:13px;font-weight:500}
+.aiCandidate a,.aiCandidate small{font-size:11px;margin-right:8px;letter-spacing:0}
+.aiCandidate a{color:var(--hot);text-decoration:none}
+@media(max-width:740px){
+ #aiNames:has(.aiCandidate){max-height:16dvh}
+ #aiDesk:has(.aiCandidate):has(#aiSetup:not([hidden])){max-height:55dvh}
+}
+
+#aiFold{width:30px;height:30px;border-radius:6px;margin-right:8px;color:var(--hot);background:#8ddfde16}
+#aiDesk.folded{padding:7px 12px}
+#aiDesk.folded :is(#aiSetup,#aiError,#aiAccount){display:none}
+#aiDesk.folded #aiFold{transform:rotate(180deg)}

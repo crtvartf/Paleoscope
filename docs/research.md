@@ -7,12 +7,20 @@ Paleoscope researches sites and catastrophes with one command, `python3 -m paleo
 ## Local field research
 
 1. Choose **AI** in the top bar or the star on a site or monument. Sign in with [OpenRouter](https://openrouter.ai/docs/guides/overview/auth/oauth), add an OpenAI or OpenRouter API key, or use models configured on your local server. A new provider connection defaults to GPT-5.4 mini for text and photos. **Add an API key → Models** accepts separate model IDs. Use `off` as the image model to skip photos.
-2. Click map pins to select or remove individual sites. Or choose **Area** and drag a rectangle. Release to search the selected ground for sites and mapped monuments, including those hidden by filters or grouped into clusters. Your filters stay in place. A new rectangle replaces the previous selection. Escape cancels the drag.
-3. Check the results. Catalogue sites come first, followed by approximate radiocarbon sample locations if the p3k14c index is installed. A sample is a lead to verify. Use the arrows to review groups of five. Enter an optional question and select **Find papers** for the group shown. Scripts search public indexes using names and the question, plus the country for sample leads. **Cached text only** skips external discovery and photo downloads. No model runs during discovery.
+2. Click pins to select individual sites, or choose **Area** and drag a rectangle. Release to search public maps and the atlas. This works even on a blank map. A new rectangle replaces the selection. Escape cancels the drag.
+3. **Candidates** shows possible sites from outside Paleoscope first. The numbers match the markers on the map. Use the chevron to collapse the panel or the arrows to review groups of five. **Local** shows atlas records and approximate radiocarbon sample leads. Enter an optional question and select **Find papers** for the named places in the current group. Scripts search using the names, geographic context and question. Discovery runs no AI.
 4. Review the number of distinct papers, how many have text or abstracts, and how many are links only. Expand the sources to check citations. Other sources such as Wikipedia and datasets are listed separately from the paper count.
-5. Check the estimated model calls and destinations. **Process with AI** sends selected passages and target details to the reader. The optional vision model gets the site name and up to three credited Commons thumbnails per site. This step may incur charges. Photo observations stay unverified and cannot create claims, dates or glyphs. Results stay on this computer pending review. Sample findings go to a separate private report and never create catalogue sites or attach claims to similarly named places.
+5. Check the estimated model calls and destinations. **Process with AI** sends selected passages and target details to the reader. The optional vision model gets the site name and up to three credited Commons thumbnails per site. This step may incur charges. Photo observations stay unverified and cannot create claims, dates or glyphs. Results stay on this computer pending review. Candidate and sample findings go to separate private reports and never create catalogue sites or attach claims to similarly named places.
 
 **Disconnect** ends the local connection. Browser sessions expire after eight hours or a server restart. Disconnecting does not revoke a key at the provider. See [credential handling](../SECURITY.md).
+
+### What the area search covers
+
+A search sends geographic bounds to [OpenStreetMap via Overpass](https://wiki.openstreetmap.org/wiki/Overpass_API) and [Wikidata](https://query.wikidata.org/). It also checks a local copy of the [Pleiades ancient-place gazetteer](https://pleiades.stoa.org/downloads). Select **Cached sources only** before drawing to skip external research requests and photo downloads. Successful map searches are cached for seven days and the gazetteer for thirty days under `local/ai/areas/`.
+
+The search tests representative coordinates against the drawn boundary. It combines matching identifiers and nearby names, so check the source links for aliases or uncertain positions. Unnamed features remain visible with a map link. A mapped ruin may be modern. The location, period and identity still need verification.
+
+For very large areas, the panel asks you to zoom in before querying the two live map services. A search shows up to 500 candidates, with named places first. Provider limits, missing records and approximate coordinates can all affect coverage. Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Wikidata contributors and [Pleiades contributors](https://pleiades.stoa.org/credits).
 
 ### Choose the models
 
