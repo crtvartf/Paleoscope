@@ -194,8 +194,9 @@ def search(view,distance,known,folder,offline):
                 if d is None:continue
                 key=row['references'][0]['url'] if row.get('unnamed') else atlas.folded(row['site'])
                 group=names.setdefault(key,[])
+                # Existing atlas complexes may be represented by a monument several km from their centre.
                 previous=ids.get(row['qid']) or next((p for p in group if
-                    km(row['lat'],row['lon'],p['lat'],p['lon'])<1),None)
+                    km(row['lat'],row['lon'],p['lat'],p['lon'])<(1 if 'references' in p else 3)),None)
                 if previous:
                     if row['qid']:ids[row['qid']]=previous
                     if 'references' in previous:

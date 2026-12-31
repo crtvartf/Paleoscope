@@ -54,6 +54,13 @@ class PublicArea(unittest.TestCase):
         with self.assertRaises(ValueError):self.work.resolve(dict(lead='map-fake'))
         with self.assertRaises(ValueError):self.work.resolve(dict(lead=temple['lead'],site='Injected'))
 
+    def test_nearby_catalogue_location_does_not_reappear_as_a_discovery(self):
+        # A gazetteer and the atlas can represent the same complex with different coordinates.
+        known=[dict(site='Test village',lat=.12,lon=.1)]
+        with patch.object(search,'download',side_effect=self.fetch):
+            data=search.search(self.view,workspace.map_distance(self.view),known,self.home,False)
+        self.assertNotIn('Test village',[row['site'] for row in data['candidates']])
+
     def test_outage_and_empty_cache_are_explicit(self):
         with patch.object(search,'download',side_effect=AssertionError):
             data=self.work.survey(self.view,True)
