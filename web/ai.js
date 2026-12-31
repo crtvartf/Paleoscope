@@ -283,7 +283,7 @@ function card(section,item){
       if(!link)continue
       const a=append(details,'a',(row.title||row.label||row.caption||link.href.replace(/^https?:\/\//,''))+' ↗')
       a.href=link.href;a.rel='noopener';a.target='_blank'
-      const note=[row.kind,row.locator,row.credit].filter(Boolean).join(' · ')
+      const note=[row.origin,row.kind,row.locator,row.credit].filter(Boolean).join(' · ')
       if(note)append(details,'em',note)
       for(const observation of row.visible||[])append(details,'p',observation)
     }
@@ -293,7 +293,8 @@ function card(section,item){
   list('Photos',item.photos)
   list('Unverified observations',item.visionLeads)
   list('Further reading',item.leads)
-  if(item.unavailable?.length)append(box,'em','Unavailable · '+item.unavailable.join(', '))
+  const misses=item.unavailable?.filter(name=>!item.indexes?.[name])
+  if(misses?.length)append(box,'em','Unavailable · '+misses.join(', '))
   if(item.failedCalls)append(box,'em','Failed text requests · '+item.failedCalls)
   if(item.unassessed)append(box,'em','Photos skipped · '+item.unassessed)
   if(item.path)append(box,'em','Saved privately · '+item.path)
@@ -308,6 +309,8 @@ function show(data){
   const n=items.reduce((sum,s)=>sum+(s.planned_calls||0),0)
   const count=items.reduce((sum,s)=>sum+(s.claims||0),0)
   const {found,readable}=papers(items)
+  const other=new Set(items.flatMap(i=>[...(i.leads||[]),...i.sources])
+    .filter(s=>s.url&&['dataset','archive','report','book','reference','check location'].includes(s.kind)).map(s=>s.url)).size
   const partial=items.some(i=>i.unavailable?.length||i.failed&&i.planned_calls===undefined)
   const summary=!found&&partial?'Paper search incomplete':found+(found===1?' paper':' papers')+' found'
   el('aiProgress').textContent=({searching:'Finding papers…',ready:summary,running:'Researching…',
@@ -318,10 +321,24 @@ function show(data){
     append(cards,'p',readable+' with text or abstracts'+(links?' · '+links+(links===1?' link only':' links only'):''))
   }
   if(ready||phase==='empty'){
+    if(other)append(cards,'p',other+(other===1?' other record':' other records'))
     if(!found)append(cards,'p',partial?'Some sources were unavailable. Try again or select other sites.':
       'No matching papers for these sites. Try another group or a broader area.')
     if(!ready&&found&&!readable)append(cards,'p','Only citations are available. AI needs readable text or photos.')
     if(ready&&!readable)append(cards,'p','AI can review the other sources or photos listed below.')
+  }
+  const coverage=new Map()
+  for(const item of items){
+    for(const [name,state] of Object.entries(item.indexes||{})){
+      if(!coverage.has(name))coverage.set(name,new Set())
+      coverage.get(name).add(state)
+    }
+  }
+  if(coverage.size){
+    const details=append(cards,'details')
+    const limited=[...coverage.values()].some(states=>states.has('rate limited')||states.has('unavailable')||states.has('timed out'))
+    append(details,'summary','Research indexes · '+coverage.size+(limited?' · partial':''))
+    for(const [name,states] of coverage)append(details,'p',name+' · '+[...states].join(', '))
   }
   if(data.topic)append(cards,'p',data.topic)
   for(const item of items)card(cards,item)

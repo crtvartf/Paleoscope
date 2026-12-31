@@ -252,7 +252,7 @@ class Workspace:
         return item.get('lead'),item['site']
 
     def study(self,item,send=False):
-        options=dict(send=send,source_db=self.db,topic=self.job['topic'],packet=self.plan[self.key(item)] if send else None)
+        options=dict(send=send,index_home=self.home/'sources',topic=self.job['topic'],packet=self.plan[self.key(item)] if send else None)
         if 'lead' in item:
             return explore.explore_lead(item,offline=self.job['sources']=='offline',**options)
         # resolve() already matched the public record. Avoid rebuilding the catalogue for each site.
@@ -266,7 +266,7 @@ class Workspace:
         with self.lock:
             item.update(sources=plan.get('citations') or [dict(url=u) for u in plan['sources']],
                         planned_calls=plan['planned_calls'],leads=plan.get('leads',[]),
-                        unavailable=plan.get('unavailable',[]),photos=plan.get('photos',[]))
+                        indexes=plan.get('indexes',{}),unavailable=plan.get('unavailable',[]),photos=plan.get('photos',[]))
             if not item['sources'] and not item['photos']:
                 item.update(status='No readable sources',failed=True)
                 return

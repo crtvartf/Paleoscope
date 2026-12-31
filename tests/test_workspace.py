@@ -257,25 +257,21 @@ class Research(unittest.TestCase):
         self.assertEqual(post(origin,action='site-claims'),400)  # review tiers are gone
 
 class Discovery(unittest.TestCase):
-    def test_candidate_uses_local_papers_first_and_widens_overly_specific_search(self):
+    def test_candidate_uses_public_index_and_widens_overly_specific_search(self):
         with tempfile.TemporaryDirectory() as tmp:
-            db=Path(tmp)/'sources.sqlite'
-            conn=atlas.database(db)
-            with conn:
-                r.add(conn,'Giza','https://doi.org/10.0000/test','Archaeology of Abusir',
-                      'The excavations at Abusir revealed a tomb with a large stone door.',
-                      kind='abstract',credit='Author')
-                r.add(conn,'Giza','https://example.org/private','Abusir','Private notes about Abusir')
-                r.add(conn,'Petra','https://example.org/far','Survey','Excavations at Abusir revealed a different site.',
-                      kind='abstract',credit='Author')
-            conn.close()
+            from paleoscope import source_index
+            source_index.store(Path(tmp),'OpenAlex','page',[
+                dict(url='https://doi.org/10.0000/test',title='Archaeology of Abusir',
+                     body='The excavations at Abusir revealed a tomb with a large stone door. The entrance was sealed during a later phase.',
+                     kind='abstract',credit='Author')])
             item=dict(site='Archaeological site of Abusir',country='Egypt',lat=29.9,lon=31.2,lead='map-one',references=[],kind='site')
             def search(name,query,**kw):
                 self.assertEqual(name,'Abusir')
                 return dict(docs=[],leads=[],unavailable=['DataCite'])
-            with patch.object(explore.open_sources,'gather',side_effect=search),patch.object(r,'chat') as model:
+            with patch.object(explore.open_sources,'gather',side_effect=search),patch.object(r,'chat') as model, \
+                    patch.object(source_index,'fetch',return_value=[]):
                 info=explore.explore_lead(item,topic='When was the door found?',offline=False,
-                                          packet=None,send=False,source_db=db)
+                                          packet=None,send=False,index_home=Path(tmp))
                 self.assertGreater(info['planned_calls'],0)
                 self.assertEqual(info['sources'],['https://doi.org/10.0000/test'])
                 model.assert_not_called()

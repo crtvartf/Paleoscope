@@ -395,6 +395,10 @@ def openalex_papers(site,query,*,extra=None):
     key=_optional_key('OPENALEX_API_KEY','OPENALEX')   # optional: a free key raises the daily allowance
     if key:params+='&'+urlencode(dict(api_key=key))
     papers=request('https://api.openalex.org/works?'+params,quota=True)['results']
+    return _kept(site,alex_rows(papers),extra)
+
+
+def alex_rows(papers):
     rows=[]
     for p in papers:
         index=p.get('abstract_inverted_index') or {}
@@ -405,7 +409,7 @@ def openalex_papers(site,query,*,extra=None):
         rows.append(dict(url=url,title=p.get('title'),body=' '.join(w for pos,w in words),doi=p.get('doi'),
                          retracted=p.get('is_retracted'),year=p.get('publication_year'),
                          authors=[(a.get('author') or {}).get('display_name') for a in p.get('authorships',[])]))
-    return _kept(site,rows,extra)
+    return rows
 
 
 def europepmc_papers(site,query,*,extra=None):
@@ -436,39 +440,52 @@ def semanticscholar_papers(site,query,*,extra=None):
     params=urlencode(dict(query=query or site,limit=20,fields='title,abstract,year,authors,externalIds,url'))
     data=json.loads(_fetch('https://api.semanticscholar.org/graph/v1/paper/search?'+params,
                            headers={'x-api-key':api_key('SEMANTIC_SCHOLAR_API_KEY'),'Accept':'application/json'}))
+    return _kept(site,semantic_rows(data),extra)
+
+
+def semantic_rows(data):
     rows=[]
     for p in data.get('data') or []:
         doi=_doi((p.get('externalIds') or {}).get('DOI'))
         rows.append(dict(url=doi or p.get('url') or '',title=p.get('title'),body=_clean(p.get('abstract')),doi=doi,
                          year=p.get('year'),authors=[a.get('name') for a in p.get('authors') or []]))
-    return _kept(site,rows,extra)
+    return rows
 
 
 def core_papers(site,query,*,extra=None):
     params=urlencode(dict(q=query or site,limit=20))
     data=json.loads(_fetch('https://api.core.ac.uk/v3/search/works?'+params,
                            headers={'Authorization':'Bearer '+api_key('CORE_API_KEY'),'Accept':'application/json'}))
+    return _kept(site,core_rows(data),extra)
+
+
+def core_rows(data):
     rows=[]
     for p in data.get('results') or []:
         doi=_doi(p.get('doi'))
         rows.append(dict(url=doi or (f"https://core.ac.uk/works/{p['id']}" if p.get('id') else ''),title=p.get('title'),
                          body=_clean(p.get('abstract')),doi=doi,year=p.get('yearPublished'),
                          authors=[a.get('name') for a in p.get('authors') or []]))
-    return _kept(site,rows,extra)
+    return rows
 
 
 def arxiv_papers(site,query,*,extra=None):
+    params=urlencode(dict(search_query=f'all:"{site}"',max_results=20))
+    feed=_fetch('https://export.arxiv.org/api/query?'+params,headers={'Accept':'application/atom+xml'})
+    return _kept(site,arxiv_rows(feed),extra)
+
+
+def arxiv_rows(feed):
     import xml.etree.ElementTree as ET
     ns={'a':'http://www.w3.org/2005/Atom'}
-    params=urlencode(dict(search_query=f'all:"{site}"',max_results=20))
-    feed=ET.fromstring(_fetch('https://export.arxiv.org/api/query?'+params,headers={'Accept':'application/atom+xml'}))
+    feed=ET.fromstring(feed)
     rows=[]
     for e in feed.findall('a:entry',ns):
         url=(e.findtext('a:id','',ns) or '').strip().replace('http://','https://',1)
         rows.append(dict(url=url,title=_clean(e.findtext('a:title','',ns)),body=_clean(e.findtext('a:summary','',ns)),
                          year=(e.findtext('a:published','',ns) or '')[:4] or None,
                          authors=[_clean(a.findtext('a:name','',ns)) for a in e.findall('a:author',ns)]))
-    return _kept(site,rows,extra)
+    return rows
 
 
 # (name, search function, key it needs or None). OpenAlex first; the rest stand in while its allowance is spent.

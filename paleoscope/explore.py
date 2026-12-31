@@ -12,7 +12,7 @@ import argparse, json, logging, os, re, sqlite3, statistics, sys, tempfile, time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urlencode, urlsplit
-from . import area_search, atlas, curiosity, curiosity_v3, describe, eras, flagship, open_sources
+from . import area_search, atlas, curiosity, curiosity_v3, describe, eras, flagship, open_sources, source_index
 from . import dataset as ds
 from . import research as r
 
@@ -245,43 +245,54 @@ def _has_tavily():
         return False
 
 
-def _papers(site, query, offline, source_db, *, catalogue=False, location=None):
-    warnings = []
-    try:
-        docs, links = open_sources.local_sources(site, source_db, catalogue=catalogue, location=location)
-    except sqlite3.Error:
-        docs, links = [], []
-        warnings.append('Local library')
-    if catalogue:
-        cached, _ = curiosity.load_flagship_site(site, flagship.HOME)
-        docs.extend(cached)
-    # A specific question can hide relevant papers. Retry with the place alone.
+def _papers(site, query, offline, index_home, *, catalogue=False):
+    docs, links, warnings, indexes, blocked = [], [], [], {}, set()
+    if index_home is not None:
+        try:
+            primary = source_index.find(site,index_home,offline=offline,timeout=10)
+            docs, links = primary['docs'], primary['leads']
+            indexes, blocked = primary['indexes'], primary['blocked']
+            warnings.extend(primary['unavailable'])
+        except sqlite3.Error:
+            warnings.append('Research index')
+    elif catalogue:
+        # Legacy CLI packets are separate from the public discovery workspace.
+        docs, _ = curiosity.load_flagship_site(site, flagship.HOME)
     for term in dict.fromkeys([query, '']):
         packet = open_sources.gather(site, term, offline=offline)
+        blocked.update(packet.get('blocked',[]))
         docs.extend(packet['docs'])
-        fresh = packet['leads']
-        if not catalogue:
-            fresh = candidate_links(site,fresh)
-        links = [*fresh, *links]
+        links.extend(candidate_links(site,packet['leads']))
         warnings.extend(packet['unavailable'])
-        if (offline or any(d.get('kind') in ('article','abstract') and 'wikipedia.org/' not in d['url'] for d in docs)
+        if index_home is not None and not offline:
+            try:
+                source_index.supplement(index_home,site,packet)
+            except sqlite3.Error:
+                warnings.append('Research index')
+            for name in ('Crossref','Europe PMC','DataCite'):
+                indexes[name] = 'unavailable' if name in warnings else 'searched'
+        if (offline or any(d.get('kind') in ('article','abstract','report') and 'wikipedia.org/' not in d['url'] for d in docs)
                 or any(d['kind']=='paper' for d in links)
                 or {'Crossref','Europe PMC'}.issubset(warnings)):
             break
+    docs = [d for d in docs if d['url'].casefold().rstrip('/') not in blocked]
     docs.sort(key=lambda d: d.get('kind')!='article')
-    seen = {d['url'].casefold().rstrip('/') for d in docs}
+    seen = blocked | {d['url'].casefold().rstrip('/') for d in docs}
+    titles = {atlas.folded(d['title']) for d in docs}
     leads = []
     for row in links:
         key = row['url'].casefold().rstrip('/')
-        if key not in seen:
+        title = atlas.folded(row['title'])
+        if key not in seen and title not in titles:
             leads.append(row)
             seen.add(key)
-    return dict(docs=docs, leads=leads, unavailable=list(dict.fromkeys(warnings)))
+            titles.add(title)
+    return dict(docs=docs, leads=leads, unavailable=list(dict.fromkeys(warnings)),indexes=indexes)
 
 
-def _open_packet(site, topic, offline, evidence, source_db=None):
+def _open_packet(site, topic, offline, evidence, index_home=None):
     supplied = open_sources.supplied(site, evidence) if evidence else []
-    packet = _papers(site,topic,offline,source_db,catalogue=True)
+    packet = _papers(site,topic,offline,index_home,catalogue=True)
     packet['docs'] = [*supplied, *packet['docs']]
     urls = {d['url'].casefold() for d in supplied}
     packet['leads'] = [lead for lead in packet['leads'] if lead['url'].casefold() not in urls]
@@ -307,7 +318,25 @@ def candidate_links(name, rows):
             yield row
 
 
-def explore_lead(item, *, topic, offline, packet, send, source_db=None):
+def check_location(packet,name,country):
+    """For ambiguous area hits, keep unlocated material as links for human review."""
+    if not country or len(name.split())!=1:
+        return
+    local = atlas.folded(country)
+    qualifier = re.compile(r'(?i:\b'+re.escape(name)+r')\s*[(,–-]\s*([A-ZÀ-Þ][^\W\d_]{3,})')
+    places = {atlas.folded(p) for d in packet['docs'] for p in qualifier.findall(d['title']+' '+d['body'])}
+    if local not in places or len(places)<2:
+        return
+    supported = []
+    for doc in packet['docs']:
+        if atlas.site_pattern(country).search(atlas.folded(doc['title']+' '+doc['body'])):
+            supported.append(doc)
+        else:
+            packet['leads'].append(dict(url=doc['url'],title=doc['title'],kind='check location',origin=doc.get('origin')))
+    packet['docs'] = supported
+
+
+def explore_lead(item, *, topic, offline, packet, send, index_home=None):
     """Keep unverified geographic evidence separate from similarly named sites."""
     site = item['site']
     candidate = 'references' in item
@@ -319,17 +348,19 @@ def explore_lead(item, *, topic, offline, packet, send, source_db=None):
         query = f"{location} archaeology {topic}".strip()
         fields = ('references','kind') if candidate else ('lab','samples')
         name = re.sub(r'^(?:zona arqueol[oó]gica|archaeological site of)\s+', '', site, flags=re.I) if candidate else site
-        packet = dict(_papers(name,query,offline,source_db,location=(item['lat'],item['lon'])),
+        packet = dict(_papers(name,query,offline,index_home),
                       site=site,search_name=name,photos=[])
+        if candidate:
+            check_location(packet,name,location)
         packet[kind] = {k:item[k] for k in ('lead','country','lat','lon',*fields)}
     if packet[kind]['lead'] != item['lead']:
         raise ValueError('Preview the lead again')
     return _open_site(site,topic=topic,offline=offline,evidence=None,packet=packet,vision=False,send=send)
 
 
-def _open_site(site, *, topic, offline, evidence, packet, vision, send, source_db=None):
+def _open_site(site, *, topic, offline, evidence, packet, vision, send, index_home=None):
     if packet is None:
-        packet = _open_packet(site, topic, offline, evidence, source_db)
+        packet = _open_packet(site, topic, offline, evidence, index_home)
     if packet['site'] != site:
         raise ValueError('Preview the chosen site again')
     vision = bool(vision and not offline and packet['photos'] and r.model_config('vision'))
@@ -339,11 +370,12 @@ def _open_site(site, *, topic, offline, evidence, packet, vision, send, source_d
                               vision=vision, questions=[topic] if topic else [])
     report['leads'] = packet['leads']
     report['unavailable'] = packet['unavailable']
+    report['indexes'] = packet.get('indexes',{})
     report['question'] = topic
     docs = report['sourceDocuments']
     info = dict(site=site, wikipedia=None, sources=[d['url'] for d in docs], models=report['models'],
-                citations=[dict(url=d['url'],title=d['title'],credit=d['credit'],locator=d['locator'],kind=d['kind']) for d in docs],
-                leads=packet['leads'], unavailable=packet['unavailable'],
+                citations=[dict(url=d['url'],title=d['title'],credit=d['credit'],locator=d['locator'],kind=d['kind'],origin=d.get('origin')) for d in docs],
+                leads=packet['leads'], unavailable=packet['unavailable'], indexes=packet.get('indexes',{}),
                 photos=packet['photos'][:VISION_LIMIT] if vision else [])
     if not send:
         return dict(info, planned_calls=planned_calls(report, vision=vision),packet=packet)
@@ -365,7 +397,7 @@ def _open_site(site, *, topic, offline, evidence, packet, vision, send, source_d
 
 
 def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, sites=None, confirmed_only=False,
-                 topic='', sources='classic', evidence=None, packet=None, source_db=None):
+                 topic='', sources='classic', evidence=None, packet=None, index_home=None):
     """Research one site with Curiosity v3. A dry run (send false) spends nothing and writes no research file;
     it may cache a free seed packet (Wikipedia and OpenAlex) when none exists yet. With confirmed_only a paid run
     of a site whose article would come from a search hit is skipped (returns {site, skipped}) before any call.
@@ -373,12 +405,14 @@ def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, si
     if sources != 'classic':
         if sources not in ('free', 'offline') or dataset:
             raise ValueError('Free and offline research write only to the private layer')
+        if sources=='free' and index_home is None:
+            index_home = source_index.HOME
         catalogue = known_sites() if sites is None else sites
         site = next((s['name'] for s in catalogue if atlas.folded(s['name'])==atlas.folded(name.strip())), None)
         if not site:
             raise ValueError('Choose an existing site or area record')
         return _open_site(site,topic=topic,offline=sources=='offline',evidence=evidence,packet=packet,
-                          vision=vision,send=send,source_db=source_db)
+                          vision=vision,send=send,index_home=index_home)
     found = resolve(name, known_sites() if sites is None else sites, fetch=fetch)
     site = found['site']
     wiki = found['wikipedia']

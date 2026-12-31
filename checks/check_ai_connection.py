@@ -51,7 +51,7 @@ def model(url,body,key):
     return dict(choices=[dict(message=dict(content='{"claims":[]}'))])
 
 
-def packet(site,topic,offline,evidence,source_db):
+def packet(site,topic,offline,evidence,index_home):
     assert not offline
     if site!='Giza':return dict(site=site,docs=[],photos=[],leads=[],unavailable=[])
     doc=dict(title='Giza survey',url='https://doi.org/10.0000/example',kind='abstract',

@@ -8,13 +8,30 @@ Paleoscope researches sites and catastrophes with one command, `python3 -m paleo
 
 1. Choose **AI** in the top bar or the star on a site or monument. Select **Continue with ChatGPT**, sign in with [OpenRouter](https://openrouter.ai/docs/guides/overview/auth/oauth), add an OpenAI or OpenRouter API key, or use models configured on your local server. OpenRouter sign-in and API keys default to GPT-5.4 mini for text and photos. **Add an API key → Models** accepts separate model IDs. Use `off` as the image model to skip photos.
 2. Click pins to select individual sites, or choose **Area** and drag a rectangle. Release to search public maps and the atlas. This works even on a blank map. A new rectangle replaces the selection. Escape cancels the drag.
-3. **Candidates** shows possible sites from outside Paleoscope first. The numbers match the markers on the map. Use the arrows to review groups of five. **Local** shows atlas records and approximate radiocarbon sample leads. Enter an optional question and select **Find papers** for the named places in the current group. Paleoscope checks the local research database, cached sources and open indexes before any model runs. For papers filed under another site more than 150 km away, the local search requires a title match as well as a mention in the text. If a detailed search finds no papers, the search retries with the place name alone.
-4. Review the number of distinct papers, how many have text or abstracts, and how many are links only. Expand the sources to check citations. Other sources such as Wikipedia and datasets are listed separately from the paper count.
+3. **Candidates** shows possible sites from outside Paleoscope first. The numbers match the markers on the map. Use the arrows to review groups of five. **Local** shows atlas records and approximate radiocarbon sample leads. Enter an optional question and select **Find papers** for the named places in the current group. Paleoscope searches the [public research indexes](#public-research-indexes) without calling a model.
+4. Review the paper count and how many papers have text or abstracts. Expand **Research indexes** to check coverage and **Sources** to inspect citations. **Further reading** includes links without readable text. Datasets, archival records and reports are counted separately. Check ambiguous names against the map, especially when two places share a name.
 5. Check the estimated model calls and destinations. **Process with AI** sends selected passages and target details to the reader. The optional vision model gets the site name and up to three credited Commons thumbnails per site. This step may incur charges. Photo observations stay unverified and cannot create claims, dates or glyphs. Results stay on this computer pending review. Candidate and sample findings go to separate private reports and never create catalogue sites or attach claims to similarly named places.
 
 [ChatGPT sign-in](https://developers.openai.com/siwc/token-sharing-open-source/sign-in) works on the local preview. If needed, install `python -m pip install 'PyJWT[crypto]>=2.10.1,<3'` in the environment running the server. Select an available model after signing in. **Process with AI** uses your eligible ChatGPT plan or credits and sends the question with relevant passages. You can manage usage in ChatGPT settings.
 
 **Disconnect** ends the local connection and requests revocation of a ChatGPT session. Browser sessions expire after eight hours or a server restart. Disconnecting does not revoke a key at the provider. See [credential handling](../SECURITY.md).
+
+### Public research indexes
+
+**Find papers** uses a shared, searchable catalogue of public titles, abstracts, report descriptions and archive links. It refreshes each selected name across OpenAlex, CORE, Semantic Scholar, [ADS](https://archaeologydataservice.ac.uk/about/policies/metadata/metadata-services/) and tDAR via DataCite, [Open Context](https://opencontext.org/about/services), [JOAD](https://openarchaeologydata.metajnl.com/) via Crossref, Harvard Dataverse and arXiv. Crossref, Europe PMC and DataCite also search with the question and any geographic context. If needed, a narrower query is retried with just the name. Private research notes stay out of this catalogue.
+
+The preview combines results for the selected sites. **Indexed** means a recent lookup was reused. **Searched** includes a completed search with no matches. **Partial** means at least one service was unavailable, timed out or rate limited. Earlier indexed records remain searchable. A slow response can add records for the next preview. Name searches are reused for seven days. CORE and Semantic Scholar can use their optional keys. Free discovery uses OpenAlex anonymously.
+
+To prepare a new installation or expand coverage before using the map, run any of these commands from the project directory.
+
+```sh
+python3 -m paleoscope.index_sources
+python3 -m paleoscope.index_sources --only ADS --pages 10
+python3 -m paleoscope.index_sources --site "Stonehenge" --site "Petra"
+python3 -m paleoscope.index_sources --stats
+```
+
+The first command reads the [tDAR sitemaps](https://core.tdar.org/sitemap/sitemap_index.xml), JOAD journal metadata and up to five pages per feed from ADS, tDAR, Open Context, OpenAlex and Europe PMC. Completed bulk pages are reused for 30 days. Add `--refresh` to rebuild those pages sooner. The SQLite FTS5 catalogue in `local/ai/sources/` is private to this installation. Counts are by provider and URL. A work can appear in several indexes. A tDAR sitemap entry is a link only. Coverage is partial and does not include full repository snapshots or the S2ORC corpus.
 
 ### What the area search covers
 
@@ -49,7 +66,7 @@ python3 -m paleoscope.explore Doggerland --sources free --topic "river channels"
 python3 -m paleoscope.explore Giza --evidence local/excerpts.json
 ```
 
-**Free** searches [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/), [Europe PMC](https://europepmc.org/RestfulWebService) and [DataCite](https://support.datacite.org/docs/rate-limit) without keys. These services have rate limits. Each query uses at most three index searches and tries the first revision of up to two open articles in the [PMC archive](https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/). The reader gets attributed abstracts, matching passages and captions from DOI-checked CC BY 4.0 articles, and existing cached site texts. A metadata hit or a dataset link remains further reading. Related dataset versions count once.
+**Free** uses the [public research indexes](#public-research-indexes) and checks up to two open articles per query in the [PMC archive](https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/). The reader gets attributed abstracts, report and book descriptions, and matching passages and captions from DOI-checked CC BY 4.0 articles. Dataset links and title-only matches remain further reading.
 
 **Offline** uses cached texts for the same query and existing site packets. It skips source requests and downloads. With `--send` it still contacts the selected reader. Choose a loopback reader for fully local use. Search responses are cached for seven days under `local/ai/open/`. Offline mode can reuse older copies. Both modes require an existing record and write only to the local layer. Area records such as Doggerland keep their own identity. The optional SQLite queue only covers the base catalogue.
 
@@ -78,7 +95,7 @@ CORE_API_KEY=
 - [OpenRouter](https://openrouter.ai/docs/api/reference/authentication) inspects up to three site photographs per run. Skip this with `--no-vision`.
 - [Tavily](https://tavily.com/) is optional web search for extra leads. Free and offline discovery skip Tavily even when configured.
 - [OpenAlex](https://openalex.org/) supplies papers for classic discovery. Empty responses, exhausted quotas and outages trigger fallbacks. Only nonempty OpenAlex results are cached for reuse by the discovery step.
-- Fallback paper sources, in order: [Europe PMC](https://europepmc.org/RestfulWebService) and [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) (no key; Crossref is asked without a contact address), [Semantic Scholar](https://www.semanticscholar.org/product/api) (used only with `SEMANTIC_SCHOLAR_API_KEY`, sent as a header), [CORE](https://core.ac.uk/services/api) (used only with `CORE_API_KEY`) and [arXiv](https://info.arxiv.org/help/api/) (no key). Coverage of archaeology is thinner than OpenAlex's, especially on Crossref and arXiv.
+- Classic discovery tries these fallback paper sources in order. [Europe PMC](https://europepmc.org/RestfulWebService) and [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) (no key; Crossref is asked without a contact address), [Semantic Scholar](https://www.semanticscholar.org/product/api) (used only with `SEMANTIC_SCHOLAR_API_KEY`, sent as a header), [CORE](https://core.ac.uk/services/api) (used only with `CORE_API_KEY`) and [arXiv](https://info.arxiv.org/help/api/) (no key). Coverage of archaeology is thinner than OpenAlex's, especially on Crossref and arXiv.
 
 Variables set in your shell take precedence over the file, including an explicitly empty variable. Use one literal value per line, optionally quoted, with no shell expansion or inline comments. Keys are read when a command needs them, so no restart is required. The server never sends these settings back to the browser as keys. Never paste keys into a site, source, prompt or issue.
 

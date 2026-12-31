@@ -46,6 +46,7 @@ with sync_playwright() as pw:
                 assert body['session']=='local' and body['targets']==[{'site':'Giza'}]
                 job.update(phase='ready',models=dict(text=dict(host='localhost',model='reader')),items=[dict(
                     site='Giza',status='Ready',planned_calls=4,
+                    indexes={'OpenAlex':'searched','Semantic Scholar':'rate limited'},
                     sources=[dict(url='https://example.org/a',kind='abstract'),dict(url='https://example.org/b')],
                     leads=[dict(url='https://example.org/A',kind='paper'),dict(url='https://example.org/c',kind='paper'),
                            dict(url='https://example.org/d',kind='dataset')])])
@@ -94,6 +95,9 @@ with sync_playwright() as pw:
         assert '2 papers found' in text and '1 with text' in text and '1 link' in text,text
         assert 'Process with AI' in text
         assert 'example.org' not in text and 'localhost' in text and 'reader' not in text,text
+        assert 'Research indexes · 2 · partial' in text,text
+        page.locator('#aiCards summary',has_text='Research indexes').click()
+        assert 'OpenAlex · searched' in page.inner_text('#aiReview')
         page.click('#aiCards article summary')
         text=page.inner_text('#aiReview')
         assert 'example.org/a' in text and 'example.org/b' in text and 'About 4 model' in text,text
