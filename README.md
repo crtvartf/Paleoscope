@@ -45,7 +45,7 @@ The atlas runs on the Python standard library and plain JavaScript. The core map
 ## Go further
 
 - [Using the atlas](docs/atlas.md) covers map controls, evidence, comparisons and personal research.
-- [Research tools](docs/research.md) explains how to study videos, add sources and run optional automated research using your own paid API keys.
+- [Research tools](docs/research.md) explains how to study videos, add sources and explore open sources with your choice of text and image models.
 - [Data and methods](docs/data.md) describes the catalogue and its sources. The guides to [coastlines and ice](docs/atlas.md#glaciers-and-past-coastlines), [ancient waterways](docs/rivers.md) and [Doggerland](docs/doggerland.md) explain how to interpret the map.
 - [Security and privacy](SECURITY.md) explains what stays on your device and when the atlas contacts external services.
 

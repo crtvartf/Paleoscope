@@ -105,11 +105,12 @@ class Chain(unittest.TestCase):
                 r.paper_search('Avebury', 'Avebury henge')
             s2.assert_called_once()
 
-    def test_an_empty_answer_is_an_answer(self):
+    def test_empty_openalex_continues_to_fallback(self):
         with patch.object(r, 'openalex_papers', return_value=iter([])), \
-                patch.object(r, 'europepmc_papers') as epmc:
-            self.assertEqual(r.paper_search('Avebury', 'Avebury henge'), [])
-        epmc.assert_not_called()
+                patch.object(r, 'europepmc_papers', return_value=[dict(title=str(i),url=str(i)) for i in range(4)]) as epmc:
+            self.assertEqual(len(r.paper_search('Avebury', 'Avebury henge')), 4)
+        epmc.assert_called_once()
+        self.assertEqual(r.last_source,'europepmc')
 
     def test_fallbacks_pool_until_enough_papers_and_skip_repeats(self):
         def rows(*urls):

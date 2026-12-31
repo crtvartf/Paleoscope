@@ -74,7 +74,7 @@ def check_dataset(paths=None):
 
 # ---- the writer ----------------------------------------------------------------------------------------------
 
-def draft(site, *, claims, names=(), places=(), features=(), current='', send=False, provider='venice', kind='site'):
+def draft(site, *, claims, names=(), places=(), features=(), current='', send=False, provider=None, kind='site'):
     """Ask the writer for a description of one site, or with kind='event' of one catastrophe (its claims carry
     a stance, not a kind). Dry run unless send. Returns {'text', 'problems', 'input'}: text is None on a dry run
     or when both attempts fail the checks."""
@@ -92,18 +92,15 @@ def draft(site, *, claims, names=(), places=(), features=(), current='', send=Fa
         return dict(text=None, problems=[], input=data)
     facts = ' '.join(c.get('note', '') + ' ' + c.get('quote', '') for c in claims) + ' ' + ' '.join(
         map(str, [*places, *features]))
-    base, model = r.WORKERS[provider]
     messages = [dict(role='system', content=EVENT_RULES if event else RULES),
                 dict(role='user', content=json.dumps(data, ensure_ascii=False))]
     limit = '450 characters' if event else '500 characters and four sentences'
     problems = []
     for attempt in range(2):
-        payload = dict(model=model, max_completion_tokens=1200, temperature=0.2, messages=messages,
+        payload = dict(max_completion_tokens=1200, temperature=0.2, messages=messages,
                        response_format=dict(type='json_schema',
                                             json_schema=dict(name='description', strict=True, schema=SCHEMA)))
-        if provider == 'venice':
-            payload.update(reasoning_effort='none', venice_parameters={'include_venice_system_prompt': False})
-        result = r.request(base + '/chat/completions', payload, provider.upper() + '_API_KEY')
+        result = r.chat('text', payload, provider=provider)
         content = result['choices'][0]['message']['content']
         try:
             text = ' '.join(str(json.loads(content)['text']).split())

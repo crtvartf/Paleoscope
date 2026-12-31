@@ -35,8 +35,8 @@ with sync_playwright() as pw:
             seen.append(body)
             action=body['action']
             if action=='preview':
-                assert set(body)=={'action','targets'},body
-                job.update(phase='ready',items=[dict(site=t['site'],status='Ready',planned_calls=4,
+                assert body['topic']=='Shaft depth' and not body['offline'],body
+                job.update(phase='ready',models=dict(text=dict(host='localhost',model='reader')),items=[dict(site=t['site'],status='Ready',planned_calls=4,
                     sources=[dict(url='https://example.org/a'),dict(url='https://example.org/b')]) for t in body['targets']])
             elif action=='run':
                 job.update(phase='done',items=[dict(i,status='Done',claims=3,seconds=12.4,cost=0.0213,path='local/x.json')
@@ -46,10 +46,14 @@ with sync_playwright() as pw:
         page.evaluate("document.dispatchEvent(new CustomEvent('researcharea'))")
         page.wait_for_selector('#aiDesk[open]')
         assert not page.locator('#aiFocus,#aiDepth').count()
+        page.fill('#aiQuestion','Shaft depth')
         page.click('#aiPreview')
         page.wait_for_selector('#aiRun:visible')
         text=page.inner_text('#aiReview')
-        assert 'example.org/a' in text and 'example.org/b' in text and 'Up to 4 billable' in text,text
+        assert 'example.org' not in text and 'localhost' in text and 'reader' not in text,text
+        page.click('#aiCards article summary')
+        text=page.inner_text('#aiReview')
+        assert 'example.org/a' in text and 'example.org/b' in text and 'About 4 model' in text,text
         assert not [b for b in seen if b['action']=='run']
         page.click('#aiRun')
         page.locator('#aiCards',has_text='3 claims').wait_for()

@@ -98,12 +98,27 @@ function card(section,item){
     if(typeof item.cost==='number')parts.push('$'+item.cost.toFixed(4))
     append(box,'p',parts.join(' · '))
   }
-  item.sources.forEach((s,i)=>{
-    const href=citation(s.url)
-    if(!href)return
-    const a=append(box,'a','['+(i+1)+'] '+s.url.replace(/^https?:\/\//,'')+' ↗')
-    a.href=href;a.rel='noopener';a.target='_blank'
-  })
+  function list(title,rows){
+    if(!rows?.length)return
+    const details=append(box,'details')
+    append(details,'summary',title+' · '+rows.length)
+    for(const row of rows){
+      const link=citation(row.url||row.image)
+      if(!link)continue
+      const a=append(details,'a',(row.title||row.label||row.caption||link.href.replace(/^https?:\/\//,''))+' ↗')
+      a.href=link.href;a.rel='noopener';a.target='_blank'
+      const note=[row.kind,row.locator,row.credit].filter(Boolean).join(' · ')
+      if(note)append(details,'em',note)
+      for(const observation of row.visible||[])append(details,'p',observation)
+    }
+  }
+  list('Sources',item.sources)
+  list('Photos',item.photos)
+  list('Unverified observations',item.visionLeads)
+  list('Further reading',item.leads)
+  if(item.unavailable?.length)append(box,'em','Unavailable · '+item.unavailable.join(', '))
+  if(item.failedCalls)append(box,'em','Failed text requests · '+item.failedCalls)
+  if(item.unassessed)append(box,'em','Photos skipped · '+item.unassessed)
   if(item.path)append(box,'em','Saved privately · '+item.path)
 }
 function show(data){
@@ -118,10 +133,17 @@ function show(data){
   const count=items.reduce((sum,s)=>sum+(s.claims||0),0)
   el('aiProgress').textContent=({searching:'Finding sources…',ready:'Source preview',running:'Researching…',
     done:count+(count===1?' claim':' claims')+' added',cancelled:'Research stopped',empty:'No sources ready',stopping:'Stopping…'})[phase]
-  append(cards,'h3','Sites · '+items.length)
+  if(data.topic)append(cards,'p',data.topic)
   for(const item of items)card(cards,item)
-  el('aiLimit').textContent=ready?'Up to '+n+' billable model '+(n===1?'call':'calls')+'. Site details and public passages go to Venice and OpenRouter.':
-    busy(phase)?'You can close this panel while research continues.':'Saved privately on this computer. Check citations before sharing anything.'
+  const roles=Object.entries(data.models||{})
+  if(roles.length){
+    const details=append(cards,'details')
+    append(details,'summary','Models')
+    for(const [role,m] of roles)append(details,'p',(role==='text'?'Text':'Photos')+' · '+m.model+' · '+m.host)
+  }
+  const hosts=[...new Set(roles.map(([,m])=>m.host))].join(', ')
+  el('aiLimit').textContent=ready?'About '+n+' model '+(n===1?'call':'calls')+(hosts?' to '+hosts:'')+'. Charges may apply.':
+    busy(phase)?'Research continues if you close this panel.':phase==='done'?'Private · Check citations before sharing.':''
   el('aiRun').hidden=!ready
   el('aiReset').hidden=busy(phase)
   el('aiCancel').hidden=!busy(phase)||phase==='stopping'
@@ -151,6 +173,7 @@ export function setupAI(sites,selected){
     if(origin?.radius)el('aiRadius').value=origin.radius
     if(!origin&&s&&!s.local)el('aiSite').value=s.name
     else el('aiSite').value=nearest(catalogue,centre).name
+    el('aiQuestion').value=''
     area=!!origin
     desk.showModal()
     setup()
@@ -199,7 +222,7 @@ export function setupAI(sites,selected){
   window.addEventListener('keydown',e=>{
     if(e.key==='Escape'&&!el('aiPicking').hidden){e.stopImmediatePropagation();pick()}
   },true)
-  el('aiPreview').onclick=()=>act('preview',{targets:targets()})
+  el('aiPreview').onclick=()=>act('preview',{targets:targets(),topic:el('aiQuestion').value.trim(),offline:el('aiOffline').checked})
   el('aiRun').onclick=()=>act('run',{id:last.id})
   el('aiCancel').onclick=()=>act('cancel',{id:last.id})
   el('aiReset').onclick=setup

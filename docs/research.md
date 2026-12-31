@@ -4,9 +4,52 @@
 
 Paleoscope researches sites and catastrophes with one command, `python3 -m paleoscope.explore`. It reads public sources, asks a model for claims, and keeps a claim only when its quote occurs verbatim in the source. Results go to your private local layer first. You can contribute them to the open dataset afterwards.
 
+## Local field research
+
+Open **Countries & areas → Areas → Research near map centre** on the local server. Choose a site or up to five places within a radius. Add a question if you have one. **Preview sources** sends the site and question to public search services. Choose **Use cached text only** to keep both out of search and skip photo downloads. Expand a source to inspect its citation.
+
+**Run research** uses the previewed texts and photo links. Check the model destinations and estimated calls first. The reader receives selected passages and target details. The optional vision model gets the site name and up to three credited Commons thumbnails. Photo observations stay unverified and cannot create claims, dates or glyphs. Results stay on this computer pending review. Hosted models may charge for use.
+
+### Choose the models
+
+Use any server implementing OpenAI-compatible `/chat/completions` with structured JSON output. Vision also needs image input via `image_url` data URLs. Set the following in a private `.env` at the project root (mode 600) or in the shell. Replace the example names and ports with models your servers actually serve.
+
+```dotenv
+PALEOSCOPE_TEXT_BASE_URL=http://127.0.0.1:8080/v1
+PALEOSCOPE_TEXT_MODEL=your-reader
+PALEOSCOPE_VISION_BASE_URL=http://127.0.0.1:8081/v1
+PALEOSCOPE_VISION_MODEL=your-vision-model
+```
+
+- A custom reader runs alone unless you also configure vision. Set `PALEOSCOPE_VISION_MODEL=off` to skip it explicitly. Both roles can use the same multimodal model.
+- Remote endpoints require HTTPS and their own `PALEOSCOPE_TEXT_API_KEY` or `PALEOSCOPE_VISION_API_KEY`. Local loopback servers can run without keys. Use the base URL without credentials or query parameters.
+- Strict JSON Schema is the default. For servers supporting JSON object mode instead, set `PALEOSCOPE_TEXT_FORMAT=json` or `PALEOSCOPE_VISION_FORMAT=json`. The schema then travels in the system prompt.
+- With no custom settings the reader uses Venice and the photo pass uses OpenRouter. The separate campaign, verification and video tools retain their own provider settings.
+
+### Sources and evidence
+
+```sh
+python3 -m paleoscope.explore Ollantaytambo --sources free
+python3 -m paleoscope.explore Ollantaytambo --sources offline --send
+python3 -m paleoscope.explore Doggerland --sources free --topic "river channels"
+python3 -m paleoscope.explore Giza --evidence local/excerpts.json
+```
+
+**Free** searches [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/), [Europe PMC](https://europepmc.org/RestfulWebService) and [DataCite](https://support.datacite.org/docs/rate-limit) without keys. These services have rate limits. Each preview uses at most three index searches and tries the first revision of up to two open articles in the [PMC archive](https://pmc.ncbi.nlm.nih.gov/tools/pmcaws/). The reader gets attributed abstracts, matching passages and captions from DOI-checked CC BY 4.0 articles, and existing cached site texts. A metadata hit or a dataset link remains further reading. Related dataset versions count once.
+
+**Offline** uses cached texts for the same query and existing site packets. It skips source requests and downloads. With `--send` it still contacts the selected reader. Choose a loopback reader for fully local use. Search responses are cached for seven days under `local/ai/open/`. Offline mode can reuse older copies. Both modes require an existing record and write only to the local layer. Area records such as Doggerland keep their own identity. The optional SQLite queue only covers the base catalogue.
+
+**Supplied excerpts** let you use reports from ADS or tDAR, Open Context exports and deposits linked from data papers such as JOAD. Supply a JSON array with one record per source. Include units and column labels with data rows. Use an exact site name and the original source text you have permission to share.
+
+```json
+[{"site":"Giza","title":"Report title","url":"https://example.org/report","credit":"Author and year","locator":"Table 2, row 3","body":"Paste the exact passage or labelled row here."}]
+```
+
+`--evidence` defaults to offline. Add `--sources free` to search as well. The supplied URL serves as a citation and is never fetched. Run without `--send` to preview. Inspect the private report and the quote behind every finding before contributing.
+
 ## Keys
 
-Research uses paid model APIs with your own keys. Create a `.env` file in the checkout root with permissions only you can read (`umask 077` before creating it, or `chmod 600 .env` afterwards). Git ignores it.
+The map uses free discovery by default. For single-site commands, a custom text model selects free discovery and an unconfigured installation retains classic discovery. Choose `--sources classic` explicitly to look up new places or use the older workflow below. Shell settings override the ignored `.env` file.
 
 ```dotenv
 VENICE_API_KEY=
@@ -19,18 +62,18 @@ CORE_API_KEY=
 
 - [Venice](https://docs.venice.ai/guides/getting-started/generating-api-key) extracts claims from source passages.
 - [OpenRouter](https://openrouter.ai/docs/api/reference/authentication) inspects up to three site photographs per run. Skip this with `--no-vision`.
-- [Tavily](https://tavily.com/) is optional web search for extra leads. Without a key, research uses OpenAlex and Wikipedia only.
-- [OpenAlex](https://openalex.org/) supplies the papers in each seed packet. It works without a key, but its anonymous daily allowance covers only a few dozen sites. A free key raises it. When its allowance is spent, the paper search moves to the fallbacks below until OpenAlex resets. Every fallback paper goes through the same check as an OpenAlex paper: its abstract must name the site and read as archaeology. Its credit line says which service supplied it, for example `via Europe PMC`. The batch summary lists the sites that got fallback papers, so you can rerun them on OpenAlex later with `--force --only`. Only when every source is spent does a batch stop at the current site. That site is not written, and the next run starts there.
+- [Tavily](https://tavily.com/) is optional web search for extra leads. Free and offline discovery skip Tavily even when configured.
+- [OpenAlex](https://openalex.org/) supplies papers for classic discovery. Empty responses, exhausted quotas and outages trigger fallbacks. Only nonempty OpenAlex results are cached for reuse by the discovery step.
 - Fallback paper sources, in order: [Europe PMC](https://europepmc.org/RestfulWebService) and [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/) (no key; Crossref is asked without a contact address), [Semantic Scholar](https://www.semanticscholar.org/product/api) (used only with `SEMANTIC_SCHOLAR_API_KEY`, sent as a header), [CORE](https://core.ac.uk/services/api) (used only with `CORE_API_KEY`) and [arXiv](https://info.arxiv.org/help/api/) (no key). Coverage of archaeology is thinner than OpenAlex's, especially on Crossref and arXiv.
 
 Variables set in your shell take precedence over the file, including an explicitly empty variable. Use one literal value per line, optionally quoted, with no shell expansion or inline comments. Keys are read when a command needs them, so no restart is required. The browser never receives them. Never paste keys into a site, source, prompt or issue.
 
-## Explore a site
+## Explore a site with classic discovery
 
 ```sh
 python3 -m paleoscope.explore "Göbekli Tepe"                 # dry run
 python3 -m paleoscope.explore "Göbekli Tepe" --send          # research, write local/research/gobekli-tepe.json
-python3 -m paleoscope.explore "Göbekli Tepe" --send --dataset   # write data/research/gobekli-tepe.json instead
+python3 -m paleoscope.explore "Göbekli Tepe" --sources classic --send --dataset   # write data/research/gobekli-tepe.json instead
 python3 -m paleoscope.explore "Göbekli Tepe" --send --no-vision # skip the photograph checks
 python3 -m paleoscope.explore "Dahshur" --topic "Red Pyramid colour" --send   # one question, from every side
 python3 -m paleoscope.explore --pictures                    # free: add every site's reusable Commons photos
@@ -83,7 +126,7 @@ python3 -m paleoscope.explore --event "Laacher See eruption" --send --dataset
 
 ## Research in the app
 
-On your local server, choose **Countries & areas → Areas → Research near map centre**. Pick **One site** from the catalogue, or **Map area** to choose a centre and radius and then up to five places. **Preview sources** runs the same dry run as `explore` and lists the public sources it would read. Model calls start only when you choose **Run research**. **Stop after current request** cancels the remaining work. Results go to your local layer and appear in each site's claims marked **My research**. The website has no research panel because it has no server.
+[Local field research](#local-field-research) is available on the local server. The public website excludes the research panel. **Stop after current request** cancels queued sites. New claims appear under **My research**.
 
 For a fresh installation, you can build the optional index of nearby radiocarbon leads from a local p3k14c CSV with `python3 -m paleoscope.lead_index path/to/samples.csv`. Verify aliases, coordinates and sample context before treating a lead as a site.
 

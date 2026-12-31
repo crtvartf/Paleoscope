@@ -72,6 +72,8 @@ class Campaign(unittest.TestCase):
         good=xml.replace('by-nc','by')
         with self.assertRaises(ValueError):
             stage(good.replace('Giza survey','Luxor survey'))
+        related=good.replace('Giza survey','Regional survey').replace('The sample','The Giza sample')
+        self.assertEqual(len(stage(related)),1)
         ids=stage(good)
         self.assertEqual(ids,stage(good))
         with patch.object(c.r,'request',return_value=completion([observation('Giza survey')])):

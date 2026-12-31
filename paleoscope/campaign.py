@@ -249,16 +249,34 @@ def article(db,site,pmcid,topic):
     return sections(db,site,root,topic,url)
 
 
-def sections(db,site,root,topic,url):
+def jats_text(node):
+    return ' '.join(''.join(node.itertext()).split()) if node is not None else ''
+
+
+def attribution(root):
     meta=root.find('./front/article-meta')
-    def text(node):
-        return ' '.join(''.join(node.itertext()).split()) if node is not None else ''
+    if meta is None or 'retract' in root.get('article-type','').lower():
+        raise ValueError('Missing or retracted article')
+    text=jats_text
     rights=text(meta.find('./permissions/license'))
     if not rights.startswith('https://creativecommons.org/licenses/by/4.0/'):
         raise ValueError('Full paper requires explicit CC BY 4.0')
     title=text(meta.find('title-group/article-title'))
     authors=[text(a.find('given-names'))+' '+text(a.find('surname'))
              for a in meta.findall('contrib-group/contrib/name')]
+    if not authors or not all(a.strip() for a in authors) or not title:
+        raise ValueError('Missing attribution')
+    credit=', '.join(authors)
+    if len(credit)>460:
+        raise ValueError('Review long attribution')
+    return title,credit+' · CC BY 4.0'
+
+
+def sections(db,site,root,topic,url):
+    title,credit=attribution(root)
+    meta=root.find('./front/article-meta')
+    text=jats_text
+    body_only=False
     context=title
     named=any(p['site']==site and atlas.folded(p['name']) in atlas.folded(title) for p in atlas.PLACES)
     if any(re.search(r'\b'+re.escape(atlas.folded(a))+r'\b',atlas.folded(title))
@@ -267,14 +285,10 @@ def sections(db,site,root,topic,url):
     if not named and not atlas.site_pattern(site).search(atlas.folded(title)):
         sentence=next((x for x in re.split(r'(?<=\.) ',text(meta.find('abstract')))
                        if atlas.site_pattern(site).search(atlas.folded(x))),None)
-        if not sentence:
-            raise ValueError('Target missing from paper')
-        context+=' — '+sentence
-    if not authors or not all(a.strip() for a in authors) or not title:
-        raise ValueError('Missing attribution')
-    credit=', '.join(authors)
-    if len(credit)>460:
-        raise ValueError('Review long attribution')
+        if sentence:
+            context+=' — '+sentence
+        else:
+            body_only=True
     ids=[]
     for n,sec in enumerate(root.findall('./body//sec'),1):
         heading=text(sec.find('title'))
@@ -284,18 +298,23 @@ def sections(db,site,root,topic,url):
         start=1
         paragraphs=[text(p) for p in sec.findall('p')]
         for pos,para in enumerate(paragraphs,1):
+            if body_only and not atlas.site_pattern(site).search(atlas.folded(para)):
+                start=pos+1
+                continue
             chunk+='\n'+para
-            if len(chunk)<1050 and pos<len(paragraphs):
+            if not body_only and len(chunk)<1050 and pos<len(paragraphs):
                 continue
             if len(chunk)>180:
                 locator=f'Body section {n} · {heading[:145]} · ¶{start}–{pos}'
                 body='Article context only: '+context+'\nEvidence:\n'+chunk.strip()
-                sid=r.add(db,site,url,title,body,kind='article',credit=credit+' · CC BY 4.0',
+                sid=r.add(db,site,url,title,body,kind='article',credit=credit,
                           locator=locator,weight='context')
                 db.execute('insert or ignore into field_hits values(?,?,?)',(sid,topic,pos))
                 ids.append(sid)
             chunk=''
             start=pos+1
+    if body_only and not ids:
+        raise ValueError('Target missing from research passages')
     return ids
 
 

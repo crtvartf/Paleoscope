@@ -4,7 +4,7 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiDesk h2{margin:5px 0 17px;font-size:30px}
 #aiDesk :is(label,legend){font-size:13px;color:var(--gold)}
 #aiSetup>label{display:block;margin:16px 0}
-#aiDesk select,.aiLocation button{display:flex;width:100%;margin-top:7px;min-width:0;background:var(--inset);padding:10px;border:1px solid var(--line);border-radius:7px;color:#eee3d7}
+#aiDesk select,.aiLocation button,#aiQuestion{display:flex;width:100%;margin-top:7px;min-width:0;background:var(--inset);padding:10px;border:1px solid var(--line);border-radius:7px;color:#eee3d7}
 #aiDesk fieldset{margin:0;padding:0;border:0}
 #aiDesk legend{margin-bottom:7px;padding:0}
 .aiModes,.aiLocation{display:flex;gap:4px}
@@ -50,3 +50,9 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 .coverageRows summary{cursor:pointer}
 .coverageRows details[open] summary{color:var(--gold);margin-bottom:10px}
 .coverageRows blockquote{margin:8px 0;padding-left:10px;border-left:2px solid var(--hot);color:var(--dim)}
+#aiSettings label{display:flex;align-items:center;gap:6px;cursor:pointer}
+#aiOffline{accent-color:var(--hot)}
+#aiCards summary{padding:7px 0;cursor:pointer;color:var(--gold);font-size:13px}
+#aiCards details,#aiCards p{overflow-wrap:anywhere;line-height:1.55;font-size:13px}
+#aiCards details p{margin:4px 0}
+#aiLimit{overflow-wrap:anywhere}

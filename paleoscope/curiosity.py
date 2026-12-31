@@ -473,6 +473,8 @@ def normalize_source(doc, index=0):
         "sourceClass": source_class(doc),
         "offset": int(doc.get("offset") or 0),
         "origin": str(doc.get("origin") or "source"),
+        "weight": doc.get("weight") or "lead",
+        **{k: doc[k] for k in ("locations", "revision", "digest") if k in doc},
     }
 
 
@@ -884,8 +886,7 @@ def event_prompt(site):
 
 
 def request_model(site, passage, probe_name="", prior=(), event=False):
-    """One compact, bounded Venice call for a single passage; event adds topic and stance to each claim."""
-    base, model = r.WORKERS["venice"]
+    """One compact, bounded text call for a single passage; event adds topic and stance to each claim."""
     item = {
         "type": "object",
         "additionalProperties": False,
@@ -908,11 +909,8 @@ def request_model(site, passage, probe_name="", prior=(), event=False):
         item["properties"]["topic"] = {"type": "string", "enum": list(TOPICS)}
         item["properties"]["stance"] = {"type": "string", "enum": list(STANCES)}
     payload = {
-        "model": model,
-        "reasoning_effort": "none",
         "temperature": 0.1,
         "max_completion_tokens": 800,
-        "venice_parameters": {"include_venice_system_prompt": False},
         "messages": [
             {"role": "system", "content": event_prompt(site) if event else compact_prompt(site, probe_name)},
             {
@@ -950,15 +948,14 @@ def request_model(site, passage, probe_name="", prior=(), event=False):
             },
         },
     }
-    result = r.request(base + "/chat/completions", payload, "VENICE_API_KEY")
+    result = r.chat("text", payload)
     try:
         content = json.loads(result["choices"][0]["message"]["content"])
-    except (KeyError, IndexError, TypeError, ValueError):
-        return []
-    if not isinstance(content, dict):
-        return []
-    claims = content.get("claims", [])
-    return claims if isinstance(claims, list) else []
+    except (KeyError, IndexError, TypeError, ValueError) as exc:
+        raise ValueError("Malformed text response") from exc
+    if not isinstance(content, dict) or not isinstance(content.get("claims"), list):
+        raise ValueError("Missing claim list")
+    return content["claims"]
 
 
 def validate_claim(claim, docs, site, seen=None, event=False):
@@ -1087,13 +1084,13 @@ def discover_sources(site, probes, *, refresh=False, cache_home=None, max_querie
             query = probe.get("query") or f"{site} archaeology"
             if suffix and suffix not in query:
                 query = f"{query} {suffix}"[:240]
-        if query in cache and not refresh:
+        if cache.get(query) and not refresh:
             rows = cache[query]
         else:
             try:
                 rows = r.paper_search(site, query, extra=discovery_context(site))[:4]
                 # Only OpenAlex answers are kept: a fallback's stand-in papers are asked again on the next run.
-                if r.last_source == "openalex":
+                if rows and r.last_source == "openalex":
                     cache[query] = rows
             except r.QuotaSpent:
                 if state is not None:
@@ -1164,7 +1161,7 @@ def budget_state(usage, budget, start):
 
 
 def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_home=None,
-        compare=False, refresh=False, discover=False, event=False, focus=()):
+        compare=False, refresh=False, discover=False, event=False, focus=(), packet_only=False, documents=None):
     """Run one bounded research pass and return a JSON-serializable report.
     focus words rank the passages that contain them first (see select_passages).
 
@@ -1175,7 +1172,7 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
     usage = RunUsage()
     flagship_home = Path(flagship_home) if flagship_home else FLAGSHIP
     cache_home = Path(cache_home) if cache_home else HOME
-    existing_docs, existing_claims = load_flagship_site(site, flagship_home)
+    existing_docs, existing_claims = ([], []) if packet_only else load_flagship_site(site, flagship_home)
     local_docs = dedupe_sources(docs or [])
     all_docs = dedupe_sources([*local_docs, *existing_docs])
     catalogue = site_catalogue(site)
@@ -1492,6 +1489,8 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
     report["stopReason"] = usage.stop_reason
     report["accepted"] = accepted
     report["held"] = held
+    if documents is not None:
+        documents.extend(used_docs)
     report["sources"] = [
         {
             "url": doc["url"],
@@ -1502,6 +1501,8 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
             "sourceClass": doc.get("sourceClass", "curated"),
             "origin": doc.get("origin", "source"),
             "credit": doc["credit"],
+            "locator": doc["locator"],
+            "weight": doc["weight"],
             "processed": doc["url"] in processed_urls,
             "passages": passage_counts.get(doc["url"], 0),
         }
@@ -1595,7 +1596,7 @@ def compare_with_flagship(site, report, flagship_home=None):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("site")
-    parser.add_argument("--send", action="store_true", help="Allow compact Venice calls")
+    parser.add_argument("--send", action="store_true", help="Allow compact text calls")
     parser.add_argument("--compare", action="store_true", help="Compare with the existing flagship cache")
     parser.add_argument("--json", action="store_true", help="Print full JSON")
     parser.add_argument("--out", help="Write the full report JSON to this path")

@@ -1,4 +1,4 @@
-"""One loopback research workspace. The preview (a free dry run) and the paid run are separate jobs."""
+"""Local research workspace. Preview the sources before running any models."""
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import closing
 from copy import deepcopy
@@ -8,7 +8,7 @@ import sqlite3
 import threading
 from urllib.error import HTTPError
 
-from . import atlas
+from . import atlas, dataset
 from .lead_index import HOME, km
 from . import explore, research as r
 
@@ -43,8 +43,10 @@ class Workspace:
         with closing(sqlite3.connect(self.db)) as db:
             db.row_factory=sqlite3.Row
             row=db.execute('select name site,country,lat,lon from sites where name=?',(target['site'],)).fetchone()
-            if not row:raise ValueError('Unknown research target')
-            return dict(row)
+            if row:return dict(row)
+        record=dataset.load(local=False).get(target['site'],{}).get('record')
+        if not record:raise ValueError('Unknown research target')
+        return dict(site=target['site'],country=record.get('country',''),lat=record['lat'],lon=record['lon'])
 
     def area(self,lat,lon,radius):
         if (any(type(v) not in (int,float) for v in (lat,lon,radius)) or not -90<=lat<=90
@@ -84,7 +86,9 @@ class Workspace:
         with self.lock:
             return deepcopy(self.job)
 
-    def preview(self,targets):
+    def preview(self,targets,*,topic='',offline=False):
+        if not isinstance(topic,str) or len(topic)>240 or type(offline) is not bool:
+            raise ValueError('Enter a question of up to 240 characters')
         if not isinstance(targets,list) or not 1<=len(targets)<=5:
             raise ValueError('Choose one to five catalogue sites')
         with self.lock:
@@ -93,14 +97,18 @@ class Workspace:
             if len({item['site'] for item in items})!=len(items):raise ValueError('Choose distinct sites')
             self.home.mkdir(parents=True,exist_ok=True)
             self.plan={}
-            self.job=dict(id=secrets.token_urlsafe(16),items=items,phase='searching')
+            self.job=dict(id=secrets.token_urlsafe(16),items=items,phase='searching',
+                          topic=topic.strip(),sources='offline' if offline else 'free',
+                          models=r.model_summary(vision=not offline))
             return self.launch(False)
 
     def start(self,job):
         with self.lock:
             if job!=self.job.get('id') or self.job['phase']!='ready' or not self.plan:
                 raise ValueError('Preview these sources before starting')
-            for key in ('VENICE_API_KEY','OPENROUTER_API_KEY'):r.api_key(key)
+            vision='vision' in self.job['models']
+            if r.model_summary(vision=vision,check=True)!=self.job['models']:
+                raise ValueError('Models changed. Preview again.')
             self.job['phase']='running'
             return self.launch(True)
 
@@ -139,15 +147,24 @@ class Workspace:
                 except OSError:
                     self.job['warning']='Could not persist this report.'
             else:
+                if not any(item.get('photos') for item in self.job['items']):
+                    self.job['models'].pop('vision',None)
                 self.job['phase']='ready' if self.plan else 'empty'
 
     def look(self,item):
         """Free dry run: list what explore would read. Nothing is sent to a paid service."""
         with self.lock:item['status']='Finding sources'
-        plan=explore.explore_site(item['site'])
+        plan=explore.explore_site(item['site'],sources=self.job['sources'],topic=self.job['topic'],
+                                  vision='vision' in self.job['models'])
         with self.lock:
-            self.plan[item['site']]=plan
-            item.update(status='Ready',sources=[dict(url=u) for u in plan['sources']],planned_calls=plan['planned_calls'])
+            item.update(sources=plan.get('citations') or [dict(url=u) for u in plan['sources']],
+                        planned_calls=plan['planned_calls'],leads=plan.get('leads',[]),
+                        unavailable=plan.get('unavailable',[]),photos=plan.get('photos',[]))
+            if not item['sources'] and not item['photos']:
+                item.update(status='No readable sources',failed=True)
+                return
+            self.plan[item['site']]=plan.get('packet')
+            item.update(status='Ready')
 
     def research(self,item):
         if item['site'] not in self.plan:
@@ -155,11 +172,13 @@ class Workspace:
                 item.update(status='Not researched · preview failed: '+item['status'],failed=True)
             return
         with self.lock:item['status']='Researching'
-        done=explore.explore_site(item['site'],send=True)
+        done=explore.explore_site(item['site'],send=True,sources=self.job['sources'],topic=self.job['topic'],
+                                  vision='vision' in self.job['models'],packet=self.plan[item['site']])
         with self.lock:
             item.update(status='Done' if done['claims_added'] else 'No new claims',claims=done['claims_added'],
                         seconds=done['seconds'],cost=done['cost'],path=done['path'],
-                        sources=[dict(url=u) for u in done['sources']])
+                        visionLeads=done.get('visionLeads',[]),unassessed=done.get('unassessed',0),
+                        failedCalls=done.get('failed_calls',0))
 
 
 workspace=Workspace()

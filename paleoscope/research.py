@@ -117,10 +117,12 @@ SCHEMA={'type':'object','additionalProperties':False,'required':['claims'],'prop
             'claim':{'type':'string'},'quote':{'type':'string'},'test':{'type':'string'}}}}}}
 
 
-def api_key(name):
+def setting(name):
     value=os.getenv(name)
-    if value is None and name in ('VENICE_API_KEY','OPENROUTER_API_KEY','TAVILY_API_KEY','OPENALEX_API_KEY','OPENALEX',
-                                     'SEMANTIC_SCHOLAR_API_KEY','CORE_API_KEY') and ENV.is_file():
+    known=('VENICE_API_KEY','OPENROUTER_API_KEY','TAVILY_API_KEY','OPENALEX_API_KEY','OPENALEX',
+           'SEMANTIC_SCHOLAR_API_KEY','CORE_API_KEY')
+    role=re.fullmatch(r'PALEOSCOPE_(TEXT|VISION)_(MODEL|BASE_URL|API_KEY|FORMAT)',name)
+    if value is None and (role or name in known) and ENV.is_file():
         for line in ENV.read_text(encoding='utf-8-sig').splitlines():
             field,sep,raw=line.partition('=')
             if sep and field.strip()==name:
@@ -128,9 +130,74 @@ def api_key(name):
                 if len(value)>=2 and value[0] in ('"',"'") and value[-1]==value[0]:
                     value=value[1:-1]
                 break
+    return value
+
+
+def api_key(name):
+    value=setting(name)
     if not value or not re.fullmatch(r'[!-~]+',value):
         raise ValueError(f'Set {name} in Paleoscope/.env or the environment')
     return value
+
+
+def model_config(role):
+    """Return endpoint, model, key variable and output format. Never reuse a key across providers."""
+    if role not in ('text','vision'):
+        raise ValueError('Unknown model role')
+    prefix='PALEOSCOPE_'+role.upper()+'_'
+    base,model,key,fmt=(setting(prefix+k) for k in ('BASE_URL','MODEL','API_KEY','FORMAT'))
+    if role=='vision' and model=='off':
+        return None
+    if all(v is None for v in (base,model,key,fmt)):
+        if role=='vision':
+            if model_config('text')[2]!='VENICE_API_KEY':
+                return None
+            return ROUTER,VIDEO_MODEL,'OPENROUTER_API_KEY','schema'
+        return *WORKERS['venice'],'VENICE_API_KEY','schema'
+    if not base or not model or not model.strip() or model=='off':
+        raise ValueError(f'Set {prefix}BASE_URL and {prefix}MODEL together')
+    link=urlsplit(base)
+    local=link.hostname in ('localhost','127.0.0.1','::1')
+    if (not link.hostname or link.username is not None or link.query or link.fragment or link.port==0
+            or any(c.isspace() for c in base) or (link.scheme!='https' and not (local and link.scheme=='http'))):
+        raise ValueError(f'Use HTTPS or a loopback server for {prefix}BASE_URL without credentials or query')
+    if fmt not in (None,'schema','json'):
+        raise ValueError(f'Use schema or json for {prefix}FORMAT')
+    return base.rstrip('/'),model,prefix+'API_KEY' if key or not local else None,fmt or 'schema'
+
+
+def model_summary(*,vision=True,check=False):
+    models={}
+    for role in (('text','vision') if vision else ('text',)):
+        config=model_config(role)
+        if config:
+            base,model,key,_=config
+            if check and key:
+                api_key(key)
+            models[role]=dict(model=model,host=urlsplit(base).netloc)
+    return models
+
+
+def chat(role,payload,*,provider=None):
+    if provider:
+        base,model=WORKERS[provider]
+        key,fmt=provider.upper()+'_API_KEY','schema'
+    else:
+        config=model_config(role)
+        if not config:
+            raise ValueError('Image assessment is disabled')
+        base,model,key,fmt=config
+    body=dict(payload,model=payload.get('model') or model)
+    if key=='VENICE_API_KEY':
+        body.update(reasoning_effort='none',venice_parameters={'include_venice_system_prompt':False})
+    elif not provider:
+        body.pop('temperature',None)
+    if fmt=='json':
+        schema=body['response_format']['json_schema']['schema']
+        body['response_format']={'type':'json_object'}
+        system,*rest=body['messages']
+        body['messages']=[dict(system,content=system['content']+' Return JSON matching '+json.dumps(schema)),*rest]
+    return request(base+'/chat/completions',body,key)
 
 
 usage_log=ContextVar('usage_log',default=None)
@@ -182,12 +249,13 @@ def open_with_backoff(req,timeout,quota=False):
 def request(url,body=None,key=None,quota=False):
     data=json.dumps(body).encode() if body else None
     req=Request(url,data=data,headers={'Accept':'application/json'})
-    if key:
+    if body:
         req.add_header('Content-Type','application/json')
+    if key:
         req.add_unredirected_header('Authorization','Bearer '+api_key(key))
     with open_with_backoff(req,60,quota) as response:
         result=json.load(response)
-    if key:
+    if body:
         usage(result)
     return result
 
@@ -403,13 +471,14 @@ FALLBACK_WANTED=4   # papers per query the stand-ins pool towards; each caller k
 
 
 def paper_search(site,query,*,extra=None):
-    """Papers for one query. OpenAlex answers alone when it can; while it is spent or failing, the free
+    """Papers for one query. OpenAlex answers alone when it finds papers. Otherwise the free
     fallbacks are asked in order and pooled until FALLBACK_WANTED papers are found. A spent allowance skips
     that source for this and every later query until its reset; a passing error skips it for this query only.
     Raises QuotaSpent when every source is spent, else the last error (an OSError or ValueError the
     per-search handlers skip) when no source answered."""
     global last_source
     error,rows,answered=None,[],[]
+    last_source=None
     for name,fn,key in PAPER_SOURCES:
         if spent.get(name,0)>time.time() or (key and not _optional_key(key)):
             continue
@@ -427,10 +496,10 @@ def paper_search(site,query,*,extra=None):
         fresh=[row for row in found if row['url'] not in seen and folded(row['title']) not in seen]
         used[name]=used.get(name,0)+len(fresh)
         rows+=fresh
-        if name=='openalex' or len(rows)>=FALLBACK_WANTED:
+        if fresh and not last_source:last_source=name
+        if (name=='openalex' and rows) or len(rows)>=FALLBACK_WANTED:
             break
     if answered:
-        last_source=answered[0]
         return rows
     last_source=None
     if error is not None:

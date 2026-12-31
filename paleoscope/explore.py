@@ -12,7 +12,7 @@ import argparse, json, logging, os, re, statistics, sys, tempfile, time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urlencode, urlsplit
-from . import atlas, curiosity_v3, describe, eras, flagship
+from . import atlas, curiosity, curiosity_v3, describe, eras, flagship, open_sources
 from . import dataset as ds
 from . import research as r
 
@@ -156,11 +156,14 @@ def to_dataset(site, report):
         glyph = item.get('glyph') or ''
         kind, young, old = eras.to_bp(item.get('kind'), item.get('young', -1), item.get('old', -1),
                                       note + ' ' + str(item.get('quote') or ''))
+        title = src.get('title') or ''
+        if item.get('locator'):
+            title = title + ' · ' + item['locator']
         c = dict(id=ds.claim_id(site, url, note), kind=kind, note=note,
                  glyphs=[glyph] if isinstance(glyph, str) and glyph else [],
                  place=str(item.get('place') or ''), part=str(item.get('part') or ''),
                  young=young, old=old, quote=ds.trim_quote(item.get('quote')),
-                 author='researcher', source=ds.source_of(url, src.get('title'), src.get('credit'),
+                 author='researcher', source=ds.source_of(url, title, src.get('credit'),
                                                         item.get('sourceClass') or src.get('sourceClass')))
         if ds.validate_claim(c) is None and c['id'] not in seen:
             seen.add(c['id'])
@@ -242,12 +245,67 @@ def _has_tavily():
         return False
 
 
+def _open_packet(site, topic, offline, evidence):
+    supplied = open_sources.supplied(site, evidence) if evidence else []
+    packet = open_sources.gather(site, topic, offline=offline)
+    cached, _ = curiosity.load_flagship_site(site, flagship.HOME)
+    packet['docs'] = [*supplied, *packet['docs'], *cached]
+    urls = {d.get('url','').casefold() for d in packet['docs']}
+    packet['leads'] = [lead for lead in packet['leads'] if lead['url'].casefold() not in urls]
+    photos = {}
+    if not offline:
+        for photo in [*curiosity_v3.collect_photos(site, [], flagship.HOME),
+                      *ds.load(local=False).get(site, {}).get('images', [])]:
+            if (photo.get('license') and photo.get('credit') and
+                    photo.get('thumbnail','').startswith('https://upload.wikimedia.org/wikipedia/commons/')):
+                photos.setdefault(photo['url'], photo)
+    return dict(packet, site=site, photos=list(photos.values()))
+
+
+def _open_site(site, *, topic, offline, evidence, packet, vision, send):
+    if packet is None:
+        packet = _open_packet(site, topic, offline, evidence)
+    if packet['site'] != site:
+        raise ValueError('Preview the chosen site again')
+    vision = bool(vision and not offline and packet['photos'] and r.model_config('vision'))
+    if send:
+        r.model_summary(vision=vision, check=True)
+    report = curiosity_v3.run(site, docs=packet['docs'], packet_photos=packet['photos'], send=send,
+                              vision=vision, questions=[topic] if topic else [])
+    report['leads'] = packet['leads']
+    report['unavailable'] = packet['unavailable']
+    report['question'] = topic
+    docs = report['sourceDocuments']
+    info = dict(site=site, wikipedia=None, sources=[d['url'] for d in docs], models=report['models'],
+                citations=[dict(url=d['url'],title=d['title'],credit=d['credit'],locator=d['locator'],kind=d['kind']) for d in docs],
+                leads=packet['leads'], unavailable=packet['unavailable'],
+                photos=packet['photos'][:VISION_LIMIT] if vision else [])
+    if not send:
+        return dict(info, planned_calls=planned_calls(report, vision=vision),packet=packet)
+    if not docs and not vision:
+        raise ValueError('No readable evidence for this site')
+    kept, out = _save_site(site, None, report, dataset=False)
+    if not report['tokens']['priced']:
+        out['cost'] = None
+    return dict(info | out, report=kept and str(kept),
+                visionLeads=report['visionLeads'],unassessed=report['usage'].get('unassessedPhotos',0))
+
+
 def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, sites=None, confirmed_only=False,
-                 topic=''):
+                 topic='', sources='classic', evidence=None, packet=None):
     """Research one site with Curiosity v3. A dry run (send false) spends nothing and writes no research file;
     it may cache a free seed packet (Wikipedia and OpenAlex) when none exists yet. With confirmed_only a paid run
     of a site whose article would come from a search hit is skipped (returns {site, skipped}) before any call.
-    A topic is searched from every side first (its evidence, criticism and alternatives), as for an event."""
+    Free and offline runs take a fixed packet for a known record. Classic mode can resolve new sites."""
+    if sources != 'classic':
+        if sources not in ('free', 'offline') or dataset:
+            raise ValueError('Free and offline research write only to the private layer')
+        catalogue = known_sites() if sites is None else sites
+        site = next((s['name'] for s in catalogue if atlas.folded(s['name'])==atlas.folded(name.strip())), None)
+        if not site:
+            raise ValueError('Choose an existing site or area record')
+        return _open_site(site,topic=topic,offline=sources=='offline',evidence=evidence,packet=packet,
+                          vision=vision,send=send)
     found = resolve(name, known_sites() if sites is None else sites, fetch=fetch)
     site = found['site']
     wiki = found['wikipedia']
@@ -262,6 +320,7 @@ def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, si
     if (differs or flagship.is_fallback(site)) and not flagship.prepare(site, slug=wiki) and differs:
         raise ValueError(f'{site}: the seed packet (Wikipedia article {wiki!r} and papers) could not be built; nothing was run or written')
     tavily = send and _has_tavily()
+    vision = bool(vision and r.model_config('vision'))
     if send:
         flagship.check_pictures(site)   # free Commons licence check, so the run can attach reusable photos
     report = curiosity_v3.run(site, send=send, discover=send, tavily=tavily, vision=vision and send,
@@ -271,13 +330,18 @@ def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, si
         return dict(site=site, wikipedia=wiki, searched=searched, sources=sources,
                     planned_calls=planned_calls(report, vision=vision))
     report['paperSources'] = dict(r.used)
+    kept, out = _save_site(site, found['record'], report, dataset=dataset)
+    return dict(out, wikipedia=wiki, sources=sources, report=kept and str(kept), papers=dict(r.used))
+
+
+def _save_site(site, record, report, *, dataset):
     kept = _keep(site, report)
     try:
         curiosity_v3.db_import(site, report)
     except Exception as e:   # the private queue is optional; a paid run must always reach the merge
         log.warning('%s: private database import skipped: %s: %s', site, type(e).__name__, e)
-    out = _write_site(site, found['record'], report, dataset=dataset, write=True)
-    return dict(out, wikipedia=wiki, sources=sources, report=kept and str(kept), papers=dict(r.used))
+    out = _write_site(site, record, report, dataset=dataset, write=True)
+    return kept, out
 
 
 def _calls(report):
@@ -726,9 +790,20 @@ def _print_event(out, send):
 
 
 def _print_site(out, send):
+    for role,model in out.get('models',{}).items():
+        print(f"{role}: {model['model']} at {model['host']}")
+    for result in out.get('visionLeads',[]):
+        print('Unverified photo lead',result['image'],*result['visible'])
+    if out.get('unassessed'):
+        print('Photos skipped',out['unassessed'])
+    for lead in out.get('leads',[]):
+        print(f"{lead['kind']} lead: {lead['title']} {lead['url']}")
+    if out.get('unavailable'):
+        print('Unavailable: '+', '.join(out['unavailable']))
     if not send:
         print(f"{out['site']}: dry run, no paid calls, no research files written")
-        print(f"wikipedia: {out['wikipedia'] or 'none'}" + (' (search hit, check it)' if out.get('searched') else ''))
+        if 'models' not in out:
+            print(f"wikipedia: {out['wikipedia'] or 'none'}" + (' (search hit, check it)' if out.get('searched') else ''))
         print(f"sources: {len(out['sources'])}")
         for url in out['sources']:
             print('  ' + url)
@@ -746,6 +821,8 @@ def _print_site(out, send):
 def main(argv=None):
     parser = argparse.ArgumentParser(description='Explore a site or catastrophe with Curiosity v3 and write dataset claims.')
     parser.add_argument('name', nargs='?', help='Any site name; unknown names are looked up on Wikipedia')
+    parser.add_argument('--sources', choices=('free','offline','classic'), help='Single site discovery mode')
+    parser.add_argument('--evidence',type=Path,help='Attributed JSON excerpts for free or offline research')
     parser.add_argument('--event', metavar='NAME', help='Research a catastrophe instead of a site')
     parser.add_argument('--topic', default='',
                         help='With a site name or --event: a question to search from every side, e.g. impact')
@@ -768,6 +845,10 @@ def main(argv=None):
     modes = [m for m in ('name', 'event', 'all', 'from_report', 'pictures') if getattr(args, m)]
     if len(modes) != 1:
         parser.error('give one of: a site name, --event NAME, --all, --from-report PATH or --pictures')
+    if (args.sources or args.evidence) and not args.name:
+        parser.error('--sources and --evidence need a single site')
+    if args.evidence and args.sources=='classic':
+        parser.error('--evidence requires free or offline mode')
     if args.pictures:
         if args.send or args.force or args.limit is not None or args.stop_after != STOP_AFTER:
             parser.error('--pictures makes no model call; it takes only --only and --dataset')
@@ -796,7 +877,9 @@ def main(argv=None):
             out = explore_event(args.event, topic=args.topic, send=args.send, dataset=args.dataset)
         else:
             out = explore_site(args.name, send=args.send, dataset=args.dataset, vision=not args.no_vision,
-                               topic=args.topic)
+                               topic=args.topic, evidence=args.evidence,
+                               sources=args.sources or ('offline' if args.evidence else
+                                       'free' if r.setting('PALEOSCOPE_TEXT_MODEL') else 'classic'))
     except r.QuotaSpent as e:
         sys.exit(f'explore: stopped: {e}. Run the same command again after the reset; nothing was spent or written for this run.')
     except ValueError as e:

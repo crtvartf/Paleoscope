@@ -141,7 +141,8 @@ class Handler(SimpleHTTPRequestHandler):
             if action=='status':payload=workspace.state()
             elif action=='coverage':payload={'report':workspace.coverage(data.get('site'))}
             elif action=='area':payload=workspace.area(data.get('lat'),data.get('lon'),data.get('radius'))
-            elif action=='preview':payload=workspace.preview(data.get('targets'))
+            elif action=='preview':payload=workspace.preview(data.get('targets'),topic=data.get('topic',''),
+                                                               offline=data.get('offline',False))
             elif action=='run':payload=workspace.start(data.get('id'))
             elif action=='cancel':payload=workspace.cancel(data.get('id'))
             else:raise ValueError('Unknown research action')

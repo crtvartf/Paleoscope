@@ -35,6 +35,29 @@ class Research(unittest.TestCase):
         build_index(csv,home)
         self.site={'site':'Aşıklı Höyük'}
 
+    def test_model_and_source_scope_stay_in_preview(self):
+        import os
+        with patch.dict(os.environ, PALEOSCOPE_TEXT_MODEL='reader', PALEOSCOPE_TEXT_BASE_URL='http://localhost:8801/v1'), \
+                patch.object(explore, 'explore_site',side_effect=self.fake([])) as run, \
+                patch.object(r,'api_key',side_effect=AssertionError):
+            self.w.preview([self.site],topic='wall',offline=True)
+            plan=self.wait()
+            self.assertEqual(list(plan['models']),['text'])
+            self.assertEqual(run.call_args.kwargs['topic'],'wall')
+            self.assertEqual(run.call_args.kwargs['sources'],'offline')
+            with patch.dict(os.environ,PALEOSCOPE_TEXT_MODEL='another'), self.assertRaises(ValueError):
+                self.w.start(plan['id'])
+            self.w.start(plan['id'])
+            self.assertEqual(self.wait()['phase'],'done')
+            self.assertEqual(run.call_args.kwargs['sources'],'offline')
+        for topic in (123,'a'*241):
+            with self.assertRaises(ValueError):self.w.preview([self.site],topic=topic)
+
+    def test_area_record_keeps_its_identity(self):
+        target=self.w.resolve({'site':'Doggerland'})
+        self.assertEqual(target['site'],'Doggerland')
+        self.assertIsInstance(target['lat'],float)
+
     def test_radius(self):
         area=self.w.area(38.349,34.23,25)
         self.assertIn('Aşıklı Höyük',[s['site'] for s in area['sites']])
