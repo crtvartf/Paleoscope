@@ -17,6 +17,13 @@ with sync_playwright() as pw:
         box=tip.bounding_box()
         assert box['x']>=0 and box['x']+box['width']<=width
         assert tip.evaluate("t=>t.matches(':popover-open')")
+        page.click('nav #askAI')
+        assert page.input_value('#aiSite')=='Giza'
+        assert page.input_value('#aiQuestion')==''
+        page.click('#aiDesk .close')
+        page.click('#detail #askHere')
+        assert page.input_value('#aiSite')=='Giza'
+        page.click('#aiDesk .close')
         page.click('#siteTab1')
         page.locator('.placeLink',has_text='Osiris Shaft').click()
         from pathlib import Path
@@ -43,9 +50,15 @@ with sync_playwright() as pw:
                                                for i in job['items']])
             route.fulfill(status=200,content_type='application/json',body=json.dumps(job))
         page.route('**/api/research',api)
-        page.evaluate("document.dispatchEvent(new CustomEvent('researcharea'))")
+        page.click('#detail #askHere')
         page.wait_for_selector('#aiDesk[open]')
         assert not page.locator('#aiFocus,#aiDepth').count()
+        assert page.input_value('#aiSite')=='Giza'
+        assert page.input_value('#aiQuestion')=='Osiris Shaft'
+        assert not [b for b in seen if b['action'] in ('preview','run')]
+        page.select_option('#aiSite','Doggerland')
+        assert page.input_value('#aiQuestion')==''
+        page.select_option('#aiSite','Giza')
         page.fill('#aiQuestion','Shaft depth')
         page.click('#aiPreview')
         page.wait_for_selector('#aiRun:visible')
@@ -63,5 +76,11 @@ with sync_playwright() as pw:
         page.unroute('**/api/research')
         page.click('#aiDesk .close')
         assert page.is_visible('#brand .beta') and page.is_hidden('#feedback')
+        page.click('#detail .close')
+        page.click('#askAI')
+        assert page.input_value('#aiSite')=='' and page.is_disabled('#aiPreview')
+        assert page.input_value('#aiQuestion')==''
+        page.select_option('#aiSite','Doggerland')
+        assert page.is_enabled('#aiPreview')
         page.close()
         print(width,'workspace passed')

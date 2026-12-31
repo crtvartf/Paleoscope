@@ -6,7 +6,7 @@ Paleoscope researches sites and catastrophes with one command, `python3 -m paleo
 
 ## Local field research
 
-Open **Countries & areas → Areas → Research near map centre** on the local server. Choose a site or up to five places within a radius. Add a question if you have one. **Preview sources** sends the site and question to public search services. Choose **Use cached text only** to keep both out of search and skip photo downloads. Expand a source to inspect its citation.
+Choose **Ask AI** in the top bar of the local atlas. The star on a site or monument opens the same panel with the site selected and the monument name filled in. Edit the question or use **Map area** to choose up to five places within a radius. **Preview sources** sends the site and question to public search services. Choose **Use cached text only** to keep both out of search and skip photo downloads. Expand a source to inspect its citation.
 
 **Run research** uses the previewed texts and photo links. Check the model destinations and estimated calls first. The reader receives selected passages and target details. The optional vision model gets the site name and up to three credited Commons thumbnails. Photo observations stay unverified and cannot create claims, dates or glyphs. Results stay on this computer pending review. Hosted models may charge for use.
 

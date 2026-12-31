@@ -13,6 +13,7 @@ import {init,update,move,setLabels,refresh} from './globe.js?v=2'
 import {addAreas} from './areas.js'
 const $=s=>document.querySelector(s)
 const icons={
+ ask:'M10 3C11 10 12 11 19 12C12 13 11 14 10 21C9 14 8 13 1 12C8 11 9 10 10 3ZM19 2V8M16 5H22',
  share:'M9 10.5l6-4m-6 7 6 4M9 12a3 3 0 1 1-6 0 3 3 0 1 1 6 0M21 5a3 3 0 1 1-6 0 3 3 0 1 1 6 0M21 19a3 3 0 1 1-6 0 3 3 0 1 1 6 0',
  backup:'M3 4H21V9H3ZM5 9V20H19V9M10 13H14',
  feedback:'M4 4H20V17H10L4 21ZM12 7V11M12 14V14.2',
@@ -57,6 +58,8 @@ function saveButton(button,key,noun){
 const num=n=>n.toLocaleString('en-US')
 const fold=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('ı','i').replaceAll('turkiye','turkey').replace(/\s+tepe\b/g,'tepe')
 const escapeText=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
+const canResearch=s=>!s.local&&(!s.researchOnly||s.research?.some(c=>!c.local))
+const askHere=s=>published||!canResearch(s)?'':'<button id="askHere" aria-haspopup="dialog" title="Ask AI about this place" aria-label="Ask AI about this place">'+icon('ask')+'</button>'
 const close='<button class="close" aria-label="Close">'+icon('x')+'</button>'
 let nearby,matchAny=true
 const chosen=new Set()
@@ -126,7 +129,7 @@ function markMatches(){
 function placeCard(s,p){
   if(innerWidth<=740)closePanels()
   selected=s;selectedPlace=p;results.hidden=true;detail.hidden=false
-  detail.innerHTML=`<div class="top siteHeading"><button id="parentSite">← ${escapeText(s.name)}</button>${s.local?'':'<button id="share" title="Share monument" aria-label="Share monument">'+icon('share')+'</button>'}<button class="save"></button>${close}</div>
+  detail.innerHTML=`<div class="top siteHeading"><button id="parentSite">← ${escapeText(s.name)}</button>${askHere(s)}${s.local?'':'<button id="share" title="Share monument" aria-label="Share monument">'+icon('share')+'</button>'}<button class="save"></button>${close}</div>
     <h2>${escapeText(p.name)}</h2><div class="siteGlyphs"></div>
     <div id="photoStrip"></div><p>${escapeText(p.summary)}</p>
     <div id="placeParts"></div>
@@ -171,7 +174,7 @@ function site(s,focus=true){
   const mapped=s.places?.filter(p=>!p.unmapped).length
   if(innerWidth<=740)closePanels()
   selected=s;selectedPlace=null;results.hidden=true;detail.hidden=false
-  detail.innerHTML=`<div class="top siteHeading"><h2>${escapeText(s.name)}</h2>${s.local?'':'<button id="share" title="Share site" aria-label="Share site">'+icon('share')+'</button>'}<button class="save"></button>${close}</div>
+  detail.innerHTML=`<div class="top siteHeading"><h2>${escapeText(s.name)}</h2>${askHere(s)}${s.local?'':'<button id="share" title="Share site" aria-label="Share site">'+icon('share')+'</button>'}<button class="save"></button>${close}</div>
     <div class="siteMeta"><span>${escapeText(s.country)}${s.form?' · '+escapeText(s.form):''}</span>
       <button id="match" class="meta" aria-haspopup="dialog" title="Dating evidence"></button></div>
     <div role="tablist" aria-label="Site details">
@@ -450,7 +453,10 @@ try{
   librarySites(sites)
   setupImpacts(()=>sites,move,refresh,data.events||[])
   historyPanel=setupHistory(sites,fold,closePanels,()=>selected)
-  if(!published)(await import('./ai.js')).setupAI(sites.filter(s=>!s.researchOnly),()=>selected?.researchOnly?null:selected)
+  if(!published){
+    const {setupAI}=await import('./ai.js')
+    setupAI(sites.filter(canResearch),()=>selected&&canResearch(selected)?{site:selected,place:selectedPlace}: {},icon('ask'))
+  }
   setupSites(sites,fold,s=>{
     historyPanel.reset()
     if(s)applyFinds(s)

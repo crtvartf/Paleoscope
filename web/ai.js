@@ -23,13 +23,13 @@ async function request(action,options={}){
   return data
 }
 function targets(){
-  if(!area)return [{site:el('aiSite').value}]
+  if(!area)return el('aiSite').value?[{site:el('aiSite').value}]:[]
   return [...el('aiTargets').querySelectorAll('input:checked')].map(x=>x.targetRecord)
 }
 function update(){
   const n=targets().length
   el('aiCount').textContent=n+' selected'
-  el('aiSettings').hidden=!n
+  el('aiSettings').hidden=area&&!n
   el('aiPreview').disabled=!n
   for(const x of el('aiTargets').querySelectorAll('input'))x.disabled=!x.checked&&n>=5
 }
@@ -162,21 +162,37 @@ async function act(action,options={}){
   }catch(e){el('aiError').textContent=e.message}
   finally{buttons.forEach(b=>b.disabled=false);update()}
 }
-export function setupAI(sites,selected){
-  const catalogue=sites.filter(s=>!s.local)
-  for(const s of catalogue)el('aiSite').add(new Option(s.name+' · '+s.country,s.name))
+export function setupAI(catalogue,selected,icon){
+  const ask=append(document.querySelector('nav'),'button','Ask AI')
+  ask.id='askAI'
+  ask.setAttribute('aria-haspopup','dialog')
+  ask.insertAdjacentHTML('afterbegin',icon)
+  ask.onclick=()=>open()
+  el('detail').addEventListener('click',event=>{
+    if(event.target.closest('#askHere'))open()
+  })
+  const picker=el('aiSite'),question=el('aiQuestion'),region=el('areaSelect')
+  picker.add(new Option('Choose a site…',''))
+  for(const s of catalogue)picker.add(new Option(s.name+' · '+s.country,s.name))
+  picker.onchange=()=>{
+    if(question.value===question.defaultValue)question.value=''
+    update()
+  }
   document.addEventListener('researcharea',event=>open(event.detail))
   async function open(origin){
-    const s=selected()
-    centre=origin?.centre||(s&&!s.local&&!origin?[s.lat,s.lon]:mapCenter())
+    const {site:current,place}=origin?{}:selected()
+    const record=region.selectedOptions[0]?.dataset.record
+    const site=current||(!origin&&record&&catalogue.find(s=>s.name===record))
+    if(!origin&&!site&&region.value)return el('areaNearby').click()
+    centre=origin?.centre||(site?[site.lat,site.lon]:mapCenter())
     el('aiOrigin').textContent=origin?.name||''
     if(origin?.radius)el('aiRadius').value=origin.radius
-    if(!origin&&s&&!s.local)el('aiSite').value=s.name
-    else el('aiSite').value=nearest(catalogue,centre).name
-    el('aiQuestion').value=''
+    picker.value=site?.name||''
+    question.value=question.defaultValue=place?.name||''
     area=!!origin
     desk.showModal()
     setup()
+    if(!origin)(site?question:picker).focus()
     const seq=version
     try{
       const data=await request('status')
@@ -227,9 +243,4 @@ export function setupAI(sites,selected){
   el('aiCancel').onclick=()=>act('cancel',{id:last.id})
   el('aiReset').onclick=setup
   el('aiPrevious').onclick=()=>show(last)
-}
-function nearest(sites,[lat,lon]){
-  const r=Math.PI/180
-  const distance=s=>Math.sin((s.lat-lat)*r/2)**2+Math.cos(lat*r)*Math.cos(s.lat*r)*Math.sin((s.lon-lon)*r/2)**2
-  return sites.reduce((a,b)=>distance(a)<distance(b)?a:b)
 }

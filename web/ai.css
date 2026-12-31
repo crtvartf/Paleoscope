@@ -56,3 +56,8 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiCards details,#aiCards p{overflow-wrap:anywhere;line-height:1.55;font-size:13px}
 #aiCards details p{margin:4px 0}
 #aiLimit{overflow-wrap:anywhere}
+#askAI,#askHere{color:var(--hot)}
+#askAI{background:#75cfcc12;gap:5px}
+#askAI:hover,#askHere:hover{background:#75cfcc24;border-radius:6px}
+#askAI svg{width:16px}
+@media(max-width:370px){#askAI svg{display:none}}

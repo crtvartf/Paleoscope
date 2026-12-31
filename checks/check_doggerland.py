@@ -17,6 +17,9 @@ with sync_playwright() as pw:
         assert not calls and not page.locator('#display #dog').count()
         page.select_option('#areaSelect','doggerland')
         page.wait_for_selector('#dogKey',state='attached')
+        page.click('#askAI')
+        assert page.input_value('#aiSite')=='Doggerland'
+        page.click('#aiDesk .close')
         wait_until(page,"document.querySelector('#dogSource').hasAttribute('href')")
         assert len(calls)==1
         assert 'University of Bradford' in page.text_content('#dogKey')
