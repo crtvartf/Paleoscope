@@ -29,7 +29,8 @@ def model(url,body,key):
 
 
 def packet(site,topic,offline,evidence):
-    assert site=='Giza' and not offline
+    assert not offline
+    if site!='Giza':return dict(site=site,docs=[],photos=[],leads=[],unavailable=[])
     doc=dict(title='Giza survey',url='https://doi.org/10.0000/example',kind='abstract',
              body='The Giza survey recorded a rock-cut chamber with steps and two stone doors.')
     return dict(site=site,docs=[doc],photos=[],leads=[],unavailable=[])
@@ -53,8 +54,28 @@ with tempfile.TemporaryDirectory() as folder, ThreadingHTTPServer(('127.0.0.1',0
     page.click('#aiSignIn')
     page.wait_for_selector('#aiArea')
     assert exchange.call_args.args[0]=='mock-grant'
+    # Draw with every pin hidden. Only Giza has text in this disposable study.
+    page.wait_for_timeout(800)
+    pin=page.locator('.pin.chosen').bounding_box()
+    x,y=pin['x']+pin['width']/2,pin['y']+pin['height']/2
+    page.evaluate("document.getElementById('markers').click()")
+    page.wait_for_selector('#pins .pin:visible',state='hidden')
+    def drag(size):
+        page.click('#aiArea')
+        page.mouse.move(x-size,y-size)
+        page.mouse.down()
+        page.mouse.move(x+size,y+size,steps=4)
+        page.mouse.up()
+        page.wait_for_selector('#aiMatches:visible')
+    drag(100)
+    assert page.is_enabled('#aiNext') and 'Giza' in page.inner_text('#aiNames')
+    assert not page.is_checked('#markers')
+    drag(12)
+    assert 'Giza' in page.inner_text('#aiNames')
+    calls.assert_not_called()
     page.click('#aiPreview')
     page.wait_for_selector('#aiRun')
+    assert len(workspace.workspace.state()['items'])==5
     assert '1 paper found' in page.inner_text('#aiProgress')
     calls.assert_not_called()
     page.click('#aiRun')

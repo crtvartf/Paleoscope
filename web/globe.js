@@ -25,9 +25,10 @@ function point(a,b){
   return [cx+r*Math.cos(v)*Math.sin(u),cy-r*(y*cos-z*sin),z*cos+y*sin]
 }
 let researchSites=new Set()
-export function highlightSites(names){
+export function highlightSites(names,outline){
+  if(boundary!==outline){boundary=outline;refresh()}
   researchSites=new Set(names)
-  for(const pin of wrap.querySelectorAll('.pin:not([hidden])'))markSite(pin)
+  for(const pin of wrap.querySelectorAll('.pin:not([hidden]),.researchSelected'))markSite(pin)
 }
 function markSite(pin){
   pin.classList.toggle('researchSelected',pin.researchSites.some(name=>researchSites.has(name)))
@@ -37,6 +38,54 @@ function location(x,y){
   const u=(x-cx)/r,v=(cy-y)/r,z=Math.sqrt(1-u*u-v*v)
   if(!Number.isFinite(z))return
   return [Math.asin(v*cos+z*sin)/rad,lon+Math.atan2(u,z*cos-v*sin)/rad]
+}
+// The server tests coordinates in this projection, before labels and clusters move pins.
+// Keep the boundary in geographic coordinates so it follows subsequent pans and zooms.
+export function researchBox({left,top,width,height}){
+  const rect=earth.getBoundingClientRect()
+  const x0=clamp(left-rect.left,0,w),x1=clamp(left+width-rect.left,0,w)
+  const y0=clamp(top-rect.top,0,h),y1=clamp(top+height-rect.top,0,h)
+  if(x1-x0<5||y1-y0<5)return
+  const regional=region.inRegion()
+  const [lat,b,scale,aspect]=regional?region.camera():[origin,lon,r,1]
+  const x=regional?w/2:cx,y=regional?h/2:cy
+  const box=[(x0-x)/(scale*aspect),(y-y1)/scale,(x1-x)/(scale*aspect),(y-y0)/scale]
+  const outline=[]
+  function sample(px,py){
+    const p=location(px,py)
+    outline.push(p&&Math.abs(p[0])<=90?p:null)
+  }
+  for(const [a,b,c,d] of [[x0,y0,x1,y0],[x1,y0,x1,y1],[x1,y1,x0,y1],[x0,y1,x0,y0]]){
+    const n=Math.ceil(Math.hypot(c-a,d-b)/6)
+    for(let i=0;i<=n;i++)sample(a+(c-a)*i/n,b+(d-b)*i/n)
+  }
+  if(!regional&&outline.includes(null)){
+    outline.push(null)
+    for(let i=0;i<=360;i++){
+      const px=cx+(r-.001)*Math.cos(i*rad),py=cy+(r-.001)*Math.sin(i*rad)
+      if(px>=x0&&px<=x1&&py>=y0&&py<=y1)sample(px,py)
+      else outline.push(null)
+    }
+  }
+  if(!outline.some(Boolean))return
+  return {view:{projection:regional?'region':'globe',lat,lon:norm(b),box},outline}
+}
+let boundary
+function drawBoundary(){
+  if(!boundary)return
+  ink.save()
+  ink.beginPath()
+  let prev
+  for(const p of boundary){
+    const q=p&&point(...p)
+    if(!q||q[2]<0){prev=null;continue}
+    if(prev&&Math.abs(q[0]-prev[0])<w/2)ink.lineTo(q[0],q[1])
+    else ink.moveTo(q[0],q[1])
+    prev=q
+  }
+  ink.strokeStyle='#102f37';ink.lineWidth=3;ink.stroke()
+  ink.strokeStyle='#8ddfde';ink.lineWidth=1.6;ink.stroke()
+  ink.restore()
 }
 function geometry(){
   const radius=Math.max(h*1.12,w*.61)
@@ -206,6 +255,7 @@ function draw(){
   }
   for(let i=count;i<clusters.length;i++)setHidden(clusters[i],true)
   drawRivers(ink,point,w,h,visible,taken)
+  drawBoundary()
   const hits=(x,y,w,h,rect)=>x<rect[2]&&x+w>rect[0]&&y<rect[3]&&y+h>rect[1]
   ink.font='600 16px Lithic,serif'
   for(const {x,y,el,name} of visible){

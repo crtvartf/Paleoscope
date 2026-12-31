@@ -9,7 +9,8 @@ with sync_playwright() as pw:
         calls=[]; errors=[]
         page.on('request',lambda r:calls.append(r.url) if '/api/doggerland' in r.url else None)
         page.on('pageerror',lambda e:errors.append(str(e)))
-        page.route('**/api/research',lambda route:route.fulfill(json={'provider':'server','phase':'idle'}))
+        page.route('**/api/research',lambda route:route.continue_() if route.request.post_data_json['action']=='area'
+                   else route.fulfill(json={'provider':'server','phase':'idle'}))
         page.goto(URL)
         page.wait_for_selector('.pin:visible')
         page.set_default_timeout(5000)
@@ -47,7 +48,8 @@ with sync_playwright() as pw:
         page.click('#dogInfo summary')
         assert 'measured' in page.inner_text('#dogInfo').lower()
         page.click('#dogNearby')
-        page.wait_for_selector('#aiArea')
+        page.wait_for_selector('#aiMatches:visible')
+        assert '150 km' in page.inner_text('#aiTargets')
         page.click('#aiArea')
         assert page.is_visible('#aiDraw') and page.is_visible('#layers')
         page.keyboard.press('Escape')
@@ -63,8 +65,8 @@ with sync_playwright() as pw:
         if width<740:page.click('#countries > summary')
         assert page.inner_text('#regionName')=='Azores'
         page.click('#areaNearby')
-        page.wait_for_selector('#aiArea')
-        assert page.inner_text('#regionName')=='Azores' and page.is_disabled('#aiPreview')
+        page.wait_for_selector('#aiMatches:visible')
+        assert page.inner_text('#regionName')=='Azores' and '300 km' in page.inner_text('#aiTargets')
         page.click('#aiDesk .close')
         page.select_option('#areaSelect','doggerland')
         if width<740:page.click('#countries > summary')

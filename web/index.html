@@ -388,6 +388,14 @@
       <button id="aiArea" aria-pressed="false"><i data-icon="group"></i>Area</button>
     </div>
     <div id="aiTargets" aria-live="polite"></div>
+    <div id="aiMatches" hidden aria-live="polite">
+      <div id="aiBatch" class="top">
+        <button id="aiPrev" aria-label="Previous results">‹</button>
+        <span id="aiRange"></span>
+        <button id="aiNext" aria-label="Next results">›</button>
+      </div>
+      <div id="aiNames"></div>
+    </div>
     <div id="aiSettings">
       <input id="aiQuestion" maxlength="240" aria-label="Research question" placeholder="Ask a question (optional)">
       <label class="aiHint"><input type="checkbox" id="aiOffline"> Cached text only</label>

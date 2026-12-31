@@ -161,6 +161,8 @@ def handle(workspace, data, port):
     if action=='status' and not token:
         return dict(phase='idle')
     with connections.use(token), workspace.lock:
+        if action=='discover':
+            return workspace.discover(data.get('view'))
         if action=='preview':
             result=workspace.preview(data.get('targets'),topic=data.get('topic',''),offline=data.get('offline',False))
             workspace.owner=token

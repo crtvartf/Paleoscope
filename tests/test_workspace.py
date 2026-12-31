@@ -67,6 +67,61 @@ class Research(unittest.TestCase):
         for args in [(95,10,25),(0,0,-7),(0,0,50000),(None,2,25)]:
             with self.assertRaises(ValueError):self.w.area(*args)
 
+    def test_drawn_area_finds_sites_monuments_and_sample_leads(self):
+        def region(lat,lon,span):
+            return self.w.discover(dict(projection='region',lat=lat,lon=lon,box=[-span,-span,span,span]))
+        result=region(38.36,34.23,.03)
+        self.assertIn(self.site['site'],[s['site'] for s in result['sites']])
+        self.assertEqual([s['site'] for s in result['leads']],['West'])
+        self.assertEqual([s['site'] for s in region(29.9725,31.1283,.0001)['sites']],['Giza'])
+        self.assertGreater(len(region(30,31,2)['sites']),5)
+        self.assertFalse(region(0,0,.01)['sites'])
+        self.assertFalse(region(0,0,.01)['leads'])
+        (self.w.home/'index.sqlite').unlink()
+        self.assertFalse(region(30,31,1)['indexed'])
+
+    def test_globe_selection_uses_visible_hemisphere_and_wraps(self):
+        with atlas.open_queue(self.w.db) as db:
+            db.executemany("insert into sites(name,country,lat,lon,source) values(?,'',0,?,'')",
+                           [('Across',-179.9),('Behind',0),('Outside',175)])
+        view=dict(projection='globe',lat=0,lon=179.9,box=[-.01,-.01,.01,.01])
+        for projection in ('globe','region'):
+            area=self.w.discover(dict(view,projection=projection,box=[-.5,-.5,.5,.5] if projection=='region' else view['box']))
+            self.assertEqual([s['site'] for s in area['sites']],['Across'])
+        for bad in (None,{},dict(view,box=[1,1,1,2]),dict(view,lat=91),dict(view,box=[0,0,1,float('nan')])):
+            with self.assertRaises(ValueError):self.w.discover(bad)
+
+    def test_lead_papers_use_index_identity_and_never_promote_to_site(self):
+        lead=self.w.area(38.349,34.23,25)['leads'][0]
+        with patch.object(explore.open_sources,'gather',return_value=dict(docs=[],leads=[],unavailable=[])) as gather:
+            self.w.preview([{'lead':lead['lead']}],topic='burials',offline=True)
+            data=self.wait()
+            self.assertEqual(data['phase'],'empty')
+            self.assertEqual(data['items'][0]['site'],'West')
+            gather.assert_called_once_with('West','Turkey archaeology burials',offline=True)
+        with self.assertRaises(ValueError):self.w.resolve({'site':'West'})
+
+    def test_sample_processing_keeps_preview_separate_from_catalogue(self):
+        lead=self.w.area(38.349,34.23,25)['leads'][0]
+        doc=dict(title='West survey',url='https://doi.org/10.0000/example',kind='abstract',
+                 body='The West survey recorded a rock-cut chamber with steps and two stone doors.')
+        with patch.object(explore.open_sources,'gather',return_value=dict(docs=[doc],leads=[],unavailable=[])) as gather, \
+                patch.object(explore,'_save_site') as save,patch.object(explore,'REPORTS',self.w.home), \
+                patch.object(r,'api_key',return_value='dummy'),patch.object(r,'request',return_value=dict(
+                    choices=[dict(message=dict(content='{"claims":[]}'))])) as model:
+            self.w.preview([{'lead':lead['lead']}],offline=True)
+            data=self.wait()
+            self.assertEqual(data['phase'],'ready',data)
+            model.assert_not_called()
+            self.w.start(data['id'])
+            item=self.wait()['items'][0]
+            self.assertEqual(item['status'],'Done',item)
+            self.assertEqual(json.loads(Path(item['path']).read_text())['sample']['lab'],lead['lab'])
+            self.assertEqual(item['claims'],0)
+            gather.assert_called_once()
+            save.assert_not_called()
+            model.assert_called()
+
     def test_limits(self):
         for targets in ([],[self.site]*6,[{'site':'Unknown'}],[{'lead':'abcdefabcdefabcdefab'}],[{'site':'x','extra':1}]):
             with self.assertRaises(ValueError):self.w.preview(targets)

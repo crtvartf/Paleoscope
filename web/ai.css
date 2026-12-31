@@ -1,4 +1,4 @@
-#aiDesk{position:fixed;z-index:9;inset:70px 16px auto auto;margin:0;width:min(352px,94vw);max-height:calc(100dvh - 90px);padding:19px;scrollbar-width:thin;overscroll-behavior:contain}
+#aiDesk{position:fixed;z-index:9;inset:70px 16px auto auto;margin:0;width:min(352px,94vw);max-height:calc(100dvh - 90px);padding:19px;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
 body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiDesk h2{margin:0 auto 0 0;font-size:25px}
 #aiDesk>section{margin-top:14px}
@@ -28,9 +28,10 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiDraw div{position:absolute;background:#8ddfde22;border:1px solid var(--hot);pointer-events:none}
 #aiDesk.drawing{inset:5px auto auto 50%;transform:translateX(-50%);padding:4px 8px 4px 14px;width:auto;white-space:nowrap}
 #aiDesk.drawing>section{margin:0}
-#aiDesk.drawing :is(#aiSettings,#aiTargets,#aiPrevious),#aiDesk.drawing>.top{display:none}
+#aiDesk.drawing :is(#aiSettings,#aiMatches,#aiTargets,#aiPrevious),#aiDesk.drawing>.top{display:none}
 .aiStatus,#aiProgress{color:var(--hot)}
 #aiProgress{font-size:15px}
+#aiCards{max-height:clamp(150px,100dvh - 400px,52dvh);overflow:auto;scrollbar-width:thin}
 #aiCards article{margin:8px 0;padding:13px;border:1px solid var(--line);background:#201c195c;border-radius:8px;overflow-wrap:anywhere}
 #aiCards strong{font:600 22px Lithic}
 #aiCards :is(a,button){display:block;font-size:12px;margin:9px 0 3px;line-height:1.5;text-decoration:none}
@@ -58,3 +59,9 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #askHere:hover{background:#75cfcc24;border-radius:6px}
 #askAI{border:1px solid #8ddfde88;color:var(--hot);gap:5px;font-weight:600;background:#80ddd316}
 #askAI:is(:hover,[aria-expanded=true]){color:#172f30;background:var(--hot)}
+
+#aiMatches{margin-top:8px;font-size:12px;line-height:1.55;overflow-wrap:anywhere}
+#aiBatch{justify-content:space-between;color:var(--dim)}
+#aiBatch button{font-size:20px;padding:2px 12px;color:var(--hot);background:#8ddfde16;border-radius:6px}
+#aiNames{max-height:15dvh;overflow:auto;scrollbar-width:thin}
+#aiNames span{display:block;color:var(--gold)}

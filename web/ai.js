@@ -1,4 +1,4 @@
-import {highlightSites} from './globe.js?v=2'
+import {camera,highlightSites,researchBox} from './globe.js?v=2'
 import {citation} from './notebook.js'
 
 const el=id=>document.getElementById(id)
@@ -32,19 +32,77 @@ function panel(id){
   el('aiError').textContent=''
   el('aiPrevious').hidden=!last?.items
   if(id==='aiSetup')update()
-  else highlightSites([])
+  else highlightSites([],id==='aiReview'&&area?.job===last?.id?area?.outline:undefined)
+}
+const batchSize=5
+let area,offset=0,nearby
+function batch(){
+  const all=Array.from(selection,site=>({site})).concat(area?.leads||[])
+  return all.slice(offset,offset+batchSize)
 }
 function update(){
-  const host=el('aiTargets')
+  const host=el('aiTargets'),leads=area?.leads.length||0,total=selection.size+leads
   host.replaceChildren()
-  for(const name of selection){
-    const chip=append(host,'button',name+' ×')
-    chip.setAttribute('aria-label','Remove '+name)
-    chip.onclick=()=>selectSites([name],true)
+  function chip(name,remove){
+    const button=append(host,'button',name+' ×')
+    button.setAttribute('aria-label','Remove '+name)
+    button.onclick=remove
   }
-  el('aiPreview').disabled=!selection.size
-  el('aiPrompt').textContent=selection.size?selection.size+' of 5 sites selected':'Click sites on the map'
-  highlightSites(selection)
+  if(area){
+    chip(area.label,()=>{
+      for(const name of area.sites)selection.delete(name)
+      area=null
+      offset=0
+      update()
+    })
+  }
+  for(const name of selection){
+    if(!area?.sites.has(name))chip(name,()=>selectSites([name],true))
+  }
+  el('aiPreview').disabled=!total||!!area?.loading
+  const prompt=el('aiPrompt')
+  prompt.textContent=area?.loading?'Finding sites…':area?
+    selection.size+(selection.size===1?' site':' sites')+(leads?' · '+leads+(leads===1?' sample lead':' sample leads'):''):
+    selection.size?selection.size+' of 5 sites selected':'Click sites on the map'
+  el('aiMatches').hidden=!area||area.loading
+  el('aiBatch').hidden=total<=batchSize
+  el('aiPrev').disabled=offset===0
+  el('aiNext').disabled=offset+batchSize>=total
+  el('aiRange').textContent='Search '+(offset+1)+'–'+Math.min(offset+batchSize,total)+' of '+total
+  const names=el('aiNames'),rows=batch()
+  names.textContent=rows.filter(s=>!s.lead).map(s=>s.site).join(' · ')
+  for(const s of rows.filter(s=>s.lead)){
+    append(names,'span',s.site+' · '+s.country+' · '+s.lab)
+  }
+  if(rows.some(s=>s.lead))append(names,'em','p3k14c · Approximate sample locations. Verify before citing.')
+  if(area&&!area.loading&&!total)names.textContent=area.indexed?
+    'No sites or sample leads recorded here. Try a wider area.':'No catalogue sites here. Sample index unavailable.'
+  highlightSites(selection,area?.outline)
+}
+async function discover(scope){
+  selection.clear()
+  offset=0
+  if(question.value===focusPlace)question.value=''
+  focusPlace=''
+  const current=area={sites:new Set(),leads:[],outline:scope.outline,
+    label:scope.radius?scope.name+' · '+scope.radius+' km':'Map area',loading:true}
+  update()
+  try{
+    const result=scope.view?await request('discover',{view:scope.view}):
+      await request('area',{lat:scope.centre[0],lon:scope.centre[1],radius:scope.radius})
+    if(area!==current||!desk.open)return
+    for(const {site} of result.sites){
+      area.sites.add(site)
+      selection.add(site)
+    }
+    Object.assign(area,{loading:false,leads:result.leads,indexed:result.indexed})
+  }catch(e){
+    if(area!==current||!desk.open)return
+    area=null
+    if(e.message==='Connect AI to continue.')panel('aiConnect')
+    el('aiError').textContent=e.message
+  }
+  if(draw.hidden)update()
 }
 function selectSites(names,toggle=false){
   const next=new Set(selection)
@@ -55,11 +113,12 @@ function selectSites(names,toggle=false){
     error.textContent='No catalogue sites here. Try another part of the map.'
     return
   }
-  if(next.size>5){
-    error.textContent=next.size+' sites. Select up to five at a time. Zoom in or draw a smaller area.'
+  if([...next].filter(name=>!area?.sites.has(name)).length>batchSize){
+    error.textContent='Select up to five individual sites. Zoom in or use Area.'
     return
   }
   error.textContent=''
+  offset=0
   selection.clear()
   for(const name of next)selection.add(name)
   if(question.value===focusPlace)question.value=''
@@ -75,7 +134,8 @@ function drawing(on){
   el('aiArea').lastChild.textContent=on?'Cancel':'Area'
   if(on){
     el('aiError').textContent=''
-    el('aiPrompt').textContent='Drag around sites'
+    el('aiPrompt').textContent='Drag to search an area'
+    highlightSites([])
   }else if(desk.open&&!el('aiSetup').hidden)update()
 }
 function bindMap(catalogue){
@@ -87,6 +147,8 @@ function bindMap(catalogue){
     e.stopPropagation()
     selectSites(sites(pin),true)
   },true)
+  el('aiPrev').onclick=()=>{offset-=batchSize;update()}
+  el('aiNext').onclick=()=>{offset+=batchSize;update()}
   el('aiArea').onclick=()=>drawing(draw.hidden)
   draw.onpointerdown=e=>{
     if(drag||e.button!==0)return
@@ -104,17 +166,10 @@ function bindMap(catalogue){
   }
   draw.onpointerup=e=>{
     if(drag?.id!==e.pointerId)return
-    const {left,top,width,height}=rectangle(e)
-    const found=new Set()
-    for(const pin of el('pins').querySelectorAll('.pin:not([hidden])')){
-      const box=pin.getBoundingClientRect()
-      const x=box.left+box.width/2,y=box.top+box.height/2
-      if(box.width&&x>=left&&x<=left+width&&y>=top&&y<=top+height){
-        for(const name of sites(pin))found.add(name)
-      }
-    }
+    const scope=researchBox(rectangle(e))
     drawing(false)
-    selectSites([...found])
+    if(scope)discover(scope)
+    else el('aiError').textContent='Drag a rectangle across the map to select an area.'
   }
   draw.onpointercancel=()=>drawing(false)
   window.addEventListener('keydown',e=>{
@@ -141,9 +196,10 @@ function papers(items){
 function card(section,item){
   const box=append(section,'article')
   append(box,'strong',item.site)
+  if(item.lead)append(box,'em','Unverified sample · '+item.country+' · '+item.lab)
   if(item.status!=='Ready')append(box,'div',item.status,'aiStatus')
   if(item.claims!==undefined){
-    const parts=[item.claims+(item.claims===1?' claim':' claims')]
+    const parts=[item.lead?(item.findings?.length?'Private report':'No verified findings'):item.claims+(item.claims===1?' claim':' claims')]
     if(typeof item.seconds==='number')parts.push(Math.round(item.seconds)+' s')
     if(typeof item.cost==='number')parts.push('$'+item.cost.toFixed(4))
     append(box,'p',parts.join(' · '))
@@ -162,6 +218,7 @@ function card(section,item){
       for(const observation of row.visible||[])append(details,'p',observation)
     }
   }
+  list('Sample findings',item.findings)
   list('Sources',item.sources)
   list('Photos',item.photos)
   list('Unverified observations',item.visionLeads)
@@ -183,7 +240,7 @@ function show(data){
   const {found,readable}=papers(items)
   const summary=found+(found===1?' paper':' papers')+' found'
   el('aiProgress').textContent=({searching:'Finding papers…',ready:summary,running:'Researching…',
-    done:count+(count===1?' claim':' claims')+' added',cancelled:'Research stopped',empty:summary,stopping:'Stopping…'})[phase]
+    done:items.every(s=>s.lead)?'Sample research complete':count+(count===1?' claim':' claims')+' added',cancelled:'Research stopped',empty:summary,stopping:'Stopping…'})[phase]
   if((ready||phase==='empty')&&found){
     const links=found-readable
     append(cards,'p',readable+' with text or abstracts'+(links?' · '+links+(links===1?' link only':' links only'):''))
@@ -213,13 +270,14 @@ async function act(action,options={}){
   try{
     const data=await request(action,options)
     if(!desk.open)return
+    if(action==='preview'&&area)area.job=data.id
     if(data.items)show(data)
     else panel('aiSetup')
   }catch(e){
     if(e.message==='Connect AI to continue.')panel('aiConnect')
     el('aiError').textContent=e.message
   }
-  finally{buttons.forEach(b=>b.disabled=false);el('aiPreview').disabled=!selection.size}
+  finally{buttons.forEach(b=>b.disabled=false);el('aiPreview').disabled=!batch().length||!!area?.loading}
 }
 async function connected(data){
   if(data.session){
@@ -233,7 +291,14 @@ async function connected(data){
   if(!desk.open)return
   last=status
   if(busy(status.phase))show(status)
-  else panel('aiSetup')
+  else{
+    panel('aiSetup')
+    if(nearby){
+      const scope=nearby
+      nearby=null
+      await discover(scope)
+    }
+  }
 }
 async function connection(){
   const data=await request('connection')
@@ -307,11 +372,14 @@ export function setupAI(catalogue,selected,icon){
   el('detail').addEventListener('click',event=>{
     if(event.target.closest('#askHere'))open()
   })
-  document.addEventListener('researcharea',()=>open(true))
-  async function open(area=false){
-    const {site,place}=area?{}:selected()
+  document.addEventListener('researcharea',e=>open(e.detail))
+  async function open(scope){
+    nearby=scope&&{centre:camera().slice(0,2),radius:150,...scope}
+    area=null
+    offset=0
+    const {site,place}=scope?{}:selected()
     const record=el('areaSelect').selectedOptions[0]?.dataset.record
-    const target=site?.name||(!area&&catalogue.find(s=>s.name===record)?.name)
+    const target=site?.name||(!scope&&catalogue.find(s=>s.name===record)?.name)
     selection.clear()
     if(target)selection.add(target)
     focusPlace=place?.name||''
@@ -325,13 +393,14 @@ export function setupAI(catalogue,selected,icon){
   desk.querySelector('.close').onclick=()=>desk.close()
   desk.onclose=()=>{
     ++version
+    area=null
     clearTimeout(poll)
     drawing(false)
     highlightSites([])
     el('aiKey').value=''
     ask.setAttribute('aria-expanded','false')
   }
-  el('aiPreview').onclick=()=>act('preview',{targets:[...selection].map(site=>({site})),topic:question.value.trim(),offline:el('aiOffline').checked})
+  el('aiPreview').onclick=()=>act('preview',{targets:batch().map(({site,lead})=>lead?{lead}:{site}),topic:question.value.trim(),offline:el('aiOffline').checked})
   el('aiRun').onclick=()=>act('run',{id:last.id})
   el('aiCancel').onclick=()=>act('cancel',{id:last.id})
   el('aiReset').onclick=()=>panel('aiSetup')

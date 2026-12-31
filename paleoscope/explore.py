@@ -262,6 +262,20 @@ def _open_packet(site, topic, offline, evidence):
     return dict(packet, site=site, photos=list(photos.values()))
 
 
+def explore_sample(item, *, topic, offline, packet, send):
+    """A p3k14c location is a lead. Keep its evidence separate from similarly named sites."""
+    site = item['site']
+    if packet is None:
+        if send:
+            raise ValueError('Preview the sample first')
+        query = f"{item['country']} archaeology {topic}".strip()
+        sample = {k:item[k] for k in ('lead','country','lat','lon','lab','samples')}
+        packet = dict(open_sources.gather(site,query,offline=offline),site=site,photos=[],sample=sample)
+    if packet['sample']['lead'] != item['lead']:
+        raise ValueError('Preview the sample again')
+    return _open_site(site,topic=topic,offline=offline,evidence=None,packet=packet,vision=False,send=send)
+
+
 def _open_site(site, *, topic, offline, evidence, packet, vision, send):
     if packet is None:
         packet = _open_packet(site, topic, offline, evidence)
@@ -284,7 +298,14 @@ def _open_site(site, *, topic, offline, evidence, packet, vision, send):
         return dict(info, planned_calls=planned_calls(report, vision=vision),packet=packet)
     if not docs and not vision:
         raise ValueError('No readable evidence for this site')
-    kept, out = _save_site(site, None, report, dataset=False)
+    if 'sample' in packet:
+        report['sample'] = packet['sample']
+        kept = _keep('sample-'+packet['sample']['lead'], report)
+        findings = [dict(title=c['note'],url=c['source']['url']) for c in to_dataset(site,report)]
+        out = dict(claims_added=0, findings=findings, path=kept and str(kept), failed_calls=_calls(report)[1],
+                   seconds=report['usage'].get('wallSeconds'),cost=report['tokens'].get('cost'))
+    else:
+        kept, out = _save_site(site, None, report, dataset=False)
     if not report['tokens']['priced']:
         out['cost'] = None
     return dict(info | out, report=kept and str(kept),

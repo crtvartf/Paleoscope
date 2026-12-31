@@ -29,6 +29,12 @@ with sync_playwright() as pw:
             elif action=='connect':
                 assert body['provider']=='openai' and body['key']=='test-value'
                 response=dict(session='local',provider='openai')
+            elif action=='discover':
+                assert body['view']['projection']=='globe'
+                response=dict(sites=[dict(site=name) for name in ['Giza','Saqqara','Abu Rawash','Abusir','Dahshur','Meidum']],
+                              indexed=True,leads=[dict(site='Example lead',country='Egypt',lab='ID-1',lead='sample')])
+            elif action=='preview' and body['targets']==[{'site':'Meidum'},{'lead':'sample'}]:
+                response=dict(id='job2',phase='empty',items=[dict(site='Meidum',sources=[],status='No readable sources')])
             elif action=='preview':
                 assert body['topic']=='Shaft depth' and not body['offline'],body
                 assert body['session']=='local' and body['targets']==[{'site':'Giza'}]
@@ -102,7 +108,18 @@ with sync_playwright() as pw:
         page.mouse.move(x-12,y-12,steps=6)
         assert page.is_visible('#aiDraw div')
         page.mouse.up()
-        assert 'Giza' in page.inner_text('#aiTargets'),page.inner_text('#aiDesk')
+        page.wait_for_selector('#aiMatches:visible')
+        assert '6 sites' in page.inner_text('#aiDesk') and 'Giza' in page.inner_text('#aiMatches')
+        assert '1 sample lead' in page.inner_text('#aiDesk')
+        page.click('#aiNext')
+        assert 'Meidum' in page.inner_text('#aiMatches') and 'Example lead' in page.inner_text('#aiMatches')
+        assert seen[-1]['action']=='discover'
+        page.click('#aiPreview')
+        page.locator('#aiProgress',has_text='0 papers found').wait_for()
+        assert page.is_hidden('#aiRun')
+        page.click('#aiReset')
+        assert 'Meidum' in page.inner_text('#aiNames')
+        page.click('#aiPrev')
         assert page.locator('#pins .pin:visible').count()==visible
         page.locator('#pins .pin[aria-label="Petra"]').click()
         assert page.locator('#aiTargets button').count()==2
@@ -111,6 +128,7 @@ with sync_playwright() as pw:
         page.keyboard.press('Escape')
         assert page.is_hidden('#aiDraw') and page.is_visible('#aiDesk')
         page.click('#aiDesk .close')
+        page.wait_for_selector('#askAI[aria-expanded=false]')
         assert page.is_visible('#brand .beta') and page.is_hidden('#feedback')
         assert page.is_visible('#detail') and not page.locator('.researchSelected').count()
         page.close()

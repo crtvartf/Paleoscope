@@ -4,6 +4,7 @@ from contextlib import closing
 from contextvars import copy_context
 from copy import deepcopy
 import json
+import math
 import secrets
 import sqlite3
 import threading
@@ -25,6 +26,29 @@ def message(exc):
     return 'Incomplete or invalid evidence. Try another source.'
 
 
+def map_distance(view):
+    """Match globe.point or region.project in map units, before pin clustering and offsets."""
+    if not isinstance(view,dict):raise ValueError('Invalid map view')
+    projection,lat,lon,box=(view.get(k) for k in ('projection','lat','lon','box'))
+    if (projection not in ('globe','region') or not isinstance(box,list) or len(box)!=4
+            or any(type(v) not in (int,float) or not -360<=v<=360 for v in [lat,lon,*box])
+            or abs(lat)>90 or abs(lon)>180):
+        raise ValueError('Invalid map view')
+    left,bottom,right,top=box
+    if left>=right or bottom>=top:raise ValueError('Invalid map bounds')
+    sin,cos=math.sin(math.radians(lat)),math.cos(math.radians(lat))
+    def distance(a,b):
+        x,y=(b-lon+180)%360-180,a-lat
+        if projection=='globe':
+            u,v=math.radians(x),math.radians(a)
+            z=math.cos(v)*math.cos(u)
+            if z*cos+math.sin(v)*sin<0:return None
+            x,y=math.cos(v)*math.sin(u),math.sin(v)*cos-z*sin
+        if left<=x<=right and bottom<=y<=top:
+            return math.hypot(x-(left+right)/2,y-(bottom+top)/2)
+    return distance
+
+
 class Workspace:
     def __init__(self,db=atlas.DB,home=HOME):
         self.home,self.db=home,db
@@ -38,6 +62,14 @@ class Workspace:
             self.job=dict(phase='idle')
 
     def resolve(self,target):
+        index=self.home/'index.sqlite'
+        if (isinstance(target,dict) and set(target)=={'lead'} and isinstance(target['lead'],str)
+                and index.is_file()):
+            with closing(sqlite3.connect(index)) as db:
+                db.row_factory=sqlite3.Row
+                row=db.execute('select * from leads where lead=?',(target['lead'],)).fetchone()
+                if row:return dict(row)
+            raise ValueError('Unknown sample lead')
         if not (isinstance(target,dict) and set(target)=={'site'} and isinstance(target['site'],str)):
             raise ValueError('Select a catalogue site')
         if not self.db.is_file():raise ValueError('Build the area index first')
@@ -51,28 +83,57 @@ class Workspace:
 
     def area(self,lat,lon,radius):
         if (any(type(v) not in (int,float) for v in (lat,lon,radius)) or not -90<=lat<=90
-                or not -180<=lon<=180 or radius not in (25,75,150,300,500)):
+                or not -180<=lon<=180 or radius not in (25,50,75,150,300,500)):
             raise ValueError('Invalid search area')
-        def nearby(path,sql):
-            with closing(sqlite3.connect(path)) as db:
-                db.row_factory=sqlite3.Row
-                result=[]
-                for row in db.execute(sql+' where lat between ? and ?',(lat-radius/110,lat+radius/110)):
-                    distance=km(lat,lon,row['lat'],row['lon'])
-                    if distance<=radius:result.append(dict(row,km=round(distance,1)))
-                return sorted(result,key=lambda r:r['km'])
-        sites=nearby(self.db,'select name site,country,lat,lon from sites')
+        def distance(a,b):
+            d=km(lat,lon,a,b)
+            if d<=radius:return d
+        return self._locations(distance,radial=True)
+
+    def discover(self,view):
+        return self._locations(map_distance(view))
+
+    def _locations(self,distance,radial=False):
+        with closing(sqlite3.connect(self.db)) as db:
+            db.row_factory=sqlite3.Row
+            records={row['site']:dict(row) for row in db.execute('select name site,country,lat,lon from sites')}
+        for name,doc in dataset.load(local=False).items():
+            record=doc.get('record')
+            if record and name not in records and not record.get('area'):
+                records[name]=dict(site=name,country=record.get('country',''),lat=record['lat'],lon=record['lon'])
+        matches={}
+        # A monument can fall inside the rectangle even when its parent marker is outside.
+        for point in [*records.values(),*atlas.PLACES]:
+            name=point['site']
+            d=distance(point['lat'],point['lon'])
+            if d is not None and name in records and d<matches.get(name,math.inf):matches[name]=d
+        sites=[records[name] for name in sorted(matches,key=matches.get)]
+        if radial:
+            for site in sites:site['km']=round(matches[site['site']],1)
         index=self.home/'index.sqlite'
         if not index.is_file():return dict(sites=sites,leads=[],indexed=False)
+        with closing(sqlite3.connect(index)) as db:
+            db.row_factory=sqlite3.Row
+            candidates=[(d,row) for row in db.execute('select * from leads')
+                        if (d:=distance(row['lat'],row['lon'])) is not None]
+        # Match aliases only near a known site, including across the date line.
+        known={}
+        for site in sites:
+            band=math.floor(site['lat']*5)
+            for i in range(band-1,band+2):
+                known.setdefault(i,[]).append((atlas.site_pattern(site['site']),site))
+        seen={}
         leads=[]
-        known=[(atlas.site_pattern(p['site']),p) for p in sites]
-        for candidate in nearby(index,'select * from leads'):
-            name=atlas.folded(candidate['site'])
-            if any(pattern.search(name) and km(s['lat'],s['lon'],candidate['lat'],candidate['lon'])<12
-                   for pattern,s in known):continue
-            if any(atlas.folded(s['site'])==name and abs(s['km']-candidate['km'])<2 for s in leads):continue
-            leads.append(candidate)
-            if len(leads)>=40:break
+        for d,row in sorted(candidates,key=lambda pair:pair[0]):
+            name=atlas.folded(row['site'])
+            nearby=known.get(math.floor(row['lat']*5),[])
+            if any(pattern.search(name) and km(s['lat'],s['lon'],row['lat'],row['lon'])<12
+                   for pattern,s in nearby):continue
+            if any(km(s['lat'],s['lon'],row['lat'],row['lon'])<2 for s in seen.get(name,[])):continue
+            seen.setdefault(name,[]).append(row)
+            lead=dict(row)
+            if radial:lead['km']=round(d,1)
+            leads.append(lead)
         return dict(sites=sites,leads=leads,indexed=True)
 
     def coverage(self,site):
@@ -91,11 +152,11 @@ class Workspace:
         if not isinstance(topic,str) or len(topic)>240 or type(offline) is not bool:
             raise ValueError('Enter a question of up to 240 characters')
         if not isinstance(targets,list) or not 1<=len(targets)<=5:
-            raise ValueError('Choose one to five catalogue sites')
+            raise ValueError('Choose one to five sites or sample leads')
         with self.lock:
             if self.job['phase'] in BUSY:raise ValueError('A batch is already active')
             items=[dict(self.resolve(t),sources=[],status='Queued') for t in targets]
-            if len({item['site'] for item in items})!=len(items):raise ValueError('Choose distinct sites')
+            if len({self.key(item) for item in items})!=len(items):raise ValueError('Choose distinct sites')
             self.home.mkdir(parents=True,exist_ok=True)
             self.plan={}
             self.job=dict(id=secrets.token_urlsafe(16),items=items,phase='searching',
@@ -153,11 +214,22 @@ class Workspace:
                     self.job['models'].pop('vision',None)
                 self.job['phase']='ready' if self.plan else 'empty'
 
+    @staticmethod
+    def key(item):
+        return item.get('lead'),item['site']
+
+    def study(self,item,send=False):
+        options=dict(send=send,topic=self.job['topic'],packet=self.plan[self.key(item)] if send else None)
+        if 'lead' in item:
+            return explore.explore_sample(item,offline=self.job['sources']=='offline',**options)
+        # resolve() already matched the public record. Avoid rebuilding the catalogue for each site.
+        return explore.explore_site(item['site'],sites=[dict(name=item['site'])],sources=self.job['sources'],
+                                    vision='vision' in self.job['models'],**options)
+
     def look(self,item):
         """Free dry run: list what explore would read. Nothing is sent to a paid service."""
         with self.lock:item['status']='Finding sources'
-        plan=explore.explore_site(item['site'],sources=self.job['sources'],topic=self.job['topic'],
-                                  vision='vision' in self.job['models'])
+        plan=self.study(item)
         with self.lock:
             item.update(sources=plan.get('citations') or [dict(url=u) for u in plan['sources']],
                         planned_calls=plan['planned_calls'],leads=plan.get('leads',[]),
@@ -165,19 +237,20 @@ class Workspace:
             if not item['sources'] and not item['photos']:
                 item.update(status='No readable sources',failed=True)
                 return
-            self.plan[item['site']]=plan.get('packet')
+            self.plan[self.key(item)]=plan.get('packet')
             item.update(status='Ready')
 
     def research(self,item):
-        if item['site'] not in self.plan:
+        if self.key(item) not in self.plan:
             with self.lock:
                 item.update(status='Not researched · preview failed: '+item['status'],failed=True)
             return
         with self.lock:item['status']='Researching'
-        done=explore.explore_site(item['site'],send=True,sources=self.job['sources'],topic=self.job['topic'],
-                                  vision='vision' in self.job['models'],packet=self.plan[item['site']])
+        done=self.study(item,send=True)
         with self.lock:
-            item.update(status='Done' if done['claims_added'] else 'No new claims',claims=done['claims_added'],
+            if 'lead' in item:
+                item['findings']=done['findings']
+            item.update(status='Done' if done['claims_added'] or 'lead' in item else 'No new claims',claims=done['claims_added'],
                         seconds=done['seconds'],cost=done['cost'],path=done['path'],
                         visionLeads=done.get('visionLeads',[]),unassessed=done.get('unassessed',0),
                         failedCalls=done.get('failed_calls',0))
