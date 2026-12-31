@@ -8,7 +8,7 @@ python3 -m paleoscope.explore --from-report PATH [--dataset]
 Without --send it is a dry run: it lists the sources it would use and the estimated
 number of model calls, makes no paid call and writes no research file.
 """
-import argparse, json, logging, os, re, statistics, sys, tempfile, time
+import argparse, json, logging, os, re, sqlite3, statistics, sys, tempfile, time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urlencode, urlsplit
@@ -245,12 +245,45 @@ def _has_tavily():
         return False
 
 
-def _open_packet(site, topic, offline, evidence):
+def _papers(site, query, offline, source_db, *, catalogue=False, location=None):
+    warnings = []
+    try:
+        docs, links = open_sources.local_sources(site, source_db, catalogue=catalogue, location=location)
+    except sqlite3.Error:
+        docs, links = [], []
+        warnings.append('Local library')
+    if catalogue:
+        cached, _ = curiosity.load_flagship_site(site, flagship.HOME)
+        docs.extend(cached)
+    # A specific question can hide relevant papers. Retry with the place alone.
+    for term in dict.fromkeys([query, '']):
+        packet = open_sources.gather(site, term, offline=offline)
+        docs.extend(packet['docs'])
+        fresh = packet['leads']
+        if not catalogue:
+            fresh = candidate_links(site,fresh)
+        links = [*fresh, *links]
+        warnings.extend(packet['unavailable'])
+        if (offline or any(d.get('kind') in ('article','abstract') and 'wikipedia.org/' not in d['url'] for d in docs)
+                or any(d['kind']=='paper' for d in links)
+                or {'Crossref','Europe PMC'}.issubset(warnings)):
+            break
+    docs.sort(key=lambda d: d.get('kind')!='article')
+    seen = {d['url'].casefold().rstrip('/') for d in docs}
+    leads = []
+    for row in links:
+        key = row['url'].casefold().rstrip('/')
+        if key not in seen:
+            leads.append(row)
+            seen.add(key)
+    return dict(docs=docs, leads=leads, unavailable=list(dict.fromkeys(warnings)))
+
+
+def _open_packet(site, topic, offline, evidence, source_db=None):
     supplied = open_sources.supplied(site, evidence) if evidence else []
-    packet = open_sources.gather(site, topic, offline=offline)
-    cached, _ = curiosity.load_flagship_site(site, flagship.HOME)
-    packet['docs'] = [*supplied, *packet['docs'], *cached]
-    urls = {d.get('url','').casefold() for d in packet['docs']}
+    packet = _papers(site,topic,offline,source_db,catalogue=True)
+    packet['docs'] = [*supplied, *packet['docs']]
+    urls = {d['url'].casefold() for d in supplied}
     packet['leads'] = [lead for lead in packet['leads'] if lead['url'].casefold() not in urls]
     photos = {}
     if not offline:
@@ -274,7 +307,7 @@ def candidate_links(name, rows):
             yield row
 
 
-def explore_lead(item, *, topic, offline, packet, send):
+def explore_lead(item, *, topic, offline, packet, send, source_db=None):
     """Keep unverified geographic evidence separate from similarly named sites."""
     site = item['site']
     candidate = 'references' in item
@@ -286,24 +319,23 @@ def explore_lead(item, *, topic, offline, packet, send):
         query = f"{location} archaeology {topic}".strip()
         fields = ('references','kind') if candidate else ('lab','samples')
         name = re.sub(r'^(?:zona arqueol[oó]gica|archaeological site of)\s+', '', site, flags=re.I) if candidate else site
-        packet = dict(open_sources.gather(name,query,offline=offline),site=site,photos=[])
-        if candidate:
-            packet['leads'] = list(candidate_links(name,packet['leads']))
+        packet = dict(_papers(name,query,offline,source_db,location=(item['lat'],item['lon'])),
+                      site=site,search_name=name,photos=[])
         packet[kind] = {k:item[k] for k in ('lead','country','lat','lon',*fields)}
     if packet[kind]['lead'] != item['lead']:
         raise ValueError('Preview the lead again')
     return _open_site(site,topic=topic,offline=offline,evidence=None,packet=packet,vision=False,send=send)
 
 
-def _open_site(site, *, topic, offline, evidence, packet, vision, send):
+def _open_site(site, *, topic, offline, evidence, packet, vision, send, source_db=None):
     if packet is None:
-        packet = _open_packet(site, topic, offline, evidence)
+        packet = _open_packet(site, topic, offline, evidence, source_db)
     if packet['site'] != site:
         raise ValueError('Preview the chosen site again')
     vision = bool(vision and not offline and packet['photos'] and r.model_config('vision'))
     if send:
         r.model_summary(vision=vision, check=True)
-    report = curiosity_v3.run(site, docs=packet['docs'], packet_photos=packet['photos'], send=send,
+    report = curiosity_v3.run(packet.get('search_name',site), docs=packet['docs'], packet_photos=packet['photos'], send=send,
                               vision=vision, questions=[topic] if topic else [])
     report['leads'] = packet['leads']
     report['unavailable'] = packet['unavailable']
@@ -321,19 +353,19 @@ def _open_site(site, *, topic, offline, evidence, packet, vision, send):
         kind = 'candidate' if 'candidate' in packet else 'sample'
         report[kind] = packet[kind]
         kept = _keep(kind+'-'+packet[kind]['lead'], report)
-        findings = [dict(title=c['note'],url=c['source']['url']) for c in to_dataset(site,report)]
-        out = dict(claims_added=0, findings=findings, path=kept and str(kept), failed_calls=_calls(report)[1],
+        out = dict(claims_added=0, path=kept and str(kept), failed_calls=_calls(report)[1],
                    seconds=report['usage'].get('wallSeconds'),cost=report['tokens'].get('cost'))
     else:
         kept, out = _save_site(site, None, report, dataset=False)
     if not report['tokens']['priced']:
         out['cost'] = None
-    return dict(info | out, report=kept and str(kept),
+    findings = [dict(title=c['note'],url=c['source']['url']) for c in to_dataset(site,report)]
+    return dict(info | out, findings=findings, report=kept and str(kept),
                 visionLeads=report['visionLeads'],unassessed=report['usage'].get('unassessedPhotos',0))
 
 
 def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, sites=None, confirmed_only=False,
-                 topic='', sources='classic', evidence=None, packet=None):
+                 topic='', sources='classic', evidence=None, packet=None, source_db=None):
     """Research one site with Curiosity v3. A dry run (send false) spends nothing and writes no research file;
     it may cache a free seed packet (Wikipedia and OpenAlex) when none exists yet. With confirmed_only a paid run
     of a site whose article would come from a search hit is skipped (returns {site, skipped}) before any call.
@@ -346,7 +378,7 @@ def explore_site(name, *, send=False, dataset=False, vision=True, fetch=None, si
         if not site:
             raise ValueError('Choose an existing site or area record')
         return _open_site(site,topic=topic,offline=sources=='offline',evidence=evidence,packet=packet,
-                          vision=vision,send=send)
+                          vision=vision,send=send,source_db=source_db)
     found = resolve(name, known_sites() if sites is None else sites, fetch=fetch)
     site = found['site']
     wiki = found['wikipedia']

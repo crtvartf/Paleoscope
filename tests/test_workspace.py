@@ -179,6 +179,23 @@ class Research(unittest.TestCase):
         self.assertEqual(calls,[(self.site['site'],False)])
         self.assertEqual(self.w.state()['phase'],'ready')
 
+    def test_provider_rejection_preserves_the_paper_preview(self):
+        from urllib.error import HTTPError
+        packet=dict(site=self.site['site'],leads=[],unavailable=[],photos=[],docs=[
+            dict(kind='abstract',title=self.site['site'],url='https://example.org/study',
+                 body='The excavation at Aşıklı Höyük revealed several buildings made of stone.')])
+        with patch.object(explore,'_open_packet',return_value=packet),patch.object(r,'api_key',return_value='dummy'), \
+                patch.object(r,'chat',side_effect=HTTPError('',401,'',{},None)) as model:
+            self.w.preview([self.site])
+            preview=self.wait()
+            model.assert_not_called()
+            self.w.start(preview['id'])
+            item,=self.wait()['items']
+            self.assertEqual(item['sources'],preview['items'][0]['sources'])
+            self.assertEqual(item['status'],'Check provider credentials.')
+            self.assertTrue(item['failed'])
+            model.assert_called_once()
+
     def test_failed_site_is_reported_not_raised(self):
         def boom(name,**kw):raise ValueError('no Wikipedia article found for '+repr(name))
         with patch.object(explore,'explore_site',side_effect=boom):
@@ -238,3 +255,34 @@ class Research(unittest.TestCase):
         self.assertEqual(post(origin,False),403)
         self.assertEqual(post(origin),200)
         self.assertEqual(post(origin,action='site-claims'),400)  # review tiers are gone
+
+class Discovery(unittest.TestCase):
+    def test_candidate_uses_local_papers_first_and_widens_overly_specific_search(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db=Path(tmp)/'sources.sqlite'
+            conn=atlas.database(db)
+            with conn:
+                r.add(conn,'Giza','https://doi.org/10.0000/test','Archaeology of Abusir',
+                      'The excavations at Abusir revealed a tomb with a large stone door.',
+                      kind='abstract',credit='Author')
+                r.add(conn,'Giza','https://example.org/private','Abusir','Private notes about Abusir')
+                r.add(conn,'Petra','https://example.org/far','Survey','Excavations at Abusir revealed a different site.',
+                      kind='abstract',credit='Author')
+            conn.close()
+            item=dict(site='Archaeological site of Abusir',country='Egypt',lat=29.9,lon=31.2,lead='map-one',references=[],kind='site')
+            def search(name,query,**kw):
+                self.assertEqual(name,'Abusir')
+                return dict(docs=[],leads=[],unavailable=['DataCite'])
+            with patch.object(explore.open_sources,'gather',side_effect=search),patch.object(r,'chat') as model:
+                info=explore.explore_lead(item,topic='When was the door found?',offline=False,
+                                          packet=None,send=False,source_db=db)
+                self.assertGreater(info['planned_calls'],0)
+                self.assertEqual(info['sources'],['https://doi.org/10.0000/test'])
+                model.assert_not_called()
+            with patch.object(explore.open_sources,'gather',side_effect=[
+                    dict(docs=[],leads=[],unavailable=[]),
+                    dict(docs=[],leads=[dict(title='Excavations at Abusir',kind='paper',url='https://example.org/a')],unavailable=[])
+            ]) as gather:
+                info=explore.explore_lead(item,topic='When was the door found?',offline=False,packet=None,send=False)
+                self.assertEqual(gather.call_args.args,('Abusir',''))
+                self.assertEqual(len(info['leads']),1)

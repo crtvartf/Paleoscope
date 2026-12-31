@@ -48,14 +48,21 @@ class Handler(SimpleHTTPRequestHandler):
         super().end_headers()
 
     def log_request(self,*args,**kwargs):
-        if not getattr(self,'path','').startswith('/ai/return/'):
+        if not getattr(self,'path','').startswith(('/ai/return/','/auth/callback')):
             super().log_request(*args,**kwargs)
 
     def do_GET(self):
         url=urlsplit(self.path)
-        if url.path.startswith('/ai/return/'):
+        if url.path.startswith('/ai/return/') or url.path=='/auth/callback':
             from .ai_connection import connections
-            valid=connections.callback(url.path.split('/')[-1],parse_qs(url.query).get('code',[''])[0])
+            query=parse_qs(url.query)
+            def value(key):
+                values=query.get(key,[])
+                return values[0] if len(values)==1 else ''
+            if url.path=='/auth/callback':
+                valid=connections.callback(value('state'),value('code'),'chatgpt',value('client_id'),'error' in query)
+            else:
+                valid=connections.callback(url.path.split('/')[-1],value('code'),error='error' in query)
             self.send_response(303)
             self.send_header('Location','/ai/received' if valid else '/ai/expired')
             self.send_header('Cache-Control','no-store')

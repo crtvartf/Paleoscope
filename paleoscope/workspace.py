@@ -19,8 +19,8 @@ BUSY=('searching','running','stopping')
 
 def message(exc):
     if isinstance(exc,HTTPError):
-        return {401:'Check provider credentials.',402:'Provider credit required.',429:'Rate limited. Retry later.'}.get(exc.code,'Source service unavailable.')
-    if isinstance(exc,ValueError):return str(exc)
+        return {401:'Check provider credentials.',402:'Provider credit required.',403:'Provider access denied.',404:'Configured model unavailable.',429:'Rate limited. Retry later.'}.get(exc.code,'Source service unavailable.')
+    if isinstance(exc,(ValueError,r.chatgpt.Error)):return str(exc)
     if isinstance(exc,sqlite3.Error):return 'Research storage is unavailable.'
     if isinstance(exc,OSError):return 'Network or file unavailable. Retry later.'
     return 'Incomplete or invalid evidence. Try another source.'
@@ -252,7 +252,7 @@ class Workspace:
         return item.get('lead'),item['site']
 
     def study(self,item,send=False):
-        options=dict(send=send,topic=self.job['topic'],packet=self.plan[self.key(item)] if send else None)
+        options=dict(send=send,source_db=self.db,topic=self.job['topic'],packet=self.plan[self.key(item)] if send else None)
         if 'lead' in item:
             return explore.explore_lead(item,offline=self.job['sources']=='offline',**options)
         # resolve() already matched the public record. Avoid rebuilding the catalogue for each site.
@@ -270,6 +270,9 @@ class Workspace:
             if not item['sources'] and not item['photos']:
                 item.update(status='No readable sources',failed=True)
                 return
+            if not plan['planned_calls']:
+                item.update(status='No matching passages for AI',failed=True)
+                return
             self.plan[self.key(item)]=plan.get('packet')
             item.update(status='Ready')
 
@@ -281,8 +284,7 @@ class Workspace:
         with self.lock:item['status']='Researching'
         done=self.study(item,send=True)
         with self.lock:
-            if 'lead' in item:
-                item['findings']=done['findings']
+            item['findings']=done.get('findings',[])
             item.update(status='Done' if done['claims_added'] or 'lead' in item else 'No new claims',claims=done['claims_added'],
                         seconds=done['seconds'],cost=done['cost'],path=done['path'],
                         visionLeads=done.get('visionLeads',[]),unassessed=done.get('unassessed',0),

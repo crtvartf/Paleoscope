@@ -363,11 +363,12 @@
 <dialog id="aiDesk" aria-labelledby="aiHeading">
   <div class="top">
     <h2 id="aiHeading">AI research</h2>
-    <button id="aiFold" hidden aria-controls="aiSetup" aria-expanded="true" aria-label="Collapse research"><i data-icon="chevron"></i></button>
     <button id="aiAccount" hidden title="Disconnect AI">Disconnect</button>
     <button class="close" aria-label="Close research"><i data-icon="x"></i></button>
   </div>
   <section id="aiConnect">
+    <select id="aiAccounts" hidden aria-label="ChatGPT account"></select>
+    <button id="aiChatGPT" class="aiPrimary">Continue with ChatGPT</button>
     <button id="aiSignIn" class="aiPrimary">Sign in with OpenRouter <i data-icon="arrow"></i></button>
     <button id="aiServer" hidden>Use configured models</button>
     <details id="aiKeys">
@@ -388,6 +389,7 @@
       <span id="aiPrompt">Click sites on the map</span>
       <button id="aiArea" aria-pressed="false"><i data-icon="group"></i>Area</button>
     </div>
+    <div id="aiPlan" class="aiHint" hidden>AI analysis uses your ChatGPT plan or credits. Manage usage in ChatGPT settings. <button>Got it</button></div>
     <div id="aiTargets" aria-live="polite"></div>
     <div id="aiMatches" hidden aria-live="polite">
       <div id="aiGroups" class="aiModes" hidden>
@@ -402,8 +404,8 @@
       <div id="aiSurvey"></div>
     </div>
     <div id="aiSettings">
+      <select id="aiModel" hidden aria-label="ChatGPT model"></select>
       <input id="aiQuestion" maxlength="240" aria-label="Research question" placeholder="Ask a question (optional)">
-      <label class="aiHint"><input type="checkbox" id="aiOffline"> Cached sources only</label>
       <button id="aiPreview" class="aiPrimary" disabled>Find papers <i data-icon="arrow"></i></button>
     </div>
     <button id="aiPrevious" hidden>View last research</button>

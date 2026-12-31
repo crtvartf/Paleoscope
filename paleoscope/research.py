@@ -17,6 +17,7 @@ from urllib.parse import urlencode, urlsplit, quote
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
+from . import chatgpt
 from .atlas import database, index_library, FEATURES, PLACES, folded, site_pattern
 
 ENV=Path(__file__).resolve().parent.parent / '.env'
@@ -169,6 +170,8 @@ def model_config(role):
         raise ValueError(f'Use HTTPS or a loopback server for {prefix}BASE_URL without credentials or query')
     if fmt not in (None,'schema','json'):
         raise ValueError(f'Use schema or json for {prefix}FORMAT')
+    if (session_settings.get() or {}).get('chatgpt'):
+        return base,model,None,'schema'
     return base.rstrip('/'),model,prefix+'API_KEY' if key or not local else None,fmt or 'schema'
 
 
@@ -193,6 +196,10 @@ def chat(role,payload,*,provider=None):
         if not config:
             raise ValueError('Image assessment is disabled')
         base,model,key,fmt=config
+        if session:=(session_settings.get() or {}).get('chatgpt'):
+            result=session.respond(model,payload)
+            usage(result)
+            return result
     body=dict(payload,model=payload.get('model') or model)
     if key=='VENICE_API_KEY':
         body.update(reasoning_effort='none',venice_parameters={'include_venice_system_prompt':False})
@@ -320,7 +327,7 @@ def stage(db,site,url,title,body,*,split=False,locator='',**metadata):
 # Free paper search -------------------------------------------------------------------------------
 # Every source maps its answer to raw rows; one filter keeps the abstracts that name the site and read as
 # archaeology, so a fallback is held to the same standard as OpenAlex.
-PAPER_CONTEXT=re.compile(r'archaeol|archeol|arkeolo|excavat|prehistor|neolit|palaeolit|paleolit|chalcolit|'
+PAPER_CONTEXT=re.compile(r'archaeol|archeol|arkeolo|arqueol|excava|prehisp|asentamiento|prehistor|neolit|palaeolit|paleolit|chalcolit|'
                          r'bronze age|iron age|obsidian|pottery|ceramic|stone tool|burial')
 UA={'User-Agent':'Paleoscope/0.1 (open archaeology catalogue)'}
 

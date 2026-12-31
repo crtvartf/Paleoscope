@@ -38,11 +38,11 @@ with sync_playwright() as pw:
                 response=dict(sites=[dict(site=name) for name in ['Giza','Saqqara','Abu Rawash','Abusir','Dahshur','Meidum']],
                               indexed=True,leads=[dict(site='Example lead',country='Egypt',lab='ID-1',lead='sample')])
             elif action=='preview' and body['targets']==[{'lead':'map-1'}]:
-                response=dict(id='job3',phase='empty',items=[dict(site='New archaeological find',sources=[],status='No readable sources')])
+                response=dict(id='job3',phase='empty',items=[dict(site='New archaeological find',unavailable=['Crossref'],sources=[],status='No readable sources')])
             elif action=='preview' and body['targets']==[{'site':'Meidum'},{'lead':'sample'}]:
                 response=dict(id='job2',phase='empty',items=[dict(site='Meidum',sources=[],status='No readable sources')])
             elif action=='preview':
-                assert body['topic']=='Shaft depth' and not body['offline'],body
+                assert body['topic']=='Shaft depth' and not body.get('offline'),body
                 assert body['session']=='local' and body['targets']==[{'site':'Giza'}]
                 job.update(phase='ready',models=dict(text=dict(host='localhost',model='reader')),items=[dict(
                     site='Giza',status='Ready',planned_calls=4,
@@ -56,6 +56,8 @@ with sync_playwright() as pw:
         page.route('**/api/research',api)
         assert page.inner_text('nav #askAI')=='AI'
         page.click('nav #askAI')
+        assert page.is_visible('#aiChatGPT')
+        if width>740:assert page.locator('#aiDesk').bounding_box()['width']>=410
         assert page.is_visible('#aiSignIn') and page.is_hidden('#aiSetup')
         page.click('#aiKeys summary')
         page.select_option('#aiProvider','openai')
@@ -119,9 +121,9 @@ with sync_playwright() as pw:
         assert 'New archaeological find' in page.inner_text('#aiNames')
         assert page.locator('#aiNames a').first.get_attribute('href')=='https://www.wikidata.org/wiki/Q1'
         assert 'OpenStreetMap unavailable' in page.inner_text('#aiDesk')
-        assert seen[-1]['action']=='survey' and not seen[-1]['offline']
+        assert seen[-1]['action']=='survey' and not seen[-1].get('offline')
         page.click('#aiPreview')
-        page.locator('#aiProgress',has_text='0 papers found').wait_for()
+        page.locator('#aiProgress',has_text='Paper search incomplete').wait_for()
         assert seen[-1]['targets']==[dict(lead='map-1')]
         page.click('#aiReset')
         page.click('#aiLocal')
@@ -136,8 +138,14 @@ with sync_playwright() as pw:
         assert 'Meidum' in page.inner_text('#aiNames')
         page.click('#aiPrev')
         assert page.locator('#pins .pin:visible').count()==visible
-        page.click('#aiFold')
-        assert page.is_hidden('#aiSetup')
+        assert not page.locator('#aiFold,#aiOffline').count()
+        if width<=740:
+            # Pan a pin out from behind the bottom sheet before selecting it.
+            page.mouse.move(70,340)
+            page.mouse.down()
+            page.mouse.move(70,250,steps=10)
+            page.mouse.up()
+            page.wait_for_timeout(500)
         page.locator('#pins .pin[aria-label="Petra"]').click()
         assert page.is_visible('#aiSetup')
         assert page.locator('#aiTargets button').count()==2

@@ -1,4 +1,7 @@
 """Small public searches. Only attributed, target-specific text enters the reader."""
+from contextlib import closing
+from concurrent.futures import ThreadPoolExecutor
+import sqlite3
 from hashlib import sha256
 from http.client import HTTPException
 from pathlib import Path
@@ -12,6 +15,7 @@ from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
 from . import atlas, campaign, research as r
+from .lead_index import km
 
 HOME = atlas.BASE / 'local/ai/open'
 _crossref = threading.Lock()
@@ -99,6 +103,38 @@ def datasets(rows):
     return list(chosen.values())
 
 
+def local_sources(site, db, *, catalogue, location=None):
+    """Only attributed public papers. A different site's paper can mention the selected place."""
+    if db is None or not db.is_file():
+        return [], []
+    named = atlas.site_pattern(site)
+    docs, links = [], []
+    with closing(sqlite3.connect(db.resolve().as_uri()+'?mode=ro', uri=True)) as conn:
+        conn.row_factory = sqlite3.Row
+        places = dict((name,(lat,lon)) for name,lat,lon in conn.execute('select name,lat,lon from sites'))
+        location = location or places.get(site)
+        rows = conn.execute("""select site, url, title, body, kind, credit, locator, weight
+            from research_sources where kind in ('article','abstract') and source_class='curated'
+            and url like 'https://%' and url not like '%wikipedia.org/%' and credit!=''
+            and (site_score is null or site_score>=0.85) order by (site=?) desc, kind, id""", (site,))
+        for row in rows:
+            doc = dict(row)
+            owner = doc.pop('site')
+            if owner!=site or not catalogue:
+                # A passing mention of a distant namesake is a poor match for a map pin.
+                origin = places.get(owner)
+                if location and origin and km(*location,*origin)>150 and not named.search(atlas.folded(doc['title'])):
+                    continue
+                if not named.search(atlas.folded(doc['body'])):
+                    continue
+            docs.append(doc)
+        if catalogue:
+            links = [dict(row,kind='reference') for row in conn.execute(
+                """select url,label as title,credit from library where site=? and kind='References'
+                   and url like 'https://%'""",(site,))]
+    return docs, links
+
+
 def gather(site, topic='', *, home=HOME, offline=False):
     """Cache each successful response separately. Offline reads the same query even after expiry."""
     query = ' '.join(f'{site} {topic}'.split())
@@ -131,8 +167,12 @@ def gather(site, topic='', *, home=HOME, offline=False):
         'DataCite': 'https://api.datacite.org/dois?'+urlencode({'query':query,'page[size]':8}),
     }
     abstracts, candidates, blocked = [], [], set()
-    for name,url in endpoints.items():
-        data = cached(name,url,lambda: search(url))
+    def lookup(name):
+        url = endpoints[name]
+        return name, cached(name,url,lambda: search(url))
+    with ThreadPoolExecutor(3) as pool:
+        results = list(pool.map(lookup,endpoints))
+    for name,data in results:
         if not data:
             continue
         try:
@@ -160,17 +200,19 @@ def gather(site, topic='', *, home=HOME, offline=False):
                                       body=r._clean(item.get('abstract' if cross else 'abstractText'))))
         except (KeyError, TypeError, IndexError, AttributeError):
             unavailable.append(name)
-    for doi,revision in candidates[:2]:
-        if doi in blocked:
-            continue
-        doc = cached(revision, f'passages-v2|{site}|{revision}|{doi}', lambda: article(site,xml(revision),revision,doi))
-        if doc:
-            docs[doi] = doc
+    def full_text(candidate):
+        doi,revision = candidate
+        key = f'passages-v2|{site}|{revision}|{doi}'
+        return doi, cached(revision,key,lambda: article(site,xml(revision),revision,doi))
+    with ThreadPoolExecutor(2) as pool:
+        for doi,doc in pool.map(full_text,[c for c in candidates[:2] if c[0] not in blocked]):
+            if doc:
+                docs[doi] = doc
     for doc in r._kept(site,abstracts):
         if doc['credit'] and doc['url'] not in blocked:
             docs.setdefault(doc['url'],dict(doc,locator='Abstract'))
     return dict(docs=list(docs.values()),leads=[lead for url,lead in leads.items() if url not in docs and url not in blocked],
-                unavailable=unavailable)
+                unavailable=sorted(set(unavailable)))
 
 
 def supplied(site, path):

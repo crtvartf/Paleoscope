@@ -6,7 +6,7 @@ const desk=el('aiDesk')
 const busy=phase=>['searching','running','stopping'].includes(phase)
 const selection=new Set()
 const draw=el('aiDraw'),question=el('aiQuestion')
-let last,poll,version=0,session=sessionStorage.getItem('researchSession'),drag,focusPlace=''
+let provider,last,poll,version=0,session=sessionStorage.getItem('researchSession'),drag,focusPlace=''
 
 function append(parent,tag,text='',cls=''){
   const node=document.createElement(tag)
@@ -24,14 +24,7 @@ async function request(action,options={}){
   if(!res.ok)throw Error(data.error||'Research request failed')
   return data
 }
-function fold(on){
-  desk.classList.toggle('folded',on)
-  el('aiFold').setAttribute('aria-expanded',String(!on))
-  el('aiFold').setAttribute('aria-label',on?'Show research':'Collapse research')
-}
 function panel(id){
-  fold(false)
-  el('aiFold').hidden=id!=='aiSetup'
   clearTimeout(poll)
   for(const name of ['aiConnect','aiSetup','aiReview'])el(name).hidden=name!==id
   el('aiHeading').textContent=id==='aiConnect'?'Connect AI':'AI research'
@@ -124,11 +117,9 @@ function update(){
 async function survey(current){
   current.pending=true
   const id=++current.request
-  const offline=el('aiOffline').checked
-  current.cached=offline
   if(draw.hidden)update()
   try{
-    const result=await request('survey',{view:current.view,offline})
+    const result=await request('survey',{view:current.view})
     if(area!==current||id!==current.request||!desk.open)return
     area.candidates=result.candidates
     area.warnings=result.warnings
@@ -202,7 +193,7 @@ function drawing(on){
   el('aiArea').lastChild.textContent=on?'Cancel':'Area'
   if(on){
     el('aiError').textContent=''
-    el('aiPrompt').textContent=el('aiOffline').checked?'Drag to search cached sources':'Drag to search OSM + Wikidata'
+    el('aiPrompt').textContent='Drag to search for sites'
     highlightSites([])
   }else if(desk.open&&!el('aiSetup').hidden)update()
 }
@@ -213,7 +204,6 @@ function bindMap(catalogue){
     const pin=e.target.closest('.pin')
     if(!pin||!desk.open||el('aiSetup').hidden)return
     e.stopPropagation()
-    fold(false)
     selectSites(sites(pin),true)
   },true)
   function results(external,start){
@@ -226,13 +216,6 @@ function bindMap(catalogue){
   el('aiLocal').onclick=()=>results(false,0)
   el('aiPrev').onclick=()=>results(area.external,offset-batchSize)
   el('aiNext').onclick=()=>results(area.external,offset+batchSize)
-  el('aiOffline').onchange=()=>{
-    if(area&&!area.loading&&!el('aiOffline').checked&&area.cached){
-      area.interacted=false
-      survey(area)
-    }
-  }
-  el('aiFold').onclick=()=>fold(!desk.classList.contains('folded'))
   el('aiArea').onclick=()=>drawing(draw.hidden)
   draw.onpointerdown=e=>{
     if(drag||e.button!==0)return
@@ -325,12 +308,20 @@ function show(data){
   const n=items.reduce((sum,s)=>sum+(s.planned_calls||0),0)
   const count=items.reduce((sum,s)=>sum+(s.claims||0),0)
   const {found,readable}=papers(items)
-  const summary=found+(found===1?' paper':' papers')+' found'
+  const partial=items.some(i=>i.unavailable?.length||i.failed&&i.planned_calls===undefined)
+  const summary=!found&&partial?'Paper search incomplete':found+(found===1?' paper':' papers')+' found'
   el('aiProgress').textContent=({searching:'Finding papers…',ready:summary,running:'Researching…',
-    done:items.every(s=>s.lead)?'Lead research complete':count+(count===1?' claim':' claims')+' added',cancelled:'Research stopped',empty:summary,stopping:'Stopping…'})[phase]
+    done:items.some(s=>s.failedCalls||s.failed&&s.planned_calls)?'Analysis incomplete':
+      items.every(s=>s.lead)?'Lead research complete':count+(count===1?' claim':' claims')+' added',cancelled:'Research stopped',empty:summary,stopping:'Stopping…'})[phase]
   if((ready||phase==='empty')&&found){
     const links=found-readable
     append(cards,'p',readable+' with text or abstracts'+(links?' · '+links+(links===1?' link only':' links only'):''))
+  }
+  if(ready||phase==='empty'){
+    if(!found)append(cards,'p',partial?'Some sources were unavailable. Try again or select other sites.':
+      'No matching papers for these sites. Try another group or a broader area.')
+    if(!ready&&found&&!readable)append(cards,'p','Only citations are available. AI needs readable text or photos.')
+    if(ready&&!readable)append(cards,'p','AI can review the other sources or photos listed below.')
   }
   if(data.topic)append(cards,'p',data.topic)
   for(const item of items)card(cards,item)
@@ -341,7 +332,7 @@ function show(data){
     for(const [role,m] of roles)append(details,'p',(role==='text'?'Text':'Photos')+' · '+m.model+' · '+m.host)
   }
   const hosts=[...new Set(roles.map(([,m])=>m.host))].join(', ')
-  el('aiLimit').textContent=ready?'About '+n+' model '+(n===1?'call':'calls')+(hosts?' to '+hosts:'')+'. Charges may apply.':
+  el('aiLimit').textContent=ready?'About '+n+' model '+(n===1?'call':'calls')+(provider==='chatgpt'?' using your ChatGPT plan or credits.':(hosts?' to '+hosts:'')+'. Charges may apply.'):
     busy(phase)?'Research continues if you close this panel.':phase==='done'?'Private · Check citations before sharing.':''
   el('aiRun').hidden=!ready
   el('aiReset').hidden=busy(phase)
@@ -373,7 +364,12 @@ async function connected(data){
   }
   el('aiKey').value=''
   el('aiKeys').open=false
-  el('aiAccount').title='Disconnect '+({openai:'OpenAI',openrouter:'OpenRouter',server:'server models'})[data.provider]
+  provider=data.provider
+  const picker=el('aiModel')
+  picker.replaceChildren(...(data.models||[]).map(m=>new Option(m.label,m.id,false,m.id===data.selected)))
+  picker.hidden=!data.models?.length
+  el('aiPlan').hidden=provider!=='chatgpt'||!!localStorage.getItem('chatgptPlanNotice')
+  el('aiAccount').title='Disconnect '+({chatgpt:'ChatGPT',openai:'OpenAI',openrouter:'OpenRouter',server:'server models'})[data.provider]
   const status=await request('status')
   if(!desk.open)return
   last=status
@@ -392,6 +388,9 @@ async function connection(){
   if(data.provider)return connected(data)
   session=null
   sessionStorage.removeItem('researchSession')
+  const accounts=el('aiAccounts')
+  accounts.hidden=!data.accounts?.length
+  accounts.replaceChildren(...(data.accounts||[]).map(a=>new Option(a.label,a.id)),new Option('Add a ChatGPT account',''))
   el('aiServer').hidden=!data.configured
   if(data.configured)el('aiServer').title=Object.values(data.configured).map(m=>m.model+' · '+m.host).join('\n')
   panel('aiConnect')
@@ -419,21 +418,29 @@ function bindConnection(){
     el('aiKey').value=el('aiTextModel').value=el('aiVisionModel').value=''
     el('aiTextModel').placeholder=(el('aiProvider').value==='openai'?'':'openai/')+'gpt-5.4-mini'
   }
+  el('aiPlan').querySelector('button').onclick=()=>{
+    localStorage.setItem('chatgptPlanNotice','1')
+    el('aiPlan').hidden=true
+  }
   button('aiAccount',async()=>{
-    await request('disconnect')
-    session=null
-    last=null
-    await connection()
+    try{await request('disconnect')}
+    finally{
+      session=null
+      last=null
+      await connection()
+    }
   })
-  button('aiSignIn',async()=>{
+  button('aiSignIn',()=>signIn('openrouter','OpenRouter'))
+  button('aiChatGPT',()=>signIn('chatgpt','ChatGPT'))
+  async function signIn(provider,name){
     const tab=window.open('about:blank','_blank')
     if(!tab)throw Error('Allow the sign-in tab and try again.')
     tab.opener=null
     const seq=version
-    const {ticket,url}=await request('authorize').catch(error=>{tab.close();throw error})
+    const {ticket,url}=await request('authorize',{provider,account:el('aiAccounts').value}).catch(error=>{tab.close();throw error})
     if(!desk.open||seq!==version){tab.close();return}
     tab.location.replace(url)
-    el('aiError').textContent='Complete sign-in in the OpenRouter tab.'
+    el('aiError').textContent='Complete sign-in in the '+name+' tab.'
     while(desk.open&&seq===version){
       await new Promise(resolve=>setTimeout(resolve,1500))
       if(!desk.open||seq!==version)return
@@ -443,9 +450,10 @@ function bindConnection(){
         await connected(result)
         return
       }
-      if(tab.closed)throw Error('Sign-in cancelled.')
+      // A provider can isolate its tab with COOP. Only the server knows whether it returned.
+      if(tab.closed&&provider==='openrouter')throw Error('Sign-in cancelled.')
     }
-  })
+  }
 }
 export function setupAI(catalogue,selected,icon){
   const ask=append(document.querySelector('nav'),'button','AI')
@@ -489,7 +497,7 @@ export function setupAI(catalogue,selected,icon){
   }
   el('aiPreview').onclick=()=>{
     if(area)area.interacted=true
-    act('preview',{targets:batch().filter(s=>!s.unnamed).map(({site,lead})=>lead?{lead}:{site}),topic:question.value.trim(),offline:el('aiOffline').checked})
+    act('preview',{targets:batch().filter(s=>!s.unnamed).map(({site,lead})=>lead?{lead}:{site}),topic:question.value.trim(),model:el('aiModel').value||undefined})
   }
   el('aiRun').onclick=()=>act('run',{id:last.id})
   el('aiCancel').onclick=()=>act('cancel',{id:last.id})

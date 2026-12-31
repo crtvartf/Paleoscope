@@ -1,8 +1,8 @@
-#aiDesk{position:fixed;z-index:9;inset:70px 16px auto auto;margin:0;width:min(352px,94vw);max-height:calc(100dvh - 90px);padding:19px;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
+#aiDesk{position:fixed;z-index:9;inset:70px 16px auto auto;margin:0;width:min(420px,94vw);max-height:calc(100dvh - 90px);padding:19px;overflow:auto;scrollbar-width:thin;overscroll-behavior:contain}
 body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiDesk h2{margin:0 auto 0 0;font-size:25px}
 #aiDesk>section{margin-top:14px}
-#aiDesk select,#aiDesk input:not([type=checkbox]){width:100%;margin-top:9px;min-width:0;background:var(--inset);padding:10px;border:1px solid var(--line);border-radius:7px;color:#eee3d7}
+#aiDesk select,#aiDesk input{width:100%;margin-top:9px;min-width:0;background:var(--inset);padding:10px;border:1px solid var(--line);border-radius:7px;color:#eee3d7}
 .aiModes{display:flex;gap:4px}
 .aiModes{padding:4px;border-radius:9px;background:#1a181694}
 .aiModes :is(button,label){flex:1;display:flex;align-items:center;justify-content:center;cursor:pointer;gap:6px;padding:9px 2px;color:var(--dim);font-size:13px;border-radius:6px}
@@ -28,10 +28,10 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiDraw div{position:absolute;background:#8ddfde22;border:1px solid var(--hot);pointer-events:none}
 #aiDesk.drawing{inset:5px auto auto 50%;transform:translateX(-50%);padding:4px 8px 4px 14px;width:auto;white-space:nowrap}
 #aiDesk.drawing>section{margin:0}
-#aiDesk.drawing :is(#aiSettings,#aiMatches,#aiTargets,#aiPrevious),#aiDesk.drawing>.top{display:none}
+#aiDesk.drawing :is(#aiSettings,#aiPlan,#aiMatches,#aiTargets,#aiPrevious),#aiDesk.drawing>.top{display:none}
 .aiStatus,#aiProgress{color:var(--hot)}
 #aiProgress{font-size:15px}
-#aiCards{max-height:clamp(150px,100dvh - 400px,52dvh);overflow:auto;scrollbar-width:thin}
+#aiCards{max-height:clamp(150px,100dvh - 336px,58dvh);overflow:auto;scrollbar-width:thin}
 #aiCards article{margin:8px 0;padding:13px;border:1px solid var(--line);background:#201c195c;border-radius:8px;overflow-wrap:anywhere}
 #aiCards strong{font:600 22px Lithic}
 #aiCards :is(a,button){display:block;font-size:12px;margin:9px 0 3px;line-height:1.5;text-decoration:none}
@@ -41,7 +41,7 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiError:empty{display:none}
 @media(max-width:740px){
  #aiDesk{inset:auto 3vw 10px;width:94vw;max-height:calc(100dvh - 120px);padding:14px}
- #aiDesk:has(#aiSetup:not([hidden])){max-height:47dvh}
+ #aiDesk:has(#aiSetup:not([hidden])){max-height:51dvh}
  nav button{padding-inline:5px}
 }
 .coverageRows{max-height:34dvh;overflow:auto;overscroll-behavior:contain}
@@ -49,8 +49,11 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 .coverageRows summary{cursor:pointer}
 .coverageRows details[open] summary{color:var(--gold);margin-bottom:10px}
 .coverageRows blockquote{margin:8px 0;padding-left:10px;border-left:2px solid var(--hot);color:var(--dim)}
-#aiSettings label{display:flex;align-items:center;gap:6px;cursor:pointer}
-#aiOffline{accent-color:var(--hot)}
+#aiPreview,#aiSignIn{margin-top:10px}
+#aiDesk #aiChatGPT{background:#fff;color:#111}
+#aiAccounts{margin-bottom:10px}
+#aiPlan button{color:var(--hot)}
+#aiQuestion{min-height:44px;font-size:16px}
 #aiCards summary{padding:7px 0;cursor:pointer;color:var(--gold);font-size:13px}
 #aiCards details,#aiCards p{overflow-wrap:anywhere;line-height:1.55;font-size:13px}
 #aiCards details p{margin:4px 0}
@@ -76,8 +79,3 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
  #aiNames:has(.aiCandidate){max-height:16dvh}
  #aiDesk:has(.aiCandidate):has(#aiSetup:not([hidden])){max-height:55dvh}
 }
-
-#aiFold{width:30px;height:30px;border-radius:6px;margin-right:8px;color:var(--hot);background:#8ddfde16}
-#aiDesk.folded{padding:7px 12px}
-#aiDesk.folded :is(#aiSetup,#aiError,#aiAccount){display:none}
-#aiDesk.folded #aiFold{transform:rotate(180deg)}

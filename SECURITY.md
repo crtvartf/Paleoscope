@@ -16,6 +16,8 @@ Public files never contain full passages, quote offsets, token counts or costs. 
 
 Store `VENICE_API_KEY`, `OPENROUTER_API_KEY` and the optional `TAVILY_API_KEY` in the process environment or in the Git-ignored `.env` in the checkout root. Keep the file readable only by you and outside `web/`. Commands read it when they need a key. Shell variables take precedence. The server never returns stored provider keys to the browser.
 
+[Continue with ChatGPT](https://developers.openai.com/siwc/token-sharing-open-source/sign-in) uses a loopback callback, PKCE and a verified OpenAI ID token. The server keeps tokens in memory. Only the host ID, registration ID, verified subject and account label are saved in an owner-only file under `local/ai/chatgpt/`. Disconnect requests revocation of the refresh token. You can also disconnect in ChatGPT settings.
+
 The local AI panel can also accept a manually entered key or connect through [OpenRouter sign-in](https://openrouter.ai/docs/guides/overview/auth/oauth). Manual keys are sent to the loopback server and checked with the selected provider. OpenRouter returns a single-use code to localhost and the server exchanges it with PKCE. The server keeps session credentials in memory. Only an opaque session identifier goes in the tab’s session storage. Sessions expire after eight hours or a server restart. **Disconnect** removes the local session. Revoke issued keys at the provider when needed. Keep this server on loopback and use only on a trusted machine.
 
 ## Local data
@@ -32,8 +34,9 @@ On the hosted beta, **Send** submits the feedback text to the site's Cloudflare 
 
 Research makes these requests:
 
-- **Find papers** sends site names and the question to Crossref, Europe PMC and DataCite. The local server can fetch article XML from the public PMC archive. **Cached text only** skips those requests.
-- **Process with AI** sends selected source passages, citation details and the site name to the chosen reader. The optional image pass downloads up to three photographs per site and sends them with the site name to the vision model. Cached text mode still sends passages to the selected reader.
+- **Area** sends map bounds to OpenStreetMap via Overpass and Wikidata, and checks the Pleiades gazetteer.
+- **Find papers** checks the local library and cached papers first, then sends site names, geographic context and the question to Crossref, Europe PMC and DataCite. The local server can fetch article XML from the public PMC archive.
+- **Process with AI** sends the question, selected source passages, citation details and the site name to the chosen reader. The optional image pass downloads up to three photographs per site and sends them with the site name to the vision model.
 - Classic CLI discovery uses Wikipedia, OpenAlex and Wikidata. It can fall back to Europe PMC, Crossref, arXiv and configured Semantic Scholar or CORE access. Classic `explore --send` also uses Tavily when enabled.
 - **Draft narration with AI** in video study sends the displayed transcript excerpt to Venice after confirmation. Check the excerpt for private information first.
 - The older `paleoscope.research` and `paleoscope.campaign` commands send passages to Venice and OpenRouter as described in the [research guide](docs/research.md#other-tools).

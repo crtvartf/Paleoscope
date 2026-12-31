@@ -22,13 +22,36 @@ def authorize(route):
     route.fulfill(status=302,headers={'Location':callback+'?code=mock-grant'})
 
 
+def chatgpt_authorize(route):
+    query=parse_qs(urlsplit(route.request.url).query)
+    callback=query['redirect_uri'][0]
+    assert callback==f'http://127.0.0.1:{httpd.server_port}/auth/callback'
+    route.fulfill(status=302,headers={'Location':callback+'?code=fake-code&client_id=app-1&state='+query['state'][0]})
+
+
+def chatgpt_request(url,**kwargs):
+    if url.endswith('/token'):
+        assert kwargs['form']['client_id']=='app-1'
+        return dict(access_token='access-secret',refresh_token='refresh-secret',expires_in=3600,
+                    id_token='id-secret',scope='resource.invoke chatgpt.tokens.use.direct')
+    if url.endswith('/models'):
+        return dict(models=[dict(visibility='list',slug='initial'),dict(visibility='list',slug='reader')])
+    if url.endswith('/responses'):
+        body=kwargs['body']
+        assert kwargs['bearer']=='access-secret' and body['model']=='reader'
+        assert json.loads(body['input'][0]['content'])['researchQuestion']=='How many doors?'
+        assert body['text']['format']['type']=='json_schema'
+        return dict(choices=[dict(message=dict(content='{"claims":[]}'))])
+    assert url.endswith('/revoke')
+
+
 def model(url,body,key):
     assert research.api_key(key)=='test-provider-secret'
     assert url==research.ROUTER+'/chat/completions'
     return dict(choices=[dict(message=dict(content='{"claims":[]}'))])
 
 
-def packet(site,topic,offline,evidence):
+def packet(site,topic,offline,evidence,source_db):
     assert not offline
     if site!='Giza':return dict(site=site,docs=[],photos=[],leads=[],unavailable=[])
     doc=dict(title='Giza survey',url='https://doi.org/10.0000/example',kind='abstract',
@@ -88,6 +111,28 @@ with tempfile.TemporaryDirectory() as folder, ThreadingHTTPServer(('127.0.0.1',0
     page.click('#aiAccount')
     page.wait_for_selector('#aiSignIn')
     assert not page.evaluate("sessionStorage.getItem('researchSession')")
+    page.click('#aiDesk .close')
+    with patch.object(auth.chatgpt,'REGISTRY',Path(folder)/'accounts.json'), \
+            patch.object(auth.chatgpt,'identity',return_value=dict(sub='person')), \
+            patch.object(auth.chatgpt,'request',side_effect=chatgpt_request) as chat:
+        context.route('https://auth.openai.com/**',chatgpt_authorize)
+        page.click('#askHere')
+        page.click('#aiChatGPT')
+        page.wait_for_selector('#aiModel')
+        page.select_option('#aiModel','reader')
+        page.fill('#aiQuestion','How many doors?')
+        page.click('#aiPreview')
+        page.wait_for_selector('#aiRun')
+        assert 'ChatGPT plan' in page.inner_text('#aiLimit') and chat.call_count==2
+        page.click('#aiRun')
+        page.locator('#aiProgress',has_text='added').wait_for()
+        assert chat.call_count==3 and calls.call_count==1
+        assert 'secret' not in page.evaluate('JSON.stringify([localStorage,sessionStorage])')
+        assert 'secret' not in json.dumps(workspace.workspace.state())
+        page.click('#aiReset')
+        page.click('#aiAccount')
+        page.wait_for_selector('#aiAccounts')
+        assert chat.call_args.args[0].endswith('/revoke')
     browser.close()
     httpd.shutdown()
     print('Sign-in, discovery, explicit processing and disconnect passed')

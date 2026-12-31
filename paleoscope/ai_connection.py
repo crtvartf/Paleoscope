@@ -11,7 +11,7 @@ import time
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
-from . import research as r
+from . import chatgpt, research as r
 
 PROVIDERS = {'openrouter': r.ROUTER, 'openai': 'https://api.openai.com/v1'}
 DEFAULT = 'gpt-5.4-mini'
@@ -57,6 +57,22 @@ def profile(data, key):
     return settings
 
 
+def chat_settings(session, slug=None):
+    model = next((m for m in session.models if slug is None or m['slug']==slug), None)
+    if not model:
+        raise ValueError('Choose a model available to this ChatGPT account.')
+    vision = 'image' in (model.get('input_modalities') or ['text','image'])
+    return dict(chatgpt=session,PALEOSCOPE_TEXT_MODEL=model['slug'],PALEOSCOPE_TEXT_BASE_URL=chatgpt.API,
+                PALEOSCOPE_VISION_MODEL=model['slug'] if vision else 'off',PALEOSCOPE_VISION_BASE_URL=chatgpt.API)
+
+
+def details(provider, settings):
+    if provider!='chatgpt':
+        return dict(provider=provider)
+    models = [dict(id=m['slug'],label=m.get('display_name') or m['slug']) for m in settings['chatgpt'].models]
+    return dict(provider=provider,models=models,selected=settings['PALEOSCOPE_TEXT_MODEL'])
+
+
 class Connections:
     def __init__(self):
         self.lock = threading.Lock()
@@ -69,23 +85,34 @@ class Connections:
             for token in [k for k,v in store.items() if v['until']<=now]:
                 del store[token]
 
-    def begin(self, port):
+    def begin(self, port, provider='openrouter', account=''):
+        if provider not in ('chatgpt','openrouter'):
+            raise ValueError('Choose a sign-in provider')
         ticket, state, verifier = (secrets.token_urlsafe(32) for _ in range(3))
         challenge = urlsafe_b64encode(sha256(verifier.encode()).digest()).decode().rstrip('=')
+        item = dict(provider=provider,state=state,verifier=verifier,until=time.monotonic()+600)
+        if provider=='chatgpt':
+            url = chatgpt.authorize(item,port,challenge,account)
+        else:
+            query = urlencode(dict(callback_url=f'http://localhost:{port}/ai/return/{state}',
+                                   code_challenge=challenge,code_challenge_method='S256'))
+            url = 'https://openrouter.ai/auth?'+query
         with self.lock:
             self.prune()
-            self.pending[ticket] = dict(state=state,verifier=verifier,until=time.monotonic()+600)
-        query = urlencode(dict(callback_url=f'http://localhost:{port}/ai/return/{state}',
-                               code_challenge=challenge,code_challenge_method='S256'))
-        return dict(ticket=ticket,url='https://openrouter.ai/auth?'+query)
+            self.pending[ticket] = item
+        return dict(ticket=ticket,url=url)
 
-    def callback(self, state, code):
+    def callback(self, state, code, provider='openrouter', client='', error=''):
         with self.lock:
             self.prune()
             for item in self.pending.values():
-                if item['state']==state and 'code' not in item and code and len(code)<=2048:
-                    item['code'] = code
-                    return True
+                if item['provider']!=provider or item['state']!=state or 'code' in item:
+                    continue
+                if error or not code or len(code)>4096 or len(client)>512:
+                    item['code']=''
+                    return False
+                item.update(code=code,client=client)
+                return True
         return False
 
     def finish(self, ticket):
@@ -97,6 +124,14 @@ class Connections:
             if 'code' not in item:
                 return None
             del self.pending[ticket]
+        if not item['code']:
+            raise ValueError('Sign-in was cancelled or incomplete. Try again.')
+        if item['provider']=='chatgpt':
+            try:
+                session = chatgpt.finish(item)
+            except chatgpt.Error as exc:
+                raise ValueError(str(exc)) from None
+            return self.save('chatgpt',chat_settings(session))
         key = exchange(item['code'],item['verifier'])
         return self.save('openrouter',profile(dict(provider='openrouter'),key))
 
@@ -113,7 +148,7 @@ class Connections:
         with self.lock:
             self.prune()
             self.sessions[token] = dict(until=time.monotonic()+28800,settings=settings,provider=provider)
-        return dict(session=token,provider=provider)
+        return dict(session=token,**details(provider,settings))
 
     @contextmanager
     def use(self, token):
@@ -131,7 +166,9 @@ class Connections:
     def disconnect(self, token):
         if isinstance(token,str):
             with self.lock:
-                self.sessions.pop(token,None)
+                entry = self.sessions.pop(token,None)
+            if entry and entry['provider']=='chatgpt':
+                entry['settings']['chatgpt'].disconnect()
 
 
 connections = Connections()
@@ -141,7 +178,7 @@ def handle(workspace, data, port):
     action = data.get('action')
     token = data.get('session')
     if action=='authorize':
-        return connections.begin(port)
+        return connections.begin(port,data.get('provider','openrouter'),data.get('account',''))
     if action=='finish':
         return connections.finish(data.get('ticket')) or dict(waiting=True)
     if action=='connect':
@@ -152,12 +189,16 @@ def handle(workspace, data, port):
     if action=='connection':
         try:
             with connections.use(token) as provider:
-                return dict(provider=provider)
+                return details(provider,r.session_settings.get())
         except ValueError:
+            result = {}
+            if accounts:=chatgpt.accounts():
+                result['accounts']=accounts
             try:
-                return dict(configured=r.model_summary(check=True))
+                result['configured']=r.model_summary(check=True)
             except ValueError:
-                return {}
+                pass
+            return result
     if action=='status' and not token:
         return dict(phase='idle')
     if action=='survey':
@@ -168,6 +209,11 @@ def handle(workspace, data, port):
         if action=='discover':
             return workspace.discover(data.get('view'))
         if action=='preview':
+            settings = r.session_settings.get()
+            if settings and 'chatgpt' in settings and data.get('model'):
+                if workspace.job['phase'] in ('searching','running','stopping'):
+                    raise ValueError('A batch is already active')
+                settings.update(chat_settings(settings['chatgpt'],data['model']))
             result=workspace.preview(data.get('targets'),topic=data.get('topic',''),offline=data.get('offline',False))
             workspace.owner=token
             return result

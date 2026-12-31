@@ -928,7 +928,7 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
             discover=discover,
             **({"event": True} if event else {}),
             # A site question's own words (its first search is the bare question) rank its passages first.
-            **({"focus": focus_words(questions[0])} if questions and not event else {}),
+            **({"focus": focus_words(questions[0]), "question": questions[0]} if questions and not event else {}),
         )
         photos = packet_photos if packet_photos is not None else collect_photos(site, source_docs, flagship_home)
         vision_leads = []
