@@ -261,17 +261,20 @@ function bindMap(catalogue){
   },true)
 }
 function papers(items){
-  const records=new Map()
+  const records=new Map(),catalogue=new Set(),excerpts=new Set()
   for(const item of items){
     for(const source of [...(item.leads||[]),...item.sources]){
-      if(!['paper','abstract','article'].includes(source.kind)||!source.url)continue
+      if(!source.url)continue
+      if(source.origin==='Catalogue')catalogue.add(source.url)
+      if(!['paper','abstract','article'].includes(source.kind))continue
       const url=citation(source.url)
       if(!url||url.hostname.endsWith('wikipedia.org'))continue
       const key=url.href.toLowerCase().replace(/\/$/,'')
+      if(source.origin==='Published excerpt')excerpts.add(key)
       records.set(key,records.get(key)||source.kind!=='paper')
     }
   }
-  return {found:records.size,readable:[...records.values()].filter(Boolean).length}
+  return {found:records.size,readable:[...records.values()].filter(Boolean).length,catalogue:catalogue.size,excerpts:excerpts.size}
 }
 const located=item=>Number.isFinite(item.lat)&&Math.abs(item.lat)<=90&&Number.isFinite(item.lon)&&Math.abs(item.lon)<=180
 function mapResults(items,boxes,setup=false){
@@ -481,7 +484,7 @@ function show(data,imported=false){
   cards.replaceChildren()
   if(!busy(phase))cards.scrollTop=0
   const count=items.reduce((sum,s)=>sum+(s.claims||0),0)
-  const {found,readable}=papers(items)
+  const {found,readable,catalogue,excerpts}=papers(items)
   const other=new Set(items.flatMap(i=>[...(i.leads||[]),...i.sources])
     .filter(s=>s.url&&['dataset','archive','report','book','reference','check location'].includes(s.kind)).map(s=>s.url)).size
   const partial=items.some(i=>i.unavailable?.length||i.failed&&i.planned_calls===undefined)
@@ -493,16 +496,18 @@ function show(data,imported=false){
   el('aiProgress').textContent=({searching:'Finding papers · '+searched+' of '+items.length,ready:total+' · '+summary,running:'Researching '+size(processing)+'…',
     done:total+(leads?'':' · '+count+(count===1?' claim':' claims')+' added'),
     cancelled:'Research stopped',empty:total+' · '+summary,stopping:'Stopping…'})[phase]
-  if((ready||phase==='empty')&&found){
-    const links=found-readable
-    append(cards,'p',readable+' with text or abstracts'+(links?' · '+links+(links===1?' link only':' links only'):''))
-  }
   if(ready||phase==='empty'){
+    const links=found-readable,details=[]
+    if(excerpts)details.push(excerpts+(excerpts===1?' paper excerpt':' paper excerpts'))
+    if(readable>excerpts)details.push((readable-excerpts)+' with text or abstracts')
+    if(links)details.push(links+(links===1?' link only':' links only'))
+    if(catalogue)details.push(catalogue+(catalogue===1?' catalogue source':' catalogue sources'))
+    if(details.length)append(cards,'p',details.join(' · '))
     if(other)append(cards,'p',other+(other===1?' other record':' other records'))
-    if(!found&&!ready)append(cards,'p',partial?'Some sources were unavailable. Try again or select other sites.':
+    if(!found&&!ready&&!catalogue)append(cards,'p',partial?'Some sources were unavailable. Try again or select other sites.':
       'No matching papers for these sites. Try another group or a broader area.')
-    if(!ready&&found&&!readable)append(cards,'p','Only citations are available. AI needs readable text or photos.')
-    if(ready&&!readable)append(cards,'p','AI can use the available site records.')
+    if(!ready&&found&&!readable&&!catalogue)append(cards,'p','Only citations are available. AI needs readable text or photos.')
+    if(ready&&!readable)append(cards,'p',catalogue?'AI can review previously cited passages.':'AI can use the available site records.')
   }
   if(data.topic)append(cards,'p',data.topic,'aiTopic')
   const boxes=items.map(item=>card(cards,item,done,busy(phase)))

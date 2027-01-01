@@ -35,6 +35,9 @@ with sync_playwright() as pw:
         p.fill('#siteUrl','https://example.org/study')
         p.click('#siteForm [type=submit]')
         assert p.inner_text('#detail h2')==name and 'Undated' in p.inner_text('#match')
+        label=p.locator('#sitePane0 small',has_text='Personal site').bounding_box()
+        edit=p.locator('#editSite').bounding_box()
+        assert edit['x']-label['x']-label['width']>=12,(label,edit)
         assert p.is_hidden('#shareMap') and not p.locator('#share').count()
         assert p.locator('.pin.chosen').count()==1
         assert p.is_visible('#detail [data-find=column]')

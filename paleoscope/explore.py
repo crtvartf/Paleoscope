@@ -249,7 +249,28 @@ def _has_tavily():
         return False
 
 
-def _papers(site, query, offline, index_home, *, catalogue=False):
+def _site_excerpts(site,record):
+    """Use published passages and verbatim public quotes, never summaries or personal annotations."""
+    path=atlas.BASE/'data/excerpts'/(ds.slug(site)+'.json')
+    if path.is_file():
+        for doc in open_sources.supplied(site,path):
+            yield dict(doc,kind='article',origin='Published excerpt')
+    grouped={}
+    for claim in record.get('claims',[]):
+        source=claim['source']
+        quote=claim.get('quote','').strip()
+        if not quote or not source['credit'].strip() or not source['title'].strip():
+            continue
+        url=source['url']
+        doc=grouped.setdefault(url,dict(url=url,title=source['title'],credit=source['credit'],
+            sourceClass=source['class'],kind='excerpt',origin='Catalogue',locator='Previously cited passages',quotes=[]))
+        if quote not in doc['quotes']:doc['quotes'].append(quote)
+    for doc in grouped.values():
+        doc['body']='\n'.join(doc.pop('quotes'))
+        yield doc
+
+
+def _papers(site, query, offline, index_home, *, catalogue=False, excerpts=()):
     docs, links, warnings, indexes, blocked = [], [], [], {}, set()
     if index_home is not None:
         try:
@@ -279,7 +300,9 @@ def _papers(site, query, offline, index_home, *, catalogue=False):
                 or any(d['kind']=='paper' for d in links)
                 or {'Crossref','Europe PMC'}.issubset(warnings)):
             break
-    docs = [d for d in docs if d['url'].casefold().rstrip('/') not in blocked]
+    # Keep index hits first and never revive a withdrawn paper via a saved page link.
+    docs.extend(excerpts)
+    docs = [d for d in docs if d['url'].split('#')[0].casefold().rstrip('/') not in blocked]
     docs.sort(key=lambda d: d.get('kind')!='article')
     seen = blocked | {d['url'].casefold().rstrip('/') for d in docs}
     titles = {atlas.folded(d['title']) for d in docs}
@@ -296,14 +319,16 @@ def _papers(site, query, offline, index_home, *, catalogue=False):
 
 def _open_packet(site, topic, offline, evidence, index_home=None):
     supplied = open_sources.supplied(site, evidence) if evidence else []
-    packet = _papers(site,topic,offline,index_home,catalogue=True)
+    record = ds.load(local=False).get(site,{}) if not offline or index_home is not None else {}
+    excerpts = _site_excerpts(site,record) if index_home is not None else ()
+    packet = _papers(site,topic,offline,index_home,catalogue=True,excerpts=excerpts)
     packet['docs'] = [*supplied, *packet['docs']]
     urls = {d['url'].casefold() for d in supplied}
     packet['leads'] = [lead for lead in packet['leads'] if lead['url'].casefold() not in urls]
     photos = {}
     if not offline:
         for photo in [*curiosity_v3.collect_photos(site, [], flagship.HOME),
-                      *ds.load(local=False).get(site, {}).get('images', [])]:
+                      *record.get('images', [])]:
             if (photo.get('license') and photo.get('credit') and
                     photo.get('thumbnail','').startswith('https://upload.wikimedia.org/wikipedia/commons/')):
                 photos.setdefault(photo['url'], photo)
@@ -312,7 +337,7 @@ def _open_packet(site, topic, offline, evidence, index_home=None):
 
 def candidate_links(name, rows):
     # A town, school or clinic may share the name. Require a research context for title-only hits.
-    mention = atlas.site_pattern(name)
+    mention = atlas.paper_pattern(name)
     context = re.compile(r'arqueol|ancient|antiqu|prehisp|settlement|asentamiento|excava|temple|tomb|totenfeld|'
                          r'funera|ruin|architektur|megalith|monument|pyramid|piramide|empire|museo de sitio|'
                          r'radiocarbon|petroglyph|rock art|dolmen|menhir|tumulus|necropolis|heritage')

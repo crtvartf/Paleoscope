@@ -19,6 +19,46 @@ class ExternalIndex(unittest.TestCase):
         self.home=Path(tmp.name)
         self.enterContext(patch.object(ix,'COOLDOWN',{}))
 
+    def test_existing_site_can_use_verified_excerpts_during_an_outage(self):
+        with patch.object(ix,'fetch',side_effect=TimeoutError),patch.object(explore.open_sources,'gather',
+                return_value=dict(docs=[],leads=[],unavailable=['Crossref'])),patch.object(r,'chat') as model:
+            data=explore.explore_site('Tilköy',sources='free',index_home=self.home,vision=False,
+                                      topic='Find details about the underground city',sites=[dict(name='Tilköy')])
+        self.assertIn('Crossref',data['unavailable'])
+        self.assertEqual(len([s for s in data['citations'] if s['kind']=='article']),2)
+        self.assertEqual(len([s for s in data['citations'] if s['origin']=='Catalogue']),1)
+        self.assertGreaterEqual(data['selected'],2)
+        self.assertGreater(data['planned_calls'],0)
+        model.assert_not_called()
+
+    def test_catalogue_excerpts_use_only_attributed_public_quotes_and_respect_withdrawals(self):
+        source=dict(url=URL,title='A sample site survey',credit='Author',**{'class':'curated'})
+        claims=[dict(source=source,quote=TEXT,note='Do not send this summary.'),
+                dict(source=source,quote=TEXT),dict(source=dict(source,credit=''),quote='Uncredited')]
+        with patch.object(explore.ds,'load',return_value={'Abusir':dict(claims=claims)}) as load,patch.object(
+                explore.open_sources,'gather',return_value=dict(docs=[],leads=[],unavailable=[])):
+            doc=explore._open_packet('Abusir','',True,None,self.home)['docs']
+            load.assert_called_once_with(local=False)
+            self.assertEqual([d['body'] for d in doc],[TEXT])
+            self.assertEqual(doc[0]['kind'],'excerpt')
+            ix.store(self.home,'OpenAlex','withdrawal',[dict(title='Abusir survey',url=URL,kind='retracted')])
+            self.assertFalse(explore._open_packet('Abusir','',True,None,self.home)['docs'])
+
+    def test_underground_settlements_in_index_are_archaeological_context(self):
+        for text in ('Underground cities of the plateau','Yeraltı şehirleri'):
+            self.assertRegex(ix.atlas.folded(text),r.PAPER_CONTEXT)
+
+    def test_qualified_alias_finds_and_grounds_an_indexed_regional_paper(self):
+        text='The Til Underground City has a rock-cut chamber. This survey compares underground cities in the surrounding region.'
+        ix.store(self.home,'Crossref','page',[dict(url=URL,title='A regional survey',kind='abstract',credit='Author',body=text),
+            dict(url=URL+'2',title='Another underground city',kind='abstract',credit='Author',body=text.replace('Til Underground City','Til'))])
+        docs=ix.find('Tilköy',self.home,offline=True)['docs']
+        self.assertEqual([d['url'] for d in docs],[URL])
+        passages,docs=explore.curiosity.select_passages('Tilköy',docs)
+        claim=dict(doc=0,claim='A chamber was cut into the rock.',kind='observation',quote='Til Underground City has a rock-cut chamber')
+        self.assertTrue(passages)
+        self.assertEqual(explore.curiosity.validate_claim(claim,docs,'Tilköy'),(True,[]))
+
     def test_bulk_metadata_is_searchable_without_asking_a_model(self):
         xml=b'<urlset><url><loc>https://core.tdar.org/document/123/abusir-site-survey</loc></url><url><loc>https://core.tdar.org/browse/111/abusir</loc></url></urlset>'
         ix.store(self.home,'tDAR','page',ix.sitemap(gzip.compress(xml)))

@@ -621,13 +621,12 @@ def select_passages(site, docs, max_passages=18, max_chars=2200, exclude=(), foc
     docs = dedupe_sources(docs)
     if max_passages <= 0:
         return [], docs
-    site_rx = atlas.site_pattern(site)
-    doc_rx = atlas.site_pattern(site)
+    site_rx = atlas.paper_pattern(site)
     candidates = []
     seen = set(exclude)
     for doc_index, doc in enumerate(docs):
         body = doc["body"]
-        title_anchored = bool(doc_rx.search(fold(doc["title"])))
+        title_anchored = bool(site_rx.search(fold(doc["title"])))
         spans = sentence_spans(body)
         for pos, (start, end, sentence) in enumerate(spans):
             if not 35 <= len(sentence) <= 620:
@@ -640,7 +639,7 @@ def select_passages(site, docs, max_passages=18, max_chars=2200, exclude=(), foc
             matched = [probe.name for probe in PROBES if probe_matches(probe.name, sentence, site)]
             if not matched:
                 generic = re.search(
-                    r"\b(?:site|city|complex|trench|level|chamber|wall|shaft|tunnel|stone|rock|deposit|"
+                    r"\b(?:site|city|cities|complex|trench|level|chamber|wall|shaft|tunnel|stone|rock|deposit|"
                     r"excavat\w*|survey\w*|samples?|masonry|artefact|artifact|pottery|"
                     r"door|stair|church|chapel|ventilation|well|water|drain|cistern|floor|room|"
                     r"blocked|sealed|inaccessible|closed|carved|cut)\b",
@@ -986,7 +985,7 @@ def validate_claim(claim, docs, site, seen=None, event=False):
         return False, ["quote not verbatim"]
     if not isinstance(claim.get("kind"), str) or claim["kind"] not in ("observation", "interpretation", "phase"):
         return False, ["invalid kind"]
-    site_rx = atlas.site_pattern(site)
+    site_rx = atlas.paper_pattern(site)
     title_anchored = bool(site_rx.search(fold(docs[doc_index].get("title", ""))))
     quote_at = body.find(quote)
     window = body[max(0, quote_at - 300) : quote_at + len(quote) + 300]

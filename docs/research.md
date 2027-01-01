@@ -23,6 +23,8 @@ ChatGPT sign-in and the selected model persist in this browser on the same local
 
 **Find papers** uses a shared, searchable catalogue of public titles, abstracts, report descriptions and archive links. It refreshes each selected name across OpenAlex, CORE, Semantic Scholar, [ADS](https://archaeologydataservice.ac.uk/about/policies/metadata/metadata-services/) and tDAR via DataCite, [Open Context](https://opencontext.org/about/services), [JOAD](https://openarchaeologydata.metajnl.com/) via Crossref, Harvard Dataverse and arXiv. Crossref, Europe PMC and DataCite also search with the question and any geographic context. If needed, a narrower query is retried with just the name. Private research notes stay out of this catalogue.
 
+For existing sites, the search also checks the index for descriptive aliases of at least three words. When a regional study only mentions a site inside its pages, a reviewed passage can be saved in `data/excerpts/<site-slug>.json` using the supplied excerpt format below. Each excerpt needs a title, author credit, page locator and link to the publication. The preview labels these passages separately from existing catalogue quotations. Only attributed quotes from the public dataset are used for that step. Personal notes stay private.
+
 The preview combines results for the selected sites. The saved report records which indexes were searched, reused or unavailable. Earlier indexed records remain searchable. A slow response can add records for the next preview. Name searches are reused for seven days. CORE and Semantic Scholar can use their optional keys. Free discovery uses OpenAlex anonymously.
 
 To prepare a new installation or expand coverage before using the map, run any of these commands from the project directory.

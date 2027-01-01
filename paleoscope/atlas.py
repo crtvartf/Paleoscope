@@ -143,6 +143,18 @@ def site_pattern(site):
     return re.compile(r'\b'+r'\s*'.join(map(re.escape,name.split()))+r'\b'+exclude)
 
 
+def paper_aliases(site):
+    """Use complete catalogue phrases for regional papers. Short aliases may be ordinary words."""
+    primary=site_pattern(site)
+    return [a for a in TRAITS.get(site,{}).get('aliases',())
+            if len(folded(a).split())>=3 and not primary.search(folded(a))]
+
+
+def paper_pattern(site):
+    names=[site_pattern(site).pattern,*(r'\b'+re.escape(folded(a))+r'\b' for a in paper_aliases(site))]
+    return re.compile('|'.join(names))
+
+
 def ambiguous_site(site,body,excerpt):
     others=_neighbours(site)
     if not others:

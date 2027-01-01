@@ -122,6 +122,7 @@
 #addSite:is(:hover,[aria-pressed=true]){background:#80ddd316}
 #placement{display:flex;align-items:center;gap:14px;position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:6;padding:10px 14px;font-size:13px;width:max-content;max-width:96vw}
 #placement button,#pickPoint,#editSite{color:var(--hot)}
+#editSite{margin-left:auto;padding:6px 0 6px 12px}
 #cancelPlacement{font-size:21px;width:26px}
 .placing #earth{cursor:crosshair}
 .placing #pins *{pointer-events:none}

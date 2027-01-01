@@ -236,10 +236,10 @@ def find(site,home=HOME,*,offline=False,timeout=None):
         statuses = {name:job.result() if job in done else 'timed out' for name,job in jobs.items()}
     docs,leads,blocked = {},{},set()
     with closing(connect(home)) as db:
-        phrase = '"'+site.replace('"','""')+'"'
+        phrase = ' OR '.join('"'+name.replace('"','""')+'"' for name in [site,*atlas.paper_aliases(site)])
         rows = db.execute("""select source,url,title,body,kind,credit from words join records on records.id=words.rowid
                             where words match ? order by kind='archive',bm25(words,6,1) limit 150""",(phrase,)).fetchall()
-        named = atlas.site_pattern(site)
+        named = atlas.paper_pattern(site)
         for row in rows:
             doc = dict(row)
             name = doc.pop('source')

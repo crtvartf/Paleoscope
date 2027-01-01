@@ -18,7 +18,7 @@ from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 
 from . import chatgpt
-from .atlas import database, index_library, FEATURES, PLACES, folded, site_pattern
+from .atlas import database, index_library, FEATURES, PLACES, folded, site_pattern, paper_pattern
 
 ENV=Path(__file__).resolve().parent.parent / '.env'
 KINDS=('excerpt','abstract','article','report','catalogue','transcript','field-notes')
@@ -333,7 +333,8 @@ def stage(db,site,url,title,body,*,split=False,locator='',**metadata):
 # Every source maps its answer to raw rows; one filter keeps the abstracts that name the site and read as
 # archaeology, so a fallback is held to the same standard as OpenAlex.
 PAPER_CONTEXT=re.compile(r'archaeol|archeol|arkeolo|arqueol|excava|prehisp|asentamiento|prehistor|neolit|palaeolit|paleolit|chalcolit|'
-                         r'bronze age|iron age|obsidian|pottery|ceramic|stone tool|burial')
+                         r'bronze age|iron age|obsidian|pottery|ceramic|stone tool|burial|'
+                         r'underground (?:cit(?:y|ies)|settlements?)\b|yer ?alti (?:sehir|yerlesim)')
 UA={'User-Agent':'Paleoscope/0.1 (open archaeology catalogue)'}
 
 
@@ -361,7 +362,7 @@ def _optional_key(*names):
 def _kept(site,rows,extra=None):
     """Rank and dedupe raw rows {url,title,body,authors,year,doi,retracted} into packet rows.
     The credit names the authors and year only: which index found a paper is not part of its citation."""
-    mention=site_pattern(site)
+    mention=paper_pattern(site)
     # Local-language words for a site or its country come in through extra (data/topics.json 'terms').
     ranked=[]
     for p in rows:
