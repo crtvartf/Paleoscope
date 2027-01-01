@@ -177,13 +177,20 @@ def fetch(source,url,parse,folder,offline):
             return [],[source+' unavailable']
 
 
+def search_name(name):
+    """Use the shared name for map labels that add an archaeological feature type."""
+    short=re.sub(r'^(?:zona arqueol[oó]gica|archaeological site of)\s+', '',name,flags=re.I)
+    short=re.sub(r'\s+kales[iı]$', '',short,flags=re.I)
+    return short.replace('ı','i') if short!=name and len(short)>=4 else name
+
+
 def search(view,distance,known,folder,offline):
     boxes=bounds(view)
     jobs=[('Pleiades',PLEIADES,gazetteer)]
     for box in boxes:jobs.extend(queries(box))
     warnings=[] if boxes else ['Zoom in for OpenStreetMap and Wikidata']
     found,ids,names=[],{},{}
-    for place in known:names.setdefault(atlas.folded(place['site']),[]).append(place)
+    for place in known:names.setdefault(atlas.folded(search_name(place['site'])),[]).append(place)
     with ThreadPoolExecutor(3) as pool:
         futures=[pool.submit(fetch,*job,folder,offline) for job in jobs]
         for future in futures:
@@ -192,11 +199,12 @@ def search(view,distance,known,folder,offline):
             for row in rows:
                 d=distance(row['lat'],row['lon'])
                 if d is None:continue
-                key=row['references'][0]['url'] if row.get('unnamed') else atlas.folded(row['site'])
+                key=row['references'][0]['url'] if row.get('unnamed') else atlas.folded(search_name(row['site']))
                 group=names.setdefault(key,[])
                 # Existing atlas complexes may be represented by a monument several km from their centre.
                 previous=ids.get(row['qid']) or next((p for p in group if
-                    km(row['lat'],row['lon'],p['lat'],p['lon'])<(1 if 'references' in p else 3)),None)
+                    km(row['lat'],row['lon'],p['lat'],p['lon'])<(
+                        .1 if atlas.folded(row['site'])!=atlas.folded(p['site']) else 1 if 'references' in p else 3)),None)
                 if previous:
                     if row['qid']:ids[row['qid']]=previous
                     if 'references' in previous:

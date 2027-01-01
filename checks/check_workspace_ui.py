@@ -57,7 +57,7 @@ with sync_playwright() as pw:
         page.route('**/api/research',api)
         assert page.inner_text('nav #askAI')=='AI'
         page.click('nav #askAI')
-        assert page.is_visible('#aiChatGPT')
+        page.wait_for_selector('#aiChatGPT:visible')
         if width>740:assert page.locator('#aiDesk').bounding_box()['width']>=410
         assert page.is_visible('#aiSignIn') and page.is_hidden('#aiSetup')
         page.click('#aiKeys summary')

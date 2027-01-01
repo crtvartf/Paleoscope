@@ -81,7 +81,13 @@ MODERN_DRILLING = (r"\b(?:core\s+samples?|test\s+cores?|coring|bore\s*holes?|son
 
 def focus_words(question):
     """Folded words of a question, four letters or longer, for ranking passages."""
-    return tuple(dict.fromkeys(w for w in re.findall(r"\w+", c2.fold(question)) if len(w) >= 4))
+    text = c2.fold(question)
+    # A bronze artefact or an iron tool is not a period attribution.
+    periods = re.findall(r"\b(?:bronze|iron|stone|copper) age\b",text)
+    for phrase in periods:
+        text = text.replace(phrase," ")
+    filler = {"find","here","from","that","this","with","what","were","sites","about","which"}
+    return tuple(dict.fromkeys(periods+[w for w in text.split() if len(w)>=4 and w not in filler]))
 
 
 def map_glyph(claim):
@@ -912,7 +918,7 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
             except (HTTPError, OSError, ValueError, TypeError) as exc:
                 tavily_error = type(exc).__name__
 
-    usage_log = {}
+    usage_log = {"responses": []}
     token = r.usage_log.set(usage_log)
     try:
         source_docs = []
@@ -964,6 +970,8 @@ def run(site, *, budget=None, send=False, docs=None, flagship_home=None, cache_h
         "photoCount": len(photos),
     }
     report["usage"]["wallSeconds"] = wall_seconds
+    report["usage"]["responses"] = len(usage_log["responses"])
+    report["usage"]["reportedModels"] = sorted({m for m in usage_log["responses"] if m})
     report["usage"]["tokens"] = tokens
     if event:
         report["discoveryQueries"] = queries

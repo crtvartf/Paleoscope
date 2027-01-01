@@ -194,6 +194,7 @@ class Workspace:
             self.plan={}
             self.job=dict(id=secrets.token_urlsafe(16),items=items,phase='searching',
                           topic=topic.strip(),sources='offline' if offline else 'free',
+                          chatgpt=bool((r.session_settings.get() or {}).get('chatgpt')),
                           models=r.model_summary(vision=not offline))
             return self.launch(False)
 
@@ -265,7 +266,7 @@ class Workspace:
         plan=self.study(item)
         with self.lock:
             item.update(sources=plan.get('citations') or [dict(url=u) for u in plan['sources']],
-                        planned_calls=plan['planned_calls'],leads=plan.get('leads',[]),
+                        selected=plan.get('selected'),planned_calls=plan['planned_calls'],leads=plan.get('leads',[]),
                         indexes=plan.get('indexes',{}),unavailable=plan.get('unavailable',[]),photos=plan.get('photos',[]))
             if not item['sources'] and not item['photos']:
                 item.update(status='No readable sources',failed=True)
@@ -285,6 +286,8 @@ class Workspace:
         done=self.study(item,send=True)
         with self.lock:
             item['findings']=done.get('findings',[])
+            if 'review' in done:
+                item.update(review=done['review'],sources=done['citations'])
             item.update(status='Done' if done['claims_added'] or 'lead' in item else 'No new claims',claims=done['claims_added'],
                         seconds=done['seconds'],cost=done['cost'],path=done['path'],
                         visionLeads=done.get('visionLeads',[]),unassessed=done.get('unassessed',0),

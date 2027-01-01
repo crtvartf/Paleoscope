@@ -96,6 +96,16 @@ class PublicArea(unittest.TestCase):
             gather.assert_called_once_with('Cajamarquilla','Peru archaeology',offline=False)
             self.assertEqual(info['leads'],leads[:1])
 
+    def test_named_fortress_and_its_short_name_merge_only_at_same_location(self):
+        first=search.candidate('OpenStreetMap','https://example.org/1','Ayanıs Kalesi',0,0,'ruins')
+        second=search.candidate('Wikidata','https://example.org/2','Ayanis',0,.0001,'site')
+        distant=dict(second,lon=.04)
+        with patch.object(search,'queries',return_value=[]),patch.object(search,'fetch',return_value=([first,second,distant],[])):
+            rows=search.search(self.view,workspace.map_distance(self.view),[],self.home,False)['candidates']
+        self.assertEqual(len(rows),2)
+        self.assertEqual(len(rows[0]['references']),2)
+        self.assertEqual(search.search_name(rows[0]['site']),'Ayanis')
+
     def test_bounds_and_clipping(self):
         for projection in ['region','globe']:
             view=dict(projection=projection,lat=0,lon=179.99,box=[-.1,-.1,.1,.1])

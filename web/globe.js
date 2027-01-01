@@ -28,6 +28,7 @@ let researchSites=new Set()
 let candidates=[]
 export function highlightSites(names,outline,places=[]){
   if(boundary!==outline||candidates.length||places.length){
+    for(const p of candidates)p.marker?.remove()
     candidates=places
     boundary=outline
     refresh()
@@ -82,8 +83,14 @@ function drawCandidates(){
   ink.font='600 12px Space'
   ink.textAlign='center'
   ink.textBaseline='middle'
-  candidates.forEach(({lat,lon},i)=>{
+  candidates.forEach(({lat,lon,marker},i)=>{
     const [x,y,z]=point(lat,lon)
+    if(marker){
+      if(!marker.isConnected)wrap.append(marker)
+      setHidden(marker,z<0||x<0||y<0||x>w||y>h)
+      place(marker,x,y)
+      return
+    }
     if(z<0)return
     ink.beginPath()
     ink.arc(x,y,10,0,Math.PI*2)

@@ -41,7 +41,8 @@ def chatgpt_request(url,**kwargs):
         assert kwargs['bearer']=='access-secret' and body['model']=='reader'
         assert json.loads(body['input'][0]['content'])['researchQuestion']=='How many doors?'
         assert body['text']['format']['type']=='json_schema'
-        return dict(choices=[dict(message=dict(content='{"claims":[]}'))])
+        assert 'answersQuestion' in body['text']['format']['schema']['properties']['claims']['items']['required']
+        return dict(model='reader-2026',usage=dict(total_tokens=321),choices=[dict(message=dict(content='{"claims":[]}'))])
     assert url.endswith('/revoke')
 
 
@@ -127,6 +128,8 @@ with tempfile.TemporaryDirectory() as folder, ThreadingHTTPServer(('127.0.0.1',0
         page.click('#aiRun')
         page.locator('#aiProgress',has_text='added').wait_for()
         assert chat.call_count==3 and calls.call_count==1
+        review=page.inner_text('#aiReview')
+        assert '321 tokens' in review and 'reader-2026' in review and '1 response' in review,review
         assert 'secret' not in page.evaluate('JSON.stringify([localStorage,sessionStorage])')
         assert 'secret' not in json.dumps(workspace.workspace.state())
         page.click('#aiReset')

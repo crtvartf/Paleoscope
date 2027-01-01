@@ -60,7 +60,7 @@ def read_stream(lines):
             if not text:
                 raise Error('ChatGPT returned no readable result.')
             usage = response.get('usage') or {}
-            return dict(choices=[dict(message=dict(content=text))],usage=dict(
+            return dict(model=response.get("model"),choices=[dict(message=dict(content=text))],usage=dict(
                 prompt_tokens=usage.get('input_tokens'),completion_tokens=usage.get('output_tokens'),
                 total_tokens=usage.get('total_tokens')))
     raise Error('ChatGPT stopped before the response was complete. Try again.')

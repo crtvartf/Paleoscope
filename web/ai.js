@@ -1,4 +1,5 @@
 import {camera,highlightSites,researchBox} from './globe.js?v=2'
+import {fitResearch} from './region.js?v=2'
 import {citation} from './notebook.js'
 
 const el=id=>document.getElementById(id)
@@ -29,6 +30,7 @@ function panel(id){
   for(const name of ['aiConnect','aiSetup','aiReview'])el(name).hidden=name!==id
   el('aiHeading').textContent=id==='aiConnect'?'Connect AI':'AI research'
   el('aiAccount').hidden=id!=='aiSetup'
+  el('aiOpenReport').hidden=id!=='aiConnect'&&id!=='aiSetup'
   el('aiError').textContent=''
   el('aiPrevious').hidden=!last?.items
   if(id==='aiSetup')update()
@@ -260,20 +262,111 @@ function papers(items){
   }
   return {found:records.size,readable:[...records.values()].filter(Boolean).length}
 }
-function card(section,item){
-  const box=append(section,'article')
-  append(box,'strong',item.site)
-  if(item.references){
-    append(box,'em','Candidate · '+item.kind)
-    list('Map records',item.references.map(r=>({...r,title:r.title+' · '+r.url.split('/').pop()})))
-  }else if(item.lead)append(box,'em','Unverified sample · '+item.country+' · '+item.lab)
-  if(item.status!=='Ready')append(box,'div',item.status,'aiStatus')
-  if(item.claims!==undefined){
-    const parts=[item.lead?(item.findings?.length?'Private report':'No verified findings'):item.claims+(item.claims===1?' claim':' claims')]
-    if(typeof item.seconds==='number')parts.push(Math.round(item.seconds)+' s')
-    if(typeof item.cost==='number')parts.push('$'+item.cost.toFixed(4))
-    append(box,'p',parts.join(' · '))
+const located=item=>Number.isFinite(item.lat)&&Math.abs(item.lat)<=90&&Number.isFinite(item.lon)&&Math.abs(item.lon)<=180
+function mapResults(items,boxes){
+  const points=[]
+  function select(point,locate){
+    for(const p of points){
+      p.marker.classList.toggle('active',p===point)
+      p.box.classList.toggle('active',p===point)
+    }
+    point.box.scrollIntoView({block:'start'})
+    if(locate)fitResearch([point],desk.getBoundingClientRect())
   }
+  for(const [i,item] of items.entries()){
+    if(!located(item)||!item.findings?.length)continue
+    const box=boxes[i],marker=document.createElement('button')
+    const point={lat:item.lat,lon:item.lon,marker,box}
+    points.push(point)
+    marker.className='researchResult'
+    marker.textContent=points.length
+    marker.title='Review findings for '+item.site
+    marker.setAttribute('aria-label',marker.title)
+    marker.onclick=()=>select(point,false)
+    const head=box.querySelector('.top')
+    const badge=document.createElement('span')
+    badge.textContent=points.length
+    badge.className='aiNumber'
+    head.firstChild.prepend(badge)
+    const locate=append(head,'button','Locate')
+    locate.setAttribute('aria-label','Locate '+item.site)
+    locate.onclick=()=>select(point,true)
+  }
+  el('aiMap').hidden=!points.length
+  el('aiMap').onclick=()=>fitResearch(points,desk.getBoundingClientRect())
+  highlightSites([],area?.job===last.id?area?.outline:undefined,points)
+}
+function reviewLog(cards,data){
+  const entries=data.items.map(i=>i.review).filter(Boolean)
+  const sum=k=>entries.reduce((n,r)=>n+(r[k]||0),0)
+  const returned=[...new Set(entries.flatMap(r=>r.reportedModels||[]))]
+  const selected=data.models?.text?.model
+  const responses=entries.length&&entries.every(r=>Number.isFinite(r.responses))?sum('responses'):null
+  const parts=[returned.join(', ')||(selected?'Requested '+selected:'')]
+  if(responses!==null)parts.push(responses+(responses===1?' response':' responses'))
+  else if(sum('calls'))parts.push(sum('calls')+' text calls')
+  if(sum('tokens'))parts.push(sum('tokens').toLocaleString('en-US')+' tokens')
+  if(parts.some(Boolean))append(cards,'em',parts.filter(Boolean).join(' · '),'aiUsage')
+  if(data.topic){
+    const hits=data.items.flatMap(i=>i.findings||[]).filter(f=>f.direct)
+    append(cards,'p',data.topic,'aiTopic')
+    if(entries.length&&!hits.length)append(cards,'p','No direct answer identified in the reviewed passages.','aiAnswer')
+  }
+}
+function reportFiles(){
+  const file=el('aiFile')
+  el('aiOpenReport').onclick=()=>file.click()
+  file.onchange=async()=>{
+    const input=file.files[0]
+    file.value=''
+    if(!input)return
+    try{
+      if(input.size>8000000)throw Error()
+      const data=JSON.parse(await input.text())
+      if(data.phase!=='done'||!Array.isArray(data.items)||!data.items.length||data.items.length>5||
+          !data.items.every(i=>typeof i.site==='string'&&Array.isArray(i.sources)))throw Error()
+      show(data,true)
+    }catch{
+      panel(provider?'aiSetup':'aiConnect')
+      el('aiError').textContent='Choose a completed Paleoscope research report (.json).'
+    }
+  }
+  el('aiSaveReport').onclick=()=>{
+    const {items,models,topic,phase,chatgpt}=last
+    const report={items:items.map(({path,lead,...item})=>({...item,lead:!!lead})),models,topic,phase,chatgpt}
+    const link=document.createElement('a')
+    link.href=URL.createObjectURL(new Blob([JSON.stringify(report)],{type:'application/json'}))
+    link.download='paleoscope-research.json'
+    link.click()
+    setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+  }
+}
+function card(section,item,done){
+  const box=append(section,'article')
+  const head=append(box,'div','','top')
+  append(head,'strong',item.site)
+  const info=[]
+  if(item.lead)info.push(item.references?'Candidate':'Approximate sample')
+  if(item.review&&item.sources.length){
+    const n=item.review.processed
+    info.push(n+' of '+item.sources.length+(item.sources.length===1?' source':' sources')+' screened')
+    if(item.review.stop?.startsWith('max '))info.push(item.review.stop.slice(4).replace(/s$/,'')+' limit')
+    const sent=item.sources.filter(s=>s.sent).length
+    if(sent)info.push(sent+' sent to AI')
+  }else if(!done&&item.selected<item.sources.length&&item.selected!=null){
+    info.push(item.selected+' of '+item.sources.length+' sources selected')
+  }
+  if(item.claims!==undefined&&!item.lead)info.push(item.claims+(item.claims===1?' claim':' claims'))
+  if(typeof item.seconds==='number')info.push(Math.round(item.seconds)+' s')
+  if(typeof item.cost==='number')info.push('$'+item.cost.toFixed(4))
+  if(info.length)append(box,'em',info.join(' · '))
+  if(item.failed||!['Ready','Done','No new claims'].includes(item.status))
+    append(box,'div',item.status.replace(/^Not researched · preview failed: /,''),'aiStatus')
+  if(done&&item.findings?.length){
+    const first=item.findings.find(f=>f.direct)||item.findings[0]
+    append(box,'p',first.title,'aiFinding')
+    list('Evidence', [first,...item.findings.filter(f=>f!==first)])
+  }else if(done&&item.review)append(box,'div','No supported findings','aiStatus')
   function list(title,rows){
     if(!rows?.length)return
     const details=append(box,'details')
@@ -283,13 +376,15 @@ function card(section,item){
       if(!link)continue
       const a=append(details,'a',(row.title||row.label||row.caption||link.href.replace(/^https?:\/\//,''))+' ↗')
       a.href=link.href;a.rel='noopener';a.target='_blank'
-      const note=[row.origin,row.kind,row.locator,row.credit].filter(Boolean).join(' · ')
+      if(row.quote)append(details,'blockquote',row.quote)
+      const checked=row.sent?'AI passage':row.processed?'Screened':row.processed===false?'Unreviewed':''
+      const note=[row.direct?'Addresses question':'',checked,row.origin,row.kind,row.locator,row.credit].filter(Boolean).join(' · ')
       if(note)append(details,'em',note)
       for(const observation of row.visible||[])append(details,'p',observation)
     }
   }
-  list('Findings to verify',item.findings)
-  list('Sources',item.sources)
+  const records=(item.references||[]).map(r=>({...r,title:r.title+' · '+r.url.split('/').pop(),kind:'Map record'}))
+  list('Sources', [...item.sources,...records])
   list('Photos',item.photos)
   list('Unverified observations',item.visionLeads)
   list('Further reading',item.leads)
@@ -297,15 +392,22 @@ function card(section,item){
   if(misses?.length)append(box,'em','Unavailable · '+misses.join(', '))
   if(item.failedCalls)append(box,'em','Failed text requests · '+item.failedCalls)
   if(item.unassessed)append(box,'em','Photos skipped · '+item.unassessed)
-  if(item.path)append(box,'em','Saved privately · '+item.path)
+  return box
 }
-function show(data){
+function show(data,imported=false){
   clearTimeout(poll)
   last=data
-  const {phase,items}=data,ready=phase==='ready'
+  const {phase,items}=data,ready=phase==='ready',done=phase==='done'
+  const reviewed=items.filter(i=>i.review||i.claims!==undefined).length
+  const leads=items.every(i=>i.lead)
+  el('aiMap').hidden=true
+  el('aiSaveReport').hidden=!done
+  el('aiReset').textContent=imported?'Back':'Edit selection'
+  el('aiReset').onclick=()=>panel(provider?'aiSetup':'aiConnect')
   panel('aiReview')
   const cards=el('aiCards')
   cards.replaceChildren()
+  if(!busy(phase))cards.scrollTop=0
   const n=items.reduce((sum,s)=>sum+(s.planned_calls||0),0)
   const count=items.reduce((sum,s)=>sum+(s.claims||0),0)
   const {found,readable}=papers(items)
@@ -314,8 +416,9 @@ function show(data){
   const partial=items.some(i=>i.unavailable?.length||i.failed&&i.planned_calls===undefined)
   const summary=!found&&partial?'Paper search incomplete':found+(found===1?' paper':' papers')+' found'
   el('aiProgress').textContent=({searching:'Finding papers…',ready:summary,running:'Researching…',
-    done:items.some(s=>s.failedCalls||s.failed&&s.planned_calls)?'Analysis incomplete':
-      items.every(s=>s.lead)?'Lead research complete':count+(count===1?' claim':' claims')+' added',cancelled:'Research stopped',empty:summary,stopping:'Stopping…'})[phase]
+    done:(leads||reviewed<items.length?reviewed+' of '+items.length+' reviewed':'')+
+      (leads?'':(reviewed<items.length?' · ':'')+count+(count===1?' claim':' claims')+' added')+
+      (items.some(i=>i.failedCalls||i.failed&&i.planned_calls)?' · incomplete':''),cancelled:'Research stopped',empty:summary,stopping:'Stopping…'})[phase]
   if((ready||phase==='empty')&&found){
     const links=found-readable
     append(cards,'p',readable+' with text or abstracts'+(links?' · '+links+(links===1?' link only':' links only'):''))
@@ -326,6 +429,22 @@ function show(data){
       'No matching papers for these sites. Try another group or a broader area.')
     if(!ready&&found&&!readable)append(cards,'p','Only citations are available. AI needs readable text or photos.')
     if(ready&&!readable)append(cards,'p','AI can review the other sources or photos listed below.')
+  }
+  if(done)reviewLog(cards,data)
+  const rows=done?[...items].sort((a,b)=>rank(b)-rank(a)):items
+  function rank(i){return i.findings?.some(f=>f.direct)?3:i.findings?.length?2:i.review?1:0}
+  const reviewedRows=done?rows.filter(i=>!i.failed):rows
+  const boxes=reviewedRows.map(item=>card(cards,item,done))
+  if(done){
+    mapResults(reviewedRows,boxes)
+    const skips=rows.filter(i=>i.failed)
+    if(skips.length){
+      const details=append(cards,'details')
+      append(details,'summary','Not reviewed · '+skips.length)
+      for(const row of skips)card(details,row,true)
+    }
+  }else if(ready||busy(phase)){
+    highlightSites(items.map(i=>i.site),area?.job===last.id?area?.outline:undefined,items.filter(i=>i.lead&&located(i)))
   }
   const coverage=new Map()
   for(const item of items){
@@ -340,17 +459,17 @@ function show(data){
     append(details,'summary','Research indexes · '+coverage.size+(limited?' · partial':''))
     for(const [name,states] of coverage)append(details,'p',name+' · '+[...states].join(', '))
   }
-  if(data.topic)append(cards,'p',data.topic)
-  for(const item of items)card(cards,item)
+  if(data.topic&&!done)append(cards,'p',data.topic)
   const roles=Object.entries(data.models||{})
   if(roles.length){
     const details=append(cards,'details')
     append(details,'summary','Models')
     for(const [role,m] of roles)append(details,'p',(role==='text'?'Text':'Photos')+' · '+m.model+' · '+m.host)
+    if(data.chatgpt)reference(details,{title:'ChatGPT plan · Settings → Usage',url:'https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites'})
   }
   const hosts=[...new Set(roles.map(([,m])=>m.host))].join(', ')
-  el('aiLimit').textContent=ready?'About '+n+' model '+(n===1?'call':'calls')+(provider==='chatgpt'?' using your ChatGPT plan or credits.':(hosts?' to '+hosts:'')+'. Charges may apply.'):
-    busy(phase)?'Research continues if you close this panel.':phase==='done'?'Private · Check citations before sharing.':''
+  el('aiLimit').textContent=ready?'About '+n+' model '+(n===1?'call':'calls')+(provider==='chatgpt'?' using '+data.models.text.model+' on your ChatGPT plan or credits.':(hosts?' to '+hosts:'')+'. Charges may apply.'):
+    busy(phase)?'Research continues if you close this panel.':phase==='done'?'Private · Verify the cited evidence.':''
   el('aiRun').hidden=!ready
   el('aiReset').hidden=busy(phase)
   el('aiCancel').hidden=!busy(phase)||phase==='stopping'
@@ -403,6 +522,7 @@ async function connected(data){
 async function connection(){
   const data=await request('connection')
   if(data.provider)return connected(data)
+  provider=null
   session=null
   sessionStorage.removeItem('researchSession')
   const accounts=el('aiAccounts')
@@ -496,11 +616,11 @@ export function setupAI(catalogue,selected,icon){
     if(target)selection.add(target)
     focusPlace=place?.name||''
     question.value=focusPlace
-    panel(session?'connecting':'aiConnect')
+    panel('connecting')
     desk.show()
     ask.setAttribute('aria-expanded','true')
     try{await connection()}
-    catch(e){el('aiError').textContent=e.message}
+    catch(e){panel('aiConnect');el('aiError').textContent=e.message}
   }
   desk.querySelector('.close').onclick=()=>desk.close()
   desk.onclose=()=>{
@@ -518,6 +638,6 @@ export function setupAI(catalogue,selected,icon){
   }
   el('aiRun').onclick=()=>act('run',{id:last.id})
   el('aiCancel').onclick=()=>act('cancel',{id:last.id})
-  el('aiReset').onclick=()=>panel('aiSetup')
+  reportFiles()
   el('aiPrevious').onclick=()=>show(last)
 }

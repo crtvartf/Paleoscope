@@ -222,6 +222,11 @@ def usage(result):
     amounts={k:reported[k] for k in fields if type(reported.get(k)) in (int,float)}
     log=usage_log.get()
     if log is not None:
+        # Only the workspace asks for response identifiers. Campaign totals must stay numeric.
+        if 'responses' in log:
+            model=result.get('model')
+            valid=isinstance(model,str) and re.fullmatch(r'[\w.:/@+-]{1,160}',model)
+            log['responses'].append(model if valid else None)
         for name,value in amounts.items():
             log[name]=log.get(name,0)+value
     if amounts:

@@ -118,9 +118,26 @@ class Research(unittest.TestCase):
             self.assertEqual(item['status'],'Done',item)
             self.assertEqual(json.loads(Path(item['path']).read_text())['sample']['lab'],lead['lab'])
             self.assertEqual(item['claims'],0)
+            self.assertEqual(item['review']['calls'],1)
+            self.assertEqual(item['review']['processed'],1)
+            self.assertTrue(item['sources'][0]['sent'])
             gather.assert_called_once()
             save.assert_not_called()
             model.assert_called()
+
+    def test_photo_only_review_has_no_screened_text(self):
+        report=explore.curiosity_v3.run('West',docs=[],send=False,packet_photos=[])
+        review=explore.review_details('West',report)['review']
+        self.assertEqual(review['processed'],0)
+        self.assertEqual(review['calls'],0)
+
+    def test_period_question_ranks_period_before_material(self):
+        words=explore.curiosity_v3.focus_words('Find ruins here from the Bronze Age')
+        self.assertIn('bronze age',words)
+        self.assertNotIn('bronze',words)
+        passages,_=explore.curiosity.select_passages('West',[dict(title='West',url='https://example.org',
+            body='Bronze weapons were found in the ruins of a stone chamber with doors. The town of West was occupied during the Bronze Age.')],focus=words)
+        self.assertIn('Bronze Age',passages[0]['text'])
 
     def test_limits(self):
         for targets in ([],[self.site]*6,[{'site':'Unknown'}],[{'lead':'abcdefabcdefabcdefab'}],[{'site':'x','extra':1}]):

@@ -233,6 +233,27 @@ export function explorePlaces(s){
   invalidate();refresh()
 }
 
+// Keep filters and leave the visible part of the map clear of the research panel.
+export function fitResearch(points,panel){
+  const box=canvas.parentElement.getBoundingClientRect()
+  const layers=$('layers').getBoundingClientRect()
+  const mobile=panel.width>box.width*.7
+  const left=mobile?0:Math.min(layers.right-box.left,panel.left*.55)
+  const right=mobile?box.width:panel.left-box.left
+  const bottom=mobile?panel.top-box.top:Math.min(...['time','historyDock'].map(id=>
+    $(id).hidden?box.height:$(id).getBoundingClientRect().top-box.top))
+  const top=mobile?Math.min(layers.bottom-box.top,bottom*.53):80
+  const lats=points.map(p=>p.lat),lons=points.map(p=>wrap(p.lon-points[0].lon))
+  const north=Math.max(...lats),south=Math.min(...lats),west=Math.min(...lons),east=Math.max(...lons)
+  if(!active)setView({name:'landscape',landscape:true})
+  latitude=(north+south)/2
+  longitude=wrap(points[0].lon+(west+east)/2)
+  aspect=proportions(latitude,0)
+  scale=clamp(Math.min(Math.max(30,right-left-80)/((east-west)*aspect),Math.max(30,bottom-top-(mobile?72:120))/(north-south)),2,8000)
+  pan((left+right-box.width)/2,(top+bottom-box.height)/2)
+  refresh()
+}
+
 export function focusSite(s){
   if(!active)return false
   if(countryName(s.country)!==active.name){

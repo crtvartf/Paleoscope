@@ -115,10 +115,20 @@ class ChatGPT(unittest.TestCase):
             self.assertEqual(body['input'][0]['content'][1],dict(type='input_image',image_url='data:image/png;base64,AA=='))
             self.assertEqual(body['text']['format']['name'],'image_leads')
 
+    def test_campaign_usage_remains_numeric(self):
+        amounts={}
+        token=r.usage_log.set(amounts)
+        try:
+            r.usage(dict(model='reader',usage=dict(total_tokens=5)))
+        finally:
+            r.usage_log.reset(token)
+        self.assertEqual(amounts,dict(total_tokens=5))
+
     def test_stream_requires_completion(self):
         delta=b'data: {"type":"response.output_text.delta","delta":"{}"}'
-        done=b'data: {"type":"response.completed","response":{"usage":{"input_tokens":31}}}'
+        done=b'data: {"type":"response.completed","response":{"model":"reader-2026","usage":{"input_tokens":31}}}'
         with self.assertRaises(gpt.Error):gpt.read_stream([delta])
         self.assertEqual(gpt.read_stream([delta,done])['choices'][0]['message']['content'],'{}')
+        self.assertEqual(gpt.read_stream([delta,done]).get('model'),'reader-2026')
         with self.assertRaisesRegex(gpt.Error,'limit'):
             gpt.read_stream([b'data: {"type":"error","code":"subscription_sharing_usage_limit_exceeded"}'])

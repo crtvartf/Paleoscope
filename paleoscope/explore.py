@@ -140,7 +140,7 @@ def resolve(name, sites, *, fetch=None):
     return dict(site=title, wikipedia=slug, record=record)
 
 
-def to_dataset(site, report):
+def to_dataset(site, report, *, findings=False):
     """Accepted, flagship-valid Curiosity v3 claims as dataset claims; invalid ones are dropped."""
     docs = report.get('sourceDocuments') or []
     claims, seen = [], set()
@@ -167,7 +167,11 @@ def to_dataset(site, report):
                                                         item.get('sourceClass') or src.get('sourceClass')))
         if ds.validate_claim(c) is None and c['id'] not in seen:
             seen.add(c['id'])
-            claims.append(c)
+            if findings:
+                claims.append(dict(title=note,url=url,quote=c['quote'],origin=item.get('origin'),
+                                   direct=item.get('answersQuestion') is True))
+            else:
+                claims.append(c)
     return claims
 
 
@@ -347,7 +351,7 @@ def explore_lead(item, *, topic, offline, packet, send, index_home=None):
         location = item['country'] or area_search.country_at(item['lat'],item['lon'])
         query = f"{location} archaeology {topic}".strip()
         fields = ('references','kind') if candidate else ('lab','samples')
-        name = re.sub(r'^(?:zona arqueol[oó]gica|archaeological site of)\s+', '', site, flags=re.I) if candidate else site
+        name = area_search.search_name(site) if candidate else site
         packet = dict(_papers(name,query,offline,index_home),
                       site=site,search_name=name,photos=[])
         if candidate:
@@ -356,6 +360,17 @@ def explore_lead(item, *, topic, offline, packet, send, index_home=None):
     if packet[kind]['lead'] != item['lead']:
         raise ValueError('Preview the lead again')
     return _open_site(site,topic=topic,offline=offline,evidence=None,packet=packet,vision=False,send=send)
+
+
+def review_details(site,report):
+    """Private result fields. Keep text selection separate from successful reader calls."""
+    usage = report['usage']
+    review = dict(processed=report['processedSources'],stop=report['stopReason'],
+                  calls=usage['calls'],responses=usage.get('responses'),
+                  reportedModels=usage.get('reportedModels',[]),tokens=report['tokens']['total_tokens'])
+    citations = [{k:doc[k] for k in ('url','title','origin','credit','kind','locator','processed','sent') if k in doc}
+                 for doc in report['sources']]
+    return dict(review=review,citations=citations,findings=to_dataset(site,report,findings=True))
 
 
 def _open_site(site, *, topic, offline, evidence, packet, vision, send, index_home=None):
@@ -378,7 +393,8 @@ def _open_site(site, *, topic, offline, evidence, packet, vision, send, index_ho
                 leads=packet['leads'], unavailable=packet['unavailable'], indexes=packet.get('indexes',{}),
                 photos=packet['photos'][:VISION_LIMIT] if vision else [])
     if not send:
-        return dict(info, planned_calls=planned_calls(report, vision=vision),packet=packet)
+        return dict(info, planned_calls=planned_calls(report, vision=vision),packet=packet,
+                    selected=report.get('processedSources',0))
     if not docs and not vision:
         raise ValueError('No readable evidence for this site')
     if 'sample' in packet or 'candidate' in packet:
@@ -391,8 +407,7 @@ def _open_site(site, *, topic, offline, evidence, packet, vision, send, index_ho
         kept, out = _save_site(site, None, report, dataset=False)
     if not report['tokens']['priced']:
         out['cost'] = None
-    findings = [dict(title=c['note'],url=c['source']['url']) for c in to_dataset(site,report)]
-    return dict(info | out, findings=findings, report=kept and str(kept),
+    return dict(info | out | review_details(site,report), report=kept and str(kept),
                 visionLeads=report['visionLeads'],unassessed=report['usage'].get('unassessedPhotos',0))
 
 

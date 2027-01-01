@@ -363,6 +363,8 @@
 <dialog id="aiDesk" aria-labelledby="aiHeading">
   <div class="top">
     <h2 id="aiHeading">AI research</h2>
+    <input id="aiFile" type="file" accept=".json,application/json" hidden>
+    <button id="aiOpenReport">Open report</button>
     <button id="aiAccount" hidden title="Disconnect AI">Disconnect</button>
     <button class="close" aria-label="Close research"><i data-icon="x"></i></button>
   </div>
@@ -411,12 +413,12 @@
     <button id="aiPrevious" hidden>View last research</button>
   </section>
   <section id="aiReview" hidden>
-    <div id="aiProgress" role="status"></div>
+    <div class="top"><div id="aiProgress" role="status"></div><button id="aiMap" hidden>Show on map</button></div>
     <div id="aiCards"></div>
     <p id="aiLimit" class="aiHint"></p>
     <button id="aiRun" class="aiPrimary">Process with AI</button>
     <button id="aiCancel">Stop after current request</button>
-    <button id="aiReset">Edit selection</button>
+    <div class="top"><button id="aiReset">Edit selection</button><button id="aiSaveReport" hidden>Save report</button></div>
   </section>
   <p id="aiError" role="alert"></p>
 </dialog>
