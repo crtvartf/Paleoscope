@@ -210,10 +210,10 @@ class Research(unittest.TestCase):
                 ai.handle(self.w,dict(run,indices=indices),8765)
                 items=self.wait()['items']
                 self.assertEqual(sorted(calls),[f'map-{i}' for i in indices or range(8)])
-                self.assertEqual([i['lead'] for i in items],list(self.w.candidates))
+                self.assertEqual([i['lead'] for i in items],sorted(calls))
+                self.assertEqual([i['number'] for i in items],[i+1 for i in indices or range(8)])
                 self.assertTrue(all(i['sources'] for i in items))
-                self.assertEqual([i['lead'] for i in items if i['status']=='Not selected'],
-                                 [lead for lead in self.w.candidates if lead not in calls])
+                self.assertEqual(w.Workspace(self.w.db,self.w.home).state()['items'],items)
                 calls.clear()
 
     @patch.object(r,'api_key',side_effect=ValueError('Set VENICE_API_KEY'))

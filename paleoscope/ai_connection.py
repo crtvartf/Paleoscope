@@ -1,4 +1,4 @@
-"""Loopback research sessions. Provider keys stay in server memory."""
+"""Loopback research sessions. Manual provider keys stay in server memory."""
 from base64 import urlsafe_b64encode
 from contextlib import contextmanager
 from hashlib import sha256
@@ -145,18 +145,27 @@ class Connections:
 
     def save(self, provider, settings):
         token = secrets.token_urlsafe(32)
+        if provider=='chatgpt':
+            settings['chatgpt'].remember(token)
         with self.lock:
             self.prune()
             self.sessions[token] = dict(until=time.monotonic()+28800,settings=settings,provider=provider)
         return dict(session=token,**details(provider,settings))
 
+    def lookup(self,token):
+        if not isinstance(token,str):return
+        if token not in self.sessions:
+            session=chatgpt.resume(token)
+            if not session:return
+            self.sessions[token]=dict(until=time.monotonic()+28800,settings=chat_settings(session),provider='chatgpt')
+        return self.sessions[token]
+
     @contextmanager
     def use(self, token):
         with self.lock:
             self.prune()
-            if not isinstance(token,str) or token not in self.sessions:
-                raise ValueError('Connect AI to continue.')
-            entry = self.sessions[token]
+            entry = self.lookup(token)
+            if not entry:raise ValueError('Connect AI to continue.')
         current = r.session_settings.set(entry['settings'])
         try:
             yield entry['provider']
@@ -166,9 +175,12 @@ class Connections:
     def disconnect(self, token):
         if isinstance(token,str):
             with self.lock:
-                entry = self.sessions.pop(token,None)
-            if entry and entry['provider']=='chatgpt':
-                entry['settings']['chatgpt'].disconnect()
+                entry = self.lookup(token)
+                self.sessions.pop(token,None)
+                if not entry or entry['provider']!='chatgpt':return
+                session=entry['settings']['chatgpt']
+                refresh=session.forget()
+            session.revoke(refresh)
 
 
 connections = Connections()

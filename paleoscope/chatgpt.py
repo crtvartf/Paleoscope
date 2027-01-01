@@ -1,4 +1,5 @@
-"""ChatGPT plan access for the local open-source client. Only registrations survive restart."""
+"""ChatGPT plan access for the local open-source client. The browser holds the key to its local session."""
+from hashlib import sha256
 import json
 from http.client import HTTPException
 from pathlib import Path
@@ -100,11 +101,15 @@ def registry():
     return dict(host=uuid.uuid4().urn, accounts={})
 
 
+def write_private(path, content):
+    path.parent.mkdir(mode=0o700,parents=True,exist_ok=True)
+    with NamedTemporaryFile(dir=path.parent,delete=False) as file:
+        file.write(content)
+    Path(file.name).replace(path)
+
+
 def save(data):
-    REGISTRY.parent.mkdir(mode=0o700,parents=True,exist_ok=True)
-    with NamedTemporaryFile(mode='w',dir=REGISTRY.parent,delete=False) as file:
-        json.dump(data,file)
-    Path(file.name).replace(REGISTRY)
+    write_private(REGISTRY,json.dumps(data).encode())
 
 
 def accounts():
@@ -171,10 +176,36 @@ def finish(item):
     return session
 
 
+LIFETIME = 30*86400
+
+
+def session_file(key):
+    return REGISTRY.with_name(sha256(key.encode()).hexdigest()+'.session')
+
+
+def resume(key):
+    if not isinstance(key,str) or len(key)!=43 or not key.isascii():
+        return
+    path=session_file(key)
+    if not path.is_file():
+        return
+    from cryptography.fernet import Fernet, InvalidToken
+    try:
+        data=json.loads(Fernet((key+'=').encode()).decrypt(path.read_bytes(),ttl=LIFETIME))
+    except (InvalidToken,ValueError):
+        return
+    session=Session(data['client'],data['tokens'])
+    session.expires=data['expires']
+    session.models=data['models']
+    session.key=key
+    return session
+
+
 class Session:
     def __init__(self, client, tokens):
         self.lock = threading.Lock()
         self.client = client
+        self.key = None
         self.refresh = self.scope = ''
         self.update(tokens)
 
@@ -188,20 +219,38 @@ class Session:
         self.scope = scope
         self.token = tokens['access_token']
         self.refresh = tokens.get('refresh_token',self.refresh)
-        self.expires = time.monotonic()+tokens['expires_in']
+        self.expires_in = tokens['expires_in']
+        self.expires = time.time()+self.expires_in
+        if self.key:
+            self.remember(self.key)
+
+    def remember(self,key):
+        from cryptography.fernet import Fernet
+        if not self.key:
+            for path in REGISTRY.parent.glob('*.session'):
+                if len(path.stem)==64 and path.stat().st_mtime < time.time()-LIFETIME:
+                    path.unlink(missing_ok=True)
+        self.key=key
+        tokens=dict(access_token=self.token,refresh_token=self.refresh,scope=self.scope,expires_in=self.expires_in)
+        data=dict(client=self.client,models=self.models,tokens=tokens,expires=self.expires)
+        write_private(session_file(key),Fernet((key+'=').encode()).encrypt(json.dumps(data).encode()))
 
     def access(self):
         with self.lock:
             if not self.token:
                 raise Error('ChatGPT disconnected. Sign in again.')
-            if self.expires < time.monotonic()+60:
+            if self.expires < time.time()+60:
                 self.update(request(TOKEN,form=dict(grant_type='refresh_token',client_id=self.client,
                                                      refresh_token=self.refresh,resource=API)))
             return self.token
 
-    def disconnect(self):
+    def forget(self):
         with self.lock:
+            if self.key:session_file(self.key).unlink(missing_ok=True)
             refresh, self.token, self.refresh = self.refresh, '', ''
+            return refresh
+
+    def revoke(self,refresh):
         for delay in (0,1):
             time.sleep(delay)
             try:

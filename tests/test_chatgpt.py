@@ -78,6 +78,30 @@ class ChatGPT(unittest.TestCase):
         with patch.object(gpt,'identity',return_value=dict(sub='different')), self.assertRaises(ValueError):
             self.auth.finish(ticket)
 
+    def test_resume_after_restart_rotate_and_revoke(self):
+        _,ticket=self.start()
+        with patch.object(gpt,'identity',return_value=dict(sub='person')):
+            token=self.auth.finish(ticket)['session']
+        self.req.reset_mock()
+        with ai.Connections().use(token):
+            session=r.session_settings.get()['chatgpt']
+            self.assertEqual(session.access(),'secret-token')
+            self.req.assert_not_called()
+            session.expires=0
+            self.tokens.update(access_token='new-token',refresh_token='new-refresh')
+            self.assertEqual(session.access(),'new-token')
+        for path in gpt.REGISTRY.parent.iterdir():
+            if path.is_file():
+                self.assertFalse(path.stat().st_mode & 0o077)
+                for secret in (token,'secret-token','secret-refresh','new-refresh','new-token'):
+                    self.assertNotIn(secret.encode(),path.read_bytes())
+        with self.assertRaises(ValueError), ai.Connections().use('x'*43):pass
+        with patch.object(time,'time',return_value=time.time()+31*86400):
+            with self.assertRaises(ValueError), ai.Connections().use(token):pass
+        ai.Connections().disconnect(token)
+        self.assertEqual(self.req.call_args.kwargs['form']['token'],'new-refresh')
+        with self.assertRaises(ValueError), ai.Connections().use(token):pass
+
     def test_identity_verifies_signature_nonce_and_audience(self):
         key=rsa.generate_private_key(public_exponent=65537,key_size=2048)
         public=json.loads(jwt.algorithms.RSAAlgorithm.to_jwk(key.public_key()))

@@ -135,8 +135,6 @@ with sync_playwright() as pw:
         assert 'New archaeological find' in page.inner_text('#aiNames')
         assert page.locator('#aiNames a').first.get_attribute('href')=='https://www.wikidata.org/wiki/Q1'
         assert 'OpenStreetMap unavailable' in page.inner_text('#aiDesk')
-        page.locator('.aiCandidate .aiNumber').first.click()
-        assert page.locator('.aiCandidate.active').count()==1
         assert not page.locator('#aiLocal,#aiNew,#aiBatch').count()
         assert page.locator('#aiNames .aiCandidate').count()==8
         assert '8 sites' in page.inner_text('#aiPreview')
@@ -163,6 +161,9 @@ with sync_playwright() as pw:
         assert page.is_visible('#aiSetup')
         assert page.locator('#aiTargets button').count()==2
         assert page.is_enabled('#aiPreview')
+        # Locating a covered point can change the camera and the set of visible pins.
+        page.locator('.aiCandidate .aiNumber').first.click()
+        assert page.locator('.aiCandidate.active').count()==1
         page.click('#aiArea')
         page.keyboard.press('Escape')
         assert page.is_hidden('#aiDraw') and page.is_visible('#aiDesk')
@@ -175,6 +176,7 @@ with sync_playwright() as pw:
         page.wait_for_selector('#aiNames .aiCandidate')
         page.locator('#aiNames input[type=checkbox]').nth(1).check()
         assert '1 of 5 selected for AI' in page.inner_text('#aiPrompt')
+        assert page.locator('.researchResult.picked').all_text_contents()==['2']
         assert '5 sites' in page.inner_text('#aiPreview')
         page.click('#aiPreview')
         page.wait_for_selector('#aiRun:visible')
@@ -191,9 +193,13 @@ with sync_playwright() as pw:
         page.click('#aiRun')
         page.wait_for_selector('#aiSaveReport:visible')
         assert seen[-1]['indices']==[1,3],seen[-1]
-        assert page.locator('#aiCards article').count()==5
-        assert page.inner_text('#aiCards').count('Not selected')==3
+        assert page.locator('#aiCards article').count()==2
+        assert page.locator('#aiCards .aiNumber').all_text_contents()==['2','4']
+        assert page.locator('.researchResult').all_text_contents()==['2','4']
+        assert 'Not selected' not in page.inner_text('#aiCards')
         page.click('#aiReset')
+        assert page.locator('#aiNames .aiCandidate').count()==5
+        assert page.locator('#aiNames input:checked').count()==2
         page.click('#aiPreview')
         page.wait_for_selector('#aiRun:visible')
         assert page.locator('#aiCards input:checked').count()==2
@@ -201,5 +207,15 @@ with sync_playwright() as pw:
         page.click('#aiRun')
         page.wait_for_selector('#aiSaveReport:visible')
         assert seen[-1]['indices']==[] and 'Not selected' not in page.inner_text('#aiCards')
+        candidates.extend(dict(candidates[0],lat=30+i*.1,site=f'Site {i}',lead=f'map-{i}') for i in range(5,16))
+        page.evaluate("document.dispatchEvent(new CustomEvent('researcharea',{detail:{name:'Large area',radius:150}}))")
+        page.wait_for_selector('#aiNames .aiCandidate:nth-child(16)')
+        page.locator('#aiNames .aiNumber').last.click()
+        marker=page.locator('.researchResult.active')
+        assert marker.inner_text()=='16'
+        assert marker.evaluate('b=>parseFloat(getComputedStyle(b).fontSize)>=11')
+        page.wait_for_function('''()=>{const b=document.querySelector('.researchResult.active')
+          const r=b.getBoundingClientRect()
+          return document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)===b}''')
         page.close()
         print(width,'workspace passed')

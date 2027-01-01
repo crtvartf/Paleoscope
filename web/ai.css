@@ -103,8 +103,12 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiDesk:has(#aiSaveReport:not([hidden])) #aiReset{width:auto;margin:0}
 #aiDesk:has(#aiSaveReport:not([hidden])) #aiSaveReport{margin-right:0}
 #pins .researchResult{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;z-index:6;border:2px solid #163f41;background:#a2e3de;color:#152933;width:30px;height:30px;border-radius:50%;box-shadow:0 1px 5px #000b;font:bold 14px Space}
-#pins .researchResult.compact:not(.active,:hover,:focus-visible){width:11px;height:11px;font-size:0;padding:0;border-width:1px}
-#pins .researchResult:is(.active,:hover,:focus-visible){z-index:7;background:var(--gold);outline:2px solid #fff}
+#pins .researchResult.compact{width:25px;height:25px;font-size:11px;padding:0;border-width:1px}
+#pins .researchResult.picked{z-index:7;color:#fff;background:#12675f;outline:2px solid #fff}
+.aiCandidate.linked,#aiCards article.linked{background:#ccb17a26}
+#pins .researchResult:is(.active,.linked,:hover,:focus-visible){z-index:8;color:#152933;background:var(--gold);outline:2px solid #fff}
 @media(max-width:740px){
+ #aiDesk:has(#aiReview:not([hidden])){max-height:54dvh}
+ #aiCards{max-height:21dvh}
  #aiDesk:has(#aiSaveReport:not([hidden])) #aiCards{max-height:32dvh}
 }

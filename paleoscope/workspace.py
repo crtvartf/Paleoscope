@@ -188,7 +188,7 @@ class Workspace:
             raise ValueError(f'Choose one to {area_search.LIMIT} sites or sample leads')
         with self.lock:
             if self.job['phase'] in BUSY:raise ValueError('A batch is already active')
-            items=[dict(self.resolve(t),sources=[],status='Queued') for t in targets]
+            items=[dict(self.resolve(t),number=i,sources=[],status='Queued') for i,t in enumerate(targets,1)]
             if len({self.key(item) for item in items})!=len(items):raise ValueError('Choose distinct sites')
             self.home.mkdir(parents=True,exist_ok=True)
             self.plan={}
@@ -211,10 +211,7 @@ class Workspace:
             if r.model_summary(vision=vision,check=True)!=self.job['models']:
                 raise ValueError('Models changed. Preview again.')
             if indices:
-                for i,item in enumerate(items):
-                    if i not in indices and not item.get('failed'):
-                        item.update(status='Not selected',skipped=True)
-                items=[items[i] for i in indices]
+                items=self.job['items']=[items[i] for i in indices]
             self.job['phase']='running'
             return self.launch(True,items)
 

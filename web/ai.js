@@ -10,7 +10,7 @@ const busy=phase=>['searching','running','stopping'].includes(phase)
 const selection=new Set()
 const picks=new Set()
 const draw=el('aiDraw'),question=el('aiQuestion')
-let provider,last,poll,version=0,session=sessionStorage.getItem('researchSession'),drag,focusPlace=''
+let provider,last,poll,version=0,session=sessionStorage.getItem('researchSession')||localStorage.getItem('researchSession'),drag,focusPlace=''
 
 function append(parent,tag,text='',cls=''){
   const node=document.createElement(tag)
@@ -282,7 +282,11 @@ function mapResults(items,boxes,setup=false){
       p.box.classList.toggle('active',p===point)
     }
     point.box.scrollIntoView({block:'start'})
-    if(locate&&!setup)fitResearch(points,desk.getBoundingClientRect())
+    if(locate){
+      const rect=point.marker.getBoundingClientRect()
+      if(document.elementFromPoint(rect.x+rect.width/2,rect.y+rect.height/2)!==point.marker)
+        fitResearch([point],desk.getBoundingClientRect())
+    }
   }
   for(const [i,item] of items.entries()){
     if(!located(item))continue
@@ -290,14 +294,25 @@ function mapResults(items,boxes,setup=false){
     const point={lat:item.lat,lon:item.lon,marker,box}
     points.push(point)
     marker.className='researchResult'+(items.length>12?' compact':'')
-    marker.textContent=i+1
+    const number=Number.isInteger(item.number)?item.number:i+1
+    marker.textContent=number
     marker.title='Show '+item.site
     marker.setAttribute('aria-label',marker.title)
     marker.onclick=()=>select(point,false)
+    box.onmouseenter=()=>marker.classList.add('linked')
+    box.onmouseleave=()=>marker.classList.remove('linked')
+    marker.onmouseenter=()=>box.classList.add('linked')
+    marker.onmouseleave=()=>box.classList.remove('linked')
+    const checkbox=box.querySelector('input[type=checkbox]')
+    if(checkbox){
+      const sync=()=>marker.classList.toggle('picked',checkbox.checked)
+      checkbox.addEventListener('change',sync)
+      sync()
+    }
     const head=box.querySelector(setup?'strong':'.top')
     const locate=document.createElement('button')
     locate.className='aiNumber'
-    locate.textContent=i+1
+    locate.textContent=number
     locate.setAttribute('aria-label','Locate '+item.site)
     locate.title='Locate '+item.site
     locate.onclick=()=>select(point,true)
@@ -361,9 +376,7 @@ function card(section,item,done,pending){
     }
   }
   if(!done&&item.status!=='Ready')append(box,'div',item.status,'aiStatus')
-  if(done&&item.skipped){
-    append(box,'em',item.status)
-  }else if(done){
+  if(done){
     if(item.description)append(box,'p',item.description,'aiFinding')
     else if(item.references)append(box,'p',item.kind||'No verified description yet.','aiStatus')
     if(item.failed||item.failedCalls)append(box,'em',item.failed?(item.status||'Review unavailable').replace(/^Not researched · preview failed: /,''):'Review incomplete')
@@ -446,13 +459,23 @@ function card(section,item,done,pending){
 }
 function show(data,imported=false){
   clearTimeout(poll)
+  // Older reports retained unchecked sites. Keep their numbering when reopening.
+  if(data.items.some(i=>i.skipped)){
+    data={...data,items:data.items.map((item,i)=>({number:i+1,...item})).filter(i=>!i.skipped)}
+  }
   last=data
   const {phase,items}=data,ready=phase==='ready',done=phase==='done'
   const leads=items.every(i=>i.lead)
   el('aiMap').hidden=true
   el('aiSaveReport').hidden=!done
   el('aiReset').textContent=imported?'Back':'Edit selection'
-  el('aiReset').onclick=()=>panel(provider?'aiSetup':'aiConnect')
+  el('aiReset').onclick=()=>{
+    panel(provider?'aiSetup':'aiConnect')
+    if(done&&area&&area.job===data.id){
+      const sites=batch().filter(located)
+      if(sites.length)fitResearch(sites,desk.getBoundingClientRect())
+    }
+  }
   panel('aiReview')
   const cards=el('aiCards')
   cards.replaceChildren()
@@ -465,7 +488,7 @@ function show(data,imported=false){
   const summary=!found&&partial?'Paper search incomplete':found+(found===1?' paper':' papers')+' found'
   const size=n=>n+(n===1?' site':' sites')
   const total=size(items.length)
-  const processing=items.filter(i=>!i.skipped&&!i.failed).length
+  const processing=items.filter(i=>!i.failed).length
   const searched=items.filter(i=>i.status==='Ready'||i.failed).length
   el('aiProgress').textContent=({searching:'Finding papers · '+searched+' of '+items.length,ready:total+' · '+summary,running:'Researching '+size(processing)+'…',
     done:total+(leads?'':' · '+count+(count===1?' claim':' claims')+' added'),
@@ -505,11 +528,9 @@ function show(data,imported=false){
   }else limit.textContent=busy(phase)?'Research continues if you close this panel.':''
   limit.hidden=!limit.textContent
   run.hidden=!ready
-  if(done||phase==='empty'||ready&&items.some(i=>i.lead)){
+  if(done||phase==='empty'||busy(phase)||ready){
     mapResults(items,boxes)
     if(done&&items.some(i=>i.references)&&!el('aiMap').hidden)el('aiMap').click()
-  }else if(ready||busy(phase)){
-    highlightSites(items.map(i=>i.site),area?.job===last.id?area?.outline:undefined,items.filter(i=>i.lead&&located(i)))
   }
   el('aiReset').hidden=busy(phase)
   el('aiCancel').hidden=!busy(phase)||phase==='stopping'
@@ -537,7 +558,11 @@ async function act(action,options={}){
 async function connected(data){
   if(data.session){
     session=data.session
-    sessionStorage.setItem('researchSession',session)
+    if(data.provider==='chatgpt'){
+      sessionStorage.removeItem('researchSession')
+      localStorage.setItem('researchSession',session)
+      localStorage.removeItem('researchModel')
+    }else sessionStorage.setItem('researchSession',session)
   }
   el('aiKey').value=''
   el('aiKeys').open=false
@@ -545,6 +570,11 @@ async function connected(data){
   const picker=el('aiModel')
   picker.replaceChildren(...(data.models||[]).map(m=>new Option(m.label,m.id,false,m.id===data.selected)))
   picker.hidden=!data.models?.length
+  if(provider==='chatgpt'){
+    const model=localStorage.getItem('researchModel')
+    if(data.models.some(m=>m.id===model))picker.value=model
+    picker.onchange=()=>localStorage.setItem('researchModel',picker.value)
+  }
   el('aiPlan').hidden=provider!=='chatgpt'||!!localStorage.getItem('chatgptPlanNotice')
   el('aiAccount').title='Disconnect '+({chatgpt:'ChatGPT',openai:'OpenAI',openrouter:'OpenRouter',server:'server models'})[data.provider]
   const status=await request('status')
@@ -560,12 +590,20 @@ async function connected(data){
     }
   }
 }
+function forget(){
+  if(session===localStorage.getItem('researchSession')){
+    localStorage.removeItem('researchSession')
+    localStorage.removeItem('researchModel')
+  }
+  sessionStorage.removeItem('researchSession')
+  session=null
+}
 async function connection(){
+  session ||= localStorage.getItem('researchSession')
   const data=await request('connection')
   if(data.provider)return connected(data)
   provider=null
-  session=null
-  sessionStorage.removeItem('researchSession')
+  forget()
   const accounts=el('aiAccounts')
   accounts.hidden=!data.accounts?.length
   accounts.replaceChildren(...(data.accounts||[]).map(a=>new Option(a.label,a.id)),new Option('Add a ChatGPT account',''))
@@ -603,7 +641,7 @@ function bindConnection(){
   button('aiAccount',async()=>{
     try{await request('disconnect')}
     finally{
-      session=null
+      forget()
       last=null
       await connection()
     }

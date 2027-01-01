@@ -135,9 +135,25 @@ with tempfile.TemporaryDirectory() as folder, ThreadingHTTPServer(('127.0.0.1',0
         assert usage['tokens']==321 and usage['reportedModels']==['reader-2026']
         assert 'secret' not in page.evaluate('JSON.stringify([localStorage,sessionStorage])')
         assert 'secret' not in json.dumps(workspace.workspace.state())
+        page.reload()
+        page.click('#askAI')
+        page.wait_for_selector('#aiModel')
+        assert page.input_value('#aiModel')=='reader'
+        page.close()
+        auth.connections.sessions.clear()  # Simulate restarting the preview server.
+        page=context.new_page()
+        page.set_default_timeout(10000)
+        page.goto(f'http://127.0.0.1:{httpd.server_port}/#site=Giza')
+        page.click('#askHere')
+        page.wait_for_selector('#aiModel')
+        assert page.input_value('#aiModel')=='reader' and chat.call_count==3
+        page.click('#aiPreview')
+        page.wait_for_selector('#aiRun')
+        assert chat.call_count==3
         page.click('#aiReset')
         page.click('#aiAccount')
         page.wait_for_selector('#aiAccounts')
+        assert not page.evaluate("localStorage.getItem('researchSession')")
         assert chat.call_args.args[0].endswith('/revoke')
     browser.close()
     httpd.shutdown()

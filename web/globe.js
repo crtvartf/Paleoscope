@@ -91,11 +91,13 @@ function drawCandidates(){
       const hidden=z<0||x<0||y<0||x>w||y>h
       setHidden(marker,hidden)
       if(hidden)return
-      if(marker.classList.contains('compact')){place(marker,x,y);return}
+      const gap=marker.classList.contains('compact')?27:34
       // Fan out nearby buttons and keep the exact findspots at the ends of the leaders.
       let a=x,b=y
-      for(let j=0;j<24&&occupied.some(([u,v])=>Math.hypot(u-a,v-b)<34);j++){
-        const angle=j*Math.PI/4,distance=36*(1+Math.floor(j/8))
+      for(let j=0;j<90&&occupied.some(([u,v])=>(u-a)**2+(v-b)**2<gap*gap);j++){
+        // Each successive ring fits six more numbers.
+        const ring=Math.ceil((Math.sqrt(1+4*(j+1)/3)-1)/2)
+        const angle=j*Math.PI/(3*ring),distance=(gap+2)*ring
         a=clamp(x+Math.cos(angle)*distance,16,w-16)
         b=clamp(y+Math.sin(angle)*distance,16,h-16)
       }
@@ -110,14 +112,14 @@ function drawCandidates(){
     }
     if(z<0)return
     ink.beginPath()
-    ink.arc(x,y,candidates.length>12?4:10,0,Math.PI*2)
+    ink.arc(x,y,12,0,Math.PI*2)
     ink.fillStyle='#ffda91'
     ink.fill()
     ink.strokeStyle='#271f16'
     ink.lineWidth=1.5
     ink.stroke()
     ink.fillStyle='#271f16'
-    if(candidates.length<=12)ink.fillText(i+1,x,y)
+    ink.fillText(i+1,x,y)
   })
   ink.restore()
 }
