@@ -83,12 +83,28 @@ function drawCandidates(){
   ink.font='600 12px Space'
   ink.textAlign='center'
   ink.textBaseline='middle'
+  const occupied=[]
   candidates.forEach(({lat,lon,marker},i)=>{
     const [x,y,z]=point(lat,lon)
     if(marker){
       if(!marker.isConnected)wrap.append(marker)
-      setHidden(marker,z<0||x<0||y<0||x>w||y>h)
-      place(marker,x,y)
+      const hidden=z<0||x<0||y<0||x>w||y>h
+      setHidden(marker,hidden)
+      if(hidden)return
+      // Fan out nearby buttons and keep the exact findspots at the ends of the leaders.
+      let a=x,b=y
+      for(let j=0;j<24&&occupied.some(([u,v])=>Math.hypot(u-a,v-b)<34);j++){
+        const angle=j*Math.PI/4,distance=36*(1+Math.floor(j/8))
+        a=clamp(x+Math.cos(angle)*distance,16,w-16)
+        b=clamp(y+Math.sin(angle)*distance,16,h-16)
+      }
+      if(a!==x||b!==y){
+        ink.beginPath()
+        ink.moveTo(x,y);ink.lineTo(a,b)
+        ink.strokeStyle='#a2e3de';ink.lineWidth=2;ink.stroke()
+      }
+      occupied.push([a,b])
+      place(marker,a,b)
       return
     }
     if(z<0)return

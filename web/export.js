@@ -54,6 +54,9 @@ export async function exportResearch(){
       d.record={country:s.country||'',lat:s.lat,lon:s.lon,summary:s.summary}
     // A dated personal site becomes a phase (years BP, as the site form records them); otherwise no dates.
     const dated=Number.isInteger(s.age)&&s.age>=0
+    for(const c of s.research||[])add(s.name,c)
+    if(s.images?.length)d.images=s.images
+    if(s.references?.length&&!dated&&!s.feature)continue
     add(s.name,await make(s.name,{note:s.summary,url,glyphs:[glyph(s.feature)].filter(Boolean),
       ...dated?{kind:'phase',part:'Age estimate',young:s.age,old:s.age}:{}}))
   }

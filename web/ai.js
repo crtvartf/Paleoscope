@@ -1,5 +1,7 @@
 import {camera,highlightSites,researchBox} from './globe.js?v=2'
 import {fitResearch} from './region.js?v=2'
+import {candidateRecord} from './sites.js'
+import {glyph,names} from './glyphs.js'
 import {citation} from './notebook.js'
 
 const el=id=>document.getElementById(id)
@@ -37,7 +39,7 @@ function panel(id){
   else highlightSites([],id==='aiReview'&&area?.job===last?.id?area?.outline:undefined)
 }
 const batchSize=5
-let area,offset=0,nearby
+let area,offset=0,nearby,personalSites
 function batch(){
   const all=area?.external?area.candidates:Array.from(selection,site=>({site})).concat(area?.leads||[])
   return all.slice(offset,offset+batchSize)
@@ -98,9 +100,9 @@ function update(){
   status.textContent=area?.pending?(area.interacted?'Searching open maps…':''):area?.warnings.join(' · ')||''
   if(area&&!area.pending&&!count&&total&&!area.warnings.length)status.textContent='No additional sites found.'
   if(area?.external){
-    rows.forEach((s,i)=>{
+    rows.forEach(s=>{
       const row=append(names,'div','','aiCandidate')
-      append(row,'strong',(i+1)+'  '+s.site)
+      append(row,'strong',s.site)
       if(!s.unnamed)append(row,'small',s.kind)
       for(const source of new Map(s.references.map(r=>[r.title,r])).values())reference(row,source)
     })
@@ -114,7 +116,8 @@ function update(){
     if(area&&!area.loading&&!area.pending&&!total)names.textContent=area.warnings.length?
       'No matches in the available records.':'No matches in the sources searched. Try a wider area.'
   }
-  highlightSites(area?.external?[]:selection,area?.outline,area?.external?rows:[])
+  if(area?.external)mapResults(rows,[...names.children],true)
+  else highlightSites(selection,area?.outline)
 }
 async function survey(current){
   current.pending=true
@@ -206,7 +209,7 @@ function bindMap(catalogue){
     const pin=e.target.closest('.pin')
     if(!pin||!desk.open||el('aiSetup').hidden)return
     e.stopPropagation()
-    selectSites(sites(pin),true)
+    if(!area?.external)selectSites(sites(pin),true)
   },true)
   function results(external,start){
     area.external=external
@@ -263,7 +266,7 @@ function papers(items){
   return {found:records.size,readable:[...records.values()].filter(Boolean).length}
 }
 const located=item=>Number.isFinite(item.lat)&&Math.abs(item.lat)<=90&&Number.isFinite(item.lon)&&Math.abs(item.lon)<=180
-function mapResults(items,boxes){
+function mapResults(items,boxes,setup=false){
   const points=[]
   function select(point,locate){
     for(const p of points){
@@ -271,47 +274,31 @@ function mapResults(items,boxes){
       p.box.classList.toggle('active',p===point)
     }
     point.box.scrollIntoView({block:'start'})
-    if(locate)fitResearch([point],desk.getBoundingClientRect())
+    if(locate&&!setup)fitResearch(points,desk.getBoundingClientRect())
   }
   for(const [i,item] of items.entries()){
-    if(!located(item)||!item.findings?.length)continue
+    if(!located(item))continue
     const box=boxes[i],marker=document.createElement('button')
     const point={lat:item.lat,lon:item.lon,marker,box}
     points.push(point)
     marker.className='researchResult'
     marker.textContent=points.length
-    marker.title='Review findings for '+item.site
+    marker.title='Show '+item.site
     marker.setAttribute('aria-label',marker.title)
     marker.onclick=()=>select(point,false)
-    const head=box.querySelector('.top')
-    const badge=document.createElement('span')
-    badge.textContent=points.length
-    badge.className='aiNumber'
-    head.firstChild.prepend(badge)
-    const locate=append(head,'button','Locate')
+    const head=box.querySelector(setup?'strong':'.top')
+    const locate=document.createElement('button')
+    locate.className='aiNumber'
+    locate.textContent=points.length
     locate.setAttribute('aria-label','Locate '+item.site)
+    locate.title='Locate '+item.site
     locate.onclick=()=>select(point,true)
+    head.prepend(locate)
   }
+  if(setup){highlightSites([],area.outline,points);return}
   el('aiMap').hidden=!points.length
   el('aiMap').onclick=()=>fitResearch(points,desk.getBoundingClientRect())
   highlightSites([],area?.job===last.id?area?.outline:undefined,points)
-}
-function reviewLog(cards,data){
-  const entries=data.items.map(i=>i.review).filter(Boolean)
-  const sum=k=>entries.reduce((n,r)=>n+(r[k]||0),0)
-  const returned=[...new Set(entries.flatMap(r=>r.reportedModels||[]))]
-  const selected=data.models?.text?.model
-  const responses=entries.length&&entries.every(r=>Number.isFinite(r.responses))?sum('responses'):null
-  const parts=[returned.join(', ')||(selected?'Requested '+selected:'')]
-  if(responses!==null)parts.push(responses+(responses===1?' response':' responses'))
-  else if(sum('calls'))parts.push(sum('calls')+' text calls')
-  if(sum('tokens'))parts.push(sum('tokens').toLocaleString('en-US')+' tokens')
-  if(parts.some(Boolean))append(cards,'em',parts.filter(Boolean).join(' · '),'aiUsage')
-  if(data.topic){
-    const hits=data.items.flatMap(i=>i.findings||[]).filter(f=>f.direct)
-    append(cards,'p',data.topic,'aiTopic')
-    if(entries.length&&!hits.length)append(cards,'p','No direct answer identified in the reviewed passages.','aiAnswer')
-  }
 }
 function reportFiles(){
   const file=el('aiFile')
@@ -345,60 +332,101 @@ function card(section,item,done){
   const box=append(section,'article')
   const head=append(box,'div','','top')
   append(head,'strong',item.site)
-  const info=[]
-  if(item.lead)info.push(item.references?'Candidate':'Approximate sample')
-  if(item.review&&item.sources.length){
-    const n=item.review.processed
-    info.push(n+' of '+item.sources.length+(item.sources.length===1?' source':' sources')+' screened')
-    if(item.review.stop?.startsWith('max '))info.push(item.review.stop.slice(4).replace(/s$/,'')+' limit')
-    const sent=item.sources.filter(s=>s.sent).length
-    if(sent)info.push(sent+' sent to AI')
-  }else if(!done&&item.selected<item.sources.length&&item.selected!=null){
-    info.push(item.selected+' of '+item.sources.length+' sources selected')
-  }
-  if(item.claims!==undefined&&!item.lead)info.push(item.claims+(item.claims===1?' claim':' claims'))
-  if(typeof item.seconds==='number')info.push(Math.round(item.seconds)+' s')
-  if(typeof item.cost==='number')info.push('$'+item.cost.toFixed(4))
-  if(info.length)append(box,'em',info.join(' · '))
-  if(item.failed||!['Ready','Done','No new claims'].includes(item.status))
-    append(box,'div',item.status.replace(/^Not researched · preview failed: /,''),'aiStatus')
-  if(done&&item.findings?.length){
-    const first=item.findings.find(f=>f.direct)||item.findings[0]
-    append(box,'p',first.title,'aiFinding')
-    list('Evidence', [first,...item.findings.filter(f=>f!==first)])
-  }else if(done&&item.review)append(box,'div','No supported findings','aiStatus')
-  function list(title,rows){
-    if(!rows?.length)return
-    const details=append(box,'details')
-    append(details,'summary',title+' · '+rows.length)
-    for(const row of rows){
-      const link=citation(row.url||row.image)
-      if(!link)continue
-      const a=append(details,'a',(row.title||row.label||row.caption||link.href.replace(/^https?:\/\//,''))+' ↗')
-      a.href=link.href;a.rel='noopener';a.target='_blank'
-      if(row.quote)append(details,'blockquote',row.quote)
-      const checked=row.sent?'AI passage':row.processed?'Screened':row.processed===false?'Unreviewed':''
-      const note=[row.direct?'Addresses question':'',checked,row.origin,row.kind,row.locator,row.credit].filter(Boolean).join(' · ')
-      if(note)append(details,'em',note)
-      for(const observation of row.visible||[])append(details,'p',observation)
+  const record=candidateRecord(item)
+  if(done&&located(item)&&item.references){
+    const add=append(head,'button','Add to map','aiAdd')
+    function saved(){
+      add.textContent='On map'
+      add.disabled=true
+    }
+    if(personalSites.duplicate(item.site))saved()
+    add.onclick=()=>{
+      el('aiError').textContent=''
+      try{
+        if(!personalSites.add(record))throw Error('A site with that name already exists.')
+        saved()
+      }catch(error){el('aiError').textContent=error.message}
     }
   }
-  const records=(item.references||[]).map(r=>({...r,title:r.title+' · '+r.url.split('/').pop(),kind:'Map record'}))
-  list('Sources', [...item.sources,...records])
-  list('Photos',item.photos)
-  list('Unverified observations',item.visionLeads)
-  list('Further reading',item.leads)
-  const misses=item.unavailable?.filter(name=>!item.indexes?.[name])
-  if(misses?.length)append(box,'em','Unavailable · '+misses.join(', '))
-  if(item.failedCalls)append(box,'em','Failed text requests · '+item.failedCalls)
-  if(item.unassessed)append(box,'em','Photos skipped · '+item.unassessed)
+  if(!done&&item.status!=='Ready')append(box,'div',item.status,'aiStatus')
+  if(done){
+    if(item.description)append(box,'p',item.description,'aiFinding')
+    else if(item.references)append(box,'p',item.kind||'No verified description yet.','aiStatus')
+    if(item.failed||item.failedCalls)append(box,'em',item.failed?(item.status||'Review unavailable').replace(/^Not researched · preview failed: /,''):'Review incomplete')
+    const answer=item.findings?.find(f=>f.direct)
+    if(answer)reference(box,answer)
+    const features=new Map()
+    for(const claim of record.research){
+      const keys=claim.glyphs.length?claim.glyphs:item.references&&claim.kind==='observation'&&claim.part?['#'+claim.part]:[]
+      for(const key of keys){
+        if(!features.has(key))features.set(key,[])
+        features.get(key).push(claim)
+      }
+    }
+    if(features.size||item.references){
+      const section=fold('Features',features.size)
+      if(!features.size)append(section,'em','No supported features yet.')
+      for(const [key,claims] of features){
+        const label=append(section,'b',key.startsWith('#')?key.slice(1):names[key])
+        if(!key.startsWith('#'))label.insertAdjacentHTML('afterbegin',glyph(key))
+        for(const c of claims)reference(section,{title:c.note,url:c.source.url})
+      }
+    }
+    const claims=record.research.length?record.research.map(c=>({title:c.note,url:c.source.url,quote:c.quote,kind:c.kind})):item.findings||[]
+    if(claims.length||item.references){
+      const section=fold('Claims',claims.length)
+      if(!claims.length)append(section,'em','No cited claims yet.')
+      for(const c of claims){
+        reference(section,c)
+        if(c.quote&&c.quote!==c.title)append(section,'blockquote',c.quote)
+      }
+    }
+  }
+  function fold(title,count){
+    const details=append(box,'details')
+    append(details,'summary',title+' · '+count)
+    return details
+  }
+  function links(parent,rows){
+    for(const row of rows){
+      const url=citation(row.url||row.image)
+      if(!url)continue
+      reference(parent,{title:row.title||row.label||url.href.slice(8),url})
+      const note=[row.origin,row.locator,row.credit].filter(Boolean).join(' · ')
+      if(note)append(parent,'em',note)
+      for(const observation of row.visible||[])append(parent,'p',observation)
+    }
+  }
+  const sources=[...new Map([...(item.references||[]),...item.sources].map(s=>[s.url,s])).values()]
+  const further=(item.leads||[]).filter(row=>!sources.some(s=>s.url===row.url))
+  if(sources.length||further.length){
+    const section=fold('Sources',sources.length||further.length)
+    links(section,sources)
+    if(further.length){
+      const extra=append(section,'details')
+      append(extra,'summary','Further reading · '+further.length)
+      links(extra,further)
+    }
+  }
+  if(record.images.length){
+    const section=fold('Photos',record.images.length)
+    for(const photo of record.images){
+      const a=append(section,'a',photo.label+' · '+photo.credit+' ↗')
+      a.href=photo.url;a.target='_blank';a.rel='noopener'
+      const image=new Image()
+      image.alt=photo.label;image.loading='lazy';image.referrerPolicy='no-referrer'
+      image.onerror=()=>image.remove()
+      image.src=photo.thumbnail
+      a.prepend(image)
+    }
+  }
+  if(item.visionLeads?.length)links(fold('Unverified observations',item.visionLeads.length),item.visionLeads)
   return box
 }
 function show(data,imported=false){
   clearTimeout(poll)
   last=data
   const {phase,items}=data,ready=phase==='ready',done=phase==='done'
-  const reviewed=items.filter(i=>i.review||i.claims!==undefined).length
   const leads=items.every(i=>i.lead)
   el('aiMap').hidden=true
   el('aiSaveReport').hidden=!done
@@ -415,61 +443,34 @@ function show(data,imported=false){
     .filter(s=>s.url&&['dataset','archive','report','book','reference','check location'].includes(s.kind)).map(s=>s.url)).size
   const partial=items.some(i=>i.unavailable?.length||i.failed&&i.planned_calls===undefined)
   const summary=!found&&partial?'Paper search incomplete':found+(found===1?' paper':' papers')+' found'
-  el('aiProgress').textContent=({searching:'Finding papers…',ready:summary,running:'Researching…',
-    done:(leads||reviewed<items.length?reviewed+' of '+items.length+' reviewed':'')+
-      (leads?'':(reviewed<items.length?' · ':'')+count+(count===1?' claim':' claims')+' added')+
-      (items.some(i=>i.failedCalls||i.failed&&i.planned_calls)?' · incomplete':''),cancelled:'Research stopped',empty:summary,stopping:'Stopping…'})[phase]
+  const total=items.length+(items.length===1?' site':' sites')
+  el('aiProgress').textContent=({searching:'Finding papers…',ready:total+' · '+summary,running:'Researching '+total+'…',
+    done:total+(leads?'':' · '+count+(count===1?' claim':' claims')+' added'),
+    cancelled:'Research stopped',empty:total+' · '+summary,stopping:'Stopping…'})[phase]
   if((ready||phase==='empty')&&found){
     const links=found-readable
     append(cards,'p',readable+' with text or abstracts'+(links?' · '+links+(links===1?' link only':' links only'):''))
   }
   if(ready||phase==='empty'){
     if(other)append(cards,'p',other+(other===1?' other record':' other records'))
-    if(!found)append(cards,'p',partial?'Some sources were unavailable. Try again or select other sites.':
+    if(!found&&!ready)append(cards,'p',partial?'Some sources were unavailable. Try again or select other sites.':
       'No matching papers for these sites. Try another group or a broader area.')
     if(!ready&&found&&!readable)append(cards,'p','Only citations are available. AI needs readable text or photos.')
-    if(ready&&!readable)append(cards,'p','AI can review the other sources or photos listed below.')
+    if(ready&&!readable)append(cards,'p','AI can use the available site records.')
   }
-  if(done)reviewLog(cards,data)
-  const rows=done?[...items].sort((a,b)=>rank(b)-rank(a)):items
-  function rank(i){return i.findings?.some(f=>f.direct)?3:i.findings?.length?2:i.review?1:0}
-  const reviewedRows=done?rows.filter(i=>!i.failed):rows
-  const boxes=reviewedRows.map(item=>card(cards,item,done))
-  if(done){
-    mapResults(reviewedRows,boxes)
-    const skips=rows.filter(i=>i.failed)
-    if(skips.length){
-      const details=append(cards,'details')
-      append(details,'summary','Not reviewed · '+skips.length)
-      for(const row of skips)card(details,row,true)
-    }
+  if(data.topic)append(cards,'p',data.topic,'aiTopic')
+  const boxes=items.map(item=>card(cards,item,done))
+  if(done||phase==='empty'||ready&&leads){
+    mapResults(items,boxes)
+    if(done&&leads&&!el('aiMap').hidden)el('aiMap').click()
   }else if(ready||busy(phase)){
     highlightSites(items.map(i=>i.site),area?.job===last.id?area?.outline:undefined,items.filter(i=>i.lead&&located(i)))
   }
-  const coverage=new Map()
-  for(const item of items){
-    for(const [name,state] of Object.entries(item.indexes||{})){
-      if(!coverage.has(name))coverage.set(name,new Set())
-      coverage.get(name).add(state)
-    }
-  }
-  if(coverage.size){
-    const details=append(cards,'details')
-    const limited=[...coverage.values()].some(states=>states.has('rate limited')||states.has('unavailable')||states.has('timed out'))
-    append(details,'summary','Research indexes · '+coverage.size+(limited?' · partial':''))
-    for(const [name,states] of coverage)append(details,'p',name+' · '+[...states].join(', '))
-  }
-  if(data.topic&&!done)append(cards,'p',data.topic)
   const roles=Object.entries(data.models||{})
-  if(roles.length){
-    const details=append(cards,'details')
-    append(details,'summary','Models')
-    for(const [role,m] of roles)append(details,'p',(role==='text'?'Text':'Photos')+' · '+m.model+' · '+m.host)
-    if(data.chatgpt)reference(details,{title:'ChatGPT plan · Settings → Usage',url:'https://help.openai.com/en/articles/20001542-using-your-chatgpt-plan-in-other-apps-and-sites'})
-  }
   const hosts=[...new Set(roles.map(([,m])=>m.host))].join(', ')
-  el('aiLimit').textContent=ready?'About '+n+' model '+(n===1?'call':'calls')+(provider==='chatgpt'?' using '+data.models.text.model+' on your ChatGPT plan or credits.':(hosts?' to '+hosts:'')+'. Charges may apply.'):
-    busy(phase)?'Research continues if you close this panel.':phase==='done'?'Private · Verify the cited evidence.':''
+  el('aiLimit').textContent=ready?'Up to '+n+' model '+(n===1?'call':'calls')+(provider==='chatgpt'?' using '+data.models.text.model+' on your ChatGPT plan or credits.':(hosts?' to '+hosts:'')+'. Charges may apply.'):
+    busy(phase)?'Research continues if you close this panel.':''
+  el('aiLimit').hidden=!el('aiLimit').textContent
   el('aiRun').hidden=!ready
   el('aiReset').hidden=busy(phase)
   el('aiCancel').hidden=!busy(phase)||phase==='stopping'
@@ -592,7 +593,8 @@ function bindConnection(){
     }
   }
 }
-export function setupAI(catalogue,selected,icon){
+export function setupAI(catalogue,selected,icon,storage){
+  personalSites=storage
   const ask=append(document.querySelector('nav'),'button','AI')
   ask.id='askAI'
   ask.setAttribute('aria-haspopup','dialog')

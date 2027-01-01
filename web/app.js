@@ -453,11 +453,8 @@ try{
   librarySites(sites)
   setupImpacts(()=>sites,move,refresh,data.events||[])
   historyPanel=setupHistory(sites,fold,closePanels,()=>selected)
-  if(!published){
-    const {setupAI}=await import('./ai.js')
-    setupAI(sites.filter(canResearch),()=>selected&&canResearch(selected)?{site:selected,place:selectedPlace}: {},icon('ask'))
-  }
-  setupSites(sites,fold,s=>{
+  const personalSites=setupSites(sites,fold,(s,fromResearch)=>{
+    if(fromResearch){applyFinds(s);render();return}
     historyPanel.reset()
     if(s)applyFinds(s)
     $('#markers').checked=true
@@ -467,6 +464,10 @@ try{
     if(s)site(s)
   })
   for(const s of sites)applyFinds(s)   // again, for the personal sites setupSites added
+  if(!published){
+    const {setupAI}=await import('./ai.js')
+    setupAI(sites.filter(canResearch),()=>selected&&canResearch(selected)?{site:selected,place:selectedPlace}: {},icon('ask'),personalSites)
+  }
   buildKey()
   $('#back').disabled=$('#fitSelection').disabled=true
   render();$('#loading').hidden=true

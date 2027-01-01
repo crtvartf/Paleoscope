@@ -179,7 +179,7 @@ export async function card(s,showPlace){
   }
   const finds=new Set(['tool','bead','point','ceramic','jewel','pigment','statue','remains','midden','track','layers','painting','petro','relief'])
   if(!s.places){
-    const structures=records.filter(e=>e.keys.some(k=>!['carbon','submerged','sky','outcrop'].includes(k)&&!finds.has(k)))
+    const structures=records.filter(e=>e.part||e.keys.some(k=>!['carbon','submerged','sky','outcrop'].includes(k)&&!finds.has(k)))
     if(!structures.length)monuments.textContent='No individual monuments catalogued here yet.'
     else observations(monuments,structures,s.name)
   }
@@ -189,7 +189,7 @@ export async function card(s,showPlace){
     host.innerHTML='<small>Recorded observations</small>'
     observations(host,found,s.name)
   }else host.textContent='No individual finds listed yet.'
-  if(s.local)return
+  if(s.local)return gallery(s.name,s.images,s.images.length)
   try{
     const response=await library(new URLSearchParams({site:s.name,kind:'Images'}),{signal})
     if(!response.ok)return

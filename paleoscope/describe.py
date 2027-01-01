@@ -74,7 +74,7 @@ def check_dataset(paths=None):
 
 # ---- the writer ----------------------------------------------------------------------------------------------
 
-def draft(site, *, claims, names=(), places=(), features=(), current='', send=False, provider=None, kind='site'):
+def draft(site, *, claims, names=(), places=(), features=(), current='', send=False, provider=None, kind='site', link_features=False):
     """Ask the writer for a description of one site, or with kind='event' of one catastrophe (its claims carry
     a stance, not a kind). Dry run unless send. Returns {'text', 'problems', 'input'}: text is None on a dry run
     or when both attempts fail the checks."""
@@ -92,18 +92,34 @@ def draft(site, *, claims, names=(), places=(), features=(), current='', send=Fa
         return dict(text=None, problems=[], input=data)
     facts = ' '.join(c.get('note', '') + ' ' + c.get('quote', '') for c in claims) + ' ' + ' '.join(
         map(str, [*places, *features]))
-    messages = [dict(role='system', content=EVENT_RULES if event else RULES),
+    schema = SCHEMA
+    instructions = EVENT_RULES if event else RULES
+    if link_features:
+        data['glyphs'] = atlas.GLYPHS
+        for index,row in enumerate(data['claims']):
+            row['index'] = index
+        instructions += ('\nReturn features with the index of the observation that explicitly documents each feature. '
+                         'Use only exact glyph meanings. Ordinary blocks do not establish polygonal masonry. '
+                         'Where no glyph applies, set glyph to an empty string and use a short physical feature '
+                         'name from the observation as label. Otherwise use an empty label. '
+                         'Omit unsupported features. Use empty text if there is no physical evidence.')
+        link = dict(type='object',additionalProperties=False,required=['claim','glyph','label'],
+                    properties=dict(claim=dict(type='integer'),glyph=dict(type='string',enum=['',*atlas.GLYPHS]),
+                                    label=dict(type='string')))
+        schema = dict(SCHEMA,required=['text','features'],properties=dict(**SCHEMA['properties'],features=dict(type='array',items=link)))
+    messages = [dict(role='system', content=instructions),
                 dict(role='user', content=json.dumps(data, ensure_ascii=False))]
     limit = '450 characters' if event else '500 characters and four sentences'
     problems = []
     for attempt in range(2):
         payload = dict(max_completion_tokens=1200, temperature=0.2, messages=messages,
                        response_format=dict(type='json_schema',
-                                            json_schema=dict(name='description', strict=True, schema=SCHEMA)))
+                                            json_schema=dict(name='description', strict=True, schema=schema)))
         result = r.chat('text', payload, provider=provider)
         content = result['choices'][0]['message']['content']
         try:
-            text = ' '.join(str(json.loads(content)['text']).split())
+            answer = json.loads(content)
+            text = ' '.join(answer['text'].split()) if isinstance(answer['text'],str) else ''
         except (ValueError, KeyError, TypeError):
             text = ''
         parts = sentences(text)
@@ -112,8 +128,27 @@ def draft(site, *, claims, names=(), places=(), features=(), current='', send=Fa
             text = ' '.join(parts)
         found = check(text, kind=kind, names=[site, *names], claims=None if event else claims, facts=facts, strict=True)
         problems = found['errors'] + found['warnings']
+        if link_features and (len(text)>500 or len(sentences(text))>4):
+            problems.append('Keep the description within 500 characters and four sentences.')
         if not problems:
-            return dict(text=text, problems=[], input=data)
+            result = dict(text=text, problems=[], input=data)
+            if link_features:
+                links = result['links'] = {}
+                parts = result['parts'] = {}
+                for row in answer.get('features') or []:
+                    if not isinstance(row,dict):continue
+                    i,g = row.get('claim'),row.get('glyph')
+                    if type(i) is not int or not 0<=i<len(data['claims']) or usable[i]['kind']!='observation':
+                        continue
+                    claim = usable[i]
+                    if isinstance(g,str) and g in atlas.GLYPHS:
+                        keys = links.setdefault(claim['id'],[])
+                        if g not in keys:keys.append(g)
+                    elif g=='':
+                        label = str(row.get('label','')).strip()
+                        if 2<=len(label)<=50 and label.casefold() in claim['note'].casefold():
+                            parts[claim['id']] = label
+            return result
         messages = [*messages, dict(role='assistant', content=content),
                     dict(role='user', content=f'Rewrite it: it is {len(text)} characters in {len(sentences(text))} '
                          f'sentences; keep it under {limit}. Problems: ' + '; '.join(problems))]

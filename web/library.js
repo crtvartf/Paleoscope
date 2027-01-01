@@ -146,12 +146,19 @@ async function load(){
     const mine=scope?[]:links(site)
     const shots=siteMoments(parent||site).filter(row=>!scope||row.moment.place===site)
     let items,total,size=12
-    if(scope){
+    const local=catalogue.find(s=>s.name===site&&s.local)
+    let records=scope
+    if(!scope&&local){
+      records=[...local.references,...local.images,...local.evidence.map(e=>({kind:'Features',url:e.url,label:e.note}))]
+      if(!local.references.some(r=>r.url===local.source))
+        records.unshift({kind:'References',url:local.source,label:site,credit:'Personal site'})
+    }
+    if(records){
       counts={}
       if(shots.length||kind===savedShots)counts[savedShots]=shots.length
-      for(const row of scope)counts[row.kind]=(counts[row.kind]||0)+1
+      for(const row of records)counts[row.kind]=(counts[row.kind]||0)+1
       const term=query.value.trim().toLowerCase()
-      const matches=scope.filter(row=>row.kind===kind&&[row.label,row.url,row.credit].join(' ').toLowerCase().includes(term))
+      const matches=records.filter(row=>row.kind===kind&&[row.label,row.url,row.credit].join(' ').toLowerCase().includes(term))
       total=matches.length
       items=matches.slice((page-1)*size,page*size)
     }else if(reference){

@@ -95,17 +95,15 @@ with sync_playwright() as pw:
         assert '2 papers found' in text and '1 with text' in text and '1 link' in text,text
         assert 'Process with AI' in text
         assert 'example.org' not in text and 'localhost' in text and 'reader' not in text,text
-        assert 'Research indexes · 2 · partial' in text,text
-        page.locator('#aiCards summary',has_text='Research indexes').click()
-        assert 'OpenAlex · searched' in page.inner_text('#aiReview')
+        assert 'Research indexes' not in text and 'OpenAlex' not in text,text
         page.click('#aiCards article summary')
         text=page.inner_text('#aiReview')
-        assert 'example.org/a' in text and 'example.org/b' in text and 'About 4 model' in text,text
+        assert 'example.org/a' in text and 'example.org/b' in text and 'Up to 4 model' in text,text
         assert not [b for b in seen if b['action']=='run']
         page.click('#aiRun')
-        page.locator('#aiCards',has_text='3 claims').wait_for()
+        page.locator('#aiProgress',has_text='3 claims').wait_for()
         text=page.inner_text('#aiReview')
-        assert '12 s' in text and '$0.0213' in text and '3 claims added' in text,text
+        assert '12 s' not in text and '$0.0213' not in text and '3 claims added' in text,text
         assert [b['action'] for b in seen if b['action'] in ('preview','run')]==['preview','run']
         page.click('#aiReset')
         page.click('#aiTargets button')
@@ -125,6 +123,9 @@ with sync_playwright() as pw:
         assert 'New archaeological find' in page.inner_text('#aiNames')
         assert page.locator('#aiNames a').first.get_attribute('href')=='https://www.wikidata.org/wiki/Q1'
         assert 'OpenStreetMap unavailable' in page.inner_text('#aiDesk')
+        page.click('.aiCandidate .aiNumber')
+        assert page.locator('.aiCandidate.active').count()==1
+        assert '1 possible site' in page.inner_text('#aiPrompt')
         assert seen[-1]['action']=='survey' and not seen[-1].get('offline')
         page.click('#aiPreview')
         page.locator('#aiProgress',has_text='Paper search incomplete').wait_for()

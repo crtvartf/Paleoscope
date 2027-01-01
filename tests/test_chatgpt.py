@@ -103,6 +103,13 @@ class ChatGPT(unittest.TestCase):
             self.auth.finish(ticket)
         with self.assertRaises(ValueError):self.auth.finish(ticket)
 
+    def test_description_revision_preserves_turns(self):
+        session=gpt.Session('app-id',self.tokens)
+        turns=[dict(role=role,content=text) for role,text in [('user','Facts'),('assistant','Draft'),('user','Revise')]]
+        with patch.object(gpt,'request') as send:
+            session.respond('text',dict(messages=[dict(content='Writer'),*turns],response_format=dict(json_schema={})))
+            self.assertEqual(send.call_args.kwargs['body']['input'],turns)
+
     def test_photo_uses_responses_image_input(self):
         session=gpt.Session('app-id',self.tokens)
         payload=dict(messages=[dict(content='Inspect'),dict(content=[dict(type='text',text='Photo'),

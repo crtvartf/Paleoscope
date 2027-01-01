@@ -129,7 +129,9 @@ with tempfile.TemporaryDirectory() as folder, ThreadingHTTPServer(('127.0.0.1',0
         page.locator('#aiProgress',has_text='added').wait_for()
         assert chat.call_count==3 and calls.call_count==1
         review=page.inner_text('#aiReview')
-        assert '321 tokens' in review and 'reader-2026' in review and '1 response' in review,review
+        assert '321 tokens' not in review and 'reader-2026' not in review and '1 response' not in review,review
+        usage=workspace.workspace.state()['items'][0]['review']
+        assert usage['tokens']==321 and usage['reportedModels']==['reader-2026']
         assert 'secret' not in page.evaluate('JSON.stringify([localStorage,sessionStorage])')
         assert 'secret' not in json.dumps(workspace.workspace.state())
         page.click('#aiReset')

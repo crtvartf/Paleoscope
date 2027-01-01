@@ -12,7 +12,7 @@ import argparse, json, logging, os, re, sqlite3, statistics, sys, tempfile, time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote, urlencode, urlsplit
-from . import area_search, atlas, curiosity, curiosity_v3, describe, eras, flagship, open_sources, source_index
+from . import area_search, atlas, candidate_sources, curiosity, curiosity_v3, describe, eras, flagship, open_sources, source_index
 from . import dataset as ds
 from . import research as r
 
@@ -356,10 +356,51 @@ def explore_lead(item, *, topic, offline, packet, send, index_home=None):
                       site=site,search_name=name,photos=[])
         if candidate:
             check_location(packet,name,location)
+            if not offline:
+                try:
+                    docs,packet['photos'] = candidate_sources.collect(item)
+                    packet['docs'].extend(docs)
+                except source_index.ERRORS:
+                    packet['unavailable'].append('Linked site records')
         packet[kind] = {k:item[k] for k in ('lead','country','lat','lon',*fields)}
     if packet[kind]['lead'] != item['lead']:
         raise ValueError('Preview the lead again')
     return _open_site(site,topic=topic,offline=offline,evidence=None,packet=packet,vision=False,send=send)
+
+
+def write_card(site,report):
+    """Draft only from verified observations or the map's own classification."""
+    research = report['research'] = to_dataset(site,report)
+    for claim in research:
+        # Reader probes are search topics. Only the writer links physical features.
+        claim.update(glyphs=[],part='')
+    facts = [c for c in research if c['kind']=='observation']
+    if not facts:
+        facts = [dict(id='map',kind='observation',note=report['candidate']['kind'])]
+    log_data = {'responses':[]}
+    token = r.usage_log.set(log_data)
+    started = time.monotonic()
+    try:
+        draft = describe.draft(site,claims=facts,send=True,link_features=True)
+        report['description'] = draft['text'] or ''
+        for claim in research:
+            claim['glyphs'] = draft.get('links',{}).get(claim['id'],[])
+            claim['part'] = draft.get('parts',{}).get(claim['id'],'')
+    except Exception as error:
+        log.warning('%s: could not draft a description (%s)',site,type(error).__name__)
+        report['usage']['failed_calls'] += 1
+    finally:
+        r.usage_log.reset(token)
+        usage = report['usage']
+        usage['wallSeconds'] += round(time.monotonic()-started,3)
+        responses = log_data.pop('responses')
+        usage['responses'] += len(responses)
+        usage['calls'] += len(responses)
+        usage['reportedModels'] = sorted(set(usage['reportedModels']).union(filter(None,responses)))
+        for key,value in log_data.items():
+            report['tokens'][key] += value
+        if responses and 'cost' not in log_data:
+            report['tokens']['priced'] = False
 
 
 def review_details(site,report):
@@ -370,7 +411,9 @@ def review_details(site,report):
                   reportedModels=usage.get('reportedModels',[]),tokens=report['tokens']['total_tokens'])
     citations = [{k:doc[k] for k in ('url','title','origin','credit','kind','locator','processed','sent') if k in doc}
                  for doc in report['sources']]
-    return dict(review=review,citations=citations,findings=to_dataset(site,report,findings=True))
+    return dict(review=review,citations=citations,findings=to_dataset(site,report,findings=True),
+                research=report['research'] if 'research' in report else to_dataset(site,report),
+                description=report.get('description',''))
 
 
 def _open_site(site, *, topic, offline, evidence, packet, vision, send, index_home=None):
@@ -391,15 +434,18 @@ def _open_site(site, *, topic, offline, evidence, packet, vision, send, index_ho
     info = dict(site=site, wikipedia=None, sources=[d['url'] for d in docs], models=report['models'],
                 citations=[dict(url=d['url'],title=d['title'],credit=d['credit'],locator=d['locator'],kind=d['kind'],origin=d.get('origin')) for d in docs],
                 leads=packet['leads'], unavailable=packet['unavailable'], indexes=packet.get('indexes',{}),
-                photos=packet['photos'][:VISION_LIMIT] if vision else [])
+                photos=packet['photos'] if 'candidate' in packet else packet['photos'][:VISION_LIMIT] if vision else [])
     if not send:
-        return dict(info, planned_calls=planned_calls(report, vision=vision),packet=packet,
+        calls = planned_calls(report, vision=vision) + (2 if 'candidate' in packet else 0)
+        return dict(info, planned_calls=calls,packet=packet,
                     selected=report.get('processedSources',0))
-    if not docs and not vision:
+    if not docs and not vision and 'candidate' not in packet:
         raise ValueError('No readable evidence for this site')
     if 'sample' in packet or 'candidate' in packet:
         kind = 'candidate' if 'candidate' in packet else 'sample'
         report[kind] = packet[kind]
+        if kind=='candidate':
+            write_card(site,report)
         kept = _keep(kind+'-'+packet[kind]['lead'], report)
         out = dict(claims_added=0, path=kept and str(kept), failed_calls=_calls(report)[1],
                    seconds=report['usage'].get('wallSeconds'),cost=report['tokens'].get('cost'))

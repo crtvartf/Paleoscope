@@ -9,7 +9,54 @@ const fields=form.elements
 const error=form.querySelector('output')
 let editing
 
-function record({name,country,lat,lon,summary,age,source,feature}){
+const text=value=>typeof value==='string'?value.trim():''
+const unique=(rows,key)=>[...new Map(rows.map(row=>[row[key],row])).values()]
+
+// Reports can come from a file. Only persist fields used by the atlas.
+function researchData({research=[],images=[],references=[]}){
+  const claims=[]
+  for(const row of research){
+    const {id,kind,young,old,source}=row
+    const url=citation(source?.url)?.href
+    if(!url||!text(id)||!text(row.note)||!text(row.quote)||!['observation','interpretation','phase'].includes(kind))continue
+    if(kind==='phase'&&(!Number.isInteger(young)||!Number.isInteger(old)||young<0||young>old||old>10000000))continue
+    const glyphs=kind==='observation'&&Array.isArray(row.glyphs)?
+      [...new Set(row.glyphs.filter(k=>typeof k==='string'&&Object.hasOwn(names,k)))]:[]
+    claims.push({id,kind,glyphs,note:text(row.note),quote:text(row.quote).slice(0,300),place:text(row.place),part:text(row.part),
+      young:kind==='phase'?young:-1,old:kind==='phase'?old:-1,author:'researcher',
+      source:{url,title:text(source.title),credit:text(source.credit),class:source.class==='curated'?'curated':'independent'}})
+  }
+  const photos=[]
+  for(const row of images){
+    const url=citation(row.url)?.href,thumbnail=citation(row.thumbnail)?.href
+    if(!url||!text(row.credit)||!text(row.license)||!thumbnail?.startsWith('https://upload.wikimedia.org/wikipedia/commons/'))continue
+    photos.push({kind:'Images',url,thumbnail,credit:text(row.credit),license:text(row.license),author:text(row.author),
+      label:text(row.label)||text(row.caption)||'Photo',caption:text(row.caption),place:text(row.place)})
+  }
+  const links=[]
+  for(const row of [...references,...claims.map(c=>c.source)]){
+    const url=citation(row.url)
+    if(url)links.push({kind:'References',url:url.href,label:text(row.label)||text(row.title)||url.hostname,credit:text(row.credit)||text(row.origin)})
+  }
+  return {research:unique(claims,'id'),images:unique(photos,'url'),references:unique(links,'url')}
+}
+
+export function candidateRecord(item){
+  // Older saved reports have quoted findings but no structured claims or feature links.
+  const research=item.research??(item.findings||[]).map((f,i)=>({
+    id:'finding-'+i,kind:'observation',note:f.title,quote:f.quote,
+    source:item.sources.find(s=>s.url===f.url)||{url:f.url}
+  }))
+  const extra=researchData({research,images:item.photos,
+    references:[...(item.leads||[]),...item.sources,...(item.references||[])]})
+  const {lat,lon}=item
+  const source=citation(item.references?.[0]?.url)?.href||extra.references[0]?.url
+  const summary=text(item.description)||text(item.kind)||'Unverified location'
+  return {name:item.site,country:countryAt([lat,lon])?.name||text(item.country)||'Unknown',lat,lon,summary,age:null,source,...extra}
+}
+
+function record(raw){
+  const {name,country,lat,lon,summary,age,source,feature}=raw
   if(![name,country,summary].every(s=>typeof s==='string'&&s.trim())||
       name in Object.prototype||!citation(source)||
       !Number.isFinite(lat)||Math.abs(lat)>90||!Number.isFinite(lon)||Math.abs(lon)>180||
@@ -18,7 +65,19 @@ function record({name,country,lat,lon,summary,age,source,feature}){
   const evidence=feature?[{keys:[feature],note:summary,url:source}]:[]
   const phases=[{status:age===null?'unknown':'reference',subject:name,young:age,old:age,
     basis:'Personal site',evidence:age===null?'No date supplied.':'Approximate age supplied with this record.',source}]
-  return {name,country,lat,lon,summary,age,source,feature,phases,evidence,scope:'lead',
+  const {research,images,references}=researchData(raw)
+  for(const c of research){
+    c.local=true
+    for(const key of c.glyphs)evidence.push({keys:[key],note:c.note,url:c.source.url,claim:c.id})
+    if(c.kind==='observation'&&c.part&&!c.glyphs.length)
+      evidence.push({keys:[],note:c.note,url:c.source.url,claim:c.id,part:c.part})
+    if(c.kind==='phase'){
+      if(phases[0]?.status==='unknown')phases.pop()
+      phases.push({status:'reference',subject:[c.place,c.part].filter(Boolean).join(' · ')||name,young:c.young,old:c.old,
+        basis:'Source claim',evidence:c.note,source:c.source.url,claim:c.id})
+    }
+  }
+  return {name,country,lat,lon,summary,age,source,feature,phases,evidence,research,images,references,scope:'lead',
           local:true,finds:feature?names[feature]:'Research lead'}
 }
 
@@ -76,6 +135,7 @@ export function setupSites(sites,fold,changed){
   $('pickPoint').onclick=()=>{dialog.close();place(true)}
   dialog.querySelector('.close').onclick=()=>dialog.close()
   function save(raw){
+    if(raw&&editing)raw={...researchData(editing),...raw}
     const site=raw&&record(raw)
     if(raw&&!site){error.textContent='Check the name, location and description. Use an HTTPS source without login details.';return}
     try{
@@ -105,4 +165,16 @@ export function setupSites(sites,fold,changed){
   $('removeSite').onclick=()=>{
     if(editing&&confirm('Remove this site from the map? Notes and additional sources stay in this browser under its name.'))save(null)
   }
+  return {duplicate,add(raw){
+    const site=record(raw)
+    if(!site)throw Error('This location needs a valid name, coordinates and source.')
+    try{
+      const data=read()
+      if(duplicate(raw.name)||data.some(s=>fold(s.name)===fold(raw.name)))return false
+      localStorage.setItem(storage,JSON.stringify([...data,raw]))
+    }catch{throw Error('Could not save this site in your browser.')}
+    sites.push(site)
+    changed(site,true)
+    return true
+  }}
 }

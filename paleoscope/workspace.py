@@ -244,7 +244,7 @@ class Workspace:
                 except OSError:
                     self.job['warning']='Could not persist this report.'
             else:
-                if not any(item.get('photos') for item in self.job['items']):
+                if not any(item.get('photos') and not item.get('lead') for item in self.job['items']):
                     self.job['models'].pop('vision',None)
                 self.job['phase']='ready' if self.plan else 'empty'
 
@@ -268,7 +268,7 @@ class Workspace:
             item.update(sources=plan.get('citations') or [dict(url=u) for u in plan['sources']],
                         selected=plan.get('selected'),planned_calls=plan['planned_calls'],leads=plan.get('leads',[]),
                         indexes=plan.get('indexes',{}),unavailable=plan.get('unavailable',[]),photos=plan.get('photos',[]))
-            if not item['sources'] and not item['photos']:
+            if not item['sources'] and not item['photos'] and not item.get('references'):
                 item.update(status='No readable sources',failed=True)
                 return
             if not plan['planned_calls']:
@@ -287,7 +287,8 @@ class Workspace:
         with self.lock:
             item['findings']=done.get('findings',[])
             if 'review' in done:
-                item.update(review=done['review'],sources=done['citations'])
+                item.update(review=done['review'],sources=done['citations'],
+                            research=done.get('research',[]),description=done.get('description',''))
             item.update(status='Done' if done['claims_added'] or 'lead' in item else 'No new claims',claims=done['claims_added'],
                         seconds=done['seconds'],cost=done['cost'],path=done['path'],
                         visionLeads=done.get('visionLeads',[]),unassessed=done.get('unassessed',0),

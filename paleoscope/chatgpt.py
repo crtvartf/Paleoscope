@@ -213,12 +213,15 @@ class Session:
         raise ValueError('Signed out locally. Confirm disconnection in ChatGPT settings.')
 
     def respond(self,model,payload):
-        system,user = payload['messages']
-        content = user['content']
-        if isinstance(content,list):
-            content = [dict(type='input_text',text=p['text']) if p['type']=='text' else
-                       dict(type='input_image',image_url=p['image_url']['url']) for p in content]
+        system,*turns = payload['messages']
+        messages = []
+        for turn in turns:
+            content = turn['content']
+            if isinstance(content,list):
+                content = [dict(type='input_text',text=p['text']) if p['type']=='text' else
+                           dict(type='input_image',image_url=p['image_url']['url']) for p in content]
+            messages.append(dict(role=turn.get('role','user'),content=content))
         body = dict(model=model,store=False,stream=True,instructions=system['content'],
-                    input=[dict(role='user',content=content)],
+                    input=messages,
                     text=dict(format=dict(type='json_schema',**payload['response_format']['json_schema'])))
         return request(API+'/responses',bearer=self.access(),body=body)
