@@ -63,6 +63,9 @@ with sync_playwright() as pw:
         assert marker.count()==5 and page.locator('#aiCards article').count()==5
         card.locator('summary',has_text='Features').click()
         assert note in card.locator('details[open]').inner_text()
+        glyph=card.locator('details[open] svg').bounding_box()
+        assert 14<=glyph['width']<=24 and glyph['height']<=24,glyph
+        assert page.locator('#aiCards').evaluate('n=>n.scrollWidth<=n.clientWidth')
         card.locator('summary',has_text='Claims').click()
         assert 'Two columns' in card.inner_text()
         card.locator('button',has_text='Add to map').click()

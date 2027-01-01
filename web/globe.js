@@ -91,6 +91,7 @@ function drawCandidates(){
       const hidden=z<0||x<0||y<0||x>w||y>h
       setHidden(marker,hidden)
       if(hidden)return
+      if(marker.classList.contains('compact')){place(marker,x,y);return}
       // Fan out nearby buttons and keep the exact findspots at the ends of the leaders.
       let a=x,b=y
       for(let j=0;j<24&&occupied.some(([u,v])=>Math.hypot(u-a,v-b)<34);j++){
@@ -109,14 +110,14 @@ function drawCandidates(){
     }
     if(z<0)return
     ink.beginPath()
-    ink.arc(x,y,10,0,Math.PI*2)
+    ink.arc(x,y,candidates.length>12?4:10,0,Math.PI*2)
     ink.fillStyle='#ffda91'
     ink.fill()
     ink.strokeStyle='#271f16'
     ink.lineWidth=1.5
     ink.stroke()
     ink.fillStyle='#271f16'
-    ink.fillText(i+1,x,y)
+    if(candidates.length<=12)ink.fillText(i+1,x,y)
   })
   ink.restore()
 }

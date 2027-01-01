@@ -51,10 +51,8 @@ with sync_playwright() as pw:
                 assert body['view']['projection']=='globe'
                 response=dict(sites=[dict(site=name) for name in ['Giza','Saqqara','Abu Rawash','Abusir','Dahshur','Meidum']],
                               indexed=True,leads=[dict(site='Example lead',country='Egypt',lab='ID-1',lead='sample')])
-            elif action=='preview' and body['targets']==[{'lead':'map-1'}]:
+            elif action=='preview' and len(body['targets'])>1:
                 response=dict(id='job3',phase='empty',items=[dict(site='New archaeological find',unavailable=['Crossref'],sources=[],status='No readable sources')])
-            elif action=='preview' and body['targets']==[{'site':'Meidum'},{'lead':'sample'}]:
-                response=dict(id='job2',phase='empty',items=[dict(site='Meidum',sources=[],status='No readable sources')])
             elif action=='preview':
                 assert body['topic']=='Shaft depth' and not body.get('offline'),body
                 assert body['session']=='local' and body['targets']==[{'site':'Giza'}]
@@ -137,32 +135,28 @@ with sync_playwright() as pw:
         assert 'New archaeological find' in page.inner_text('#aiNames')
         assert page.locator('#aiNames a').first.get_attribute('href')=='https://www.wikidata.org/wiki/Q1'
         assert 'OpenStreetMap unavailable' in page.inner_text('#aiDesk')
-        page.click('.aiCandidate .aiNumber')
+        page.locator('.aiCandidate .aiNumber').first.click()
         assert page.locator('.aiCandidate.active').count()==1
-        assert '1 possible site' in page.inner_text('#aiPrompt')
+        assert not page.locator('#aiLocal,#aiNew,#aiBatch').count()
+        assert page.locator('#aiNames .aiCandidate').count()==8
+        assert '8 sites' in page.inner_text('#aiPreview')
+        assert 'Giza' in page.inner_text('#aiNames') and 'Example lead' in page.inner_text('#aiNames')
         assert seen[-1]['action']=='survey' and not seen[-1].get('offline')
         page.click('#aiPreview')
         page.locator('#aiProgress',has_text='Paper search incomplete').wait_for()
-        assert seen[-1]['targets']==[dict(lead='map-1')]
-        page.click('#aiReset')
-        page.click('#aiLocal')
-        assert '6 sites' in page.inner_text('#aiDesk') and 'Giza' in page.inner_text('#aiMatches')
-        assert '1 sample lead' in page.inner_text('#aiDesk')
-        page.click('#aiNext')
-        assert 'Meidum' in page.inner_text('#aiMatches') and 'Example lead' in page.inner_text('#aiMatches')
-        page.click('#aiPreview')
-        page.locator('#aiProgress',has_text='0 papers found').wait_for()
+        assert len(seen[-1]['targets'])==8
+        for target in [dict(lead='map-1'),dict(lead='sample'),dict(site='Giza'),dict(site='Meidum')]:
+            assert target in seen[-1]['targets']
         assert page.is_hidden('#aiRun')
         page.click('#aiReset')
         assert 'Meidum' in page.inner_text('#aiNames')
-        page.click('#aiPrev')
         assert page.locator('#pins .pin:visible').count()==visible
         assert not page.locator('#aiFold,#aiOffline').count()
         if width<=740:
             # Pan a pin out from behind the bottom sheet before selecting it.
             page.mouse.move(70,340)
             page.mouse.down()
-            page.mouse.move(70,250,steps=10)
+            page.mouse.move(70,195,steps=10)
             page.mouse.up()
             page.wait_for_timeout(500)
         page.locator('#pins .pin[aria-label="Petra"]').click()
@@ -180,6 +174,8 @@ with sync_playwright() as pw:
         page.evaluate("document.dispatchEvent(new CustomEvent('researcharea',{detail:{name:'Group',radius:25}}))")
         page.wait_for_selector('#aiNames .aiCandidate')
         page.locator('#aiNames input[type=checkbox]').nth(1).check()
+        assert '1 of 5 selected for AI' in page.inner_text('#aiPrompt')
+        assert '5 sites' in page.inner_text('#aiPreview')
         page.click('#aiPreview')
         page.wait_for_selector('#aiRun:visible')
         assert len(seen[-1]['targets'])==5

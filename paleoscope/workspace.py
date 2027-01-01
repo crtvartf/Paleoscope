@@ -184,8 +184,8 @@ class Workspace:
     def preview(self,targets,*,topic='',offline=False):
         if not isinstance(topic,str) or len(topic)>240 or type(offline) is not bool:
             raise ValueError('Enter a question of up to 240 characters')
-        if not isinstance(targets,list) or not 1<=len(targets)<=5:
-            raise ValueError('Choose one to five sites or sample leads')
+        if not isinstance(targets,list) or not 1<=len(targets)<=area_search.LIMIT:
+            raise ValueError(f'Choose one to {area_search.LIMIT} sites or sample leads')
         with self.lock:
             if self.job['phase'] in BUSY:raise ValueError('A batch is already active')
             items=[dict(self.resolve(t),sources=[],status='Queued') for t in targets]

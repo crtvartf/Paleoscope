@@ -154,7 +154,8 @@ class Handler(SimpleHTTPRequestHandler):
             return self.send_error(403)
         try:
             size=int(self.headers.get('Content-Length',0))
-            if not 0<size<=(12288 if video else 4096):return self.send_error(413)
+            # Area previews contain a list of site names or opaque lead IDs.
+            if not 0<size<=(12288 if video else 131072):return self.send_error(413)
             data=json.loads(self.rfile.read(size))
             if not isinstance(data,dict):raise ValueError('Expected an object')
             if video:

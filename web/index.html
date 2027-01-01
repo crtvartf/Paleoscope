@@ -394,21 +394,13 @@
     <div id="aiPlan" class="aiHint" hidden>AI analysis uses your ChatGPT plan or credits. Manage usage in ChatGPT settings. <button>Got it</button></div>
     <div id="aiTargets" aria-live="polite"></div>
     <div id="aiMatches" hidden aria-live="polite">
-      <div id="aiGroups" class="aiModes" hidden>
-        <button id="aiNew">Candidates</button><button id="aiLocal">Local</button>
-      </div>
-      <div id="aiBatch" class="top">
-        <button id="aiPrev" aria-label="Previous results">‹</button>
-        <span id="aiRange"></span>
-        <button id="aiNext" aria-label="Next results">›</button>
-      </div>
       <div id="aiNames"></div>
       <div id="aiSurvey"></div>
     </div>
     <div id="aiSettings">
       <select id="aiModel" hidden aria-label="ChatGPT model"></select>
-      <input id="aiQuestion" maxlength="240" aria-label="Research question" placeholder="Ask a question (optional)">
-      <button id="aiPreview" class="aiPrimary" disabled>Find papers <i data-icon="arrow"></i></button>
+      <textarea id="aiQuestion" rows="1" maxlength="240" aria-label="Research question" placeholder="Ask a question (optional)"></textarea>
+      <button id="aiPreview" class="aiPrimary" disabled>Find papers<span id="aiPaperCount"></span> <i data-icon="arrow"></i></button>
     </div>
     <button id="aiPrevious" hidden>View last research</button>
   </section>

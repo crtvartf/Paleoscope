@@ -177,11 +177,21 @@ def fetch(source,url,parse,folder,offline):
             return [],[source+' unavailable']
 
 
-def search_name(name):
-    """Use the shared name for map labels that add an archaeological feature type."""
+def short_name(name):
     short=re.sub(r'^(?:zona arqueol[oó]gica|archaeological site of)\s+', '',name,flags=re.I)
-    short=re.sub(r'\s+kales[iı]$', '',short,flags=re.I)
+    return re.sub(r'\s+kales[iı]$', '',short,flags=re.I)
+
+
+def search_name(name):
+    """Keep short place names qualified for paper searches."""
+    short=short_name(name)
     return short.replace('ı','i') if short!=name and len(short)>=4 else name
+
+
+def place_key(name):
+    """Match translated fortress names nearby without shortening the actual paper query."""
+    key=atlas.folded(short_name(name)).replace('ı','i')
+    return re.sub(r'\s+(castle|fortress)$','',key)
 
 
 def search(view,distance,known,folder,offline):
@@ -190,7 +200,7 @@ def search(view,distance,known,folder,offline):
     for box in boxes:jobs.extend(queries(box))
     warnings=[] if boxes else ['Zoom in for OpenStreetMap and Wikidata']
     found,ids,names=[],{},{}
-    for place in known:names.setdefault(atlas.folded(search_name(place['site'])),[]).append(place)
+    for place in known:names.setdefault(place_key(place['site']),[]).append(place)
     with ThreadPoolExecutor(3) as pool:
         futures=[pool.submit(fetch,*job,folder,offline) for job in jobs]
         for future in futures:
@@ -199,10 +209,11 @@ def search(view,distance,known,folder,offline):
             for row in rows:
                 d=distance(row['lat'],row['lon'])
                 if d is None:continue
-                key=row['references'][0]['url'] if row.get('unnamed') else atlas.folded(search_name(row['site']))
+                key=row['references'][0]['url'] if row.get('unnamed') else place_key(row['site'])
                 group=names.setdefault(key,[])
                 # Existing atlas complexes may be represented by a monument several km from their centre.
                 previous=ids.get(row['qid']) or next((p for p in group if
+                    (not row['qid'] or not p.get('qid') or p['qid']==row['qid']) and
                     km(row['lat'],row['lon'],p['lat'],p['lon'])<(
                         .1 if atlas.folded(row['site'])!=atlas.folded(p['site']) else 1 if 'references' in p else 3)),None)
                 if previous:
@@ -212,12 +223,13 @@ def search(view,distance,known,folder,offline):
                             previous.pop('unnamed')
                             previous['site']=row['site']
                         if not previous['country']:previous['country']=row['country']
+                        if not previous['qid']:previous['qid']=row['qid']
                         for link in row['references']:
                             if link not in previous['references']:previous['references'].append(link)
                     continue
                 group.append(row)
                 if row['qid']:ids[row['qid']]=row
                 found.append((d,row))
-    found.sort(key=lambda hit:(hit[1].get('unnamed',False),hit[0]))
+    found.sort(key=lambda hit:(hit[1].get('unnamed',False),hit[0],hit[1]['site'],hit[1]['references'][0]['url']))
     if len(found)>LIMIT:warnings.append(f'{LIMIT} shown of {len(found)} candidates · zoom in for more')
     return dict(candidates=[row for _,row in found[:LIMIT]],warnings=list(dict.fromkeys(warnings)))

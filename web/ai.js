@@ -39,14 +39,21 @@ function panel(id){
   if(id==='aiSetup')update()
   else highlightSites([],id==='aiReview'&&area?.job===last?.id?area?.outline:undefined)
 }
-const batchSize=5
-let area,offset=0,nearby,personalSites
+const siteLimit=500
+let area,nearby,personalSites
 function batch(){
-  const all=area?.external?area.candidates:Array.from(selection,site=>({site})).concat(area?.leads||[])
-  return all.slice(offset,offset+batchSize)
+  const sites=Array.from(selection,site=>area?.sites.get(site)||{site})
+  if(!area)return sites
+  return [...sites,...area.leads,...area.candidates].sort((a,b)=>
+    Number(!!a.unnamed)-Number(!!b.unnamed)||a.site.localeCompare(b.site,'en')||a.lat-b.lat||a.lon-b.lon)
+}
+function targets(){
+  const rows=batch().filter(s=>!s.unnamed)
+  return rows.length>siteLimit?rows.filter(s=>picks.has(s.lead||s.site)):rows
 }
 function canPreview(){
-  return !area?.loading&&batch().some(s=>!s.unnamed)
+  const count=targets().length
+  return !area?.loading&&!area?.pending&&count>0&&count<=siteLimit
 }
 function reference(parent,record){
   const url=citation(record.url)
@@ -71,10 +78,8 @@ function choice(title,item,change){
   }
 }
 function update(){
-  const host=el('aiTargets'),leads=area?.leads.length||0,local=selection.size+leads
-  const count=area?.candidates.length||0
-  if(area&&!local&&count)area.external=true
-  const total=area?.external?count:local
+  const host=el('aiTargets'),rows=batch()
+  const named=rows.filter(s=>!s.unnamed).length
   host.replaceChildren()
   function chip(name,remove){
     const button=append(host,'button',name+' ×')
@@ -83,57 +88,55 @@ function update(){
   }
   if(area){
     chip(area.label,()=>{
-      for(const name of area.sites)selection.delete(name)
+      for(const name of area.sites.keys())selection.delete(name)
       area=null
-      offset=0
+      picks.clear()
       update()
     })
   }
   for(const name of selection){
     if(!area?.sites.has(name))chip(name,()=>selectSites([name],true))
   }
-  el('aiPreview').disabled=!canPreview()
-  const prompt=el('aiPrompt')
-  prompt.textContent=area?.loading?'Finding sites…':area?.pending&&!area.interacted?'Searching open maps…':area?.external?
-    count+(count===1?' possible site':' possible sites'):area?
-    selection.size+(selection.size===1?' site':' sites')+(leads?' · '+leads+(leads===1?' sample lead':' sample leads'):''):
-    selection.size?selection.size+' of 5 sites selected':'Click sites on the map'
-  el('aiMatches').hidden=!area||area.loading
-  el('aiGroups').hidden=!count||!local
-  el('aiNew').textContent='Candidates · '+count
-  el('aiLocal').textContent='Local · '+local
-  el('aiNew').setAttribute('aria-pressed',String(!!area?.external))
-  el('aiLocal').setAttribute('aria-pressed',String(!area?.external))
-  el('aiBatch').hidden=total<=batchSize
-  el('aiPrev').disabled=offset===0
-  el('aiNext').disabled=offset+batchSize>=total
-  el('aiRange').textContent='Search '+(offset+1)+'–'+Math.min(offset+batchSize,total)+' of '+total
-  const names=el('aiNames'),rows=batch()
-  names.textContent=rows.filter(s=>!s.lead).map(s=>s.site).join(' · ')
-  names.scrollTop=0
-  const status=el('aiSurvey')
-  status.textContent=area?.pending?(area.interacted?'Searching open maps…':''):area?.warnings.join(' · ')||''
-  if(area&&!area.pending&&!count&&total&&!area.warnings.length)status.textContent='No additional sites found.'
-  if(area?.external){
-    rows.forEach(s=>{
-      const row=append(names,'div','','aiCandidate')
-      const title=append(row,'strong',s.site)
-      if(!s.unnamed&&rows.length>1)choice(title,s)
-      if(!s.unnamed)append(row,'small',s.kind)
-      for(const source of new Map(s.references.map(r=>[r.title,r])).values())reference(row,source)
-    })
-    if(rows.some(s=>s.unnamed))append(status,'em','Paper search skips unnamed locations.')
-    if(rows.some(s=>s.references.some(r=>r.title==='OpenStreetMap'))){
-      reference(status,{title:'© OpenStreetMap contributors',url:'https://www.openstreetmap.org/copyright'})
-    }
-  }else{
-    for(const s of rows.filter(s=>s.lead))append(names,'span',s.site+' · '+s.country+' · '+s.lab)
-    if(leads&&rows.some(s=>s.lead))append(names,'em','p3k14c · Approximate sample locations. Verify before citing.')
-    if(area&&!area.loading&&!area.pending&&!total)names.textContent=area.warnings.length?
-      'No matches in the available records.':'No matches in the sources searched. Try a wider area.'
+  const searching=area?.loading||area?.pending
+  function prompt(){
+    const chosen=rows.filter(s=>picks.has(s.lead||s.site)).length
+    const count=named>siteLimit?chosen:named
+    el('aiPreview').disabled=!canPreview()
+    el('aiPaperCount').textContent=area&&!searching&&count>1?' · '+count+' sites':''
+    el('aiPrompt').textContent=searching?'Finding sites…':!area?
+      (selection.size?selection.size+(selection.size===1?' site selected':' sites selected'):'Click sites on the map'):
+      chosen?chosen+' of '+named+' selected for AI':
+      rows.length>named?named+' named · '+(rows.length-named)+' unnamed':named+(named===1?' site':' sites')
   }
-  if(area?.external)mapResults(rows,[...names.children],true)
-  else highlightSites(selection,area?.outline)
+  prompt()
+  el('aiMatches').hidden=!area||searching
+  const names=el('aiNames'),status=el('aiSurvey')
+  names.replaceChildren()
+  names.scrollTop=0
+  status.textContent=''
+  if(!area||searching){
+    highlightSites(selection,area?.outline)
+    return
+  }
+  for(const s of rows){
+    const row=append(names,'div','','aiCandidate')
+    const title=append(row,'strong',s.site)
+    if(!s.unnamed&&named>1)choice(title,s,prompt)
+    if(!s.lead)append(row,'small','On map')
+    else if(!s.references)append(row,'small','Sample · '+s.lab)
+    else{
+      if(!s.unnamed)append(row,'small',s.kind.replace(/-\d+$/,'').replaceAll('-',' '))
+      for(const r of new Map(s.references.map(r=>[r.title,r])).values())reference(row,r)
+    }
+  }
+  status.textContent=area.warnings.join(' · ')
+  if(!rows.length)names.textContent='No matches in the available records.'
+  if(rows.length>named)append(status,'em','Paper search skips unnamed locations.')
+  if(area.leads.length)append(status,'em','p3k14c · Approximate sample locations.')
+  if(rows.some(s=>s.references?.some(r=>r.title==='OpenStreetMap')))
+    reference(status,{title:'© OpenStreetMap contributors',url:'https://www.openstreetmap.org/copyright'})
+  if(named>siteLimit)append(status,'em','Zoom in or select up to '+siteLimit+' sites.')
+  mapResults(rows,[...names.children],true)
 }
 async function survey(current){
   current.pending=true
@@ -144,10 +147,6 @@ async function survey(current){
     if(area!==current||id!==current.request||!desk.open)return
     area.candidates=result.candidates
     area.warnings=result.warnings
-    if(!area.interacted){
-      area.external=!!area.candidates.length
-      offset=0
-    }
   }catch(e){
     if(area!==current||id!==current.request||!desk.open)return
     area.warnings=[e.message]
@@ -159,10 +158,9 @@ async function survey(current){
 async function discover(scope){
   picks.clear()
   selection.clear()
-  offset=0
   if(question.value===focusPlace)question.value=''
   focusPlace=''
-  const current=area={sites:new Set(),leads:[],outline:scope.outline,candidates:[],warnings:[],request:0,
+  const current=area={sites:new Map(),leads:[],outline:scope.outline,candidates:[],warnings:[],request:0,
     view:scope.view||{centre:scope.centre,radius:scope.radius},
     label:scope.radius?scope.name+' · '+scope.radius+' km':'Map area',loading:true}
   update()
@@ -170,9 +168,9 @@ async function discover(scope){
     const result=scope.view?await request('discover',{view:scope.view}):
       await request('area',{lat:scope.centre[0],lon:scope.centre[1],radius:scope.radius})
     if(area!==current||!desk.open)return
-    for(const {site} of result.sites){
-      area.sites.add(site)
-      selection.add(site)
+    for(const record of result.sites){
+      area.sites.set(record.site,record)
+      selection.add(record.site)
     }
     Object.assign(area,{loading:false,leads:result.leads})
     return survey(current)
@@ -193,13 +191,11 @@ function selectSites(names,toggle=false){
     error.textContent='No catalogue sites here. Try another part of the map.'
     return
   }
-  if([...next].filter(name=>!area?.sites.has(name)).length>batchSize){
-    error.textContent='Select up to five individual sites. Zoom in or use Area.'
+  if(!area&&next.size>siteLimit){
+    error.textContent='Select up to '+siteLimit+' individual sites.'
     return
   }
   error.textContent=''
-  if(area){area.external=false;area.interacted=true}
-  offset=0
   selection.clear()
   for(const name of next)selection.add(name)
   if(question.value===focusPlace)question.value=''
@@ -226,18 +222,13 @@ function bindMap(catalogue){
     const pin=e.target.closest('.pin')
     if(!pin||!desk.open||el('aiSetup').hidden)return
     e.stopPropagation()
-    if(!area?.external)selectSites(sites(pin),true)
+    const clicked=sites(pin)
+    if(area&&clicked.length&&clicked.every(name=>area.sites.has(name))){
+      const remove=clicked.every(name=>picks.has(name))
+      for(const name of clicked)remove?picks.delete(name):picks.add(name)
+      update()
+    }else selectSites(clicked,true)
   },true)
-  function results(external,start){
-    area.external=external
-    area.interacted=true
-    offset=start
-    update()
-  }
-  el('aiNew').onclick=()=>results(true,0)
-  el('aiLocal').onclick=()=>results(false,0)
-  el('aiPrev').onclick=()=>results(area.external,offset-batchSize)
-  el('aiNext').onclick=()=>results(area.external,offset+batchSize)
   el('aiArea').onclick=()=>drawing(draw.hidden)
   draw.onpointerdown=e=>{
     if(drag||e.button!==0)return
@@ -298,21 +289,21 @@ function mapResults(items,boxes,setup=false){
     const box=boxes[i],marker=document.createElement('button')
     const point={lat:item.lat,lon:item.lon,marker,box}
     points.push(point)
-    marker.className='researchResult'
-    marker.textContent=points.length
+    marker.className='researchResult'+(items.length>12?' compact':'')
+    marker.textContent=i+1
     marker.title='Show '+item.site
     marker.setAttribute('aria-label',marker.title)
     marker.onclick=()=>select(point,false)
     const head=box.querySelector(setup?'strong':'.top')
     const locate=document.createElement('button')
     locate.className='aiNumber'
-    locate.textContent=points.length
+    locate.textContent=i+1
     locate.setAttribute('aria-label','Locate '+item.site)
     locate.title='Locate '+item.site
     locate.onclick=()=>select(point,true)
     head.prepend(locate)
   }
-  if(setup){highlightSites([],area.outline,points);return}
+  if(setup){highlightSites(selection,area.outline,points);return}
   el('aiMap').hidden=!points.length
   el('aiMap').onclick=()=>fitResearch(points,desk.getBoundingClientRect())
   highlightSites([],area?.job===last.id?area?.outline:undefined,points)
@@ -327,7 +318,7 @@ function reportFiles(){
     try{
       if(input.size>8000000)throw Error()
       const data=JSON.parse(await input.text())
-      if(data.phase!=='done'||!Array.isArray(data.items)||!data.items.length||data.items.length>5||
+      if(data.phase!=='done'||!Array.isArray(data.items)||!data.items.length||data.items.length>siteLimit||
           !data.items.every(i=>typeof i.site==='string'&&Array.isArray(i.sources)))throw Error()
       show(data,true)
     }catch{
@@ -345,10 +336,14 @@ function reportFiles(){
     setTimeout(()=>URL.revokeObjectURL(link.href),1000)
   }
 }
-function card(section,item,done){
+function card(section,item,done,pending){
   const box=append(section,'article')
   const head=append(box,'div','','top')
   append(head,'strong',item.site)
+  if(pending){
+    if(item.status!=='Ready')append(box,'em',item.status)
+    return box
+  }
   const record=candidateRecord(item)
   if(done&&located(item)&&item.references){
     const add=append(head,'button','Add to map','aiAdd')
@@ -373,7 +368,7 @@ function card(section,item,done){
     else if(item.references)append(box,'p',item.kind||'No verified description yet.','aiStatus')
     if(item.failed||item.failedCalls)append(box,'em',item.failed?(item.status||'Review unavailable').replace(/^Not researched · preview failed: /,''):'Review incomplete')
     const answer=item.findings?.find(f=>f.direct)
-    if(answer)reference(box,answer)
+    if(answer&&!item.description)reference(box,answer)
     const features=new Map()
     for(const claim of record.research){
       const keys=claim.glyphs.length?claim.glyphs:item.references&&claim.kind==='observation'&&claim.part?['#'+claim.part]:[]
@@ -386,8 +381,11 @@ function card(section,item,done){
       const section=fold('Features',features.size)
       if(!features.size)append(section,'em','No supported features yet.')
       for(const [key,claims] of features){
-        const label=append(section,'b',key.startsWith('#')?key.slice(1):names[key])
-        if(!key.startsWith('#'))label.insertAdjacentHTML('afterbegin',glyph(key))
+        const plain=key.startsWith('#')
+        const title=plain?key.slice(1):names[key]
+        const repeated=plain&&claims.length===1&&claims[0].note.toLowerCase().includes(title.toLowerCase())
+        const label=repeated?null:append(section,'b',title)
+        if(!plain)label.insertAdjacentHTML('afterbegin',glyph(key))
         for(const c of claims)reference(section,{title:c.note,url:c.source.url})
       }
     }
@@ -424,7 +422,11 @@ function card(section,item,done){
     if(further.length){
       const extra=append(section,'details')
       append(extra,'summary','Further reading · '+further.length)
-      links(extra,further)
+      extra.ontoggle=()=>{
+        if(!extra.open)return
+        extra.ontoggle=null
+        links(extra,further)
+      }
     }
   }
   if(record.images.length){
@@ -464,7 +466,8 @@ function show(data,imported=false){
   const size=n=>n+(n===1?' site':' sites')
   const total=size(items.length)
   const processing=items.filter(i=>!i.skipped&&!i.failed).length
-  el('aiProgress').textContent=({searching:'Finding papers…',ready:total+' · '+summary,running:'Researching '+size(processing)+'…',
+  const searched=items.filter(i=>i.status==='Ready'||i.failed).length
+  el('aiProgress').textContent=({searching:'Finding papers · '+searched+' of '+items.length,ready:total+' · '+summary,running:'Researching '+size(processing)+'…',
     done:total+(leads?'':' · '+count+(count===1?' claim':' claims')+' added'),
     cancelled:'Research stopped',empty:total+' · '+summary,stopping:'Stopping…'})[phase]
   if((ready||phase==='empty')&&found){
@@ -479,7 +482,7 @@ function show(data,imported=false){
     if(ready&&!readable)append(cards,'p','AI can use the available site records.')
   }
   if(data.topic)append(cards,'p',data.topic,'aiTopic')
-  const boxes=items.map(item=>card(cards,item,done))
+  const boxes=items.map(item=>card(cards,item,done,busy(phase)))
   const run=el('aiRun'),limit=el('aiLimit')
   function scope(){
     const selected=items.flatMap((item,i)=>picks.has(item.lead||item.site)?[i]:[])
@@ -502,9 +505,9 @@ function show(data,imported=false){
   }else limit.textContent=busy(phase)?'Research continues if you close this panel.':''
   limit.hidden=!limit.textContent
   run.hidden=!ready
-  if(done||phase==='empty'||ready&&leads){
+  if(done||phase==='empty'||ready&&items.some(i=>i.lead)){
     mapResults(items,boxes)
-    if(done&&leads&&!el('aiMap').hidden)el('aiMap').click()
+    if(done&&items.some(i=>i.references)&&!el('aiMap').hidden)el('aiMap').click()
   }else if(ready||busy(phase)){
     highlightSites(items.map(i=>i.site),area?.job===last.id?area?.outline:undefined,items.filter(i=>i.lead&&located(i)))
   }
@@ -648,7 +651,6 @@ export function setupAI(catalogue,selected,icon,storage){
     picks.clear()
     nearby=scope&&{centre:camera().slice(0,2),radius:150,...scope}
     area=null
-    offset=0
     const {site,place}=scope?{}:selected()
     const record=el('areaSelect').selectedOptions[0]?.dataset.record
     const target=site?.name||(!scope&&catalogue.find(s=>s.name===record)?.name)
@@ -673,8 +675,7 @@ export function setupAI(catalogue,selected,icon,storage){
     ask.setAttribute('aria-expanded','false')
   }
   el('aiPreview').onclick=()=>{
-    if(area)area.interacted=true
-    act('preview',{targets:batch().filter(s=>!s.unnamed).map(({site,lead})=>lead?{lead}:{site}),topic:question.value.trim(),model:el('aiModel').value||undefined})
+    act('preview',{targets:targets().map(({site,lead})=>lead?{lead}:{site}),topic:question.value.trim(),model:el('aiModel').value||undefined})
   }
   el('aiCancel').onclick=()=>act('cancel',{id:last.id})
   reportFiles()

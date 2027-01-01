@@ -106,6 +106,18 @@ class PublicArea(unittest.TestCase):
         self.assertEqual(len(rows[0]['references']),2)
         self.assertEqual(search.search_name(rows[0]['site']),'Ayanis')
 
+    def test_castle_aliases_merge_nearby_and_keep_identity(self):
+        first=search.candidate('Pleiades','https://example.org/1','Kef Kalesi',0,0,'fort-2')
+        second=search.candidate('OpenStreetMap','https://example.org/2','Kef Castle',0,.0001,'ruins',qid='Q42')
+        distant=dict(second,lon=.04,qid='Q43')
+        distinct=dict(second,lon=.0002,qid='Q44')
+        with patch.object(search,'queries',return_value=[]),patch.object(search,'fetch',return_value=([first,second,distant,distinct],[])):
+            rows=search.search(self.view,workspace.map_distance(self.view),[],self.home,False)['candidates']
+        self.assertEqual(len(rows),3)
+        self.assertEqual(rows[0]['qid'],'Q42')
+        self.assertEqual(len(rows[0]['references']),2)
+        self.assertEqual(search.search_name(rows[0]['site']),'Kef Kalesi')
+
     def test_bounds_and_clipping(self):
         for projection in ['region','globe']:
             view=dict(projection=projection,lat=0,lon=179.99,box=[-.1,-.1,.1,.1])

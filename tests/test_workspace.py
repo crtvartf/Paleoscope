@@ -140,7 +140,7 @@ class Research(unittest.TestCase):
         self.assertIn('Bronze Age',passages[0]['text'])
 
     def test_limits(self):
-        for targets in ([],[self.site]*6,[{'site':'Unknown'}],[{'lead':'abcdefabcdefabcdefab'}],[{'site':'x','extra':1}]):
+        for targets in ([],[self.site]*501,[{'site':'Unknown'}],[{'lead':'abcdefabcdefabcdefab'}],[{'site':'x','extra':1}]):
             with self.assertRaises(ValueError):self.w.preview(targets)
 
     def wait(self):
@@ -188,7 +188,7 @@ class Research(unittest.TestCase):
     @patch.object(r,'api_key',return_value='dummy')
     def test_only_chosen_previews_reach_the_model(self,key):
         from paleoscope import ai_connection as ai
-        self.w.candidates={f'map-{i}':dict(lead=f'map-{i}',site='Same name') for i in range(5)}
+        self.w.candidates={f'map-{i}':dict(lead=f'map-{i}',site='Same name') for i in range(8)}
         targets=[dict(lead=k) for k in self.w.candidates]
         calls=[]
         def study(item,send=False):
@@ -197,19 +197,19 @@ class Research(unittest.TestCase):
             calls.append(item['lead'])
             return dict(claims_added=0,seconds=1,cost=None,path=None)
         with patch.object(self.w,'study',side_effect=study),patch.object(ai.connections,'use'):
-            for indices in ([2],[1,3],[]):
+            for indices in ([7],[1,6],[]):
                 self.w.preview(targets)
                 plan=self.wait()
                 self.w.owner='test'
                 run=dict(action='run',session='test',id=plan['id'])
-                for invalid in ([5],[-1],[True],[1,1],['0'],None,''):
+                for invalid in ([8],[-1],[True],[1,1],['0'],None,''):
                     with self.assertRaises(ValueError):
                         ai.handle(self.w,dict(run,indices=invalid),8765)
                 self.assertEqual(self.w.state()['phase'],'ready')
                 self.assertFalse(calls)
                 ai.handle(self.w,dict(run,indices=indices),8765)
                 items=self.wait()['items']
-                self.assertEqual(sorted(calls),[f'map-{i}' for i in indices or range(5)])
+                self.assertEqual(sorted(calls),[f'map-{i}' for i in indices or range(8)])
                 self.assertEqual([i['lead'] for i in items],list(self.w.candidates))
                 self.assertTrue(all(i['sources'] for i in items))
                 self.assertEqual([i['lead'] for i in items if i['status']=='Not selected'],
