@@ -18,6 +18,9 @@ with sync_playwright() as pw:
         assert box['x']>=0 and box['x']+box['width']<=width
         assert tip.evaluate("t=>t.matches(':popover-open')")
         seen=[]
+        candidates=[dict(site=f'Site {i}',kind='ruins',lead=f'map-{i}',lat=30+i*.1,lon=31,
+                         references=[dict(title='Map',url=f'https://example.org/{i}')]) for i in range(5)]
+        group=False
         job=dict(id='job1',phase='idle')
         def api(route):
             body=json.loads(route.request.post_data)
@@ -29,6 +32,17 @@ with sync_playwright() as pw:
             elif action=='connect':
                 assert body['provider']=='openai' and body['key']=='test-value'
                 response=dict(session='local',provider='openai')
+            elif action=='area':
+                response=dict(sites=[],leads=[])
+            elif action=='survey' and group:
+                response=dict(candidates=candidates,warnings=[])
+            elif action=='preview' and group:
+                job.update(id='group',phase='ready',items=[dict(c,status='Ready',planned_calls=i+1,sources=[])
+                                                          for i,c in enumerate(candidates)])
+            elif action=='run' and group:
+                selected=body['indices'] or range(len(job['items']))
+                job.update(phase='done',items=[dict(item,status='Done' if i in selected else 'Not selected',skipped=i not in selected)
+                                               for i,item in enumerate(job['items'])])
             elif action=='survey':
                 response=dict(candidates=[dict(site='New archaeological find',kind='tomb',lead='map-1',lat=30,lon=31,
                                               references=[dict(title='Wikidata',url='https://www.wikidata.org/wiki/Q1')])],
@@ -162,5 +176,34 @@ with sync_playwright() as pw:
         page.wait_for_selector('#askAI[aria-expanded=false]')
         assert page.is_visible('#brand .beta') and page.is_hidden('#feedback')
         assert page.is_visible('#detail') and not page.locator('.researchSelected').count()
+        group=True
+        page.evaluate("document.dispatchEvent(new CustomEvent('researcharea',{detail:{name:'Group',radius:25}}))")
+        page.wait_for_selector('#aiNames .aiCandidate')
+        page.locator('#aiNames input[type=checkbox]').nth(1).check()
+        page.click('#aiPreview')
+        page.wait_for_selector('#aiRun:visible')
+        assert len(seen[-1]['targets'])==5
+        choices=page.locator('#aiCards input[type=checkbox]')
+        assert choices.count()==5 and choices.nth(1).is_checked()
+        assert 'Up to 2 model' in page.inner_text('#aiLimit')
+        choices.nth(1).uncheck()
+        assert 'All 5' in page.inner_text('#aiRun') and 'Up to 15 model' in page.inner_text('#aiLimit')
+        page.locator('#aiCards label').nth(3).click()
+        choices.nth(1).check()
+        page.locator('#aiCards .aiNumber').first.click()
+        assert '2 sites' in page.inner_text('#aiRun') and 'Up to 6 model' in page.inner_text('#aiLimit')
+        page.click('#aiRun')
+        page.wait_for_selector('#aiSaveReport:visible')
+        assert seen[-1]['indices']==[1,3],seen[-1]
+        assert page.locator('#aiCards article').count()==5
+        assert page.inner_text('#aiCards').count('Not selected')==3
+        page.click('#aiReset')
+        page.click('#aiPreview')
+        page.wait_for_selector('#aiRun:visible')
+        assert page.locator('#aiCards input:checked').count()==2
+        for i in (1,3):choices.nth(i).uncheck()
+        page.click('#aiRun')
+        page.wait_for_selector('#aiSaveReport:visible')
+        assert seen[-1]['indices']==[] and 'Not selected' not in page.inner_text('#aiCards')
         page.close()
         print(width,'workspace passed')

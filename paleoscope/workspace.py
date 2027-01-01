@@ -196,21 +196,31 @@ class Workspace:
                           topic=topic.strip(),sources='offline' if offline else 'free',
                           chatgpt=bool((r.session_settings.get() or {}).get('chatgpt')),
                           models=r.model_summary(vision=not offline))
-            return self.launch(False)
+            return self.launch(False,items)
 
-    def start(self,job):
+    def start(self,job,indices=()):
         with self.lock:
             if job!=self.job.get('id') or self.job['phase']!='ready' or not self.plan:
                 raise ValueError('Preview these sources before starting')
+            items=self.job['items']
+            if (not isinstance(indices,(list,tuple)) or
+                    any(type(i) is not int or not 0<=i<len(items) or self.key(items[i]) not in self.plan for i in indices)
+                    or len(set(indices))!=len(indices)):
+                raise ValueError('Choose available sites from this preview.')
             vision='vision' in self.job['models']
             if r.model_summary(vision=vision,check=True)!=self.job['models']:
                 raise ValueError('Models changed. Preview again.')
+            if indices:
+                for i,item in enumerate(items):
+                    if i not in indices and not item.get('failed'):
+                        item.update(status='Not selected',skipped=True)
+                items=[items[i] for i in indices]
             self.job['phase']='running'
-            return self.launch(True)
+            return self.launch(True,items)
 
-    def launch(self,paid):
+    def launch(self,paid,items):
         self.stop.clear()
-        threading.Thread(target=copy_context().run,args=(self.process,paid),daemon=True).start()
+        threading.Thread(target=copy_context().run,args=(self.process,paid,items),daemon=True).start()
         return self.state()
 
     def cancel(self,job):
@@ -221,7 +231,7 @@ class Workspace:
             self.stop.set()
             return self.state()
 
-    def process(self,paid):
+    def process(self,paid,items):
         def work(item):
             if self.stop.is_set():return
             try:
@@ -230,7 +240,7 @@ class Workspace:
             except Exception as exc:
                 with self.lock:item.update(status=message(exc),failed=True)
         with ThreadPoolExecutor(3) as pool:
-            tasks=[pool.submit(copy_context().run,work,item) for item in self.job['items']]
+            tasks=[pool.submit(copy_context().run,work,item) for item in items]
             for task in tasks:task.result()
         with self.lock:
             if self.stop.is_set():

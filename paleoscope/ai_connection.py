@@ -224,7 +224,7 @@ def handle(workspace, data, port):
         if action=='status':
             return workspace.state()
         if action=='run':
-            return workspace.start(data.get('id'))
+            return workspace.start(data.get('id'),data.get('indices',[]))
         if action=='cancel':
             return workspace.cancel(data.get('id'))
         raise ValueError('Unknown research action')

@@ -71,6 +71,9 @@ body:has(#aiDesk[open]) :is(#results,#detail){visibility:hidden}
 #aiSurvey{font-size:11px;color:var(--dim);margin-top:5px}
 #aiSurvey a{display:block;color:var(--dim)}
 #aiNames:has(.aiCandidate){max-height:30dvh}
+.aiPick{display:flex;align-items:center;justify-content:space-between;gap:8px;flex:1;cursor:pointer;min-height:32px}
+#aiDesk .aiPick input{order:1;flex:none;width:18px;height:18px;margin:0;accent-color:var(--hot);cursor:pointer}
+#aiDesk :is(article,.aiCandidate):has(.aiPick input:checked){background:#28444566;border-color:var(--hot)}
 .aiCandidate{padding:5px 0;border-bottom:1px solid var(--line)}
 .aiCandidate.active{background:#28444566}
 .aiCandidate strong{display:flex;align-items:center;gap:8px;color:var(--gold);font-size:13px;font-weight:500}

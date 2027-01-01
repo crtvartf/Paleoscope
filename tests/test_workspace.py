@@ -185,6 +185,37 @@ class Research(unittest.TestCase):
             self.assertFalse(item.get('failed'))
         self.assertEqual(w.Workspace(self.w.db,self.w.home).state()['phase'],'done')
 
+    @patch.object(r,'api_key',return_value='dummy')
+    def test_only_chosen_previews_reach_the_model(self,key):
+        from paleoscope import ai_connection as ai
+        self.w.candidates={f'map-{i}':dict(lead=f'map-{i}',site='Same name') for i in range(5)}
+        targets=[dict(lead=k) for k in self.w.candidates]
+        calls=[]
+        def study(item,send=False):
+            if not send:
+                return dict(sources=['https://example.org'],planned_calls=2,packet={})
+            calls.append(item['lead'])
+            return dict(claims_added=0,seconds=1,cost=None,path=None)
+        with patch.object(self.w,'study',side_effect=study),patch.object(ai.connections,'use'):
+            for indices in ([2],[1,3],[]):
+                self.w.preview(targets)
+                plan=self.wait()
+                self.w.owner='test'
+                run=dict(action='run',session='test',id=plan['id'])
+                for invalid in ([5],[-1],[True],[1,1],['0'],None,''):
+                    with self.assertRaises(ValueError):
+                        ai.handle(self.w,dict(run,indices=invalid),8765)
+                self.assertEqual(self.w.state()['phase'],'ready')
+                self.assertFalse(calls)
+                ai.handle(self.w,dict(run,indices=indices),8765)
+                items=self.wait()['items']
+                self.assertEqual(sorted(calls),[f'map-{i}' for i in indices or range(5)])
+                self.assertEqual([i['lead'] for i in items],list(self.w.candidates))
+                self.assertTrue(all(i['sources'] for i in items))
+                self.assertEqual([i['lead'] for i in items if i['status']=='Not selected'],
+                                 [lead for lead in self.w.candidates if lead not in calls])
+                calls.clear()
+
     @patch.object(r,'api_key',side_effect=ValueError('Set VENICE_API_KEY'))
     def test_start_needs_provider_keys_and_preview_spends_nothing(self,key):
         calls=[]
@@ -234,6 +265,8 @@ class Research(unittest.TestCase):
         with patch.object(explore,'explore_site',side_effect=run):
             self.w.preview([self.site,{'site':'Caral'}])
             plan=self.wait()
+            with self.assertRaises(ValueError):self.w.start(plan['id'],[1])
+            self.assertEqual(self.w.state()['phase'],'ready')
             self.w.start(plan['id'])
             done=self.wait()
         caral=next(i for i in done['items'] if i['site']=='Caral')

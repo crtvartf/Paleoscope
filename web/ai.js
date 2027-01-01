@@ -8,6 +8,7 @@ const el=id=>document.getElementById(id)
 const desk=el('aiDesk')
 const busy=phase=>['searching','running','stopping'].includes(phase)
 const selection=new Set()
+const picks=new Set()
 const draw=el('aiDraw'),question=el('aiQuestion')
 let provider,last,poll,version=0,session=sessionStorage.getItem('researchSession'),drag,focusPlace=''
 
@@ -54,6 +55,20 @@ function reference(parent,record){
   link.href=url.href
   link.rel='noopener'
   link.target='_blank'
+}
+function choice(title,item,change){
+  const key=item.lead||item.site
+  title.replaceChildren()
+  const label=append(title,'label','','aiPick')
+  const input=append(label,'input')
+  input.type='checkbox'
+  input.checked=picks.has(key)
+  label.append(item.site)
+  input.onchange=()=>{
+    if(input.checked)picks.add(key)
+    else picks.delete(key)
+    change?.()
+  }
 }
 function update(){
   const host=el('aiTargets'),leads=area?.leads.length||0,local=selection.size+leads
@@ -102,7 +117,8 @@ function update(){
   if(area?.external){
     rows.forEach(s=>{
       const row=append(names,'div','','aiCandidate')
-      append(row,'strong',s.site)
+      const title=append(row,'strong',s.site)
+      if(!s.unnamed&&rows.length>1)choice(title,s)
       if(!s.unnamed)append(row,'small',s.kind)
       for(const source of new Map(s.references.map(r=>[r.title,r])).values())reference(row,source)
     })
@@ -141,6 +157,7 @@ async function survey(current){
   if(draw.hidden&&!el('aiSetup').hidden)update()
 }
 async function discover(scope){
+  picks.clear()
   selection.clear()
   offset=0
   if(question.value===focusPlace)question.value=''
@@ -349,7 +366,9 @@ function card(section,item,done){
     }
   }
   if(!done&&item.status!=='Ready')append(box,'div',item.status,'aiStatus')
-  if(done){
+  if(done&&item.skipped){
+    append(box,'em',item.status)
+  }else if(done){
     if(item.description)append(box,'p',item.description,'aiFinding')
     else if(item.references)append(box,'p',item.kind||'No verified description yet.','aiStatus')
     if(item.failed||item.failedCalls)append(box,'em',item.failed?(item.status||'Review unavailable').replace(/^Not researched · preview failed: /,''):'Review incomplete')
@@ -436,15 +455,16 @@ function show(data,imported=false){
   const cards=el('aiCards')
   cards.replaceChildren()
   if(!busy(phase))cards.scrollTop=0
-  const n=items.reduce((sum,s)=>sum+(s.planned_calls||0),0)
   const count=items.reduce((sum,s)=>sum+(s.claims||0),0)
   const {found,readable}=papers(items)
   const other=new Set(items.flatMap(i=>[...(i.leads||[]),...i.sources])
     .filter(s=>s.url&&['dataset','archive','report','book','reference','check location'].includes(s.kind)).map(s=>s.url)).size
   const partial=items.some(i=>i.unavailable?.length||i.failed&&i.planned_calls===undefined)
   const summary=!found&&partial?'Paper search incomplete':found+(found===1?' paper':' papers')+' found'
-  const total=items.length+(items.length===1?' site':' sites')
-  el('aiProgress').textContent=({searching:'Finding papers…',ready:total+' · '+summary,running:'Researching '+total+'…',
+  const size=n=>n+(n===1?' site':' sites')
+  const total=size(items.length)
+  const processing=items.filter(i=>!i.skipped&&!i.failed).length
+  el('aiProgress').textContent=({searching:'Finding papers…',ready:total+' · '+summary,running:'Researching '+size(processing)+'…',
     done:total+(leads?'':' · '+count+(count===1?' claim':' claims')+' added'),
     cancelled:'Research stopped',empty:total+' · '+summary,stopping:'Stopping…'})[phase]
   if((ready||phase==='empty')&&found){
@@ -460,18 +480,34 @@ function show(data,imported=false){
   }
   if(data.topic)append(cards,'p',data.topic,'aiTopic')
   const boxes=items.map(item=>card(cards,item,done))
+  const run=el('aiRun'),limit=el('aiLimit')
+  function scope(){
+    const selected=items.flatMap((item,i)=>picks.has(item.lead||item.site)?[i]:[])
+    const indices=selected.filter(i=>!items[i].failed)
+    const available=selected.length?indices.map(i=>items[i]):items.filter(item=>!item.failed)
+    const n=available.reduce((sum,s)=>sum+(s.planned_calls||0),0)
+    const hosts=[...new Set(Object.values(data.models||{}).map(m=>m.host))].join(', ')
+    run.disabled=!available.length
+    const all=!selected.length&&available.length===items.length
+    run.textContent='Process with AI'+(items.length>1?' · '+(all?'All ':'')+size(available.length):'')
+    limit.textContent=!available.length?'Clear the selection or choose an available site.':
+      'Up to '+n+' model '+(n===1?'call':'calls')+(provider==='chatgpt'?' using '+data.models.text.model+' on your ChatGPT plan or credits.':(hosts?' to '+hosts:'')+'. Charges may apply.')
+    run.onclick=run.disabled?null:()=>act('run',{id:data.id,indices})
+  }
+  if(ready){
+    if(items.length>1)items.forEach((item,i)=>{
+      if(!item.failed||picks.has(item.lead||item.site))choice(boxes[i].querySelector('strong'),item,scope)
+    })
+    scope()
+  }else limit.textContent=busy(phase)?'Research continues if you close this panel.':''
+  limit.hidden=!limit.textContent
+  run.hidden=!ready
   if(done||phase==='empty'||ready&&leads){
     mapResults(items,boxes)
     if(done&&leads&&!el('aiMap').hidden)el('aiMap').click()
   }else if(ready||busy(phase)){
     highlightSites(items.map(i=>i.site),area?.job===last.id?area?.outline:undefined,items.filter(i=>i.lead&&located(i)))
   }
-  const roles=Object.entries(data.models||{})
-  const hosts=[...new Set(roles.map(([,m])=>m.host))].join(', ')
-  el('aiLimit').textContent=ready?'Up to '+n+' model '+(n===1?'call':'calls')+(provider==='chatgpt'?' using '+data.models.text.model+' on your ChatGPT plan or credits.':(hosts?' to '+hosts:'')+'. Charges may apply.'):
-    busy(phase)?'Research continues if you close this panel.':''
-  el('aiLimit').hidden=!el('aiLimit').textContent
-  el('aiRun').hidden=!ready
   el('aiReset').hidden=busy(phase)
   el('aiCancel').hidden=!busy(phase)||phase==='stopping'
   el('aiError').textContent=data.warning||''
@@ -480,7 +516,8 @@ function show(data,imported=false){
 async function act(action,options={}){
   clearTimeout(poll)
   el('aiError').textContent=''
-  const buttons=['aiRun','aiPreview','aiCancel'].map(el)
+  const buttons=['aiPreview','aiCancel'].map(el)
+  if(action==='run')buttons.push(el('aiRun'),...document.querySelectorAll('#aiCards .aiPick input'))
   buttons.forEach(b=>b.disabled=true)
   try{
     const data=await request(action,options)
@@ -608,6 +645,7 @@ export function setupAI(catalogue,selected,icon,storage){
   })
   document.addEventListener('researcharea',e=>open(e.detail))
   async function open(scope){
+    picks.clear()
     nearby=scope&&{centre:camera().slice(0,2),radius:150,...scope}
     area=null
     offset=0
@@ -638,7 +676,6 @@ export function setupAI(catalogue,selected,icon,storage){
     if(area)area.interacted=true
     act('preview',{targets:batch().filter(s=>!s.unnamed).map(({site,lead})=>lead?{lead}:{site}),topic:question.value.trim(),model:el('aiModel').value||undefined})
   }
-  el('aiRun').onclick=()=>act('run',{id:last.id})
   el('aiCancel').onclick=()=>act('cancel',{id:last.id})
   reportFiles()
   el('aiPrevious').onclick=()=>show(last)
