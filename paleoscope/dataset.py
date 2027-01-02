@@ -1,6 +1,7 @@
 """The open research dataset: JSON files per site, plus a private local layer."""
 import hashlib, json, logging, re, sqlite3, sys, tempfile, unicodedata
 from pathlib import Path
+from urllib.parse import unquote
 from . import atlas, description_rules, eras
 
 log = logging.getLogger('paleoscope.dataset')
@@ -114,6 +115,38 @@ SUMMARY_MAX = 600
 THUMBNAIL_HOST = 'https://upload.wikimedia.org/'
 
 
+# A Commons file page, the original and resized previews all name the same photo.
+_COMMONS_PHOTO = re.compile(
+    r'https://(?:commons\.wikimedia\.org/wiki/File:|upload\.wikimedia\.org/wikipedia/commons/(?:thumb/)?[a-f0-9]/[a-f0-9]{2}/)'
+    r'([^/?#]+\.(?:jpe?g|png|gif|webp|tiff?))(?=[/?#]|$)', re.I)
+
+
+def _image_keys(image):
+    # Keep full citations for separate survey pages, figures and video timestamps.
+    keys = {image['url']}
+    for url in (image['url'], image.get('thumbnail', '')):
+        match = _COMMONS_PHOTO.match(url) if isinstance(url, str) else None
+        if match:
+            name = unicodedata.normalize('NFC', unquote(match[1])).replace(' ', '_')
+            keys.add('commons:' + name)
+    return keys
+
+
+def new_images(images, existing=()):
+    """Keep the first row for a photo within one site."""
+    seen = set()
+    for row in existing:
+        if isinstance(row, dict) and isinstance(row.get('url'), str):
+            seen.update(_image_keys(row))
+    fresh = []
+    for row in images:
+        keys = _image_keys(row)
+        if seen.isdisjoint(keys):
+            fresh.append(row)
+            seen.update(keys)
+    return fresh
+
+
 def validate_image(i):
     """Return the first problem with an image row as text, or None."""
     if not isinstance(i, dict):
@@ -223,7 +256,7 @@ def _read_dir(directory):
                 log.warning('%s: skipped image: %s', path, problem)
             else:
                 good.append(i)
-        out['images'] = good
+        out['images'] = new_images(good)
         yield path, out
 
 
@@ -240,7 +273,7 @@ def load(*, local):
         log.warning('%s: site %r is also in %s; claims merged', path, name, origin[name].name)
         ids = {c['id'] for c in first['claims']}
         first['claims'] += [c for c in doc['claims'] if c['id'] not in ids]
-        first['images'] += [i for i in doc['images'] if i not in first['images']]
+        first['images'] += new_images(doc['images'], first['images'])
         if not first.get('record') and doc.get('record'):
             first['record'] = doc['record']
     if not local:
@@ -261,8 +294,7 @@ def load(*, local):
                 mine['glyphs'] = list(mine['glyphs']) + [g for g in c['glyphs'] if g not in mine['glyphs']]
         if not doc.get('record') and extra.get('record'):
             doc['record'] = extra['record']
-        doc['images'] = list(doc.get('images') or []) + [
-            i for i in extra.get('images') or [] if i not in (doc.get('images') or [])]
+        doc['images'] += new_images(extra['images'], doc['images'])
     return docs
 
 SCOPES = ('regional', 'global')
@@ -462,13 +494,13 @@ def attach(sites, docs):
                     p['media'].append(dict(kind='Features', label=c['note'], url=src['url'], credit=src['credit']))
         for image in doc.get('images') or []:
             p = places.get(atlas.folded(str(image.get('place', '')).strip()))
-            if p:
+            if p and new_images([image], (m for m in p['media'] if m['kind'] == 'Images')):
                 p['media'].append(dict(image, kind='Images'))
 
 
-def library_items(doc):
+def library_items(doc, existing=()):
     """References, Features, Chronology and Images rows for one site document."""
-    items = [dict(i, kind='Images') for i in doc.get('images') or []]
+    items = [dict(i, kind='Images') for i in new_images(doc.get('images') or [], existing)]
     refs = set()
     for c in doc.get('claims') or []:
         src = c['source']
@@ -486,8 +518,8 @@ def preview_path(url):
     return atlas.MEDIA / (hashlib.sha256(url.encode()).hexdigest() + '.jpg')
 
 
-def extra_library(payload, site, kind, query, page, docs):
-    items = library_items(docs[site]) if site in docs else []
+def extra_library(payload, site, kind, query, page, docs, existing=()):
+    items = library_items(docs[site], existing) if site in docs else []
     matches = []
     for item in items:
         k = item['kind']
@@ -694,6 +726,7 @@ def merge_docs(sites, *, into=None, seeds=True):
     """Merge site documents in export format into a directory; nothing is written if any part is invalid."""
     into = Path(DATA if into is None else into)
     pending, counts = {}, dict(sites=0, added=0, updated=0, skipped=0)
+    catalogue = None
     before = {}   # path -> ids of the claims the file held before this merge
     for n, doc in enumerate(sites, 1):
         site, record, claims, images, skipped = _checked(doc, f'site {n}')
@@ -739,12 +772,14 @@ def merge_docs(sites, *, into=None, seeds=True):
         if fresh_record:
             mine['record'] = record
         have = mine.get('images') or []
-        urls = {i.get('url') for i in have if isinstance(i, dict)}
-        fresh = []
-        for i in images:
-            if i['url'] not in urls:
-                urls.add(i['url'])
-                fresh.append(i)
+        if images and catalogue is None:
+            catalogue = {}
+            if into == LOCAL:
+                catalogue = {name: public['images'] for name, public in load(local=False).items()}
+            for row in atlas.media_rows():
+                if row['kind'] == 'Images':
+                    catalogue.setdefault(row['site'], []).append(row)
+        fresh = new_images(images, have + catalogue.get(site, [])) if images else []
         if fresh:
             mine['images'] = have + fresh
         if added or updated or fresh or fresh_record:

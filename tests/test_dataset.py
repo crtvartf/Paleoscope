@@ -90,6 +90,16 @@ class Loading(unittest.TestCase):
             p.start()
             self.addCleanup(p.stop)
 
+    def test_photo_repeated_in_local_research_keeps_original_and_distinct_figures(self):
+        photo = dict(url='https://commons.wikimedia.org/wiki/File:Lake_Van.jpg', label='Shore')
+        figures = [dict(url='https://example.org/study#page='+n) for n in ('11','12')]
+        dataset.write(self.data / 'van.json', dict(site='Van', claims=[], images=[photo, *figures]))
+        repeat = dict(photo, kind='Images')
+        thumb = dict(url='https://example.org/lake',
+                     thumbnail='https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Lake%20Van.jpg/500px-Lake_Van.jpg')
+        dataset.write(self.local / 'van.json', dict(site='Van', claims=[], images=[repeat, thumb]))
+        self.assertEqual(dataset.load(local=True)['Van']['images'], [photo, *figures])
+
     def test_load_skips_invalid_claims(self):
         good, bad = claim(), claim('Other.', kind='hypothesis')
         dataset.write(self.data / 'baalbek.json', dict(site='Baalbek', claims=[good, bad]))
@@ -375,6 +385,15 @@ class Serving(unittest.TestCase):
             self.assertEqual(payload['items'][0]['thumbnail'], '/media/' + photo.name)
             self.assertNotIn('thumbnail', dataset.library_items(doc)[0])
 
+    def test_earlier_page_photo_is_not_counted_again(self):
+        doc = self.doc()
+        doc['images'].append(dict(url='https://example.org/fresh'))
+        payload = dict(size=1, total=1, items=[], counts={'Images': 1})
+        dataset.extra_library(payload, 'Baalbek', 'Images', '', 2, {'Baalbek': doc},
+                              existing=[dict(url='https://c.org/i')])
+        self.assertEqual((payload['total'], payload['counts']['Images']), (2, 2))
+        self.assertEqual([i['url'] for i in payload['items']], ['https://example.org/fresh'])
+
     def test_extra_library_pages_and_counts(self):
         payload = dict(size=2, total=1, items=[{}], counts={})
         dataset.extra_library(payload, 'Baalbek', 'Features', '', 1, {'Baalbek': self.doc()})
@@ -504,6 +523,19 @@ class Contributions(unittest.TestCase):
         dataset.merge(self.sent(claim(), images=[relabelled, other, dict(other, label='Twice')]), seeds=False)
         doc = dataset.read(self.data / 'baalbek.json')
         self.assertEqual(doc['images'], [img, other])
+
+    def test_local_research_adds_claim_and_only_new_photos(self):
+        img = dict(url='https://commons.wikimedia.org/wiki/File:West_Door.jpg')
+        dataset.write(self.data / 'baalbek.json', dict(site='Baalbek', claims=[], images=[img]))
+        repeat = dict(url='https://commons.wikimedia.org/wiki/File:West%20Door.jpg', kind='Images')
+        other = dict(url='https://example.org/east', thumbnail='https://upload.wikimedia.org/wikipedia/commons/b/bc/East.jpg')
+        resized = dict(url='https://example.org/resize',
+                       thumbnail='https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/East.jpg/320px-East.jpg')
+        doc = dict(site='Baalbek', claims=[claim()], images=[repeat, other, resized])
+        dataset.merge_docs([doc], into=self.local, seeds=False)
+        saved = dataset.read(self.local / 'baalbek.json')
+        self.assertEqual(saved['claims'], [claim()])
+        self.assertEqual(saved['images'], [other])
 
     def test_merge_rejects_unsafe_images_and_records(self):
         ok = dict(url='https://example.org/i.jpg')

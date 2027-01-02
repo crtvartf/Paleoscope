@@ -12,6 +12,14 @@ let editing
 const text=value=>typeof value==='string'?value.trim():''
 const unique=(rows,key)=>[...new Map(rows.map(row=>[row[key],row])).values()]
 
+// Match Commons originals and resized copies even when a report cites a different page.
+function photoKey(url){
+  const match=url.match(/^https:\/\/(?:commons\.wikimedia\.org\/wiki\/File:|upload\.wikimedia\.org\/wikipedia\/commons\/(?:thumb\/)?[a-f0-9]\/[a-f0-9]{2}\/)([^/?#]+\.(?:jpe?g|png|gif|webp|tiff?))(?=[/?#]|$)/i)
+  if(!match)return url
+  try{return 'commons:'+decodeURIComponent(match[1]).normalize().replaceAll(' ','_')}
+  catch{return url}
+}
+
 // Reports can come from a file. Only persist fields used by the atlas.
 function researchData({research=[],images=[],references=[]}){
   const claims=[]
@@ -26,10 +34,14 @@ function researchData({research=[],images=[],references=[]}){
       young:kind==='phase'?young:-1,old:kind==='phase'?old:-1,author:'researcher',
       source:{url,title:text(source.title),credit:text(source.credit),class:source.class==='curated'?'curated':'independent'}})
   }
-  const photos=[]
+  const photos=[],seen=new Set()
   for(const row of images){
     const url=citation(row.url)?.href,thumbnail=citation(row.thumbnail)?.href
     if(!url||!text(row.credit)||!text(row.license)||!thumbnail?.startsWith('https://upload.wikimedia.org/wikipedia/commons/'))continue
+    const source=photoKey(url),file=photoKey(thumbnail)
+    if(seen.has(source)||seen.has(file))continue
+    seen.add(source)
+    seen.add(file)
     photos.push({kind:'Images',url,thumbnail,credit:text(row.credit),license:text(row.license),author:text(row.author),
       label:text(row.label)||text(row.caption)||'Photo',caption:text(row.caption),place:text(row.place)})
   }
@@ -38,7 +50,7 @@ function researchData({research=[],images=[],references=[]}){
     const url=citation(row.url)
     if(url)links.push({kind:'References',url:url.href,label:text(row.label)||text(row.title)||url.hostname,credit:text(row.credit)||text(row.origin)})
   }
-  return {research:unique(claims,'id'),images:unique(photos,'url'),references:unique(links,'url')}
+  return {research:unique(claims,'id'),images:photos,references:unique(links,'url')}
 }
 
 export function candidateRecord(item){

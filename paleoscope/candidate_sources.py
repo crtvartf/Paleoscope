@@ -104,7 +104,7 @@ def collect(item,fetch=cached):
     params=dict(action='query',format='json',prop='imageinfo',iiprop='url|extmetadata',iiurlwidth=500,
                 iiextmetadatafilter='LicenseShortName|Artist')
     files=list(dict.fromkeys(f for f in files if f and '|' not in f))
-    images={}
+    images=[]
     queries=[]
     if files:
         queries.append(dict(titles='|'.join('File:'+f for f in files[:3])))
@@ -112,6 +112,5 @@ def collect(item,fetch=cached):
         queries.append(dict(generator='categorymembers',gcmtitle=category,gcmtype='file',gcmlimit=8))
     for query in queries:
         data=get(flagship.COMMONS_API+'?'+urlencode({**params,**query}))
-        for photo in photos(item['site'],data):
-            images[photo['url']]=photo
-    return docs,list(images.values())[:6]
+        images.extend(photos(item['site'],data))
+    return docs,dataset.new_images(images)[:6]

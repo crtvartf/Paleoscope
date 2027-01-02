@@ -338,6 +338,11 @@ SAMPLE_SOURCE=core.SAMPLE_SOURCE
 KINDS = ('References','Research','Chronology','Radiocarbon','Images','Videos','3D scans','Plans','Monuments','Features')
 PAGE_SIZE = 12
 
+def media_rows():
+    with (BASE/'data/media.psv').open(encoding='utf-8') as src:
+        yield from csv.DictReader(src,delimiter='|')
+
+
 def index_library(db):
     """Rebuild the derived index from the catalogue and the owner's link files."""
     db.execute('delete from library')
@@ -363,15 +368,14 @@ def index_library(db):
         add(site,'Chronology',subject,url,status.title())
         if response:
             add(site,'Chronology',subject+' · Further evidence',response)
-    with (BASE/'data/media.psv').open(encoding='utf-8') as src:
-        for row in csv.DictReader(src,delimiter='|'):
-            if row['kind']=='3D scans':
-                if row['preview'] or not row['author'].strip() or not row['license'].strip():
-                    raise ValueError('Scan references require author, license and no preview')
-                add(row['site'],row['kind'],row['label'],row['url'],row['credit'],
-                    moments=dict(author=row['author'],license=row['license']))
-            else:
-                add(row['site'],row['kind'],row['label'],row['url'],row['credit'],row['preview'])
+    for row in media_rows():
+        if row['kind']=='3D scans':
+            if row['preview'] or not row['author'].strip() or not row['license'].strip():
+                raise ValueError('Scan references require author, license and no preview')
+            add(row['site'],row['kind'],row['label'],row['url'],row['credit'],
+                moments=dict(author=row['author'],license=row['license']))
+        else:
+            add(row['site'],row['kind'],row['label'],row['url'],row['credit'],row['preview'])
     for file in ('references.psv','private.psv'):
         path=BASE/'data'/file
         if path.exists():

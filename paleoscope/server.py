@@ -114,8 +114,11 @@ class Handler(SimpleHTTPRequestHandler):
                 if not page.isdecimal() or len(page)>9 or int(page)<1:
                     return self.send_error(400,'Invalid page')
                 from . import dataset
-                payload=library_page(db,params.get('site',''),params.get('kind','References'),query,int(page))
-                dataset.extra_library(payload,params.get('site',''),params.get('kind','References'),query,int(page),dataset.load(local=True))
+                site,kind=params.get('site',''),params.get('kind','References')
+                payload=library_page(db,site,kind,query,int(page))
+                images=db.execute("select url from library where site=? and kind='Images'",(site,))
+                dataset.extra_library(payload,site,kind,query,int(page),dataset.load(local=True),
+                                      existing=(dict(url=url) for url, in images))
             elif url.path=='/api/video-search':
                 payload=[r[0] for r in db.execute(
                     '''select distinct site from library where (kind='Videos' or (frame!='' and url like 'https://www.youtube.com/%'))

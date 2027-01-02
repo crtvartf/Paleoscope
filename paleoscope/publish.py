@@ -58,7 +58,7 @@ def snapshot(out):
             items = groups[kind] = page['items']
             for n in range(2, 2+(page['total']-1)//page['size']):
                 items.extend(atlas.library_page(db,site['name'],kind,page=n)['items'])
-        for item in dataset.library_items(docs.get(site['name']) or {}):
+        for item in dataset.library_items(docs.get(site['name']) or {}, groups.get('Images', [])):
             rows = groups.setdefault(item['kind'],[])
             if item['kind']=='References' and any(r.get('url')==item['url'] for r in rows):
                 continue

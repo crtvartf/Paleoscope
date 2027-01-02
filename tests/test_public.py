@@ -30,6 +30,9 @@ class PublicSnapshot(unittest.TestCase):
                 for r in s['research']:
                     self.assertNotIn('offset',r)
                     self.assertFalse(r.get('local'))
+            for path in (out/'sources').glob('*.json'):
+                photos=json.loads(path.read_text()).get('Images',[])
+                self.assertEqual(len({p['url'] for p in photos}),len(photos),path.name)
             i=next(n for n,s in enumerate(sites) if s['name']=='Baalbek')
             groups=json.loads((out/'sources'/f'{i}.json').read_text())
             urls={c['source']['url'] for c in dataset.read(publish.ROOT/'data/research/baalbek.json')['claims']}

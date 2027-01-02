@@ -182,9 +182,9 @@ def to_images(report):
         if not isinstance(p, dict):
             continue
         row = {k: p[k] for k in ds.IMAGE_KEYS if k not in ('frame', 'caption') and isinstance(p.get(k), str) and p[k]}
-        if ds.validate_image(row) is None and row not in images:
+        if ds.validate_image(row) is None:
             images.append(row)
-    return images
+    return ds.new_images(images)
 
 
 def planned_calls(report, *, vision):
@@ -325,14 +325,14 @@ def _open_packet(site, topic, offline, evidence, index_home=None):
     packet['docs'] = [*supplied, *packet['docs']]
     urls = {d['url'].casefold() for d in supplied}
     packet['leads'] = [lead for lead in packet['leads'] if lead['url'].casefold() not in urls]
-    photos = {}
+    photos = []
     if not offline:
         for photo in [*curiosity_v3.collect_photos(site, [], flagship.HOME),
                       *record.get('images', [])]:
             if (photo.get('license') and photo.get('credit') and
                     photo.get('thumbnail','').startswith('https://upload.wikimedia.org/wikipedia/commons/')):
-                photos.setdefault(photo['url'], photo)
-    return dict(packet, site=site, photos=list(photos.values()))
+                photos.append(photo)
+    return dict(packet, site=site, photos=ds.new_images(photos))
 
 
 def candidate_links(name, rows):

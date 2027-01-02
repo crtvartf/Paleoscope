@@ -16,6 +16,9 @@ fixture['items'][1].update(description=note,research=[dict(id='west',note=note,k
     photos=[dict(url='https://commons.wikimedia.org/wiki/File:West.jpg',label='West door',credit='Artist · CC BY 4.0',license='CC BY 4.0',
             author='Artist',thumbnail='https://upload.wikimedia.org/wikipedia/commons/a/aa/West.jpg'),
             dict(url=url,thumbnail='https://example.org/tracker')])
+photos=fixture['items'][1]['photos']
+photos.append(dict(photos[0],url=url+'/copy',label='Copy',
+                   thumbnail='https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/West.jpg/350px-West.jpg'))
 for site,lat,lon in [('East',32.011,35.001),('South',31.82,35.13),('North',32.33,34.9)]:
     fixture['items'].append(dict(site=site,lat=lat,lon=lon,lead=True,status='Done',sources=[]))
 for i,item in enumerate(fixture['items']):
@@ -46,6 +49,7 @@ with sync_playwright() as pw:
             assert s not in text,text
         assert page.locator('#aiCards article').count()==5
         assert page.locator('#aiCards button',has_text='Add to map').count()==5
+        assert page.locator('#aiCards summary',has_text='Photos · 1').count()==1
         assert page.is_hidden('#aiRun')
         page.click('#aiMap')
         marker=page.locator('.researchResult:visible')
@@ -88,6 +92,7 @@ with sync_playwright() as pw:
         assert note in page.inner_text('#detail')
         page.click('#photoStrip button')
         page.wait_for_selector('#sourceRows a[href*="West.jpg"]')
+        assert 'Images · 1' in page.inner_text('#categories')
         assert 'Features · 1' in page.inner_text('#categories')
         page.keyboard.press('Escape')
         page.click('#openBoard')
