@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from paleoscope import area_search as search, workspace, explore
+from paleoscope import area_search as search, atlas, workspace, explore
 
 
 class PublicArea(unittest.TestCase):
@@ -14,7 +14,8 @@ class PublicArea(unittest.TestCase):
         tmp=tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.home=Path(tmp.name)
-        self.work=workspace.Workspace(home=self.home)
+        self.work=workspace.Workspace(self.home/'catalogue.sqlite',self.home)
+        atlas.database(self.work.db,seed=False).close()
         self.view=dict(projection='region',lat=0,lon=0,box=[-.15,-.15,.15,.15])
         self.csv=gzip.compress(b'id,title,featureTypes,reprLat,reprLong,geoContext\n17,Test village,settlement,.1,.1,Coast\n18,Stream,river,0,0,\n')
 
